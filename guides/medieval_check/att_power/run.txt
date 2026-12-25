@@ -1,0 +1,52 @@
+51 rows
+[2m] Voynich ZL 23 on CA (repeat)                   100 words | SAME IN BOTH 3% (luck 1, 99th 3) | 3 agreed, right 0 | right per half [0, 0] of 4
+[3m] Chirino plain (repeat)                         97 words | SAME IN BOTH 66% (luck 6, 99th 11) | 64 agreed, right 44 | right per half [49, 49] of 69
+[4m] SELF-GUIDE Voynich ZL 23                       right 22 of 100 = 22% | score of truth 315, of found on same words 603
+[5m] SELF-GUIDE Voynich IT 23                       right 22 of 99 = 22% | score of truth 277, of found on same words 569
+[6m] SELF-GUIDE Chirino                             right 81 of 100 = 81% | score of truth 3146, of found on same words 3225
+[7m] SELF-GUIDE Egerton                             right 87 of 95 = 92% | score of truth 2401, of found on same words 2422
+[9m] Chirino 2 spellings                            97 words | SAME IN BOTH 27% (luck 3, 99th 7) | 26 agreed, right 13 | right per half [30, 29] of 83
+[10m] Spanish 2 spellings                            100 words | SAME IN BOTH 13% (luck 3, 99th 7) | 13 agreed, right 6 | right per half [18, 14] of 65
+[12m] English 2 spellings                            103 words | SAME IN BOTH 3% (luck 1, 99th 4) | 3 agreed, right 0 | right per half [1, 1] of 4
+[14m] Egerton 2 spellings                            92 words | SAME IN BOTH 3% (luck 1, 99th 4) | 3 agreed, right 0 | right per half [8, 10] of 75
+[16m] Chirino MATCHED 2sp+blur.45                    95 words | SAME IN BOTH 3% (luck 1, 99th 4) | 3 agreed, right 0 | right per half [3, 7] of 81
+[18m] Spanish MATCHED 2sp+blur.45                    100 words | SAME IN BOTH 0% (luck 1, 99th 3) | 0 agreed, right 0 | right per half [2, 2] of 61
+[19m] SELF-GUIDE Chirino MATCHED                     right 24 of 96 = 25% | score of truth 237, of found on same words 489
+[20m] SELF-GUIDE Spanish MATCHED                     right 32 of 98 = 33% | score of truth 392, of found on same words 672
+[21m] SELF-GUIDE seam book 1                         right 12 of 100 = 12% | score of truth 2, of found on same words 405
+[23m] Chirino split/join .2                          97 words | SAME IN BOTH 18% (luck 2, 99th 6) | 17 agreed, right 12 | right per half [24, 23] of 58
+[25m] Spanish split/join .2                          100 words | SAME IN BOTH 11% (luck 2, 99th 5) | 11 agreed, right 5 | right per half [9, 10] of 47
+[27m] English split/join .2                          101 words | SAME IN BOTH 1% (luck 1, 99th 3) | 1 agreed, right 0 | right per half [0, 0] of 2
+[29m] Egerton split/join .1                          91 words | SAME IN BOTH 19% (luck 2, 99th 7) | 17 agreed, right 9 | right per half [17, 15] of 57
+[30m] Chirino 70/15/15                               96 words | SAME IN BOTH 48% (luck 4, 99th 9) | 46 agreed, right 34 | right per half [40, 36] of 84
+[32m] Spanish 70/15/15                               102 words | SAME IN BOTH 25% (luck 3, 99th 7) | 25 agreed, right 13 | right per half [19, 16] of 68
+[34m] Egerton 70/15/15                               92 words | SAME IN BOTH 15% (luck 2, 99th 5) | 14 agreed, right 9 | right per half [19, 14] of 73
+[36m] Chirino combo mild                             98 words | SAME IN BOTH 29% (luck 3, 99th 7) | 28 agreed, right 21 | right per half [24, 28] of 78
+[38m] Spanish combo mild                             100 words | SAME IN BOTH 17% (luck 2, 99th 6) | 17 agreed, right 9 | right per half [13, 17] of 61
+[40m] Egerton combo mild                             91 words | SAME IN BOTH 8% (luck 1, 99th 4) | 7 agreed, right 4 | right per half [4, 11] of 70
+[41m] English combo mild                             97 words | SAME IN BOTH 8% (luck 1, 99th 4) | 8 agreed, right 0 | right per half [0, 1] of 4
+[43m] Chirino+Spanish mix                            95 words | SAME IN BOTH 49% (luck 4, 99th 9) | 47 agreed, right 33 | right per half [42, 43] of 69
+[45m] Chirino+Crescenzi mix                          90 words | SAME IN BOTH 28% (luck 3, 99th 8) | 25 agreed, right 21 | right per half [38, 27] of 55
+[46m] Egerton+Bacon mix                              84 words | SAME IN BOTH 38% (luck 4, 99th 10) | 32 agreed, right 28 | right per half [37, 43] of 70
+[48m] Chirino 5 spellings                            98 words | SAME IN BOTH 9% (luck 3, 99th 7) | 9 agreed, right 2 | right per half [6, 8] of 94
+[50m] Chirino 3 spellings                            99 words | SAME IN BOTH 17% (luck 3, 99th 7) | 17 agreed, right 8 | right per half [19, 18] of 88
+[51m] Chirino blur .5                                96 words | SAME IN BOTH 4% (luck 1, 99th 3) | 4 agreed, right 1 | right per half [13, 7] of 70
+[53m] Chirino blur .8                                96 words | SAME IN BOTH 1% (luck 1, 99th 3) | 1 agreed, right 0 | right per half [0, 1] of 69
+[54m] Egerton blur .5                                94 words | SAME IN BOTH 0% (luck 1, 99th 3) | 0 agreed, right 0 | right per half [1, 1] of 63
+[56m] Spanish blur .5                                96 words | SAME IN BOTH 7% (luck 1, 99th 4) | 7 agreed, right 0 | right per half [4, 1] of 54
+[58m] Chirino combo 10481                            89 words | SAME IN BOTH 21% (luck 2, 99th 7) | 19 agreed, right 13 | right per half [18, 22] of 75
+[60m] Egerton combo 10481                            75 words | SAME IN BOTH 4% (luck 2, 99th 5) | 3 agreed, right 1 | right per half [5, 1] of 63
+[61m] Chirino 5000 words                             73 words | SAME IN BOTH 40% (luck 3, 99th 8) | 29 agreed, right 23 | right per half [35, 30] of 64
+[63m] Egerton 5000 words                             63 words | SAME IN BOTH 6% (luck 1, 99th 6) | 4 agreed, right 4 | right per half [9, 11] of 57
+[65m] Spanish 10481 words                            86 words | SAME IN BOTH 28% (luck 3, 99th 7) | 24 agreed, right 14 | right per half [25, 19] of 52
+[67m] Spanish 5000 words                             72 words | SAME IN BOTH 21% (luck 3, 99th 7) | 15 agreed, right 8 | right per half [11, 14] of 48
+[67m] SELF-GUIDE Chirino 5 spellings                 right 15 of 99 = 15% | score of truth 268, of found on same words 523
+[68m] SELF-GUIDE English gospels                     right 91 of 97 = 94% | score of truth 5824, of found on same words 5860
+[69m] SELF-GUIDE Turkish gospels                     right 63 of 95 = 66% | score of truth 1227, of found on same words 1268
+[70m] SELF-GUIDE Naibbe                              right 1 of 98 = 1% | score of truth -30, of found on same words 297
+[72m] guide Voynich scribe 3, target scribe 2 (ZL)   98 words | SAME IN BOTH 9% (luck 2, 99th 5) | 9 agreed, right 5 | right per half [14, 8] of 93
+[73m] guide Voynich scribe 2, target scribe 3 (ZL)   91 words | SAME IN BOTH 3% (luck 1, 99th 3) | 3 agreed, right 3 | right per half [5, 8] of 91
+[75m] guide Lapidario 10953w, target Chirino 10800w  84 words | SAME IN BOTH 21% (luck 3, 99th 7) | 18 agreed, right 11 | right per half [12, 17] of 60
+[77m] Chirino split/join .3                          87 words | SAME IN BOTH 1% (luck 1, 99th 3) | 1 agreed, right 0 | right per half [0, 0] of 58
+[79m] Spanish 5 spellings                            90 words | SAME IN BOTH 6% (luck 1, 99th 4) | 5 agreed, right 3 | right per half [6, 4] of 84
+[81m] Egerton 3 spellings                            96 words | SAME IN BOTH 5% (luck 2, 99th 5) | 5 agreed, right 2 | right per half [5, 7] of 81

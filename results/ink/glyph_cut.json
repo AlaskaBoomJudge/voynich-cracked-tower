@@ -1,0 +1,58 @@
+{
+ "counts": {
+  "3/ch": 182,
+  "3/r": 75,
+  "3/sh": 79,
+  "3/t": 100,
+  "3/k": 121,
+  "3/l": 56,
+  "2/k": 59,
+  "2/ch": 62,
+  "2/t": 18,
+  "2/l": 24,
+  "2/sh": 58,
+  "2/r": 15
+ },
+ "forms hand 3 k/t": 0.9271038251366122,
+ "forms hand 3 ch/sh": 0.9723168498168498,
+ "forms hand 3 l/r": 0.9533834586466167,
+ "forms hand 2 k/t": 0.9148148148148147,
+ "forms hand 2 ch/sh": 0.9741379310344827,
+ "forms hand 2 l/r": 0.8777777777777777,
+ "scribes k": {
+  "told_apart": 0.5583151183970857,
+  "same_scribe_control": 0.49154121863799294,
+  "n2": 59,
+  "n3": 121
+ },
+ "scribes t": {
+  "told_apart": 0.5091111111111111,
+  "same_scribe_control": 0.5313333333333333,
+  "n2": 18,
+  "n3": 100
+ },
+ "scribes ch": {
+  "told_apart": 0.6009275670565993,
+  "same_scribe_control": 0.46557971014492755,
+  "n2": 62,
+  "n3": 182
+ },
+ "scribes sh": {
+  "told_apart": 0.6529310344827586,
+  "same_scribe_control": 0.5475,
+  "n2": 58,
+  "n3": 79
+ },
+ "scribes l": {
+  "told_apart": 0.46964285714285714,
+  "same_scribe_control": 0.41190476190476194,
+  "n2": 24,
+  "n3": 56
+ },
+ "scribes r": {
+  "told_apart": 0.5301535087719299,
+  "same_scribe_control": 0.5149122807017544,
+  "n2": 15,
+  "n3": 75
+ }
+}

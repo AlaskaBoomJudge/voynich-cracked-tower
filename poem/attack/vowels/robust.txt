@@ -1,0 +1,18 @@
+curve preset, stress tests: share of tie (chance p) all | gallows k t p f dropped | y row dropped | ends relabelled only p, starts relabelled only p | only y-vs-rest at ends with curve starts | curve+curve lift for each end sign
+ZL1 0.26 (0.0002) | 0.14 (0.0057) | 0.14 (0.0035) | 0.086 0.0005 | 0.17 | yc:0.87 ll:1.08 rl:1.13 nl:1.08 oc:0.68 sc:1.17 dc:1.08 ml:1.08
+ZL2 0.39 (0.0017) | 0.46 (0.0015) | 0.04 (0.2472) | 0.114 0.0132 | 0.40 | yc:0.75 nl:1.35 ll:1.11 rl:1.35 sc:1.37 dc:0.94 oc:0.67 ml:1.22
+ZL3 0.31 (0.0030) | 0.40 (0.0012) | 0.09 (0.0837) | 0.171 0.0127 | 0.27 | yc:0.74 nl:1.33 rl:1.32 ll:0.96 oc:0.55 sc:1.33 dc:0.90 ml:1.30
+IT1 0.27 (0.0007) | 0.15 (0.0090) | 0.10 (0.0180) | 0.057 0.0008 | 0.22 | yc:0.87 ll:1.07 rl:1.12 nl:1.07 oc:0.77 sc:1.15 ml:1.07 dc:1.07
+IT2 0.42 (0.0015) | 0.50 (0.0010) | 0.03 (0.3074) | 0.086 0.0110 | 0.44 | yc:0.74 nl:1.36 ll:1.11 rl:1.35 sc:1.34 dc:0.88 oc:0.82 ml:1.20
+IT3 0.33 (0.0027) | 0.41 (0.0017) | 0.07 (0.1557) | 0.200 0.0127 | 0.32 | yc:0.73 nl:1.32 rl:1.31 ll:0.97 oc:0.68 sc:1.31 dc:0.92 ml:1.32
+same side in both places? signs seen both as end and start; sound rule wants avoidance = same class
+ZL1       ylrosd same side 4/6 luck 0.256; differ: sd
+ZL2       ylrsdo same side 5/6 luck 0.121; differ: d
+ZL3       yrlosd same side 4/6 luck 0.296; differ: ld
+IT1       ylrosd same side 4/6 luck 0.284; differ: sd
+IT2       ylrsdo same side 5/6 luck 0.110; differ: d
+IT3       yrlosd same side 4/6 luck 0.302; differ: ld
+Vergil    setamiorncdub same side 9/13 luck 0.035; differ: mcdu
+Ovid      etsamrioncdub same side 12/13 luck 0.001; differ: m
+Macer     stemaiorcnldu same side 12/13 luck 0.001; differ: m
+Aegidius  steamiorndclbu same side 11/14 luck 0.022; differ: mdu

@@ -1,0 +1,26 @@
+1. ink line ends instead of rectangles, scribe 3 stars
+{'M': {'r': -0.0, 'p': 0.49, 'lo': -0.111, 'hi': 0.087, 'n': 755, 'units': 7}, 'P': {'r': -0.013, 'p': 0.615, 'lo': -0.099, 'hi': 0.076, 'n': 755, 'units': 7}, 'N': {'r': 0.005, 'p': 0.429, 'lo': -0.115, 'hi': 0.093, 'n': 755, 'units': 7}}
+2. all scribes in one
+ZL {'r': -0.003, 'p': 0.549, 'lo': -0.054, 'hi': 0.044, 'n': 2207, 'units': 48}
+IT {'r': 0.007, 'p': 0.391, 'lo': -0.049, 'hi': 0.055, 'n': 2179, 'units': 48}
+3. own first word and the space left (the line-own placebo) in the fakes, scribe 3 shapes
+kind 2 mean -0.028, range -0.100 to 0.031
+kind 3 mean -0.038, range -0.087 to 0.014
+kind 4 mean 0.004, range -0.035 to 0.046
+kind 5 mean 0.000, range -0.054 to 0.047
+4. unmarked split words: last word + next first word glued, known as a word elsewhere; against first words shuffled in the page
+  salamanca        line ends 3814, glued words found 19.1%, by luck 1.8% (z +84.7)
+  paris412         line ends 5863, glued words found 12.0%, by luck 1.3% (z +80.1)
+  vienna4135       line ends 4676, glued words found 2.0%, by luck 0.1% (z +38.9)
+  kloster48        line ends 4418, glued words found 5.4%, by luck 0.6% (z +48.1)
+  vienna2875       line ends 5032, glued words found 10.4%, by luck 0.7% (z +78.5)
+  herne3093        line ends 5573, glued words found 12.4%, by luck 1.7% (z +67.2)
+  frederick        line ends 1985, glued words found 1.2%, by luck 0.2% (z +12.2)
+  ZL scribe 3      line ends 872, glued words found 0.2%, by luck 0.3% (z -0.6)
+  ZL scribe 2      line ends 938, glued words found 0.3%, by luck 0.6% (z -1.2)
+  ZL scribe 23     line ends 1810, glued words found 0.5%, by luck 0.6% (z -0.4)
+  ZL scribe 1      line ends 793, glued words found 0.4%, by luck 0.3% (z +0.2)
+  IT scribe 3      line ends 865, glued words found 0.0%, by luck 0.2% (z -1.4)
+  IT scribe 2      line ends 939, glued words found 0.2%, by luck 0.5% (z -1.2)
+  IT scribe 23     line ends 1804, glued words found 0.3%, by luck 0.5% (z -0.9)
+  IT scribe 1      line ends 767, glued words found 0.3%, by luck 0.4% (z -0.5)

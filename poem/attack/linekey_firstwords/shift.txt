@@ -1,0 +1,24 @@
+tie first sign x word (seen>=8), slide by s lines, z against the shuffles; only full runs of 8
+ZL 1 711 slides 0..7: -1.6 0.5 -0.6 1.0 0.4 -0.9 0.0 0.3
+ZL 2 871 slides 0..7: 0.2 1.2 0.7 -0.0 0.0 -2.7 0.1 0.3
+ZL 3 371 slides 0..7: 0.4 -0.5 1.0 -0.4 -1.1 1.4 -0.2 -1.2
+ZL 23 1242 slides 0..7: 0.0 0.3 0.0 0.5 -0.6 -2.0 1.1 0.8
+IT 1 686 slides 0..7: -0.3 0.9 -0.9 1.7 0.2 0.1 -1.2 0.7
+IT 2 855 slides 0..7: -0.6 -0.6 0.9 -0.3 -0.6 -0.2 -0.2 0.8
+IT 3 381 slides 0..7: 0.5 0.0 0.1 -0.6 -0.9 -0.2 -0.1 -1.8
+IT 23 1236 slides 0..7: 0.5 -0.5 0.3 -0.6 -0.5 -0.8 0.7 -0.6
+cycle key: words against (line number in paragraph) mod k, line numbers shuffled in runs of 8: Voynich, then practice with 5 word tables used in turn (mod k known)
+1 Voynich, k=2..10: -1.0 1.4 -1.4 1.9 1.1 0.7 1.1 1.2 0.9
+  planted 2 tables, strength 1 median 25.7 min 19.6
+  planted 2 tables, strength 0.5 median 9.4 min 5.6
+  planted 5 tables, strength 1 median 21.0 min 16.6
+  planted 5 tables, strength 0.5 median 6.7 min 3.4
+  planted 10 tables, strength 1 median 16.8 min 13.8
+  planted 10 tables, strength 0.5 median 7.3 min 3.9
+23 Voynich, k=2..10: 0.9 0.2 1.4 0.6 0.2 0.6 0.9 0.7 -1.1
+  planted 2 tables, strength 1 median 16.1 min 14.0
+  planted 2 tables, strength 0.5 median 6.1 min 5.2
+  planted 5 tables, strength 1 median 14.0 min 11.2
+  planted 5 tables, strength 0.5 median 5.0 min 3.0
+  planted 10 tables, strength 1 median 13.1 min 10.9
+  planted 10 tables, strength 0.5 median 3.7 min 1.8

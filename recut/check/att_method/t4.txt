@@ -1,0 +1,21 @@
+order bits a word. raw = project seam book; rote = same recipe taught by the same words in shuffled order (true answer 0); smooth = counts evened out by the amount that predicts the other half best
+transfer = bits saved on unseen TRUE pages after reading a seam book of the other half, as share of bits saved after reading the true other half (each against the shuffled other half)
+Voynich ZL 23  true 0.260 | raw 0.238 (90 to 93%) | rote 0.029 (10 to 12%) | smooth(l=200) 0.121 (44 to 49%) | transfer: true 0.110, smoothed seam -0.015 = -13%, raw 7%
+Voynich IT 23  true 0.233 | raw 0.209 (88 to 93%) | rote 0.030 (12 to 14%) | smooth(l=200) 0.117 (47 to 55%) | transfer: true 0.096, smoothed seam -0.018 = -18%, raw 1%
+Voynich ZL 1   true 0.153 | raw 0.147 (88 to 101%) | rote 0.043 (24 to 30%) | smooth(l=200) 0.028 (17 to 20%) | transfer: true 0.081, smoothed seam -0.046 = -57%, raw -37%
+Voynich IT 1   true 0.120 | raw 0.133 (99 to 122%) | rote 0.049 (38 to 45%) | smooth(l=500) 0.017 (11 to 17%) | transfer: true 0.061, smoothed seam -0.083 = -135%, raw -89%
+V4135          true 0.222 | raw 0.324 (141 to 156%) | rote 0.216 (95 to 99%) | smooth(l=500) 0.002 (-1 to 3%) | transfer: true 0.148, smoothed seam -0.301 = -203%, raw -170%
+Salamanca      true 0.744 | raw 0.240 (32 to 33%) | rote 0.065 (8 to 10%) | smooth(l=100) 0.079 (10 to 11%) | transfer: true 0.616, smoothed seam -0.103 = -17%, raw -11%
+Paris          true 0.635 | raw 0.266 (40 to 44%) | rote 0.065 (9 to 12%) | smooth(l=100) 0.110 (16 to 18%) | transfer: true 0.519, smoothed seam -0.097 = -19%, raw -11%
+Brussels       true 0.325 | raw 0.164 (49 to 52%) | rote 0.067 (18 to 24%) | smooth(l=200) 0.021 (5 to 8%) | transfer: true 0.272, smoothed seam -0.154 = -56%, raw -42%
+Vienna 2875    true 0.374 | raw 0.127 (34 to 34%) | rote 0.045 (10 to 14%) | smooth(l=200) 0.024 (5 to 8%) | transfer: true 0.336, smoothed seam -0.156 = -46%, raw -37%
+F065           true 0.377 | raw 0.220 (56 to 61%) | rote 0.075 (18 to 22%) | smooth(l=200) 0.033 (8 to 9%) | transfer: true 0.300, smoothed seam -0.152 = -51%, raw -40%
+F137           true 0.522 | raw 0.191 (36 to 37%) | rote 0.052 (9 to 11%) | smooth(l=200) 0.038 (7 to 8%) | transfer: true 0.449, smoothed seam -0.118 = -26%, raw -17%
+F112           true 0.502 | raw 0.217 (42 to 44%) | rote 0.063 (10 to 16%) | smooth(l=200) 0.046 (7 to 11%) | transfer: true 0.430, smoothed seam -0.099 = -23%, raw -8%
+Egerton        true 0.689 | raw 0.187 (27 to 28%) | rote 0.053 (7 to 8%) | smooth(l=200) 0.042 (6 to 6%) | transfer: true 0.596, smoothed seam -0.218 = -37%, raw -29%
+Platearius     true 0.733 | raw 0.181 (24 to 25%) | rote 0.055 (7 to 8%) | smooth(l=200) 0.039 (4 to 7%) | transfer: true 0.682, smoothed seam -0.253 = -37%, raw -29%
+Torrella       true 0.358 | raw 0.131 (33 to 41%) | rote 0.059 (15 to 18%) | smooth(l=500) 0.010 (2 to 4%) | transfer: true 0.332, smoothed seam -0.244 = -73%, raw -61%
+
+real	16m46.985s
+user	0m0.000s
+sys	0m0.031s

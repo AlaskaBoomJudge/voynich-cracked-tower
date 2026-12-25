@@ -1,0 +1,116 @@
+main
+lines 2283
+word 1 available above right/n 135 159 left right/n 252 497
+all 108 above/left correct 90 50 disagreements 66 above/left wins 53 13 actual qo 44
+  true o 22 above/left wins 18 4
+  true q 44 above/left wins 35 9
+fold0 51 above/left correct 42 23 disagreements 31 above/left wins 25 6 actual qo 19
+fold1 57 above/left correct 48 27 disagreements 35 above/left wins 28 7 actual qo 25
+hand1 49 above/left correct 48 22 disagreements 28 above/left wins 27 1 actual qo 19
+hand2 44 above/left correct 33 21 disagreements 26 above/left wins 19 7 actual qo 18
+hand3 13 above/left correct 8 6 disagreements 10 above/left wins 6 4 actual qo 6
+word 2 available above right/n 105 278 left right/n 498 648
+all 252 above/left correct 92 198 disagreements 148 above/left wins 21 127 actual qo 80
+  true o 68 above/left wins 6 62
+  true q 80 above/left wins 15 65
+fold0 130 above/left correct 51 107 disagreements 80 above/left wins 12 68 actual qo 42
+fold1 122 above/left correct 41 91 disagreements 68 above/left wins 9 59 actual qo 38
+hand1 32 above/left correct 7 26 disagreements 25 above/left wins 3 22 actual qo 7
+hand2 151 above/left correct 62 125 disagreements 87 above/left wins 12 75 actual qo 57
+hand3 65 above/left correct 23 44 disagreements 33 above/left wins 6 27 actual qo 14
+word 3 available above right/n 180 383 left right/n 543 798
+all 356 above/left correct 164 234 disagreements 204 above/left wins 67 137 actual qo 104
+  true o 100 above/left wins 49 51
+  true q 104 above/left wins 18 86
+fold0 171 above/left correct 76 111 disagreements 109 above/left wins 37 72 actual qo 53
+fold1 185 above/left correct 88 123 disagreements 95 above/left wins 30 65 actual qo 51
+hand1 61 above/left correct 29 36 disagreements 33 above/left wins 13 20 actual qo 16
+hand2 191 above/left correct 77 134 disagreements 115 above/left wins 29 86 actual qo 67
+hand3 86 above/left correct 48 54 disagreements 46 above/left wins 20 26 actual qo 18
+joined
+lines 2180
+word 1 available above right/n 124 147 left right/n 239 471
+all 99 above/left correct 82 45 disagreements 61 above/left wins 49 12 actual qo 40
+  true o 21 above/left wins 17 4
+  true q 40 above/left wins 32 8
+fold0 48 above/left correct 39 22 disagreements 29 above/left wins 23 6 actual qo 18
+fold1 51 above/left correct 43 23 disagreements 32 above/left wins 26 6 actual qo 22
+hand1 42 above/left correct 41 19 disagreements 24 above/left wins 23 1 actual qo 16
+hand2 43 above/left correct 32 20 disagreements 26 above/left wins 19 7 actual qo 18
+hand3 13 above/left correct 8 6 disagreements 10 above/left wins 6 4 actual qo 6
+word 2 available above right/n 122 309 left right/n 519 680
+all 280 above/left correct 107 220 disagreements 163 above/left wins 25 138 actual qo 94
+  true o 69 above/left wins 7 62
+  true q 94 above/left wins 18 76
+fold0 148 above/left correct 57 122 disagreements 91 above/left wins 13 78 actual qo 50
+fold1 132 above/left correct 50 98 disagreements 72 above/left wins 12 60 actual qo 44
+hand1 33 above/left correct 7 27 disagreements 28 above/left wins 4 24 actual qo 10
+hand2 162 above/left correct 67 133 disagreements 94 above/left wins 14 80 actual qo 65
+hand3 78 above/left correct 32 55 disagreements 37 above/left wins 7 30 actual qo 16
+word 3 available above right/n 190 409 left right/n 546 819
+all 384 above/left correct 177 250 disagreements 207 above/left wins 67 140 actual qo 108
+  true o 99 above/left wins 50 49
+  true q 108 above/left wins 17 91
+fold0 191 above/left correct 83 122 disagreements 109 above/left wins 35 74 actual qo 54
+fold1 193 above/left correct 94 128 disagreements 98 above/left wins 32 66 actual qo 54
+hand1 64 above/left correct 32 40 disagreements 34 above/left wins 13 21 actual qo 18
+hand2 209 above/left correct 84 144 disagreements 118 above/left wins 29 89 actual qo 68
+hand3 94 above/left correct 51 58 disagreements 47 above/left wins 20 27 actual qo 20
+short
+lines 366
+word 1 available above right/n 15 19 left right/n 42 71
+all 11 above/left correct 9 8 disagreements 5 above/left wins 3 2 actual qo 3
+  true o 2 above/left wins 0 2
+  true q 3 above/left wins 3 0
+fold0 8 above/left correct 7 6 disagreements 3 above/left wins 2 1 actual qo 2
+fold1 3 above/left correct 2 2 disagreements 2 above/left wins 1 1 actual qo 1
+hand1 2 above/left correct 2 0 disagreements 2 above/left wins 2 0 actual qo 2
+hand2 2 above/left correct 2 1 disagreements 1 above/left wins 1 0 actual qo 1
+hand3 7 above/left correct 5 7 disagreements 2 above/left wins 0 2 actual qo 0
+word 2 available above right/n 15 38 left right/n 70 102
+all 35 above/left correct 13 20 disagreements 23 above/left wins 8 15 actual qo 10
+  true o 13 above/left wins 4 9
+  true q 10 above/left wins 4 6
+fold0 18 above/left correct 7 14 disagreements 13 above/left wins 3 10 actual qo 5
+fold1 17 above/left correct 6 6 disagreements 10 above/left wins 5 5 actual qo 5
+hand1 5 above/left correct 3 2 disagreements 5 above/left wins 3 2 actual qo 3
+hand2 1 above/left correct 1 1 disagreements 0 above/left wins 0 0 actual qo 0
+hand3 29 above/left correct 9 17 disagreements 18 above/left wins 5 13 actual qo 7
+word 3 available above right/n 26 57 left right/n 95 134
+all 55 above/left correct 25 42 disagreements 31 above/left wins 7 24 actual qo 17
+  true o 14 above/left wins 0 14
+  true q 17 above/left wins 7 10
+fold0 37 above/left correct 15 29 disagreements 22 above/left wins 4 18 actual qo 11
+fold1 18 above/left correct 10 13 disagreements 9 above/left wins 3 6 actual qo 6
+hand1 5 above/left correct 3 3 disagreements 2 above/left wins 1 1 actual qo 1
+hand2 6 above/left correct 1 6 disagreements 5 above/left wins 0 5 actual qo 1
+hand3 42 above/left correct 20 31 disagreements 23 above/left wins 6 17 actual qo 14
+no paragraph-initial line above
+lines 1834
+word 1 available above right/n 132 155 left right/n 210 399
+all 104 above/left correct 87 49 disagreements 64 above/left wins 51 13 actual qo 42
+  true o 22 above/left wins 18 4
+  true q 42 above/left wins 33 9
+fold0 50 above/left correct 42 23 disagreements 31 above/left wins 25 6 actual qo 19
+fold1 54 above/left correct 45 26 disagreements 33 above/left wins 26 7 actual qo 23
+hand1 49 above/left correct 48 22 disagreements 28 above/left wins 27 1 actual qo 19
+hand2 42 above/left correct 31 20 disagreements 25 above/left wins 18 7 actual qo 17
+hand3 11 above/left correct 7 6 disagreements 9 above/left wins 5 4 actual qo 5
+word 2 available above right/n 92 222 left right/n 398 516
+all 199 above/left correct 80 159 disagreements 113 above/left wins 17 96 actual qo 67
+  true o 46 above/left wins 5 41
+  true q 67 above/left wins 12 55
+fold0 103 above/left correct 44 85 disagreements 61 above/left wins 10 51 actual qo 38
+fold1 96 above/left correct 36 74 disagreements 52 above/left wins 7 45 actual qo 29
+hand1 22 above/left correct 4 17 disagreements 17 above/left wins 2 15 actual qo 5
+hand2 131 above/left correct 56 110 disagreements 74 above/left wins 10 64 actual qo 52
+hand3 42 above/left correct 20 29 disagreements 19 above/left wins 5 14 actual qo 8
+word 3 available above right/n 144 308 left right/n 435 639
+all 287 above/left correct 131 191 disagreements 164 above/left wins 52 112 actual qo 83
+  true o 81 above/left wins 40 41
+  true q 83 above/left wins 12 71
+fold0 137 above/left correct 60 92 disagreements 88 above/left wins 28 60 actual qo 43
+fold1 150 above/left correct 71 99 disagreements 76 above/left wins 24 52 actual qo 40
+hand1 44 above/left correct 20 25 disagreements 23 above/left wins 9 14 actual qo 11
+hand2 161 above/left correct 63 114 disagreements 99 above/left wins 24 75 actual qo 58
+hand3 67 above/left correct 39 44 disagreements 33 above/left wins 14 19 actual qo 11

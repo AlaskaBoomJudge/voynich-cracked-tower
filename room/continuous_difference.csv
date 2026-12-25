@@ -1,0 +1,16 @@
+hand,match,added,lo,hi,odds_ratio,orlo,orhi,sheets
+all,page pre role,1.343495,-13.292669,13.326059,1.293757,0.26882,5.393673,15
+all,page pre rest,0.0,0.0,0.0,,,,10
+all,sheet hand pre rest,1.898734,0.0,5.769231,,,,12
+1,page pre role,,,,,,,0
+1,page pre rest,,,,,,,0
+1,sheet hand pre rest,,,,,,,0
+2,page pre role,-7.005892,-30.178366,1.975439,1.029452,0.273171,2.419138,6
+2,page pre rest,0.0,0.0,0.0,,,,4
+2,sheet hand pre rest,4.054054,0.0,11.111111,,,,5
+3,page pre role,7.580988,-27.293676,35.938212,1.745337,,,7
+3,page pre rest,0.0,0.0,0.0,,,,5
+3,sheet hand pre rest,0.0,0.0,0.0,,,,6
+5,page pre role,0.0,,,,,,2
+5,page pre rest,,,,,,,1
+5,sheet hand pre rest,,,,,,,1

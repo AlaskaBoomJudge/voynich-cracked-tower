@@ -1,0 +1,129 @@
+latin_spelling                      21700 words  25.00 bits a word | order, whole text  0.176 | unseen pages: before  0.213 after  0.799 gain +0.587 | 388s
+     half 1: chosen on seen pages 0.146 > delete N 0.228 > cut after i 0.368 > cut after t 0.403 | unseen 0.207 > 0.576
+     half 2: chosen on seen pages 0.119 > delete N 0.219 > cut before i 0.369 > collapse runs 0.517 > B=e 0.621 > join words <=1 to previous 0.670 > cut before r 0.720 | unseen 0.218 > 1.023
+spanish_spelling                    21700 words  18.65 bits a word | order, whole text  0.305 | unseen pages: before  0.355 after  1.314 gain +0.959 | 338s
+     half 1: chosen on seen pages 0.242 > delete N 0.404 > collapse runs 0.563 > cut before i 0.783 > A=s 0.891 > C=o 0.992 > join words <=1 to previous 1.064 | unseen 0.356 > 1.319
+     half 2: chosen on seen pages 0.237 > delete N 0.383 > collapse runs 0.554 > cut after i 0.768 > A=s 0.863 > C=o 0.974 > cut after A 1.014 | unseen 0.355 > 1.309
+italian_spelling                    21700 words  19.62 bits a word | order, whole text  0.370 | unseen pages: before  0.447 after  1.386 gain +0.939 | 305s
+     half 1: chosen on seen pages 0.290 > delete N 0.438 > cut before o 0.579 > collapse runs 0.736 > A=e 0.858 > B=a 0.954 > cut after i 1.004 | unseen 0.455 > 1.435
+     half 2: chosen on seen pages 0.314 > delete N 0.487 > cut before o 0.631 > collapse runs 0.779 > A=e 0.891 > B=a 0.984 > cut after B 1.046 | unseen 0.438 > 1.337
+german_spelling                     21700 words  18.86 bits a word | order, whole text  0.228 | unseen pages: before  0.271 after  0.855 gain +0.584 | 353s
+     half 1: chosen on seen pages 0.187 > delete N 0.304 > collapse runs 0.446 > respace: after C 0.617 | unseen 0.272 > 0.832
+     half 2: chosen on seen pages 0.187 > cut before i 0.277 > delete N 0.421 > collapse runs 0.563 > own chunks 150 0.646 > join words <=1 to previous 0.675 | unseen 0.271 > 0.879
+voynich_ZL_23                       21753 words  10.34 bits a word | order, whole text  0.259 | unseen pages: before  0.273 after  0.525 gain +0.252 | 128s
+     half 1: chosen on seen pages 0.255 > respace: before e 0.527 | unseen 0.261 > 0.506
+     half 2: chosen on seen pages 0.226 > respace: before e 0.485 | unseen 0.285 > 0.544
+voynich_IT_23                       21523 words  10.43 bits a word | order, whole text  0.233 | unseen pages: before  0.249 after  0.467 gain +0.218 | 133s
+     half 1: chosen on seen pages 0.231 > respace: after e 0.464 | unseen 0.248 > 0.464
+     half 2: chosen on seen pages 0.231 > respace: after e 0.459 | unseen 0.250 > 0.470
+seam_ZL_23_1                        21753 words  10.37 bits a word | order, whole text  0.246 | unseen pages: before  0.265 after  0.514 gain +0.249 | 138s
+     half 1: chosen on seen pages 0.217 > respace: after e 0.484 | unseen 0.263 > 0.509
+     half 2: chosen on seen pages 0.215 > respace: after i 0.472 | unseen 0.266 > 0.518
+seam_ZL_23_2                        21753 words  10.45 bits a word | order, whole text  0.241 | unseen pages: before  0.270 after  0.527 gain +0.257 | 181s
+     half 1: chosen on seen pages 0.220 > respace: after o 0.481 > join words <=2 to next 0.497 | unseen 0.262 > 0.531
+     half 2: chosen on seen pages 0.207 > respace: after a 0.460 > cut before l 0.473 | unseen 0.278 > 0.522
+seam_ZL_23_3                        21753 words  10.44 bits a word | order, whole text  0.234 | unseen pages: before  0.252 after  0.487 gain +0.235 | 140s
+     half 1: chosen on seen pages 0.222 > respace: after a 0.471 | unseen 0.253 > 0.493
+     half 2: chosen on seen pages 0.211 > respace: after q 0.465 | unseen 0.252 > 0.481
+seam_ZL_23_4                        21753 words  10.43 bits a word | order, whole text  0.229 | unseen pages: before  0.254 after  0.495 gain +0.241 | 141s
+     half 1: chosen on seen pages 0.194 > respace: after a 0.470 | unseen 0.259 > 0.489
+     half 2: chosen on seen pages 0.211 > respace: after e 0.463 | unseen 0.250 > 0.501
+seam_IT_23_1                        21523 words  10.47 bits a word | order, whole text  0.218 | unseen pages: before  0.233 after  0.458 gain +0.224 | 135s
+     half 1: chosen on seen pages 0.196 > respace: after o 0.443 | unseen 0.238 > 0.466
+     half 2: chosen on seen pages 0.205 > respace: after a 0.450 | unseen 0.229 > 0.449
+seam_IT_23_2                        21523 words  10.52 bits a word | order, whole text  0.221 | unseen pages: before  0.241 after  0.441 gain +0.200 | 143s
+     half 1: chosen on seen pages 0.191 > respace: after q 0.407 | unseen 0.244 > 0.452
+     half 2: chosen on seen pages 0.201 > respace: after i 0.433 | unseen 0.238 > 0.431
+seam_IT_23_3                        21523 words  10.52 bits a word | order, whole text  0.221 | unseen pages: before  0.241 after  0.453 gain +0.212 | 138s
+     half 1: chosen on seen pages 0.187 > respace: after a 0.411 | unseen 0.248 > 0.472
+     half 2: chosen on seen pages 0.198 > respace: before e 0.441 | unseen 0.234 > 0.435
+seam_IT_23_4                        21523 words  10.50 bits a word | order, whole text  0.205 | unseen pages: before  0.230 after  0.446 gain +0.216 | 153s
+     half 1: chosen on seen pages 0.180 > respace: after a 0.412 | unseen 0.237 > 0.448
+     half 2: chosen on seen pages 0.199 > respace: after a 0.427 > cut before l 0.439 | unseen 0.223 > 0.444
+latin_joined                        10878 words  30.29 bits a word | order, whole text  0.534 | unseen pages: before  0.678 after  1.900 gain +1.222 | 199s
+     half 1: chosen on seen pages 0.396 > respace: after n 1.399 | unseen 0.712 > 1.898
+     half 2: chosen on seen pages 0.431 > respace: before r 1.346 | unseen 0.644 > 1.903
+spanish_joined                      10871 words  23.92 bits a word | order, whole text  0.646 | unseen pages: before  0.782 after  2.196 gain +1.415 | 678s
+     half 1: chosen on seen pages 0.549 > own chunks 500 1.665 > join words <=2 to previous 1.761 > cut after u 1.800 > cut before i 1.822 > join words <=2 to previous 1.837 > cut after s 1.891 | unseen 0.733 > 2.101
+     half 2: chosen on seen pages 0.438 > own chunks 500 1.485 > join words <=2 to previous 1.617 > cut after u 1.701 > cut before i 1.751 | unseen 0.830 > 2.292
+seam_ZL_23_5                        21753 words  10.40 bits a word | order, whole text  0.235 | unseen pages: before  0.247 after  0.511 gain +0.265 | 207s
+     half 1: chosen on seen pages 0.218 > respace: after o 0.467 > join words <=2 to next 0.486 | unseen 0.247 > 0.516
+     half 2: chosen on seen pages 0.218 > respace: before e 0.460 | unseen 0.246 > 0.507
+seam_ZL_23_6                        21753 words  10.39 bits a word | order, whole text  0.250 | unseen pages: before  0.269 after  0.505 gain +0.236 | 248s
+     half 1: chosen on seen pages 0.226 > respace: after a 0.467 | unseen 0.272 > 0.502
+     half 2: chosen on seen pages 0.223 > respace: after a 0.477 > cut after o 0.487 > join in pairs 0.501 | unseen 0.266 > 0.509
+seam_ZL_23_7                        21753 words  10.43 bits a word | order, whole text  0.237 | unseen pages: before  0.255 after  0.505 gain +0.250 | 186s
+     half 1: chosen on seen pages 0.217 > respace: after a 0.442 | unseen 0.262 > 0.512
+     half 2: chosen on seen pages 0.220 > respace: after a 0.466 | unseen 0.248 > 0.498
+seam_ZL_23_8                        21753 words  10.36 bits a word | order, whole text  0.243 | unseen pages: before  0.262 after  0.497 gain +0.235 | 183s
+     half 1: chosen on seen pages 0.215 > respace: after e 0.479 | unseen 0.265 > 0.495
+     half 2: chosen on seen pages 0.225 > respace: after d 0.469 | unseen 0.260 > 0.500
+voynich_ZL_1                        10481 words  10.99 bits a word | order, whole text  0.152 | unseen pages: before  0.167 after  0.436 gain +0.269 | 106s
+     half 1: chosen on seen pages 0.147 > respace: before e 0.433 > cut after o 0.464 > join in pairs 0.475 | unseen 0.166 > 0.431
+     half 2: chosen on seen pages 0.133 > respace: after d 0.367 > cut after i 0.378 | unseen 0.167 > 0.440
+voynich_IT_1                        10349 words  11.08 bits a word | order, whole text  0.128 | unseen pages: before  0.134 after  0.337 gain +0.203 | 90s
+     half 1: chosen on seen pages 0.121 > respace: after d 0.356 | unseen 0.131 > 0.333
+     half 2: chosen on seen pages 0.115 > respace: after d 0.344 > join words <=2 to previous 0.358 | unseen 0.137 > 0.341
+seam_ZL_1_1                         10481 words  10.85 bits a word | order, whole text  0.154 | unseen pages: before  0.178 after  0.465 gain +0.286 | 85s
+     half 1: chosen on seen pages 0.134 > respace: after k 0.394 | unseen 0.171 > 0.438
+     half 2: chosen on seen pages 0.117 > respace: after o 0.382 > join words <=1 to previous 0.397 | unseen 0.186 > 0.492
+seam_ZL_1_2                         10481 words  10.88 bits a word | order, whole text  0.173 | unseen pages: before  0.213 after  0.459 gain +0.245 | 80s
+     half 1: chosen on seen pages 0.150 > respace: after e 0.413 | unseen 0.203 > 0.448
+     half 2: chosen on seen pages 0.139 > respace: before o 0.395 > join words <=1 to next 0.414 | unseen 0.224 > 0.470
+seam_ZL_1_3                         10481 words  10.88 bits a word | order, whole text  0.148 | unseen pages: before  0.167 after  0.447 gain +0.280 | 91s
+     half 1: chosen on seen pages 0.130 > respace: after o 0.370 > join words <=1 to previous 0.395 | unseen 0.171 > 0.443
+     half 2: chosen on seen pages 0.108 > respace: after o 0.390 > cut before r 0.409 | unseen 0.162 > 0.451
+seam_ZL_1_4                         10481 words  10.89 bits a word | order, whole text  0.162 | unseen pages: before  0.203 after  0.483 gain +0.280 | 78s
+     half 1: chosen on seen pages 0.127 > respace: after d 0.410 | unseen 0.200 > 0.482
+     half 2: chosen on seen pages 0.122 > respace: after e 0.388 > cut before r 0.404 | unseen 0.206 > 0.483
+seam_ZL_1_5                         10481 words  10.87 bits a word | order, whole text  0.153 | unseen pages: before  0.184 after  0.454 gain +0.270 | 67s
+     half 1: chosen on seen pages 0.105 > respace: before i 0.370 | unseen 0.195 > 0.475
+     half 2: chosen on seen pages 0.168 > respace: after a 0.430 | unseen 0.173 > 0.433
+seam_ZL_1_6                         10481 words  10.90 bits a word | order, whole text  0.151 | unseen pages: before  0.175 after  0.443 gain +0.267 | 61s
+     half 1: chosen on seen pages 0.113 > respace: after d 0.371 | unseen 0.177 > 0.451
+     half 2: chosen on seen pages 0.120 > respace: before n 0.403 | unseen 0.174 > 0.434
+seam_ZL_1_7                         10481 words  10.99 bits a word | order, whole text  0.164 | unseen pages: before  0.198 after  0.463 gain +0.265 | 54s
+     half 1: chosen on seen pages 0.136 > respace: after C 0.433 | unseen 0.202 > 0.462
+     half 2: chosen on seen pages 0.131 > respace: after C 0.387 | unseen 0.193 > 0.464
+seam_ZL_1_8                         10481 words  10.89 bits a word | order, whole text  0.142 | unseen pages: before  0.176 after  0.453 gain +0.277 | 67s
+     half 1: chosen on seen pages 0.115 > respace: before o 0.407 > join words <=2 to previous 0.421 | unseen 0.167 > 0.441
+     half 2: chosen on seen pages 0.107 > respace: before o 0.354 > cut after e 0.366 | unseen 0.185 > 0.465
+seam_IT_1_1                         10349 words  11.07 bits a word | order, whole text  0.124 | unseen pages: before  0.153 after  0.385 gain +0.232 | 56s
+     half 1: chosen on seen pages 0.097 > respace: before i 0.356 | unseen 0.144 > 0.388
+     half 2: chosen on seen pages 0.096 > respace: after o 0.327 > join words <=2 to previous 0.346 | unseen 0.162 > 0.382
+seam_IT_1_2                         10349 words  10.94 bits a word | order, whole text  0.129 | unseen pages: before  0.159 after  0.365 gain +0.207 | 52s
+     half 1: chosen on seen pages 0.088 > respace: after a 0.287 | unseen 0.169 > 0.397
+     half 2: chosen on seen pages 0.099 > respace: after e 0.335 | unseen 0.148 > 0.334
+seam_IT_1_3                         10349 words  10.98 bits a word | order, whole text  0.134 | unseen pages: before  0.163 after  0.404 gain +0.240 | 57s
+     half 1: chosen on seen pages 0.089 > respace: before e 0.316 | unseen 0.184 > 0.416
+     half 2: chosen on seen pages 0.118 > respace: before n 0.335 | unseen 0.143 > 0.392
+seam_IT_1_4                         10349 words  10.93 bits a word | order, whole text  0.126 | unseen pages: before  0.164 after  0.394 gain +0.230 | 57s
+     half 1: chosen on seen pages 0.097 > respace: after e 0.329 | unseen 0.169 > 0.393
+     half 2: chosen on seen pages 0.095 > respace: after o 0.340 | unseen 0.159 > 0.396
+naibbe                              21700 words  11.03 bits a word | order, whole text  0.015 | unseen pages: before  0.025 after  0.075 gain +0.050 | 166s
+     half 1: chosen on seen pages 0.018 > own chunks 150 0.058 | unseen 0.022 > 0.072
+     half 2: chosen on seen pages 0.008 > own chunks 150 0.035 | unseen 0.029 > 0.078
+selfcopy_1                          21700 words  11.47 bits a word | order, whole text  0.111 | unseen pages: before  0.106 after  0.150 gain +0.044 | 623s
+     half 1: chosen on seen pages 0.090 > own chunks 1500 0.160 > cut before a 0.175 > cut before h 0.187 > cut after e 0.197 > cut before o 0.209 > o=y 0.223 | unseen 0.119 > 0.182
+     half 2: chosen on seen pages 0.116 > own chunks 50 0.199 > cut before o 0.213 | unseen 0.093 > 0.118
+italian_joined                      10819 words  24.92 bits a word | order, whole text  0.809 | unseen pages: before  0.957 after  2.290 gain +1.333 | 762s
+     half 1: chosen on seen pages 0.644 > own chunks 500 1.720 > join words <=1 to previous 1.852 > join words <=2 to next 1.908 > cut before a 1.966 | unseen 0.938 > 2.367
+     half 2: chosen on seen pages 0.613 > own chunks 500 1.801 > cut before i 1.893 > cut before a 1.932 > join words <=1 to next 1.962 | unseen 0.976 > 2.213
+german_joined                       10778 words  24.53 bits a word | order, whole text  0.553 | unseen pages: before  0.648 after  1.972 gain +1.324 | 374s
+     half 1: chosen on seen pages 0.476 > respace: after e 1.509 > cut before a 1.603 > cut before u 1.643 > join words <=1 to previous 1.663 | unseen 0.651 > 1.895
+     half 2: chosen on seen pages 0.393 > respace: after a 1.383 > cut before i 1.446 > cut after r 1.473 > cut before u 1.488 | unseen 0.645 > 2.050
+latin_clean                         21700 words  12.74 bits a word | order, whole text  0.686 | unseen pages: before  0.843 after  1.296 gain +0.452 | 269s
+     half 1: chosen on seen pages 0.528 > respace: before r 0.892 | unseen 0.849 > 1.280
+     half 2: chosen on seen pages 0.524 > cut after i 0.919 > cut after r 0.969 | unseen 0.838 > 1.311
+spanish_clean                       21700 words   9.85 bits a word | order, whole text  0.996 | unseen pages: before  1.139 after  1.432 gain +0.293 | 330s
+     half 1: chosen on seen pages 0.850 > cut after i 1.098 > cut before c 1.133 > cut before u 1.159 > join words <=1 to previous 1.214 > cut before t 1.227 | unseen 1.132 > 1.442
+     half 2: chosen on seen pages 0.827 > cut after i 1.095 > cut after s 1.128 | unseen 1.145 > 1.421
+italian_clean                       21700 words  10.60 bits a word | order, whole text  1.051 | unseen pages: before  1.239 after  1.525 gain +0.286 | 311s
+     half 1: chosen on seen pages 0.829 > cut after i 1.088 > cut after o 1.144 > cut before a 1.157 | unseen 1.272 > 1.539
+     half 2: chosen on seen pages 0.892 > cut after i 1.160 > cut before r 1.192 > cut after a 1.207 | unseen 1.207 > 1.511
+german_clean                        21700 words  10.04 bits a word | order, whole text  0.820 | unseen pages: before  0.953 after  1.214 gain +0.261 | 334s
+     half 1: chosen on seen pages 0.679 > own chunks 150 0.914 > join words <=1 to previous 0.957 > cut after r 0.978 > join words <=1 to next 0.995 | unseen 0.946 > 1.274
+     half 2: chosen on seen pages 0.666 > respace: after a 0.934 | unseen 0.960 > 1.153
+selfcopy_2                          21700 words  10.26 bits a word | order, whole text  0.089 | unseen pages: before  0.104 after  0.115 gain +0.011 | 433s
+     half 1: chosen on seen pages 0.085 > cut before k 0.127 | unseen 0.103 > 0.126
+     half 2: chosen on seen pages 0.084 > own chunks 500 0.138 > cut after o 0.165 > cut before y 0.181 > o=y 0.192 | unseen 0.105 > 0.105

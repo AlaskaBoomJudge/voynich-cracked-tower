@@ -1,0 +1,70 @@
+ZL False non-initial paragraph rows, different decisions in pairs, across one break
+        Y-tall 80 P(right=1) 0.562 loss whole/part 0.988 0.842 gain   80 -0.146 [-0.541,+0.138] disagree whole wins 11/38
+  avg logit first second last penultimate progress [ 1.826  0.129  0.02  -0.216 -0.707]
+     same side 61 P(right=1) 0.328 loss whole/part 1.062 0.915 gain   61 -0.147 [-0.321,+0.048] disagree whole wins 2/10
+         any-y 2835 P(right=1) 0.451 loss whole/part 0.997 0.992 gain 2835 -0.005 [-0.020,+0.010] disagree whole wins 359/704
+  avg logit first second last penultimate progress [-0.675 -0.15  -0.015 -0.032 -0.398]
+     same side 3197 P(right=1) 0.546 loss whole/part 1.001 1.004 gain 3197 +0.003 [-0.005,+0.009] disagree whole wins 374/763
+         bench 182 P(right=1) 0.687 loss whole/part 0.861 0.985 gain  182 +0.124 [+0.014,+0.227] disagree whole wins 60/102
+  avg logit first second last penultimate progress [-0.567 -0.376  0.073  0.211  0.85 ]
+     same side 234 P(right=1) 0.598 loss whole/part 0.989 0.968 gain  234 -0.021 [-0.059,+0.010] disagree whole wins 1/5
+             d 38 P(right=1) 0.395 loss whole/part 0.857 1.010 gain   38 +0.153 [-0.084,+0.573] disagree whole wins 2/6
+  avg logit first second last penultimate progress [ 1.937 -1.065  0.358  0.455 -0.897]
+     same side 41 P(right=1) 0.439 loss whole/part 0.983 0.997 gain   41 +0.014 [-0.114,+0.166] disagree whole wins 9/12
+          left 85 P(right=1) 0.576 loss whole/part 0.715 0.423 gain   85 -0.292 [-0.528,+0.001] disagree whole wins 6/28
+  avg logit first second last penultimate progress [-0.39  -0.233  1.893 -0.34   0.986]
+     same side 76 P(right=1) 0.855 loss whole/part 0.588 0.475 gain   76 -0.112 [-0.290,+0.108] disagree whole wins 1/5
+           m-g 631 P(right=1) 0.892 loss whole/part 0.343 0.460 gain  631 +0.116 [+0.006,+0.206] disagree whole wins 93/145
+  avg logit first second last penultimate progress [-0.63  -0.239  2.897  0.456  0.987]
+     same side 416 P(right=1) 0.868 loss whole/part 0.504 0.559 gain  416 +0.055 [-0.063,+0.179] disagree whole wins 0/0
+             q 258 P(right=1) 0.368 loss whole/part 0.968 1.041 gain  258 +0.073 [+0.023,+0.150] disagree whole wins 75/112
+  avg logit first second last penultimate progress [-0.201 -0.283 -0.457 -0.018 -0.855]
+     same side 327 P(right=1) 0.462 loss whole/part 1.006 1.036 gain  327 +0.029 [-0.001,+0.059] disagree whole wins 20/42
+         right 109 P(right=1) 0.596 loss whole/part 0.993 0.789 gain  109 -0.205 [-0.587,+0.223] disagree whole wins 11/48
+  avg logit first second last penultimate progress [ 3.347 -0.642  0.238  0.35  -0.812]
+     same side 131 P(right=1) 0.168 loss whole/part 0.555 0.563 gain  131 +0.008 [-0.104,+0.105] disagree whole wins 8/17
+         short 1811 P(right=1) 0.496 loss whole/part 0.996 0.984 gain 1811 -0.012 [-0.040,+0.014] disagree whole wins 265/602
+  avg logit first second last penultimate progress [-0.446  0.438  0.065 -0.114  0.401]
+     same side 2173 P(right=1) 0.555 loss whole/part 0.989 0.991 gain 2173 +0.002 [-0.010,+0.014] disagree whole wins 178/334
+          tall 256 P(right=1) 0.402 loss whole/part 1.012 1.141 gain  256 +0.129 [+0.067,+0.204] disagree whole wins 53/75
+  avg logit first second last penultimate progress [ 0.72   0.22   0.119  0.27  -0.135]
+     same side 271 P(right=1) 0.509 loss whole/part 1.017 1.081 gain  271 +0.064 [+0.036,+0.089] disagree whole wins 32/54
+ unprefixed-ch 143 P(right=1) 0.657 loss whole/part 0.891 1.033 gain  143 +0.142 [+0.010,+0.252] disagree whole wins 50/87
+  avg logit first second last penultimate progress [-0.984 -0.354  0.059  0.272  0.861]
+     same side 185 P(right=1) 0.616 loss whole/part 0.967 0.925 gain  185 -0.042 [-0.084,-0.010] disagree whole wins 1/4
+IT False non-initial paragraph rows, different decisions in pairs, across one break
+        Y-tall 100 P(right=1) 0.580 loss whole/part 1.051 0.899 gain  100 -0.152 [-0.510,+0.103] disagree whole wins 16/58
+         any-y 3182 P(right=1) 0.460 loss whole/part 0.996 0.993 gain 3182 -0.002 [-0.016,+0.011] disagree whole wins 493/885
+         bench 197 P(right=1) 0.640 loss whole/part 0.879 0.953 gain  197 +0.074 [-0.028,+0.172] disagree whole wins 56/101
+             d 54 P(right=1) 0.426 loss whole/part 0.824 0.893 gain   54 +0.069 [-0.096,+0.326] disagree whole wins 6/13
+          left 121 P(right=1) 0.595 loss whole/part 0.783 0.504 gain  121 -0.280 [-0.578,-0.006] disagree whole wins 17/55
+           m-g 632 P(right=1) 0.872 loss whole/part 0.379 0.484 gain  632 +0.105 [-0.019,+0.203] disagree whole wins 86/145
+             q 308 P(right=1) 0.393 loss whole/part 0.968 1.032 gain  308 +0.064 [+0.014,+0.127] disagree whole wins 92/147
+         right 120 P(right=1) 0.592 loss whole/part 0.999 0.733 gain  120 -0.267 [-0.623,+0.110] disagree whole wins 11/58
+         short 1851 P(right=1) 0.508 loss whole/part 1.006 0.986 gain 1851 -0.020 [-0.056,+0.016] disagree whole wins 250/580
+          tall 268 P(right=1) 0.354 loss whole/part 0.964 1.122 gain  268 +0.158 [+0.087,+0.240] disagree whole wins 61/95
+ unprefixed-ch 158 P(right=1) 0.614 loss whole/part 0.904 0.995 gain  158 +0.091 [-0.014,+0.191] disagree whole wins 48/87
+RF False non-initial paragraph rows, different decisions in pairs, across one break
+        Y-tall 84 P(right=1) 0.619 loss whole/part 1.037 0.845 gain   84 -0.192 [-0.529,+0.040] disagree whole wins 9/39
+         any-y 2677 P(right=1) 0.446 loss whole/part 0.996 0.995 gain 2677 -0.002 [-0.018,+0.014] disagree whole wins 359/715
+         bench 176 P(right=1) 0.682 loss whole/part 0.855 0.980 gain  176 +0.124 [+0.020,+0.225] disagree whole wins 58/96
+             d 35 P(right=1) 0.343 loss whole/part 0.719 0.903 gain   35 +0.184 [-0.027,+0.494] disagree whole wins 2/3
+          left 89 P(right=1) 0.573 loss whole/part 0.719 0.416 gain   89 -0.302 [-0.516,-0.013] disagree whole wins 8/33
+           m-g 632 P(right=1) 0.872 loss whole/part 0.405 0.514 gain  632 +0.109 [-0.010,+0.206] disagree whole wins 96/156
+             q 245 P(right=1) 0.359 loss whole/part 0.953 1.029 gain  245 +0.076 [+0.024,+0.144] disagree whole wins 68/104
+         right 110 P(right=1) 0.591 loss whole/part 1.036 0.741 gain  110 -0.295 [-0.628,+0.036] disagree whole wins 12/47
+         short 1631 P(right=1) 0.481 loss whole/part 1.007 0.987 gain 1631 -0.020 [-0.062,+0.029] disagree whole wins 225/558
+          tall 234 P(right=1) 0.359 loss whole/part 0.972 1.145 gain  234 +0.172 [+0.106,+0.254] disagree whole wins 42/57
+ unprefixed-ch 139 P(right=1) 0.647 loss whole/part 0.888 1.014 gain  139 +0.126 [-0.009,+0.243] disagree whole wins 47/81
+ZL True non-initial paragraph rows, different decisions in pairs, across one break
+        Y-tall 89 P(right=1) 0.607 loss whole/part 1.059 0.919 gain   89 -0.140 [-0.522,+0.125] disagree whole wins 11/42
+         any-y 2473 P(right=1) 0.449 loss whole/part 0.994 0.997 gain 2473 +0.004 [-0.014,+0.020] disagree whole wins 324/637
+         bench 169 P(right=1) 0.680 loss whole/part 0.855 0.977 gain  169 +0.122 [+0.008,+0.228] disagree whole wins 57/95
+             d 21 P(right=1) 0.429 loss whole/part 0.883 1.109 gain   21 +0.226 [-0.112,+0.831] disagree whole wins 0/4
+          left 79 P(right=1) 0.608 loss whole/part 0.711 0.446 gain   79 -0.266 [-0.480,+0.003] disagree whole wins 8/27
+           m-g 603 P(right=1) 0.894 loss whole/part 0.351 0.491 gain  603 +0.140 [+0.033,+0.228] disagree whole wins 95/141
+             q 248 P(right=1) 0.355 loss whole/part 0.942 1.008 gain  248 +0.066 [+0.021,+0.121] disagree whole wins 64/98
+         right 110 P(right=1) 0.600 loss whole/part 1.015 0.761 gain  110 -0.254 [-0.620,+0.161] disagree whole wins 11/49
+         short 1179 P(right=1) 0.445 loss whole/part 1.027 0.988 gain 1179 -0.039 [-0.095,+0.015] disagree whole wins 160/418
+          tall 216 P(right=1) 0.366 loss whole/part 0.990 1.184 gain  216 +0.194 [+0.112,+0.304] disagree whole wins 44/64
+ unprefixed-ch 129 P(right=1) 0.651 loss whole/part 0.885 1.023 gain  129 +0.138 [-0.007,+0.265] disagree whole wins 45/76

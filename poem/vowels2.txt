@@ -1,0 +1,19 @@
+text | share, random mean and highest of 20 | luck of agreement: ends, starts | if the vowels were put in alphabetical terms: ends in vowel group, starts in vowel group
+Vergil                   0.55 (0.19, 0.24) | 0.091 0.005 | idoeamcu / aheio
+Ovid                     0.68 (0.20, 0.26) | 0.003 0.000 | iaemou / oaeiuh
+Macer                    0.76 (0.21, 0.27) | 0.003 0.000 | imeaou / aoiehu
+Aegidius                 0.77 (0.21, 0.30) | 0.007 0.006 | emaoidu / eaioh
+Archpoet songs (rhymed)  0.63 (0.18, 0.28) | 0.015 0.001 | aimeo / iheao
+Yunus Emre (rhymed)      0.19 (0.19, 0.32) | 0.001 0.000 | ıapeiüu / oeiuı
+Italian                  0.21 (0.25, 0.32) | 1.000 0.038 | oiealnrpu / oeaibuh
+Spanish                  0.21 (0.23, 0.36) | 0.565 1.000 | eayintru / lgaestfnbmuc
+German                   0.18 (0.22, 0.28) | 0.099 0.299 | iadu / iestpf
+Platearius prose         0.17 (0.21, 0.28) | 1.000 0.182 | mtisaroedbl / ienvury
+Naibbe                   0.15 (0.37, 0.67) | 1.000 0.565 | lneog / qocslfyp
+self-copying             0.24 (0.43, 0.67) | 1.000 0.333 | ymod / a
+Voynich ZL 1             0.37 (0.37, 0.57) | 0.107 0.580 | yo / yaScoCdse | same against curve-first letters 0.429 0.000
+Voynich ZL 2             0.52 (0.48, 0.68) | 0.464 0.070 | ydo / oCyaSck | same against curve-first letters 0.143 0.103
+Voynich ZL 3             0.51 (0.40, 0.55) | 1.000 0.015 | yldo / CSocya | same against curve-first letters 0.486 0.026
+Voynich IT 1             0.37 (0.41, 0.59) | 0.107 0.217 | yo / yaScoCds | same against curve-first letters 0.429 0.001
+Voynich IT 2             0.55 (0.45, 0.67) | 0.464 0.070 | ydo / oCyaSck | same against curve-first letters 0.143 0.103
+Voynich IT 3             0.52 (0.39, 0.57) | 1.000 0.015 | yldo / CSocya | same against curve-first letters 0.486 0.026

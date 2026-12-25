@@ -1,0 +1,28 @@
+joined False
+n 9965 r and s: head and ending dependence
+paragraph mutual information bits: real 0.1961 shuffle mean 0.0192 95% 0.0161 0.0231
+paragraph and slot mutual information bits: real 0.1961 shuffle mean 0.0302 95% 0.0265 0.0345
+same line mutual information bits: real 0.1961 shuffle mean 0.0396 95% 0.0350 0.0447
+0 ending KT / all [('edy', 309, 695), ('eey', 389, 547), ('aiin', 483, 513), ('ol', 192, 458), ('ey', 133, 467), ('eedy', 311, 367), ('y', 260, 380), ('ar', 364, 412), ('ain', 391, 410), ('al', 294, 324), ('or', 96, 252), ('eol', 99, 231)]
+1 ending KT / all [('edy', 421, 937), ('eey', 348, 506), ('aiin', 390, 428), ('ol', 178, 462), ('ey', 136, 405), ('eedy', 389, 470), ('y', 243, 362), ('ar', 248, 305), ('ain', 248, 257), ('al', 282, 314), ('or', 87, 232), ('eol', 99, 231)]
+all ending KT / all [('edy', 730, 1632), ('eey', 737, 1053), ('aiin', 873, 941), ('ol', 370, 920), ('ey', 269, 872), ('eedy', 700, 837), ('y', 503, 742), ('ar', 612, 717), ('ain', 639, 667), ('al', 576, 638), ('or', 183, 484), ('eol', 198, 462)]
+interleaved family. Ordered eligible starts, previous two from different groups, outer starts from same group
+('k', 't') Counter({('k', 'k'): 1235, ('k', 't'): 528, ('t', 'k'): 499, ('t', 't'): 435})
+('ch', 'sh') Counter({('ch', 'ch'): 931, ('sh', 'ch'): 515, ('ch', 'sh'): 353, ('sh', 'sh'): 346})
+when the last literal glyph from the family disagrees with the last eligible start in the line
+('k', 't') last start correct, last glyph correct, majority 181 211 199 Counter({('t', 'k'): 142, ('t', 't'): 124, ('k', 't'): 69, ('k', 'k'): 57})
+('ch', 'sh') last start correct, last glyph correct, majority 209 239 280 Counter({('sh', 'ch'): 212, ('sh', 'sh'): 141, ('ch', 'ch'): 68, ('ch', 'sh'): 27})
+joined True
+n 8986 r and s: head and ending dependence
+paragraph mutual information bits: real 0.1951 shuffle mean 0.0211 95% 0.0177 0.0250
+paragraph and slot mutual information bits: real 0.1951 shuffle mean 0.0336 95% 0.0287 0.0384
+same line mutual information bits: real 0.1951 shuffle mean 0.0434 95% 0.0382 0.0480
+0 ending KT / all [('edy', 293, 637), ('eey', 367, 494), ('aiin', 456, 481), ('ol', 162, 392), ('ey', 124, 404), ('eedy', 291, 343), ('y', 224, 310), ('ar', 316, 352), ('ain', 370, 389), ('al', 266, 291), ('or', 85, 230), ('eol', 92, 208)]
+1 ending KT / all [('edy', 399, 850), ('eey', 329, 469), ('aiin', 364, 400), ('ol', 152, 405), ('ey', 122, 354), ('eedy', 367, 440), ('y', 215, 319), ('ar', 222, 272), ('ain', 242, 250), ('al', 244, 272), ('or', 77, 210), ('eol', 96, 214)]
+all ending KT / all [('edy', 692, 1487), ('eey', 696, 963), ('aiin', 820, 881), ('ol', 314, 797), ('ey', 246, 758), ('eedy', 658, 783), ('y', 439, 629), ('ar', 538, 624), ('ain', 612, 639), ('al', 510, 563), ('or', 162, 440), ('eol', 188, 422)]
+interleaved family. Ordered eligible starts, previous two from different groups, outer starts from same group
+('k', 't') Counter({('k', 'k'): 1118, ('k', 't'): 505, ('t', 'k'): 466, ('t', 't'): 417})
+('ch', 'sh') Counter({('ch', 'ch'): 874, ('sh', 'ch'): 483, ('ch', 'sh'): 326, ('sh', 'sh'): 311})
+when the last literal glyph from the family disagrees with the last eligible start in the line
+('k', 't') last start correct, last glyph correct, majority 195 239 231 Counter({('t', 'k'): 167, ('t', 't'): 131, ('k', 't'): 72, ('k', 'k'): 64})
+('ch', 'sh') last start correct, last glyph correct, majority 200 236 276 Counter({('sh', 'ch'): 206, ('sh', 'sh'): 130, ('ch', 'ch'): 70, ('ch', 'sh'): 30})

@@ -1,0 +1,101 @@
+lines, comparisons, lines participating, sheets 2283 7372 2269 50
+input positions > target. % correct, sheet bootstrap interval, half 0 and 1
+12>3.first      52.3 [50.2 54.3] 50.5 53.9
+12>3.second     62.44 [60.2 64.3] 62.3 62.6
+12>3.sum        61.45 [59.4 63.2] 61.4 61.5
+12>3.joint      61.6 [59.2 63.6] 62.0 61.2
+   sum minus second -0.99 [-2.  0.]
+   joint minus second -0.85 [-2.3  0.5]
+12>4.first      47.12 [45.  49.3] 46.1 48.0
+12>4.second     50.78 [48.7 52.9] 50.7 50.9
+12>4.sum        48.86 [47.  50.9] 48.5 49.2
+12>4.joint      49.39 [47.4 51.6] 49.0 49.8
+   sum minus second -1.92 [-3.5 -0.3]
+   joint minus second -1.4 [-2.9  0.1]
+12>5.first      48.88 [46.7 51.2] 48.9 48.8
+12>5.second     49.5 [47.1 51.9] 49.6 49.4
+12>5.sum        49.79 [47.2 52.3] 50.1 49.5
+12>5.joint      49.01 [46.6 51.4] 49.9 48.2
+   sum minus second 0.28 [-1.5  2.1]
+   joint minus second -0.49 [-2.4  1.5]
+12>4+avg.first  49.22 [46.8 51.7] 50.1 48.4
+12>4+avg.second 51.8 [50.2 53.6] 52.6 51.1
+12>4+avg.sum    50.71 [48.6 52.9] 51.5 50.0
+12>4+avg.joint  51.47 [49.6 53.3] 52.4 50.6
+   sum minus second -1.09 [-3.3  0.9]
+   joint minus second -0.33 [-2.4  1.6]
+12>final.first  51.54 [49.6 53.3] 50.9 52.1
+12>final.second 48.98 [46.5 51.2] 49.0 49.0
+12>final.sum    49.73 [47.4 51.9] 50.2 49.3
+12>final.joint  50.3 [47.9 52.6] 50.9 49.8
+   sum minus second 0.75 [-0.8  2.2]
+   joint minus second 1.32 [-0.4  3.1]
+12>length.first 54.24 [52.7 55.8] 54.8 53.7
+12>length.second 55.47 [53.5 57.4] 56.4 54.6
+12>length.sum   56.62 [54.7 58.5] 58.3 55.1
+12>length.joint 57.04 [55.2 58.8] 58.7 55.5
+   sum minus second 1.15 [-0.2  2.7]
+   joint minus second 1.57 [0.3 2.9]
+23>4.first      50.78 [48.7 52.9] 50.7 50.9
+23>4.second     60.95 [58.4 63.2] 61.7 60.3
+23>4.sum        59.79 [57.2 62.2] 60.9 58.8
+23>4.joint      59.54 [57.4 61.6] 61.0 58.2
+   sum minus second -1.16 [-2.5  0.4]
+   joint minus second -1.42 [-2.8  0.2]
+34>5.first      52.42 [50.4 54.4] 53.3 51.7
+34>5.second     62.37 [59.6 64.7] 65.1 60.0
+34>5.sum        61.33 [58.7 63.6] 63.3 59.6
+34>5.joint      61.7 [59.3 63.8] 63.8 59.8
+   sum minus second -1.04 [-2.2  0.4]
+   joint minus second -0.67 [-2.4  1.2]
+Merging uncertain spaces
+lines, comparisons, lines participating, sheets 2180 6881 2168 50
+input positions > target. % correct, sheet bootstrap interval, half 0 and 1
+12>3.first      52.04 [50.1 54. ] 52.2 51.9
+12>3.second     59.92 [57.6 62. ] 61.4 58.6
+12>3.sum        59.56 [57.1 61.9] 60.5 58.7
+12>3.joint      60.05 [57.6 62.3] 61.6 58.7
+   sum minus second -0.36 [-1.8  1.1]
+   joint minus second 0.13 [-1.2  1.5]
+12>4.first      47.24 [45.1 49.3] 47.5 47.0
+12>4.second     50.13 [48.2 52.3] 50.4 49.9
+12>4.sum        49.13 [47.4 51.1] 49.5 48.8
+12>4.joint      50.06 [48.4 52. ] 49.7 50.4
+   sum minus second -1.0 [-2.7  0.6]
+   joint minus second -0.07 [-1.8  1.6]
+12>5.first      48.35 [46.1 50.4] 48.2 48.5
+12>5.second     51.1 [49.4 52.7] 50.4 51.8
+12>5.sum        49.64 [47.7 51.4] 49.7 49.6
+12>5.joint      51.22 [49.  53.3] 51.5 51.0
+   sum minus second -1.46 [-3.4  0.5]
+   joint minus second 0.12 [-2.1  2.2]
+12>4+avg.first  49.29 [46.6 51.9] 49.0 49.6
+12>4+avg.second 50.66 [48.5 52.8] 51.1 50.3
+12>4+avg.sum    49.7 [47.2 52.2] 49.8 49.6
+12>4+avg.joint  49.47 [47.3 51.5] 49.8 49.2
+   sum minus second -0.96 [-2.9  1. ]
+   joint minus second -1.19 [-3.1  0.6]
+12>final.first  51.31 [49.  53.5] 51.3 51.4
+12>final.second 49.83 [47.  52.2] 50.1 49.5
+12>final.sum    50.44 [47.2 53.3] 50.3 50.6
+12>final.joint  51.7 [48.6 54.5] 52.0 51.4
+   sum minus second 0.61 [-1.1  2.3]
+   joint minus second 1.87 [0.1 3.8]
+12>length.first 54.45 [52.8 56.1] 55.3 53.7
+12>length.second 56.68 [54.4 59. ] 57.6 55.8
+12>length.sum   57.77 [55.6 59.9] 59.8 56.0
+12>length.joint 57.71 [55.6 59.8] 59.8 55.8
+   sum minus second 1.09 [-0.4  2.6]
+   joint minus second 1.03 [-0.6  2.6]
+23>4.first      50.13 [48.2 52.3] 50.4 49.9
+23>4.second     61.39 [59.2 63.3] 63.2 59.8
+23>4.sum        59.4 [57.  61.7] 62.2 56.9
+23>4.joint      58.59 [55.9 61.2] 61.3 56.2
+   sum minus second -1.99 [-3.1 -0.7]
+   joint minus second -2.8 [-4.4 -1. ]
+34>5.first      52.43 [50.5 54.4] 52.6 52.2
+34>5.second     60.63 [57.2 63.2] 63.2 58.4
+34>5.sum        60.24 [57.6 62.5] 62.0 58.6
+34>5.joint      58.88 [56.4 60.9] 60.6 57.3
+   sum minus second -0.39 [-1.7  1.2]
+   joint minus second -1.75 [-3.1 -0. ]

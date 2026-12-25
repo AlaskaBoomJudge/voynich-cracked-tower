@@ -1,0 +1,41 @@
+sample,match,outcome,groups,n,sheets2,sheets3,difference,lo,hi
+all,kind letter,firm,4,351,9,7,-10.155,-25.166553,3.193485
+agree,kind letter,firm,4,315,9,7,-8.483,-24.399376,7.332407
+all,kind letter,visual,4,351,9,7,-8.163,-22.0533,5.858969
+agree,kind letter,visual,4,315,9,7,-7.3,-21.992496,7.436596
+all,kind letter,ink,4,351,9,7,-9.326,-24.814177,3.960213
+agree,kind letter,ink,4,315,9,7,-7.399,-23.396254,7.700995
+all,kind letter,strong,4,351,9,7,-5.983,-18.748364,5.156671
+agree,kind letter,strong,4,315,9,7,-6.03,-19.488598,6.77462
+all,kind letter short,firm,8,351,9,7,-12.944,-30.976144,3.229008
+agree,kind letter short,firm,8,315,9,7,-10.125,-29.606267,8.344983
+all,kind letter short,visual,8,351,9,7,-10.152,-26.249497,5.406883
+agree,kind letter short,visual,8,315,9,7,-8.6,-25.962007,8.2465
+all,kind letter short,ink,8,351,9,7,-12.008,-29.643276,3.546217
+agree,kind letter short,ink,8,315,9,7,-8.774,-27.380859,8.748101
+all,kind letter short,strong,8,351,9,7,-9.38,-24.893406,5.022757
+agree,kind letter short,strong,8,315,9,7,-8.791,-24.934273,7.193034
+all,kind letter pitch4,firm,15,302,9,7,-13.319,-32.085256,4.010416
+agree,kind letter pitch4,firm,15,271,9,7,-10.112,-30.742271,9.880908
+all,kind letter pitch4,visual,15,302,9,7,-9.216,-26.462672,7.231687
+agree,kind letter pitch4,visual,15,271,9,7,-6.937,-25.444384,11.24377
+all,kind letter pitch4,ink,15,302,9,7,-12.282,-30.84457,4.00251
+agree,kind letter pitch4,ink,15,271,9,7,-8.632,-28.764168,9.839665
+all,kind letter pitch4,strong,15,302,9,7,-9.156,-25.490272,6.307434
+agree,kind letter pitch4,strong,15,271,9,7,-8.665,-26.005811,8.17267
+all,kind letter pitch4 center,firm,22,282,9,7,-12.77,-30.113773,5.664905
+agree,kind letter pitch4 center,firm,21,250,9,7,-10.991,-29.715947,9.729268
+all,kind letter pitch4 center,visual,22,282,9,7,-8.455,-23.380825,7.031321
+agree,kind letter pitch4 center,visual,21,250,9,7,-8.051,-23.548918,9.904389
+all,kind letter pitch4 center,ink,22,282,9,7,-12.048,-29.092094,5.353235
+agree,kind letter pitch4 center,ink,21,250,9,7,-9.621,-28.077551,10.348949
+all,kind letter pitch4 center,strong,22,282,9,7,-9.785,-24.652651,4.479845
+agree,kind letter pitch4 center,strong,21,250,9,7,-10.117,-25.895711,5.877253
+all,kind letter short pre,firm,15,345,9,7,-15.142,-31.980415,0.680359
+agree,kind letter short pre,firm,15,310,9,7,-12.541,-30.602733,4.645837
+all,kind letter short pre,visual,15,345,9,7,-12.471,-27.078716,2.297176
+agree,kind letter short pre,visual,15,310,9,7,-11.294,-26.629643,4.565638
+all,kind letter short pre,ink,15,345,9,7,-13.803,-30.447312,1.731617
+agree,kind letter short pre,ink,15,310,9,7,-10.781,-28.323677,6.225254
+all,kind letter short pre,strong,15,345,9,7,-11.422,-25.514908,0.993892
+agree,kind letter short pre,strong,15,310,9,7,-10.708,-25.369354,2.980449

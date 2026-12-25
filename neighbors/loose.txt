@@ -1,0 +1,64 @@
+ZL join False loose False
+mid {'plain': 2769, 'd': 74, 's': 15, 'y': 12} prefixed 3.52%
+resume {'d': 33, 'plain': 184, 's': 8, 'y': 7} prefixed 20.69%
+wrap {'plain': 157, 'y': 73, 's': 22, 'd': 98} prefixed 55.14%
+closing mid/gap/wrap + final 80/3602 55/260 104/446
+sites 173 observed any/d, control maximum any/d % [11.56  7.51  3.58  1.9 ]
+excess any and d pp intervals [[ 1.26 13.59]
+ [ 0.84 10.28]]
+ZL join False loose True
+mid {'plain': 2706, 'd': 77, 's': 47, 'y': 18} prefixed 4.99%
+resume {'d': 33, 'plain': 184, 's': 14, 'y': 10} prefixed 23.65%
+wrap {'plain': 157, 'y': 83, 's': 24, 'd': 99} prefixed 56.75%
+closing mid/gap/wrap + final 105/3594 56/261 111/453
+sites 173 observed any/d, control maximum any/d % [12.72  7.51  8.2   1.9 ]
+excess any and d pp intervals [[-5.17 12.27]
+ [ 0.84 10.28]]
+ZL join True loose False
+mid {'plain': 2582, 'd': 74, 'y': 13, 's': 19} prefixed 3.94%
+resume {'d': 33, 'plain': 184, 's': 13, 'y': 8} prefixed 22.69%
+wrap {'plain': 157, 'y': 80, 's': 24, 'd': 99} prefixed 56.39%
+closing mid/gap/wrap + final 79/3217 55/260 108/450
+sites 186 observed any/d, control maximum any/d % [10.22  5.91  3.39  1.76]
+excess any and d pp intervals [[7.600e-01 1.205e+01]
+ [1.000e-02 7.770e+00]]
+ZL join True loose True
+mid {'plain': 2550, 'd': 76, 's': 41, 'y': 15} prefixed 4.92%
+resume {'d': 33, 'plain': 184, 's': 14, 'y': 10} prefixed 23.65%
+wrap {'plain': 157, 'y': 83, 's': 24, 'd': 99} prefixed 56.75%
+closing mid/gap/wrap + final 85/3213 56/261 111/453
+sites 186 observed any/d, control maximum any/d % [10.22  5.91  7.11  1.76]
+excess any and d pp intervals [[-4.78  9.65]
+ [ 0.01  7.77]]
+IT join False loose False
+mid {'plain': 2680, 'd': 75, 'y': 14, 's': 19} prefixed 3.87%
+resume {'d': 32, 'plain': 188, 's': 9, 'y': 8} prefixed 20.68%
+wrap {'plain': 150, 'y': 74, 's': 19, 'd': 90} prefixed 54.95%
+closing mid/gap/wrap + final 86/3593 56/269 95/415
+sites 189 observed any/d, control maximum any/d % [9.52 5.82 4.45 3.09]
+excess any and d pp intervals [[-1.42 10.16]
+ [-2.19  6.85]]
+IT join False loose True
+mid {'plain': 2636, 'd': 76, 's': 44, 'y': 18} prefixed 4.97%
+resume {'d': 32, 'plain': 188, 's': 14, 'y': 11} prefixed 23.27%
+wrap {'plain': 150, 'y': 79, 's': 20, 'd': 90} prefixed 55.75%
+closing mid/gap/wrap + final 100/3586 58/271 100/420
+sites 189 observed any/d, control maximum any/d % [10.58  5.82  8.7   3.09]
+excess any and d pp intervals [[-6.97  8.89]
+ [-2.19  6.85]]
+RF join False loose False
+mid {'plain': 2749, 'd': 70, 's': 14, 'y': 12} prefixed 3.37%
+resume {'d': 33, 'plain': 183, 's': 8, 'y': 9} prefixed 21.46%
+wrap {'plain': 156, 'y': 76, 's': 20, 'd': 98} prefixed 55.43%
+closing mid/gap/wrap + final 82/3579 57/265 108/456
+sites 181 observed any/d, control maximum any/d % [8.84 5.52 2.89 1.87]
+excess any and d pp intervals [[ 0.16 10.94]
+ [-0.57  7.36]]
+RF join False loose True
+mid {'plain': 2694, 'd': 74, 's': 42, 'y': 16} prefixed 4.67%
+resume {'d': 33, 'plain': 183, 's': 14, 'y': 11} prefixed 24.07%
+wrap {'plain': 156, 'y': 83, 's': 24, 'd': 98} prefixed 56.79%
+closing mid/gap/wrap + final 93/3574 59/267 111/459
+sites 181 observed any/d, control maximum any/d % [9.94 5.52 8.2  1.87]
+excess any and d pp intervals [[-6.77  8.78]
+ [-0.57  7.36]]

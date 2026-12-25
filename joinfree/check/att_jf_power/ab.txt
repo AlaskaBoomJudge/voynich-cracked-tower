@@ -1,0 +1,216 @@
+own7                       torrella    21700w K213  2.2% rep   5.5 grp   2.4 (1.9 2.1) carry 0.1/-0.1 kinds 8870 page 5.3 first 0.02 last 0.02
+own7                       vienna4135  21700w K186  1.9% rep   2.8 grp   1.6 (0.5 -0.1) carry -0.1/0.0 kinds 10520 page 6.8 first 0.03 last 0.00
+own7                       german137   21600w K347  8.6% rep  18.2 grp  11.6 (7.1 6.9) carry -0.3/-0.3 kinds 5628 page 4.7 first 0.03 last 0.04
+own7                       german120   20890w K325  9.0% rep  22.5 grp  28.0 (26.6 26.3) carry -0.3/-0.1 kinds 5483 page 7.8 first 0.05 last 0.04
+own7                       german167   21700w K347  8.5% rep  25.7 grp  11.5 (15.7 14.6) carry -0.1/0.0 kinds 6269 page 3.5 first 0.04 last 0.04
+own7                       paris412    21700w K336  6.4% rep  23.0 grp   6.9 (6.1 8.1) carry -0.1/0.1 kinds 7298 page 2.5 first 0.04 last 0.03
+own7                       salamanca   21700w K304  6.9% rep  15.9 grp   6.7 (7.1 6.5) carry -0.1/0.2 kinds 6727 page 6.6 first 0.03 last 0.04
+own7                       vienna2875  20282w K310  6.3% rep  10.8 grp   2.4 (6.1 4.1) carry 0.0/0.0 kinds 6180 page 4.4 first -0.00 last 0.06
+own7 habits                torrella    21700w K221  2.2% rep   4.4 grp  -0.4 (2.4 0.7) carry 1.7/0.3 kinds 8846 page 6.3 first 0.16 last 0.09
+own7 habits                torrella    21700w K213  1.9% rep   2.8 grp   0.4 (-1.8 -0.5) carry 1.6/0.6 kinds 8844 page 5.9 first 0.19 last 0.09
+own7 habits                vienna4135  21700w K196  1.7% rep   2.0 grp   1.8 (1.7 0.1) carry 1.3/0.5 kinds 10479 page 8.2 first 0.19 last 0.07
+own7 habits                vienna4135  21700w K201  1.8% rep   4.9 grp   2.4 (-1.0 0.3) carry 1.2/0.3 kinds 10470 page 8.2 first 0.22 last 0.07
+own7 habits                german137   21600w K352  8.0% rep  18.5 grp   9.9 (6.6 9.7) carry 2.0/0.9 kinds 5563 page 6.7 first 0.34 last 0.23
+own7 habits                german137   21600w K342  7.7% rep  12.9 grp   5.9 (6.8 7.0) carry 2.1/0.8 kinds 5548 page 6.6 first 0.33 last 0.20
+own7 habits                german120   20890w K321  8.1% rep  22.9 grp  15.3 (9.5 11.6) carry 2.2/0.5 kinds 5460 page 10.0 first 0.42 last 0.19
+own7 habits                german120   20890w K315  8.2% rep  22.3 grp  11.2 (8.6 9.7) carry 2.2/0.7 kinds 5461 page 9.9 first 0.36 last 0.18
+own7 habits                german167   21700w K337  7.5% rep  19.5 grp   5.6 (4.4 4.9) carry 2.1/0.7 kinds 6287 page 5.9 first 0.38 last 0.21
+own7 habits                german167   21700w K351  7.9% rep  22.5 grp   9.1 (7.7 7.9) carry 2.1/0.8 kinds 6274 page 5.9 first 0.36 last 0.18
+own7 habits                paris412    21700w K324  5.7% rep  15.2 grp   2.4 (4.7 6.6) carry 2.0/0.5 kinds 7261 page 4.6 first 0.36 last 0.12
+own7 habits                paris412    21700w K327  5.8% rep  17.7 grp   7.6 (4.5 4.2) carry 1.8/0.8 kinds 7271 page 4.7 first 0.33 last 0.15
+own7 habits                salamanca   21700w K313  6.3% rep  13.9 grp   5.1 (-1.0 3.1) carry 1.8/0.8 kinds 6714 page 8.7 first 0.34 last 0.19
+own7 habits                salamanca   21700w K292  6.1% rep  16.4 grp   4.4 (6.3 4.4) carry 2.0/0.5 kinds 6734 page 8.5 first 0.32 last 0.17
+own7 habits                vienna2875  20282w K325  6.0% rep   7.3 grp   1.6 (2.2 2.6) carry 2.0/0.5 kinds 6165 page 6.6 first 0.27 last 0.18
+own7 habits                vienna2875  20282w K307  5.6% rep   7.6 grp   4.7 (2.4 3.6) carry 1.9/0.9 kinds 6159 page 6.4 first 0.27 last 0.17
+own3 habits                torrella    21700w K271  4.5% rep  16.3 grp   1.7 (3.4 2.4) carry 1.2/0.3 kinds 7929 page 7.3 first 0.15 last 0.07
+own3 habits                vienna4135  21700w K227  3.5% rep   6.8 grp   2.6 (-1.0 0.8) carry 0.8/0.1 kinds 9743 page 9.4 first 0.15 last 0.06
+own3 habits                german137   21600w K348 13.6% rep  35.0 grp  17.0 (14.9 18.4) carry 1.2/0.6 kinds 4621 page 8.4 first 0.25 last 0.11
+own3 habits                german120   20890w K324 13.5% rep  39.9 grp  17.2 (19.7 20.3) carry 1.6/0.6 kinds 4613 page 11.5 first 0.27 last 0.11
+own3 habits                german167   21700w K316 12.3% rep  48.2 grp  21.8 (13.3 19.0) carry 1.5/0.5 kinds 5455 page 6.4 first 0.26 last 0.13
+own3 habits                paris412    21700w K292  8.9% rep  26.3 grp   8.9 (6.9 9.0) carry 1.0/0.5 kinds 6448 page 4.9 first 0.22 last 0.08
+own3 habits                salamanca   21700w K318  9.9% rep  34.8 grp  15.8 (6.0 11.9) carry 1.0/0.7 kinds 5852 page 10.0 first 0.18 last 0.11
+own3 habits                vienna2875  20282w K325 10.4% rep  20.3 grp   4.3 (3.8 4.6) carry 1.4/0.1 kinds 5237 page 7.9 first 0.14 last 0.11
+own7 habits SHUFFLED       torrella    21700w K227  2.4% rep   2.3 grp   0.0 (0.4 0.0) carry 1.6/0.3 kinds 8886 page 1.0 first 0.20 last 0.07
+own7 habits SHUFFLED       vienna4135  21700w K200  2.1% rep   1.0 grp   0.8 (1.6 0.3) carry 1.5/0.5 kinds 10507 page 1.1 first 0.22 last 0.10
+own7 habits SHUFFLED       german137   21600w K337  8.3% rep  -0.2 grp   0.3 (-1.8 -1.0) carry 2.2/0.7 kinds 5588 page 1.7 first 0.37 last 0.20
+own7 habits SHUFFLED       german120   20890w K329  9.6% rep   1.4 grp  -0.5 (0.1 1.8) carry 2.3/0.7 kinds 5473 page 2.0 first 0.38 last 0.14
+own7 habits SHUFFLED       german167   21700w K349  8.5% rep  -0.2 grp  -0.8 (-0.4 -0.7) carry 2.2/0.6 kinds 6297 page 1.8 first 0.39 last 0.23
+own7 habits SHUFFLED       paris412    21700w K314  5.9% rep  -0.4 grp   0.3 (0.6 1.0) carry 2.0/0.6 kinds 7270 page 1.5 first 0.39 last 0.18
+own7 habits SHUFFLED       salamanca   21700w K320  7.4% rep  -0.3 grp  -0.8 (-0.5 0.5) carry 2.2/0.9 kinds 6736 page 1.9 first 0.33 last 0.17
+own7 habits SHUFFLED       vienna2875  20282w K300  6.0% rep  -0.5 grp  -0.0 (-0.8 -0.3) carry 2.1/0.6 kinds 6156 page 2.0 first 0.36 last 0.15
+own15 habits               torrella    21700w K179  0.9% rep   2.2 grp   0.9 (2.5 1.5) carry 1.8/0.6 kinds 9407 page 5.5 first 0.18 last 0.07
+own15 habits               vienna4135  21700w K169  0.9% rep  -0.3 grp  -0.8 (-3.4 -1.0) carry 1.6/0.5 kinds 10949 page 7.2 first 0.22 last 0.06
+own15 habits               german137   21600w K319  4.2% rep   7.3 grp   2.7 (4.0 2.6) carry 2.6/0.8 kinds 6404 page 5.9 first 0.33 last 0.21
+own15 habits               german120   20890w K328  5.1% rep   8.7 grp   4.6 (5.2 4.0) carry 2.7/0.9 kinds 6213 page 8.1 first 0.45 last 0.24
+own15 habits               german167   21700w K343  4.5% rep  17.4 grp   5.5 (3.0 4.3) carry 2.6/0.9 kinds 7040 page 5.4 first 0.38 last 0.22
+own15 habits               paris412    21700w K307  3.1% rep   4.8 grp   1.7 (-1.5 1.1) carry 2.2/0.6 kinds 7945 page 3.6 first 0.31 last 0.17
+own15 habits               salamanca   21700w K288  3.4% rep   5.8 grp   2.5 (3.6 1.3) carry 2.3/0.5 kinds 7423 page 7.5 first 0.34 last 0.24
+own15 habits               vienna2875  20282w K301  3.1% rep   4.6 grp   4.0 (1.7 2.5) carry 2.4/1.2 kinds 6906 page 5.5 first 0.28 last 0.22
+own30 habits               torrella    21700w K127  0.4% rep  -0.2 grp  -1.5 (-2.5 -1.1) carry 2.4/0.4 kinds 11445 page 4.0 first 0.14 last 0.05
+own30 habits               vienna4135  21700w K153  0.3% rep   0.2 grp  -0.6 (-0.2 -0.6) carry 1.8/0.9 kinds 12645 page 5.4 first 0.16 last 0.07
+own30 habits               german137   21600w K258  2.0% rep   9.0 grp   8.3 (12.8 9.2) carry 3.5/1.2 kinds 8282 page 4.3 first 0.25 last 0.20
+own30 habits               german120   20890w K288  2.4% rep   4.1 grp   2.1 (1.5 1.3) carry 3.2/0.9 kinds 7931 page 6.1 first 0.35 last 0.22
+own30 habits               german167   21700w K303  1.9% rep   5.7 grp   0.1 (1.5 1.2) carry 3.0/0.9 kinds 8783 page 3.4 first 0.28 last 0.18
+own30 habits               paris412    21700w K230  1.2% rep   1.7 grp  -0.1 (-0.3 -0.2) carry 2.6/0.9 kinds 9764 page 3.1 first 0.17 last 0.08
+own30 habits               salamanca   21700w K255  1.7% rep   2.3 grp  -0.3 (-0.3 -0.6) carry 2.9/0.8 kinds 9226 page 5.4 first 0.29 last 0.19
+own30 habits               vienna2875  20282w K230  1.2% rep   1.4 grp  -0.5 (0.3 -1.0) carry 3.1/0.8 kinds 8741 page 3.9 first 0.14 last 0.16
+stock5                     torrella    21700w K327 20.9% rep   3.8 grp   0.0 (1.5 0.5) carry -0.1/0.0 kinds 3434 page 2.1 first 0.06 last 0.04
+stock5                     vienna4135  21700w K335 20.9% rep   3.9 grp  -1.6 (3.5 -0.0) carry -0.1/0.0 kinds 3452 page 2.0 first 0.08 last 0.04
+stock5                     german137   21600w K320 20.8% rep  10.5 grp   2.4 (0.9 1.5) carry -0.4/0.2 kinds 3429 page 2.4 first 0.05 last 0.04
+stock5                     german120   20890w K311 20.0% rep  17.3 grp  10.3 (8.6 10.2) carry -0.2/0.1 kinds 3348 page 4.4 first 0.08 last 0.04
+stock5                     german167   21700w K317 20.3% rep  14.8 grp   4.8 (4.1 5.5) carry -0.3/0.1 kinds 3417 page 1.7 first 0.06 last 0.05
+stock5                     paris412    21700w K336 21.3% rep  10.1 grp   0.9 (1.4 4.4) carry -0.1/0.2 kinds 3420 page 1.2 first 0.06 last 0.01
+stock5                     salamanca   21700w K321 20.9% rep  14.7 grp   5.1 (7.9 8.0) carry -0.2/0.0 kinds 3436 page 3.1 first 0.05 last 0.05
+stock5                     vienna2875  20282w K310 19.9% rep   4.7 grp   0.7 (-0.5 0.1) carry -0.2/-0.0 kinds 3372 page 1.7 first 0.04 last 0.05
+stock5 habits              torrella    21700w K330 18.7% rep   3.0 grp   0.7 (0.6 0.3) carry 3.1/0.7 kinds 3365 page 5.8 first 0.47 last 0.25
+stock5 habits              torrella    21700w K310 18.2% rep   4.8 grp   0.5 (1.7 0.7) carry 3.0/0.9 kinds 3376 page 5.1 first 0.46 last 0.24
+stock5 habits              vienna4135  21700w K338 19.0% rep   2.4 grp   2.8 (2.0 3.1) carry 2.9/1.0 kinds 3345 page 5.0 first 0.38 last 0.25
+stock5 habits              vienna4135  21700w K330 18.8% rep   4.2 grp   0.0 (0.8 1.1) carry 3.1/1.0 kinds 3371 page 5.2 first 0.45 last 0.25
+stock5 habits              german137   21600w K326 17.9% rep   9.7 grp   0.5 (0.9 0.5) carry 2.6/0.8 kinds 3355 page 6.6 first 0.41 last 0.24
+stock5 habits              german137   21600w K327 17.8% rep   9.9 grp   2.0 (1.1 1.4) carry 3.1/0.7 kinds 3362 page 6.3 first 0.38 last 0.21
+stock5 habits              german120   20890w K305 17.1% rep  16.1 grp   7.5 (6.7 8.8) carry 3.2/0.7 kinds 3338 page 7.3 first 0.48 last 0.27
+stock5 habits              german120   20890w K321 17.4% rep  18.3 grp   5.5 (2.8 5.3) carry 3.0/0.7 kinds 3329 page 7.6 first 0.41 last 0.27
+stock5 habits              german167   21700w K313 18.2% rep  13.8 grp   7.4 (5.5 7.9) carry 3.0/1.3 kinds 3341 page 5.9 first 0.53 last 0.24
+stock5 habits              german167   21700w K318 19.0% rep  15.8 grp  10.9 (11.1 10.2) carry 3.3/1.2 kinds 3354 page 5.1 first 0.51 last 0.26
+stock5 habits              paris412    21700w K323 18.4% rep  10.4 grp   3.7 (2.5 3.4) carry 3.3/0.4 kinds 3366 page 4.6 first 0.46 last 0.25
+stock5 habits              paris412    21700w K322 18.4% rep  10.3 grp   1.7 (6.4 5.4) carry 2.9/0.9 kinds 3364 page 5.0 first 0.43 last 0.22
+stock5 habits              salamanca   21700w K334 18.5% rep  10.5 grp   4.9 (4.2 5.5) carry 2.8/0.9 kinds 3380 page 6.2 first 0.39 last 0.28
+stock5 habits              salamanca   21700w K331 17.6% rep  10.7 grp   6.3 (7.8 7.4) carry 2.9/0.9 kinds 3395 page 6.1 first 0.44 last 0.25
+stock5 habits              vienna2875  20282w K310 18.2% rep   3.5 grp  -0.8 (-0.2 0.5) carry 3.1/1.0 kinds 3262 page 5.4 first 0.43 last 0.25
+stock5 habits              vienna2875  20282w K312 17.9% rep   4.8 grp   1.3 (-1.1 1.3) carry 3.2/0.7 kinds 3303 page 5.3 first 0.37 last 0.23
+stock5 habits SHUFFLED     torrella    21700w K339 18.7% rep   2.6 grp   0.6 (-0.3 -0.9) carry 3.2/0.8 kinds 3395 page 3.4 first 0.45 last 0.26
+stock5 habits SHUFFLED     vienna4135  21700w K321 18.9% rep   0.5 grp  -0.6 (-0.3 -1.1) carry 2.7/0.8 kinds 3401 page 3.2 first 0.41 last 0.23
+stock5 habits SHUFFLED     german137   21600w K318 18.3% rep   1.0 grp  -1.5 (-0.5 -1.9) carry 2.8/0.4 kinds 3336 page 3.1 first 0.47 last 0.25
+stock5 habits SHUFFLED     german120   20890w K312 18.0% rep   0.5 grp  -0.8 (-0.8 -2.7) carry 3.1/1.1 kinds 3339 page 3.4 first 0.47 last 0.23
+stock5 habits SHUFFLED     german167   21700w K316 18.4% rep   0.5 grp   0.7 (-0.4 0.8) carry 3.2/0.8 kinds 3383 page 3.8 first 0.57 last 0.27
+stock5 habits SHUFFLED     paris412    21700w K320 18.9% rep  -0.3 grp  -0.7 (0.6 0.1) carry 3.4/0.8 kinds 3387 page 3.5 first 0.51 last 0.29
+stock5 habits SHUFFLED     salamanca   21700w K332 19.4% rep  -0.4 grp   2.2 (0.1 0.9) carry 2.9/0.9 kinds 3378 page 3.9 first 0.40 last 0.28
+stock5 habits SHUFFLED     vienna2875  20282w K308 18.5% rep   1.2 grp   0.7 (0.4 0.7) carry 3.2/0.8 kinds 3328 page 3.0 first 0.43 last 0.24
+stock10 habits             torrella    21700w K316 18.4% rep   2.4 grp   0.9 (0.7 0.7) carry 4.3/1.0 kinds 3260 page 6.1 first 0.64 last 0.38
+stock10 habits             vienna4135  21700w K330 17.8% rep   1.0 grp   1.8 (1.6 0.5) carry 4.2/1.5 kinds 3254 page 5.9 first 0.67 last 0.36
+stock10 habits             german137   21600w K320 17.8% rep   6.6 grp   2.0 (2.7 2.0) carry 4.1/0.9 kinds 3264 page 6.9 first 0.61 last 0.37
+stock10 habits             german120   20890w K307 17.0% rep   9.9 grp   1.1 (3.6 1.3) carry 4.1/1.3 kinds 3210 page 7.6 first 0.68 last 0.37
+stock10 habits             german167   21700w K323 18.3% rep   6.1 grp   1.7 (1.6 2.4) carry 4.2/0.9 kinds 3303 page 6.6 first 0.71 last 0.36
+stock10 habits             paris412    21700w K336 19.0% rep   4.3 grp   1.7 (1.1 1.9) carry 4.3/1.1 kinds 3252 page 5.1 first 0.67 last 0.32
+stock10 habits             salamanca   21700w K317 18.4% rep   4.7 grp  -1.6 (1.0 0.2) carry 3.9/1.1 kinds 3297 page 6.7 first 0.56 last 0.41
+stock10 habits             vienna2875  20282w K309 18.2% rep   2.1 grp   1.1 (0.2 0.4) carry 4.0/1.2 kinds 3196 page 6.5 first 0.56 last 0.37
+syllables own7             torrella    21700w K394 11.3% rep  49.2 grp  22.6 (13.6 18.3) carry -0.1/0.4 kinds 3602 page 3.6 first 0.04 last 0.07
+syllables own7             vienna4135  21700w K377  7.5% rep   8.3 grp   2.4 (0.2 1.8) carry -0.2/0.1 kinds 5741 page 6.0 first 0.03 last 0.08
+syllables own7             german137   21700w K386  9.6% rep  36.3 grp  11.3 (11.5 13.7) carry -0.0/-0.1 kinds 4430 page 3.8 first 0.03 last 0.04
+syllables own7             german120   21700w K371 10.2% rep  37.8 grp  20.6 (10.6 15.2) carry -0.1/-0.1 kinds 4640 page 5.2 first 0.04 last 0.06
+syllables own7             german167   21700w K385 10.1% rep  41.2 grp  17.6 (12.1 19.5) carry -0.1/0.1 kinds 4636 page 3.9 first 0.07 last 0.05
+syllables own7             paris412    21700w K364 10.8% rep  24.2 grp   5.1 (4.4 4.1) carry -0.2/0.0 kinds 4373 page 2.0 first 0.05 last 0.06
+syllables own7             salamanca   21700w K385 16.8% rep  32.0 grp  14.1 (8.6 11.3) carry -0.2/0.2 kinds 3183 page 6.8 first 0.06 last 0.06
+syllables own7             vienna2875  21700w K394  9.6% rep  16.0 grp   6.6 (6.2 6.2) carry -0.1/-0.1 kinds 4034 page 3.8 first 0.04 last 0.04
+syllables own30 habits     torrella    21700w K381  2.7% rep   8.9 grp  -0.1 (0.6 2.8) carry 2.9/0.6 kinds 3491 page 5.2 first 0.22 last 0.18
+syllables own30 habits     vienna4135  21700w K361  2.1% rep   7.4 grp   1.0 (0.9 0.1) carry 2.1/0.7 kinds 5046 page 7.5 first 0.16 last 0.18
+syllables own30 habits     german137   21700w K370  2.8% rep  12.7 grp   2.3 (2.1 -1.2) carry 2.3/1.0 kinds 3967 page 6.1 first 0.24 last 0.15
+syllables own30 habits     german120   21700w K371  2.9% rep  10.8 grp   2.2 (2.0 2.3) carry 2.6/0.8 kinds 4108 page 7.4 first 0.22 last 0.19
+syllables own30 habits     german167   21700w K371  2.8% rep  11.8 grp  -0.2 (0.3 0.5) carry 2.4/0.7 kinds 4180 page 5.8 first 0.23 last 0.15
+syllables own30 habits     paris412    21700w K376  3.5% rep   5.5 grp   1.2 (2.1 2.0) carry 2.6/0.8 kinds 3864 page 5.5 first 0.30 last 0.29
+syllables own30 habits     salamanca   21700w K382  4.8% rep  10.1 grp   0.2 (1.7 0.5) carry 3.1/1.0 kinds 3127 page 9.0 first 0.38 last 0.29
+syllables own30 habits     vienna2875  21700w K364  2.4% rep   7.3 grp  -0.4 (3.8 1.7) carry 2.7/0.7 kinds 3671 page 5.1 first 0.13 last 0.12
+letters /100               torrella    21700w K227 41.8% rep  28.7 grp  25.6 (45.5 34.6) carry -0.0/-0.1 kinds 228 page 0.0 first 0.12 last 0.05
+letters /100               vienna4135  21700w K247 41.0% rep  18.9 grp  17.2 (18.7 19.3) carry -0.1/0.1 kinds 265 page 2.0 first 0.10 last 0.07
+letters /100               german137   21700w K232 41.2% rep  44.6 grp  56.4 (42.6 54.5) carry -0.2/-0.1 kinds 236 page 1.1 first 0.10 last 0.06
+letters /100               german120   21700w K231 40.7% rep  51.5 grp  57.1 (38.8 57.6) carry -0.3/0.1 kinds 242 page 1.1 first 0.12 last 0.06
+letters /100               german167   21700w K231 41.3% rep  54.1 grp  65.9 (41.8 58.9) carry -0.1/0.1 kinds 240 page 0.2 first 0.13 last 0.06
+letters /100               paris412    21700w K230 42.1% rep  25.2 grp  39.7 (34.3 39.7) carry -0.2/-0.0 kinds 232 page -0.2 first 0.13 last 0.07
+letters /100               salamanca   21700w K230 41.5% rep  25.9 grp  35.8 (32.5 37.6) carry -0.1/0.1 kinds 234 page 0.4 first 0.13 last 0.06
+letters /100               vienna2875  21700w K230 41.1% rep  38.5 grp  41.5 (37.5 48.2) carry 0.0/0.2 kinds 232 page 0.8 first 0.12 last 0.06
+letters /25 habits         torrella    21700w K400 17.2% rep  13.0 grp   3.9 (5.9 4.0) carry 5.4/1.2 kinds 878 page 9.0 first 1.44 last 1.14
+letters /25 habits         vienna4135  21700w K400 16.7% rep   4.2 grp   2.4 (2.6 2.9) carry 5.5/1.3 kinds 892 page 9.6 first 1.35 last 1.01
+letters /25 habits         german137   21700w K400 17.3% rep  17.1 grp  13.0 (14.9 14.9) carry 5.5/1.0 kinds 869 page 9.0 first 1.43 last 1.01
+letters /25 habits         german120   21700w K400 17.3% rep  14.4 grp   8.0 (6.1 6.9) carry 5.2/1.5 kinds 892 page 7.9 first 1.37 last 1.11
+letters /25 habits         german167   21700w K400 17.7% rep  20.8 grp  12.1 (10.4 10.4) carry 5.2/1.5 kinds 861 page 8.3 first 1.43 last 1.10
+letters /25 habits         paris412    21700w K400 19.8% rep  10.2 grp   5.8 (6.2 5.8) carry 5.8/1.4 kinds 832 page 9.3 first 1.38 last 1.10
+letters /25 habits         salamanca   21700w K400 17.4% rep   9.9 grp   6.5 (12.8 8.4) carry 5.7/1.5 kinds 849 page 9.3 first 1.44 last 1.07
+letters /25 habits         vienna2875  21700w K400 18.9% rep  14.8 grp   9.3 (13.3 13.0) carry 5.6/1.5 kinds 829 page 8.7 first 1.36 last 1.13
+letter pairs               torrella    21700w K400  8.5% rep  19.0 grp   3.9 (3.3 3.7) carry 0.0/-0.0 kinds 1273 page 1.1 first 0.05 last 0.11
+letter pairs               vienna4135  21700w K400  6.8% rep  11.2 grp  -0.0 (0.8 -0.1) carry 0.1/-0.1 kinds 2062 page 4.9 first 0.04 last 0.10
+letter pairs               german137   21700w K399  8.5% rep  20.5 grp   2.3 (1.5 2.3) carry 0.1/-0.0 kinds 1412 page 1.9 first 0.03 last 0.10
+letter pairs               german120   21700w K400  7.3% rep  22.1 grp   3.0 (0.1 1.7) carry -0.0/0.1 kinds 1547 page 2.8 first 0.03 last 0.09
+letter pairs               german167   21700w K400  8.1% rep  21.2 grp   9.9 (3.0 6.4) carry 0.1/0.1 kinds 1494 page 1.9 first 0.03 last 0.15
+letter pairs               paris412    21700w K400  8.8% rep  19.6 grp   2.3 (1.9 2.9) carry 0.0/0.1 kinds 1326 page 0.9 first 0.02 last 0.09
+letter pairs               salamanca   21700w K400  8.5% rep  16.7 grp   6.4 (5.5 4.4) carry -0.0/-0.4 kinds 1344 page 3.4 first 0.03 last 0.14
+letter pairs               vienna2875  21700w K400  9.3% rep  22.2 grp   8.5 (9.0 8.8) carry 0.0/0.1 kinds 1387 page 1.9 first 0.04 last 0.11
+filler 20                  torrella    21700w K231  2.5% rep   1.9 grp  -0.4 (-2.6 -1.0) carry 0.1/0.2 kinds 8227 page 3.7 first 0.04 last 0.02
+filler 20                  vienna4135  21700w K231  2.5% rep   4.0 grp   2.1 (0.4 1.0) carry -0.1/0.0 kinds 9046 page 4.9 first 0.02 last 0.01
+filler 20                  german137   21700w K350  9.1% rep   9.7 grp   5.3 (4.0 4.5) carry -0.0/0.1 kinds 5200 page 3.3 first 0.04 last 0.04
+filler 20                  german120   21700w K327 10.5% rep  12.6 grp   7.3 (8.2 7.6) carry -0.1/-0.1 kinds 5000 page 4.5 first 0.04 last 0.03
+filler 20                  german167   21700w K351  9.1% rep  12.2 grp   2.4 (3.6 2.7) carry -0.0/-0.1 kinds 5784 page 2.9 first 0.03 last 0.04
+filler 20                  paris412    21700w K320  6.0% rep   8.1 grp   0.3 (3.0 2.1) carry -0.1/0.2 kinds 6743 page 1.7 first 0.07 last 0.04
+filler 20                  salamanca   21700w K325  8.2% rep   9.2 grp   3.7 (4.1 4.4) carry -0.2/-0.1 kinds 6067 page 4.8 first 0.03 last 0.04
+filler 20                  vienna2875  21700w K338  6.9% rep   5.6 grp   1.7 (2.9 3.3) carry -0.1/0.2 kinds 5890 page 3.4 first 0.03 last 0.05
+filler 35                  torrella    21700w K239  2.8% rep   0.5 grp   0.2 (0.1 0.1) carry -0.1/-0.2 kinds 7757 page 2.8 first 0.03 last 0.00
+filler 35                  vienna4135  21700w K221  2.7% rep   0.8 grp   0.3 (0.0 1.4) carry -0.1/0.1 kinds 8322 page 3.6 first 0.02 last 0.05
+filler 35                  german137   21700w K356  9.3% rep   4.5 grp   0.2 (-1.2 -1.1) carry 0.0/-0.1 kinds 4983 page 2.2 first 0.05 last 0.05
+filler 35                  german120   21700w K352 11.0% rep   7.8 grp   2.3 (2.2 3.6) carry -0.0/0.1 kinds 4694 page 2.8 first 0.04 last 0.03
+filler 35                  german167   21700w K358  9.5% rep   4.9 grp  -0.4 (-1.2 -1.4) carry 0.1/-0.1 kinds 5461 page 1.8 first 0.04 last 0.03
+filler 35                  paris412    21700w K327  6.9% rep   4.8 grp   1.2 (2.6 0.7) carry -0.2/-0.3 kinds 6328 page 1.2 first 0.06 last 0.06
+filler 35                  salamanca   21700w K326  8.5% rep   5.4 grp   0.8 (0.0 0.4) carry -0.1/-0.1 kinds 5610 page 3.6 first 0.04 last 0.05
+filler 35                  vienna2875  21700w K340  7.3% rep   3.7 grp  -0.1 (1.2 0.3) carry -0.0/-0.2 kinds 5572 page 2.0 first 0.03 last 0.05
+filler 50                  torrella    21700w K239  3.1% rep   1.3 grp  -0.1 (0.6 0.1) carry -0.2/0.3 kinds 7333 page 1.6 first 0.01 last 0.02
+filler 50                  vienna4135  21700w K239  2.7% rep  -0.2 grp  -1.0 (-0.1 -0.4) carry -0.1/-0.1 kinds 8084 page 2.2 first 0.03 last 0.03
+filler 50                  german137   21700w K353  9.4% rep   1.7 grp  -0.2 (-0.6 -0.1) carry -0.1/-0.2 kinds 4799 page 2.1 first 0.02 last 0.03
+filler 50                  german120   21700w K346 11.0% rep   1.0 grp   0.4 (0.7 0.2) carry -0.4/0.0 kinds 4487 page 1.9 first 0.05 last 0.06
+filler 50                  german167   21700w K366 10.2% rep  -0.3 grp   0.6 (-1.7 -0.0) carry -0.2/0.2 kinds 5187 page 1.1 first 0.04 last 0.05
+filler 50                  paris412    21700w K322  6.8% rep  -0.2 grp   0.7 (0.1 0.3) carry -0.4/0.0 kinds 6047 page 0.6 first 0.06 last 0.05
+filler 50                  salamanca   21700w K326  8.9% rep   3.5 grp   0.3 (-0.1 0.9) carry -0.2/0.0 kinds 5400 page 2.5 first 0.03 last 0.06
+filler 50                  vienna2875  21700w K331  7.2% rep   0.5 grp  -0.7 (-0.0 -0.5) carry -0.2/-0.1 kinds 5337 page 1.4 first 0.04 last 0.03
+filler 35 habits           torrella    21700w K243  2.6% rep   0.8 grp  -0.6 (0.0 -1.0) carry 2.6/0.7 kinds 7628 page 4.4 first 0.18 last 0.07
+filler 35 habits           vienna4135  21700w K242  2.8% rep   0.9 grp  -0.9 (-1.1 -1.1) carry 2.7/0.6 kinds 8177 page 5.1 first 0.24 last 0.11
+filler 35 habits           german137   21700w K353  8.8% rep   2.5 grp   0.2 (-0.6 0.1) carry 3.1/0.8 kinds 4923 page 5.6 first 0.38 last 0.23
+filler 35 habits           german120   21700w K342 10.1% rep   6.5 grp   0.2 (1.1 1.4) carry 3.1/0.9 kinds 4647 page 5.2 first 0.44 last 0.19
+filler 35 habits           german167   21700w K352  8.6% rep   4.2 grp   0.6 (0.1 0.5) carry 3.0/0.7 kinds 5403 page 4.4 first 0.37 last 0.24
+filler 35 habits           paris412    21700w K324  6.3% rep   4.5 grp   0.5 (0.5 0.8) carry 2.7/0.8 kinds 6265 page 3.7 first 0.34 last 0.20
+filler 35 habits           salamanca   21700w K323  7.9% rep   4.4 grp  -1.3 (-1.6 -1.3) carry 2.9/1.0 kinds 5610 page 6.2 first 0.40 last 0.20
+filler 35 habits           vienna2875  21700w K337  6.8% rep   0.9 grp  -0.1 (0.6 0.8) carry 3.1/0.9 kinds 5505 page 3.9 first 0.35 last 0.20
+cut and joined 10%         torrella    21561w K217  2.0% rep   4.0 grp  -0.4 (0.1 1.8) carry -0.0/-0.3 kinds 10183 page 3.4 first 0.00 last 0.02
+cut and joined 10%         vienna4135  21421w K208  1.9% rep   1.3 grp   0.1 (-0.1 -0.3) carry -0.0/-0.1 kinds 11352 page 4.6 first 0.02 last 0.01
+cut and joined 10%         german137   21421w K336  6.9% rep  10.0 grp   4.2 (3.1 2.8) carry -0.2/-0.4 kinds 7178 page 2.8 first 0.02 last 0.05
+cut and joined 10%         german120   20687w K303  7.0% rep  12.0 grp   3.8 (2.4 3.6) carry -0.2/-0.0 kinds 6887 page 5.0 first 0.04 last 0.07
+cut and joined 10%         german167   21478w K343  6.8% rep  13.7 grp   4.5 (5.8 6.7) carry -0.0/-0.1 kinds 7678 page 2.3 first 0.02 last 0.06
+cut and joined 10%         paris412    21552w K301  4.8% rep   7.4 grp  -0.3 (1.2 2.0) carry 0.0/0.1 kinds 8577 page 1.5 first 0.03 last 0.05
+cut and joined 10%         salamanca   21389w K276  5.2% rep  10.6 grp   1.1 (2.3 1.1) carry -0.0/0.0 kinds 8123 page 4.4 first 0.03 last 0.04
+cut and joined 10%         vienna2875  20202w K291  5.0% rep   8.1 grp  -0.7 (-1.1 -0.0) carry 0.1/-0.0 kinds 7521 page 3.4 first -0.00 last 0.06
+cut and joined 20%         torrella    21114w K209  1.8% rep   1.6 grp   0.2 (0.9 -0.2) carry 0.1/-0.2 kinds 10814 page 2.0 first 0.01 last 0.05
+cut and joined 20%         vienna4135  21022w K211  1.7% rep   0.8 grp  -0.1 (0.2 1.1) carry 0.0/0.0 kinds 11488 page 2.5 first 0.02 last 0.01
+cut and joined 20%         german137   20725w K283  5.1% rep   6.5 grp   1.2 (0.1 0.1) carry -0.2/-0.5 kinds 8110 page 1.6 first 0.02 last 0.06
+cut and joined 20%         german120   20105w K282  5.9% rep   6.4 grp   0.4 (-0.8 1.1) carry -0.2/-0.3 kinds 7707 page 3.3 first 0.04 last 0.07
+cut and joined 20%         german167   20784w K306  5.3% rep   6.4 grp   1.8 (1.2 2.1) carry -0.1/-0.4 kinds 8414 page 1.4 first 0.03 last 0.05
+cut and joined 20%         paris412    20891w K276  3.8% rep   2.8 grp   0.4 (0.5 -0.8) carry -0.0/-0.1 kinds 9338 page 1.4 first 0.02 last 0.05
+cut and joined 20%         salamanca   20842w K266  4.5% rep   3.7 grp   1.0 (0.0 0.9) carry -0.1/-0.1 kinds 8887 page 3.1 first 0.03 last 0.04
+cut and joined 20%         vienna2875  19375w K270  4.0% rep   2.8 grp   0.7 (-0.2 0.3) carry 0.1/-0.4 kinds 8347 page 1.9 first -0.00 last 0.06
+lines real 50              torrella    21700w K233  2.7% rep   0.3 grp  -0.5 (-2.0 -1.6) carry -0.1/0.1 kinds 7169 page 24.6 first 0.02 last 0.01
+lines real 50              vienna4135  21700w K211  2.5% rep   2.2 grp  -0.2 (-0.5 -0.2) carry 0.0/-0.0 kinds 8006 page 26.3 first 0.04 last 0.03
+lines real 50              german137   21600w K347  9.6% rep   5.3 grp  -0.1 (0.9 0.3) carry -0.3/0.1 kinds 4687 page 23.0 first 0.05 last 0.05
+lines real 50              german120   20890w K312 10.4% rep   4.9 grp   0.7 (1.1 1.4) carry -0.1/-0.2 kinds 4500 page 24.8 first 0.07 last 0.02
+lines real 50              german167   21700w K342  9.3% rep   6.9 grp  -2.0 (2.8 0.5) carry -0.1/0.2 kinds 5072 page 22.1 first 0.07 last 0.05
+lines real 50              paris412    21700w K325  7.1% rep   7.2 grp  -1.3 (0.8 -1.0) carry -0.2/0.1 kinds 5880 page 22.6 first 0.08 last 0.04
+lines real 50              salamanca   21700w K307  7.9% rep   8.2 grp  -0.8 (2.3 1.0) carry -0.2/0.2 kinds 5427 page 24.2 first 0.06 last 0.06
+lines real 50              vienna2875  20282w K309  6.7% rep   5.6 grp   0.7 (-1.2 -0.2) carry 0.0/-0.2 kinds 5125 page 23.6 first 0.00 last 0.06
+lines real 25              torrella    21700w K248  3.1% rep  -0.2 grp   1.1 (-1.0 0.4) carry -0.2/0.1 kinds 6660 page 29.2 first 0.02 last 0.01
+lines real 25              vienna4135  21700w K222  2.8% rep   0.2 grp  -1.2 (0.4 0.8) carry -0.0/-0.0 kinds 7473 page 30.5 first 0.04 last 0.04
+lines real 25              german137   21600w K336  9.9% rep   1.5 grp   0.6 (0.1 0.9) carry -0.3/0.2 kinds 4348 page 27.7 first 0.07 last 0.05
+lines real 25              german120   20890w K312 10.7% rep   1.2 grp  -0.3 (-0.4 0.1) carry -0.1/-0.1 kinds 4168 page 29.0 first 0.04 last 0.04
+lines real 25              german167   21700w K339 10.1% rep   1.0 grp  -0.6 (0.9 0.6) carry -0.1/0.1 kinds 4700 page 26.9 first 0.08 last 0.07
+lines real 25              paris412    21700w K335  7.7% rep   4.0 grp  -0.2 (-1.7 -1.5) carry -0.3/0.1 kinds 5410 page 27.6 first 0.08 last 0.05
+lines real 25              salamanca   21700w K324  8.8% rep   3.1 grp   1.7 (-0.4 -0.6) carry -0.3/0.1 kinds 5059 page 28.7 first 0.06 last 0.05
+lines real 25              vienna2875  20282w K309  7.1% rep   1.0 grp  -0.1 (-1.4 -0.1) carry -0.1/-0.0 kinds 4783 page 28.4 first 0.03 last 0.04
+new table every 500        torrella    21700w K242  2.2% rep   1.3 grp  -0.1 (-0.8 -0.7) carry -0.1/-0.0 kinds 8511 page 6.5 first 0.04 last 0.05
+new table every 500        vienna4135  21700w K208  2.0% rep   0.1 grp   2.0 (-0.1 2.0) carry -0.1/0.2 kinds 10133 page 7.9 first 0.04 last 0.02
+new table every 500        german137   21600w K345  8.3% rep  -0.2 grp  -0.3 (-1.7 -1.5) carry -0.1/-0.4 kinds 5235 page 7.4 first 0.03 last 0.05
+new table every 500        german120   20890w K314  8.4% rep   0.6 grp   0.4 (0.5 0.5) carry -0.1/-0.2 kinds 5173 page 9.8 first 0.06 last 0.04
+new table every 500        german167   21700w K356  8.7% rep   0.4 grp  -0.2 (1.4 0.8) carry -0.1/-0.2 kinds 5955 page 5.2 first 0.05 last 0.07
+new table every 500        paris412    21700w K325  5.9% rep  -0.7 grp  -0.1 (-0.9 -0.9) carry -0.1/0.1 kinds 6975 page 3.8 first 0.04 last 0.02
+new table every 500        salamanca   21700w K322  6.8% rep   0.2 grp   0.1 (-1.6 -0.6) carry -0.2/-0.1 kinds 6376 page 8.7 first 0.02 last 0.06
+new table every 500        vienna2875  20282w K326  6.4% rep   1.2 grp   2.2 (-0.2 0.1) carry 0.1/-0.2 kinds 5879 page 5.7 first 0.02 last 0.07
+order shuffled in line     torrella    21700w K209  2.3% rep   0.9 grp  -0.6 (-0.4 -0.8) carry -0.2/-0.0 kinds 8911 page 5.0 first 0.02 last 0.03
+order shuffled in line     vienna4135  21700w K194  2.2% rep   1.1 grp  -0.1 (-0.8 -1.7) carry 0.0/0.3 kinds 10507 page 6.8 first 0.02 last 0.02
+order shuffled in line     german137   21600w K347  9.2% rep  -0.7 grp   0.1 (-1.2 -1.1) carry -0.1/-0.2 kinds 5619 page 5.0 first 0.05 last 0.04
+order shuffled in line     german120   20890w K330 10.0% rep   2.7 grp  -0.6 (-1.7 -2.2) carry -0.3/0.2 kinds 5487 page 7.9 first 0.03 last 0.05
+order shuffled in line     german167   21700w K355  9.7% rep  -0.4 grp  -2.0 (-0.7 -1.4) carry -0.0/0.1 kinds 6289 page 3.9 first 0.04 last 0.04
+order shuffled in line     paris412    21700w K331  7.0% rep  -0.7 grp   1.3 (-1.0 -0.2) carry -0.1/0.2 kinds 7310 page 2.3 first 0.03 last 0.02
+order shuffled in line     salamanca   21700w K317  7.8% rep   0.9 grp   1.3 (-0.8 0.5) carry -0.3/0.3 kinds 6756 page 6.5 first 0.02 last 0.03
+order shuffled in line     vienna2875  20282w K306  6.5% rep   2.1 grp   1.9 (-0.5 -0.4) carry -0.0/0.0 kinds 6190 page 4.5 first 0.03 last 0.06

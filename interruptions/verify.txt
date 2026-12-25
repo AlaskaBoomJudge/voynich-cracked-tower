@@ -1,0 +1,15 @@
+Coordinate cache hash OK
+92 multi-break lines and fixed interval placements OK
+424 fragment orders OK
+contact Counter({0: 138, -1: 98, 1: 95})
+left_inside Counter({1: 133, 0: 130, -1: 62})
+right_inside Counter({1: 123, 0: 99, -1: 56})
+peel Counter({0: 126, 1: 103, -1: 102})
+same rows with all three joins 273
+contact Counter({0: 117, 1: 80, -1: 76}) accuracy 0.5073260073260073
+left_inside Counter({1: 118, 0: 110, -1: 45}) accuracy 0.6336996336996337
+right_inside Counter({1: 122, 0: 96, -1: 55}) accuracy 0.6227106227106227
+23760 coordinates and marked locations OK
+Width bins and within-line counts OK
+All viewer rows and scan paths OK
+Local report links OK

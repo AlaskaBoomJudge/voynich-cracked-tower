@@ -1,0 +1,20 @@
+ZL
+  2 apart, first word between fixed as fl     shufflable 0.86: likeness excess +1.21 ± 0.17; same kind excess +0.96 ± 0.30; I(kind;kind|between) 0.2178 vs 0.2110 ± 0.0029 z +2.4
+  2 apart, first word between fixed as f2l2   shufflable 0.62: likeness excess +0.93 ± 0.19; same kind excess +0.64 ± 0.34; I(kind;kind|between) 0.4578 vs 0.4569 ± 0.0032 z +0.3
+  2 apart, first word between fixed as whole  shufflable 0.46: likeness excess +0.47 ± 0.21; same kind excess +0.43 ± 0.42; I(kind;kind|between) 0.5180 vs 0.5162 ± 0.0028 z +0.7
+  3 apart, first word between fixed as fl     shufflable 0.84: likeness excess +1.16 ± 0.16; same kind excess +1.09 ± 0.24; I(kind;kind|between) 0.2540 vs 0.2552 ± 0.0034 z -0.4
+  3 apart, first word between fixed as f2l2   shufflable 0.61: likeness excess +0.86 ± 0.21; same kind excess +0.55 ± 0.47; I(kind;kind|between) 0.5253 vs 0.5264 ± 0.0034 z -0.3
+  3 apart, first word between fixed as whole  shufflable 0.44: likeness excess +0.98 ± 0.24; same kind excess +0.65 ± 0.46; I(kind;kind|between) 0.5999 vs 0.5996 ± 0.0031 z +0.1
+  4 apart, first word between fixed as fl     shufflable 0.83: likeness excess +1.47 ± 0.20; same kind excess +1.02 ± 0.30; I(kind;kind|between) 0.3028 vs 0.2952 ± 0.0038 z +2.0
+  4 apart, first word between fixed as f2l2   shufflable 0.58: likeness excess +0.79 ± 0.23; same kind excess +0.47 ± 0.40; I(kind;kind|between) 0.5754 vs 0.5696 ± 0.0039 z +1.5
+  4 apart, first word between fixed as whole  shufflable 0.40: likeness excess +1.06 ± 0.28; same kind excess +0.77 ± 0.60; I(kind;kind|between) 0.6390 vs 0.6333 ± 0.0036 z +1.6
+IT
+  2 apart, first word between fixed as fl     shufflable 0.86: likeness excess +1.21 ± 0.17; same kind excess +0.99 ± 0.26; I(kind;kind|between) 0.2159 vs 0.2101 ± 0.0032 z +1.8
+  2 apart, first word between fixed as f2l2   shufflable 0.61: likeness excess +0.88 ± 0.17; same kind excess +0.57 ± 0.33; I(kind;kind|between) 0.4585 vs 0.4539 ± 0.0029 z +1.6
+  2 apart, first word between fixed as whole  shufflable 0.45: likeness excess +0.41 ± 0.19; same kind excess +0.46 ± 0.38; I(kind;kind|between) 0.5152 vs 0.5114 ± 0.0031 z +1.2
+  3 apart, first word between fixed as fl     shufflable 0.85: likeness excess +1.22 ± 0.17; same kind excess +1.05 ± 0.29; I(kind;kind|between) 0.2584 vs 0.2533 ± 0.0032 z +1.6
+  3 apart, first word between fixed as f2l2   shufflable 0.60: likeness excess +0.85 ± 0.21; same kind excess +0.55 ± 0.35; I(kind;kind|between) 0.5232 vs 0.5200 ± 0.0035 z +0.9
+  3 apart, first word between fixed as whole  shufflable 0.42: likeness excess +1.08 ± 0.23; same kind excess +0.41 ± 0.44; I(kind;kind|between) 0.5909 vs 0.5873 ± 0.0032 z +1.1
+  4 apart, first word between fixed as fl     shufflable 0.83: likeness excess +1.14 ± 0.18; same kind excess +0.67 ± 0.35; I(kind;kind|between) 0.2988 vs 0.2877 ± 0.0034 z +3.3
+  4 apart, first word between fixed as f2l2   shufflable 0.57: likeness excess +0.53 ± 0.22; same kind excess +0.56 ± 0.45; I(kind;kind|between) 0.5644 vs 0.5565 ± 0.0040 z +2.0
+  4 apart, first word between fixed as whole  shufflable 0.39: likeness excess +0.63 ± 0.26; same kind excess +0.74 ± 0.52; I(kind;kind|between) 0.6202 vs 0.6149 ± 0.0030 z +1.8

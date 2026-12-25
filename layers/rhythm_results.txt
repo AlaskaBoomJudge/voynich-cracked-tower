@@ -1,0 +1,9 @@
+one 200 pages, top 4 (period,alignment,z,p) [(8, 'paragraph', 3.519, 0.0005), (4, 'paragraph', 3.358, 0.0015), (7, 'paragraph', 3.126, 0.0025), (5, 'paragraph', 3.06, 0.003)] corrected 0.014
+four 200 pages, top 4 (period,alignment,z,p) [(8, 'paragraph', 3.44, 0.001), (5, 'paragraph', 3.406, 0.002), (4, 'paragraph', 3.347, 0.0045), (6, 'paragraph', 2.761, 0.0075)] corrected 0.037
+four-only 199 pages, top 4 (period,alignment,z,p) [(5, 'paragraph', 4.588, 0.001), (4, 'paragraph', 4.123, 0.002), (3, 'paragraph', 4.016, 0.001), (7, 'paragraph', 3.834, 0.001)] corrected 0.0105
+binary 159 pages, top 4 (period,alignment,z,p) [(2, 'page', 1.704, 0.067), (6, 'page', 0.716, 0.22), (4, 'page', 0.702, 0.217), (7, 'page', 0.697, 0.2315)] corrected 0.7315
+across streams 0.042
+I 462 c854ccbca8b17ce4a91dd8d95b2119f5525dc17a055efc98dda519aa34711e42
+II 440 b2a22799b7dccc93544878dbb170a5a262537aa0713ccc000120ccb233ebe14c
+III 600 f2f747c111b7c7b965782f7fa68d260b356d2c0282359f4d816eef5b730863ed
+positive control 1731 digits [(2, 'book', 22.297, 0.0005), (4, 'book', 13.231, 0.0005), (6, 'book', 11.831, 0.0005), (8, 'book', 10.057, 0.0005)] corrected 0.0005

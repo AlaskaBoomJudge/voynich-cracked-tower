@@ -1,0 +1,61 @@
+letters acdefhiklmnopqrsty
+f70v2 30 29 21 3 0.6207 93 50 45 0.0538 0.5669
+f70v1 15 15 12 5 0.4667 60 24 33 -0.15 0.6167
+f71r 15 15 12 8 0.2667 73 23 39 -0.2192 0.4859
+f71v 15 15 13 0 0.8667 77 38 36 0.026 0.8407
+f72r1 15 15 14 2 0.8 81 43 34 0.1111 0.6889
+f72r2 29 29 28 4 0.8276 81 43 30 0.1605 0.6671
+f72r3 30 28 24 9 0.5357 121 37 74 -0.3058 0.8415
+f72v3 30 30 17 14 0.1 81 20 57 -0.4568 0.5568
+f72v2 30 30 13 22 -0.3 75 30 42 -0.16 -0.14
+f72v1 30 28 6 18 -0.4286 72 44 27 0.2361 -0.6647
+f73r 30 30 10 20 -0.3333 65 34 41 -0.1077 -0.2256
+f73v 30 29 7 21 -0.4828 68 25 32 -0.1029 -0.3799
+concat cut/score/exact two-sided order p: label, ring, paired (np.int64(7), np.float64(1.56303), np.float64(0.0025253)) (np.int64(6), np.float64(0.25382), np.float64(0.6244012)) (np.int64(8), np.float64(1.65028), np.float64(0.0040404))
+ L/C n,a,e,bal [146, np.int64(124), np.int64(31), np.float64(0.637)] [586, np.int64(258), np.int64(291), np.float64(-0.0563)]
+ L/C n,a,e,bal [147, np.int64(53), np.int64(95), np.float64(-0.2857)] [361, np.int64(153), np.int64(199), np.float64(-0.1274)]
+paired differences [ 0.567  0.617  0.486  0.841  0.689  0.667  0.841  0.557 -0.14  -0.665
+ -0.226 -0.38 ]
+a-e 8 3.3
+e-l 8 3.292
+a-d 8 3.18
+i-l 3 3.167
+e-r 8 3.146
+a-f 8 3.135
+a-q 8 3.119
+c-e 8 3.117
+adjusted a-e and best p 0.00448 0.00448
+labels only
+a-c 7 3.289
+a-y 7 3.255
+e-t 6 3.236
+e-l 8 3.226
+a-r 8 3.223
+l-y 7 3.211
+a-f 7 3.21
+a-d 8 3.202
+adjusted a-e and best p 0.04884 0.0026
+token cut/score/exact two-sided order p: label, ring, paired (np.int64(7), np.float64(1.52276), np.float64(0.0025253)) (np.int64(6), np.float64(0.25382), np.float64(0.6244012)) (np.int64(8), np.float64(1.58931), np.float64(0.0040404))
+ L/C n,a,e,bal [191, np.int64(150), np.int64(33), np.float64(0.6126)] [586, np.int64(258), np.int64(291), np.float64(-0.0563)]
+ L/C n,a,e,bal [153, np.int64(54), np.int64(96), np.float64(-0.2745)] [361, np.int64(153), np.int64(199), np.float64(-0.1274)]
+first cut/score/exact two-sided order p: label, ring, paired (np.int64(8), np.float64(1.42198), np.float64(0.0060606)) (np.int64(6), np.float64(0.25382), np.float64(0.6244012)) (np.int64(8), np.float64(1.52636), np.float64(0.0040404))
+ L/C n,a,e,bal [146, np.int64(112), np.int64(30), np.float64(0.5616)] [586, np.int64(258), np.int64(291), np.float64(-0.0563)]
+ L/C n,a,e,bal [147, np.int64(52), np.int64(94), np.float64(-0.2857)] [361, np.int64(153), np.int64(199), np.float64(-0.1274)]
+single cut/score/exact two-sided order p: label, ring, paired (np.int64(7), np.float64(1.64078), np.float64(0.0025253)) (np.int64(6), np.float64(0.25382), np.float64(0.6244012)) (np.int64(8), np.float64(1.73484), np.float64(0.0040404))
+ L/C n,a,e,bal [112, np.int64(92), np.int64(18), np.float64(0.6607)] [586, np.int64(258), np.int64(291), np.float64(-0.0563)]
+ L/C n,a,e,bal [141, np.int64(48), np.int64(92), np.float64(-0.3121)] [361, np.int64(153), np.int64(199), np.float64(-0.1274)]
+joined cut/score/exact two-sided order p: label, ring, paired (np.int64(7), np.float64(1.56593), np.float64(0.0025253)) (np.int64(6), np.float64(0.28224), np.float64(0.5560582)) (np.int64(8), np.float64(1.60933), np.float64(0.0040404))
+ L/C n,a,e,bal [181, np.int64(146), np.int64(33), np.float64(0.6243)] [534, np.int64(246), np.int64(284), np.float64(-0.0712)]
+ L/C n,a,e,bal [149, np.int64(53), np.int64(96), np.float64(-0.2886)] [307, np.int64(143), np.int64(192), np.float64(-0.1596)]
+subset [58, np.int64(50), np.int64(13), np.float64(0.6379)] [23, np.int64(7), np.int64(17), np.float64(-0.4348)]
+subset [34, np.int64(26), np.int64(7), np.float64(0.5588)] [41, np.int64(14), np.int64(26), np.float64(-0.2927)]
+subset [92, np.int64(76), np.int64(20), np.float64(0.6087)] [64, np.int64(21), np.int64(43), np.float64(-0.3438)]
+subset [54, np.int64(48), np.int64(11), np.float64(0.6852)] [83, np.int64(32), np.int64(52), np.float64(-0.241)]
+subset [19, np.int64(13), np.int64(2), np.float64(0.5789)] [36, np.int64(13), np.int64(19), np.float64(-0.1667)]
+subset [33, np.int64(30), np.int64(4), np.float64(0.7879)] [42, np.int64(11), np.int64(33), np.float64(-0.5238)]
+subset [25, np.int64(21), np.int64(7), np.float64(0.56)] [32, np.int64(12), np.int64(25), np.float64(-0.4062)]
+subset [60, np.int64(54), np.int64(18), np.float64(0.6)] [13, np.int64(7), np.int64(9), np.float64(-0.1538)]
+a only, e only, both, neither Counter({(True, False): 97, (True, True): 27, (False, False): 18, (False, True): 4})
+prefix [('ot', 58), ('ok', 34), ('op', 7), ('ch', 7), ('or', 6), ('ol', 5), ('yk', 4), ('of', 4), ('yt', 3), ('oc', 3)] ending [('dy', 22), ('al', 20), ('ar', 18), ('am', 18), ('ly', 13), ('ry', 11), ('in', 11), ('hy', 6), ('es', 2), ('ls', 2)]
+a only, e only, both, neither Counter({(False, True): 80, (True, False): 38, (True, True): 15, (False, False): 14})
+prefix [('ok', 41), ('ot', 23), ('oe', 13), ('ch', 12), ('yk', 10), ('of', 5), ('yt', 5), ('oc', 4), ('sh', 4), ('op', 4)] ending [('dy', 30), ('ly', 14), ('ey', 12), ('al', 9), ('in', 7), ('hy', 6), ('ar', 6), ('ol', 5), ('ry', 5), ('am', 4)]

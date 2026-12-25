@@ -1,0 +1,13 @@
+order bits a word saved on unseen true pages by the ORDER of what was read first: true half; seam book of that half; share
+Voynich ZL 23  true 0.111 | seam book 0.089 = 80% (77 to 83) | true half with like-ended words swapped 94%
+Voynich IT 23  true 0.098 | seam book 0.085 = 87% (81 to 90) | true half with like-ended words swapped 94%
+Voynich ZL 1   true 0.078 | seam book 0.053 = 68% (63 to 71) | true half with like-ended words swapped 100%
+Voynich IT 1   true 0.065 | seam book 0.049 = 76% (70 to 82) | true half with like-ended words swapped 96%
+V4135          true 0.151 | seam book 0.044 = 29% (25 to 33) | true half with like-ended words swapped 98%
+Salamanca      true 0.622 | seam book 0.145 = 23% (22 to 24) | true half with like-ended words swapped 92%
+Paris          true 0.522 | seam book 0.134 = 26% (24 to 27) | true half with like-ended words swapped 90%
+Brussels       true 0.270 | seam book 0.066 = 24% (24 to 24) | true half with like-ended words swapped 87%
+F065           true 0.292 | seam book 0.076 = 26% (26 to 27) | true half with like-ended words swapped 92%
+F137           true 0.457 | seam book 0.101 = 22% (22 to 22) | true half with like-ended words swapped 90%
+Egerton        true 0.601 | seam book 0.104 = 17% (16 to 18) | true half with like-ended words swapped 85%
+Torrella       true 0.334 | seam book 0.050 = 15% (14 to 16) | true half with like-ended words swapped 80%

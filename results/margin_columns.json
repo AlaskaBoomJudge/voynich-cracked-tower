@@ -1,0 +1,70 @@
+{
+ "A f49v same as the line's first glyph": {
+  "observed": 1,
+  "null": 0.9914,
+  "p": 0.6734
+ },
+ "A f49v times the glyph occurs in the line": {
+  "observed": 32,
+  "null": 34.4304,
+  "p": 0.698
+ },
+ "A f76r same as the line's first glyph": {
+  "observed": 1,
+  "null": 0.8868,
+  "p": 0.626
+ },
+ "A f76r times the glyph occurs in the line": {
+  "observed": 100,
+  "null": 113.8194,
+  "p": 0.6178
+ },
+ "B": {
+  "n": 68,
+  "distinct": 21,
+  "rare": 18,
+  "expected_rare_text": 0.48441952385329534,
+  "expected_rare_openings": 0.7561283800859236
+ },
+ "C f49v": {
+  "observed": 6,
+  "null": 1.8963333333333334,
+  "p": 0.0
+ },
+ "C f66r": {
+  "observed": 2,
+  "null": 1.9313333333333333,
+  "p": 0.8586666666666667
+ },
+ "C f76r": {
+  "observed": 1,
+  "null": 1,
+  "p": 1.0
+ },
+ "C f57v ring, all four turns": {
+  "observed": 17,
+  "null": 2.2133333333333334,
+  "p": 0.0
+ },
+ "D": {
+  "rho": 0.24848484848484848,
+  "p": 0.49305,
+  "best_rotation": 0.5515151515151515,
+  "n": 10
+ },
+ "E f49v": {
+  "observed": 0,
+  "null": 0.0364,
+  "p": 1.0
+ },
+ "E f66r": {
+  "observed": 1,
+  "null": 0.7816,
+  "p": 0.5636
+ },
+ "E f76r": {
+  "observed": 1,
+  "null": 0.3306,
+  "p": 0.2956
+ }
+}

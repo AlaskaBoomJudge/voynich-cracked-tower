@@ -1,0 +1,7 @@
+All six generator profiles match the disjoint training sheets.
+Python and JS log gains on 21937 observations for 6 modes, max error 4.999998415300411e-09
+First draw reproduces all summary counts for every setting. All starting slots match across settings.
+Vocabulary, mean length and novel-form counts invariant in 384 rearrangements.
+Independently re-summed feature differences on 450 proposed swaps.
+Both manuscript count tables match the saved simulations.
+Report links and embedded engine verified.

@@ -1,0 +1,12 @@
+part 0.15 selfcopy r 0.026 (-0.038 to 0.120) found 1/12, below Voynich top 0.069: 10/12 | sd P 7.3 N 18.5 | last words shortened 60%
+part 0.15 seam r 0.019 (-0.063 to 0.055) found 0/12, below Voynich top 0.069: 12/12 | sd P 7.4 N 18.7 | last words shortened 58%
+part 0.15 latin r 0.021 (-0.047 to 0.076) found 0/12, below Voynich top 0.069: 11/12 | sd P 7.4 N 19.0 | last words shortened 58%
+part 0.15 italian r 0.041 (-0.023 to 0.075) found 1/12, below Voynich top 0.069: 10/12 | sd P 7.5 N 18.9 | last words shortened 56%
+part 0.35 selfcopy r 0.107 (0.064 to 0.191) found 5/12, below Voynich top 0.069: 1/12 | sd P 8.0 N 20.1 | last words shortened 43%
+part 0.35 seam r 0.075 (0.032 to 0.155) found 4/12, below Voynich top 0.069: 6/12 | sd P 7.9 N 19.9 | last words shortened 41%
+part 0.35 latin r 0.139 (0.080 to 0.216) found 9/12, below Voynich top 0.069: 0/12 | sd P 8.1 N 20.1 | last words shortened 40%
+part 0.35 italian r 0.202 (0.142 to 0.282) found 12/12, below Voynich top 0.069: 0/12 | sd P 8.2 N 20.4 | last words shortened 40%
+part 0.5 selfcopy r 0.173 (0.090 to 0.237) found 12/12, below Voynich top 0.069: 0/12 | sd P 8.6 N 21.5 | last words shortened 29%
+part 0.5 seam r 0.155 (0.112 to 0.197) found 12/12, below Voynich top 0.069: 0/12 | sd P 8.5 N 21.6 | last words shortened 28%
+part 0.5 latin r 0.224 (0.155 to 0.275) found 12/12, below Voynich top 0.069: 0/12 | sd P 9.0 N 21.8 | last words shortened 28%
+part 0.5 italian r 0.314 (0.267 to 0.386) found 12/12, below Voynich top 0.069: 0/12 | sd P 9.2 N 22.9 | last words shortened 28%

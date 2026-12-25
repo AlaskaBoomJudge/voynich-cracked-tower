@@ -1,0 +1,17 @@
+rare signs: {'n': 115, 'ii': 178, 'c': 104, 'iiin': 153, 'g': 106, 'v': 1, 'b': 15, 'h': 186, 'j': 10, 'iii': 15, 'u': 7, 'z': 3, 'x': 19, 'iiiin': 1}
+
+real rare letters: best matches (change of the bill in bits; minus = cheaper), lead over the second
+  c (104 uses) REVA says e: [('ch', -20.6), ('e', -4.1), ('sh', -3.6), ('i', 11.7), ('s', 11.8)] lead 16.5
+  h (186 uses) REVA says e: [('i', 25.9), ('s', 28.2), ('n', 77.1), ('m', 100.4), ('p', 101.1)] lead 2.3
+  g (106 uses) REVA says m: [('s', -70.0), ('d', -70.0), ('m', -66.5), ('l', -43.7), ('y', -42.6)] lead 0.1
+  b (15 uses) REVA says n: [('l', 15.8), ('n', 19.2), ('m', 22.2), ('r', 25.1), ('i', 25.6)] lead 3.3
+  j (10 uses) REVA says d: [('p', -3.4), ('m', -3.4), ('sh', -1.2), ('s', 2.0), ('d', 2.1)] lead 0.0
+  u (7 uses) REVA says -: [('m', 2.8), ('l', 4.0), ('p', 6.0), ('s', 6.6), ('r', 11.4)] lead 1.1
+  x (19 uses) REVA says -: [('s', -78.5), ('d', -39.2), ('p', -35.1), ('sh', -35.1), ('e', -28.5)] lead 39.3
+
+proof, fake rare letters:
+  10 uses: right sign first 2 of 16; misses [('e', 's', 3.9), ('e', 'sh', 0.1), ('iin', 'i', 0.2), ('iin', 'in', 3.6), ('d', 'p', 5.0), ('d', 'p', 11.3), ('o', 'l', 12.2), ('o', 's', 0.9), ('r', 's', 7.9), ('r', 'n', 5.1), ('s', 'l', 4.0), ('s', 'p', 12.0), ('l', 's', 0.7), ('l', 'i', 5.0)]
+  80 uses: right sign first 10 of 16; misses [('e', 'sh', 8.6), ('e', 'sh', 37.8), ('d', 's', 32.1), ('o', 'a', 6.1), ('r', 's', 9.9), ('r', 's', 2.8)]
+  120 uses: right sign first 12 of 16; misses [('e', 'sh', 0.4), ('iin', 'in', 3.8), ('iin', 'in', 7.7), ('d', 's', 20.5)]
+
+whole text, bits: 360143 | change: [('c=e', -4), ('h=e', 488), ('g=m', -66), ('b=n', 19), ('j=d', 2), ('c=e h=e g=m b=n j=d', 433), ('s=r', -24)] | words 29944

@@ -1,0 +1,2 @@
+s23 like 0.00 (+0.0027) alter   reading 1: L -0.01 [-0.25,+0.24] over .5: 0.00 | near +0.00 sd 0.11 far +0.01 | q effect 0.39 | body z -1.3 body|q z 3.0 [2.0,3.5] | n 7874 spread 0.15
+s23 like 0.00 (+0.0045) choose  reading 1: L +1.04 [+0.77,+1.26] over .5: 1.00 | near +1.03 sd 0.08 far -0.00 | q effect 0.40 | body z 3.5 body|q z -1.1 [-2.5,1.2] | n 7852 spread 0.16

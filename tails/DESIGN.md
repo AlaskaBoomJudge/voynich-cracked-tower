@@ -1,0 +1,8 @@
+# How far does an unopposed y turn?
+
+The eight cases are the earlier, selected mistakes in [aim/curves.csv](../aim/curves.csv). Their junctions were marked before this comparison. They are not a random sample. The unit is a word-final EVA y. This is a study of shape only.
+
+* Use the same 54 photographed faces of Hands 2 and 3, the previous head detector and the same reference width of 1,400 pixels. Keep the original head coordinates for the eight. Require a head score of at least 0.60 in general. Keep one reading per physical head. Exclude the 407 earlier encounters and previously sampled reference words from new controls.
+* Find clear space by checking the paper **below** the usual tail, independently of its horizontal course. Screen a rectangle from 18 reference pixels left to 9 right of the head and 25 to 44 below it. Visually check each candidate for a real y and any other writing or drawing beneath it. Keep short as well as long tails. Distinguish empty parchment from a low next row.
+* At the same depth as each marked junction, ask whether another tail from that hand would come as far left. Also measure the nearest distance to the point, the overall leftward reach of isolated tails, and the center of the stroke a little above contact. A tail that ends early cannot reach the point. Consider both the proportion of all tails and of tails that descend far enough.
+* Check against the same page and repeated spellings wherever possible. Look at the first few pixels of the curve before the two inks could merge. Treat short tails and uncertain joins explicitly. All analyses are descriptive. No inferential test on the eight selected failures.

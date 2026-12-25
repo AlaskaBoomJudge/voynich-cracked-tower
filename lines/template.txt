@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voynich | The line-opening wheel</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f5f1e7;color:#173c39;max-width:1040px;padding:32px;font:16px/1.5 system-ui,sans-serif}
+h1,h2,h3,p{margin:0 0 12px} h1,h2,h3{font:normal 46px/1.06 Georgia,serif}h2{font-size:32px}h3{font-size:24px}p{max-width:75ch}small,.tag{font:600 12px/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#7e5326}header,section{border-top:1px solid #9aa59b;padding:22px 0}header{border-top:4px solid}button,select{cursor:pointer;font:inherit;font-weight:600;padding:8px 14px;border:1px solid #83978b;background:#fffdf8;color:#164b49;border-radius:5px}button:hover,button.active{color:white;background:#164b49}button:focus-visible,select:focus-visible{outline:3px solid #cc8730}header button{float:right}
+main{display:grid;grid-template-columns:46% 1fr;gap:5%;align-items:center;padding:0 0 26px}
+.wheel{position:relative;width:100%;max-width:445px;margin:auto;aspect-ratio:1}svg{display:block;width:100%;font-family:Georgia,serif}
+#rotor,.dial{position:absolute;inset:0}#rotor{transition:transform .35s ease} .dial{display:grid;place-items:center;pointer-events:none;color:white;font:30px Georgia}.dial span{transform:translateY(-24px)}
+#buttons{display:flex;justify-content:center;gap:5px;margin:12px 0;flex-wrap:wrap}#buttons button{font:20px Georgia;min-width:39px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}td,th{text-align:right;padding:6px;border-bottom:1px solid #ccd1c4}th{font-weight:500;font-size:13px}td:first-child,th:first-child{text-align:left}tr.lit{background:#dce8da;color:#103f3e;font-weight:bold}#summary{margin:12px 0;font-size:14px}.muted{color:#49625e;font-size:14px}
+.scans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.scan{overflow:hidden;position:relative;width:100%;aspect-ratio:1.85;background:#e0d6bf;margin:14px 0;border-radius:4px}.scan img{width:583.333%;position:absolute}.scan img.a{left:-122.9%;top:-454%}.scan img.b{left:-139.58%;top:-314%}.scan img.c{left:-85.42%;top:-430%}code{font-size:15px;color:#703b18}footer{font-size:13px;border-top:1px solid;padding:15px 0}.print{display:none}
+@media(max-width:730px){body{padding:18px}main,.scans{display:block}h1{font-size:35px}header button{float:none;margin-bottom:15px}.wheel{max-width:360px}.scans article{margin:20px 0}.scan{max-width:380px}}
+@media(prefers-reduced-motion:reduce){#rotor{transition:none}}
+@page{margin:10mm;size:portrait}
+@media print{body{margin:0;padding:0;background:white;font-size:10pt;color:#111}header,section,footer,main{display:none}.print{display:block}.paper{display:grid;grid-template-columns:114mm 1fr;align-items:center;gap:6mm}.paper svg{width:114mm;height:114mm}h2{font-size:18pt;margin:0}h3{font-size:14pt}.print p{margin:4mm 0}.paper:last-child svg circle[mask]{fill:#fff}.paper:last-child svg circle{stroke:#222}.paper:last-child svg path{fill:#222}}
+.wheel{overflow:hidden}#rotor{pointer-events:none}#rotor svg{height:100%}
+</style>
+<header><button onclick="window.print()">Print cutouts</button><div class="tag">Beinecke MS 408 &nbsp; / &nbsp; Line order</div>
+<h1>The line-opening wheel</h1>
+<p>Choose the first glyph group of a line. The pointer marks your choice. The two windows show candidates for the next line, using the same two offsets at every turn.</p></header>
+<main>
+<div><div class="wheel">@@BASE@@<div id="rotor">@@COVER@@</div><div class="dial"><span id="current"></span></div></div>
+<div id="buttons" aria-label="Opening on the upper line"></div>
+<p class="muted"><b>B</b> groups ch and sh. <b>T</b> groups k, t, p and f. Other labels are written in EVA transcription.</p></div>
+<div aria-live="polite"><div class="tag">Two open windows</div><h2 id="next"></h2>
+<p id="summary"></p>
+<table><thead><tr><th>Next opening</th><th>Seen</th><th>Shuffled</th><th>Ratio</th></tr></thead><tbody id="matrix"></tbody></table>
+<p class="muted" style="margin-top:12px">Green marks both windows. A ratio above 1 means the transition occurred more often than expected if the lines within each paragraph were shuffled. The wheel favors some transitions in aggregate. Individual windows can miss.</p></div>
+</main>
+<section><h2>Three places to look</h2><p>Read down the left edge of each excerpt. The first shows the switch between o and qo. The other two show both exceptions in Hand 1. Select any scan to see the full folio.</p>
+<div class="scans">
+<article><small>f108v · lines 16–18</small><div class="scan"><img class="a" src="@@f108v@@" alt="Three lines beginning with okeey, qokeey and okeey"></div><code>okeey → qokeey → okeey</code></article>
+<article><small>f5v · lines 3–4</small><div class="scan"><img class="b" src="@@f5v@@" alt="Two lines beginning with qo"></div><code>qotcho → qotor</code></article>
+<article><small>f10r · lines 9–10</small><div class="scan"><img class="c" src="@@f10r@@" alt="Two lines beginning with o"></div><code>oykchor → oqot[o:a]r</code></article>
+</div></section>
+<section><h2>How far can it predict?</h2><p>This display uses all 2,228 pairs with both openings on the ring. The full-data wheel covers 900 of them. When the wheel was fitted on one half of the sheets and tested on the other, the windows covered 870 pairs across the two tests, against about 645 expected from shuffling.</p>
+<p>Every one of the 49 possible transitions occurs. A writer restricted to these two windows could not have produced all the observed pairs. The wheel is a modern experiment in summarizing preferences. Its existence here says nothing about whether a physical device was used.</p></section>
+<footer>Source material from the local Yale Beinecke scans and Zandbergen–Landini ZL3b transcription. Paragraphs of four or more lines, with the first line omitted. Line numbering follows the transcription.</footer>
+<div class="print"><h2>Voynich line openings · two-window model</h2>
+<div class="paper">@@BASE@@<div><h3>1 &nbsp; Base</h3><p>Cut around the outer circle. Keep both rows of letters. Pierce the center cross.</p><p>B stands for ch or sh. T stands for k, t, p or f.</p><p>The smaller disc covers the inner row. The outer letters stay visible.</p></div></div>
+<div class="paper" id="paperTop"></div></div>
+<dialog style="padding:6px;border:0;max-height:96vh;background:#f5f1e7"><button style="position:sticky;top:0;display:block;margin-left:auto" onclick="this.parentElement.close()">Close</button><img style="display:block;width:min(87vw,950px)" alt="Full folio"></dialog>
+<script>
+const {ring,c,e}=@@DATA@@;
+const el=id=>document.getElementById(id);
+const topdisc=el('rotor').querySelector('svg').cloneNode(true);
+topdisc.querySelector('mask').id='paperHoles';topdisc.querySelector('[mask]').setAttribute('mask','url(#paperHoles)');
+el('paperTop').append(topdisc);
+el('paperTop').insertAdjacentHTML('beforeend','<div><h3>2 &nbsp; Turning disc</h3><p>Cut out the smaller disc and both dashed windows. Keep the triangle as a pointer. Pierce the cross and fasten the discs together at their centers with a split pin.</p><p>Align the pointer with the opening of the upper line. The windows reveal two candidates for the next opening.</p><p>Check that o reveals q and s. The wheel offers preferences, with many exceptions.</p></div>');
+function select(i){
+ const a=(i+1)%7,b=(i+5)%7,n=c[i].reduce((x,y)=>x+y),k=c[i][a]+c[i][b];
+ el('current').textContent=ring[i];el('rotor').style.transform='rotate('+i*360/7+'deg)';
+ el('next').textContent=ring[i]+' → '+ring[a]+' or '+ring[b];
+ el('summary').textContent='Of '+n+' pairs beginning with '+ring[i]+', the next opening falls in a window '+k+' times ('+(100*k/n).toFixed(1)+'%).';
+ el('matrix').innerHTML=ring.map((s,j)=>'<tr class="'+([a,b].includes(j)?'lit':'')+'"><td>'+s+'</td><td>'+c[i][j]+'</td><td>'+e[i][j].toFixed(1)+'</td><td>'+(c[i][j]/e[i][j]).toFixed(2)+'×</td></tr>').join('');
+ Array.from(el('buttons').children).forEach((x,j)=>{x.className=i===j?'active':'';x.setAttribute('aria-pressed',i===j)});
+}
+ring.forEach((s,i)=>{let btn=document.createElement('button');btn.textContent=s;btn.onclick=()=>select(i);el('buttons').appendChild(btn)});select(1);
+document.querySelectorAll('.scan').forEach(box=>{box.tabIndex=0;box.style.cursor='zoom-in';box.setAttribute('role','button');box.setAttribute('aria-label','View full '+box.previousElementSibling.textContent);box.onclick=()=>{const d=document.querySelector('dialog');d.querySelector('img').src=box.firstChild.src;d.showModal()};box.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();box.click()}}});
+</script></html>

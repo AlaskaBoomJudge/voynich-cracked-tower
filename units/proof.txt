@@ -1,0 +1,125 @@
+
+planted: gain in bits for each use, looking back 1 | 2, and swap share against ordinary letters
+  Pliny   n->irr    uses  4043  +4.27 | +1.09   swap 1.29
+  German  l->haa    uses  2205  +4.13 | +1.79   swap 0.92
+  German  s->ehh    uses  2990  +3.94 | +1.40   swap 1.68
+  Caesar  t->iaa    uses  3924  +3.52 | +1.55   swap 0.64
+  Italian c->tll    uses  2432  +3.44 | +1.75   swap 1.21
+  Caesar  r->enn    uses  3241  +3.33 | +1.65   swap 0.12
+  Pliny   m->rtt    uses  3268  +3.30 | +1.54   swap 1.21
+  Italian r->itt    uses  3509  +2.89 | +1.51   swap 0.36
+  Caesar  m->nss    uses  2628  +2.73 | +1.83   swap 2.00
+  Pliny   u->ess    uses  5016  +2.73 | +2.14   swap 0.49
+  Pliny   d->oo     uses  1816  +2.49 | +1.26   swap 1.12
+  Italian o->enn    uses  5007  +2.42 | +1.59   swap 1.32
+  German  r->ntt    uses  3615  +2.28 | +1.32   swap 1.57
+  Italian s->aa     uses  2888  +2.26 | +1.25   swap 0.77
+  German  d->ii     uses  2667  +2.24 | +1.61   swap 2.95
+  Caesar  p->oo     uses  1399  +2.02 | +1.78   swap 0.27
+  German  a->ss     uses  3206  +1.83 | +1.44   swap 1.57
+  German  u->ss     uses  2196  +1.78 | +1.94   swap 1.92
+  Italian d->rr     uses  2373  +1.73 | +1.04   swap 3.33
+  German  l->ha     uses  2489  +1.70 | +1.18   swap 0.93
+  German  i->rr     uses  4198  +1.68 | +1.47   swap 1.15
+  Pliny   n->ir     uses  4138  +1.67 | +0.95   swap 1.27
+  Italian u->ss     uses  1878  +1.49 | +1.83   swap 0.80
+  Caesar  u->tt     uses  4063  +1.43 | +1.79   swap 0.43
+  Italian c->tl     uses  2432  +1.33 | +1.45   swap 1.21
+  German  s->eh     uses  3185  +1.29 | +1.17   swap 1.53
+  Caesar  t->ia     uses  4265  +1.27 | +1.09   swap 0.61
+  Caesar  r->aa     uses  3259  +1.27 | +1.32   swap 0.13
+  Italian r->nn     uses  3550  +1.14 | +1.13   swap 0.37
+  Caesar  c->rr     uses  1857  +1.13 | +1.48   swap 0.67
+  Caesar  o->uu     uses  2861  +1.12 | +2.13   swap 0.95
+  Caesar  s->rr     uses  3936  +1.10 | +1.52   swap 1.48
+  Italian r->it     uses  4024  +1.05 | +1.09   swap 0.44
+  Italian a->oo     uses  5759  +1.04 | +0.93   swap 2.29
+  Pliny   c->nn     uses  2805  +1.03 | +1.09   swap 0.76
+  Pliny   n->ss     uses  4242  +1.03 | +0.97   swap 1.15
+  Pliny   a->uu     uses  5803  +1.01 | +0.94   swap 1.18
+  Pliny   u->es     uses  5579  +0.97 | +1.51   swap 0.77
+  German  m->dd     uses  1644  +0.95 | +1.89   swap 2.39
+  Italian o->en     uses  5611  +0.93 | +1.05   swap 1.37
+  Pliny   t->nn     uses  4772  +0.91 | +0.75   swap 1.40
+  Pliny   o->aa     uses  3852  +0.90 | +1.11   swap 1.41
+  Caesar  r->en     uses  3770  +0.81 | +1.20   swap 0.22
+  German  s->tt     uses  3210  +0.76 | +0.93   swap 1.72
+  Italian l->rr     uses  3962  +0.72 | +1.75   swap 2.34
+  Pliny   m->rt     uses  3422  +0.58 | +1.31   swap 1.09
+  Caesar  m->ns     uses  2769  +0.56 | +1.32   swap 1.86
+  German  r->nt     uses  3824  +0.35 | +1.05   swap 1.47
+
+real double: gain in bits for each use, looking back 1 | 2, and swap share against ordinary letters
+  German  ss        uses   104  +3.49 | +2.60   swap 0.98
+  German  mm        uses   106  +3.41 | +2.21   swap 0.33
+  Italian ff        uses    63  +3.30 | +1.17   swap 0.09
+  Italian pp        uses    96  +3.26 | +2.11   swap 0.18
+  Caesar  ss        uses   410  +2.69 | +2.23   swap 0.31
+  Italian cc        uses   100  +2.60 | +2.84   swap 0.11
+  Pliny   ss        uses   199  +2.53 | +1.60   swap 0.16
+  German  nn        uses   228  +2.51 | +2.32   swap 1.81
+  Italian ss        uses   336  +2.47 | +1.25   swap 1.22
+  German  tt        uses   218  +2.36 | +1.18   swap 1.20
+  Italian nn        uses    89  +2.14 | +2.63   swap 0.25
+  Italian ll        uses   614  +2.14 | +0.80   swap 2.67
+  German  ll        uses   234  +2.02 | +1.62   swap 1.40
+  Italian tt        uses   329  +1.91 | +1.65   swap 0.17
+  Caesar  ll        uses   213  +1.37 | +2.99   swap 0.40
+  Pliny   ll        uses   264  +1.35 | +2.05   swap 0.81
+  German  rr        uses    75  +0.52 | +0.94   swap 0.30
+
+real tight group: gain in bits for each use, looking back 1 | 2, and swap share against ordinary letters
+  Pliny   que       uses   346  +5.47 | +2.25   swap 1.48
+  Pliny   tur       uses   334  +5.22 | +2.13   swap 1.62
+  Caesar  que       uses   270  +4.79 | +2.54   swap 1.68
+  Italian que       uses   157  +3.75 | +2.57   swap 1.90
+  German  ein       uses   674  +3.68 | +2.47   swap 2.50
+  Caesar  tur       uses   177  +3.57 | +1.86   swap 0.89
+  Italian gli       uses   115  +3.56 | +3.12   swap 4.20
+  Italian ei        uses    86  +3.36 | +0.17   swap 5.42
+  Italian ent       uses   302  +3.28 | +2.01   swap 0.31
+  Pliny   qu        uses   943  +2.86 | +0.90   swap 1.67
+  Caesar  ei        uses    69  +2.63 | +1.68   swap 4.97
+  German  ck        uses   112  +2.60 | +1.38   swap 0.63
+  German  ie        uses   789  +2.54 | +1.66   swap 2.42
+  Pliny   ei        uses   123  +2.44 | +1.38   swap 4.36
+  Caesar  us        uses   543  +2.38 | +0.95   swap 1.41
+  Caesar  qu        uses   855  +2.35 | +0.87   swap 1.99
+  Italian en        uses   616  +2.18 | +1.71   swap 0.12
+  Italian qu        uses   317  +2.14 | +1.05   swap 3.56
+  German  ei        uses  1158  +2.12 | +1.80   swap 1.03
+  German  di        uses   342  +2.09 | +0.83   swap 3.27
+  German  us        uses   177  +2.04 | +0.86   swap 1.66
+  Caesar  ae        uses   341  +1.97 | +3.07   swap 1.95
+  Italian che       uses   269  +1.78 | +0.64   swap 4.74
+  Caesar  um        uses   972  +1.75 | +0.82   swap 2.99
+  Pliny   um        uses  1039  +1.65 | +0.58   swap 2.57
+  Pliny   us        uses   814  +1.59 | +0.70   swap 1.44
+  Italian er        uses   882  +1.49 | +1.83   swap 1.14
+  Caesar  ent       uses   277  +1.25 | +1.30   swap 1.76
+  Caesar  en        uses   530  +1.24 | +1.37   swap 0.90
+  Caesar  ie        uses   134  +1.22 | +1.03   swap 1.21
+  German  sch       uses   381  +1.13 | +3.43   swap 0.42
+  Pliny   en        uses   774  +1.10 | +1.66   swap 0.74
+  Pliny   ae        uses   503  +1.09 | +1.41   swap 2.94
+  Italian ie        uses   157  +1.07 | +1.30   swap 0.36
+  German  um        uses   108  +1.06 | +0.71   swap 2.50
+  Pliny   ie        uses   146  +1.05 | +1.48   swap 0.27
+  Caesar  er        uses  1109  +1.05 | +1.76   swap 0.34
+  Pliny   di        uses   474  +0.93 | +1.64   swap 0.41
+  German  en        uses  1993  +0.91 | +0.74   swap 1.42
+  Pliny   er        uses   985  +0.90 | +1.64   swap 0.41
+  Italian ch        uses   388  +0.89 | +0.48   swap 3.26
+  Caesar  di        uses   338  +0.86 | +1.54   swap 0.74
+  German  ch        uses  1723  +0.78 | +1.00   swap 1.54
+  German  er        uses  1841  +0.75 | +0.79   swap 1.22
+  Italian di        uses   847  +0.65 | +1.06   swap 2.79
+  Pliny   ent       uses   281  +0.61 | +1.90   swap 0.49
+  Pliny   ch        uses    90  +0.39 | +0.87   swap 0.15
+  German  che       uses   271  -0.46 | +1.72   swap 0.36
+chance a planted letter scores above a real double : [0.3, 0.28, 0.72] (back 1, back 2, swap)
+chance a planted letter scores above a real tight group : [0.47, 0.51, 0.39] (back 1, back 2, swap)
+
+real	0m57.901s
+user	0m0.000s
+sys	0m0.000s

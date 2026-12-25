@@ -1,0 +1,40 @@
+ZL stage 0
+3 strata 1 n 26073 movable 16881 pairs/types 86 vs 67.02 [50,84] p+0.0160 p-0.9860 68 vs 55.94 [43,70] p+0.0560 p-0.9640 
+4 strata 1 n 22111 movable 1520 pairs/types 0 vs 0.46 [0,2] p+1.0000 p-0.5760 0 vs 0.46 [0,2] p+1.0000 p-0.5760 
+5 strata 1 n 18280 movable 10790 pairs/types 0 vs 0.01 [0,0] p+1.0000 p-0.9920 0 vs 0.01 [0,0] p+1.0000 p-0.9920 
+ZL stage 1
+3 strata 1 n 26073 movable 18328 pairs/types 182 vs 170.48 [142,200] p+0.2580 p-0.7600 129 vs 128.15 [108,148] p+0.4960 p-0.5580 
+4 strata 1 n 22111 movable 2457 pairs/types 2 vs 2.62 [1,5] p+0.8320 p-0.4820 2 vs 2.62 [1,5] p+0.8320 p-0.4820 
+5 strata 1 n 18280 movable 11980 pairs/types 0 vs 0.03 [0,1] p+1.0000 p-0.9700 0 vs 0.03 [0,1] p+1.0000 p-0.9700 
+ZL stage 4
+3 strata 1 n 26073 movable 19475 pairs/types 994 vs 933.40 [858,1010] p+0.0620 p-0.9440 438 vs 414.52 [385,447] p+0.0700 p-0.9440 
+3 strata 0 n 26073 movable 21096 pairs/types 994 vs 949.92 [878,1040] p+0.1267 p-0.8867 438 vs 419.79 [389,449] p+0.1333 p-0.8833 
+4 strata 1 n 22111 movable 4472 pairs/types 20 vs 19.85 [11,29] p+0.5200 p-0.5580 17 vs 17.07 [10,24] p+0.5600 p-0.5440 
+4 strata 0 n 22111 movable 6131 pairs/types 20 vs 21.20 [12,31] p+0.5967 p-0.4833 17 vs 17.38 [10,25] p+0.5900 p-0.5467 
+5 strata 1 n 18280 movable 12957 pairs/types 0 vs 0.54 [0,2] p+1.0000 p-0.5700 0 vs 0.54 [0,2] p+1.0000 p-0.5700 
+5 strata 0 n 18280 movable 14406 pairs/types 0 vs 0.51 [0,2] p+1.0000 p-0.6133 0 vs 0.49 [0,2] p+1.0000 p-0.6133 
+ZL join True deep
+3 strata 1 n 23667 movable 16563 pairs/types 614 vs 591.84 [529,674] p+0.2450 p-0.7750 274 vs 270.55 [250,295] p+0.3650 p-0.6700 
+4 strata 1 n 19723 movable 3143 pairs/types 10 vs 10.79 [5,18] p+0.6150 p-0.5050 7 vs 8.32 [4,13] p+0.7500 p-0.3600 
+5 strata 1 n 15952 movable 10437 pairs/types 0 vs 0.17 [0,1] p+1.0000 p-0.8450 0 vs 0.17 [0,1] p+1.0000 p-0.8450 
+IT join False deep
+3 strata 1 n 25788 movable 19068 pairs/types 947 vs 908.41 [831,998] p+0.1700 p-0.8400 406 vs 398.50 [371,427] p+0.3150 p-0.7200 
+4 strata 1 n 21847 movable 4259 pairs/types 15 vs 18.69 [10,28] p+0.8000 p-0.2700 12 vs 14.55 [8,21] p+0.8250 p-0.2600 
+5 strata 1 n 18026 movable 12569 pairs/types 0 vs 0.38 [0,2] p+1.0000 p-0.7100 0 vs 0.36 [0,2] p+1.0000 p-0.7100 
+RF join False deep
+3 strata 1 n 25966 movable 19070 pairs/types 996 vs 933.05 [849,1010] p+0.0650 p-0.9400 431 vs 406.39 [379,435] p+0.0550 p-0.9550 
+4 strata 1 n 22036 movable 4344 pairs/types 16 vs 18.76 [12,27] p+0.7650 p-0.3150 15 vs 16.28 [10,23] p+0.7000 p-0.4250 
+5 strata 1 n 18229 movable 12738 pairs/types 0 vs 0.46 [0,2] p+1.0000 p-0.6500 0 vs 0.45 [0,2] p+1.0000 p-0.6500 
+Pliny deep
+3 strata 1 n 26456 movable 17333 pairs/types 539 vs 441.27 [399,491] p+0.0050 p-1.0000 317 vs 271.72 [251,298] p+0.0050 p-1.0000 
+4 strata 1 n 22538 movable 2290 pairs/types 8 vs 7.33 [4,11] p+0.4550 p-0.7500 8 vs 7.05 [4,10] p+0.3950 p-0.7950 
+Caesar deep
+3 strata 1 n 26456 movable 17251 pairs/types 561 vs 446.72 [394,497] p+0.0050 p-1.0000 300 vs 263.03 [239,287] p+0.0100 p-0.9950 
+4 strata 1 n 22538 movable 2187 pairs/types 10 vs 8.10 [5,12] p+0.2500 p-0.9050 10 vs 7.79 [5,11] p+0.1800 p-0.9650 
+cite1 deep
+3 strata 1 n 26456 movable 17143 pairs/types 288 vs 322.69 [270,378] p+0.9200 p-0.0900 159 vs 160.84 [140,178] p+0.5800 p-0.4650 
+4 strata 1 n 22538 movable 1807 pairs/types 1 vs 3.15 [1,6] p+1.0000 p-0.1150 1 vs 2.95 [1,5] p+1.0000 p-0.1150 
+Latin Pliny raw
+3 strata 1 n 26456 movable 11603 pairs/types 313 vs 206.98 [182,237] p+0.0050 p-1.0000 150 vs 104.61 [92,116] p+0.0050 p-1.0000 
+4 strata 1 n 22538 movable 999 pairs/types 13 vs 11.30 [9,13] p+0.1350 p-0.9850 11 vs 9.30 [7,11] p+0.1350 p-0.9850 
+5 strata 1 n 18723 movable 7152 pairs/types 0 vs 0.17 [0,1] p+1.0000 p-0.8400 0 vs 0.17 [0,1] p+1.0000 p-0.8400 

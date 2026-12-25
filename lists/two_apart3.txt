@@ -1,0 +1,12 @@
+
+ZL real: 1 apart +0.84  2 apart +2.50  3 apart +1.25  4 apart +1.34   class info 0.702
+  kind rules x0.00, look-alike dislike  0.3: 1 apart +0.53 ± 0.13  2 apart +1.48 ± 0.11  3 apart +1.39 ± 0.15  4 apart +1.22 ± 0.17   class info 0.460
+  kind rules x0.25, look-alike dislike  0.1: 1 apart +1.22 ± 0.13  2 apart +1.37 ± 0.15  3 apart +1.16 ± 0.15  4 apart +1.00 ± 0.21   class info 0.531
+  kind rules x0.50, look-alike dislike  0.3: 1 apart +0.65 ± 0.10  2 apart +1.67 ± 0.17  3 apart +1.31 ± 0.17  4 apart +1.13 ± 0.19   class info 0.636
+  kind rules x1.00, look-alike dislike  0.3: 1 apart +0.81 ± 0.15  2 apart +1.86 ± 0.10  3 apart +1.11 ± 0.23  4 apart +0.86 ± 0.18   class info 0.850
+
+IT real: 1 apart +0.86  2 apart +2.67  3 apart +1.26  4 apart +1.33   class info 0.659
+  kind rules x0.00, look-alike dislike  0.1: 1 apart +1.14 ± 0.14  2 apart +1.37 ± 0.14  3 apart +1.25 ± 0.12  4 apart +1.25 ± 0.11   class info 0.448
+  kind rules x0.25, look-alike dislike  0.3: 1 apart +0.54 ± 0.13  2 apart +1.74 ± 0.16  3 apart +1.46 ± 0.18  4 apart +1.37 ± 0.19   class info 0.506
+  kind rules x0.50, look-alike dislike  0.1: 1 apart +1.19 ± 0.12  2 apart +1.65 ± 0.18  3 apart +1.20 ± 0.15  4 apart +1.09 ± 0.14   class info 0.606
+  kind rules x1.00, look-alike dislike  0.3: 1 apart +0.79 ± 0.07  2 apart +2.16 ± 0.14  3 apart +1.04 ± 0.17  4 apart +1.07 ± 0.17   class info 0.805

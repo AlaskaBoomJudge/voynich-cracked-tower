@@ -1,0 +1,50 @@
+CATEGORY. Extra agreement between members of one page over members of other pages in the section.
+A category language predicts labels (names of one kind of thing) agree MORE than the page's ordinary words.
+ zodiac: 12 pages, 252 labels
+   first sign (undone)  labels +0.059 (z +6.6)
+   first tall/bench     labels +0.033 (z +3.6)
+   prefix               labels -0.011 (z -0.9)
+   e length             labels +0.067 (z +6.0)
+   i length             labels +0.031 (z +2.8)
+   vowel a or e         labels +0.147 (z +15.5)
+   ending               labels +0.008 (z +1.4)
+ pharma: 13 pages, 202 labels
+   first sign (undone)  labels +0.019 (z +2.1)  ordinary words on the same 13 pages +0.018 ± 0.012, labels there +0.019
+   first tall/bench     labels +0.035 (z +3.2)  ordinary words on the same 13 pages +0.023 ± 0.015, labels there +0.035
+   prefix               labels +0.014 (z +0.9)  ordinary words on the same 13 pages +0.019 ± 0.014, labels there +0.014
+   e length             labels +0.003 (z +0.1)  ordinary words on the same 13 pages +0.004 ± 0.012, labels there +0.003
+   i length             labels +0.016 (z +0.9)  ordinary words on the same 13 pages +0.016 ± 0.018, labels there +0.016
+   vowel a or e         labels +0.002 (z +0.2)  ordinary words on the same 13 pages +0.017 ± 0.015, labels there +0.002
+   ending               labels -0.008 (z -1.6)  ordinary words on the same 13 pages +0.028 ± 0.012, labels there -0.008
+ bath: 7 pages, 87 labels
+   first sign (undone)  labels +0.013 (z +0.8)  ordinary words on the same 7 pages +0.007 ± 0.020, labels there +0.013
+   first tall/bench     labels +0.055 (z +2.4)  ordinary words on the same 7 pages +0.003 ± 0.021, labels there +0.055
+   prefix               labels -0.015 (z -0.5)  ordinary words on the same 7 pages +0.001 ± 0.021, labels there -0.015
+   e length             labels +0.006 (z +0.1)  ordinary words on the same 7 pages +0.016 ± 0.027, labels there +0.006
+   i length             labels +0.023 (z +0.8)  ordinary words on the same 7 pages +0.020 ± 0.032, labels there +0.023
+   vowel a or e         labels +0.019 (z +0.8)  ordinary words on the same 7 pages +0.007 ± 0.028, labels there +0.019
+   ending               labels -0.003 (z -0.2)  ordinary words on the same 7 pages +0.002 ± 0.018, labels there -0.003
+ astro: 4 pages, 66 labels
+   first sign (undone)  labels -0.005 (z -0.3)
+   first tall/bench     labels -0.004 (z -0.1)
+   prefix               labels +0.092 (z +2.2)
+   e length             labels -0.039 (z -1.1)
+   i length             labels -0.033 (z -1.1)
+   vowel a or e         labels +0.037 (z +1.6)
+   ending               labels +0.023 (z +1.6)
+
+NUMBERS 1. Thirty degrees per sign would mean the same labels come round again in each sign.
+   218 different labels over 12 panels, 252 tokens; 22 occur in 2+ panels, 0 in half of them. Top: [('otaly', 4), ('okal', 3), ('oky', 3), ('okeody', 3), ('okaram', 2), ('otaldar', 2)]
+   repeats inside one panel: 7 (numbers 1-30 would give 0)
+NUMBERS 2. Counting means the leading part changes slowly along a ring. Agreement of neighbours, shuffled within ring run
+   first sign (undone)  79 vs 73.4 ± 5.5  z +1.0
+   first tall/bench     74 vs 70.5 ± 5.6  z +0.6
+   prefix               153 vs 157.2 ± 4.7  z -0.9
+   e length             130 vs 131.0 ± 5.7  z -0.2
+   i length             185 vs 186.4 ± 3.6  z -0.4
+   vowel a or e         111 vs 112.3 ± 5.4  z -0.2
+   ending               19 vs 18.8 ± 3.6  z +0.1
+NUMBERS 3. Repeated strokes in running text (a tally should fall: one, then two, then three)
+   i {1: 2400, 2: 4051, 3: 172, 4: 1}
+   e {1: 9122, 2: 3941, 3: 350, 4: 6}
+NUMBERS 4. Kinds of word: how many different words in 28,000?   6025

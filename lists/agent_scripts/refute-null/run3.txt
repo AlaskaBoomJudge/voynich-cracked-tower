@@ -1,0 +1,16 @@
+=== base lam 35: held-out gain 3597.7 nats  (289s)
+x1.0
+   real      1: -0.57                 2: +1.24                 3: +0.14                 4: +0.40                 5: -0.22               
+   model     1: -0.63 ± 0.12          2: +0.70 ± 0.17          3: +0.16 ± 0.22          4: +0.20 ± 0.20          5: +0.08 ± 0.24        
+   real-model1: +0.06 [-0.19,+0.30]  2: +0.55 [+0.19,+0.91]  3: -0.02 [-0.42,+0.38]  4: +0.20 [-0.15,+0.58]  5: -0.30 [-0.78,+0.19]
+   unexplained share of 2-apart: 0.44 [0.21,0.58]   z vs model draws 3.2
+   neighbour info real / model: right-left 0.561 / 0.464±0.006; fl-fl 0.703 / 0.627±0.005; kind-kind 0.058 / 0.050±0.002; l1-f1 0.235 / 0.169±0.004
+   kind  I(two back ; word | between): real 0.0489  model 0.0435 ± 0.0022 (max 0.0479) z +2.5    I(two back; word): real 0.0238 model 0.0203 ± 0.0017 z +2.1
+   f1    I(two back ; word | between): real 0.1929  model 0.1868 ± 0.0045 (max 0.1970) z +1.4    I(two back; word): real 0.0501 model 0.0440 ± 0.0027 z +2.2
+   l1    I(two back ; word | between): real 0.0619  model 0.0614 ± 0.0020 (max 0.0675) z +0.2    I(two back; word): real 0.0234 model 0.0218 ± 0.0013 z +1.2
+   fl    I(two back ; word | between): real 1.8995  model 1.9797 ± 0.0110 (max 2.0033) z -7.3    I(two back; word): real 0.5046 model 0.4937 ± 0.0055 z +2.0
+Traceback (most recent call last):
+  File "PROJECT\AppData\Local\Temp\claude\5ace7cd52e6b76f1\b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5\scratchpad\attack2\refute-null\run3.py", line 12, in <module>
+    for z,l in ((0,"x1.0"),(2,"x1.3")): parts=[g for r in R for g in r[z]]; report(l,parts); infos(parts,30); _ids.clear()
+                                                                                                              ^^^^
+NameError: name '_ids' is not defined

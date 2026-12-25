@@ -1,0 +1,90 @@
+ZL False
+panel end>start
+1 7827 14 369 vs 790.80 shuffle 795.888 749.95 837.05 0.001 stretch 677.683 642.95 713.0 0.001
+   n>k n>l n>r n>t o>ch o>sh r>d r>l r>q r>r r>t s>d s>q y>a
+2 8799 11 75 vs 511.26 shuffle 517.948 485.0 552.0 0.001 stretch 430.884 398.95 462.0 0.001
+   n>k n>l n>r r>k r>l r>r r>t s>d s>k s>q y>a
+3 10019 13 215 vs 927.01 shuffle 928.925 884.95 977.0 0.001 stretch 849.66 808.95 891.0 0.001
+   d>d n>k n>l n>r n>t r>k r>l r>r r>t s>d s>k s>q y>a
+4 312 12 3 vs 16.72 shuffle 17.213 11.0 24.0 0.001 stretch 14.282 9.0 20.0 0.001
+   n>k n>l n>r n>t r>k r>l r>r r>t s>d s>k s>q y>a
+5 726 12 7 vs 40.76 shuffle 41.591 32.0 51.0 0.001 stretch 34.45 26.95 42.05 0.001
+   n>k n>l n>r n>t r>k r>l r>r r>t s>d s>k s>q y>a
+panel last>head
+1 7827 8 156 vs 323.32 shuffle 320.053 292.0 348.0 0.001 stretch 279.91 260.0 302.0 0.001
+2 8799 5 22 vs 179.12 shuffle 179.596 160.0 200.0 0.001 stretch 154.665 137.0 173.0 0.001
+3 10019 5 90 vs 353.22 shuffle 353.265 326.0 380.0 0.001 stretch 325.783 300.95 352.0 0.001
+4 312 5 1 vs 2.38 shuffle 2.332 0.0 5.0 0.28 stretch 2.338 0.0 5.0 0.253
+5 726 5 0 vs 10.03 shuffle 9.862 5.0 15.0 0.001 stretch 8.394 5.0 13.0 0.001
+panel head>head
+1 7827 0 0 vs 0.00 shuffle 0.0 0.0 0.0 1.0 stretch 0.0 0.0 0.0 1.0
+2 8799 0 0 vs 0.00 shuffle 0.0 0.0 0.0 1.0 stretch 0.0 0.0 0.0 1.0
+3 10019 0 0 vs 0.00 shuffle 0.0 0.0 0.0 1.0 stretch 0.0 0.0 0.0 1.0
+4 312 0 0 vs 0.00 shuffle 0.0 0.0 0.0 1.0 stretch 0.0 0.0 0.0 1.0
+5 726 0 0 vs 0.00 shuffle 0.0 0.0 0.0 1.0 stretch 0.0 0.0 0.0 1.0
+panel tail2>head
+1 7827 11 32 vs 91.44 shuffle 91.745 76.0 110.0 0.001 stretch 73.294 60.0 86.0 0.001
+2 8799 8 15 vs 130.63 shuffle 130.419 111.95 148.05 0.001 stretch 110.6 95.0 127.0 0.001
+3 10019 9 69 vs 304.88 shuffle 304.404 278.0 332.0 0.001 stretch 269.302 246.0 294.0 0.001
+4 312 14 0 vs 2.70 shuffle 2.748 0.0 6.0 0.049 stretch 2.152 0.0 5.0 0.076
+5 726 14 0 vs 12.11 shuffle 12.146 6.95 18.0 0.001 stretch 9.84 5.0 15.0 0.001
+panel last>front2
+1 7827 14 93 vs 174.57 shuffle 172.843 151.0 196.05 0.001 stretch 152.617 135.0 171.0 0.001
+2 8799 7 6 vs 83.63 shuffle 83.727 69.0 99.0 0.001 stretch 74.794 62.0 87.0 0.001
+3 10019 2 8 vs 32.84 shuffle 33.36 24.95 44.0 0.001 stretch 29.667 22.0 38.0 0.001
+4 312 12 0 vs 1.44 shuffle 1.483 0.0 4.0 0.18 stretch 1.785 0.0 4.0 0.106
+5 726 12 1 vs 7.76 shuffle 7.793 4.0 13.0 0.003 stretch 6.295 3.0 10.0 0.001
+ZL True
+panel end>start
+1 7142 11 275 vs 512.73 shuffle 518.714 484.95 548.0 0.005 stretch 447.216 418.75 471.05 0.005
+   n>k n>l n>r n>t o>sh r>d r>l r>q r>r s>d y>a
+2 8116 5 41 vs 273.74 shuffle 276.683 253.0 303.0 0.005 stretch 224.553 205.9 246.05 0.005
+   n>k n>l n>r s>d y>a
+3 9192 11 207 vs 742.92 shuffle 745.075 709.95 783.0 0.005 stretch 676.824 644.0 711.25 0.005
+   d>d n>k n>l n>r n>t r>k r>l r>r r>t s>q y>a
+4 298 10 3 vs 14.42 shuffle 15.307 9.95 21.0 0.005 stretch 13.256 8.0 19.05 0.005
+   n>k n>l n>r n>t r>l r>r s>d s>k s>q y>a
+5 668 10 6 vs 26.18 shuffle 26.427 18.95 35.0 0.005 stretch 25.452 18.95 31.0 0.005
+   n>k n>l n>r n>t r>l r>r s>d s>k s>q y>a
+panel last>head
+1 7142 5 64 vs 113.36 shuffle 113.482 96.95 131.05 0.005 stretch 104.0 90.0 120.1 0.005
+2 8116 2 8 vs 81.90 shuffle 81.302 66.95 97.05 0.005 stretch 69.04 55.0 84.0 0.005
+3 9192 4 80 vs 293.72 shuffle 294.156 271.95 319.05 0.005 stretch 267.055 245.95 288.0 0.005
+4 298 4 0 vs 0.58 shuffle 0.503 0.0 2.0 0.56 stretch 0.844 0.0 2.05 0.36
+5 668 4 0 vs 5.74 shuffle 5.809 2.0 10.0 0.005 stretch 4.759 1.95 8.0 0.005
+IT False
+panel end>start
+1 7941 12 301 vs 607.11 shuffle 612.176 577.95 654.45 0.005 stretch 521.849 495.95 549.05 0.005
+   n>k n>l n>p n>r n>t o>sh r>d r>l r>q r>r s>d y>a
+2 8913 8 57 vs 385.55 shuffle 391.704 367.0 418.1 0.005 stretch 323.467 297.95 349.05 0.005
+   n>k n>l n>r r>k r>t s>d s>k y>a
+3 10228 11 216 vs 910.80 shuffle 912.714 856.0 967.15 0.005 stretch 833.467 793.75 872.25 0.005
+   n>k n>l n>r n>t r>k r>l r>r r>t s>d s>q y>a
+4 306 13 3 vs 14.05 shuffle 13.769 8.0 20.0 0.005 stretch 11.387 6.95 16.0 0.005
+   n>k n>l n>p n>r n>t r>k r>l r>r r>t s>d s>k s>q y>a
+5 712 13 7 vs 40.39 shuffle 41.402 31.95 52.05 0.005 stretch 34.573 26.95 42.0 0.005
+   n>k n>l n>p n>r n>t r>k r>l r>r r>t s>d s>k s>q y>a
+panel last>head
+1 7941 7 94 vs 182.06 shuffle 179.719 156.9 202.0 0.005 stretch 163.588 146.95 181.05 0.005
+2 8913 2 8 vs 83.13 shuffle 82.879 70.9 97.05 0.005 stretch 72.945 58.0 89.0 0.005
+3 10228 4 89 vs 329.28 shuffle 326.905 297.95 357.0 0.005 stretch 299.94 278.0 325.0 0.005
+4 306 4 0 vs 1.06 shuffle 1.0 0.0 3.0 0.285 stretch 1.106 0.0 3.0 0.265
+5 712 4 0 vs 6.61 shuffle 6.779 3.0 12.0 0.005 stretch 4.925 2.0 8.0 0.005
+RF False
+panel end>start
+1 7945 12 319 vs 642.39 shuffle 652.141 614.85 692.0 0.005 stretch 558.332 526.9 587.05 0.005
+   n>k n>l n>r n>t o>sh r>d r>l r>q r>r s>d s>q y>a
+2 9056 10 92 vs 511.57 shuffle 519.513 491.0 551.05 0.005 stretch 439.683 409.95 474.1 0.005
+   n>k n>l n>r n>t r>k r>t s>d s>k s>q y>a
+3 10324 13 253 vs 989.54 shuffle 988.759 938.95 1031.25 0.005 stretch 904.869 864.95 946.0 0.005
+   d>d n>k n>l n>r n>t r>k r>l r>r r>t s>d s>k s>q y>a
+4 303 13 4 vs 14.48 shuffle 15.085 10.0 20.05 0.005 stretch 13.92 8.0 19.05 0.005
+   n>k n>l n>p n>r n>t r>k r>l r>r r>t s>d s>k s>q y>a
+5 717 13 8 vs 39.69 shuffle 41.523 31.95 51.0 0.005 stretch 32.543 24.95 41.0 0.005
+   n>k n>l n>p n>r n>t r>k r>l r>r r>t s>d s>k s>q y>a
+panel last>head
+1 7945 7 93 vs 172.98 shuffle 172.322 152.9 193.05 0.005 stretch 156.472 140.0 172.05 0.005
+2 9056 2 8 vs 82.47 shuffle 82.814 68.9 101.0 0.005 stretch 74.111 60.0 87.05 0.005
+3 10324 5 99 vs 349.30 shuffle 346.186 319.0 374.2 0.005 stretch 321.874 298.0 347.05 0.005
+4 303 5 1 vs 1.87 shuffle 1.724 0.0 4.0 0.465 stretch 1.633 0.0 3.05 0.45
+5 717 5 0 vs 8.87 shuffle 8.894 4.95 14.0 0.005 stretch 6.854 3.0 11.0 0.005

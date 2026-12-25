@@ -1,0 +1,40 @@
+== ZL
+all lines               margin   pairs  2603  same  222  expected  427.7  ratio 0.52  p(fewer) 0.0002  p(more) 1.0000
+lines cut by a drawing  margin   pairs   345  same   12  expected   41.2  ratio 0.29  p(fewer) 0.0002  p(more) 1.0000
+lines cut by a drawing  after    pairs   347  same   60  expected   65.0  ratio 0.92  p(fewer) 0.2334  p(more) 0.8230
+lines cut by a drawing  after2   pairs   254  same   41  expected   39.9  ratio 1.03  p(fewer) 0.6311  p(more) 0.4486
+lines cut by a drawing  before   pairs   336  same   61  expected   61.3  ratio 1.00  p(fewer) 0.5181  p(more) 0.5594
+  language A            margin   pairs   234  same    5  expected   27.5  ratio 0.18  p(fewer) 0.0002  p(more) 1.0000
+  language A            after    pairs   236  same   39  expected   45.6  ratio 0.86  p(fewer) 0.0987  p(more) 0.9338
+  language A            after2   pairs   154  same   22  expected   22.5  ratio 0.98  p(fewer) 0.5016  p(more) 0.6166
+  language A            before   pairs   228  same   42  expected   45.7  ratio 0.92  p(fewer) 0.2382  p(more) 0.8288
+  language B            margin   pairs   109  same    7  expected   13.5  ratio 0.52  p(fewer) 0.0222  p(more) 0.9933
+  language B            after    pairs   109  same   21  expected   18.9  ratio 1.11  p(fewer) 0.7818  p(more) 0.3209
+  language B            after2   pairs    98  same   18  expected   16.3  ratio 1.11  p(fewer) 0.7666  p(more) 0.3407
+  language B            before   pairs   106  same   19  expected   15.7  ratio 1.21  p(fewer) 0.8820  p(more) 0.1872
+planted in 'after': ratio 0.34  found in 100% of tries
+planted in 'after': ratio 0.51  found in 100% of tries
+planted in 'after': ratio 0.63  found in 93% of tries
+planted in 'after': ratio 0.76  found in 45% of tries
+planted in 'after': ratio 0.86  found in 9% of tries
+margin's own ratio in these lines: 0.29
+== IT
+all lines               margin   pairs  2558  same  218  expected  421.4  ratio 0.52  p(fewer) 0.0002  p(more) 1.0000
+lines cut by a drawing  margin   pairs   353  same   11  expected   41.3  ratio 0.27  p(fewer) 0.0002  p(more) 1.0000
+lines cut by a drawing  after    pairs   350  same   61  expected   67.6  ratio 0.90  p(fewer) 0.1540  p(more) 0.8863
+lines cut by a drawing  after2   pairs   268  same   45  expected   44.4  ratio 1.01  p(fewer) 0.5959  p(more) 0.4839
+lines cut by a drawing  before   pairs   345  same   63  expected   57.9  ratio 1.09  p(fewer) 0.8455  p(more) 0.1985
+  language A            margin   pairs   246  same    5  expected   28.9  ratio 0.17  p(fewer) 0.0002  p(more) 1.0000
+  language A            after    pairs   243  same   42  expected   49.7  ratio 0.85  p(fewer) 0.0650  p(more) 0.9573
+  language A            after2   pairs   170  same   25  expected   26.8  ratio 0.93  p(fewer) 0.3662  p(more) 0.7393
+  language A            before   pairs   239  same   43  expected   43.4  ratio 0.99  p(fewer) 0.5201  p(more) 0.5686
+  language B            margin   pairs   105  same    6  expected   12.1  ratio 0.50  p(fewer) 0.0242  p(more) 0.9928
+  language B            after    pairs   105  same   19  expected   17.8  ratio 1.07  p(fewer) 0.7028  p(more) 0.4076
+  language B            after2   pairs    96  same   19  expected   16.6  ratio 1.14  p(fewer) 0.8223  p(more) 0.2684
+  language B            before   pairs   104  same   20  expected   14.6  ratio 1.37  p(fewer) 0.9678  p(more) 0.0642
+planted in 'after': ratio 0.35  found in 100% of tries
+planted in 'after': ratio 0.51  found in 100% of tries
+planted in 'after': ratio 0.64  found in 91% of tries
+planted in 'after': ratio 0.74  found in 55% of tries
+planted in 'after': ratio 0.86  found in 8% of tries
+margin's own ratio in these lines: 0.27

@@ -1,0 +1,40 @@
+
+== guide CA: 10 books, 1,158,999 words | scribe 1 has 10481 words | commonest: e de la que el en es del por las con a se o los et dela si y son lo non mas su esta
+hidden chirino_espejo_menor  97 words | same word in both halves 66% (luck 6, 99th 11) | of 64 agreed, 44 right
+hidden lapidario_alfonso_x   99 words | same word in both halves 43% (luck 4, 99th 9) | of 43 agreed, 25 right
+hidden lilio_medicina_gordo  95 words | same word in both halves 61% (luck 6, 99th 12) | of 58 agreed, 47 right
+hidden sevillana_medicina    95 words | same word in both halves 66% (luck 6, 99th 12) | of 63 agreed, 53 right
+hidden picatrix              99 words | same word in both halves 7% (luck 1, 99th 4) | of 7 agreed, 4 right
+same, scribe 1 size          83 words | same word in both halves 60% (luck 5, 99th 11) | of 50 agreed, 35 right
+Voynich ZL 23                100 words | same word in both halves 3% (luck 1, 99th 3)
+Voynich IT 23                98 words | same word in both halves 0% (luck 1, 99th 3)
+Voynich ZL scribe 1          90 words | same word in both halves 0% (luck 1, 99th 3)
+Voynich IT scribe 1          87 words | same word in both halves 0% (luck 1, 99th 2)
+wrong: latin herbarium       94 words | same word in both halves 6% (luck 1, 99th 4)
+wrong: italianmed crescenzi  98 words | same word in both halves 16% (luck 2, 99th 5)
+wrong: German gospels        99 words | same word in both halves 8% (luck 1, 99th 4)
+seam book 1 (ZL)             102 words | same word in both halves 0% (luck 1, 99th 4)
+seam book 2 (ZL)             103 words | same word in both halves 1% (luck 1, 99th 4)
+seam book 1 (IT)             101 words | same word in both halves 1% (luck 1, 99th 3)
+self-copying 1               86 words | same word in both halves 2% (luck 1, 99th 3)
+self-copying 2               100 words | same word in both halves 3% (luck 1, 99th 4)
+
+== guide LA: 9 books, 1,489,388 words | scribe 1 has 10481 words | commonest: et in est cum non ad ut quod ex si de qui quae sed uel a quam sunt per ab aut nec esse etiam eius
+hidden herbarium_egerton747  94 words | same word in both halves 13% (luck 2, 99th 5) | of 12 agreed, 4 right
+hidden michael_scot_liber_i  91 words | same word in both halves 8% (luck 1, 99th 4) | of 7 agreed, 4 right
+hidden platearius_practica   94 words | same word in both halves 13% (luck 1, 99th 4) | of 12 agreed, 12 right
+hidden torrella_imaginibus_  85 words | same word in both halves 22% (luck 2, 99th 7) | of 19 agreed, 17 right
+hidden bacon_secretum_secre  83 words | same word in both halves 16% (luck 2, 99th 6) | of 13 agreed, 7 right
+same, scribe 1 size          82 words | same word in both halves 13% (luck 2, 99th 5) | of 11 agreed, 4 right
+Voynich ZL 23                100 words | same word in both halves 2% (luck 0, 99th 2)
+Voynich IT 23                98 words | same word in both halves 1% (luck 0, 99th 1)
+Voynich ZL scribe 1          90 words | same word in both halves 1% (luck 1, 99th 3)
+Voynich IT scribe 1          87 words | same word in both halves 0% (luck 0, 99th 2)
+wrong: castilian chirino     97 words | same word in both halves 11% (luck 1, 99th 5)
+wrong: italianmed crescenzi  98 words | same word in both halves 4% (luck 1, 99th 4)
+wrong: German gospels        99 words | same word in both halves 1% (luck 1, 99th 2)
+seam book 1 (ZL)             102 words | same word in both halves 5% (luck 1, 99th 4)
+seam book 2 (ZL)             103 words | same word in both halves 0% (luck 1, 99th 4)
+seam book 1 (IT)             101 words | same word in both halves 1% (luck 0, 99th 2)
+self-copying 1               86 words | same word in both halves 1% (luck 0, 99th 2)
+self-copying 2               100 words | same word in both halves 1% (luck 1, 99th 3)

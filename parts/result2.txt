@@ -1,0 +1,10 @@
+cut shared by both texts; pieces paired right by wiring alone
+Latin medicine / herbal                      fit 0.44 right 42 of 48 (88%)  beginnings 13, middles 13, endings 16
+Latin medicine / stars                       fit 0.36 right 24 of 41 (59%)  beginnings 6, middles 6, endings 12
+Castilian medicine / stones                  fit 0.40 right 29 of 47 (62%)  beginnings 10, middles 6, endings 13
+Voynich B / B, alternate pages               fit 0.69 right 55 of 55 (100%)  beginnings 19, middles 19, endings 17
+Voynich A / A, alternate pages (half size)   fit 0.50 right 57 of 57 (100%)  beginnings 20, middles 19, endings 18
+Voynich A / Voynich B                        fit 0.37 right 31 of 48 (65%)  beginnings 14, middles 11, endings 6
+letter chain of B / another of B             fit 0.57 right 50 of 56 (89%)  beginnings 16, middles 18, endings 16
+letter chain of A / letter chain of B        fit 0.36 right 24 of 50 (48%)  beginnings 5, middles 11, endings 8
+self-copying onto Latin medicine, stars, Italian, German: [np.float64(0.25), np.float64(0.24), np.float64(0.24), np.float64(0.26)]

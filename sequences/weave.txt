@@ -1,0 +1,112 @@
+joined False
+same line CS 1408 Counter({('ch', 'ch'): 596, ('sh', 'ch'): 382, ('sh', 'sh'): 248, ('ch', 'sh'): 182})
+same line KT 1888 Counter({('k', 'k'): 880, ('k', 't'): 394, ('t', 't'): 310, ('t', 'k'): 304})
+literal triples CS 808 Counter({('ch', 'ch'): 322, ('sh', 'ch'): 234, ('sh', 'sh'): 142, ('ch', 'sh'): 110})
+literal triples KT 1094 Counter({('k', 'k'): 518, ('k', 't'): 228, ('t', 'k'): 182, ('t', 't'): 166})
+all three different remainders CS 1353 Counter({('ch', 'ch'): 569, ('sh', 'ch'): 382, ('sh', 'sh'): 220, ('ch', 'sh'): 182})
+all three different remainders KT 1770 Counter({('k', 'k'): 789, ('k', 't'): 394, ('t', 'k'): 304, ('t', 't'): 283})
+different endings CS 1309 Counter({('ch', 'ch'): 569, ('sh', 'ch'): 359, ('sh', 'sh'): 220, ('ch', 'sh'): 161})
+different endings KT 1711 Counter({('k', 'k'): 789, ('k', 't'): 360, ('t', 't'): 283, ('t', 'k'): 279})
+half None labels KT=K, ch/sh=C, observed windows, observed repeats, expected repeats, extra, % observed and expected
+four choices adjacent transitions fixed
+KKK 3447 2020 1961.7 +58.3 58.60 57.70
+KCK 2697 1670 1535.9 +134.1 61.92 58.13
+CKC 2145 1277 1220.6 +56.4 59.53 57.51
+CCC 1682 1053 995.9 +57.1 62.60 60.37
+alternating count, expected, central 95%, >=observed 2947 2756.45 [2693. 2818.] 0.002
+all count, expected, central 95%, >=observed 6020 5714.06 [5608. 5821.] 0.002
+family slots fixed only
+KKK 3447 2020 1961.7 +58.3 58.60 56.91
+KCK 2697 1670 1539.1 +130.9 61.92 57.07
+CKC 2145 1277 1236.4 +40.6 59.53 57.64
+CCC 1682 1053 998.8 +54.2 62.60 59.38
+alternating count, expected, central 95%, >=observed 2947 2775.54 [2714. 2833.] 0.002
+all count, expected, central 95%, >=observed 6020 5735.98 [5654. 5818.] 0.002
+family slots + each family transitions fixed
+KKK 3447 2020 1980.4 +39.6 58.60 57.45
+KCK 2697 1670 1636.5 +33.5 61.92 60.68
+CKC 2145 1277 1306.7 -29.7 59.53 60.92
+CCC 1682 1053 1006.0 +47.0 62.60 59.81
+alternating count, expected, central 95%, >=observed 2947 2943.21 [2886. 2993.] 0.426
+all count, expected, central 95%, >=observed 6020 5929.64 [5851. 6009.] 0.014
+half 0 labels KT=K, ch/sh=C, observed windows, observed repeats, expected repeats, extra, % observed and expected
+four choices adjacent transitions fixed
+KKK 1780 1039 1000.7 +38.3 58.37 57.35
+KCK 1342 832 779.7 +52.3 62.00 58.25
+CKC 1072 635 603.3 +31.7 59.24 58.02
+CCC 829 515 506.6 +8.4 62.12 60.80
+alternating count, expected, central 95%, >=observed 1467 1382.99 [1339. 1422.] 0.005
+all count, expected, central 95%, >=observed 3021 2890.27 [2825. 2948.] 0.005
+family slots fixed only
+KKK 1780 1039 1009.4 +29.6 58.37 56.71
+KCK 1342 832 762.3 +69.7 62.00 56.80
+CKC 1072 635 616.0 +19.0 59.24 57.46
+CCC 829 515 496.5 +18.5 62.12 59.90
+alternating count, expected, central 95%, >=observed 1467 1378.26 [1335. 1418.] 0.005
+all count, expected, central 95%, >=observed 3021 2884.23 [2827. 2946.] 0.005
+family slots + each family transitions fixed
+KKK 1780 1039 1015.6 +23.4 58.37 57.06
+KCK 1342 832 817.6 +14.4 62.00 60.93
+CKC 1072 635 651.3 -16.3 59.24 60.76
+CCC 829 515 502.7 +12.3 62.12 60.64
+alternating count, expected, central 95%, >=observed 1467 1468.95 [1436. 1502.] 0.595
+all count, expected, central 95%, >=observed 3021 2987.28 [2932. 3039.] 0.125
+half 1 labels KT=K, ch/sh=C, observed windows, observed repeats, expected repeats, extra, % observed and expected
+four choices adjacent transitions fixed
+KKK 1667 981 961.6 +19.4 58.85 58.08
+KCK 1355 838 755.8 +82.2 61.85 57.97
+CKC 1073 642 616.1 +25.9 59.83 56.86
+CCC 853 538 490.4 +47.6 63.07 60.11
+alternating count, expected, central 95%, >=observed 1480 1371.94 [1331. 1417.] 0.005
+all count, expected, central 95%, >=observed 2999 2824.02 [2765. 2882.] 0.005
+family slots fixed only
+KKK 1667 981 951.9 +29.1 58.85 57.10
+KCK 1355 838 778.1 +59.9 61.85 57.43
+CKC 1073 642 620.6 +21.4 59.83 57.84
+CCC 853 538 500.5 +37.5 63.07 58.67
+alternating count, expected, central 95%, >=observed 1480 1398.75 [1359. 1441.] 0.005
+all count, expected, central 95%, >=observed 2999 2851.13 [2791. 2901.] 0.005
+family slots + each family transitions fixed
+KKK 1667 981 967.8 +13.2 58.85 58.06
+KCK 1355 838 817.2 +20.8 61.85 60.31
+CKC 1073 642 652.2 -10.2 59.83 60.78
+CCC 853 538 503.6 +34.4 63.07 59.04
+alternating count, expected, central 95%, >=observed 1480 1469.41 [1428. 1507.] 0.31
+all count, expected, central 95%, >=observed 2999 2940.89 [2888. 2993.] 0.01
+lag 9 within, same non-body slot across lines, both body across, other across
+n [ 3842.  1445. 13058.  9455.] actual, position-controlled [24.05 28.51 30.59 26.31] [24.66 27.37 29.26 25.65]
+overall actual, mean, 95% 28.12230215827338 27.29936351670543 [26.91007194 27.70179856]
+joined True
+same line CS 1264 Counter({('ch', 'ch'): 532, ('sh', 'ch'): 352, ('sh', 'sh'): 220, ('ch', 'sh'): 160})
+same line KT 1725 Counter({('k', 'k'): 789, ('k', 't'): 374, ('t', 't'): 285, ('t', 'k'): 277})
+literal triples CS 742 Counter({('ch', 'ch'): 294, ('sh', 'ch'): 219, ('sh', 'sh'): 133, ('ch', 'sh'): 96})
+literal triples KT 1034 Counter({('k', 'k'): 476, ('k', 't'): 230, ('t', 'k'): 167, ('t', 't'): 161})
+all three different remainders CS 1218 Counter({('ch', 'ch'): 510, ('sh', 'ch'): 352, ('sh', 'sh'): 196, ('ch', 'sh'): 160})
+all three different remainders KT 1622 Counter({('k', 'k'): 709, ('k', 't'): 374, ('t', 'k'): 277, ('t', 't'): 262})
+different endings CS 1184 Counter({('ch', 'ch'): 510, ('sh', 'ch'): 332, ('sh', 'sh'): 196, ('ch', 'sh'): 146})
+different endings KT 1566 Counter({('k', 'k'): 709, ('k', 't'): 342, ('t', 't'): 262, ('t', 'k'): 253})
+half None labels KT=K, ch/sh=C, observed windows, observed repeats, expected repeats, extra, % observed and expected
+four choices adjacent transitions fixed
+KKK 3400 2003 1927.0 +76.0 58.91 57.56
+KCK 2506 1535 1420.2 +114.8 61.25 57.63
+CKC 1994 1185 1128.3 +56.7 59.43 57.61
+CCC 1568 998 941.7 +56.3 63.65 60.71
+alternating count, expected, central 95%, >=observed 2720 2548.42 [2493. 2607.] 0.002
+all count, expected, central 95%, >=observed 5721 5417.05 [5326. 5506.] 0.002
+family slots fixed only
+KKK 3400 2003 1931.8 +71.2 58.91 56.82
+KCK 2506 1535 1422.4 +112.6 61.25 56.76
+CKC 1994 1185 1150.1 +34.9 59.43 57.68
+CCC 1568 998 933.1 +64.9 63.65 59.51
+alternating count, expected, central 95%, >=observed 2720 2572.55 [2510. 2630.] 0.002
+all count, expected, central 95%, >=observed 5721 5437.46 [5352. 5519.] 0.002
+family slots + each family transitions fixed
+KKK 3400 2003 1957.0 +46.0 58.91 57.56
+KCK 2506 1535 1508.8 +26.2 61.25 60.21
+CKC 1994 1185 1212.2 -27.2 59.43 60.79
+CCC 1568 998 940.4 +57.6 63.65 59.97
+alternating count, expected, central 95%, >=observed 2720 2721.02 [2672. 2767.] 0.51
+all count, expected, central 95%, >=observed 5721 5618.37 [5546. 5688.] 0.006
+lag 9 within, same non-body slot across lines, both body across, other across
+n [ 2469.  1688. 11823.  9402.] actual, position-controlled [23.37 30.21 32.16 26.69] [24.96 28.66 31.07 26.91]
+overall actual, mean, 95% 29.14663935072098 28.775231752061583 [28.30234024 29.25715074]

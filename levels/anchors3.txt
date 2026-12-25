@@ -1,0 +1,6 @@
+Latin herbal / Latin medicine    words 93, hidden 46: right 31%, same partner from two halves 22%, luck 2%
+Latin stars / Latin medicine     words 87, hidden 43: right 22%, same partner from two halves 14%, luck 2%
+Latin herbal / Latin stars       words 80, hidden 40: right 22%, same partner from two halves 14%, luck 2%
+Castilian stones / medicine      words 98, hidden 49: right 31%, same partner from two halves 24%, luck 2%
+Voynich A / B                    words 120, hidden 60: right 9%, same partner from two halves 5%, luck 2%
+Voynich scribe 2 / scribe 3      words 120, hidden 60: right 16%, same partner from two halves 4%, luck 2%

@@ -1,0 +1,10 @@
+paragraph lines 3957 pages with a drawing break 111 lines with a break 616
+  ordinary       final y after r/l/s: 80/3600 = 2.2%
+  drawing        final y after r/l/s: 55/260 = 21.2%
+  wrap           final y after r/l/s: 94/396 = 23.7%
+  paragraph end  final y after r/l/s: 10/50 = 20.0%
+standalone s, l or r before an ordinary space: 527  next word starts with q: 0
+any word after an ordinary space starts with q: 4672/29345 = 15.9%
+test half 0: 74 of 234 located, uniform guess 34
+test half 1: 82 of 246 located, uniform guess 36
+both halves: 157 of 480 = 32.6%; uniform guess 69 = 14.5%; same scores shuffled within the line 67

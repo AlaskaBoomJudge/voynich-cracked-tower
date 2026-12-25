@@ -1,0 +1,145 @@
+VOYNICH, exact-place luck, lags 1-6:  1.08±0.22  2.33±0.16  1.39±0.20  1.50±0.20  1.26±0.24  1.28±0.21 | IT  0.96±0.23  2.35±0.17  1.38±0.21  1.39±0.21  1.32±0.20  1.15±0.29
+torrella
+   letters: their six variables, own lines   -0.21±0.16  0.29±0.17  0.70±0.15  0.34±0.20  0.40±0.22  0.38±0.28
+   letters: Voynich-like shape variables      0.14±0.15  0.34±0.17  0.49±0.12  0.10±0.17  0.22±0.21  0.38±0.23
+   letters: 12 random letter sets, median     0.11       0.30       0.42       0.19       0.35       0.36       share of sets with next-door likeness below luck 0.17, 2-3 apart below 0.00, highest 1-3 mean 0.48
+   dressed one-to-one, Voynich variables     -0.30±0.15 -0.09±0.16 -0.01±0.16  0.16±0.17  0.05±0.20  0.07±0.21
+   dressed three twins, Voynich variables    -0.06±0.11 -0.01±0.17 -0.09±0.15  0.04±0.17 -0.01±0.19  0.06±0.23
+   dressed seven forms, Voynich variables    -0.07±0.12 -0.04±0.15  0.13±0.14 -0.20±0.21  0.24±0.18 -0.12±0.21
+
+vienna4135
+   letters: their six variables, own lines   -0.70±0.12  0.23±0.13  0.65±0.14  1.27±0.22  1.70±0.29  2.70±0.41
+   letters: Voynich-like shape variables     -0.45±0.12  0.07±0.12  0.35±0.16  1.60±0.22  2.64±0.31  4.48±0.46
+   letters: 12 random letter sets, median    -0.39      -0.03       0.38       1.12       2.08       3.50       share of sets with next-door likeness below luck 1.00, 2-3 apart below 0.00, highest 1-3 mean 0.12
+   dressed one-to-one, Voynich variables     -0.32±0.14 -0.00±0.14  0.01±0.15  0.19±0.19  0.10±0.18  0.39±0.21
+   dressed three twins, Voynich variables    -0.40±0.14 -0.24±0.15 -0.20±0.20 -0.08±0.19  0.07±0.22  0.12±0.20
+   dressed seven forms, Voynich variables    -0.03±0.12 -0.22±0.18  0.16±0.14  0.20±0.14  0.34±0.19  0.30±0.21
+
+german137
+   letters: their six variables, own lines   -1.08±0.10 -0.43±0.12 -0.12±0.17  0.88±0.18  2.10±0.33  3.36±0.61
+   letters: Voynich-like shape variables     -1.70±0.14 -0.26±0.15 -0.27±0.16  0.50±0.20  2.03±0.28  3.51±0.53
+   letters: 12 random letter sets, median    -0.86       0.06      -0.27       0.38       1.60       2.64       share of sets with next-door likeness below luck 1.00, 2-3 apart below 0.92, highest 1-3 mean -0.16
+   dressed one-to-one, Voynich variables     -0.63±0.15 -0.25±0.16  0.07±0.19  0.07±0.18  0.09±0.21  0.16±0.24
+   dressed three twins, Voynich variables    -1.03±0.14 -0.43±0.16 -0.02±0.19 -0.13±0.17  0.30±0.19  0.22±0.24
+   dressed seven forms, Voynich variables    -0.40±0.14 -0.06±0.15 -0.21±0.12 -0.11±0.13  0.08±0.18 -0.18±0.18
+
+german120
+   letters: their six variables, own lines   -1.52±0.17 -0.37±0.13 -0.20±0.19  0.94±0.17  1.75±0.25  2.52±0.32
+   letters: Voynich-like shape variables     -2.04±0.17 -0.44±0.18 -0.11±0.23  0.52±0.21  1.23±0.31  2.12±0.40
+   letters: 12 random letter sets, median    -1.24      -0.15      -0.09       0.66       1.07       1.98       share of sets with next-door likeness below luck 1.00, 2-3 apart below 0.67, highest 1-3 mean -0.21
+   dressed one-to-one, Voynich variables     -0.70±0.17 -0.27±0.18  0.15±0.17  0.30±0.20  0.33±0.26  0.40±0.26
+   dressed three twins, Voynich variables    -0.71±0.18 -0.21±0.16 -0.20±0.18  0.68±0.16  0.35±0.21  0.32±0.22
+   dressed seven forms, Voynich variables    -0.85±0.16  0.07±0.16 -0.03±0.16  0.26±0.18 -0.24±0.18 -0.02±0.22
+
+german167
+   letters: their six variables, own lines   -1.89±0.11 -0.28±0.11  0.17±0.15  0.29±0.18  1.14±0.22  2.58±0.29
+   letters: Voynich-like shape variables     -1.19±0.13  0.09±0.15  0.08±0.16 -0.02±0.19  0.98±0.24  2.23±0.30
+   letters: 12 random letter sets, median    -0.91      -0.13       0.02       0.15       0.84       1.95       share of sets with next-door likeness below luck 1.00, 2-3 apart below 0.58, highest 1-3 mean -0.07
+   dressed one-to-one, Voynich variables     -0.25±0.15 -0.36±0.16 -0.04±0.18 -0.10±0.20  0.16±0.23 -0.03±0.22
+   dressed three twins, Voynich variables    -0.54±0.15 -0.11±0.16 -0.28±0.17 -0.04±0.17  0.19±0.23  0.37±0.24
+   dressed seven forms, Voynich variables    -0.48±0.14 -0.01±0.15  0.09±0.15 -0.03±0.16 -0.24±0.25 -0.10±0.22
+
+paris412
+   letters: their six variables, own lines   -0.86±0.15 -0.01±0.15 -0.00±0.16  1.00±0.22  1.33±0.20  1.76±0.23
+   letters: Voynich-like shape variables     -0.79±0.12 -0.17±0.17  0.10±0.16  0.63±0.19  0.82±0.20  1.67±0.23
+   letters: 12 random letter sets, median    -0.91      -0.06       0.01       0.66       0.84       1.37       share of sets with next-door likeness below luck 1.00, 2-3 apart below 0.42, highest 1-3 mean -0.07
+   dressed one-to-one, Voynich variables     -0.17±0.14 -0.18±0.16  0.12±0.18  0.18±0.17  0.20±0.21  0.08±0.23
+   dressed three twins, Voynich variables    -0.35±0.12  0.18±0.17  0.17±0.18  0.16±0.19  0.22±0.18  0.13±0.21
+   dressed seven forms, Voynich variables    -0.27±0.15  0.09±0.12 -0.02±0.16 -0.13±0.19  0.24±0.20  0.08±0.17
+
+salamanca
+   letters: their six variables, own lines   -1.06±0.16 -0.16±0.14  0.58±0.20  0.62±0.24  1.94±0.38  4.57±0.55
+   letters: Voynich-like shape variables      0.24±0.17 -0.09±0.15  0.73±0.18  1.20±0.20  2.44±0.35  4.36±0.51
+   letters: 12 random letter sets, median    -0.39       0.11       0.55       0.65       1.45       2.71       share of sets with next-door likeness below luck 0.75, 2-3 apart below 0.00, highest 1-3 mean 0.40
+   dressed one-to-one, Voynich variables     -0.61±0.17 -0.12±0.16  0.25±0.17  0.25±0.20  0.29±0.23  0.20±0.21
+   dressed three twins, Voynich variables    -0.85±0.13 -0.15±0.17  0.23±0.15  0.31±0.18  0.32±0.17  0.05±0.20
+   dressed seven forms, Voynich variables    -0.07±0.13  0.19±0.14  0.06±0.17 -0.19±0.17 -0.26±0.20 -0.30±0.21
+
+vienna2875
+   letters: their six variables, own lines   -1.22±0.12 -1.28±0.18 -0.02±0.27  2.69±0.46  0.97±1.34  6.43±9.65
+   letters: Voynich-like shape variables     -1.14±0.14 -0.95±0.19 -0.03±0.28  1.83±0.46  1.07±1.20 -2.48±12.61
+   letters: 12 random letter sets, median    -0.73      -0.29      -0.01       1.60       1.33       0.83       share of sets with next-door likeness below luck 1.00, 2-3 apart below 0.83, highest 1-3 mean -0.14
+   dressed one-to-one, Voynich variables     -0.44±0.16 -0.18±0.15  0.32±0.18  0.50±0.20  0.26±0.21  0.27±0.22
+   dressed three twins, Voynich variables    -0.67±0.16 -0.36±0.14 -0.06±0.17  0.41±0.18  0.12±0.18  0.45±0.23
+   dressed seven forms, Voynich variables    -0.41±0.12 -0.11±0.15  0.27±0.16 -0.12±0.20  0.25±0.19 -0.10±0.23
+
+VOYNICH 23 ZL
+   all words                                                                share of words 1.00 | likeness 1,2,3 apart  1.25(  9)  2.48( 18)  1.47( 10) | otherwise-different -0.30( -1)  1.73(  7)  0.90(  3)
+   without qo- words                                                        share of words 0.82 | likeness 1,2,3 apart  1.66( 12)  2.38( 15)  1.59(  7) | otherwise-different  0.72(  3)  1.77(  6)  0.99(  3)
+   without the 30 commonest                                                 share of words 0.71 | likeness 1,2,3 apart  2.52( 14)  2.87( 15)  1.70(  7) | otherwise-different  1.20(  4)  1.84(  6)  0.71(  2)
+   without anything within 2 changes of qokedy qokeedy Cedy daiin okaiin    share of words 0.51 | likeness 1,2,3 apart  2.06(  8)  2.15(  8)  1.59(  5) | otherwise-different  1.52(  3)  1.51(  3)  0.74(  1)
+   only words used 10 times or less                                         share of words 0.34 | likeness 1,2,3 apart  3.16(  7)  2.76(  7)  1.45(  4) | otherwise-different  0.89(  1)  2.08(  3) -0.20( -0)
+   luck = same line in random order: all pairs -0.13( -1)  1.07(  7)  0.00(  0)  0.01(  0) -0.41( -2) | otherwise-different -1.14( -5)  1.20(  4) -0.02( -0) -0.26( -1) -0.07( -0)
+
+VOYNICH 23 IT
+   all words                                                                share of words 1.00 | likeness 1,2,3 apart  1.12( 10)  2.43( 16)  1.40(  8) | otherwise-different -0.54( -2)  1.75(  7)  0.74(  3)
+   without qo- words                                                        share of words 0.82 | likeness 1,2,3 apart  1.58(  9)  2.34( 13)  1.43(  6) | otherwise-different  0.36(  1)  1.74(  6)  0.80(  2)
+   without the 30 commonest                                                 share of words 0.71 | likeness 1,2,3 apart  2.31( 13)  2.78( 12)  1.43(  8) | otherwise-different  0.93(  3)  1.90(  5)  0.35(  1)
+   without anything within 2 changes of qokedy qokeedy Cedy daiin okaiin    share of words 0.50 | likeness 1,2,3 apart  2.22(  9)  1.90(  6)  1.62(  5) | otherwise-different  1.57(  3)  1.59(  3)  0.46(  1)
+   only words used 10 times or less                                         share of words 0.35 | likeness 1,2,3 apart  3.31(  8)  2.92(  6)  1.60(  4) | otherwise-different  1.21(  2)  2.02(  3) -0.08( -0)
+   luck = same line in random order: all pairs -0.18( -2)  1.15(  6) -0.00( -0) -0.17( -1) -0.36( -2) | otherwise-different -1.22( -6)  1.29(  6) -0.11( -0) -0.36( -1)  0.26(  1)
+
+VOYNICH 1 ZL
+   all words                                                                share of words 1.00 | likeness 1,2,3 apart  1.55( 10)  2.15(  9)  2.02(  8) | otherwise-different -0.13( -0)  1.19(  3)  1.02(  2)
+   without qo- words                                                        share of words 0.91 | likeness 1,2,3 apart  1.70(  8)  2.10(  8)  1.96(  8) | otherwise-different  0.05(  0)  1.30(  3)  0.57(  1)
+   without the 30 commonest                                                 share of words 0.71 | likeness 1,2,3 apart  2.62( 12)  2.64( 10)  2.20(  6) | otherwise-different  0.76(  2)  1.61(  3)  1.01(  2)
+   without anything within 2 changes of qokedy qokeedy Cedy daiin okaiin    share of words 0.68 | likeness 1,2,3 apart  2.47( 12)  2.23(  9)  2.04(  6) | otherwise-different  1.30(  3)  1.29(  2)  1.58(  2)
+   only words used 10 times or less                                         share of words 0.45 | likeness 1,2,3 apart  3.09(  9)  3.03(  7)  1.79(  3) | otherwise-different  1.78(  2)  3.17(  4)  0.67(  1)
+   luck = same line in random order: all pairs -0.08( -0)  0.40(  2)  0.21(  1)  0.41(  1) -0.74( -1) | otherwise-different -0.96( -2)  0.75(  2) -0.14( -0) -0.42( -1)  1.50(  2)
+
+VOYNICH 1 IT
+   all words                                                                share of words 1.00 | likeness 1,2,3 apart  1.64(  9)  2.14( 11)  1.85(  7) | otherwise-different -0.05( -0)  1.35(  4)  0.83(  2)
+   without qo- words                                                        share of words 0.90 | likeness 1,2,3 apart  1.82(  9)  2.11(  9)  1.69(  7) | otherwise-different  0.20(  0)  1.55(  4)  0.52(  1)
+   without the 30 commonest                                                 share of words 0.71 | likeness 1,2,3 apart  2.56( 11)  2.47(  9)  2.12(  5) | otherwise-different  1.19(  3)  1.65(  3)  1.27(  2)
+   without anything within 2 changes of qokedy qokeedy Cedy daiin okaiin    share of words 0.67 | likeness 1,2,3 apart  2.54( 10)  2.38(  9)  1.89(  5) | otherwise-different  0.88(  1)  1.20(  2)  1.91(  3)
+   only words used 10 times or less                                         share of words 0.45 | likeness 1,2,3 apart  2.88(  6)  2.56(  6)  2.03(  4) | otherwise-different  2.14(  4)  2.78(  3)  0.51(  1)
+   luck = same line in random order: all pairs -0.13( -1)  0.40(  2) -0.18( -1)  0.52(  1) -0.23( -0) | otherwise-different -0.93( -3)  0.55(  1) -0.16( -0)  0.12(  0)  2.40(  2)
+
+f_ZL_process_1
+   all words                                                                share of words 1.00 | likeness 1,2,3 apart  2.01( 18)  1.64( 13)  1.29(  8) | otherwise-different  1.39(  7)  0.94(  4)  0.98(  3)
+   without qo- words                                                        share of words 0.83 | likeness 1,2,3 apart  1.96( 12)  1.75(  9)  1.50(  8) | otherwise-different  1.39(  6)  1.12(  4)  1.18(  4)
+   without the 30 commonest                                                 share of words 0.70 | likeness 1,2,3 apart  2.12( 13)  1.37(  7)  1.32(  6) | otherwise-different  1.90(  7)  0.99(  3)  1.00(  3)
+   without anything within 2 changes of qokedy qokeedy Cedy daiin okaiin    share of words 0.54 | likeness 1,2,3 apart  2.06(  9)  1.38(  6)  0.90(  3) | otherwise-different  2.03(  5)  0.52(  1)  0.92(  2)
+   only words used 10 times or less                                         share of words 0.31 | likeness 1,2,3 apart  2.49(  6)  0.79(  2)  0.64(  1) | otherwise-different  2.83(  4) -0.79( -1)  1.28(  1)
+   luck = same line in random order: all pairs  0.61(  6)  0.45(  3) -0.21( -1)  0.03(  0) -0.58( -3) | otherwise-different  0.64(  3)  0.23(  1)  0.27(  1) -0.07( -0) -0.62( -2)
+
+f_ZL_memory_1
+   all words                                                                share of words 1.00 | likeness 1,2,3 apart  2.03( 18)  1.81( 12)  1.22(  9) | otherwise-different  1.03(  5)  1.34(  5)  0.98(  4)
+   without qo- words                                                        share of words 0.83 | likeness 1,2,3 apart  2.06( 13)  1.72(  9)  0.98(  6) | otherwise-different  1.46(  6)  1.33(  4)  0.88(  3)
+   without the 30 commonest                                                 share of words 0.71 | likeness 1,2,3 apart  1.99( 10)  1.49(  8)  1.08(  4) | otherwise-different  1.46(  4)  0.88(  3)  1.11(  3)
+   without anything within 2 changes of qokedy qokeedy Cedy daiin okaiin    share of words 0.52 | likeness 1,2,3 apart  1.83(  7)  1.42(  5)  1.13(  5) | otherwise-different  1.07(  2)  0.73(  1)  1.01(  2)
+   only words used 10 times or less                                         share of words 0.32 | likeness 1,2,3 apart  1.95(  5)  1.31(  3)  1.46(  3) | otherwise-different  0.82(  1)  0.24(  0)  1.98(  3)
+   luck = same line in random order: all pairs  0.70(  5)  0.40(  3) -0.16( -1) -0.29( -2) -0.44( -2) | otherwise-different  0.12(  0)  0.16(  1)  0.09(  0)  0.13(  0) -0.64( -2)
+
+f4_ZL_records_1.5_1
+   all words                                                                share of words 1.00 | likeness 1,2,3 apart  2.27( 17)  1.86( 14)  1.53( 10) | otherwise-different  0.62(  3)  0.78(  3)  0.73(  2)
+   without qo- words                                                        share of words 0.83 | likeness 1,2,3 apart  2.17( 12)  1.86( 11)  1.70(  8) | otherwise-different  0.81(  3)  0.58(  2)  0.84(  2)
+   without the 30 commonest                                                 share of words 0.70 | likeness 1,2,3 apart  2.21( 11)  1.45(  8)  1.63(  7) | otherwise-different  1.22(  4)  0.49(  1)  0.60(  2)
+   without anything within 2 changes of qokedy qokeedy Cedy daiin okaiin    share of words 0.53 | likeness 1,2,3 apart  2.47(  8)  1.48(  6)  1.80(  7) | otherwise-different  1.11(  2) -0.05( -0) -0.08( -0)
+   only words used 10 times or less                                         share of words 0.32 | likeness 1,2,3 apart  2.54(  6)  0.90(  2)  1.49(  3) | otherwise-different  0.86(  1)  0.34(  0)  0.67(  1)
+   luck = same line in random order: all pairs  0.49(  4)  0.50(  3) -0.11( -1) -0.44( -2) -0.42( -2) | otherwise-different -0.24( -1)  0.52(  2) -0.02( -0) -0.47( -1)  0.30(  1)
+
+f_ZL_line_word_1
+   all words                                                                share of words 1.00 | likeness 1,2,3 apart  1.67( 15)  1.81( 11)  1.92( 12) | otherwise-different  1.05(  5)  1.25(  4)  1.59(  5)
+   without qo- words                                                        share of words 0.82 | likeness 1,2,3 apart  1.45(  9)  1.85( 10)  1.97( 10) | otherwise-different  1.07(  4)  1.47(  4)  1.46(  5)
+   without the 30 commonest                                                 share of words 0.71 | likeness 1,2,3 apart  1.57( 10)  1.51(  7)  1.91( 10) | otherwise-different  1.20(  4)  1.34(  3)  2.25(  5)
+   without anything within 2 changes of qokedy qokeedy Cedy daiin okaiin    share of words 0.52 | likeness 1,2,3 apart  1.65(  7)  1.22(  5)  1.24(  4) | otherwise-different  1.73(  4)  0.78(  1)  0.19(  0)
+   only words used 10 times or less                                         share of words 0.31 | likeness 1,2,3 apart  2.08(  6)  1.36(  3)  1.08(  2) | otherwise-different  2.39(  4)  0.42(  1)  0.87(  1)
+   luck = same line in random order: all pairs -0.14( -1)  0.17(  1)  0.19(  1)  0.20(  1) -0.10( -0) | otherwise-different -0.11( -0)  0.11(  0)  0.13(  1)  0.53(  2) -0.22( -1)
+
+f4_ZL_join__1
+   all words                                                                share of words 1.00 | likeness 1,2,3 apart -0.43( -3)  0.16(  1)  0.22(  1) | otherwise-different -0.65( -3)  0.10(  0)  0.21(  1)
+   without qo- words                                                        share of words 0.83 | likeness 1,2,3 apart -0.38( -2) -0.01( -0)  0.24(  1) | otherwise-different -0.54( -2) -0.01( -0)  0.33(  1)
+   without the 30 commonest                                                 share of words 0.72 | likeness 1,2,3 apart  0.18(  1)  0.08(  0)  0.13(  1) | otherwise-different  0.38(  1) -0.35( -1)  0.33(  1)
+   without anything within 2 changes of qokedy qokeedy Cedy daiin okaiin    share of words 0.52 | likeness 1,2,3 apart  0.45(  1)  0.26(  1)  0.05(  0) | otherwise-different  0.30(  1) -0.07( -0)  1.05(  2)
+   only words used 10 times or less                                         share of words 0.34 | likeness 1,2,3 apart -0.34( -1) -0.14( -0)  0.21(  1) | otherwise-different  0.02(  0) -0.82( -1)  0.23(  0)
+   luck = same line in random order: all pairs -0.37( -3)  0.15(  1)  0.17(  1)  0.28(  1) -0.01( -0) | otherwise-different -0.47( -2)  0.23(  1) -0.11( -0)  0.64(  2)  0.01(  0)
+
+f_ZL_none_+near_repeats_1
+   all words                                                                share of words 1.00 | likeness 1,2,3 apart  0.60(  5)  1.04(  6)  0.75(  5) | otherwise-different -0.20( -1)  0.16(  1)  0.59(  3)
+   without qo- words                                                        share of words 0.83 | likeness 1,2,3 apart  0.74(  5)  1.03(  5)  0.69(  4) | otherwise-different  0.05(  0)  0.20(  1)  0.54(  2)
+   without the 30 commonest                                                 share of words 0.71 | likeness 1,2,3 apart  0.91(  6)  0.85(  4)  0.97(  4) | otherwise-different  0.32(  1)  0.05(  0)  0.76(  2)
+   without anything within 2 changes of qokedy qokeedy Cedy daiin okaiin    share of words 0.52 | likeness 1,2,3 apart  1.28(  6)  0.94(  3)  0.99(  3) | otherwise-different -0.34( -1)  0.06(  0)  0.65(  2)
+   only words used 10 times or less                                         share of words 0.33 | likeness 1,2,3 apart  1.82(  4)  0.24(  0)  0.78(  1) | otherwise-different -0.45( -1) -0.49( -1) -0.71( -1)
+   luck = same line in random order: all pairs  0.09(  1)  0.38(  2)  0.09(  1) -0.19( -1) -0.32( -1) | otherwise-different -0.28( -1) -0.11( -0)  0.33(  1)  0.13(  0)  0.13(  0)
+

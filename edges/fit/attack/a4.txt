@@ -1,0 +1,12 @@
+ZL scribe 3 strict ends 872 found 2 (0.23%) luck 2.9 (0.33%) top 95% of excess about 0.33% of ends; a true split is caught about 74%
+ZL scribe 3 loose ends 872 found 28 (3.21%) luck 26.0 (2.98%) top 95% of excess about 1.54% of ends; a true split is caught about 74%
+ZL scribe 2 strict ends 938 found 3 (0.32%) luck 5.1 (0.55%) top 95% of excess about 0.24% of ends; a true split is caught about 78%
+ZL scribe 2 loose ends 938 found 22 (2.35%) luck 22.5 (2.39%) top 95% of excess about 1.04% of ends; a true split is caught about 78%
+ZL scribe 1 strict ends 793 found 3 (0.38%) luck 2.5 (0.32%) top 95% of excess about 0.61% of ends; a true split is caught about 68%
+ZL scribe 1 loose ends 793 found 16 (2.02%) luck 14.0 (1.77%) top 95% of excess about 1.37% of ends; a true split is caught about 68%
+IT scribe 3 strict ends 865 found 0 (0.00%) luck 1.7 (0.20%) top 95% of excess about 0.14% of ends; a true split is caught about 74%
+IT scribe 3 loose ends 865 found 26 (3.01%) luck 25.8 (2.98%) top 95% of excess about 1.30% of ends; a true split is caught about 74%
+IT scribe 2 strict ends 939 found 2 (0.21%) luck 4.1 (0.44%) top 95% of excess about 0.18% of ends; a true split is caught about 78%
+IT scribe 2 loose ends 939 found 19 (2.02%) luck 21.1 (2.24%) top 95% of excess about 0.80% of ends; a true split is caught about 78%
+IT scribe 1 strict ends 767 found 2 (0.26%) luck 2.9 (0.37%) top 95% of excess about 0.38% of ends; a true split is caught about 69%
+IT scribe 1 loose ends 767 found 17 (2.22%) luck 16.5 (2.15%) top 95% of excess about 1.25% of ends; a true split is caught about 69%

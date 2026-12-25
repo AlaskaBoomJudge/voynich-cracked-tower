@@ -1,0 +1,73 @@
+
+######## scribe1 plants v jars [ZL] sheets 24 v 3, words 4557 v 1488, sheets holding both kinds: []
+  top10              0.375   shuffled sheets: middle   0.014, share as high 0.016   practice pct NEITHER:96 SUBJECT:73 SHIFT:72 BOTH:50
+  r11-50             0.947   shuffled sheets: middle  -0.010, share as high 0.001   practice pct NEITHER:99 SUBJECT:86 SHIFT:93 BOTH:73
+  r51-200            0.900   shuffled sheets: middle  -0.076, share as high 0.002   practice pct NEITHER:98 SUBJECT:77 SHIFT:94 BOTH:65
+  spelling           0.774   shuffled sheets: middle   0.396, share as high 0.003   practice pct NEITHER:100 SUBJECT:100 SHIFT:98 BOTH:99
+  five-word share    0.202   shuffled sheets: middle   0.237, share as high 0.837   practice pct NEITHER:16 SUBJECT:35 SHIFT:24 BOTH:44
+  wobble top10       0.220   shuffled sheets: middle   0.287, share as high 0.752   practice pct NEITHER:72 SUBJECT:73 SHIFT:72 BOTH:75
+  wobble rest        0.450   shuffled sheets: middle   0.648, share as high 0.996   practice pct NEITHER:24 SUBJECT:19 SHIFT:23 BOTH:19
+  spelling inside    0.226   shuffled sheets: middle   0.435, share as high 1.000   practice pct NEITHER:84 SUBJECT:85 SHIFT:84 BOTH:84
+  ALL                0.763   shuffled sheets: middle  -0.035, share as high 0.001   practice pct NEITHER:99 SUBJECT:86 SHIFT:93 BOTH:68
+  classifier: {'NEITHER': 0.06, 'SUBJECT': 0.0, 'SHIFT': 0.65, 'BOTH': 0.28} subject present 0.28, shift present 0.93; cloud: farther out than 45% of practice
+  similar size, all (n 1690): right 0.57; subject: yes>=.8 right 0.91 (n 825), no right 0.71 (n 100); shift: yes>=.8 right 0.92 (n 742), no right 0.81 (n 105); 
+     label at .8: {'NEITHER': (0.0, 1), 'SUBJECT': (0.76, 42), 'SHIFT': (0.74, 74), 'BOTH': (0.78, 121)}
+  similar size, Voynich-like (n 638): right 0.53; subject: yes>=.8 right 0.97 (n 133), no right 0.68 (n 66); shift: yes>=.8 right 0.91 (n 381), no right 0.33 (n 3); 
+     label at .8: {'SUBJECT': (0.33, 3), 'SHIFT': (0.66, 50), 'BOTH': (0.5, 8)}
+  commonest 25 (per 1000 in first, second section): daiin 47/46 Col 43/28 s 23/24 Cor 26/12 ol 9/22 Ceol 5/22 or 8/17 Cey 11/13 aiin 5/18 Cy 19/3 okeol 1/18 Sol 14/5 Ceor 5/11 dol 7/9 So 11/5 o 7/9 qokeol 1/15 okeey 1/14 dal 5/10 dain 11/4 qokol 4/11 Ceey 4/11 okol 3/11 dy 12/3 r 7/7
+  biggest movers: okeol(#11) 1/18 qokeol(#17) 1/15 okeey(#18) 1/14 Cy(#10) 19/3 Ceol(#6) 5/22 Ty(#26) 13/1 qokeey(#27) 1/12 qokeody(#39) 0/9 y(#30) 11/1 aiin(#9) 5/18 ol(#5) 9/22 Caiin(#55) 6/0 kCy(#62) 6/0 Tor(#48) 7/1 dy(#24) 12/3 qoor(#77) 0/5 okol(#23) 3/11 Tol(#40) 8/1 Car(#76) 5/0 Ceody(#31) 1/10 Cor(#4) 26/12 otCy(#95) 4/0 Sol(#12) 14/5 kCol(#99) 4/0 dCy(#105) 4/0
+
+######## scribe1 plants v jars [IT] sheets 24 v 3, words 4433 v 1432, sheets holding both kinds: []
+  top10              0.346   shuffled sheets: middle   0.013, share as high 0.025   practice pct NEITHER:95 SUBJECT:70 SHIFT:69 BOTH:47
+  r11-50             0.891   shuffled sheets: middle  -0.018, share as high 0.001   practice pct NEITHER:99 SUBJECT:85 SHIFT:92 BOTH:69
+  r51-200            0.942   shuffled sheets: middle  -0.083, share as high 0.002   practice pct NEITHER:99 SUBJECT:80 SHIFT:95 BOTH:69
+  spelling           0.773   shuffled sheets: middle   0.391, share as high 0.002   practice pct NEITHER:100 SUBJECT:100 SHIFT:98 BOTH:99
+  five-word share    0.213   shuffled sheets: middle   0.238, share as high 0.750   practice pct NEITHER:26 SUBJECT:43 SHIFT:35 BOTH:54
+  wobble top10       0.232   shuffled sheets: middle   0.255, share as high 0.604   practice pct NEITHER:75 SUBJECT:76 SHIFT:75 BOTH:77
+  wobble rest        0.477   shuffled sheets: middle   0.691, share as high 0.990   practice pct NEITHER:27 SUBJECT:21 SHIFT:26 BOTH:21
+  spelling inside    0.277   shuffled sheets: middle   0.437, share as high 0.998   practice pct NEITHER:90 SUBJECT:91 SHIFT:91 BOTH:92
+  ALL                0.753   shuffled sheets: middle  -0.039, share as high 0.001   practice pct NEITHER:99 SUBJECT:85 SHIFT:93 BOTH:67
+  classifier: {'NEITHER': 0.1, 'SUBJECT': 0.01, 'SHIFT': 0.62, 'BOTH': 0.27} subject present 0.28, shift present 0.90; cloud: farther out than 51% of practice
+  similar size, all (n 1705): right 0.57; subject: yes>=.8 right 0.91 (n 828), no right 0.71 (n 101); shift: yes>=.8 right 0.92 (n 745), no right 0.82 (n 105); 
+     label at .8: {'NEITHER': (0.0, 1), 'SUBJECT': (0.78, 41), 'SHIFT': (0.75, 75), 'BOTH': (0.78, 120)}
+  similar size, Voynich-like (n 650): right 0.53; subject: yes>=.8 right 0.97 (n 135), no right 0.69 (n 67); shift: yes>=.8 right 0.91 (n 384), no right 0.33 (n 3); 
+     label at .8: {'SUBJECT': (0.33, 3), 'SHIFT': (0.67, 51), 'BOTH': (0.5, 8)}
+
+######## scribe2 plants v bathing [ZL] sheets 5 v 5, words 1510 v 4208, sheets holding both kinds: []
+  top10              1.111   shuffled sheets: middle  -0.141, share as high 0.008   practice pct NEITHER:100 SUBJECT:99 SHIFT:98 BOTH:94
+  r11-50             0.744   shuffled sheets: middle  -0.026, share as high 0.008   practice pct NEITHER:98 SUBJECT:76 SHIFT:88 BOTH:55
+  r51-200            0.948   shuffled sheets: middle  -0.029, share as high 0.008   practice pct NEITHER:99 SUBJECT:79 SHIFT:95 BOTH:65
+  spelling           0.709   shuffled sheets: middle   0.458, share as high 0.008   practice pct NEITHER:100 SUBJECT:100 SHIFT:92 BOTH:96
+  five-word share    0.211   shuffled sheets: middle   0.263, share as high 0.937   practice pct NEITHER:26 SUBJECT:46 SHIFT:37 BOTH:55
+  wobble top10       0.169   shuffled sheets: middle   0.549, share as high 1.000   practice pct NEITHER:71 SUBJECT:68 SHIFT:67 BOTH:72
+  wobble rest        0.369   shuffled sheets: middle   0.453, share as high 0.960   practice pct NEITHER:28 SUBJECT:21 SHIFT:28 BOTH:24
+  spelling inside    0.434   shuffled sheets: middle   0.495, share as high 0.841   practice pct NEITHER:87 SUBJECT:98 SHIFT:94 BOTH:99
+  ALL                0.916   shuffled sheets: middle  -0.075, share as high 0.008   practice pct NEITHER:100 SUBJECT:93 SHIFT:97 BOTH:77
+  classifier: {'NEITHER': 0.04, 'SUBJECT': 0.3, 'SHIFT': 0.26, 'BOTH': 0.4} subject present 0.70, shift present 0.66; cloud: farther out than 62% of practice
+  similar size, all (n 1432): right 0.64; subject: yes>=.8 right 0.93 (n 848), no right 0.81 (n 75); shift: yes>=.8 right 0.93 (n 721), no right 0.83 (n 94); 
+     label at .8: {'SUBJECT': (0.83, 47), 'SHIFT': (0.78, 65), 'BOTH': (0.86, 183)}
+  similar size, Voynich-like (n 526): right 0.58; subject: yes>=.8 right 0.99 (n 163), no right 0.83 (n 59); shift: yes>=.8 right 0.91 (n 357), no right 1.00 (n 6); 
+     label at .8: {'SUBJECT': (1.0, 1), 'SHIFT': (0.78, 51), 'BOTH': (0.94, 32)}
+  commonest 25 (per 1000 in first, second section): Cedy 28/37 Sedy 12/43 ol 11/43 qokedy 14/28 aiin 32/7 or 26/12 daiin 22/12 qokain 2/30 qokeedy 4/27 ar 27/3 dar 19/9 Cey 8/15 CKy 15/8 qokaiin 7/14 qokal 3/18 okaiin 15/5 Cdy 17/4 qol 1/19 dy 13/7 qokar 11/9 s 15/4 Sey 1/17 otedy 9/9 okedy 8/8 okar 13/3
+  biggest movers: qokain(#8) 2/30 ar(#10) 27/3 qol(#18) 1/19 Sedy(#2) 12/43 qokeedy(#9) 4/27 aiin(#5) 32/7 ol(#3) 11/43 Sey(#22) 1/17 qokal(#15) 3/18 qokeey(#26) 2/14 Cdy(#17) 17/4 lCedy(#42) 1/9 s(#21) 15/4 Cody(#68) 6/0 ykar(#69) 6/0 oky(#39) 9/1 Ceky(#29) 11/2 dol(#74) 0/5 Seedy(#35) 2/9 or(#6) 26/12 qoteedy(#54) 1/6 kar(#34) 10/2 qokey(#53) 1/6 qoky(#38) 2/9 Ceody(#79) 5/0
+
+######## scribe2 plants v bathing [IT] sheets 5 v 5, words 1456 v 4177, sheets holding both kinds: []
+  top10              1.197   shuffled sheets: middle  -0.140, share as high 0.008   practice pct NEITHER:100 SUBJECT:100 SHIFT:99 BOTH:96
+  r11-50             0.761   shuffled sheets: middle  -0.040, share as high 0.008   practice pct NEITHER:99 SUBJECT:76 SHIFT:89 BOTH:57
+  r51-200            1.093   shuffled sheets: middle  -0.055, share as high 0.008   practice pct NEITHER:100 SUBJECT:86 SHIFT:97 BOTH:74
+  spelling           0.700   shuffled sheets: middle   0.481, share as high 0.008   practice pct NEITHER:100 SUBJECT:100 SHIFT:91 BOTH:95
+  five-word share    0.218   shuffled sheets: middle   0.275, share as high 0.881   practice pct NEITHER:31 SUBJECT:50 SHIFT:42 BOTH:60
+  wobble top10       0.152   shuffled sheets: middle   0.529, share as high 1.000   practice pct NEITHER:66 SUBJECT:63 SHIFT:62 BOTH:68
+  wobble rest        0.304   shuffled sheets: middle   0.456, share as high 0.992   practice pct NEITHER:21 SUBJECT:16 SHIFT:22 BOTH:20
+  spelling inside    0.442   shuffled sheets: middle   0.509, share as high 0.849   practice pct NEITHER:89 SUBJECT:98 SHIFT:95 BOTH:100
+  ALL                0.998   shuffled sheets: middle  -0.083, share as high 0.008   practice pct NEITHER:100 SUBJECT:95 SHIFT:98 BOTH:83
+  classifier: {'NEITHER': 0.03, 'SUBJECT': 0.49, 'SHIFT': 0.11, 'BOTH': 0.38} subject present 0.87, shift present 0.48; cloud: farther out than 71% of practice
+  similar size, all (n 1269): right 0.65; subject: yes>=.8 right 0.93 (n 791), no right 0.81 (n 54); shift: yes>=.8 right 0.93 (n 657), no right 0.84 (n 75); 
+     label at .8: {'SUBJECT': (0.84, 44), 'SHIFT': (0.79, 47), 'BOTH': (0.86, 185)}
+  similar size, Voynich-like (n 434): right 0.58; subject: yes>=.8 right 0.99 (n 140), no right 0.86 (n 44); shift: yes>=.8 right 0.91 (n 316), no right 1.00 (n 2); 
+     label at .8: {'SHIFT': (0.82, 39), 'BOTH': (0.94, 32)}
+
+#### side looks (no classifier; not in the rules)
+plants: scribe 1 A v scribe 2 B 24 5 {'top10': (1.592, 0.003), 'r11-50': (1.356, 0.003), 'r51-200': (1.302, 0.003), 'spelling': (0.739, 0.003), 'five-word share': (0.159, 1.0), 'wobble top10': (0.241, 0.973), 'wobble rest': (0.484, 1.0), 'spelling inside': (0.245, 1.0), 'ALL': (1.4, 0.003)}
+scribe 2 bathing v scribe 3 star list 5 6 {'top10': (0.592, 0.01), 'r11-50': (0.545, 0.007), 'r51-200': (0.576, 0.013), 'spelling': (0.679, 0.05), 'five-word share': (0.252, 0.767), 'wobble top10': (0.251, 0.993), 'wobble rest': (0.37, 0.997), 'spelling inside': (0.43, 0.89), 'ALL': (0.569, 0.01)}
+scribe 2 bathing v text-only 5 2 {'top10': (0.485, 0.048), 'r11-50': (0.178, 0.143), 'r51-200': (0.063, 0.381), 'spelling': (0.567, 0.286), 'five-word share': (0.291, 0.143), 'wobble top10': (0.255, 0.714), 'wobble rest': (0.505, 0.19), 'spelling inside': (0.462, 0.81), 'ALL': (0.224, 0.143)}

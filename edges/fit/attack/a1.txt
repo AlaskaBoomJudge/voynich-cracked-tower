@@ -1,0 +1,24 @@
+ZL 3 S RERUN r -0.012 [-0.124,0.069] p 0.608 n 783 | by sheet [(np.str_('H2'), -0.22, 73), (np.str_('T1'), -0.18, 100), (np.str_('T2'), -0.15, 89), (np.str_('T3'), 0.03, 107), (np.str_('T4'), 0.08, 123), (np.str_('T5'), 0.13, 129), (np.str_('T6'), 0.06, 162)] t-range -0.168 to 0.095
+   own rank link W {'room': '-0.036 p 0.820 n 774', 'short': '-0.028 p 0.767 n 774', 'both': '-0.043 p 0.865 n 774'}
+   own rank link Wbox {'room': '+0.017 p 0.314 n 774', 'short': '+0.035 p 0.155 n 774', 'both': '+0.026 p 0.258 n 774'}
+   own first word r 0.103 [0.045,0.165] one-sided p 0.004
+ZL 2 None RERUN r 0.023 [-0.072,0.106] p 0.260 n 822 | by sheet [(np.str_('D2'), -0.43, 22), (np.str_('E2'), -0.05, 21), (np.str_('F3'), 0.24, 35), (np.str_('G2'), -0.14, 24), (np.str_('M1'), -0.08, 95), (np.str_('M2'), 0.02, 134), (np.str_('M3'), -0.09, 120), (np.str_('M4'), 0.24, 113), (np.str_('M5'), 0.06, 142), (np.str_('N1'), -0.03, 104)] t-range -0.164 to 0.112
+   own rank link W {'room': '+0.046 p 0.113 n 847', 'short': '-0.003 p 0.519 n 847', 'both': '+0.002 p 0.454 n 847'}
+   own rank link Wbox {'room': '+0.052 p 0.083 n 847', 'short': '-0.001 p 0.517 n 847', 'both': '+0.011 p 0.361 n 847'}
+   own first word r 0.004 [-0.042,0.044] one-sided p 0.441
+ZL 1 None RERUN r -0.033 [-0.110,0.047] p 0.732 n 526 | by sheet [(np.str_('A3'), -0.1, 38), (np.str_('C1'), -0.2, 45), (np.str_('C3'), -0.22, 23), (np.str_('E4'), 0.13, 27), (np.str_('G1'), 0.07, 39), (np.str_('G3'), 0.29, 20), (np.str_('O2'), -0.09, 52), (np.str_('Q1'), 0.01, 39), (np.str_('S1'), 0.05, 38)] t-range -0.132 to 0.120
+   own rank link W {'room': '-0.078 p 0.965 n 523', 'short': '-0.113 p 0.991 n 523', 'both': '-0.087 p 0.972 n 523'}
+   own rank link Wbox {'room': '-0.075 p 0.946 n 523', 'short': '-0.069 p 0.930 n 523', 'both': '-0.065 p 0.927 n 523'}
+   own first word r 0.047 [-0.046,0.139] one-sided p 0.151
+IT 3 S RERUN r 0.003 [-0.108,0.093] p 0.457 n 788 | by sheet [(np.str_('H2'), -0.26, 71), (np.str_('T1'), -0.19, 105), (np.str_('T2'), 0.08, 89), (np.str_('T3'), 0.06, 107), (np.str_('T4'), 0.05, 124), (np.str_('T5'), 0.17, 132), (np.str_('T6'), -0.01, 160)] t-range -0.158 to 0.131
+   own rank link W {'room': '+0.001 p 0.469 n 777', 'short': '-0.043 p 0.870 n 777', 'both': '-0.040 p 0.870 n 777'}
+   own rank link Wbox {'room': '+0.018 p 0.325 n 777', 'short': '-0.000 p 0.481 n 777', 'both': '+0.000 p 0.514 n 777'}
+   own first word r 0.116 [0.043,0.179] one-sided p 0.002
+IT 2 None RERUN r 0.046 [-0.045,0.108] p 0.098 n 819 | by sheet [(np.str_('E2'), -0.03, 20), (np.str_('F3'), 0.39, 28), (np.str_('G2'), -0.3, 24), (np.str_('M1'), -0.04, 100), (np.str_('M2'), 0.01, 142), (np.str_('M3'), -0.02, 119), (np.str_('M4'), 0.16, 117), (np.str_('M5'), 0.13, 140), (np.str_('N1'), -0.05, 100)] t-range -0.117 to 0.172
+   own rank link W {'room': '+0.051 p 0.092 n 837', 'short': '+0.019 p 0.328 n 837', 'both': '+0.029 p 0.224 n 837'}
+   own rank link Wbox {'room': '+0.059 p 0.045 n 837', 'short': '+0.029 p 0.189 n 837', 'both': '+0.042 p 0.108 n 837'}
+   own first word r 0.006 [-0.072,0.076] one-sided p 0.434
+IT 1 None RERUN r -0.038 [-0.113,0.043] p 0.757 n 492 | by sheet [(np.str_('A3'), -0.08, 38), (np.str_('C1'), -0.17, 42), (np.str_('C3'), -0.12, 21), (np.str_('E4'), 0.09, 27), (np.str_('G1'), 0.06, 39), (np.str_('G3'), 0.11, 20), (np.str_('O2'), -0.11, 41), (np.str_('Q1'), -0.18, 41), (np.str_('S1'), 0.06, 34)] t-range -0.127 to 0.051
+   own rank link W {'room': '-0.107 p 0.984 n 491', 'short': '-0.064 p 0.921 n 491', 'both': '-0.089 p 0.967 n 491'}
+   own rank link Wbox {'room': '-0.106 p 0.982 n 491', 'short': '-0.041 p 0.812 n 491', 'both': '-0.075 p 0.942 n 491'}
+   own first word r 0.011 [-0.079,0.105] one-sided p 0.413

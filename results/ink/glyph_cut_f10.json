@@ -1,0 +1,23 @@
+{
+ "k/t": {
+  "n_a": 108,
+  "n_b": 99,
+  "sheet": "PROJECT\\results\\ink\\glyphs_f10_k_t.jpg",
+  "told_apart": 0.7844444444444445,
+  "mean_abs_diff": 0.034034643322229385
+ },
+ "ch/sh": {
+  "n_a": 124,
+  "n_b": 79,
+  "sheet": "PROJECT\\results\\ink\\glyphs_f10_ch_sh.jpg",
+  "told_apart": 0.7274193548387097,
+  "mean_abs_diff": 0.025164807215332985
+ },
+ "l/r": {
+  "n_a": 47,
+  "n_b": 58,
+  "sheet": "PROJECT\\results\\ink\\glyphs_f10_l_r.jpg",
+  "told_apart": 0.7543103448275862,
+  "mean_abs_diff": 0.04553249105811119
+ }
+}

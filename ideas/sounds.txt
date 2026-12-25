@@ -1,0 +1,11 @@
+                          vowel-like signs, strongest first      alternation  locked to place  next-sign surprise
+Latin                     i e u a o y                                    79%         0.18 bits           3.34 bits
+German                    e a i o u h ü ä ö p y                          73%         0.25 bits           3.19 bits
+Italian                   i e a o u h k y                                78%         0.18 bits           3.29 bits
+Voynich, single letters   o h a y n g b u                                72%         0.71 bits           2.11 bits
+Voynich, joined signs     o a e y n c u h                                83%         0.73 bits           2.21 bits
+  dialect A, joined       o a y n e c g u                                82%         0.71 bits           2.31 bits
+  dialect B, joined       o e a y n c h z u                              84%         0.76 bits           2.05 bits
+  IT reading, joined      o a e y n c                                    83%         0.72 bits           2.21 bits
+Naibbe cipher of Latin    o a e c y n s g                                78%         0.69 bits           2.08 bits
+(units() writes ch as C, sh as S, cth/ckh/cph/cfh as capitals or joined signs, see drawings/undo.py)

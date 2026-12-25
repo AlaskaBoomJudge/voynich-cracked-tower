@@ -1,0 +1,13 @@
+dutch_7forms_strength3_1            21700 w kinds  6815 cover 26% bits 13.99 | tie   48.4 | deep1  0.121 | deep2  0.032 (0.014 to 0.041; 27%) | D  0.234 seam share  115%
+dutch_7forms_strength3_2            21700 w kinds  6811 cover 26% bits 13.98 | tie   53.6 | deep1  0.124 | deep2  0.044 (0.030 to 0.055; 26%) | D  0.242 seam share  111%
+egerton_7forms_strength3_1          21700 w kinds  7359 cover 25% bits 14.71 | tie   46.7 | deep1  0.139 | deep2  0.075 (0.061 to 0.094; 26%) | D  0.249 seam share  103%
+egerton_7forms_strength3_2          21700 w kinds  7388 cover 25% bits 14.71 | tie   51.1 | deep1  0.150 | deep2  0.081 (0.079 to 0.082; 25%) | D  0.235 seam share  105%
+torrella_7forms_strength3_1         21700 w kinds  8876 cover 17% bits 16.15 | tie    7.4 | deep1  0.101 | deep2  0.057 (0.044 to 0.065; 26%) | D  0.179 seam share  110%
+torrella_7forms_strength3_2         21700 w kinds  8861 cover 17% bits 16.14 | tie    7.6 | deep1  0.109 | deep2  0.058 (0.055 to 0.065; 26%) | D  0.177 seam share  117%
+german137_7forms_strength3_1        21600 w kinds  5611 cover 28% bits 13.18 | tie   65.1 | deep1  0.172 | deep2  0.083 (0.071 to 0.092; 27%) | D  0.302 seam share  104%
+german137_7forms_strength3_2        21600 w kinds  5605 cover 27% bits 13.18 | tie   58.5 | deep1  0.180 | deep2  0.071 (0.060 to 0.078; 27%) | D  0.305 seam share  100%
+seam_ZL_23_1                        21753 w kinds  3264 cover 50% bits 10.37 | tie   22.1 | deep1  0.088 | deep2  0.003 (-0.005 to 0.008; 28%) | D  0.242 seam share  116%
+selfcopy_1                          21700 w kinds  5253 cover 40% bits 11.47 | tie    7.1 | deep1  0.125 | deep2  0.105 (0.103 to 0.106; 42%) | D  0.108 seam share   32%
+seam_ZL_23_2                        21753 w kinds  3301 cover 50% bits 10.45 | tie   17.7 | deep1  0.092 | deep2 -0.001 (-0.007 to 0.005; 28%) | D  0.239 seam share  114%
+selfcopy_2                          21700 w kinds  4000 cover 54% bits 10.26 | tie   16.6 | deep1  0.103 | deep2  0.050 (0.045 to 0.053; 38%) | D  0.090 seam share   54%
+naibbe                              21700 w kinds  4523 cover 47% bits 11.03 | tie    9.6 | deep1  0.023 | deep2  0.026 (0.016 to 0.031; 29%) | D  0.013 seam share  175%

@@ -1,0 +1,62 @@
+{
+ "cipher: core": {
+  "letters_per_word": 0.7423010739927609,
+  "null_share": 0.2576989260072391,
+  "fallback_share": 5.933661662611998e-05,
+  "mean_tries": 23.148875571114935,
+  "key_size": 401,
+  "decoded_ok": true,
+  "sample_plain": "inhortisserietcoronamentaiussitcatoinenarrabiliflorummacsime",
+  "sample_cipher": "tcheedy shol deekar tedy qokedal chckhy dar chedy rariin"
+ },
+ "cipher: tail": {
+  "letters_per_word": 0.6825491010502581,
+  "null_share": 0.3174508989497419,
+  "fallback_share": 0.0,
+  "mean_tries": 22.651516050554797,
+  "key_size": 519,
+  "decoded_ok": true,
+  "sample_plain": "inhortisserietcoronamentaiussitcatoinenarrabiliflorummacsime",
+  "sample_cipher": "y ko cthhhedy saiiin okain dal qo keey dar"
+ },
+ "cipher: prefix+core": {
+  "letters_per_word": 1.0,
+  "null_share": 0.0,
+  "fallback_share": 5.933661662611998e-05,
+  "mean_tries": 23.005755651812734,
+  "key_size": 1088,
+  "decoded_ok": true,
+  "sample_plain": "inhortisserietcoronamentaiussitcatoinenarrabiliflorummacsime",
+  "sample_cipher": "choed shepaiin shchdy pchokaiin okaly qokar choky dopchy lody"
+ },
+ "cipher: whole word": {
+  "letters_per_word": 1.0,
+  "null_share": 0.0,
+  "fallback_share": 5.933661662611998e-05,
+  "mean_tries": 31.718566427342314,
+  "key_size": 4280,
+  "decoded_ok": true,
+  "sample_plain": "inhortisserietcoronamentaiussitcatoinenarrabiliflorummacsime",
+  "sample_cipher": "okchey okain sheockhy lsheey olos qoky qokain shol dam"
+ },
+ "cipher: core, random": {
+  "letters_per_word": 0.7466326470064677,
+  "null_share": 0.2533673529935323,
+  "fallback_share": 5.933661662611998e-05,
+  "mean_tries": 22.345635791847148,
+  "key_size": 401,
+  "decoded_ok": true,
+  "sample_plain": "idpanianalabitcepuoiuatfdchseopinaaerliolgsreontrfucisdmaqso",
+  "sample_cipher": "tcheedy qopchesy cthol chotchdy sh keckhy lshedy shol opars"
+ },
+ "cipher: 2 letters": {
+  "letters_per_word": 1.6865839909808342,
+  "null_share": 0.0,
+  "fallback_share": 0.049724084732688544,
+  "mean_tries": 502.76585771079334,
+  "key_size": 1607,
+  "decoded_ok": true,
+  "sample_plain": "inhortisserietcoronamentaiussitcatoinenarrabiliflorummacsime",
+  "sample_cipher": "tchey olr sheey oykaiin chear aiin okalar dal okedy"
+ }
+}

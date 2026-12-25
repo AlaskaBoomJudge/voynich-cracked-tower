@@ -1,0 +1,128 @@
+ZL False
+on interrupted pages, later lines. For each feature: inside, gap, true start
+1 tall 363/1137 0/107 65/311
+1 right 66/1509 34/145 130/258
+1 q 414/1021 7/89 131/312
+1 distance <1, >=1 16/100 19/54
+  per doubling within page 131 14 +0.067 [-0.016 +0.123]
+2 tall 157/1016 0/55 47/142
+2 right 6/700 8/29 45/66
+2 q 598/1262 13/50 78/112
+2 distance <1, >=1 2/11 5/16
+  per doubling within page  23  4 +0.179 [+0.000 +0.256]
+3 tall 13/76 0/12 5/9
+3 right 0/44 0/3 4/5
+3 q 23/79 0/8 2/4
+3 distance <1, >=1 0/0 1/4
+4 tall 3/23 0/3 3/5
+4 right 4/43 0/0 6/8
+4 q 11/24 0/2 1/2
+4 distance <1, >=1 0/0 0/0
+5 tall 32/126 0/22 6/20
+5 right 7/97 2/3 8/13
+5 q 31/101 2/14 8/9
+5 distance <1, >=1 0/1 2/3
+train/test lines, test sheets, hits uniform PL ESCW PESCW, gain per line and descriptive 95% resampling test sheets
+1 to 2 all 336 103 9 13.37 17.0 43.0 44.0 gain vs PL  103 +0.262 [+0.061,+0.406]
+2 to 1 all 103 336 26 50.83 68.0 112.0 115.0 gain vs PL  336 +0.140 [+0.084,+0.195]
+1 to 2 herbal 318 49 4 6.6 9.0 19.0 20.0 gain vs PL   49 +0.224 [+0.059,+0.400]
+2 to 1 herbal 49 318 24 48.04 72.0 85.0 99.0 gain vs PL  318 +0.085 [+0.033,+0.140]
+1 to 3 all 336 21 2 2.99 4.0 10.0 13.0 gain vs PL   21 +0.429 [+0.400,+0.500]
+1 to 4 all 336 4 1 0.61 0.0 2.0 2.0 gain vs PL    4 +0.500 [+0.500,+0.500]
+1 to 5 all 336 26 2 3.08 2.0 14.0 14.0 gain vs PL   26 +0.462 [+0.400,+0.476]
+IT False
+on interrupted pages, later lines. For each feature: inside, gap, true start
+1 tall 336/1197 0/113 64/308
+1 right 75/1558 34/154 135/262
+1 q 445/1094 8/98 131/310
+1 distance <1, >=1 16/126 21/66
+  per doubling within page 173 18 +0.050 [+0.013 +0.096]
+2 tall 114/764 0/54 45/122
+2 right 3/532 9/26 32/47
+2 q 455/937 14/48 57/83
+2 distance <1, >=1 2/13 7/18
+  per doubling within page  27  4 +0.138 [+0.000 +0.332]
+3 tall 15/78 0/12 5/9
+3 right 0/45 0/2 4/5
+3 q 22/80 0/8 2/4
+3 distance <1, >=1 0/0 1/4
+4 tall 2/22 0/3 3/5
+4 right 4/43 0/0 5/7
+4 q 11/24 0/2 1/2
+4 distance <1, >=1 0/0 0/0
+5 tall 31/126 0/22 6/18
+5 right 7/98 2/3 7/12
+5 q 30/98 2/13 7/9
+5 distance <1, >=1 0/1 2/4
+train/test lines, test sheets, hits uniform PL ESCW PESCW, gain per line and descriptive 95% resampling test sheets
+1 to 2 all 365 94 9 12.27 18.0 40.0 39.0 gain vs PL   94 +0.223 [+0.014,+0.341]
+2 to 1 all 94 365 27 54.03 57.0 130.5 115.0 gain vs PL  365 +0.159 [+0.118,+0.215]
+1 to 2 herbal 329 48 4 6.4 13.0 23.0 19.0 gain vs PL   48 +0.125 [-0.053,+0.254]
+2 to 1 herbal 48 329 24 49.84 66.0 106.0 99.0 gain vs PL  329 +0.100 [+0.060,+0.148]
+1 to 3 all 365 20 2 2.73 8.0 12.0 14.0 gain vs PL   20 +0.300 [+0.200,+0.333]
+1 to 4 all 365 4 1 0.64 0.0 3.0 3.0 gain vs PL    4 +0.750 [+0.750,+0.750]
+1 to 5 all 365 25 2 2.92 2.0 12.0 12.0 gain vs PL   25 +0.400 [+0.400,+0.400]
+RF False
+on interrupted pages, later lines. For each feature: inside, gap, true start
+1 tall 305/1091 0/109 65/313
+1 right 61/1487 35/145 132/259
+1 q 416/1013 7/88 131/310
+1 distance <1, >=1 15/91 18/51
+  per doubling within page 120 14 +0.061 [-0.043 +0.125]
+2 tall 140/990 0/57 47/140
+2 right 6/705 8/29 45/66
+2 q 602/1244 13/51 78/109
+2 distance <1, >=1 0/10 6/17
+  per doubling within page  24  5 +0.150 [+0.000 +0.261]
+3 tall 13/76 0/12 5/9
+3 right 0/44 0/3 4/5
+3 q 23/79 0/7 2/4
+3 distance <1, >=1 0/0 1/4
+4 tall 3/23 0/3 3/5
+4 right 4/43 0/0 6/8
+4 q 11/24 0/2 1/2
+4 distance <1, >=1 0/0 0/0
+5 tall 29/125 0/22 6/19
+5 right 7/96 2/3 7/12
+5 q 31/98 2/13 7/9
+5 distance <1, >=1 0/1 2/4
+train/test lines, test sheets, hits uniform PL ESCW PESCW, gain per line and descriptive 95% resampling test sheets
+1 to 2 all 355 103 10 13.7 19.0 44.0 39.0 gain vs PL  103 +0.194 [+0.038,+0.302]
+2 to 1 all 103 355 26 55.22 67.0 113.0 112.0 gain vs PL  355 +0.127 [+0.074,+0.188]
+1 to 2 herbal 336 48 4 6.72 9.0 22.0 17.0 gain vs PL   48 +0.167 [+0.000,+0.267]
+2 to 1 herbal 48 336 24 52.26 66.0 102.0 110.0 gain vs PL  336 +0.131 [+0.092,+0.166]
+1 to 3 all 355 21 2 2.95 5.0 9.0 12.0 gain vs PL   21 +0.333 [+0.333,+0.333]
+1 to 4 all 355 4 1 0.63 0.0 3.0 3.0 gain vs PL    4 +0.750 [+0.750,+0.750]
+1 to 5 all 355 26 2 3.15 2.0 10.0 12.0 gain vs PL   26 +0.385 [+0.381,+0.400]
+ZL True
+on interrupted pages, later lines. For each feature: inside, gap, true start
+1 tall 281/1068 0/109 65/313
+1 right 68/1415 38/149 136/264
+1 q 414/986 7/89 131/312
+1 distance <1, >=1 14/93 17/49
+  per doubling within page 120 14 +0.082 [+0.011 +0.134]
+2 tall 116/972 0/54 47/142
+2 right 8/643 8/29 49/70
+2 q 591/1227 13/49 78/112
+2 distance <1, >=1 1/9 5/15
+  per doubling within page  20  4 +0.173 [+0.000 +0.280]
+3 tall 8/71 0/12 5/9
+3 right 0/44 0/3 4/5
+3 q 23/78 0/8 2/4
+3 distance <1, >=1 0/0 1/4
+4 tall 3/23 0/3 3/5
+4 right 4/42 0/0 6/8
+4 q 11/24 0/2 1/2
+4 distance <1, >=1 0/0 0/0
+5 tall 27/123 0/22 6/20
+5 right 7/95 3/4 8/13
+5 q 31/100 2/14 8/9
+5 distance <1, >=1 0/1 2/3
+train/test lines, test sheets, hits uniform PL ESCW PESCW, gain per line and descriptive 95% resampling test sheets
+1 to 2 all 335 103 9 14.35 19.0 46.0 42.0 gain vs PL  103 +0.223 [+0.038,+0.329]
+2 to 1 all 103 335 26 55.09 61.0 104.0 102.0 gain vs PL  335 +0.122 [+0.086,+0.168]
+1 to 2 herbal 317 49 4 7.11 10.0 21.0 19.0 gain vs PL   49 +0.184 [+0.059,+0.265]
+2 to 1 herbal 49 317 24 52.07 66.0 78.0 86.0 gain vs PL  317 +0.063 [+0.024,+0.105]
+1 to 3 all 335 21 2 3.26 6.0 11.0 14.0 gain vs PL   21 +0.381 [+0.333,+0.500]
+1 to 4 all 335 4 1 0.63 0.0 2.0 2.0 gain vs PL    4 +0.500 [+0.500,+0.500]
+1 to 5 all 335 26 2 3.28 3.0 11.0 10.0 gain vs PL   26 +0.269 [+0.238,+0.400]

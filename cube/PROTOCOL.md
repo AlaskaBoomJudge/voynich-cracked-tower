@@ -1,0 +1,3 @@
+# The word cube: beginning x middle x ending (user's idea, 2026-12-24)
+Same scissors for every text (levels.py edges), 11,300 words each. Every word = one spot; pieces ranked by how common they are. Size = uses; colour = used more or less than if the three pieces mixed freely.
+Numbers: tie between two pieces in bits (mutual information of the 25 commonest kinds, luck removed by shuffling). Written before looking: if the Voynich is tied to Latin in build, its three ties should lie nearer to Latin's than to those of Italian, Castilian, German, Turkish and the fakes. Such likeness would be weak evidence only: three numbers, few languages, blunt scissors.

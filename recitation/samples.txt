@@ -1,0 +1,163 @@
+Synthetic EVA. Vertical bars mark supplied interruptions.
+
+1to2 / source
+ain chor kis | kchey chol edy ty | chy cthaiin
+cthen kaiin cheos kcheol | taiin ky ol | cthey cthar chaiin shol chol
+shy chiin cthaiin kchol | cthey kcheedy | kol chol kaiin key
+tan ky ctheor chol shy kedy | shaiin tol | chol eos es
+kchey chy
+tol tan chey chiin cthaiin keey | chey | shain tey chey chas tol
+shol en kol shey kcher | kain | edy | ain cthal cthy
+
+1to2 / manual
+dain chor okisy | okchey chol edy qoty | chy cthaiin
+cthen okaiin cheos kcheoly | otaiin oky qoly | cthey cthar chaiin shol choly
+dshy chiin cthaiin okcholy | cthey qokcheedy | okol chol okaiin okey
+otan oky ctheor chol shy qokedy | shaiin otoly | chol eos esy
+qokchey chy
+tol otan chey chiin cthaiin okeey | chey | shain otey chey chas toly
+dshol en okol shey qokchery | okain | edy | dain cthal cthy
+
+1to2 / sound
+dain chor okisy | ykchey chol edy oty | chy cthaiin
+cthen ykaiin cheos okcheol | otaiin yky ol | cthey cthar chaiin shol chol
+yshy chiin cthaiin okcholy | cthey kcheedy | ykol chol okaiin qokey
+otan yky ctheor chol shy okedy | shaiin qotol | chol eos es
+kchey chy
+tol otan chey chiin cthaiin okeey | chey | shain otey chey chas otol
+dshol en ykol shey kcher | ykain | edy | dain cthaly cthy
+
+1to2 / interval
+dain cher okeosy | ykcheey chey eedy otol | chaiin cthol
+cthen ykeey cheos okchody | oty yky eey | ctheey ctheor chaiin shol chaiin
+yshey chen cthey kcholy | ctheey kchody | yky chaiin qoky qokey
+otiin yky cther chy shey okody | sheey otol | chaiin is is
+kchaiin choly
+teey otoin chey choin cthey okeey | chol | shen oteey chaiin cheos otol
+dshaiin iin ykey sheey kchar | yken | eedy | en cthody cthy
+
+1to2 / mixed
+chaiin edy koly | ykos eedy edy okol | oky edy
+okey qokeey shol otey | dal ytes edy | otol shy chis otey okol
+cthoin shy ykol chen | chaiin tiin | ytey otol dal shy
+okan sheos chey otaiin otaiin okol | chol cthol | otey chy ctheos
+ol okoly
+yshedy chis shol eol chol okaiin | chol | daiin okey ey ctheos y
+daiin chey chey y keol | y | otan | okan qokey chody
+
+1to2 / free
+ddaiin cheey dary | dchockhy cheol sheeoldshdy daiin | o ty
+cheol dy qotchol l | cho cthy dy | chcth cheey shody chy daiin
+qoqyky okchy daiin shdchy | daiin sho | cthey okcholol chodaiin qorodaiin
+otchokchos ckhy qokeor oto doiin cthy | shey daiir | chod s aldchan
+daiin shotololdy
+fshod qokolpchy ykeo oeees chpal dain | daiin | cty pchar o cheos ar
+qotochal cheo l chey doeor | ysho | chydy | daiin qokoly qofchy
+
+1to2 / echo
+ddaiin ctheo tody | ypshor ddaiin chees ddaiin | chey chog
+otain qol qol okody | shor dar chcky | ddaiin otchoikeodaii chody daiin chy
+sy ckhey daiin okcholdary | opshor ois | ytchol shol chor dam
+okchon chain daiiin daiiin chey dy | chor daiir | chchkhy checkhy okols
+choikeody checkhy
+fshod ar shey cthy kshor shey | oldy | char chear okol shees otaiin
+oeeeb chochol chear aiin cthey | ychear | chshy | okoshe ofshod satodeeeol
+
+1to2 / vowels
+teey cthor chkchoky | ytol chy chol otosar | or chotaiin
+cheol daiin ckho kody | chaiin dair chy | okchol otchaiin daiin chy okchodchy
+qor sho daiin shdchy | okeol s | cthey okcheky chodaiin choly
+oksheodaiin ykor qokchom cthy okeor okal | sheodaiin chey | shey qo ryctoleeol
+shol cthory
+pchy okaiin cthol oeees aiin so | dal | cty shol ol chain ckhey
+dchoetcholshy okeol ytchy dl dal | ychykydy | archl | okeey dain ykor
+
+1to2 / scrambled
+ddaiin sheol chkchoky | cthor chom oeeol sholkshy | or dal
+cheol ykeo cthody soeeordgal | chaiin cheal cheol | cphey dair shody shol okchodchy
+qor chor yoeessheey daly | daiin sho | choshyl okcheky chodaiin dory
+oksheodaiin sho qol chotaiin chokaiin cthy | shey cphy | chol okor cthyd
+dy otoy
+fchol dy dchekey pchy tchy dain | chody | ydain shol ol cheos ar
+qoteodaiin okeol ykchol char oldy | dalor | otydan | daiin qokoly qokor
+
+2to1 / source
+ain chor kis kchey chol edy ty chy cthaiin cthen
+kaiin cheos kcheol taiin ky ol cthey cthar chaiin shol chol
+shy chiin cthaiin kchol cthey kcheedy kol chol kaiin
+key tan ky ctheor chol shy kedy shaiin tol
+chol eos es kchey chy tol
+tan chey chiin cthaiin keey chey shain tey chey
+chas tol shol en kol shey kcher kain edy ain
+
+2to1 / manual
+dain chor okis kchey chol edy qoty chy cthaiin cthen
+okaiin cheos kcheol otaiin oky qol cthey cthar chaiin shol choly
+dshy chiin cthaiin okchol cthey qokcheedy qokol chol okaiin
+okey qotan oky ctheor chol shy qokedy shaiin otoly
+dchol eos es kchey chy qotoly
+tan chey chiin cthaiin okeey chey shain otey chey
+dchas tol shol en okol shey qokcher okain edy dain
+
+2to1 / sound
+ain chor okisy qokchey chol edy qoty chy cthaiin cthen
+qokaiin cheos qokcheol otaiin yky ol cthey cthar chaiin shol choly
+yshy chiin cthaiin okchol cthey kcheedy qokol chol okaiin
+key qotan qoky ctheor chol shy qokedy shaiin otol
+ychol eos es okchey chy qotol
+tan chey chiin cthaiin okeey chey shain otey chey
+schas otol shol en ykol shey okcher ykain edy dain
+
+2to1 / interval
+ain cher okeosy qokcheey chey eedy qotol chaiin cthol cthen
+qokeey cheos qokchody qoty qoky eey ctheey ctheor chaiin shol chaiin
+yshey chen cthey okchol ctheey kchody qoky chaiin oky
+key qotiin qoky cther chy shey qokody sheey qotol
+ychaiin is is okchaiin chol oteey
+toin chey choin cthey qokeey chol shen oteey chaiin
+scheos otol shaiin iin ykey sheey okchar yken eedy en
+
+2to1 / mixed
+chaiin edy okol kos eedy edy qokol oky edy okey
+qokeey shol otey dal qotes edy otol shy chis qotey qokoly
+cthoin shy ykol chen chaiin tiin qotey qotol dal
+shy qokan sheos qotaiin otaiin okol chol cthol otey
+ychy ctheos ol kol chis shol
+eol chol kaiin chol daiin okey ey ctheos y
+daiin chey chey y qokeol y otan ykan okey chody
+
+2to1 / free
+kain chedoldy chol chedy chedy otchdy chey ockhey qotshedy chedy
+qolkaiin qotal ol checholdaiin checpheytar okeey okain chedy shedy dy dy
+qol lchees daiin shedy chedy shedy qokar okaiin dal
+sheod qotchedy qokol qokal oteedy qokain okshy r aiin
+qokedol s al aiin sheey dar
+polsh yked olchedy kody qokeedy dal chedy opchdy ody
+qokair ar sheckhey cthdy qoin chdy okain sheckhy keey dam
+
+2to1 / echo
+kain qokain y or qokain chedy qokain okar chedy r
+saiin saiin ol sholal dar chckhey okain otchedy chedy checheos qokeey
+sy qokaral yfshoty ol or shedy qotchedy shedy qokeey
+daraiin okaiin chckhdy dar ar airar chey qokeol daiin
+ychckhy chedy ol cheedy chedy dy
+polsh ykchdam chor or okchdam ol char checkhy lshdy
+qotchedy oked lkeey dor lshdy aiin dor lshdy keey los
+
+2to1 / vowels
+pchsdy dar chedy qokeedal chedy okal or shor aiin ly
+qolkaiin o lchecthy qokecholdaiin checpheytar okeey otolchcphal dain chdain y dy
+dair opchep daiin shedy ol s chchtedy dy rolkaiin
+dl ikain chfodar cheolkairaii qokedy qokair okal shekain checkhy
+ychedy qokeeo dal ol otar chalkeedy
+tain chedal ooldos ain das al chedy oteol oly
+qokain chody chedy ol dy tarchal ol sheckhy teol chefchtedy
+
+2to1 / scrambled
+kain qotail rshey qokar shes al chey qokeshekair choltal sholy
+ychees ykeedy qol checholdaiin olcheol sal chckhdy dar shedy ol chefy
+dair okar chckhdy dal aiin chckh qol chody rolkaiin
+ksheolkar aiin qokeed daiin chekain chedy qokshy dy ol
+qotor sho qoky chedy qoteey qokchy
+fchey ykedy okain okeedy qokain dal qotal ches chary
+qokain ol ol dar yksheckhy char okain ykain chdol dar

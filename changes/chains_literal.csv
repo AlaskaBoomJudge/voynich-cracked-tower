@@ -1,0 +1,10 @@
+chain,move1,move2,distinct_starts,hand,half,where,A,B,C,rawA,rawB,rawC
+1,L[o.t>d],L[d>-],2,1,0,f32r.7#1,otol,dol,ol,otol,dol,ol
+1,L[o.t>d],L[d>-],2,2,1,f78r.6#7,otor,dor,or,otor,dor,or
+2,L[q.o.k>ch],L[ch>q.o.k],2,5,1,f41r.7#7,qokedy,chedy,qokedy,qokedy,chedy,qokedy
+2,L[q.o.k>ch],L[ch>q.o.k],2,1,0,f88r.27#1,qokol,chol,qokol,qokol,chol,qokol
+3,R[ii.n>r],R[r>i.n],2,2,1,f76r.15#6,aiin,ar,ain,aiin,ar,ain
+3,R[ii.n>r],R[r>i.n],2,2,0,f80r.13#7,qokaiin,qokar,qokain,qokaiin,qokar,qokain
+4,L[sh>q.o.k],L[q.o.k>sh],2,2,1,f83v.2#2,shedy,qokedy,shedy,shedy,qokedy,shedy
+4,L[sh>q.o.k],L[q.o.k>sh],2,2,0,f84v.28#2,shedy,qokedy,shedy,shedy,qokedy,shedy
+4,L[sh>q.o.k],L[q.o.k>sh],2,3,0,f116r.40#2,shey,qokey,shey,shey,qokey,shey

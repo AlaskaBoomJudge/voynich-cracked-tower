@@ -1,0 +1,42 @@
+
+ scribe 2 (f75 to f84) {np.str_('a'): 36, np.str_('ch'): 37, np.str_('ckh'): 10, np.str_('d'): 45, np.str_('e'): 34, np.str_('i'): 15, np.str_('k'): 20, np.str_('l'): 34, np.str_('n'): 17, np.str_('o'): 45, np.str_('r'): 27, np.str_('sh'): 29, np.str_('y'): 45}
+closest pairs: distance ratio between/within | chance a between-pair is further apart than a within-pair | share sorted right
+   ch sh  1.09  0.55  76%
+    e i   1.28  0.59  100%
+    a o   1.56  0.60  84%
+    a e   1.97  0.62  84%
+    e o   2.01  0.63  81%
+    d l   1.38  0.63  89%
+  ckh sh  1.22  0.63  85%
+    e l   1.49  0.63  84%
+   ch e   1.21  0.64  76%
+    a ch  1.36  0.64  82%
+    e n   1.62  0.65  91%
+    e y   1.76  0.66  88%
+    a y   1.72  0.67  93%
+    l o   2.37  0.67  85%
+    o y   1.91  0.67  88%
+   ch o   2.02  0.68  81%
+  middle of all 78 pairs: 2.01 0.75 90%
+  one sign split at random (floor): ['a 1.09 53%', 'ch 0.97 35%', 'd 0.96 42%', 'e 1.16 50%', 'l 1.04 50%', 'o 1.05 38%', 'y 1.05 49%']
+
+ scribe 3 (f103 to f116) {np.str_('a'): 45, np.str_('ch'): 45, np.str_('ckh'): 10, np.str_('d'): 45, np.str_('e'): 45, np.str_('i'): 45, np.str_('k'): 45, np.str_('l'): 45, np.str_('m'): 10, np.str_('n'): 45, np.str_('o'): 45, np.str_('p'): 11, np.str_('q'): 20, np.str_('r'): 45, np.str_('s'): 14, np.str_('sh'): 45, np.str_('t'): 45, np.str_('y'): 45}
+closest pairs: distance ratio between/within | chance a between-pair is further apart than a within-pair | share sorted right
+    e s   1.30  0.60  76%
+    k t   1.20  0.61  84%
+    m q   1.29  0.63  88%
+    r s   1.39  0.64  72%
+   ch sh  1.41  0.65  93%
+    e m   1.41  0.66  86%
+    a e   1.95  0.66  97%
+    e i   2.24  0.66  92%
+    d e   1.91  0.66  83%
+    e y   1.49  0.66  90%
+    m y   1.49  0.67  88%
+   ch e   1.83  0.67  83%
+    e r   1.53  0.67  89%
+    e o   2.00  0.68  92%
+    e l   1.98  0.68  87%
+    e q   1.80  0.68  84%
+  middle of all 153 pairs: 2.61 0.84 93%
+  one sign split at random (floor): ['a 0.96 42%', 'ch 1.05 46%', 'd 0.96 42%', 'e 0.98 47%', 'i 1.12 53%', 'k 0.98 53%', 'l 1.00 51%', 'n 1.02 42%', 'o 0.97 44%', 'r 0.97 47%', 'sh 0.97 43%', 't 1.00 42%', 'y 1.01 53%']

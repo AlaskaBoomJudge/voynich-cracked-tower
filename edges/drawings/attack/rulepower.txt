@@ -1,0 +1,3 @@
+pen habit {'fades': 74, 'undecided': 26} median upper end 0.52
+carries on repainted {'carries on': 100} median upper end 2.86
+straight on {'carries on': 100} median upper end 1.69

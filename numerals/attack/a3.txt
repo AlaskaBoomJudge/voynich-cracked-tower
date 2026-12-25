@@ -1,0 +1,9 @@
+Roman 1-4999, variant forms        2400 K6 [5, 17, 5, 11, 8, 12]          cover 1.00 capacity      255,926 fill 0.0094 even 0.78 depend 1.30 | bits slots 15.9 chain 17.4 gain +1.50
+same, 20% words damaged            2400 K7 [6, 9, 21, 10, 17, 10, 14]     cover 0.89 capacity   13,052,557 fill 0.0002 even 0.50 depend 1.36 | bits slots 19.1 chain 19.2 gain +0.03
+book position, Roman               2400 K7 [15, 3, 13, 4, 4, 6, 5]        cover 1.00 capacity      114,418 fill 0.0210 even 0.88 depend 1.45 | bits slots 16.1 chain 18.4 gain +2.25
+book position re-used, Roman       2400 K7 [12, 4, 12, 8, 2, 8, 5]        cover 1.00 capacity      123,020 fill 0.0195 even 0.83 depend 1.35 | bits slots 16.1 chain 18.4 gain +2.31
+book position re-used, variants    2400 K7 [21, 8, 37, 14, 17, 4, 13]     cover 0.96 capacity   40,487,232 fill 0.0001 even 0.67 depend 2.47 | bits slots 22.4 chain 24.9 gain +2.58
+folio+side+line+word in one word   2400 K7 [7, 5, 1, 12, 4, 3, 24]        cover 1.00 capacity       90,095 fill 0.0266 even 0.90 depend 0.58 | bits slots 16.0 chain 16.2 gain +0.22
+same, 20% damaged                  2400 K7 [12, 15, 22, 7, 18, 11, 28]    cover 0.76 capacity  101,641,412 fill 0.0000 even 0.44 depend 1.49 | bits slots 25.9 chain 21.2 gain -4.75
+true max fill 2400 of 3000         2400 K7 [3, 4, 4, 7, 2, 2, 5]          cover 1.00 capacity        3,000 fill 0.7999 even 0.93 depend 0.31 | bits slots 11.7 chain 12.4 gain +0.70
+true max fill 2400 of 40000        2400 K7 [15, 2, 14, 5, 7, 6, 5]        cover 1.00 capacity      139,484 fill 0.0172 even 0.82 depend 1.35 | bits slots 16.2 chain 18.2 gain +2.01

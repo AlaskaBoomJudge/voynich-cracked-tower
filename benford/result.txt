@@ -1,0 +1,38 @@
+                                    first sign: top five shares, gap to Benford (all words / different words) | 2nd place top share, kinds for 95% | last place top share, kinds for 95%
+Voynich A                            19  17  15  10   9  gap  16 / 19 |  33% 12 |  32%  7
+Voynich B                            22  19  13  10   9  gap  13 / 18 |  26% 12 |  49%  6
+Latin medicine                       14  11  11   8   8  gap  27 / 30 |  15% 13 |  15% 11
+Latin herbal                         14  10  10   9   7  gap  26 / 30 |  15% 14 |  17% 10
+Latin stars                          15  11   9   8   7  gap  28 / 33 |  15% 13 |  19% 10
+Italian                              14  11  10  10   8  gap  26 / 30 |  20% 13 |  30%  7
+Castilian                            13  11  10   9   7  gap  28 / 30 |  19% 10 |  20%  8
+German                               12  10   8   7   7  gap  33 / 36 |  21% 11 |  24% 13
+Old Turkish                          16  10  10   8   8  gap  27 / 27 |  25% 14 |  20% 13
+Fake: letter chain                   22  18  14   9   7  gap  13 / 16 |  24% 12 |  45%  7
+Fake: self-copying                   23  22  13  12   9  gap  11 / 10 |  33% 11 |  30%  5
+NUM spread-out numbers 1-9999        30  17  12  10   8  gap   1 / 11 |  12% 10 |  16% 10
+NUM even numbers 1-999               12  11  11  11  11  gap  26 / 27 |  10% 10 |  10% 10
+NUM Latin as list numbers            36  23  11   8   6  gap  11 / 20 |  14% 10 |  13% 10
+ROM spread-out numbers 1-9999        24  19  19  19   7  gap  17 / 41 |  22%  7 |  65%  3
+ROM even numbers 1-999               50  40   5   4   1  gap  43 / 42 |  51%  5 |  60%  3
+ROM Latin as list numbers            36  27  15  12   5  gap  21 / 39 |  32%  6 |  58%  3
+Benford itself: 30 18 12 10 8 | 12% 10 | 10% 10
+
+words used once                      % of vocabulary | spelled wholly by known habits | one sign from a word used 5+ times | both, per 1,000 running words
+Voynich A                              70 |   44 |   46 |   43
+Voynich B                              69 |   46 |   51 |   36
+Latin medicine                         60 |   49 |   11 |   12
+Latin herbal                           60 |   43 |    9 |    7
+Latin stars                            63 |   45 |    7 |    7
+Italian                                62 |   34 |   18 |   10
+Castilian                              54 |   30 |   14 |    6
+German                                 67 |   37 |   10 |   12
+Old Turkish                            61 |   45 |   17 |   20
+Fake: letter chain                     73 |   56 |   38 |   39
+Fake: self-copying                     62 |   76 |   36 |   49
+NUM spread-out numbers 1-9999          62 |   36 |   65 |   48
+NUM even numbers 1-999                  0 |  nan |  nan |  nan
+NUM Latin as list numbers              60 |   27 |   94 |   45
+ROM spread-out numbers 1-9999          62 |   99 |   14 |   24
+ROM even numbers 1-999                  0 |  nan |  nan |  nan
+ROM Latin as list numbers              60 |   99 |   67 |  113

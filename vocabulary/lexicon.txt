@@ -1,0 +1,47 @@
+main N types once 10+ top10/50/100/200/500% n50 n75 n90 perplexity changed
+raw 34163 6888 4678 479 12.73 33.72 45.03 56.09 69.28 137 789 3472 1174.5 0
+cross shared types, shared token %, OOV by half, >=10x in other half % 1667 82.54 2847 3119 59.11
+D 34163 6809 4620 476 14.81 35.21 46.0 56.72 69.72 131 763 3393 1098.2 2070
+cross shared types, shared token %, OOV by half, >=10x in other half % 1646 82.69 2831 3081 59.54
+DQ 34163 6425 4377 452 16.32 39.94 49.86 60.09 72.22 101 631 3009 914.5 7194
+cross shared types, shared token %, OOV by half, >=10x in other half % 1539 83.57 2700 2913 61.75
+DQG 34163 5893 4039 414 17.46 43.41 54.53 64.62 75.65 75 473 2477 742.1 12365
+cross shared types, shared token %, OOV by half, >=10x in other half % 1392 84.87 2472 2696 65.28
+DQGB 34163 5659 3867 406 17.69 44.45 55.94 66.16 76.94 69 418 2243 689.0 13107
+cross shared types, shared token %, OOV by half, >=10x in other half % 1339 85.41 2384 2599 66.72
+main merged groups, variants in them, tokens, bare observed groups
+635 1630 17027 547
+one spelling groups renamed only 849
+singletons rescued into groups with 2+, 10+, 100+ tokens 639 42 0
+types with at least one variant but no bare form, total tokens 937 1239
+joined N types once 10+ top10/50/100/200/500% n50 n75 n90 perplexity changed
+raw 31744 7842 5600 452 11.5 30.47 40.89 51.44 64.41 183 1192 4668 1526.1 0
+cross shared types, shared token %, OOV by half, >=10x in other half % 1664 77.99 3366 3622 53.58
+D 31744 7760 5539 450 13.04 31.65 41.71 51.97 64.79 176 1154 4586 1445.1 1946
+cross shared types, shared token %, OOV by half, >=10x in other half % 1643 78.17 3339 3590 53.85
+DQ 31744 7360 5279 430 15.25 36.35 45.62 55.44 67.38 137 955 4186 1198.5 7016
+cross shared types, shared token %, OOV by half, >=10x in other half % 1537 79.25 3184 3404 56.07
+DQG 31744 6832 4910 397 16.19 39.31 49.68 59.56 70.6 103 743 3658 992.0 12195
+cross shared types, shared token %, OOV by half, >=10x in other half % 1419 80.7 2957 3171 59.38
+DQGB 31744 6582 4732 386 16.49 40.55 51.21 61.26 72.04 93 662 3408 914.6 13006
+cross shared types, shared token %, OOV by half, >=10x in other half % 1370 81.39 2854 3054 60.9
+nonedge N types once 10+ top10/50/100/200/500% n50 n75 n90 perplexity changed
+raw 26332 4893 3233 378 14.24 37.49 49.76 61.25 74.24 102 533 2260 861.2 0
+cross shared types, shared token %, OOV by half, >=10x in other half % 1253 83.95 1981 2246 61.11
+D 26332 4841 3198 376 16.34 38.99 50.62 61.78 74.57 97 518 2208 807.9 1306
+cross shared types, shared token %, OOV by half, >=10x in other half % 1238 84.07 1969 2225 61.33
+DQ 26332 4524 3003 357 17.85 44.17 54.77 65.18 77.15 73 420 1891 663.7 5589
+cross shared types, shared token %, OOV by half, >=10x in other half % 1146 85.07 1848 2083 63.92
+DQG 26332 4117 2742 325 19.23 47.86 59.42 69.63 80.29 57 312 1484 539.7 9776
+cross shared types, shared token %, OOV by half, >=10x in other half % 1030 86.31 1693 1912 67.61
+DQGB 26332 4021 2660 323 19.3 48.26 59.98 70.23 80.82 56 296 1388 523.4 9977
+cross shared types, shared token %, OOV by half, >=10x in other half % 1016 86.63 1639 1881 68.22
+all parsed loci including labels N types once 10+ top10/50/100/200/500% n50 n75 n90 perplexity changed
+raw 38712 8052 5568 540 12.25 32.53 43.42 54.03 67.2 155 932 4181 1341.6 0
+D 38712 7962 5505 537 14.38 34.08 44.35 54.74 67.67 147 900 4091 1251.3 2327
+DQ 38712 7533 5234 507 15.59 38.61 48.16 58.08 70.24 115 748 3662 1044.8 7589
+DQG 38712 6913 4838 467 16.66 41.93 52.71 62.71 73.81 84 557 3042 845.5 14335
+DQGB 38712 6665 4659 460 16.83 42.93 54.02 64.17 75.1 77 496 2794 787.9 15138
+hand 1 [10425, 2962, 2020, 178, 16.87, 36.71, 47.65, 58.58, 71.62, 117, 649, 1920, np.float64(790.4)] [10425, 2544, 1752, 158, 18.1, 44.28, 56.06, 66.14, 77.59, 69, 404, 1502, np.float64(558.9)]
+hand 2 [10374, 2335, 1573, 163, 18.58, 43.47, 55.95, 67.44, 79.79, 73, 345, 1298, np.float64(538.6)] [10374, 1967, 1328, 146, 25.72, 54.18, 65.53, 74.85, 84.52, 39, 203, 930, np.float64(340.1)]
+hand 3 [11676, 3296, 2278, 195, 13.11, 34.52, 45.67, 56.77, 70.35, 131, 698, 2129, np.float64(931.1)] [11676, 2811, 1941, 171, 19.16, 44.24, 54.68, 64.49, 76.46, 73, 443, 1644, np.float64(602.0)]

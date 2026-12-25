@@ -1,0 +1,34 @@
+Voynich A / B                                80 20 {'map': 27, 'frequency': 6, 'map top5': 60}
+  same first 1 and last 1 signs, in page     80 20 {'map': 15, 'frequency': 7, 'map top5': 40}
+  same first 1 and last 1 signs, whole book  80 20 {'map': 14, 'frequency': 6, 'map top5': 34}
+  same first 2 and last 1 signs, in page     80 20 {'map': 22, 'frequency': 7, 'map top5': 56}
+  same first 2 and last 1 signs, whole book  80 20 {'map': 25, 'frequency': 8, 'map top5': 59}
+  same first 2 and last 2 signs, in page     80 20 {'map': 28, 'frequency': 8, 'map top5': 62}
+  same first 2 and last 2 signs, whole book  80 20 {'map': 21, 'frequency': 6, 'map top5': 59}
+Latin herbal / medicine                      80 20 {'map': 54, 'frequency': 12, 'map top5': 83}
+  same first 1 and last 1, whole book        80 20 {'map': 26, 'frequency': 11, 'map top5': 57}
+
+A-type words, nearest B-type words; * = each is the other's first choice; shuffled top score 0.24 real 0.25 B words 76
+daiin     490 -> pchedy* 0.22, chedy 0.18, kedy 0.15, chdy 0.14
+chol      267 -> chedy 0.18, air 0.17, chedaiin 0.15, qokchedy 0.15
+s         191 -> ar* 0.61, lor 0.54, tar 0.43, otar 0.30
+chor      174 -> aiin* 0.33, aiiin 0.32, al 0.21, air 0.21
+dy        120 -> keedy 0.23, kedy 0.22, lkeedy 0.21, shckhy 0.18
+shol      112 -> qotedy 0.20, opchedy 0.18, cheedy 0.13, shedy 0.11
+chy       107 -> air 0.25, aiin 0.24, otchedy 0.19, cheedy 0.18
+sho       102 -> okar 0.18, air 0.16, okain 0.15, oly 0.15
+cthy       94 -> chckhy 0.34, chedaiin 0.24, okal 0.18, qotar 0.16
+shor       68 -> opchedy 0.20, ain 0.15, qotedy 0.12, olkeedy 0.10
+shy        63 -> okaiin 0.17, qopchedy 0.14, otchedy 0.13, qotar 0.13
+dol        62 -> qokedy 0.30, qokal 0.22, opchedy 0.22, lkaiin 0.22
+cho        55 -> aiin 0.18, lol 0.17, oteey 0.16, lchey 0.13
+cthol      52 -> chedy 0.16, chdy 0.16, checkhy 0.15, shckhy 0.14
+qotchy     49 -> lshedy 0.25, shckhy 0.17, otam 0.15, chckhy 0.14
+cheor      48 -> aiin 0.31, air 0.30, okain 0.27, ain 0.25
+dor        45 -> qokain* 0.22, oly 0.19, lkain 0.19, lor 0.16
+chody      42 -> olchedy* 0.27, okal 0.15, qokal 0.15, qokedy 0.13
+cthor      41 -> chckhy* 0.34, otam 0.23, shckhy 0.20, okaiin 0.19
+qokchy     41 -> qotal 0.18, qotar 0.16, qokedy 0.16, checkhy 0.16
+okol       40 -> olkeey 0.19, olkeedy 0.17, okaiin 0.16, qotaiin 0.15
+dam        39 -> qokedy 0.29, lchedy 0.15, otam 0.14, okal 0.13
+same first choice from two separate halves: 1 of 59 luck about 0.8

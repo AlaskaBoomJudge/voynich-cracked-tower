@@ -1,0 +1,182 @@
+joined False
+same start? same ending? real vs intact word permutation in grid positions
+(False, False)  3463 55.13 vs 55.20 delta -0.08 [-2.62, +2.06]
+(False, True)  3463 11.52 vs 10.39 delta +1.14 [+0.01, +2.34]
+(True, False)  3463 24.63 vs 27.36 delta -2.72 [-4.33, -0.88]
+(True, True)  3463  8.72 vs  7.06 delta +1.66 [+0.66, +2.83]
+Literal consecutive runs, robust examples with no uncertain internal space
+head 3+ runs 172
+k f58v.38#2 qokar qoky keey qokol okal okor
+ch f47r.7#4 chol chol chol chor
+t f75r.45#6 oty otedy qotedy otedy
+ending 3+ runs 66
+ol f88r.27#1 qokol chol qokol qokol chol
+eedy f108v.8#2 okeedy oteedy qokeedy okeedy okeedy
+edy f75r.13#3 qokedy qokedy qokedy qokedy
+cell 3+ runs 16
+kedy f75r.13#3 qokedy qokedy qokedy qokedy
+chol f8v.8#2 chol chol chol
+kaiin f40r.9#6 okaiin okaiin okaiin
+prefix 3+ runs 241
+qo f108v.40#3 qokeedy qokeedy qokeedy qotey qokeey qokeey
+o f24v.2#6 otol otaiir otchos okchom okcho
+y f19v.13#4 ytor ytar ytchor ytaiin
+wide ('k', 't')
+actual vs paragraph count baseline, positions of the two alternatives fixed
+adjacent  3454 62.48 vs 56.97 delta +5.51 [+4.35, +6.73]
+skip1-3  3433 61.20 vs 57.02 delta +4.18 [+2.57, +5.60]
+skip4+   522 59.20 vs 57.37 delta +1.83 [-1.66, +4.95]
+across  2867 57.94 vs 56.78 delta +1.15 [-0.65, +3.12]
+different ending*  3028 62.48 vs 56.80 delta +5.68 [+4.44, +6.94]
+*unadjusted paragraph baseline; also use matched checks below
+adjacent 2x2 Counter({('k', 'k'): 1439, ('t', 't'): 719, ('t', 'k'): 652, ('k', 't'): 644})
+matched paragraph 2664 [58.97 56.35]
+matched paragraph+before 1590 [57.42 55.08]
+matched hand+before+after 2016 [61.61 53.63]
+matched page+before+after 415 [62.89 55.1 ]
+matched different endings (hand+before+after) 1616 [61.51 53.14]
+adjacent by sheet half
+ 1758 62.12 vs 56.57 delta +5.54 [+3.55, +7.52]
+ 1696 62.85 vs 57.38 delta +5.47 [+4.08, +7.01]
+wide ('ch', 'sh')
+actual vs paragraph count baseline, positions of the two alternatives fixed
+adjacent  1825 66.58 vs 59.01 delta +7.56 [+5.22, +10.01]
+skip1-3  2861 62.18 vs 58.05 delta +4.13 [+2.29, +6.08]
+skip4+   404 62.13 vs 56.98 delta +5.15 [+0.82, +9.80]
+across  2770 57.26 vs 57.71 delta -0.45 [-2.05, +1.07]
+different ending*  1706 66.47 vs 59.23 delta +7.24 [+4.70, +9.87]
+*unadjusted paragraph baseline; also use matched checks below
+adjacent 2x2 Counter({('ch', 'ch'): 929, ('sh', 'ch'): 310, ('ch', 'sh'): 300, ('sh', 'sh'): 286})
+matched paragraph 1015 [58.82 54.77]
+matched paragraph+before 394 [56.6 51.8]
+matched hand+before+after 671 [65.28 55.  ]
+matched page+before+after 84 [57.14 49.55]
+matched different endings (hand+before+after) 571 [64.27 54.88]
+adjacent by sheet half
+  928 67.03 vs 59.00 delta +8.03 [+4.56, +11.40]
+  897 66.11 vs 59.03 delta +7.08 [+4.05, +10.48]
+head ('k', 't')
+actual vs paragraph count baseline, positions of the two alternatives fixed
+adjacent  1456 64.97 vs 59.06 delta +5.92 [+4.01, +7.89]
+skip1-3  1780 63.37 vs 59.17 delta +4.21 [+2.22, +6.55]
+skip4+   360 56.94 vs 58.90 delta -1.95 [-6.04, +2.34]
+across  2103 60.82 vs 59.51 delta +1.31 [-0.24, +2.87]
+different ending*  1090 65.41 vs 58.93 delta +6.48 [+4.50, +8.51]
+*unadjusted paragraph baseline; also use matched checks below
+adjacent 2x2 Counter({('k', 'k'): 682, ('t', 't'): 264, ('k', 't'): 261, ('t', 'k'): 249})
+matched paragraph 873 [60.6  55.72]
+matched paragraph+before 586 [61.6  55.95]
+matched hand+before+after 1110 [63.42 54.82]
+matched page+before+after 252 [66.67 55.73]
+matched different endings (hand+before+after) 785 [63.95 54.28]
+adjacent by sheet half
+  781 65.43 vs 58.07 delta +7.36 [+4.90, +10.25]
+  675 64.44 vs 60.20 delta +4.24 [+1.05, +6.43]
+head ('ch', 'sh')
+actual vs paragraph count baseline, positions of the two alternatives fixed
+adjacent   300 69.67 vs 56.64 delta +13.03 [+7.93, +18.90]
+skip1-3   785 58.60 vs 56.62 delta +1.98 [-0.94, +4.84]
+skip4+   236 57.63 vs 55.80 delta +1.83 [-5.81, +8.56]
+across  1594 56.84 vs 55.71 delta +1.13 [-1.05, +3.36]
+different ending*   198 70.71 vs 57.81 delta +12.89 [+5.43, +20.74]
+*unadjusted paragraph baseline; also use matched checks below
+adjacent 2x2 Counter({('ch', 'ch'): 147, ('sh', 'sh'): 62, ('sh', 'ch'): 52, ('ch', 'sh'): 39})
+matched paragraph 92 [58.7  53.66]
+matched paragraph+before 52 [57.69 53.85]
+matched hand+before+after 223 [70.85 55.59]
+matched page+before+after 39 [51.28 50.3 ]
+matched different endings (hand+before+after) 125 [72.   55.57]
+adjacent by sheet half
+  140 72.86 vs 57.18 delta +15.67 [+7.62, +21.97]
+  160 66.88 vs 56.16 delta +10.72 [+4.12, +20.39]
+joined True
+same start? same ending? real vs intact word permutation in grid positions
+(False, False)  3020 54.34 vs 54.34 delta -0.01 [-2.69, +2.27]
+(False, True)  3020 11.42 vs 10.48 delta +0.95 [-0.32, +2.31]
+(True, False)  3020 25.10 vs 27.90 delta -2.80 [-4.42, -0.81]
+(True, True)  3020  9.14 vs  7.28 delta +1.86 [+0.64, +3.26]
+Literal consecutive runs, robust examples with no uncertain internal space
+head 3+ runs 151
+k f58v.38#2 qokar qoky keey qokol okal okor
+ch f47r.7#4 chol chol chol chor
+t f75r.45#6 oty otedy qotedy otedy
+ending 3+ runs 61
+ol f88r.27#1 qokol chol qokol qokol chol
+eedy f108v.8#2 okeedy oteedy qokeedy okeedy okeedy
+edy f75r.13#3 qokedy qokedy qokedy qokedy
+cell 3+ runs 16
+kedy f75r.13#3 qokedy qokedy qokedy qokedy
+chol f8v.8#2 chol chol chol
+kaiin f40r.9#6 okaiin okaiin okaiin
+prefix 3+ runs 244
+qo f108v.40#3 qokeedy qokeedy qokeedy qotey qokeey qokeey
+o f24v.2#6 otol otaiir otchos okchom okcho
+y f19v.13#4 ytor ytar ytchor ytaiin
+wide ('k', 't')
+actual vs paragraph count baseline, positions of the two alternatives fixed
+adjacent  3390 62.27 vs 56.86 delta +5.41 [+4.14, +6.68]
+skip1-3  3188 60.29 vs 56.72 delta +3.57 [+2.00, +4.99]
+skip4+   411 58.88 vs 57.21 delta +1.68 [-2.93, +6.39]
+across  2845 57.61 vs 56.59 delta +1.02 [-0.76, +2.92]
+different ending*  2994 62.19 vs 56.73 delta +5.47 [+4.01, +6.87]
+*unadjusted paragraph baseline; also use matched checks below
+adjacent 2x2 Counter({('k', 'k'): 1395, ('t', 't'): 716, ('t', 'k'): 652, ('k', 't'): 627})
+matched paragraph 2611 [58.67 56.23]
+matched paragraph+before 1561 [56.89 55.03]
+matched hand+before+after 1884 [61.09 53.59]
+matched page+before+after 393 [61.32 54.67]
+matched different endings (hand+before+after) 1504 [60.84 52.93]
+adjacent by sheet half
+ 1712 62.15 vs 56.33 delta +5.82 [+3.82, +7.74]
+ 1678 62.40 vs 57.40 delta +4.99 [+3.30, +6.85]
+wide ('ch', 'sh')
+actual vs paragraph count baseline, positions of the two alternatives fixed
+adjacent  1780 66.40 vs 59.34 delta +7.07 [+4.74, +9.43]
+skip1-3  2591 61.68 vs 57.96 delta +3.71 [+1.77, +5.75]
+skip4+   301 62.13 vs 56.63 delta +5.50 [+0.62, +10.98]
+across  2690 57.51 vs 57.75 delta -0.24 [-1.51, +1.06]
+different ending*  1677 66.25 vs 59.55 delta +6.70 [+4.23, +9.25]
+*unadjusted paragraph baseline; also use matched checks below
+adjacent 2x2 Counter({('ch', 'ch'): 911, ('sh', 'ch'): 303, ('ch', 'sh'): 295, ('sh', 'sh'): 271})
+matched paragraph 974 [59.03 55.08]
+matched paragraph+before 397 [56.93 51.95]
+matched hand+before+after 587 [64.91 54.63]
+matched page+before+after 72 [62.5  50.34]
+matched different endings (hand+before+after) 500 [63.6  54.48]
+adjacent by sheet half
+  891 67.23 vs 59.31 delta +7.92 [+4.56, +11.20]
+  889 65.58 vs 59.36 delta +6.22 [+3.10, +9.61]
+head ('k', 't')
+actual vs paragraph count baseline, positions of the two alternatives fixed
+adjacent  1321 65.56 vs 59.22 delta +6.33 [+4.48, +8.22]
+skip1-3  1583 63.36 vs 59.78 delta +3.58 [+1.45, +6.02]
+skip4+   272 56.25 vs 58.47 delta -2.22 [-6.07, +1.85]
+across  2012 61.28 vs 60.06 delta +1.22 [-0.29, +2.97]
+different ending*   982 66.19 vs 59.03 delta +7.16 [+5.02, +9.53]
+*unadjusted paragraph baseline; also use matched checks below
+adjacent 2x2 Counter({('k', 'k'): 625, ('t', 't'): 241, ('k', 't'): 239, ('t', 'k'): 216})
+matched paragraph 783 [61.43 56.15]
+matched paragraph+before 512 [62.11 56.38]
+matched hand+before+after 994 [63.38 54.72]
+matched page+before+after 222 [65.77 55.4 ]
+matched different endings (hand+before+after) 701 [63.77 54.05]
+adjacent by sheet half
+  702 66.38 vs 58.24 delta +8.14 [+5.60, +11.22]
+  619 64.62 vs 60.33 delta +4.29 [+1.37, +6.26]
+head ('ch', 'sh')
+actual vs paragraph count baseline, positions of the two alternatives fixed
+adjacent   246 68.29 vs 57.23 delta +11.06 [+5.12, +17.67]
+skip1-3   631 56.10 vs 55.68 delta +0.42 [-3.26, +3.50]
+skip4+   169 60.95 vs 56.17 delta +4.78 [-2.75, +11.00]
+across  1420 56.13 vs 55.45 delta +0.68 [-1.87, +3.47]
+different ending*   159 67.92 vs 58.59 delta +9.34 [+1.64, +17.92]
+*unadjusted paragraph baseline; also use matched checks below
+adjacent 2x2 Counter({('ch', 'ch'): 119, ('sh', 'sh'): 49, ('sh', 'ch'): 46, ('ch', 'sh'): 32})
+matched paragraph 75 [58.67 54.11]
+matched paragraph+before 40 [55.   54.58]
+matched hand+before+after 165 [71.52 56.58]
+matched page+before+after 27 [51.85 51.46]
+matched different endings (hand+before+after) 79 [73.42 58.35]
+adjacent by sheet half
+  108 72.22 vs 57.05 delta +15.18 [+5.46, +23.30]
+  138 65.22 vs 57.38 delta +7.84 [+1.22, +16.99]

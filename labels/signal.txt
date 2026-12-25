@@ -1,0 +1,38 @@
+contributions [('f88r', 0.016, 2), ('f88v', 0.015, 3), ('f89r1', -0.014, 5), ('f89r2', 0.011, 3), ('f89v2', 0.058, 1), ('f89v1', 0.045, 2)]
+contributions [('f99r', 0.057, 2), ('f99v', 0.051, 1), ('f100r', -0.005, 6), ('f100v', 0.037, 2), ('f101v', 0.046, 2), ('f102r1', 0.004, 6), ('f102r2', -0.009, 6), ('f102v2', 0.088, 1), ('f102v1', 0.024, 2)]
+all     raw       obs 5.173 null 4.748 excess 0.425 positive 12 of 15 p>=0.00024
+contributing ('^ok', 0.077) ('^cho', 0.06) ('dy$', 0.031) ('ody', 0.03) ('or$', 0.024) ('^or', 0.022) ('eol', 0.017) ('^da', 0.015) ('^ot', 0.014) ('^ol', 0.014) ('ol$', 0.014) ('eor', 0.013)
+middle  raw       obs 3.726 null 3.489 excess 0.237 positive 11 of 15 p>=0.05870
+contributing ('ody', 0.055) ('eol', 0.043) ('eor', 0.028) ('ora', 0.022) ('ldy', 0.022) ('eod', 0.022) ('tol', 0.02) ('old', 0.019) ('lda', 0.016) ('cheo', 0.016) ('eeor', 0.015) ('air', 0.014)
+start   raw       obs 6.063 null 5.299 excess 0.764 positive 11 of 15 p>=0.00090
+end     raw       obs 7.341 null 6.956 excess 0.386 positive 11 of 15 p>=0.02288
+contributing ('dy$', 0.175) ('or$', 0.097) ('ol$', 0.051) ('am$', 0.044) ('eey$', 0.038) ('os$', 0.031) ('ly$', 0.026) ('ir$', 0.021) ('iin$', 0.018) ('sy$', 0.008) ('cfhy$', 0.005) ('ld$', 0.004)
+one     raw       obs 13.298 null 12.955 excess 0.343 positive 12 of 15 p>=0.00002
+first   raw       obs 10.107 null 9.510 excess 0.597 positive 10 of 15 p>=0.00362
+last    raw       obs 12.290 null 11.960 excess 0.330 positive 10 of 15 p>=0.00738
+two     raw       obs 8.508 null 7.930 excess 0.578 positive 13 of 15 p>=0.00012
+long    raw       obs 1.629 null 1.485 excess 0.144 positive 9 of 15 p>=0.15100
+noae    raw       obs 5.827 null 5.225 excess 0.602 positive 13 of 15 p>=0.00018
+all     norm      obs 5.184 null 4.767 excess 0.417 positive 14 of 15 p>=0.00018
+all     f         obs 5.193 null 4.718 excess 0.474 positive 11 of 15 p>=0.00012
+all     c         obs 1.470 null 1.447 excess 0.023 positive 6 of 15 p>=0.42266
+all     joined    obs 5.062 null 4.646 excess 0.417 positive 12 of 15 p>=0.00064
+all     distinct  obs 5.229 null 4.917 excess 0.312 positive 12 of 15 p>=0.00274
+all     noshared  obs 4.244 null 3.811 excess 0.433 positive 12 of 15 p>=0.00016
+all     unique    obs 4.081 null 3.709 excess 0.372 positive 13 of 15 p>=0.00062
+contributions [('f88r', 0.016, 2), ('f88v', 0.015, 3), ('f89r1', -0.014, 5), ('f89r2', 0.011, 3), ('f89v2', 0.058, 1), ('f89v1', 0.045, 2)]
+all     raw       obs 2.219 null 2.088 excess 0.131 positive 5 of 6 p>=0.02052
+contributing ('dy$', 0.03) ('^da', 0.014) ('^cho', 0.013) ('am$', 0.012) ('or$', 0.012) ('^or', 0.01) ('cheo', 0.008) ('aiin', 0.007) ('^che', 0.007) ('dam', 0.007) ('^ot', 0.006) ('air', 0.006)
+contributions [('f99r', 0.057, 2), ('f99v', 0.051, 1), ('f100r', -0.005, 6), ('f100v', 0.037, 2), ('f101v', 0.046, 2), ('f102r1', 0.004, 6), ('f102r2', -0.009, 6), ('f102v2', 0.088, 1), ('f102v1', 0.024, 2)]
+all     raw       obs 2.954 null 2.660 excess 0.293 positive 7 of 9 p>=0.00284
+contributing ('^ok', 0.084) ('^cho', 0.047) ('ody', 0.024) ('eol', 0.016) ('eod', 0.015) ('^ol', 0.013) ('^or', 0.012) ('or$', 0.012) ('eor', 0.012) ('os$', 0.011) ('al$', 0.01) ('eey$', 0.01)
+stricter groups, same folio
+[2, 4, 2, 2, 1, 4]
+contributions [('f88r', 0.022, 1), ('f88v', 0.024, 1)]
+contributions [('f89r1', -0.035, 4), ('f89r2', 0.021, 2), ('f89v2', 0.052, 1), ('f89v1', 0.023, 2)]
+contributions [('f99r', -0.011, 2), ('f99v', 0.011, 1)]
+contributions [('f100r', -0.019, 2), ('f100v', -0.004, 2)]
+contributions [('f102r1', 0.01, 3), ('f102r2', -0.011, 3), ('f102v2', 0.094, 1), ('f102v1', -0.005, 2)]
+all     raw       obs 4.853 null 4.681 excess 0.172 positive 8 of 14 p>=0.05778
+contributing ('dy$', 0.04) ('ody', 0.023) ('^da', 0.02) ('^ok', 0.02) ('^cho', 0.016) ('am$', 0.013) ('or$', 0.01) ('^che', 0.009) ('eey$', 0.009) ('^ot', 0.009) ('eod', 0.009) ('^ol', 0.008)
+all     unique    obs 3.956 null 3.847 excess 0.109 positive 8 of 14 p>=0.12448

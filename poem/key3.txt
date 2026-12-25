@@ -1,0 +1,8 @@
+Voynich ZL scribe 1: own line -0.9, next line 0.3
+Voynich ZL scribe 23: own line 0.5, next line 2.2
+Voynich ZL scribe 2: own line -0.1, next line 1.2
+Voynich ZL scribe 3: own line 0.6, next line 1.7
+Voynich IT scribe 1: own line -0.4, next line -0.2
+Voynich IT scribe 23: own line -0.3, next line 1.0
+Voynich IT scribe 2: own line -0.7, next line -0.4
+Voynich IT scribe 3: own line -0.1, next line 1.6

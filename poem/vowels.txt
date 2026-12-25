@@ -1,0 +1,23 @@
+text | tie % | two groups explain | ends | starts | inside-word vowels (Sukhotin) | agreement ends, starts
+Vergil                   0 0.55 | ['snrtxb', 'idoeamcu'] | ['vmglpfsqtucbdnr', 'aheio'] | eiauo | 0.79 0.90
+Ovid                     0 0.68 | ['snrtbdcx', 'iaemou'] | ['nmlpfdcvtqrbsg', 'oaeiuh'] | eiauo | 0.93 0.95
+Macer                    0 0.76 | ['imeaou', 'strcxldn'] | ['aoiehu', 'qdcvmngsjpftblr'] | ieuao | 0.93 0.95
+Aegidius                 0 0.77 | ['trsnxcbl', 'emaoidu'] | ['lducmpntfrqsbg', 'eaioh'] | ieaou | 0.87 0.89
+Platearius prose         0 0.17 | ['cnux', 'mtisaroedbl'] | ['qapcfodtslmgbh', 'ienvury'] | ieuao | 0.53 0.71
+Baths prose              0 0.20 | ['oy', 'reatnid'] | ['ub', 'fvitlocèdemqshapnrgj'] | eaoiugèj | 0.56 0.64
+Archpoet songs (rhymed)  0 0.63 | ['sdrtnc', 'aimeo'] | ['tcvbdsfqlnprmg', 'iheao'] | ieuao | 0.91 0.95
+hymns (rhymed)           0 0.38 | ['itrsemaon', 'y'] | ['ecvnpafmdisgtr', 'lb'] | eiuaoy | 0.60 0.69
+Yunus Emre (rhymed)      0 0.19 | ['ıapeiüu', 'knltsrzşmh'] | ['ayvmdsgcbkhçşnt', 'oeiuı'] | eaiuıüoöâ | 0.94 0.95
+German                   0 0.18 | ['sthnrmekbgolf', 'iadu'] | ['iestpf', 'dbugazhrnokwmql'] | eaiuohp | 0.76 0.67
+Italian                  0 0.21 | ['oiea', 'lnrspud'] | ['sdencmiprg', 'oaltqbuhf'] | eaoiq | 1.00 0.58
+Spanish                  0 0.21 | ['odszl', 'eayintru'] | ['lgaestfnbmuc', 'dihyroqp'] | eoaiu | 0.62 0.55
+Paris French             0 0.14 | ['tnerszulm', 'a⁊ic'] | ['lefcpidmagtsrubꝑꝯ', 'n⁊qoh'] | eoaitz | 0.62 0.64
+Naibbe                   0 0.15 | ['lneog', 'yrsdm'] | ['drakt', 'qocslfyp'] | oaecyns | 0.60 0.62
+self-copying             0 0.24 | ['lrns', 'ymod'] | ['a', 'ckqsoydfpte'] | haoyne | 0.62 0.75
+Voynich ZL 1             0 0.37 | ['slrndm', 'yo'] | ['krtlq', 'yaScoCdse'] | oaynch | 0.88 0.64
+Voynich ZL 2             0 0.52 | ['rnlsm', 'ydo'] | ['oCyaSck', 'qdlstr'] | oeaynch | 0.75 0.77
+Voynich ZL 3             0 0.51 | ['yldo', 'rmns'] | ['dtskqprl', 'CSocya'] | oaenych | 0.62 0.86
+Voynich IT 1             0 0.37 | ['slrndm', 'yo'] | ['yaScoCds', 'krtlq'] | oaynch | 0.88 0.69
+Voynich IT 2             0 0.55 | ['ydo', 'rnlsm'] | ['oCyaSck', 'qdlsptr'] | oeaynch | 0.75 0.79
+Voynich IT 3             0 0.52 | ['yldo', 'rmns'] | ['dtskqrpl', 'CSocya'] | oaenych | 0.62 0.86
+same strengths dealt out at random over the table: two groups explain [0.28 0.42 0.64 0.71]

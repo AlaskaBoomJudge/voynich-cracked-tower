@@ -1,0 +1,7 @@
+scribe 23, 200 runs | main score (larger share): median (5% to 95%), runs over 0.5 | front sign taken off | raw | line ends, taken off / raw
+straight on, real words        | 1.11 (0.79 to 1.47) 100% | 1.04 (0.46 to 1.47) 94% | 1.04 (0.75 to 1.31) 100% | 0.04 / -0.01
+straight on, handy stops       | 1.16 (0.76 to 1.91) 100% | 1.00 (0.34 to 1.91) 89% | 1.02 (0.67 to 1.36) 99% | 0.07 / -0.01
+table carries on               | 1.07 (0.85 to 1.36) 100% | 1.01 (0.69 to 1.36) 100% | 1.00 (0.81 to 1.21) 100% | -0.01 / -0.00
+table carries on, repainted    | 1.83 (1.10 to 4.25) 100% | 1.83 (1.10 to 4.25) 100% | 0.24 (-0.15 to 0.57) 14% | -0.01 / -0.00
+half forgets, repainted        | 0.93 (0.26 to 2.01) 86% | 0.93 (0.26 to 2.01) 85% | 0.11 (-0.21 to 0.43) 2% | 0.00 / 0.00
+pen habit, repainted           | 0.12 (-0.22 to 0.75) 10% | -0.03 (-0.69 to 0.75) 10% | 0.02 (-0.29 to 0.33) 0% | -0.00 / -0.01

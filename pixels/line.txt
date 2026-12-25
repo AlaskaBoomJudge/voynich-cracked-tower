@@ -1,0 +1,19 @@
+225 pages; any two pages 0.031
+other side of the same leaf                   110 mean 0.0073 +- 0.0008  relative to any two 0.24
+next leaf, same pictures, same style           68 mean 0.0116 +- 0.0013  relative to any two 0.37
+next leaf, same pictures, style changes        21 mean 0.0325 +- 0.0023  relative to any two 1.05
+pictures change, same style                    17 mean 0.0121 +- 0.0013  relative to any two 0.39
+pictures change, style changes                  2 mean 0.0324 +- 0.0093  relative to any two 1.05
+best number of stretches 48 ; gain over one stretch [(2, np.float64(9.0)), (3, np.float64(12.2)), (5, np.float64(19.7)), (8, np.float64(22.6)), (10, np.float64(17.6)), (15, np.float64(20.0)), (20, np.float64(21.1)), (30, np.float64(22.8)), (40, np.float64(24.2)), (60, np.float64(24.2)), (90, np.float64(21.6))]
+6 stretches: cuts within 1 page of a change of pictures 1.0 luck 0.22 p 0.001 rotated p 0.0089 | at an A/B or scribe change 0.8
+   ['f57r(plants>plants,A1>B5)', 'f75r(zodiac>bathing,?4>B2)', 'f85r1(bathing>text only,B2>B2)', 'f87r(circles>plants,B2>A1)', 'f103r(jars>star list,A1>B3)']
+10 stretches: cuts within 1 page of a change of pictures 0.78 luck 0.22 p 0.001 rotated p 0.0134 | at an A/B or scribe change 0.67
+   ['f26r(plants>plants,A1>B2)', 'f57v(plants>circles,B5>?1)', 'f58r(circles>star list,?1>A3)', 'f70v2(circles>zodiac,?4>?4)', 'f75r(zodiac>bathing,?4>B2)', 'f85r1(bathing>text only,B2>B2)', 'f87r(circles>plants,B2>A1)', 'f103r(jars>star list,A1>B3)', 'f104r(star list>star list,B3>B3)']
+48 stretches: cuts within 1 page of a change of pictures 0.28 luck 0.22 p 0.2069 rotated p 0.2455 | at an A/B or scribe change 0.51
+   ['f9v(plants>plants,A1>A1)', 'f23r(plants>plants,A1>A1)', 'f26r(plants>plants,A1>B2)', 'f27r(plants>plants,B2>A1)', 'f31r(plants>plants,A1>B2)', 'f32r(plants>plants,B2>A1)', 'f33r(plants>plants,A1>B2)', 'f35r(plants>plants,B2>A1)', 'f39r(plants>plants,A1>B2)', 'f41r(plants>plants,B2>B5)', 'f42r(plants>plants,B5>A1)', 'f42v(plants>plants,A1>A1)', 'f49r(plants>plants,B5>A1)', 'f50r(plants>plants,A1>B2)', 'f51r(plants>plants,B2>A1)', 'f55r(plants>plants,A1>B2)', 'f56r(plants>plants,B2>A1)', 'f57v(plants>circles,B5>?1)', 'f58r(circles>star list,?1>A3)', 'f65v(star list>plants,A3>?3)', 'f67r1(plants>sky charts,B5>?4)', 'f67v1(circles>sky charts,?4>?4)', 'f69r(sky charts>circles,?4>?4)', 'f70v2(circles>zodiac,?4>?4)', 'f72r3(zodiac>zodiac,?4>?4)', 'f75r(zodiac>bathing,?4>B2)', 'f76v(text only>bathing,B2>B2)', 'f77v(bathing>bathing,B2>B2)', 'f78r(bathing>bathing,B2>B2)', 'f82r(bathing>bathing,B2>B2)', 'f84r(bathing>bathing,B2>B2)', 'f85r1(bathing>text only,B2>B2)', 'f86v6(circles>text only,B2>B2)', 'f87r(circles>plants,B2>A1)', 'f93r(plants>plants,A1>A1)', 'f94r(plants>plants,A1>B3)', 'f96r(plants>plants,B3>A1)', 'f103r(jars>star list,A1>B3)', 'f104r(star list>star list,B3>B3)', 'f107r(star list>star list,B3>B3)', 'f108r(star list>star list,B3>B3)', 'f111v(star list>star list,B3>B3)', 'f112r(star list>star list,B3>B3)', 'f113r(star list>star list,B3>B3)', 'f114r(star list>star list,B3>B3)', 'f115r(star list>star list,B3>B?)', 'f116r(star list>star list,B3>B3)']
+
+below the page: 966 pieces of about 40 words
+next piece, same page                            741 mean 0.0057 +- 0.0006  relative to any two pages 0.18
+across to the other side of the leaf             122 mean 0.0121 +- 0.0016  relative to any two pages 0.39
+across to a new leaf, same pictures and style     68 mean 0.0163 +- 0.0025  relative to any two pages 0.53
+pieces of the same page, 3 or more apart 1691 0.0148 0.48

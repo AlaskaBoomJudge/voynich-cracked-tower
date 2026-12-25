@@ -1,0 +1,25 @@
+
+different units in 21700 words
+                      whole  no-front  no-back  middles  fronts  backs | top ten cover %: whole, middles, fronts, backs
+VOYNICH B                4633     2371     2845     1411       30       18  |   15   63   56   86
+Latin medicine           4953     4587     3719     3218       26       24  |   20   27   61   80
+Latin stars              5391     5104     3881     3452       26       24  |   20   34   60   77
+Castilian stones         2412     2198     1912     1612       24       22  |   30   51   69   86
+Castilian medicine       3205     2971     2565     2251       22       17  |   28   49   69   88
+Italian herbs            3769     3394     3069     2640       18       19  |   25   46   80   85
+Old Turkish              6177     5293     4966     3979       33       25  |    9   29   45   67
+German                   5375     4930     4332     3780       27       20  |   17   36   55   86
+FAKE letter chain        4880     2711     3239     1748       29       18  |   17   65   56   86
+
+different units in 11300 words
+                      whole  no-front  no-back  middles  fronts  backs | top ten cover %: whole, middles, fronts, backs
+VOYNICH B                2621     1365     1707      860       27       17  |   18   67   58   90
+VOYNICH A                3306     1822     1983     1069       24       21  |   16   62   62   81
+Latin medicine           3227     3018     2568     2244       26       25  |   21   28   61   75
+Latin stars              3389     3203     2528     2232       25       25  |   21   38   62   75
+Castilian stones         1709     1553     1393     1172       24       20  |   30   52   69   87
+Castilian medicine       2202     2044     1821     1613       21       18  |   27   48   69   86
+Italian herbs            2584     2342     2129     1826       20       18  |   25   44   75   85
+Old Turkish              3890     3347     3149     2495       32       25  |    9   29   46   66
+German                   3462     3139     2850     2414       31       20  |   17   36   49   87
+FAKE letter chain        3085     1718     2097     1117       29       18  |   17   64   56   86

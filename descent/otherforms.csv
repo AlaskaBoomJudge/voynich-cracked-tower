@@ -1,0 +1,181 @@
+test,pattern,count,match,cue,n,used,groups,sheets,points,lo,hi,drop_min,drop_max
+bare_k,^k,473,page role rowtype,up,14562,14473,668,48,0.464,0.07,0.921,0.342,0.541
+bare_k,^k,473,page role rowtype,down,12238,12128,622,47,-0.191,-0.523,0.193,-0.284,-0.121
+bare_k,^k,473,page role rowtype,up_left,14108,14011,658,48,0.204,-0.183,0.651,0.069,0.264
+bare_k,^k,473,page role rowtype,up_right,13389,13290,641,48,0.412,0.052,0.816,0.353,0.516
+bare_k,^k,473,page line,up,14562,14349,2553,48,0.927,0.401,1.585,0.691,0.99
+bare_k,^k,473,page line,down,12238,12057,2222,47,-0.568,-1.2,0.192,-0.659,-0.382
+bare_k,^k,473,page line,up_left,14108,13878,2524,48,0.443,-0.136,1.079,0.271,0.547
+bare_k,^k,473,page line,up_right,13389,13149,2503,48,0.757,0.344,1.251,0.632,0.838
+bare_k,^k,473,page role rowtype prior,up,14562,13377,1643,47,0.85,0.44,1.329,0.744,0.958
+bare_k,^k,473,page role rowtype prior,down,12238,11119,1397,47,-0.211,-0.589,0.196,-0.316,-0.144
+bare_k,^k,473,page role rowtype prior,up_left,14108,12920,1593,47,0.421,0.025,0.896,0.273,0.486
+bare_k,^k,473,page role rowtype prior,up_right,13389,12192,1503,47,0.632,0.246,1.092,0.56,0.771
+bare_t,^t,245,page role rowtype,up,14562,14473,668,48,0.508,0.196,0.845,0.439,0.557
+bare_t,^t,245,page role rowtype,down,12238,12128,622,47,0.161,-0.069,0.428,0.105,0.196
+bare_t,^t,245,page role rowtype,up_left,14108,14011,658,48,0.462,0.153,0.749,0.393,0.508
+bare_t,^t,245,page role rowtype,up_right,13389,13290,641,48,0.452,0.178,0.797,0.354,0.506
+bare_t,^t,245,page line,up,14562,14349,2553,48,0.227,-0.255,0.751,0.031,0.344
+bare_t,^t,245,page line,down,12238,12057,2222,47,0.168,-0.238,0.651,0.048,0.237
+bare_t,^t,245,page line,up_left,14108,13878,2524,48,0.383,-0.102,0.815,0.221,0.486
+bare_t,^t,245,page line,up_right,13389,13149,2503,48,0.139,-0.183,0.512,0.059,0.194
+bare_t,^t,245,page role rowtype prior,up,14562,13377,1643,47,0.629,0.234,1.079,0.537,0.691
+bare_t,^t,245,page role rowtype prior,down,12238,11119,1397,47,0.082,-0.134,0.306,0.035,0.114
+bare_t,^t,245,page role rowtype prior,up_left,14108,12920,1593,47,0.606,0.247,0.949,0.522,0.658
+bare_t,^t,245,page role rowtype prior,up_right,13389,12192,1503,47,0.473,0.15,0.887,0.362,0.544
+bare_pf,^[pf],53,page role rowtype,up,14562,14473,668,48,0.51,0.274,0.768,0.415,0.55
+bare_pf,^[pf],53,page role rowtype,down,12238,12128,622,47,0.073,0.003,0.146,0.053,0.087
+bare_pf,^[pf],53,page role rowtype,up_left,14108,14011,658,48,0.4,0.204,0.596,0.332,0.443
+bare_pf,^[pf],53,page role rowtype,up_right,13389,13290,641,48,0.295,0.089,0.548,0.194,0.323
+bare_pf,^[pf],53,page line,up,14562,14349,2553,48,0.485,0.219,0.776,0.39,0.539
+bare_pf,^[pf],53,page line,down,12238,12057,2222,47,0.059,-0.171,0.279,-0.025,0.101
+bare_pf,^[pf],53,page line,up_left,14108,13878,2524,48,0.305,0.076,0.542,0.216,0.354
+bare_pf,^[pf],53,page line,up_right,13389,13149,2503,48,0.144,-0.052,0.337,0.101,0.208
+bare_pf,^[pf],53,page role rowtype prior,up,14562,13377,1643,47,0.602,0.331,0.904,0.488,0.656
+bare_pf,^[pf],53,page role rowtype prior,down,12238,11119,1397,47,0.076,0.003,0.15,0.059,0.088
+bare_pf,^[pf],53,page role rowtype prior,up_left,14108,12920,1593,47,0.468,0.248,0.678,0.39,0.506
+bare_pf,^[pf],53,page role rowtype prior,up_right,13389,12192,1503,47,0.356,0.122,0.662,0.232,0.393
+in_k,^ckh,82,page role rowtype,up,14562,14473,668,48,0.179,-0.049,0.417,0.117,0.21
+in_k,^ckh,82,page role rowtype,down,12238,12128,622,47,0.101,0.015,0.198,0.073,0.114
+in_k,^ckh,82,page role rowtype,up_left,14108,14011,658,48,0.233,0.07,0.429,0.188,0.256
+in_k,^ckh,82,page role rowtype,up_right,13389,13290,641,48,0.042,-0.151,0.231,-0.019,0.072
+in_k,^ckh,82,page line,up,14562,14349,2553,48,0.366,0.12,0.697,0.302,0.42
+in_k,^ckh,82,page line,down,12238,12057,2222,47,-0.05,-0.277,0.164,-0.086,-0.005
+in_k,^ckh,82,page line,up_left,14108,13878,2524,48,0.286,0.09,0.569,0.232,0.326
+in_k,^ckh,82,page line,up_right,13389,13149,2503,48,0.053,-0.14,0.251,0.008,0.105
+in_k,^ckh,82,page role rowtype prior,up,14562,13377,1643,47,0.189,0.005,0.412,0.141,0.216
+in_k,^ckh,82,page role rowtype prior,down,12238,11119,1397,47,0.123,0.021,0.246,0.092,0.138
+in_k,^ckh,82,page role rowtype prior,up_left,14108,12920,1593,47,0.182,0.045,0.359,0.148,0.206
+in_k,^ckh,82,page role rowtype prior,up_right,13389,12192,1503,47,0.044,-0.101,0.187,0.001,0.063
+in_t,^cth,253,page role rowtype,up,14562,14473,668,48,0.252,-0.026,0.576,0.202,0.316
+in_t,^cth,253,page role rowtype,down,12238,12128,622,47,-0.083,-0.368,0.212,-0.177,-0.03
+in_t,^cth,253,page role rowtype,up_left,14108,14011,658,48,0.369,0.121,0.701,0.324,0.426
+in_t,^cth,253,page role rowtype,up_right,13389,13290,641,48,0.067,-0.23,0.389,-0.007,0.131
+in_t,^cth,253,page line,up,14562,14349,2553,48,0.368,-0.172,0.949,0.232,0.504
+in_t,^cth,253,page line,down,12238,12057,2222,47,-0.174,-0.603,0.198,-0.243,-0.094
+in_t,^cth,253,page line,up_left,14108,13878,2524,48,0.366,0.022,0.799,0.286,0.412
+in_t,^cth,253,page line,up_right,13389,13149,2503,48,0.089,-0.383,0.57,-0.026,0.196
+in_t,^cth,253,page role rowtype prior,up,14562,13377,1643,47,0.379,0.072,0.796,0.309,0.46
+in_t,^cth,253,page role rowtype prior,down,12238,11119,1397,47,0.049,-0.228,0.382,-0.042,0.112
+in_t,^cth,253,page role rowtype prior,up_left,14108,12920,1593,47,0.495,0.204,0.927,0.441,0.575
+in_t,^cth,253,page role rowtype prior,up_right,13389,12192,1503,47,0.143,-0.127,0.473,0.054,0.197
+in_pf,^c[pf]h,42,page role rowtype,up,14562,14473,668,48,0.176,0.008,0.398,0.133,0.231
+in_pf,^c[pf]h,42,page role rowtype,down,12238,12128,622,47,0.064,-0.017,0.174,0.032,0.077
+in_pf,^c[pf]h,42,page role rowtype,up_left,14108,14011,658,48,0.146,-0.007,0.337,0.113,0.194
+in_pf,^c[pf]h,42,page role rowtype,up_right,13389,13290,641,48,0.156,0.064,0.288,0.132,0.17
+in_pf,^c[pf]h,42,page line,up,14562,14349,2553,48,-0.007,-0.29,0.23,-0.044,0.1
+in_pf,^c[pf]h,42,page line,down,12238,12057,2222,47,0.302,0.03,0.724,0.155,0.339
+in_pf,^c[pf]h,42,page line,up_left,14108,13878,2524,48,-0.002,-0.168,0.165,-0.033,0.049
+in_pf,^c[pf]h,42,page line,up_right,13389,13149,2503,48,0.057,-0.078,0.201,0.029,0.092
+in_pf,^c[pf]h,42,page role rowtype prior,up,14562,13377,1643,47,0.157,-0.038,0.413,0.103,0.223
+in_pf,^c[pf]h,42,page role rowtype prior,down,12238,11119,1397,47,0.08,-0.011,0.203,0.048,0.096
+in_pf,^c[pf]h,42,page role rowtype prior,up_left,14108,12920,1593,47,0.134,-0.03,0.338,0.096,0.189
+in_pf,^c[pf]h,42,page role rowtype prior,up_right,13389,12192,1503,47,0.163,0.056,0.318,0.14,0.181
+first_tall,^c?[ktpf],1164,page role rowtype,up,14562,14473,668,48,2.138,1.502,2.896,1.995,2.324
+first_tall,^c?[ktpf],1164,page role rowtype,down,12238,12128,622,47,0.118,-0.385,0.641,0.029,0.207
+first_tall,^c?[ktpf],1164,page role rowtype,up_left,14108,14011,658,48,1.854,1.354,2.45,1.754,1.966
+first_tall,^c?[ktpf],1164,page role rowtype,up_right,13389,13290,641,48,1.456,0.879,2.142,1.313,1.603
+first_tall,^c?[ktpf],1164,page line,up,14562,14349,2553,48,2.4,1.384,3.593,2.09,2.686
+first_tall,^c?[ktpf],1164,page line,down,12238,12057,2222,47,-0.241,-1.149,0.81,-0.442,-0.017
+first_tall,^c?[ktpf],1164,page line,up_left,14108,13878,2524,48,1.771,0.998,2.602,1.609,1.948
+first_tall,^c?[ktpf],1164,page line,up_right,13389,13149,2503,48,1.219,0.399,2.144,1.039,1.396
+first_tall,^c?[ktpf],1164,page role rowtype prior,up,14562,13377,1643,47,2.843,2.06,3.872,2.676,3.119
+first_tall,^c?[ktpf],1164,page role rowtype prior,down,12238,11119,1397,47,0.182,-0.323,0.723,0.083,0.276
+first_tall,^c?[ktpf],1164,page role rowtype prior,up_left,14108,12920,1593,47,2.346,1.782,3.063,2.22,2.513
+first_tall,^c?[ktpf],1164,page role rowtype prior,up_right,13389,12192,1503,47,1.829,1.164,2.68,1.677,2.049
+any_tall,[ktpf],7530,page role rowtype,up,14562,14473,668,48,4.363,3.436,5.229,4.229,4.667
+any_tall,[ktpf],7530,page role rowtype,down,12238,12128,622,47,0.902,-0.281,2.101,0.69,1.229
+any_tall,[ktpf],7530,page role rowtype,up_left,14108,14011,658,48,3.297,2.257,4.318,3.129,3.583
+any_tall,[ktpf],7530,page role rowtype,up_right,13389,13290,641,48,2.673,1.88,3.376,2.572,2.876
+any_tall,[ktpf],7530,page line,up,14562,14349,2553,48,3.878,2.328,5.428,3.437,4.201
+any_tall,[ktpf],7530,page line,down,12238,12057,2222,47,-0.646,-2.448,1.169,-1.318,-0.299
+any_tall,[ktpf],7530,page line,up_left,14108,13878,2524,48,1.836,0.483,3.201,1.661,2.25
+any_tall,[ktpf],7530,page line,up_right,13389,13149,2503,48,1.735,0.614,2.855,1.477,1.923
+any_tall,[ktpf],7530,page role rowtype prior,up,14562,13377,1643,47,5.35,4.328,6.419,5.18,5.712
+any_tall,[ktpf],7530,page role rowtype prior,down,12238,11119,1397,47,1.259,0.123,2.403,1.011,1.577
+any_tall,[ktpf],7530,page role rowtype prior,up_left,14108,12920,1593,47,4.105,3.043,5.223,3.945,4.444
+any_tall,[ktpf],7530,page role rowtype prior,up_right,13389,12192,1503,47,3.152,2.268,4.008,3.005,3.401
+after_o,^oc?[ktpf],1960,page role rowtype,up,3120,2964,333,46,5.74,2.793,8.379,5.17,6.788
+after_o,^oc?[ktpf],1960,page role rowtype,down,2617,2463,285,45,1.433,-0.173,3.44,1.201,1.98
+after_o,^oc?[ktpf],1960,page role rowtype,up_left,3049,2892,324,46,5.037,2.997,7.265,4.359,5.676
+after_o,^oc?[ktpf],1960,page role rowtype,up_right,2838,2679,310,45,2.096,-0.071,4.151,1.681,2.779
+after_o,^oc?[ktpf],1960,page line,up,3120,2225,820,42,3.996,-0.47,8.353,2.649,4.845
+after_o,^oc?[ktpf],1960,page line,down,2617,1824,688,41,3.73,-1.671,8.62,2.373,5.284
+after_o,^oc?[ktpf],1960,page line,up_left,3049,2156,800,42,4.106,1.207,6.903,3.464,4.553
+after_o,^oc?[ktpf],1960,page line,up_right,2838,1928,723,42,0.075,-2.844,3.157,-0.696,0.68
+after_o,^oc?[ktpf],1960,page role rowtype prior,up,3120,2457,508,42,6.124,3.18,9.076,5.526,7.08
+after_o,^oc?[ktpf],1960,page role rowtype prior,down,2617,2036,435,41,1.14,-0.877,3.358,0.814,1.747
+after_o,^oc?[ktpf],1960,page role rowtype prior,up_left,3049,2395,492,42,6.047,3.981,8.588,5.196,6.725
+after_o,^oc?[ktpf],1960,page role rowtype prior,up_right,2838,2192,451,42,1.949,-0.203,4.114,1.433,2.464
+after_qo,^qoc?[ktpf],2244,page role rowtype,up,2586,2438,246,44,5.173,4.029,6.274,4.987,5.45
+after_qo,^qoc?[ktpf],2244,page role rowtype,down,2289,2145,225,43,0.557,-0.907,2.043,0.195,0.835
+after_qo,^qoc?[ktpf],2244,page role rowtype,up_left,2513,2359,236,43,4.866,3.855,5.854,4.66,5.052
+after_qo,^qoc?[ktpf],2244,page role rowtype,up_right,2434,2287,234,43,3.067,2.028,4.225,2.798,3.317
+after_qo,^qoc?[ktpf],2244,page line,up,2586,1770,680,40,6.372,3.658,9.119,5.516,6.906
+after_qo,^qoc?[ktpf],2244,page line,down,2289,1536,592,38,4.574,0.48,8.979,3.492,5.932
+after_qo,^qoc?[ktpf],2244,page line,up_left,2513,1663,641,40,5.164,2.677,7.237,4.635,5.632
+after_qo,^qoc?[ktpf],2244,page line,up_right,2434,1571,618,40,1.6,-1.326,4.022,0.961,2.331
+after_qo,^qoc?[ktpf],2244,page role rowtype prior,up,2586,2170,309,40,5.183,4.114,6.234,4.922,5.518
+after_qo,^qoc?[ktpf],2244,page role rowtype prior,down,2289,1908,283,38,0.896,-0.74,2.444,0.405,1.208
+after_qo,^qoc?[ktpf],2244,page role rowtype prior,up_left,2513,2089,295,39,4.769,3.726,5.844,4.483,5.012
+after_qo,^qoc?[ktpf],2244,page role rowtype prior,up_right,2434,2009,284,40,2.987,1.858,4.17,2.634,3.23
+after_ch,^chc?[ktpf],342,page role rowtype,up,2774,2592,342,47,4.513,2.466,6.712,3.879,4.941
+after_ch,^chc?[ktpf],342,page role rowtype,down,2312,2139,296,47,-0.422,-2.048,1.073,-0.739,-0.189
+after_ch,^chc?[ktpf],342,page role rowtype,up_left,2677,2496,335,47,2.589,0.494,4.788,1.792,3.051
+after_ch,^chc?[ktpf],342,page role rowtype,up_right,2581,2401,317,47,3.939,2.076,5.75,3.446,4.352
+after_ch,^chc?[ktpf],342,page line,up,2774,1750,689,47,5.07,1.462,8.433,4.085,5.691
+after_ch,^chc?[ktpf],342,page line,down,2312,1417,569,47,-3.737,-7.785,0.502,-4.287,-2.611
+after_ch,^chc?[ktpf],342,page line,up_left,2677,1641,649,47,0.199,-2.45,2.9,-0.54,0.82
+after_ch,^chc?[ktpf],342,page line,up_right,2581,1603,643,47,4.761,2.605,6.67,4.006,5.081
+after_ch,^chc?[ktpf],342,page role rowtype prior,up,2774,2014,466,47,5.294,2.942,7.678,4.832,5.932
+after_ch,^chc?[ktpf],342,page role rowtype prior,down,2312,1661,401,44,0.057,-1.632,1.801,-0.37,0.37
+after_ch,^chc?[ktpf],342,page role rowtype prior,up_left,2677,1925,446,47,3.457,0.812,6.112,2.643,4.051
+after_ch,^chc?[ktpf],342,page role rowtype prior,up_right,2581,1883,439,46,4.636,2.487,6.571,3.927,5.287
+after_sh,^shc?[ktpf],116,page role rowtype,up,1361,1194,211,44,1.173,-0.73,2.92,0.766,1.688
+after_sh,^shc?[ktpf],116,page role rowtype,down,1180,1015,183,39,-0.281,-3.227,2.925,-1.311,0.536
+after_sh,^shc?[ktpf],116,page role rowtype,up_left,1294,1118,195,44,0.098,-1.349,1.328,-0.318,0.365
+after_sh,^shc?[ktpf],116,page role rowtype,up_right,1299,1141,204,44,1.426,0.018,2.708,1.055,1.716
+after_sh,^shc?[ktpf],116,page line,up,1361,585,257,34,-0.39,-6.675,7.47,-2.211,1.995
+after_sh,^shc?[ktpf],116,page line,down,1180,488,215,33,-2.637,-12.471,5.288,-6.051,-0.324
+after_sh,^shc?[ktpf],116,page line,up_left,1294,547,241,33,-0.9,-5.089,3.662,-2.277,0.204
+after_sh,^shc?[ktpf],116,page line,up_right,1299,541,240,36,0.151,-4.011,4.684,-0.884,1.873
+after_sh,^shc?[ktpf],116,page role rowtype prior,up,1361,896,254,33,0.324,-2.538,2.732,-0.401,0.872
+after_sh,^shc?[ktpf],116,page role rowtype prior,down,1180,749,219,30,-1.331,-4.552,2.72,-2.807,-0.503
+after_sh,^shc?[ktpf],116,page role rowtype prior,up_left,1294,839,234,32,-0.369,-1.917,1.305,-0.708,-0.049
+after_sh,^shc?[ktpf],116,page role rowtype prior,up_right,1299,852,244,33,1.577,-1.156,4.108,0.678,2.177
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page role rowtype,up,14562,14473,668,48,2.225,1.315,3.054,2.051,2.352
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page role rowtype,down,12238,12128,622,47,0.784,-0.305,1.807,0.547,1.091
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page role rowtype,up_left,14108,14011,658,48,1.443,0.5,2.359,1.234,1.617
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page role rowtype,up_right,13389,13290,641,48,1.217,0.392,1.907,1.044,1.309
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page line,up,14562,14349,2553,48,1.477,-0.035,2.881,1.175,1.8
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page line,down,12238,12057,2222,47,-0.405,-2.305,1.43,-1.209,-0.172
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page line,up_left,14108,13878,2524,48,0.065,-1.155,1.288,-0.155,0.302
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page line,up_right,13389,13149,2503,48,0.516,-0.567,1.523,0.296,0.701
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page role rowtype prior,up,14562,13377,1643,47,2.507,1.429,3.509,2.277,2.637
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page role rowtype prior,down,12238,11119,1397,47,1.077,0.055,2.082,0.871,1.355
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page role rowtype prior,up_left,14108,12920,1593,47,1.758,0.782,2.767,1.513,1.931
+after_first,^(?!c?[ktpf]).+[ktpf],6366,page role rowtype prior,up_right,13389,12192,1503,47,1.323,0.355,2.149,1.131,1.47
+internal_sh,^.+sh,320,page role rowtype,up,14562,14473,668,48,0.78,0.35,1.274,0.608,0.886
+internal_sh,^.+sh,320,page role rowtype,down,12238,12128,622,47,0.016,-0.216,0.243,-0.059,0.082
+internal_sh,^.+sh,320,page role rowtype,up_left,14108,14011,658,48,0.4,0.021,0.825,0.245,0.476
+internal_sh,^.+sh,320,page role rowtype,up_right,13389,13290,641,48,0.801,0.515,1.089,0.717,0.86
+internal_sh,^.+sh,320,page line,up,14562,14349,2553,48,0.297,-0.122,0.734,0.189,0.359
+internal_sh,^.+sh,320,page line,down,12238,12057,2222,47,-0.107,-0.705,0.534,-0.212,0.057
+internal_sh,^.+sh,320,page line,up_left,14108,13878,2524,48,-0.212,-0.547,0.093,-0.269,-0.149
+internal_sh,^.+sh,320,page line,up_right,13389,13149,2503,48,0.523,0.229,0.828,0.442,0.571
+internal_sh,^.+sh,320,page role rowtype prior,up,14562,13377,1643,47,0.99,0.546,1.494,0.841,1.086
+internal_sh,^.+sh,320,page role rowtype prior,down,12238,11119,1397,47,0.084,-0.162,0.352,0.003,0.134
+internal_sh,^.+sh,320,page role rowtype prior,up_left,14108,12920,1593,47,0.569,0.192,1.025,0.4,0.641
+internal_sh,^.+sh,320,page role rowtype prior,up_right,13389,12192,1503,47,0.87,0.536,1.23,0.771,0.933
+internal_ch,^.+ch,1441,page role rowtype,up,14562,14473,668,48,0.527,-0.277,1.239,0.412,0.836
+internal_ch,^.+ch,1441,page role rowtype,down,12238,12128,622,47,0.576,0.173,1.12,0.493,0.673
+internal_ch,^.+ch,1441,page role rowtype,up_left,14108,14011,658,48,0.081,-0.613,0.745,-0.043,0.239
+internal_ch,^.+ch,1441,page role rowtype,up_right,13389,13290,641,48,0.568,-0.131,1.165,0.451,0.803
+internal_ch,^.+ch,1441,page line,up,14562,14349,2553,48,-0.353,-0.981,0.374,-0.423,-0.18
+internal_ch,^.+ch,1441,page line,down,12238,12057,2222,47,0.034,-1.032,1.021,-0.186,0.342
+internal_ch,^.+ch,1441,page line,up_left,14108,13878,2524,48,-0.653,-1.296,0.057,-0.811,-0.494
+internal_ch,^.+ch,1441,page line,up_right,13389,13149,2503,48,0.052,-0.544,0.695,-0.083,0.184
+internal_ch,^.+ch,1441,page role rowtype prior,up,14562,13377,1643,47,0.714,-0.114,1.404,0.607,0.999
+internal_ch,^.+ch,1441,page role rowtype prior,down,12238,11119,1397,47,0.6,0.182,1.097,0.494,0.716
+internal_ch,^.+ch,1441,page role rowtype prior,up_left,14108,12920,1593,47,0.275,-0.509,0.989,0.148,0.443
+internal_ch,^.+ch,1441,page role rowtype prior,up_right,13389,12192,1503,47,0.726,0.119,1.327,0.578,0.901

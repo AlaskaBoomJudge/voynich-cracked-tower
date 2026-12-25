@@ -1,0 +1,75 @@
+Z groups 28 loci 298
+consecutive n 258 observed, shuffled, z, one-sided p with max across 8 features
+ glyph       0.5090 0.4975 +1.24 0.5144
+ triple      0.0916 0.0852 +0.85 0.6942
+ first2      0.1938 0.2058 -0.66 0.9988
+ last2       0.0775 0.0862 -0.59 0.9982
+ base_start  0.3140 0.2914 +1.04 0.6084
+ a/e         -0.0396 -0.0418 +0.07 0.9678
+ length      0.3754 -0.2610 +3.42 0.0044
+ exact       0.0000 0.0026 -0.88 1.0000
+one in between n 230 observed, shuffled, z, one-sided p with max across 8 features
+ glyph       0.5088 0.4956 +1.30 0.4809
+ triple      0.0865 0.0841 +0.31 0.9360
+ first2      0.2130 0.2012 +0.59 0.8180
+ last2       0.0913 0.0846 +0.43 0.9107
+ base_start  0.3087 0.2866 +0.95 0.6482
+ a/e         -0.0487 -0.0407 -0.24 0.9891
+ length      -0.3534 -0.2418 -0.57 0.9969
+ exact       0.0043 0.0027 +0.51 0.8448
+last vs first n 28 observed, shuffled, z, one-sided p with max across 8 features
+ glyph       0.5385 0.5135 +0.68 0.7698
+ triple      0.0786 0.0944 -0.57 1.0000
+ first2      0.2500 0.2454 +0.06 0.9548
+ last2       0.0357 0.1000 -1.18 1.0000
+ base_start  0.3929 0.3272 +0.80 0.7040
+ a/e         -0.2012 -0.0502 -1.76 1.0000
+ length      0.3305 -0.3833 +0.94 0.6216
+ exact       0.0000 0.0020 -0.24 1.0000
+complete rings 25 n 285
+same spoke, different rings on same panel n 81 observed, shuffled, z, one-sided p with max across 8 features
+ glyph       0.4960 0.4759 +1.03 0.5690
+ triple      0.0947 0.0740 +1.53 0.3112
+ first2      0.2346 0.1917 +1.14 0.5199
+ last2       0.0988 0.0675 +1.16 0.5063
+ base_start  0.3086 0.2839 +0.54 0.8137
+ a/e         -0.0685 -0.0222 -0.79 1.0000
+ length      -0.3264 -0.3441 +0.05 0.9485
+ exact       0.0000 0.0000 +0.00 1.0000
+same angle on different panels n 1644 observed, shuffled, z, one-sided p with max across 8 features
+ glyph       0.4549 0.4454 +1.84 0.2215
+ triple      0.0547 0.0549 -0.10 0.9818
+ first2      0.1484 0.1439 +0.53 0.8480
+ last2       0.0651 0.0662 -0.19 0.9868
+ base_start  0.2251 0.2152 +1.04 0.5882
+ a/e         -0.1428 -0.1334 -0.61 0.9974
+ length      -0.6462 -0.8760 +2.76 0.0427
+ exact       0.0000 0.0011 -1.39 1.0000
+P groups 36 loci 228
+consecutive n 181 observed, shuffled, z, one-sided p with max across 8 features
+ glyph       0.4833 0.4740 +0.80 0.7682
+ triple      0.0598 0.0487 +1.46 0.3552
+ first2      0.1271 0.0980 +1.65 0.2750
+ last2       0.0663 0.0456 +1.55 0.3302
+ base_start  0.1989 0.1630 +1.55 0.3225
+ a/e         -0.0626 -0.0806 +0.58 0.8455
+ length      -0.0483 -0.3108 +2.26 0.1220
+ exact       0.0055 0.0026 +0.88 0.7407
+one in between n 145 observed, shuffled, z, one-sided p with max across 8 features
+ glyph       0.4541 0.4697 -1.13 1.0000
+ triple      0.0408 0.0492 -0.93 1.0000
+ first2      0.0414 0.0977 -2.73 1.0000
+ last2       0.0552 0.0472 +0.51 0.8526
+ base_start  0.0897 0.1601 -2.58 1.0000
+ a/e         -0.0790 -0.0668 -0.34 0.9842
+ length      -0.4965 -0.2647 -1.69 1.0000
+ exact       0.0000 0.0027 -0.71 1.0000
+last vs first n 27 observed, shuffled, z, one-sided p with max across 8 features
+ glyph       0.4780 0.4611 +0.47 0.8403
+ triple      0.0324 0.0478 -0.65 1.0000
+ first2      0.1481 0.1006 +0.86 0.6265
+ last2       0.0370 0.0497 -0.32 1.0000
+ base_start  0.2222 0.1600 +0.92 0.5980
+ a/e         -0.0932 -0.0939 +0.01 0.9488
+ length      -0.5467 -0.3445 -0.63 1.0000
+ exact       0.0000 0.0027 -0.28 1.0000

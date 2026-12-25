@@ -1,0 +1,102 @@
+start,hand,length,remainder,surface,normalized
+f1r.15#7,1,3,ol,kol chol chol,kol chol chol
+f1v.9#2,1,3,ol,okol chol dol,kol chol dol
+f2r.12#3,1,3,or,chor cthor yor,chor cthor yor
+f8r.4#1,1,3,or,qotor chor chor,tor chor chor
+f8v.8#2,1,3,ol,chol chol chol,chol chol chol
+f9v.1#7,1,3,ol,qofol shol cfhol,fol shol cfhol
+f10r.3#9,1,3,y,yty dy dy,ty dy dy
+f14v.2#4,1,3,y,oty chy cthy,ty chy cthy
+f14v.6#5,1,3,y,dy dy dy,dy dy dy
+f17r.5#3,1,3,or,chor shor cphor,chor shor cphor
+f17v.13#2,1,3,ol,chol chol cthol,chol chol cthol
+f20r.7#5,1,3,ol,chol dol shol,chol dol shol
+f21r.11#1,1,3,ol,shol chol shol,shol chol shol
+f24r.19#1,1,3,ol,yol kol chol,yol kol chol
+f25v.2#1,1,3,or,dchor cthor chor,chor cthor chor
+f27v.2#4,1,4,y,shy shy dchy dshy,shy shy chy shy
+f28v.2#2,1,3,y,qoty chy dy,ty chy dy
+f29r.2#9,1,3,y,chy ty dy,chy ty dy
+f31r.10#3,2,3,edy,okedy okedy qokedy,kedy kedy kedy
+f32r.3#3,1,3,ol,cthol chol dol,cthol chol dol
+f33v.2#8,2,3,am,ytam otam cham,tam tam cham
+f33v.5#7,2,4,y,cthy dy ty dy,cthy dy ty dy
+f35v.20#2,1,3,y,shy dchy ckhy,shy chy ckhy
+f36r.7#1,1,3,ol,qotol cthol okol,tol cthol kol
+f36v.4#3,1,3,y,ky ty dy,ky ty dy
+f40r.5#8,2,3,r,ar ar or,ar ar or
+f40r.9#6,2,3,aiin,okaiin okaiin okaiin,kaiin kaiin kaiin
+f41r.7#7,5,3,edy,qokedy chedy qokedy,kedy chedy kedy
+f42r.10#5,1,3,ol,otol cthol chol,tol cthol chol
+f42r.21#1,1,4,ol,shol chol chol shol,shol chol chol shol
+f43r.3#1,2,3,y,yty yty oty,ty ty ty
+f43r.12#11,2,3,y,oty yty dy,ty ty dy
+f43v.13#1,2,3,edy,dshedy tedy ckhedy,shedy tedy ckhedy
+f44v.1#6,1,3,ol,otol shol tol,tol shol tol
+f54r.10#5,1,4,ol,chol chol ckhol okol,chol chol ckhol kol
+f54v.12#1,1,3,ol,tol chol cthol,tol chol cthol
+f58r.5#4,3,3,ar,otar otar char,tar tar char
+f58v.5#8,3,3,al,okal qokaly okaly,kal kal kal
+f58v.16#3,3,3,al,okaly qokal chaly,kal kal chal
+f75r.13#4,2,3,edy,qokedy qokedy qokedy,kedy kedy kedy
+f75r.44#3,2,3,edy,okedy qokedy otedy,kedy kedy tedy
+f75r.45#7,2,3,edy,otedy qotedy otedy,tedy tedy tedy
+f75v.13#7,2,4,edy,sshedy tedy otedy tedy,shedy tedy tedy tedy
+f75v.40#3,2,4,l,dal qol qol ol,al ol ol ol
+f76r.5#3,2,3,r,or or or,or or or
+f76r.23#2,2,3,edy,qokedy chedy chedy,kedy chedy chedy
+f76r.46#3,2,3,edy,okedy otedy okedy,kedy tedy kedy
+f76v.5#7,2,3,edy,kedy okedy chedy,kedy kedy chedy
+f76v.8#4,2,3,eedy,sheedy qokeedy okeedy,sheedy keedy keedy
+f76v.14#4,2,3,edy,otedy cthedy otedy,tedy cthedy tedy
+f76v.41#3,2,3,edy,chedy qokedy chedy,chedy kedy chedy
+f77v.6#8,2,3,edy,qotedy qotedy qokedy,tedy tedy kedy
+f78r.8#4,2,4,edy,qokedy shedy ykedy shedy,kedy shedy kedy shedy
+f78v.7#3,2,3,edy,shedy otedy shedy,shedy tedy shedy
+f79r.18#5,2,3,ain,qokain otain otain,kain tain tain
+f79v.18#2,2,4,eey,sheey qokeey teey oteey,sheey keey teey teey
+f79v.19#5,2,3,edy,qokedy qokedy qokedy,kedy kedy kedy
+f79v.24#7,2,3,eey,qokeey oteey qokeey,keey teey keey
+f81v.12#4,2,3,edy,shedy qokedy ytedy,shedy kedy tedy
+f81v.18#6,2,3,edy,shedy qokedy qokedy,shedy kedy kedy
+f82v.7#4,2,3,edy,chedy qotedy qotedy,chedy tedy tedy
+f83v.2#2,2,3,edy,shedy qokedy shedy,shedy kedy shedy
+f84r.18#3,2,3,edy,qokedy shedy okedy,kedy shedy kedy
+f84r.44#6,2,3,r,dar ar ory,ar ar or
+f84v.3#2,2,3,edy,shedy otedy qotedy,shedy tedy tedy
+f84v.10#3,2,4,eedy,sheedy qokeedy qoeedy okeedy,sheedy keedy oeedy keedy
+f84v.12#2,2,4,edy,qokedy otedy shedy qokedy,kedy tedy shedy kedy
+f84v.14#5,2,4,edy,otedy okedy okedy qokedy,tedy kedy kedy kedy
+f84v.28#2,2,3,edy,shedy qokedy shedy,shedy kedy shedy
+f86v6.16#1,2,3,aiin,taiin okaiin qokaiin,taiin kaiin kaiin
+f86v6.28#2,2,3,ar,qokar okar qotar,kar kar tar
+f88r.27#1,1,5,ol,qokol chol qokol qokol chol,kol chol kol kol chol
+f89r2.26#6,1,3,eey,cheey keey qokeey,cheey keey keey
+f93r.5#3,1,3,ol,cfhol dol qokol,cfhol dol kol
+f95r2.6#8,3,3,ar,qokar okar qokar,kar kar kar
+f99r.29#3,1,3,eol,ckheol okeol ctheol,ckheol keol ctheol
+f99r.44#3,1,3,ey,chey ckhey ckhey,chey ckhey ckhey
+f99v.22#7,1,4,eol,okeol qokeol ctheol qokeol,keol keol ctheol keol
+f99v.38#3,1,3,eol,qokeol okeol okeol,keol keol keol
+f100r.23#2,1,4,ol,chol cphol shol shol,chol cphol shol shol
+f102r2.11#3,1,3,eey,ykeey okeey qokeey,keey keey keey
+f102v2.23#1,1,4,ey,okey okey shey okey,key key shey key
+f103r.4#1,3,3,edy,ychedy qokedy okedy,chedy kedy kedy
+f103v.4#2,3,3,eey,cheey qokeey okeey,cheey keey keey
+f104r.5#4,3,3,l,ol chl ol,ol chl ol
+f104r.45#9,3,3,aiin,qokaiin otaiin otaiin,kaiin taiin taiin
+f104v.11#6,3,3,ol,qotol qokol qokol,tol kol kol
+f104v.27#3,3,3,eol,sheol sheol sheol,sheol sheol sheol
+f106v.2#6,3,4,ar,char otar qokar otar,char tar kar tar
+f108r.31#7,3,3,edy,otedy qokedy qokedy,tedy kedy kedy
+f108r.32#5,3,3,edy,otedy okedy otedy,tedy kedy tedy
+f108v.8#1,3,6,eedy,ysheedy okeedy oteedy qokeedy okeedy okeedy,sheedy keedy teedy keedy keedy keedy
+f108v.37#5,3,3,ey,qokey okey shey,key key shey
+f108v.40#3,3,3,eedy,qokeedy qokeedy qokeedy,keedy keedy keedy
+f111v.5#4,3,3,edy,otedy qokedy chedy,tedy kedy chedy
+f112r.7#5,3,3,eey,oeey keey qokeey,oeey keey keey
+f112r.24#6,3,3,edy,qokedy otedy otedy,kedy tedy tedy
+f113v.11#7,3,3,ar,otar qotar okar,tar tar kar
+f114r.32#2,3,3,aiin,chaiin qokaiin otaiin,chaiin kaiin taiin
+f114v.14#4,3,3,chedy,qopchedy qopchedy qokchedy,pchedy pchedy kchedy
+f116r.40#2,3,3,ey,shey qokey shey,shey key shey

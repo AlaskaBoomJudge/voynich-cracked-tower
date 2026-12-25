@@ -1,0 +1,6 @@
+dutch_7forms_words_shuffled_1       21700 w kinds  6813 cover 26% bits 14.02 | tie    5.0 | deep1  0.125 | deep2  0.031 (0.027 to 0.034; 28%) | D  0.231 seam share  112%
+dutch_7forms_words_shuffled_2       21700 w kinds  6815 cover 26% bits 14.01 | tie    4.3 | deep1  0.111 | deep2  0.034 (0.028 to 0.040; 28%) | D  0.239 seam share  112%
+egerton_7forms_words_shuffled_1     21700 w kinds  7384 cover 25% bits 14.77 | tie    5.8 | deep1  0.096 | deep2  0.003 (-0.001 to 0.011; 27%) | D  0.205 seam share  119%
+egerton_7forms_words_shuffled_2     21700 w kinds  7411 cover 24% bits 14.79 | tie    4.5 | deep1  0.084 | deep2 -0.007 (-0.019 to 0.004; 27%) | D  0.189 seam share  125%
+german137_7forms_words_shuffled_1   21600 w kinds  5612 cover 27% bits 13.21 | tie    9.5 | deep1  0.131 | deep2  0.027 (0.023 to 0.035; 28%) | D  0.291 seam share  112%
+german137_7forms_words_shuffled_2   21600 w kinds  5600 cover 27% bits 13.22 | tie    8.9 | deep1  0.130 | deep2  0.030 (0.025 to 0.036; 29%) | D  0.272 seam share  112%

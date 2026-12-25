@@ -1,0 +1,8 @@
+Columella, words shuffled: 38000 words; right 0 of 77 (0%), chance 1%, all searches [0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0]; where all five agree 0 of 0 | no key: agreement 0.21, unseen half -60 per 1000 pairs (shuffled answers -63)
+Columella, 10,000 words: 10000 words; right 43 of 78 (55%), chance 5%, all searches [43, 42, 35, 38, 37, 36, 42, 43, 41, 43, 29, 39, 34, 33, 28, 23]; where all five agree 25 of 31 | no key: agreement 0.65, unseen half +58 per 1000 pairs (shuffled answers -198)
+Columella, 20,000 words: 20000 words; right 53 of 77 (69%), chance 7%, all searches [53, 56, 55, 52, 53, 53, 55, 54, 52, 52, 52, 52, 51, 49, 48, 52]; where all five agree 47 of 58 | no key: agreement 0.82, unseen half +153 per 1000 pairs (shuffled answers -236)
+Columella, two spellings for 300 words: 38000 words; right 34 of 95 (36%), chance 5%, all searches [34, 27, 34, 33, 28, 31, 29, 30, 25, 37, 23, 27, 27, 21, 22, 19]; where all five agree 9 of 12 | no key: agreement 0.50, unseen half +49 per 1000 pairs (shuffled answers -142)
+self-copying made-up Voynich 1, Latin guide: 37502 words;  | no key: agreement 0.31, unseen half -29 per 1000 pairs (shuffled answers -67)
+self-copying made-up Voynich 2, Latin guide: 37502 words;  | no key: agreement 0.27, unseen half -15 per 1000 pairs (shuffled answers -39)
+Naibbe cipher of Latin, Latin guide: 34764 words;  | no key: agreement 0.21, unseen half -28 per 1000 pairs (shuffled answers -54)
+German gospels, Latin farming guide: 38000 words;  | no key: agreement 0.25, unseen half +110 per 1000 pairs (shuffled answers -103)

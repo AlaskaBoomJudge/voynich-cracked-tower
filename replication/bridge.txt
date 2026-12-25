@@ -1,0 +1,162 @@
+vertical one-gap lines ZL
+ first          352 actual   12 expected  28.8 delta -4.77 pp p+ 1.0000 p- 0.0002
+ after gap      361 actual   59 expected  66.9 delta -2.18 pp p+ 0.9436 p- 0.0818
+ second after   300 actual   45 expected  48.7 delta -1.25 pp p+ 0.8136 p- 0.2502
+ before gap     354 actual  110 expected 110.7 delta -0.21 pp p+ 0.5918 p- 0.4814
+ last           362 actual   82 expected  80.8 delta +0.34 pp p+ 0.4438 p- 0.6278
+ZL joined False
+gap
+ starts         714 actual  113 expected 105.3 delta +1.07 pp p+ 0.1970 p- 0.8370
+ start2         532 actual   60 expected  58.4 delta +0.31 pp p+ 0.4050 p- 0.6560
+ second         485 actual   77 expected  75.2 delta +0.38 pp p+ 0.4180 p- 0.6400
+ startnorm      714 actual  105 expected  99.1 delta +0.83 pp p+ 0.2500 p- 0.7880
+ last           719 actual  191 expected 179.0 delta +1.67 pp p+ 0.1040 p- 0.9070
+ near           719 actual  112 expected 115.0 delta -0.42 pp p+ 0.6560 p- 0.3890
+ base           719 actual   88 expected  97.1 delta -1.26 pp p+ 0.8960 p- 0.1440
+ ends           719 actual  169 expected 169.4 delta -0.06 pp p+ 0.5290 p- 0.5220
+ tails          639 actual   26 expected  20.4 delta +0.87 pp p+ 0.0990 p- 0.9380
+ raw            719 actual    6 expected  11.3 delta -0.74 pp p+ 0.9750 p- 0.0560
+ norm           719 actual    7 expected  12.1 delta -0.71 pp p+ 0.9620 p- 0.0780
+ sizes          719 actual  142 expected 146.7 delta -0.65 pp p+ 0.7030 p- 0.3400
+ kt             253 actual  152 expected 147.9 delta +1.63 pp p+ 0.3010 p- 0.7980
+ bench          228 actual  132 expected 134.6 delta -1.14 pp p+ 0.7350 p- 0.4000
+wrap
+ near          1300 actual  162 expected 150.3 delta +0.90 pp p+ 0.1310 p- 0.8920
+ base          1300 actual  154 expected 134.4 delta +1.51 pp p+ 0.0190 p- 0.9830
+ ends          1300 actual  299 expected 269.2 delta +2.29 pp p+ 0.0090 p- 0.9920
+ tails         1201 actual   19 expected  17.6 delta +0.12 pp p+ 0.3770 p- 0.7150
+ raw           1300 actual    3 expected   4.3 delta -0.10 pp p+ 0.8360 p- 0.3450
+ norm          1300 actual    9 expected   6.9 delta +0.16 pp p+ 0.2510 p- 0.8640
+ sizes         1300 actual  233 expected 245.9 delta -1.00 pp p+ 0.8540 p- 0.1690
+ kt             810 actual  494 expected 453.9 delta +4.95 pp p+ 0.0010 p- 1.0000
+ bench          781 actual  449 expected 444.8 delta +0.53 pp p+ 0.3860 p- 0.6790
+plain
+ near          9391 actual 1379 expected 1456.9 delta -0.83 pp p+ 0.9930 p- 0.0110
+ base          9391 actual 1407 expected 1396.2 delta +0.11 pp p+ 0.3730 p- 0.6370
+ ends          9391 actual 2546 expected 2540.7 delta +0.06 pp p+ 0.4450 p- 0.5720
+ tails         8566 actual  408 expected 401.4 delta +0.08 pp p+ 0.3730 p- 0.6430
+ raw           9391 actual   95 expected 171.4 delta -0.81 pp p+ 1.0000 p- 0.0010
+ norm          9391 actual  136 expected 205.2 delta -0.74 pp p+ 1.0000 p- 0.0010
+ sizes         9391 actual 2003 expected 1981.3 delta +0.23 pp p+ 0.2910 p- 0.7200
+ kt            3588 actual 2181 expected 2047.0 delta +3.73 pp p+ 0.0010 p- 1.0000
+ bench         2928 actual 1826 expected 1662.9 delta +5.57 pp p+ 0.0010 p- 1.0000
+vertical one-gap lines IT
+ first          362 actual   13 expected  28.9 delta -4.38 pp p+ 1.0000 p- 0.0002
+ after gap      360 actual   60 expected  66.0 delta -1.66 pp p+ 0.8790 p- 0.1626
+ second after   312 actual   48 expected  52.0 delta -1.29 pp p+ 0.8350 p- 0.2268
+ before gap     361 actual  111 expected 111.8 delta -0.22 pp p+ 0.5924 p- 0.4764
+ last           366 actual   84 expected  85.4 delta -0.39 pp p+ 0.6388 p- 0.4256
+IT joined False
+gap
+ starts         742 actual  117 expected 111.9 delta +0.69 pp p+ 0.2890 p- 0.7520
+ start2         569 actual   62 expected  61.4 delta +0.11 pp p+ 0.4920 p- 0.5620
+ second         518 actual   79 expected  80.6 delta -0.31 pp p+ 0.6170 p- 0.4420
+ startnorm      742 actual  106 expected 103.6 delta +0.33 pp p+ 0.4020 p- 0.6360
+ last           747 actual  201 expected 187.2 delta +1.85 pp p+ 0.0740 p- 0.9410
+ near           746 actual  119 expected 118.9 delta +0.01 pp p+ 0.5240 p- 0.5120
+ base           746 actual   95 expected 102.9 delta -1.06 pp p+ 0.8610 p- 0.1780
+ ends           746 actual  167 expected 178.9 delta -1.59 pp p+ 0.9300 p- 0.1020
+ tails          668 actual   25 expected  19.9 delta +0.77 pp p+ 0.1260 p- 0.9250
+ raw            746 actual    6 expected  11.1 delta -0.69 pp p+ 0.9730 p- 0.0640
+ norm           746 actual    7 expected  12.4 delta -0.72 pp p+ 0.9730 p- 0.0610
+ sizes          746 actual  148 expected 152.5 delta -0.60 pp p+ 0.6950 p- 0.3420
+ kt             273 actual  172 expected 163.2 delta +3.23 pp p+ 0.1120 p- 0.9450
+ bench          244 actual  146 expected 143.9 delta +0.84 pp p+ 0.4340 p- 0.6990
+wrap
+ near          1221 actual  151 expected 145.4 delta +0.46 pp p+ 0.3160 p- 0.7130
+ base          1221 actual  136 expected 126.0 delta +0.82 pp p+ 0.1570 p- 0.8720
+ ends          1221 actual  269 expected 244.5 delta +2.00 pp p+ 0.0290 p- 0.9790
+ tails         1147 actual   15 expected  15.1 delta -0.01 pp p+ 0.5630 p- 0.5540
+ raw           1221 actual    3 expected   4.3 delta -0.10 pp p+ 0.8270 p- 0.3740
+ norm          1221 actual    7 expected   6.1 delta +0.07 pp p+ 0.3950 p- 0.7450
+ sizes         1221 actual  218 expected 237.5 delta -1.60 pp p+ 0.9380 p- 0.0780
+ kt             732 actual  438 expected 410.5 delta +3.75 pp p+ 0.0100 p- 0.9930
+ bench          706 actual  418 expected 406.3 delta +1.66 pp p+ 0.1660 p- 0.8850
+plain
+ near          8960 actual 1339 expected 1391.1 delta -0.58 pp p+ 0.9520 p- 0.0530
+ base          8960 actual 1387 expected 1342.1 delta +0.50 pp p+ 0.0790 p- 0.9240
+ ends          8960 actual 2385 expected 2359.7 delta +0.28 pp p+ 0.2450 p- 0.7610
+ tails         8473 actual  365 expected 377.4 delta -0.15 pp p+ 0.7590 p- 0.2620
+ raw           8960 actual   94 expected 164.6 delta -0.79 pp p+ 1.0000 p- 0.0010
+ norm          8960 actual  129 expected 195.0 delta -0.74 pp p+ 1.0000 p- 0.0010
+ sizes         8960 actual 1989 expected 1960.0 delta +0.32 pp p+ 0.2010 p- 0.8060
+ kt            3334 actual 2052 expected 1916.4 delta +4.07 pp p+ 0.0010 p- 1.0000
+ bench         2802 actual 1741 expected 1594.1 delta +5.24 pp p+ 0.0010 p- 1.0000
+vertical one-gap lines RF
+ first          359 actual   12 expected  27.4 delta -4.28 pp p+ 1.0000 p- 0.0002
+ after gap      359 actual   58 expected  65.2 delta -2.01 pp p+ 0.9170 p- 0.1150
+ second after   296 actual   46 expected  50.0 delta -1.34 pp p+ 0.8302 p- 0.2318
+ before gap     355 actual  109 expected 111.1 delta -0.58 pp p+ 0.6916 p- 0.3794
+ last           359 actual   82 expected  81.5 delta +0.14 pp p+ 0.4940 p- 0.5818
+RF joined False
+gap
+ starts         731 actual  114 expected 107.0 delta +0.96 pp p+ 0.2080 p- 0.8240
+ start2         538 actual   61 expected  59.2 delta +0.33 pp p+ 0.4160 p- 0.6450
+ second         485 actual   76 expected  75.1 delta +0.19 pp p+ 0.4920 p- 0.5770
+ startnorm      731 actual  109 expected 101.6 delta +1.01 pp p+ 0.2100 p- 0.8290
+ last           729 actual  195 expected 184.1 delta +1.49 pp p+ 0.1190 p- 0.9010
+ near           729 actual  114 expected 115.7 delta -0.24 pp p+ 0.6020 p- 0.4420
+ base           729 actual   90 expected  98.6 delta -1.18 pp p+ 0.8660 p- 0.1560
+ ends           729 actual  169 expected 177.5 delta -1.17 pp p+ 0.8530 p- 0.1770
+ tails          655 actual   23 expected  19.4 delta +0.55 pp p+ 0.2170 p- 0.8510
+ raw            729 actual    6 expected  11.4 delta -0.74 pp p+ 0.9790 p- 0.0530
+ norm           729 actual    7 expected  12.3 delta -0.72 pp p+ 0.9680 p- 0.0600
+ sizes          729 actual  149 expected 145.2 delta +0.53 pp p+ 0.3750 p- 0.6700
+ kt             244 actual  150 expected 142.4 delta +3.10 pp p+ 0.1400 p- 0.9230
+ bench          229 actual  137 expected 136.4 delta +0.27 pp p+ 0.5350 p- 0.5990
+wrap
+ near          1315 actual  161 expected 151.8 delta +0.70 pp p+ 0.1950 p- 0.8220
+ base          1315 actual  150 expected 134.9 delta +1.15 pp p+ 0.0700 p- 0.9480
+ ends          1315 actual  297 expected 270.8 delta +1.99 pp p+ 0.0260 p- 0.9800
+ tails         1230 actual   16 expected  16.5 delta -0.04 pp p+ 0.6010 p- 0.5190
+ raw           1315 actual    4 expected   4.4 delta -0.03 pp p+ 0.6480 p- 0.5380
+ norm          1315 actual    9 expected   6.8 delta +0.17 pp p+ 0.2380 p- 0.8580
+ sizes         1315 actual  227 expected 244.3 delta -1.31 pp p+ 0.9240 p- 0.0870
+ kt             792 actual  480 expected 444.6 delta +4.47 pp p+ 0.0010 p- 1.0000
+ bench          770 actual  441 expected 439.8 delta +0.15 pp p+ 0.4900 p- 0.5670
+plain
+ near          9248 actual 1354 expected 1437.7 delta -0.91 pp p+ 0.9950 p- 0.0060
+ base          9248 actual 1383 expected 1382.2 delta +0.01 pp p+ 0.4960 p- 0.5170
+ ends          9248 actual 2541 expected 2515.1 delta +0.28 pp p+ 0.2330 p- 0.7780
+ tails         8633 actual  388 expected 385.7 delta +0.03 pp p+ 0.4590 p- 0.5660
+ raw           9248 actual   92 expected 167.6 delta -0.82 pp p+ 1.0000 p- 0.0010
+ norm          9248 actual  133 expected 201.4 delta -0.74 pp p+ 1.0000 p- 0.0010
+ sizes         9248 actual 1969 expected 1949.8 delta +0.21 pp p+ 0.3160 p- 0.6920
+ kt            3414 actual 2064 expected 1945.6 delta +3.47 pp p+ 0.0010 p- 1.0000
+ bench         2885 actual 1783 expected 1634.8 delta +5.14 pp p+ 0.0010 p- 1.0000
+ZL joined True
+gap
+ starts         713 actual  113 expected 105.2 delta +1.09 pp p+ 0.1830 p- 0.8370
+ start2         507 actual   64 expected  58.4 delta +1.10 pp p+ 0.1990 p- 0.8430
+ second         459 actual   75 expected  74.4 delta +0.13 pp p+ 0.4860 p- 0.5730
+ startnorm      713 actual  104 expected  99.6 delta +0.61 pp p+ 0.3340 p- 0.7210
+ last           718 actual  191 expected 178.9 delta +1.69 pp p+ 0.0870 p- 0.9320
+ near           717 actual  107 expected 114.2 delta -1.01 pp p+ 0.8240 p- 0.2090
+ base           717 actual   90 expected  99.0 delta -1.25 pp p+ 0.8670 p- 0.1680
+ ends           717 actual  172 expected 178.3 delta -0.88 pp p+ 0.7650 p- 0.2750
+ tails          660 actual   22 expected  19.1 delta +0.45 pp p+ 0.2510 p- 0.8270
+ raw            717 actual    4 expected  11.1 delta -0.99 pp p+ 0.9970 p- 0.0100
+ norm           717 actual    5 expected  11.8 delta -0.95 pp p+ 0.9960 p- 0.0180
+ sizes          717 actual  144 expected 143.5 delta +0.06 pp p+ 0.5000 p- 0.5500
+ kt             242 actual  147 expected 141.0 delta +2.49 pp p+ 0.1970 p- 0.8860
+ bench          216 actual  126 expected 129.7 delta -1.71 pp p+ 0.7930 p- 0.3090
+wrap
+ near          1299 actual  166 expected 157.9 delta +0.62 pp p+ 0.2370 p- 0.7930
+ base          1299 actual  155 expected 138.7 delta +1.26 pp p+ 0.0540 p- 0.9570
+ ends          1299 actual  312 expected 283.2 delta +2.22 pp p+ 0.0130 p- 0.9900
+ tails         1252 actual   17 expected  14.8 delta +0.18 pp p+ 0.2970 p- 0.8010
+ raw           1299 actual    3 expected   3.6 delta -0.05 pp p+ 0.7240 p- 0.4990
+ norm          1299 actual    9 expected   5.6 delta +0.26 pp p+ 0.0850 p- 0.9670
+ sizes         1299 actual  227 expected 242.5 delta -1.20 pp p+ 0.9000 p- 0.1160
+ kt             786 actual  477 expected 438.0 delta +4.96 pp p+ 0.0010 p- 1.0000
+ bench          738 actual  423 expected 420.2 delta +0.39 pp p+ 0.4290 p- 0.6570
+plain
+ near          8585 actual 1343 expected 1403.8 delta -0.71 pp p+ 0.9740 p- 0.0270
+ base          8585 actual 1348 expected 1321.1 delta +0.31 pp p+ 0.2090 p- 0.8010
+ ends          8585 actual 2488 expected 2444.5 delta +0.51 pp p+ 0.1180 p- 0.8880
+ tails         8226 actual  347 expected 346.0 delta +0.01 pp p+ 0.4900 p- 0.5310
+ raw           8585 actual   82 expected 154.5 delta -0.85 pp p+ 1.0000 p- 0.0010
+ norm          8585 actual  118 expected 181.3 delta -0.74 pp p+ 1.0000 p- 0.0010
+ sizes         8585 actual 1797 expected 1811.4 delta -0.17 pp p+ 0.6740 p- 0.3350
+ kt            3208 actual 1935 expected 1828.9 delta +3.31 pp p+ 0.0010 p- 1.0000
+ bench         2552 actual 1601 expected 1452.3 delta +5.83 pp p+ 0.0010 p- 1.0000

@@ -1,0 +1,49 @@
+total None n 258 mean spacing r=0.252
+ product      observed 0.3651 mean -0.2621 p 0.00030
+ abs distance observed 1.3450 mean 1.5543 p 0.00020
+ exact        observed 0.2442 mean 0.2194 p 0.13050
+ within 1     observed 0.6628 mean 0.6026 p 0.00375
+EVA None n 258 mean spacing r=0.295
+ product      observed 0.3940 mean -0.3027 p 0.00055
+ abs distance observed 1.4961 mean 1.6973 p 0.00130
+ exact        observed 0.2326 mean 0.2171 p 0.24450
+ within 1     observed 0.6202 mean 0.5621 p 0.00720
+cap None n 258 mean spacing r=0.217
+ product      observed 0.1202 mean -0.1143 p 0.00070
+ abs distance observed 1.0659 mean 1.2086 p 0.00130
+ exact        observed 0.2984 mean 0.2576 p 0.04255
+ within 1     observed 0.7287 mean 0.6744 p 0.00800
+cut None n 230 mean spacing r=0.101
+ product      observed 0.0713 mean -0.1137 p 0.00685
+ abs distance observed 1.0870 mean 1.2071 p 0.00745
+ exact        observed 0.2739 mean 0.2492 p 0.15650
+ within 1     observed 0.7304 mean 0.6773 p 0.01455
+scaled None n 258 mean spacing r=0.252
+ product      observed 0.0664 mean -0.1061 p 0.00090
+ abs distance observed 1.0553 mean 1.1803 p 0.00145
+ exact        observed 0.2442 mean 0.2194 p 0.13050
+ within 1     observed 0.4884 mean 0.4363 p 0.02310
+single None n 203 mean spacing r=0.052
+ product      observed 0.0206 mean -0.1253 p 0.02290
+ abs distance observed 1.0837 mean 1.1878 p 0.02335
+ exact        observed 0.2709 mean 0.2501 p 0.21360
+ within 1     observed 0.7192 mean 0.6775 p 0.05565
+total f70v1 n 245 mean spacing r=0.202
+ product      observed 0.2338 mean -0.1728 p 0.00040
+ abs distance observed 1.2612 mean 1.4301 p 0.00105
+ exact        observed 0.2531 mean 0.2251 p 0.11135
+ within 1     observed 0.6816 mean 0.6239 p 0.00745
+total early n 132 mean spacing r=0.046
+ product      observed 0.1849 mean -0.0920 p 0.00140
+ abs distance observed 1.0227 mean 1.1888 p 0.00545
+ exact        observed 0.2955 mean 0.2494 p 0.08900
+ within 1     observed 0.7576 mean 0.6851 p 0.01525
+total late n 126 mean spacing r=0.390
+ product      observed 0.5539 mean -0.4411 p 0.00250
+ abs distance observed 1.6825 mean 1.9376 p 0.00625
+ exact        observed 0.1905 mean 0.1879 p 0.48000
+ within 1     observed 0.5635 mean 0.5160 p 0.08585
+f72 r L [72, np.int64(66), np.int64(15), np.float64(0.7083)]
+f72 r C [283, np.int64(123), np.int64(138), np.float64(-0.053)]
+f72 v L [88, np.int64(36), np.int64(54), np.float64(-0.2045)]
+f72 v C [228, np.int64(94), np.int64(126), np.float64(-0.1404)]

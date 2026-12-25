@@ -1,0 +1,25 @@
+tall,source,match,n,used,sheets,estimate,lo,hi
+1,tail,page pre kind role,706,432,18,0.014,0.00016,0.02488
+1,tail,page pre kind prior,706,323,17,0.00997,-0.00366,0.02009
+1,tail,page kind text,706,88,11,0.04296,0.01747,0.06965
+1,control,page pre kind role,517,265,15,-0.02196,-0.03804,-0.00413
+1,control,page pre kind prior,517,190,13,-0.02659,-0.04492,-0.00484
+1,control,page kind text,517,21,7,-0.06861,-0.0991,-0.04735
+1,q,page pre kind role,174,87,11,0.01029,-0.01922,0.03979
+1,q,page pre kind prior,174,63,9,0.01418,-0.01865,0.04611
+1,q,page kind text,174,9,3,0.05721,-0.01786,0.23077
+1,y,page pre kind role,532,345,18,0.01498,-0.00026,0.02551
+1,y,page pre kind prior,532,260,17,0.0089,-0.00525,0.02008
+1,y,page kind text,532,79,10,0.04124,0.02158,0.06109
+0,tail,page pre kind role,345,132,11,0.00146,-0.01845,0.02113
+0,tail,page pre kind prior,345,94,11,0.02807,0.00863,0.04544
+0,tail,page kind text,345,38,7,0.0365,0.01586,0.07014
+0,control,page pre kind role,145,48,5,-0.0385,-0.10098,-0.00574
+0,control,page pre kind prior,145,39,6,-0.00488,-0.05247,0.0737
+0,control,page kind text,145,16,4,0.02468,0.00104,0.05047
+0,q,page pre kind role,105,28,7,-0.01821,-0.06576,0.03556
+0,q,page pre kind prior,105,22,6,0.03628,0.00439,0.07511
+0,q,page kind text,105,3,1,,,
+0,y,page pre kind role,240,104,11,0.00691,-0.01688,0.03084
+0,y,page pre kind prior,240,72,11,0.02548,-0.0008,0.04703
+0,y,page kind text,240,35,7,0.03402,0.0116,0.07042

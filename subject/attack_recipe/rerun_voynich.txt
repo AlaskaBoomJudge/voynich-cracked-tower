@@ -1,0 +1,8 @@
+gains in bits a word x1000: ALL, WORD beyond recipe, REC beyond words, CARRY to common words | p for the same
+V1 scribe 1: plants v jars                 9 v 3    87   -14    24    43  z   3.5   0.8   2.9   2.8  p 0.010 0.219 0.015 0.020  -> RECIPE
+V2 scribe 2: plants v bathing              5 v 5   136     1    29   108  z   5.9   3.4   6.0   5.5  p 0.008 0.008 0.008 0.008  -> RECIPE
+C1 scribe 1 plants: quires A-D v later     4 v 5   -14   -16     1     6  z   0.9  -0.3   0.9   1.4  p 0.175 0.595 0.175 0.111  -> nothing
+C2 star list: first 3 sheets v last 3      3 v 3   -69   -20   -12   -40  z  -0.7  -0.7  -0.1  -1.0  p 0.700 0.700 0.400 0.900  -> nothing
+C3 scribe 1: later plants v jars           5 v 3    47   -16    20    36  z   2.3  -0.1   2.2   2.0  p 0.036 0.518 0.054 0.054  -> nothing
+C4 plants: scribe 1 A v scribe 2 B         9 v 5   216     1    50   189  z   6.8   2.9   6.0   7.7  p 0.005 0.010 0.005 0.005  -> RECIPE
+C5 bathing (2) v star list (3)             5 v 6    99    -3    24    66  z   5.5   3.1   5.0   5.3  p 0.005 0.005 0.005 0.005  -> RECIPE

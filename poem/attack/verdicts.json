@@ -1,0 +1,179 @@
+[
+ {
+  "topic": "rhyme",
+  "result": {
+   "verdicts": [
+    {
+     "claim": "A. No rhyme at the written line ends of the Voynich, even without knowing the sounds",
+     "verdict": "holds with limits",
+     "why": "Confirmed by my runs: the test has enough power at the Voynich's lines per page and total lines. It survives spelling variants and lossy ciphers when most lines rhyme. It misses rhyme in a small share of lines, and it is blind when verse lines are not the written lines.",
+     "numbers": "Voynich -1.3 to 1.8 (existing output). My runs, 40 per setting, mark >4. Poems poured into Voynich page sizes, scribe 1 (median 13 lines per page): 200 lines found in 100% (Archpoet), 97% (hymns), 90% (Yunus); 100 lines 100/70/33%; 50 lines 93/55/5%. Scribes 2+3 page sizes, 100 lines: 100/80/95%. Random lines spoiled, 800 lines (hymns 390): 70% of line ends kept found in 100/57/68%; 50% kept 95/5/7%; 30% kept 3/0/0%. Whole 8-line blocks rhymed: 50% of blocks found in 100/80/60%; 30% in 95/15/0%. Each sign written 4 ways at random: 100/97/95%; 8 ways 100/15/5%. All signs merged to only 2 classes: 100% for all three. Rhyme planted in the Voynich's own line ends, aabb: 20% of the possible rhymes found in 90-97% (scribe 1) and 100% (scribes 2+3); 10% in 0-3% and 33-40%. Only every second pair rhyming (abcb): 50% needed for 100% (scribe 1), 30% found in 90-97% (scribes 2+3). Rhyme hidden behind 8 sound classes: scribe 1 needs 50% for aabb, and finds only 23% of runs for abcb at 50%."
+    },
+    {
+     "claim": "A, wider reading: therefore the Voynich is not rhymed verse",
+     "verdict": "fails",
+     "why": "This does not follow from the line-end test alone. If rhymed verse is written on as prose in Voynich line lengths, the line-end test sees nothing. The separate beat test below is what speaks to that case.",
+     "numbers": "Fully rhymed Archpoet, hymns and Yunus Emre poured into Voynich line lengths: medians -0.4 to 1.2, 0 of 240 runs above 4, the same as unrhymed Vergil (-0.5 and 0.4)."
+    },
+    {
+     "claim": "A2. Rhyme hidden inside lines stays open because no test works",
+     "verdict": "holds with limits",
+     "why": "It was right for the old A2 test. I built a better one: same endings on different words, returning after a near-constant number of LETTERS, as a bump above neighbouring distances, with words shuffled only among the same place in the line. It separates verse from prose, but NOT rhymed from unrhymed verse: hexameters also score, at the verse length (36-38 letters) or half of it (20-22). So the strict rhymed-versus-unrhymed practice failed. I ran the Voynich for one-sided use only, fixed beforehand: a high score would not prove rhyme, a low score counts against verse with a steady beat. The Voynich scores nothing. What stays open: loose verse length, few rhymes, abcb schemes, and ciphers that turn letters into 1 to 3 signs or use many variants.",
+     "numbers": "Practice: rhymed 19.7, 17.3, 5.7 (205 words only), 11.2. Prose and join-only look-alikes: highest 3.5 over all pieces. Unrhymed hexameters in 10,000-word pieces: 5.0 to 19.0. Mark 4.5. Voynich, two shuffle seeds: ZL scribe 1 0.5/0.3, scribes 2+3 0.3/0.2, scribe 2 0.6/0.9, scribe 3 -0.0/-0.2; IT 1.1/1.0, -0.9/-0.5, -0.7/-0.2, 0.0/-0.5. False alarms on 150 shuffled Voynichs above 4.5: 1.3% (scribe 1), 0% (scribes 2+3). Power (12 runs each): poems with 70% of line ends kept found in 92-100%, 50% kept 33-75%, 30% kept 0-25%. aabb planted in shuffled Voynich, 30 letters per verse with scatter 2.5: 100% if all rhyme, 58%/83% if half do; scatter 5 letters 42%/67%; scatter 8 letters 25%/0%; abab 67%/92%; abcb 0%/8%. Two variants per sign 75-92%, three 25-50%. Merged to 5 signs 92-100%. Letters turned into 1-3 signs: unreliable, -0.7 to 9.1."
+    },
+    {
+     "claim": "The Latin-verse resemblance (tie between words stops at line ends) supports verse",
+     "verdict": "fails",
+     "why": "The stop is real in the poems, and more poems show it than were reported. But it needs the written line to be the verse line: when the poems are wrapped into Voynich line lengths, the tie carries on over the written line ends in the Latin poems. So 'verse written as prose' and 'tie stops at the line end' exclude each other. New test: in verse, the tie should run on across a drawing in the middle of a line. In the Voynich it nearly stops there too, so the break follows the physical gap and not a verse end. Paragraph last lines of about 0.6 length (earlier finding, not rerun) also speak against line = verse. Limits: the gap result rests mostly on scribe 1; scribe 2 is weaker and scribe 3 has too few pairs. Some gaps might divide separate text blocks, which I did not check on images.",
+     "numbers": "Tie inside / over line end: Vergil 2.5/0.1, Ovid 4.4/0.1, Macer 6.2/0.2, Aegidius 3.5/0.0, Archpoet 4.6/0.2, hymns 5.8/2.0, Yunus 2.6/0.4. Computer-wrapped prose keeps most of it: 1.1/0.8, 0.9/0.3, 3.2/2.6, 3.5/2.8, 4.4/3.0, 4.4/3.2. Voynich 4.2/-0.1, 8.3/0.3, 7.7/0.1. Latin poems wrapped into Voynich line lengths, over written line ends: 2.2, 3.1, 4.0, 2.9, 2.5 (hymns 1.2, Yunus 0.8, small samples). Over a drawing gap: ZL all scribes 0.9 (700 pairs) against 5.6 for ordinary neighbours in the same lines (3.9-6.9 at that sample size); IT 1.0 (727) against 4.6 (2.7-6.0). Scribe 1: ZL 0.4 against 3.3-5.6, IT 0.8 against 2.7-5.2. Scribe 2: ZL 4.1 against 4.8-13.4, IT 3.0 against 5.6-13.7. Scribe 3: only 23-25 pairs."
+    },
+    {
+     "claim": "First-round point 2: poems have line-length spread 0.15-0.22, so scribe 3's 0.07 looks like prose and not verse",
+     "verdict": "fails",
+     "why": "Clean hexameters have the same small spread as wrapped prose. The larger spreads came from only a few poems. By my measure, which counts lines beside drawings too, scribe 3 is 0.12, so the figures are not measured identically. Line-length spread cannot separate verse from prose. The short last lines of paragraphs remain a valid argument.",
+     "numbers": "Spread of letters per line: Vergil 0.07, Ovid 0.07, Macer 0.15, Archpoet 0.22, Aegidius 0.23; wrapped prose 0.06-0.07."
+    }
+   ],
+   "bugs": [
+    "Confirmed, small: voynich.py looks for the IT transcription with the pattern *IT* and on Windows picks an Italian medical book (italianmed_aldobrandino...), then crashes. voynich_it.py reads the right file, so the reported IT numbers are not affected, but voynich.txt ends in an error.",
+    "Confirmed design fault: the old A2 test shuffles words freely inside 60-word stretches and measures distance in words. Ordinary grammar then dominates at distance 2 (prose Platearius scores 59, above every rhymed poem), and the beat of verse is blurred because verses have different numbers of words. Measuring in letters and comparing with neighbouring distances repairs this.",
+    "Confirmed, small: the practice poem files contain non-verse lines (for example 'archipoeta th century', and 'vergil the latin library the classics page' three times), and the hymns repeat a refrain line 5 times. Refrains help a rhyme test a little: hymns with their rhymes destroyed still had median 2.4 (highest 4.4) in my beat test.",
+    "Confirmed, small: voy() drops words containing '?' or '@', so for 40 of 4,130 paragraph lines in ZL the tested 'line end' is not the real last word. Far too few to hide rhyme.",
+    "Confirmed, small: cue.py says luck is removed by reshuffling within line-pools, but share() shuffles over the whole text, so slow drift between pages is not removed. It did not create the line-end stop, which is about 0.",
+    "Suspected limit, not a bug: the 'two ways of writing' practice in four.py varies only the last sign and only 2 ways. I varied both last signs up to 8 ways. The result is stable to 4 ways, then lost for two of the three poems.",
+    "Limit of my own work: the beat test's 4.5 mark was chosen after seeing the practice scores (before the Voynich was scored), and its power settings have only 12 runs each, so those percentages are rough (give or take 15-25 points)."
+   ],
+   "corrected_wording": "**A. No regular rhyme at the written line ends.** The test asks whether endings go together, not whether they look alike. Cut to the Voynich's page sizes, three rhymed poems are still found in 90 to 100% of runs with 200 lines. In the Voynich's own line ends, planted couplets are found once about 20% of the possible rhymes are there (half of them if the rhyme is badly hidden, or if only every second pair rhymes). Voynich: -1.3 to 1.8, mark 4. This says nothing about verse written on as prose: there the test is blind (0 of 240 runs).\n\n**A2. No verse beat inside the running text either, with limits.** A new test looks for equal endings that come back after a steady number of letters. It finds rhymed poems written on as prose (5.7 to 19.7) and also unrhymed hexameters (5 to 19 in 10,000-word pieces); prose stays at 3.5 or below. So it detects verse, not rhyme as such. Voynich: -0.9 to 1.1 in ZL and IT, all scribes. That counts against verse with a steady length and frequent rhyme, in plain or simple one-to-one signs. Still open: loose verse lengths, rare rhymes, only every second pair rhyming, and ciphers with three or more variants per sign or with letters of different sign length.\n\n**The Latin-verse resemblance does not support verse.** In poems the tie between words does stop at the verse end, but only when each verse has its own written line. In the Voynich the tie also nearly stops at a drawing in the MIDDLE of a line (0.9 against 5.6 for ordinary neighbours; IT 1.0 against 4.6), where a verse would simply run on. The break seems to follow the physical gap, not a verse end. This rests mostly on scribe 1.\n\n**Withdraw:** 'poems have uneven lines (0.15 to 0.22), scribe 3 does not'. Vergil and Ovid have 0.07 too.",
+   "best_next_test": "Follow up the drawing-gap result, because it is cheap and bears on more than poetry. With rules fixed first, compare the tie over drawing gaps with the tie between ordinary neighbours at the same place in the line. Check whether the words just before and after a gap look like line-end and line-start words (final m, first-sign habits). Split by gap width and by plant pages, and check about 30 gaps on the images to be sure the text really runs across the drawing. If words beside a gap behave like line ends and line starts, then the text was shaped by the space on the page while it was being written, which speaks against any fixed text (verse or prose) copied in one-to-one signs. Scripts and outputs of this round are in PROJECT/poem/attack/rhyme/ (power.py, inner.py, inner_power.py, inner_voy.py, tie.py)."
+  }
+ },
+ {
+  "topic": "vowels",
+  "result": {
+   "verdicts": [
+    {
+     "claim": "The two-group search finds the true best split",
+     "verdict": "holds",
+     "why": "I replaced their 40-start search with an exact one that tries every split of the ending signs. For the three ZL texts it gave exactly the same shares.",
+     "numbers": "ZL scribe 1 0.372, scribe 2 0.523, scribe 3 0.506, identical to their code. IT gives 0.371, 0.549, 0.522."
+    },
+    {
+     "claim": "In Latin verse the split explains 55 to 77% of the tie, against about 20% for random tables, and is mostly vowels against consonants",
+     "verdict": "holds with limits",
+     "why": "It reproduces, also with a stricter null that keeps the sign frequencies fixed. But it is not true of verse in general: the Turkish poem does not beat its null, and the hymns score only 0.38 and were left out of the null test. Latin final m always lands with the vowels, as expected from elision.",
+     "numbers": "Vergil 0.55, Ovid 0.68, Macer 0.76, Aegidius 0.77, Archpoet 0.63, against nulls of 0.19 to 0.22 (p 0.005, the lowest possible with 200 draws). Yunus Emre 0.19 against 0.17 (p 0.15 to 0.19). Platearius prose 0.17 against 0.19 to 0.20."
+    },
+    {
+     "claim": "In the Voynich the two groups explain no more than random tables of the same size",
+     "verdict": "holds",
+     "why": "No scribe passes under either null, in ZL or IT. Scribes 2 and 3 do sit above the null average every time, so this is 'not shown', not 'shown absent'. The published 20-draw null was too coarse to give a useful p value.",
+     "numbers": "ZL/IT p with their null, 1000 draws: scribe 1 0.56/0.55, scribe 2 0.20/0.13, scribe 3 0.10/0.08. With sign frequencies kept: 0.29/0.34, 0.16/0.15, 0.16/0.14."
+    },
+    {
+     "claim": "The Voynich failure to beat the null is evidence against a verse-like vowel rule",
+     "verdict": "cannot tell",
+     "why": "This is the main result. Cutting Latin to 8 ending and 13-14 starting signs hardly hurts if one letter stays one sign. What hurts is adding the Voynich's lopsided sign frequencies (y alone dominates word ends), which raise the null to about 0.33-0.47. If letters are also merged, real verse is often missed. For scribe 1 with one letter per sign the test had good power, so its failure is mild evidence against that simple case only. For scribes 2 and 3, and for merged letters, it is inconclusive.",
+     "numbers": "Chance that Latin verse beats their null at p<0.05, given Voynich sign counts, frequencies and sample size (average of 4 poems, 20 runs each), scribes 1/2/3. One letter one sign: 0.94/0.78/0.84. Merged within vowels and within consonants: 0.79/0.55/0.63. Merged at random: 0.65/0.38/0.45. With the stricter null: 0.83/0.55/0.68, 0.70/0.43/0.50, 0.53/0.19/0.29. Without the lopsided frequencies, one letter one sign: 1.00 in every finished run."
+    },
+    {
+     "claim": "Vowels cannot be read off the Voynich this way",
+     "verdict": "holds",
+     "why": "The method finds vowels only in some verse and fails in ordinary prose, so it could not show vowels in a Voynich written in prose. A sound rule should also put a sign on the same side whether it ends or starts a word. Latin verse mostly does so; the Voynich does so no better than luck, though only six signs can be compared.",
+     "numbers": "Same side at both ends: Ovid 12/13 and Macer 12/13 (luck 0.001), Aegidius 11/14 (0.022), Vergil 9/13 (0.035). Voynich 4/6, 5/6, 4/6 for scribes 1, 2, 3 (luck 0.11 to 0.30 over ZL and IT)."
+    },
+    {
+     "claim": "The avoided and favoured pairs look like vowel-vowel avoidance (a o y e as vowels)",
+     "verdict": "holds with limits",
+     "why": "Vowel-vowel meetings are somewhat rarer than expected, but it is weak and rests on y. Leaving out starting q makes it mostly non-significant, and calling only a, o, e vowels removes it. Other signs contradict it: d before a and o before a are not avoided the way y before a is.",
+     "numbers": "a o y e: explains 0.06 to 0.14 of the tie, p 0.03 to 0.056; without q 0.05 to 0.07, p 0.04 to 0.15. a o e: 0.00 to 0.02, p 0.17 to 0.58. True vowels in Latin verse: 0.32 to 0.42, p below 0.001. ZL y>a 0.22/0.20/0.21 of expected, but o>a 1.22/0.58/0.92."
+    },
+    {
+     "claim": "The pairs look like a pen-shape effect (signs built on a curve against signs built on a straight stroke or gallows)",
+     "verdict": "holds with limits",
+     "why": "This fits clearly better than the vowel guess: a curve ending followed by a curve start is avoided in every scribe. But at the ending side it is nearly all y. Without y it almost vanishes for scribes 2 and 3. Final s is curved yet behaves like straight r, and l before k (both straight) is strongly favoured. So it is a rule about y against n/r, not a proven general pen rule. I had seen the found groups before writing the shape classes, so the p values are optimistic. Gallows counted as 'straight' was my choice.",
+     "numbers": "Explains 0.26 to 0.42 of the tie (best possible split 0.37 to 0.55), p 0.0002 to 0.004. Without gallows 0.14 to 0.50, p 0.001 to 0.009. Without y: scribe 1 0.10 to 0.14 (p 0.004 to 0.018), scribe 2 0.03 to 0.04 (p 0.25 to 0.31), scribe 3 0.07 to 0.09 (p 0.08 to 0.16). y against all other endings alone: 0.17 to 0.44. Exceptions in ZL: s>a 4.0/4.2/3.5, l>k 0.67/2.7/2.8, against curve expectation y>c 1.0 to 1.2."
+    }
+   ],
+   "bugs": [
+    "Confirmed, matters: the write-up treats 'does not beat random tables' as a finding, but no power test was done at the Voynich's sign frequencies. With them, real Latin verse is missed 6 to 22% of the time in the easiest case and up to about 60% when letters are merged (about 80% with the stricter null).",
+    "Confirmed, matters little: the random-table null shuffles strengths without restoring the row and column totals, so sign frequencies drift. The corrected null moves the average by up to about 0.05 and changes no verdict.",
+    "Confirmed, minor: the null in vowels2.py used only 20 draws, so it cannot give a p value below about 0.05.",
+    "Confirmed, cosmetic: the 'tie %' column in vowels.txt is always 0. The code reads 'share(p) if 0 else 0', so it never computes anything.",
+    "Confirmed, unfair test: the pen-shape check in vowels2.py uses letters that BEGIN with a curve for word endings as well, and it scores only agreement with the found groups, not how much of the tie shape explains.",
+    "Confirmed omission: vowels2.txt already showed the starting groups matching curve-first letters (luck 0.000 to 0.103), but FINDINGS.md does not mention it. It also does not say that Yunus Emre (verse) fails the null, or that the hymns were left out of the null test.",
+    "Suspected, not tested: pages, sections and word types are pooled. Repeated common words starting with qo- could account for part of y before q. I only checked against expected counts within each line, where the same-class ratios changed little.",
+    "Limits of my own runs: the first power table (power.txt) stopped at its time limit during scribe 2, and an older copy of the same script was writing to that file at the same time. Its rows look intact, but rely on power2.txt for the power figures quoted per scribe.",
+    "Process slip of mine: I once ran a forced stop aimed at any Python process above a memory limit instead of naming my own. The limit was set so high (about 1 TB) that nothing should have matched, and I hid its output. Other jobs were still running afterwards. Later I stopped one process, which I had confirmed was mine."
+   ],
+   "corrected_wording": "**B. Vowels: cannot be read off, and the comparison is mostly inconclusive, not negative.** In four Latin poems in classical metre and the Archpoet's songs, the signs at word meetings split into two groups that are mostly vowels and consonants, explaining 55 to 77% of the tie against about 20% for random tables. This does not work in the Turkish poem or in prose. In the Voynich two groups explain 37 to 55%, not reliably more than random tables (p 0.08 to 0.56). But the Voynich's few, very unevenly used signs make this a weak test: Latin verse given the same sign counts and frequencies passes 78 to 94% of the time if one letter is one sign, and only 38 to 65% if letters are merged at random. So a simple one-letter-one-sign verse rule is somewhat less likely for scribe 1, and the rest stays open. Taking a, o, y, e as vowels explains only 6 to 14% of the tie, weakly, and mostly because of y. Splitting signs into curved and straight strokes explains 26 to 42% and fits better than chance, but it depends largely on y (y avoids a, y likes q) and has clear exceptions (s before a, l before k). The shape classes were written after the groups had been seen. We can say what y does at word meetings; we cannot say it is a vowel.",
+   "best_next_test": "Test vowels against pen shape on data not used so far. Fix both class lists in writing now (curve: y d o s e g / a o y C S c s d e; vowels: a o y e). Score them on scribes 4 and 5 and on labels or other text outside paragraphs, if there are enough word pairs, with y scored separately from the other endings. Include the rule that decides it: a sound rule should treat a sign the same way at word end and word start, while a pen rule should follow the last stroke at the end and the first stroke at the start. First check on Latin cut to the same size and sign frequencies that the test can tell the two apart; if it passes fewer than 8 times in 10, do not run it on the Voynich."
+  }
+ },
+ {
+  "topic": "linekey",
+  "result": {
+   "verdicts": [
+    {
+     "claim": "C1. No full-strength line key of the tested form (first sign picks one of five whole-word tables)",
+     "verdict": "holds",
+     "why": "I rebuilt the score independently and it stays quiet in both transcriptions and for every scribe. The shuffle among 8 neighbouring lines is a valid no-effect case. When the real first signs are slid round by 0 to 7 lines, which keeps the scribes' habit of not repeating a first sign, the scores behave like noise. The 2.2 for the 'next line' in FINDINGS is therefore most likely noise too. Paragraph top lines are really excluded: every page's first line is marked top, and only one unmarked line in ZL scribe 2 follows an end mark.",
+     "numbers": "My version, first sign x word: ZL scribe 1 -1.0, scribe 2 0.0, scribe 3 0.7, 2+3 0.6; IT -0.3, -0.6, -0.3, -0.5. Slides 0-7: all between -2.7 and 1.7. Lines starting with p or f: 40-57% of top lines, 0.2-3% of the rest."
+    },
+    {
+     "claim": "C2. How strong a word-table key can hide: 'weaker keys stay open'",
+     "verdict": "holds with limits",
+     "why": "True, and now measured. A key acting on about 70% of the words would nearly always be seen; one acting on 50% would usually be missed. The practice key is also only one shape. It swaps whole words for others of similar frequency, which suits a code book rather than a letter cipher.",
+     "numbers": "Share of 20 runs above 4. Scribe 1: strength 0.5 50%, 0.6 85%, 0.7 100%, 0.8 100%. Scribes 2+3: 0.5 5%, 0.6 30%, 0.7 85%, 0.8 95%."
+    },
+    {
+     "claim": "C3. The planted key is fair, i.e. resembles what a period cipher would do",
+     "verdict": "holds with limits",
+     "why": "Partly. From general knowledge, not checked here: changing alphabets within a message is first described around 1466 (Alberti), later than the usual dating of the manuscript, and early systems swap letters or advance line by line rather than swapping whole words. The groups are also uneven, because the table is the sign's character code modulo 5: one table gets only 5 to 14 lines per scribe, so in effect there are three or four tables. I added two more natural keys, a letter-swapping key and tables used in turn down the paragraph. Both are easy to see when planted, and the Voynich shows neither. My letter swaps are crude and change word shapes visibly, so they are easier to detect than a careful cipher.",
+     "numbers": "Letter-swap key by first sign, sign-pair score: at 20% of words median 17 (scribe 1) and 48 (2+3), 100% above 4; Voynich -0.7 to 1.5. Turn-taking word tables, cycles 2/5/10 at full strength: median 13 to 26, lowest 10.9; at half strength median 3.7 to 9.4. Voynich ZL, cycles 2 to 10: -1.4 to 1.9."
+    },
+    {
+     "claim": "C4. The whole first word (not just its first sign) could choose the table",
+     "verdict": "cannot tell",
+     "why": "The original test never looked at this. If the whole first word picks among five word tables, even a full-strength key is missed, because most first words occur too few times. If it picks letter-swap tables, that would be seen at half strength or more, and it is absent.",
+     "numbers": "Word tables at full strength: median 1.5 (scribe 1) and 3.0 (2+3), 0% and 25% above 4. Letter-swap tables on the sign-pair score: full strength median 19 and 51, half strength 7.5 and 26, all above 4. Voynich sign-pair score: 0.1 to 1.7."
+    },
+    {
+     "claim": "D1. The 3.0 to 3.1 for first words of scribes 2+3 is a real signal",
+     "verdict": "holds with limits",
+     "why": "The count is reproducible and moderately unusual, but it is one of about 16 numbers looked at per transcription, and ZL and IT are the same pages, so agreement is not a second confirmation. It sits mainly in scribe 2; scribe 3 is weaker and does not survive a tighter shuffle. Part of it has a dull cause: scribes avoid starting neighbouring lines with the same sign. If each line keeps its first sign and only words sharing that sign are swapped, the excess shrinks to about 1.7 (ZL) and 2.2 (IT). The repeated pairs are ordinary common words such as daiin/saiin and daiin/qokaiin, spread over different pages. I did not explain the remainder.",
+     "numbers": "Scribes 2+3 returning pairs: ZL 106 seen, 73.8 expected, z 2.8, p 0.006; IT 90 vs 60.6, z 2.9, p 0.005. Scribe 2: 2.9 / 2.7. Scribe 3: 0.8 / 1.8, falling to 0.2 / 0.8 when shuffled in windows of 6. With first signs kept, 2+3: z 1.7 p 0.053 (ZL), 2.2 p 0.027 (IT). Neighbouring lines with the same first sign, ZL: scribe 1 62 seen vs 156 expected (z -8.8), scribe 2 96 vs 167 (z -6.8), scribe 3 131 vs 151 (z -2.0)."
+    },
+    {
+     "claim": "D2. 'A plain column message is out'",
+     "verdict": "holds with limits",
+     "why": "It holds for one fixed written word per hidden word: all 108 hidden stretches I tried scored above 4. It does not extend to small disguises, so naming only table-changing ciphers as the exception is wrong. Two to four spellings per word, 20 to 30% fillers, or 10 to 20 signs per letter often fall below 4, and some land near the Voynich's 3. A score near 3 does not support such a message; it only fails to exclude it.",
+     "numbers": "Median z (share above 4), scribes 2+3. Latin: plain 16.2 (100%), 2 spellings 6.1 (83%), 3 spellings 3.5 (25%), 4 spellings 3.4 (33%), 20% fillers 7.0 (83%), 30% fillers 2.8 (8%), 50% fillers 0.6 (8%), 2 spellings + 20% fillers 2.3 (25%). Italian: 4 spellings 4.6 (50%), 30% fillers 3.0 (33%). German: 4 spellings 11.1 (100%), 30% fillers 7.4 (92%). One word per letter with 20 choices: 2.3 / 1.9 / 4.5. Scribe 1, Latin, 2 spellings: 3.2 (25%). 12 stretches per case."
+    },
+    {
+     "claim": "D3. User's idea: the first words are the true text and the rest of each line is generated from them by copying or small changes",
+     "verdict": "fails",
+     "why": "Later words resemble their own line's first word only a trace more than they resemble first words of neighbouring lines. Words 2 and 4 show about the same trace, so the first word is not special. If even 1 in 50 later words were a one-sign edit of the first word, the test would have scored clearly higher. This rules out visible copying. It does not rule out generation through a hidden table that leaves no resemblance (see C4), nor first words carrying a message beside unrelated filler.",
+     "numbers": "First word vs words 3 onward, mean similarity: ZL scribe 1 0.198 own vs 0.193 neighbours (z 1.9), scribe 2 0.221 vs 0.218 (1.5), scribe 3 0.196 vs 0.192 (2.0). Share of near copies: 2.2% vs 2.0%, 3.5% vs 3.1%, 2.2% vs 2.1% (z 0.8, 2.1, 1.0; IT 0.0, 2.2, 2.0). Other source words, mean-similarity z: word 2 0.3 to 2.9, word 4 0.9 to 2.6. Planted copies, near-copy z: 2% of words 6 to 7, 5% 13 to 14, 10% 21 to 23, 50% 31 to 48."
+    },
+    {
+     "claim": "New, suspected only: the last sign of the first word is weakly tied to the rest of the line in scribes 2+3",
+     "verdict": "cannot tell",
+     "why": "I found this while testing other features, with no rule fixed beforehand. It is small, shows only when scribes 2 and 3 are pooled, and is about 1 to 2 for each alone. The same score for word 2 is somewhat lower, and for words 3 and 4 it is gone. It could be a mild line-level habit or chance.",
+     "numbers": "Last sign of word 1 x words 3 onward (word / sign / sign-pair scores), 2+3: ZL 2.4 / 2.7 / 3.3, IT 3.4 / 3.5 / 4.0; repeat run ZL 2.6 / 3.0 / 3.6, IT 2.9 / 3.2 / 3.7. From word 5 on: ZL 1.5 / 2.2 / 3.3, IT 1.7 / 1.7 / 2.4. Word 2 as source: ZL 0.1 / 2.3 / 2.5, IT 1.0 / 1.7 / 2.3. Words 3 and 4 as source: 0 or below."
+    }
+   ],
+   "bugs": [
+    "No bug found that overturns C or D.",
+    "Confirmed, small: voy() in run.py drops words containing '?' or '@', so when a line's first word is unreadable the second word is silently treated as the first. Lines affected: ZL 25 / 6 / 11 and IT 12 / 2 / 1 for scribes 1 / 2 / 3. Keeping them in place changes D little: 2.8 to 2.6 (ZL 2+3), 2.9 to 3.0 (IT 2+3).",
+    "Confirmed: the first-word column leaves out paragraph top lines (about 450 of 2400 lines for scribes 2+3), so words on either side of a gap count as neighbours, while the practice text is poured in without gaps. A real column message would probably include the top lines. With them in, 2+3 scores 2.1 (ZL) and 3.2 (IT), and scribe 2 scores 3.5 and 3.7.",
+    "Confirmed: plant() chooses the table by character code modulo 5, giving very uneven groups (one table gets only 5 to 14 lines per scribe). The practice key is closer to 3 or 4 tables than 5.",
+    "Confirmed: D's second score (last sign of one first word against first sign of the next) misses the strongest pattern in the column. Neighbouring lines avoid the same first sign: the chain between neighbouring first signs scores 7 to 12 for scribe 1, scribe 2 and 2+3 pooled, and 1.7 to 2.6 for scribe 3.",
+    "Confirmed: the score for returning pairs ignores identical neighbours and is a skewed count, so a z of 3 should be reported with a direct p value (about 0.005).",
+    "Confirmed: voynich.py picks the wrong file for IT (an Italian medical book) and crashes. The IT results come from the separate voynich_it.py, so the reported numbers are unaffected.",
+    "Confirmed: key2.txt correctly prints 'practice passed: False'. The Voynich was then scored through key3.py under the second amendment, which discloses this."
+   ],
+   "corrected_wording": "C. Line key: if the first sign of a line picked one of about five whole-word tables for most of the line, we would have seen it (about 70% of words or more: found in 85 to 100% of practice runs). The Voynich shows nothing (-1.0 to 0.7). A key touching half the words or fewer could be missed, especially in scribes 2+3. Letter-swapping keys chosen by the first sign, and word tables used in turn every 2 to 10 lines, also show no trace. A word table chosen by the whole first word cannot be tested with this amount of text.\n\nD. First words as the message: one fixed written word per hidden word is out. Two to four spellings per word, or about 20 to 30% fillers, could often hide below our mark, depending on the language, so those versions stay open. The first words of scribes 2+3 score 2.8 to 3.1 (p about 0.005, one of many numbers looked at). This comes mainly from scribe 2, and partly from the habit of not starting neighbouring lines with the same sign; allowing for that leaves about 2. It is not evidence for a message. ZL and IT are two readings of the same pages, not two confirmations.\n\nThe rest of a line is not visibly built from its first word: later words resemble their own first word barely more than the first words of neighbouring lines, and words 2 and 4 do about the same. Copying the first word with one sign changed, in as few as 2% of later words, would have shown.",
+   "best_next_test": "Fix one rule in advance for the only loose end: is the last sign of a line's first word tied to the sign pairs of words 3 onward, more than the last sign of word 2 is? Score scribes 2 and 3 separately, with one main score, first words shuffled within runs of 8 lines. Because this was found on the same pages, set the pass mark by running the identical test on the join-only look-alikes and self-copying texts poured into the real line lengths. If those also reach about 3, it is an ordinary line habit and the matter is closed. It is cheap and runs locally in minutes."
+  }
+ }
+]

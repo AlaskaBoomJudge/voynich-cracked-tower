@@ -1,0 +1,30 @@
+Y fractions, highest Latin fractions
+1 0.3009 7827
+2 0.4722 8799
+3 0.3866 10019
+Pliny 0.2763
+Caesar 0.2833
+reference Pliny positive Caesar
+1 max score 0.00504, free median 0.00493, free >= 38/80, best adjusted vs independent -0.00593, positive 0.00583
+ free 5-95% [0.00343 0.00684] same score reversed 0.00494
+2 max score 0.00922, free median 0.00909, free >= 34/80, best adjusted vs independent 0.00112, positive 0.00422
+ free 5-95% [0.00652 0.01109] same score reversed 0.00922
+3 max score 0.01000, free median 0.00855, free >= 15/80, best adjusted vs independent -0.00160, positive 0.00381
+ free 5-95% [0.00663 0.01073] same score reversed 0.00910
+transfer of best maps. Rows=train, columns=applied to 1,2,3
+1 aoeui [0.00504 0.0039  0.00443]
+2 iauoe [-9.00e-05  9.22e-03  7.64e-03]
+3 iuoea [-0.00103  0.00793  0.01   ]
+pooled map ieoua [0.00374 0.00597 0.00847]
+reference Caesar positive Pliny
+1 max score 0.00587, free median 0.00487, free >= 13/80, best adjusted vs independent -0.01169, positive 0.00463
+ free 5-95% [0.00267 0.00664] same score reversed 0.00494
+2 max score 0.00885, free median 0.00833, free >= 31/80, best adjusted vs independent -0.00215, positive 0.00630
+ free 5-95% [0.00522 0.01062] same score reversed 0.00916
+3 max score 0.00642, free median 0.00761, free >= 67/80, best adjusted vs independent -0.00306, positive 0.00695
+ free 5-95% [0.00533 0.01008] same score reversed 0.00819
+transfer of best maps. Rows=train, columns=applied to 1,2,3
+1 uioae [0.00587 0.00398 0.00205]
+2 aoiue [-0.00695  0.00885  0.00014]
+3 aoeiu [-0.00354  0.00472  0.00642]
+pooled map uiaeo [0.00499 0.00635 0.00237]

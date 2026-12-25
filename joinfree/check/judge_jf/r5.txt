@@ -1,0 +1,28 @@
+VOYNICH        ZL seed11 strength 0 share/beta 0.00 | bundle  5.49 (1,2,3 apart 10.8 2.8 5.5) | mean 1.72 far 1.27
+VOYNICH        IT seed11 strength 0 share/beta 0.00 | bundle  6.02 (1,2,3 apart 13.6 2.8 5.5) | mean 1.66 far 1.22
+process        ZL seed301 strength 0.6 share/beta 0.60 | bundle  1.77 (1,2,3 apart 2.8 0.7 1.7) | mean 1.89 far 1.67
+process        ZL seed302 strength 0.6 share/beta 0.60 | bundle  2.51 (1,2,3 apart 2.8 1.3 4.3) | mean 1.71 far 1.08
+process        ZL seed303 strength 0.6 share/beta 0.60 | bundle  2.48 (1,2,3 apart 2.6 2.6 2.1) | mean 1.58 far 0.94
+process        ZL seed304 strength 0.6 share/beta 0.60 | bundle  2.25 (1,2,3 apart 2.7 0.6 4.0) | mean 1.74 far 1.20
+process        ZL seed305 strength 0.6 share/beta 0.60 | bundle  2.50 (1,2,3 apart 3.2 1.7 2.5) | mean 1.86 far 1.33
+process        ZL seed306 strength 0.6 share/beta 0.60 | bundle  0.96 (1,2,3 apart 0.9 1.3 0.5) | mean 1.63 far 1.21
+process        ZL seed307 strength 0.6 share/beta 0.60 | bundle  2.08 (1,2,3 apart 2.8 3.0 -0.0) | mean 1.40 far 0.76
+memory         ZL seed301 strength 0.28 share/beta 0.28 | bundle  3.66 (1,2,3 apart 4.4 4.5 1.1) | mean 1.72 far 0.92
+memory         ZL seed302 strength 0.28 share/beta 0.28 | bundle  3.07 (1,2,3 apart 3.7 2.2 3.3) | mean 1.63 far 1.20
+memory         ZL seed303 strength 0.28 share/beta 0.28 | bundle  3.23 (1,2,3 apart 3.1 4.4 2.1) | mean 1.87 far 0.97
+memory         ZL seed304 strength 0.28 share/beta 0.28 | bundle  3.62 (1,2,3 apart 4.3 2.1 4.3) | mean 1.84 far 0.98
+memory         ZL seed305 strength 0.28 share/beta 0.28 | bundle  4.76 (1,2,3 apart 5.2 4.4 4.3) | mean 1.72 far 0.80
+memory         ZL seed306 strength 0.28 share/beta 0.28 | bundle  4.15 (1,2,3 apart 4.4 3.0 5.2) | mean 1.86 far 0.96
+memory         ZL seed307 strength 0.28 share/beta 0.28 | bundle  3.08 (1,2,3 apart 3.7 1.8 3.9) | mean 1.93 far 1.18
+part of words  ZL seed401 strength 1.0 share/beta 0.62 | bundle  5.85 (1,2,3 apart 6.8 3.7 7.9) | mean 1.46 far 0.43
+part of words  ZL seed501 strength 1.0 share/beta 0.66 | bundle  3.64 (1,2,3 apart 5.2 1.5 3.4) | mean 1.88 far 1.31
+part of words  ZL seed601 strength 1.0 share/beta 0.63 | bundle  3.57 (1,2,3 apart 4.3 3.1 2.9) | mean 1.70 far 1.06
+part of words  IT seed701 strength 1.0 share/beta 0.66 | bundle  4.73 (1,2,3 apart 4.8 4.3 5.5) | mean 1.58 far 0.72
+part of words  ZL seed401 strength 1.5 share/beta 0.48 | bundle  5.21 (1,2,3 apart 6.1 5.4 3.6) | mean 1.76 far 0.89
+part of words  ZL seed501 strength 1.5 share/beta 0.48 | bundle  5.40 (1,2,3 apart 7.9 3.8 3.9) | mean 1.88 far 0.78
+part of words  ZL seed601 strength 1.5 share/beta 0.48 | bundle  4.96 (1,2,3 apart 7.0 5.0 2.1) | mean 1.78 far 1.09
+part of words  IT seed701 strength 1.5 share/beta 0.49 | bundle  5.65 (1,2,3 apart 7.5 5.1 3.7) | mean 1.92 far 0.72
+part of words  ZL seed401 strength 2.5 share/beta 0.38 | bundle  7.60 (1,2,3 apart 10.4 6.2 5.0) | mean 2.04 far 1.02
+part of words  ZL seed501 strength 2.5 share/beta 0.37 | bundle  8.45 (1,2,3 apart 10.4 8.1 5.7) | mean 1.74 far 0.29
+part of words  ZL seed601 strength 2.5 share/beta 0.37 | bundle  7.44 (1,2,3 apart 8.7 7.8 4.8) | mean 1.89 far 0.78
+part of words  IT seed701 strength 2.5 share/beta 0.35 | bundle  7.23 (1,2,3 apart 10.4 5.2 5.2) | mean 1.60 far 0.71

@@ -1,0 +1,113 @@
+ZL
+('k', 't') all join False N 2732 conflict last win 499 / 978
+ last-first   1583 expected 1517.3 delta +2.40 pp p+ 0.0035 p- 0.9970
+ first-last   1577 expected 1518.5 delta +2.14 pp p+ 0.0035 p- 0.9980
+ first-first  1563 expected 1533.5 delta +1.08 pp p+ 0.0725 p- 0.9380
+ last-last    1579 expected 1505.1 delta +2.71 pp p+ 0.0005 p- 1.0000
+ direction       6 expected   -1.2 delta +0.27 pp p+ 0.4230 p- 0.5920
+('k', 't') later join False N 2116 conflict last win 373 / 730
+ last-first   1263 expected 1226.8 delta +1.71 pp p+ 0.0250 p- 0.9780
+ first-last   1252 expected 1227.1 delta +1.18 pp p+ 0.0925 p- 0.9195
+ first-first  1247 expected 1253.9 delta -0.33 pp p+ 0.6775 p- 0.3455
+ last-last    1246 expected 1208.0 delta +1.80 pp p+ 0.0120 p- 0.9900
+ direction      11 expected   -0.3 delta +0.53 pp p+ 0.3430 p- 0.6670
+('k', 't') core join False N 1633 conflict last win 279 / 550
+ last-first    978 expected  947.7 delta +1.85 pp p+ 0.0285 p- 0.9745
+ first-last    965 expected  949.4 delta +0.95 pp p+ 0.1745 p- 0.8400
+ first-first   970 expected  978.3 delta -0.51 pp p+ 0.7375 p- 0.2890
+ last-last     961 expected  929.5 delta +1.93 pp p+ 0.0155 p- 0.9870
+ direction      13 expected   -1.7 delta +0.90 pp p+ 0.2900 p- 0.7280
+('k', 't') multiple join False N 1455 conflict last win 285 / 577
+ last-first    845 expected  832.5 delta +0.86 pp p+ 0.2205 p- 0.8045
+ first-last    859 expected  833.0 delta +1.78 pp p+ 0.0450 p- 0.9620
+ first-first   852 expected  864.9 delta -0.88 pp p+ 0.8550 p- 0.1690
+ last-last     830 expected  809.3 delta +1.42 pp p+ 0.0770 p- 0.9350
+ direction     -14 expected   -0.5 delta -0.92 pp p+ 0.7165 p- 0.3050
+('k', 't') later join True N 2095 conflict last win 365 / 720
+ last-first   1241 expected 1205.4 delta +1.70 pp p+ 0.0280 p- 0.9750
+ first-last   1233 expected 1205.5 delta +1.31 pp p+ 0.0745 p- 0.9340
+ first-first  1231 expected 1236.7 delta -0.27 pp p+ 0.6555 p- 0.3715
+ last-last    1229 expected 1184.7 delta +2.12 pp p+ 0.0060 p- 0.9965
+ direction       8 expected   -0.1 delta +0.38 pp p+ 0.3950 p- 0.6165
+  all 2732 1099 489 660 484 0.579
+  hand 1 869 321 156 202 190 0.588
+  inside 1773 788 264 464 257 0.589
+  first row above 616 186 93 203 134 0.519
+  same 1754 789 341 329 295 0.618
+  later 2116 913 396 457 350 0.597
+  margin 959 311 225 196 227 0.561
+  conflict 978 310 148 331 189 0.51
+  hand 2 917 431 173 198 115 0.595
+  hand 5 64 26 14 10 14 0.625
+  hand 3 824 302 139 232 151 0.55
+  hand 4 31 11 5 10 5 0.516
+  hand  27 8 2 8 9 0.63
+('ch', 'sh') all join False N 2571 conflict last win 406 / 782
+ last-first   1478 expected 1437.1 delta +1.59 pp p+ 0.0315 p- 0.9735
+ first-last   1462 expected 1436.3 delta +1.00 pp p+ 0.1160 p- 0.8940
+ first-first  1448 expected 1411.1 delta +1.43 pp p+ 0.0320 p- 0.9735
+ last-last    1574 expected 1536.3 delta +1.47 pp p+ 0.0170 p- 0.9860
+ direction      16 expected    0.8 delta +0.59 pp p+ 0.3175 p- 0.6895
+('ch', 'sh') later join False N 2014 conflict last win 317 / 612
+ last-first   1166 expected 1171.3 delta -0.27 pp p+ 0.6250 p- 0.3970
+ first-last   1185 expected 1170.8 delta +0.71 pp p+ 0.2100 p- 0.8085
+ first-first  1144 expected 1141.4 delta +0.13 pp p+ 0.4430 p- 0.5840
+ last-last    1261 expected 1260.4 delta +0.03 pp p+ 0.4945 p- 0.5325
+ direction     -19 expected    0.6 delta -0.97 pp p+ 0.7925 p- 0.2180
+('ch', 'sh') core join False N 1529 conflict last win 230 / 447
+ last-first    872 expected  867.8 delta +0.28 pp p+ 0.4055 p- 0.6235
+ first-last    880 expected  866.9 delta +0.86 pp p+ 0.2135 p- 0.8045
+ first-first   859 expected  850.6 delta +0.55 pp p+ 0.2955 p- 0.7300
+ last-last     941 expected  934.2 delta +0.45 pp p+ 0.3105 p- 0.7120
+ direction      -8 expected    0.9 delta -0.58 pp p+ 0.6555 p- 0.3600
+('ch', 'sh') multiple join False N 1160 conflict last win 241 / 474
+ last-first    664 expected  670.5 delta -0.56 pp p+ 0.6990 p- 0.3335
+ first-last    690 expected  670.5 delta +1.68 pp p+ 0.0800 p- 0.9330
+ first-first   656 expected  656.3 delta -0.03 pp p+ 0.5260 p- 0.5055
+ last-last     752 expected  748.5 delta +0.30 pp p+ 0.3995 p- 0.6375
+ direction     -26 expected   -0.0 delta -2.24 pp p+ 0.8925 p- 0.1160
+('ch', 'sh') later join True N 1939 conflict last win 288 / 564
+ last-first   1129 expected 1132.3 delta -0.17 pp p+ 0.5835 p- 0.4385
+ first-last   1153 expected 1133.1 delta +1.02 pp p+ 0.1320 p- 0.8810
+ first-first  1117 expected 1098.1 delta +0.97 pp p+ 0.1285 p- 0.8835
+ last-last    1219 expected 1216.6 delta +0.13 pp p+ 0.4470 p- 0.5790
+ direction     -24 expected   -0.8 delta -1.20 pp p+ 0.8285 p- 0.1830
+  all 2571 1110 616 477 368 0.575
+  hand 1 901 439 186 181 95 0.593
+  inside 2274 1020 495 441 318 0.588
+  first row above 557 203 88 157 109 0.56
+  same 1789 795 408 309 277 0.599
+  later 2014 907 528 320 259 0.579
+  conflict 782 315 208 168 91 0.519
+  margin 297 90 121 36 50 0.471
+  hand 2 815 264 224 156 171 0.534
+  hand 5 65 19 21 16 9 0.431
+  hand 3 733 360 173 113 87 0.61
+  hand 4 27 9 7 5 6 0.556
+  hand  30 19 5 6 0 0.633
+IT
+('k', 't') later join False N 2108 conflict last win 375 / 736
+ last-first   1259 expected 1221.4 delta +1.79 pp p+ 0.0175 p- 0.9860
+ first-last   1241 expected 1221.3 delta +0.94 pp p+ 0.1490 p- 0.8660
+ first-first  1245 expected 1254.7 delta -0.46 pp p+ 0.7455 p- 0.2775
+ last-last    1257 expected 1210.4 delta +2.21 pp p+ 0.0020 p- 0.9985
+ direction      18 expected    0.1 delta +0.85 pp p+ 0.2680 p- 0.7475
+('ch', 'sh') later join False N 1974 conflict last win 300 / 597
+ last-first   1127 expected 1139.8 delta -0.65 pp p+ 0.7745 p- 0.2465
+ first-last   1158 expected 1138.5 delta +0.99 pp p+ 0.1430 p- 0.8710
+ first-first  1124 expected 1113.9 delta +0.51 pp p+ 0.2870 p- 0.7380
+ last-last    1227 expected 1225.5 delta +0.08 pp p+ 0.4750 p- 0.5530
+ direction     -31 expected    1.3 delta -1.64 pp p+ 0.9015 p- 0.1040
+RF
+('k', 't') later join False N 2108 conflict last win 376 / 742
+ last-first   1247 expected 1212.7 delta +1.63 pp p+ 0.0350 p- 0.9670
+ first-last   1229 expected 1212.0 delta +0.81 pp p+ 0.1830 p- 0.8325
+ first-first  1237 expected 1235.6 delta +0.07 pp p+ 0.4710 p- 0.5555
+ last-last    1243 expected 1200.6 delta +2.01 pp p+ 0.0045 p- 0.9965
+ direction      18 expected    0.7 delta +0.82 pp p+ 0.2780 p- 0.7295
+('ch', 'sh') later join False N 2004 conflict last win 315 / 620
+ last-first   1158 expected 1163.6 delta -0.28 pp p+ 0.6330 p- 0.3880
+ first-last   1191 expected 1163.8 delta +1.36 pp p+ 0.0680 p- 0.9390
+ first-first  1148 expected 1137.4 delta +0.53 pp p+ 0.2740 p- 0.7450
+ last-last    1265 expected 1257.2 delta +0.39 pp p+ 0.3165 p- 0.7080
+ direction     -33 expected   -0.2 delta -1.63 pp p+ 0.9025 p- 0.1045

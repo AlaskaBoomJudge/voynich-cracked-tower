@@ -1,0 +1,35 @@
+# Voynich at 21700 words
+Voynich ZL scribes 23                          21753 words | 1 x 21700 | inside lines    55.2 (low   55.2) | shuffled  -1.5 | lines run together    48.8 | spelling evened    53.1
+# Voynich at 10000 words
+Voynich ZL scribes 23                          21753 words | 2 x 10000 | inside lines    26.3 (low   16.0) | shuffled  -1.6 | lines run together    25.8 | spelling evened    25.2
+Voynich ZL scribes 2                           10800 words | 1 x 10000 | inside lines    36.7 (low   36.7) | shuffled  -1.9 | lines run together    33.6 | spelling evened    36.6
+Voynich ZL scribes 3                           10953 words | 1 x 10000 | inside lines    16.6 (low   16.6) | shuffled  -0.8 | lines run together    18.2 | spelling evened    17.0
+Voynich ZL scribes 1                           10481 words | 1 x 10000 | inside lines    20.6 (low   20.6) | shuffled  -0.0 | lines run together    16.1 | spelling evened    18.1
+Voynich IT scribes 23                          21523 words | 2 x 10000 | inside lines    23.0 (low   15.4) | shuffled   0.5 | lines run together    23.2 | spelling evened    22.2
+Voynich IT scribes 2                           10704 words | 1 x 10000 | inside lines    30.5 (low   30.5) | shuffled   0.1 | lines run together    31.2 | spelling evened    31.1
+Voynich IT scribes 3                           10819 words | 1 x 10000 | inside lines    14.8 (low   14.8) | shuffled  -1.9 | lines run together    15.3 | spelling evened    13.7
+Voynich IT scribes 1                           10349 words | 1 x 10000 | inside lines    12.3 (low   12.3) | shuffled  -1.4 | lines run together     7.7 | spelling evened     7.5
+# Voynich at 8000 words
+Voynich ZL scribes 23                          21753 words | 2 x  8000 | inside lines    23.5 (low   19.1) | shuffled  -2.8 | lines run together    24.2 | spelling evened    20.9
+Voynich ZL scribes 2                           10800 words | 1 x  8000 | inside lines    27.9 (low   27.9) | shuffled  -2.8 | lines run together    28.0 | spelling evened    26.8
+Voynich ZL scribes 3                           10953 words | 1 x  8000 | inside lines    13.8 (low   13.8) | shuffled   0.0 | lines run together    16.2 | spelling evened    13.8
+Voynich ZL scribes 1                           10481 words | 1 x  8000 | inside lines    11.7 (low   11.7) | shuffled  -0.8 | lines run together     8.6 | spelling evened    11.2
+Voynich IT scribes 23                          21523 words | 2 x  8000 | inside lines    20.9 (low   15.1) | shuffled  -0.0 | lines run together    20.5 | spelling evened    20.4
+Voynich IT scribes 2                           10704 words | 1 x  8000 | inside lines    26.6 (low   26.6) | shuffled   0.0 | lines run together    26.1 | spelling evened    26.5
+Voynich IT scribes 3                           10819 words | 1 x  8000 | inside lines    13.8 (low   13.8) | shuffled  -2.3 | lines run together    16.2 | spelling evened    11.0
+Voynich IT scribes 1                           10349 words | 1 x  8000 | inside lines     8.1 (low    8.1) | shuffled  -1.1 | lines run together     5.3 | spelling evened     3.8
+# look-alikes
+seam book 1 (scribes 2, 3)                     21753 words | 1 x 21700 | inside lines    23.8 (low   23.8) | shuffled   0.2 | lines run together    20.8 | spelling evened    23.2
+seam book 2 (scribes 2, 3)                     21753 words | 1 x 21700 | inside lines    15.8 (low   15.8) | shuffled  -0.2 | lines run together    13.0 | spelling evened    16.7
+seam book 3 (scribes 2, 3)                     21753 words | 1 x 21700 | inside lines    16.5 (low   16.5) | shuffled  -1.1 | lines run together    11.8 | spelling evened    15.3
+# Castilian, tier B, on disk already
+chirino_espejo_menor_dano_medicina             88906 words | 4 x 21700 | inside lines   539.2 (low  381.9) | shuffled  -1.9 | lines run together   525.5 | spelling evened   545.3
+compendio_medicina_gomez_salamanca             37836 words | 1 x 21700 | inside lines   775.3 (low  775.3) | shuffled  -0.5 | lines run together   752.1 | spelling evened   768.4
+lapidario_alfonso_x                           103354 words | 4 x 21700 | inside lines  1209.5 (low  917.8) | shuffled  -2.1 | lines run together  1222.6 | spelling evened  1211.2
+libros_saber_astronomia                       272766 words | 6 x 21700 | inside lines  1364.3 (low  924.9) | shuffled   0.2 | lines run together  1339.7 | spelling evened  1368.3
+lilio_medicina_gordonio                       368083 words | 6 x 21700 | inside lines   681.6 (low  617.9) | shuffled  -0.4 | lines run together   665.5 | spelling evened   671.6
+macer_herbolario_1518                          32456 words | 1 x 21700 | inside lines   885.3 (low  885.3) | shuffled  -1.4 | lines run together   859.0 | spelling evened   879.1
+macer_herbolario_ms                            16722 words | 1 x 16722 | inside lines  1016.4 (low 1016.4) | shuffled  -1.2 | lines run together   998.5 | spelling evened  1019.4
+medicina_tratados_menores                     127153 words | 5 x 21700 | inside lines   549.1 (low  448.0) | shuffled  -1.0 | lines run together   532.5 | spelling evened   561.7
+picatrix                                       33164 words | 1 x 21700 | inside lines  1205.7 (low 1205.7) | shuffled   5.4 | lines run together  1163.5 | spelling evened  1211.3
+sevillana_medicina                             82171 words | 3 x 21700 | inside lines   543.2 (low  503.0) | shuffled  -1.0 | lines run together   538.8 | spelling evened   546.8

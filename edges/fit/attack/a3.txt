@@ -1,0 +1,5 @@
+Voynich sd P 9.0 N 22.6 M 28.0 r -0.012
+tight r mean 0.349 range 0.244 to 0.480 found 24/24 | sd P 11.8 N 29.3
+nearest r mean 0.227 range 0.116 to 0.360 found 24/24 | sd P 10.5 N 26.1
+plan r mean 0.218 range 0.069 to 0.355 found 23/24 | sd P 11.6 N 28.8
+shorten r mean 0.135 range 0.039 to 0.220 found 22/24 | sd P 8.0 N 20.0

@@ -1,0 +1,12 @@
+
+hidden Columella
+   hidden map 5 passes   ceiling: 79 pairs, first 1%, in ten 9% | no words given: w 0.35: 1 of 79 ; w 1.0: 1 of 79 ; w 3.0: 0 of 79
+   hidden map 20 passes  ceiling: 79 pairs, first 9%, in ten 45% | no words given: w 0.35: 2 of 79 ; w 1.0: 0 of 79 ; w 3.0: 1 of 79
+
+hidden Livy
+   hidden map 5 passes   ceiling: 69 pairs, first 0%, in ten 4% | no words given: w 0.35: 0 of 69 ; w 1.0: 1 of 69 ; w 3.0: 1 of 69
+   hidden map 20 passes  ceiling: 69 pairs, first 4%, in ten 25% | no words given: w 0.35: 3 of 69 ; w 1.0: 1 of 69 ; w 3.0: 1 of 69
+
+hidden Jerome
+   hidden map 5 passes   ceiling: 60 pairs, first 0%, in ten 16% | no words given: w 0.35: 0 of 60 ; w 1.0: 0 of 60 ; w 3.0: 0 of 60
+   hidden map 20 passes  ceiling: 60 pairs, first 5%, in ten 35% | no words given: w 0.35: 2 of 60 ; w 1.0: 1 of 60 ; w 3.0: 0 of 60

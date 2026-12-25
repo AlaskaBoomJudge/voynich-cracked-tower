@@ -1,0 +1,34 @@
+ZL even q all   322 29.953 12.058 48.826 35 25
+ZL even rl all   322 22.578 8.337 39.744 35 14
+ZL even signed all   322 41.072 19.575 64.13 35 27
+ZL even both all   322 41.712 20.558 64.4 35 27
+ZL q signed all   322 11.119 2.793 20.94 35 18
+ZL signed both all   322 0.64 -1.985 3.403 35 15
+ZL_join even q all   262 22.094 10.885 33.885 32 25
+ZL_join even rl all   262 17.862 6.677 30.985 32 14
+ZL_join even signed all   262 30.966 16.994 45.623 32 24
+ZL_join even both all   262 31.154 17.47 46.175 32 27
+ZL_join q signed all   262 8.872 2.396 16.522 32 19
+ZL_join signed both all   262 0.188 -2.342 2.613 32 16
+IT even q all   314 26.233 9.759 42.706 35 25
+IT even rl all   314 26.701 11.782 45.51 35 17
+IT even signed all   314 40.132 19.289 61.726 35 30
+IT even both all   314 42.398 21.87 64.746 35 30
+IT q signed all   314 13.899 5.731 23.985 35 22
+IT signed both all   314 2.266 -1.742 6.613 35 13
+RF even q all   317 20.76 4.226 37.147 37 25
+RF even rl all   317 22.518 7.819 40.227 37 17
+RF even signed all   317 32.758 12.357 53.459 37 30
+RF even both all   317 34.516 14.339 55.646 37 30
+RF q signed all   317 11.998 3.992 21.77 37 23
+RF signed both all   317 1.758 -2.607 6.472 37 15
+manuscript [2529.  816.  100.  759.  487.   18. 4409.  728.  360.  955.  429.   82.
+   59.   41.] line score 0.6949 sh-ch difference in percentage points [15.75 -4.21  8.35  9.53 -1.15]
+original [2488.2  498.2  191.1  564.   247.5   35.9 4637.1  814.3  307.2  965.8
+  394.2   66.4   42.9   21.7] line score 0.5066 sh-ch difference in percentage points [2.46 1.06 1.84 1.45 0.01]
+q [2488.2  587.8  177.3  594.8  292.3   34.1 4637.1  724.7  320.9  935.
+  349.4   68.2   49.    32. ] line score 0.6524 sh-ch difference in percentage points [ 8.    0.21  3.74  4.21 -0.1 ]
+signed [2488.2  589.8  146.5  603.   294.1   28.2 4637.1  722.8  351.7  926.8
+  347.6   74.1   49.8   33. ] line score 0.6619 sh-ch difference in percentage points [ 8.12 -1.7   4.25  4.32 -0.46]
+both [2488.2  584.9  138.7  601.   291.3   26.5 4637.1  727.6  359.5  928.9
+  350.4   75.9   49.2   32.3] line score 0.6576 sh-ch difference in percentage points [ 7.82 -2.18  4.12  4.15 -0.57]

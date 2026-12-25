@@ -1,0 +1,7 @@
+method,hand,dq,dn,cq,cn,variable_pages,observed,expected,p
+scan,all,10,22,35,104,7,9,7.364,0.4256
+scan,2,2,6,18,44,3,2,2.333,1.0
+scan,3,8,16,17,60,4,7,5.03,0.3014
+transcription,all,10,22,37,104,7,9,7.364,0.4256
+transcription,2,2,6,18,44,3,2,2.333,1.0
+transcription,3,8,16,19,60,4,7,5.03,0.3014

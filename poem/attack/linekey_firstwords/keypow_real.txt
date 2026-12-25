@@ -1,0 +1,9 @@
+z for word / single sign / sign pair scores
+ZL 1 967 first sign [-1.  -0.4  0.9] last sign of first word [-0.4  2.9  2.5] whole first word [-1.8  0.4  0.8]
+IT 1 950 first sign [-0.3  0.8  1.5] last sign of first word [-0.8  1.9  1.7] whole first word [-1.9  0.1  0.8]
+ZL 2 972 first sign [-0.  -1.  -0.7] last sign of first word [1.2 1.1 0.9] whole first word [ 1.1 -0.   0.1]
+IT 2 956 first sign [-0.6 -0.7 -0.1] last sign of first word [1.9 1.9 1.5] whole first word [0.9 0.2 0.1]
+ZL 3 773 first sign [ 0.7  0.  -0.4] last sign of first word [0.5 0.7 0.8] whole first word [-0.7  0.6  0.9]
+IT 3 768 first sign [-0.3 -0.9 -0.1] last sign of first word [0.3 0.3 0. ] whole first word [-0.8  0.8  0.9]
+ZL 23 1745 first sign [ 0.6 -1.2 -0.4] last sign of first word [2.4 2.7 3.3] whole first word [0.2 0.7 1.1]
+IT 23 1724 first sign [-0.5 -0.6  0.9] last sign of first word [3.4 3.5 4. ] whole first word [-0.1  1.7  1.7]

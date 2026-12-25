@@ -1,0 +1,13 @@
+match,sample,sheets,groups,higher,delta,lo,hi
+sheet hand text kind,all,8,19,10,-1.168,-2.580649,0.572747
+sheet hand text kind,agree,8,17,7,-1.805,-3.469963,-0.056544
+sheet hand text kind,link,8,19,10,-1.168,-2.580649,0.572747
+sheet hand text kind,both,8,17,7,-1.805,-3.469963,-0.056544
+sheet hand text kind,close_pitch,7,11,5,-1.518,-3.001498,0.262232
+sheet hand text kind,k,8,18,9,-1.349,-3.136017,0.435277
+page text kind,all,4,5,4,0.561,-1.380286,3.2045
+page text kind,agree,3,3,1,-1.478,-6.187,3.759
+page text kind,link,4,5,4,0.561,-1.380286,3.2045
+page text kind,both,3,3,1,-1.478,-6.187,3.759
+page text kind,close_pitch,3,4,3,0.576,-2.052,3.759
+page text kind,k,4,4,3,0.181,-3.97775,3.2045

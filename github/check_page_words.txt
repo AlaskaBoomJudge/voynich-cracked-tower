@@ -1,0 +1,5 @@
+Voynich herbal, ZL                 pages 128  own words per page 0.05   dealt again 0.04 (sd 0.02)
+Voynich herbal, IT                 pages 128  own words per page 0.09   dealt again 0.04 (sd 0.02)
+texts.py offers: ['apicius', 'gut', 'linnaeus', 'manuscript', 'printed', 'sign']
+linnaeus                           pages 128  own words per page 1.12   dealt again 0.03 (sd 0.01)
+apicius                            pages 128  own words per page 0.51   dealt again 0.03 (sd 0.01)

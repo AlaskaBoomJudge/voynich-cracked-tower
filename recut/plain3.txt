@@ -1,0 +1,108 @@
+Brussels_3093-95                    21700 words  12.46 bits a word | order, whole text  0.317 | unseen pages: before  0.392 after  0.392 gain +0.000 | 17s
+     half 1: chosen on seen pages 0.244 | unseen 0.396 > 0.396
+     half 2: chosen on seen pages 0.256 | unseen 0.388 > 0.388
+Brussels_3093-95_seam1              21700 words  12.18 bits a word | order, whole text  0.163 | unseen pages: before  0.214 after  0.214 gain +0.000 | 15s
+     half 1: chosen on seen pages 0.109 | unseen 0.215 > 0.215
+     half 2: chosen on seen pages 0.099 | unseen 0.213 > 0.213
+Brussels_3093-95_seam2              21700 words  12.14 bits a word | order, whole text  0.170 | unseen pages: before  0.221 after  0.221 gain +0.000 | 21s
+     half 1: chosen on seen pages 0.121 | unseen 0.218 > 0.218
+     half 2: chosen on seen pages 0.116 | unseen 0.224 > 0.224
+F065_book                           16480 words  12.46 bits a word | order, whole text  0.378 | unseen pages: before  0.450 after  0.450 gain +0.000 | 13s
+     half 1: chosen on seen pages 0.318 | unseen 0.454 > 0.454
+     half 2: chosen on seen pages 0.297 | unseen 0.446 > 0.446
+F065_book_seam1                     16480 words  12.12 bits a word | order, whole text  0.224 | unseen pages: before  0.294 after  0.294 gain +0.000 | 12s
+     half 1: chosen on seen pages 0.146 | unseen 0.304 > 0.304
+     half 2: chosen on seen pages 0.179 | unseen 0.283 > 0.283
+F065_book_seam2                     16480 words  12.07 bits a word | order, whole text  0.212 | unseen pages: before  0.284 after  0.284 gain +0.000 | 16s
+     half 1: chosen on seen pages 0.141 | unseen 0.296 > 0.296
+     half 2: chosen on seen pages 0.152 | unseen 0.272 > 0.272
+F137_magic                          21600 words  11.13 bits a word | order, whole text  0.525 | unseen pages: before  0.632 after  0.632 gain +0.000 | 21s
+     half 1: chosen on seen pages 0.429 | unseen 0.620 > 0.620
+     half 2: chosen on seen pages 0.401 | unseen 0.643 > 0.643
+F137_magic_seam1                    21600 words  11.05 bits a word | order, whole text  0.200 | unseen pages: before  0.257 after  0.257 gain +0.000 | 18s
+     half 1: chosen on seen pages 0.166 | unseen 0.249 > 0.249
+     half 2: chosen on seen pages 0.132 | unseen 0.265 > 0.265
+F137_magic_seam2                    21600 words  11.03 bits a word | order, whole text  0.193 | unseen pages: before  0.245 after  0.245 gain +0.000 | 20s
+     half 1: chosen on seen pages 0.135 | unseen 0.253 > 0.253
+     half 2: chosen on seen pages 0.158 | unseen 0.237 > 0.237
+Paris_fr.                           21700 words  12.09 bits a word | order, whole text  0.635 | unseen pages: before  0.766 after  0.766 gain +0.000 | 14s
+     half 1: chosen on seen pages 0.512 | unseen 0.761 > 0.761
+     half 2: chosen on seen pages 0.495 | unseen 0.771 > 0.771
+Paris_fr._seam1                     21700 words  12.00 bits a word | order, whole text  0.289 | unseen pages: before  0.352 after  0.352 gain +0.000 | 18s
+     half 1: chosen on seen pages 0.217 | unseen 0.351 > 0.351
+     half 2: chosen on seen pages 0.212 | unseen 0.354 > 0.354
+Paris_fr._seam2                     21700 words  11.96 bits a word | order, whole text  0.263 | unseen pages: before  0.329 after  0.329 gain +0.000 | 19s
+     half 1: chosen on seen pages 0.204 | unseen 0.324 > 0.324
+     half 2: chosen on seen pages 0.210 | unseen 0.335 > 0.335
+Salamanca_2709                      21700 words  11.56 bits a word | order, whole text  0.745 | unseen pages: before  0.919 after  0.919 gain +0.000 | 15s
+     half 1: chosen on seen pages 0.583 | unseen 0.918 > 0.918
+     half 2: chosen on seen pages 0.607 | unseen 0.920 > 0.920
+Salamanca_2709_seam1                21700 words  11.64 bits a word | order, whole text  0.252 | unseen pages: before  0.313 after  0.313 gain +0.000 | 19s
+     half 1: chosen on seen pages 0.197 | unseen 0.318 > 0.318
+     half 2: chosen on seen pages 0.204 | unseen 0.308 > 0.308
+Salamanca_2709_seam2                21700 words  11.71 bits a word | order, whole text  0.228 | unseen pages: before  0.286 after  0.286 gain +0.000 | 13s
+     half 1: chosen on seen pages 0.182 | unseen 0.284 > 0.284
+     half 2: chosen on seen pages 0.173 | unseen 0.289 > 0.289
+Vienna_2875                         20282 words  12.00 bits a word | order, whole text  0.376 | unseen pages: before  0.466 after  0.466 gain +0.000 | 18s
+     half 1: chosen on seen pages 0.289 | unseen 0.460 > 0.460
+     half 2: chosen on seen pages 0.294 | unseen 0.471 > 0.471
+Vienna_2875_seam1                   20282 words  11.78 bits a word | order, whole text  0.125 | unseen pages: before  0.164 after  0.164 gain +0.000 | 17s
+     half 1: chosen on seen pages 0.097 | unseen 0.159 > 0.159
+     half 2: chosen on seen pages 0.087 | unseen 0.169 > 0.169
+Vienna_2875_seam2                   20282 words  11.78 bits a word | order, whole text  0.137 | unseen pages: before  0.176 after  0.176 gain +0.000 | 19s
+     half 1: chosen on seen pages 0.109 | unseen 0.164 > 0.164
+     half 2: chosen on seen pages 0.091 | unseen 0.188 > 0.188
+Vienna_4135                         21609 words  17.40 bits a word | order, whole text  0.228 | unseen pages: before  0.256 after  0.256 gain +0.000 | 18s
+     half 1: chosen on seen pages 0.219 | unseen 0.233 > 0.233
+     half 2: chosen on seen pages 0.177 | unseen 0.279 > 0.279
+Vienna_4135_seam1                   21621 words  16.22 bits a word | order, whole text  0.336 | unseen pages: before  0.457 after  0.457 gain +0.000 | 16s
+     half 1: chosen on seen pages 0.213 | unseen 0.458 > 0.458
+     half 2: chosen on seen pages 0.210 | unseen 0.455 > 0.455
+Vienna_4135_seam2                   21620 words  16.19 bits a word | order, whole text  0.333 | unseen pages: before  0.444 after  0.444 gain +0.000 | 19s
+     half 1: chosen on seen pages 0.209 | unseen 0.463 > 0.463
+     half 2: chosen on seen pages 0.217 | unseen 0.426 > 0.426
+latin_egerton                       21700 words  12.74 bits a word | order, whole text  0.686 | unseen pages: before  0.843 after  0.843 gain +0.000 | 19s
+     half 1: chosen on seen pages 0.528 | unseen 0.849 > 0.849
+     half 2: chosen on seen pages 0.524 | unseen 0.838 > 0.838
+latin_egerton_seam1                 21700 words  12.74 bits a word | order, whole text  0.201 | unseen pages: before  0.255 after  0.255 gain +0.000 | 24s
+     half 1: chosen on seen pages 0.133 | unseen 0.268 > 0.268
+     half 2: chosen on seen pages 0.169 | unseen 0.243 > 0.243
+latin_egerton_seam2                 21700 words  12.75 bits a word | order, whole text  0.191 | unseen pages: before  0.240 after  0.240 gain +0.000 | 19s
+     half 1: chosen on seen pages 0.154 | unseen 0.236 > 0.236
+     half 2: chosen on seen pages 0.145 | unseen 0.245 > 0.245
+latin_torrella                      21700 words  14.34 bits a word | order, whole text  0.355 | unseen pages: before  0.455 after  0.455 gain +0.000 | 23s
+     half 1: chosen on seen pages 0.288 | unseen 0.433 > 0.433
+     half 2: chosen on seen pages 0.226 | unseen 0.476 > 0.476
+latin_torrella_seam1                21700 words  13.92 bits a word | order, whole text  0.145 | unseen pages: before  0.193 after  0.193 gain +0.000 | 20s
+     half 1: chosen on seen pages 0.102 | unseen 0.193 > 0.193
+     half 2: chosen on seen pages 0.100 | unseen 0.194 > 0.194
+latin_torrella_seam2                21700 words  13.92 bits a word | order, whole text  0.128 | unseen pages: before  0.175 after  0.175 gain +0.000 | 24s
+     half 1: chosen on seen pages 0.088 | unseen 0.187 > 0.187
+     half 2: chosen on seen pages 0.096 | unseen 0.163 > 0.163
+voynich_IT_23                       21523 words  10.43 bits a word | order, whole text  0.233 | unseen pages: before  0.249 after  0.249 gain +0.000 | 12s
+     half 1: chosen on seen pages 0.231 | unseen 0.248 > 0.248
+     half 2: chosen on seen pages 0.231 | unseen 0.250 > 0.250
+voynich_IT_23_seam1                 21523 words  10.54 bits a word | order, whole text  0.211 | unseen pages: before  0.234 after  0.234 gain +0.000 | 17s
+     half 1: chosen on seen pages 0.197 | unseen 0.230 > 0.230
+     half 2: chosen on seen pages 0.206 | unseen 0.238 > 0.238
+voynich_IT_23_seam2                 21523 words  10.56 bits a word | order, whole text  0.224 | unseen pages: before  0.242 after  0.242 gain +0.000 | 17s
+     half 1: chosen on seen pages 0.199 | unseen 0.240 > 0.240
+     half 2: chosen on seen pages 0.193 | unseen 0.243 > 0.243
+voynich_ZL_1                        10481 words  10.99 bits a word | order, whole text  0.152 | unseen pages: before  0.167 after  0.167 gain +0.000 | 5s
+     half 1: chosen on seen pages 0.147 | unseen 0.166 > 0.166
+     half 2: chosen on seen pages 0.133 | unseen 0.167 > 0.167
+voynich_ZL_1_seam1                  10481 words  10.91 bits a word | order, whole text  0.149 | unseen pages: before  0.177 after  0.177 gain +0.000 | 8s
+     half 1: chosen on seen pages 0.132 | unseen 0.170 > 0.170
+     half 2: chosen on seen pages 0.090 | unseen 0.185 > 0.185
+voynich_ZL_1_seam2                  10481 words  10.85 bits a word | order, whole text  0.146 | unseen pages: before  0.175 after  0.175 gain +0.000 | 8s
+     half 1: chosen on seen pages 0.123 | unseen 0.167 > 0.167
+     half 2: chosen on seen pages 0.097 | unseen 0.183 > 0.183
+voynich_ZL_23                       21700 words  10.33 bits a word | order, whole text  0.259 | unseen pages: before  0.273 after  0.273 gain +0.000 | 14s
+     half 1: chosen on seen pages 0.255 | unseen 0.261 > 0.261
+     half 2: chosen on seen pages 0.227 | unseen 0.284 > 0.284
+voynich_ZL_23_seam1                 21700 words  10.43 bits a word | order, whole text  0.245 | unseen pages: before  0.264 after  0.264 gain +0.000 | 18s
+     half 1: chosen on seen pages 0.226 | unseen 0.271 > 0.271
+     half 2: chosen on seen pages 0.218 | unseen 0.257 > 0.257
+voynich_ZL_23_seam2                 21700 words  10.47 bits a word | order, whole text  0.247 | unseen pages: before  0.264 after  0.264 gain +0.000 | 16s
+     half 1: chosen on seen pages 0.231 | unseen 0.254 > 0.254
+     half 2: chosen on seen pages 0.214 | unseen 0.273 > 0.273

@@ -1,0 +1,27 @@
+                     start-middle middle-end start-end | cover of cube 25x40x20 | spots used, spots expected 5+ but empty
+Voynich A                  1.37       1.52      0.47 | 81% | 1449, 162
+Voynich B                  1.58       1.69      0.60 | 83% | 1124, 205
+Latin medicine             2.53       1.29      0.54 | 42% | 322, 30
+Latin herbal               2.57       1.68      0.61 | 44% | 220, 62
+Latin stars                2.48       1.40      0.58 | 47% | 299, 72
+Italian                    1.66       1.09      0.48 | 58% | 345, 155
+Castilian                  2.38       1.00      0.64 | 62% | 276, 184
+German                     2.65       1.37      0.63 | 53% | 327, 99
+Old Turkish                2.15       1.65      0.68 | 37% | 442, 1
+Fake: letter chain         1.64       1.67      0.57 | 77% | 1125, 186
+Fake: self-copying         1.59       1.74      0.50 | 68% | 965, 138
+Voynich A nearest: Fake: self-copying 0.65, Fake: letter chain 1.01, Italian 1.08, Voynich B 1.24, Latin medicine 1.66, Latin stars 1.71, Latin herbal 1.97, Old Turkish 2.11, German 2.16, Castilian 2.31
+Voynich B nearest: Fake: letter chain 0.28, Fake: self-copying 0.89, Old Turkish 1.00, Latin herbal 1.23, Voynich A 1.24, Latin stars 1.32, German 1.55, Latin medicine 1.60, Italian 1.78, Castilian 1.95
+
+% of pairs that occur, commonest 18 x 14: start-end, start-middle, middle-end; and % of 10x10x10 commonest cube filled
+Voynich A            [94, 66, 54] 21
+Voynich B            [87, 65, 54] 19
+Latin medicine       [50, 34, 38] 4
+Latin herbal         [43, 23, 29] 4
+Latin stars          [52, 25, 36] 4
+Italian              [62, 40, 40] 10
+Castilian            [50, 31, 38] 6
+German               [52, 28, 40] 4
+Old Turkish          [48, 33, 48] 8
+Fake: letter chain   [84, 59, 49] 16
+Fake: self-copying   [84, 46, 39] 14

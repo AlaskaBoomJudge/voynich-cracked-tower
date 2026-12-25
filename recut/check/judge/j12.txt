@@ -1,0 +1,15 @@
+egerton_stock_5f_s2_amb4.3          21700 w kinds  3400 cover 50% bits 10.52 | tie   78.4 | deep1  0.115 | deep2  0.053 (0.039 to 0.058; 28%) | D  0.284 seam share  100%
+egerton_stock_5f_s4_amb4.3          21700 w kinds  3388 cover 50% bits 10.25 | tie  142.8 | deep1  0.258 | deep2  0.070 (0.063 to 0.078; 29%) | D  0.530 seam share   96%
+egerton_stock_10f_s2_amb6.2         21700 w kinds  3314 cover 50% bits 10.41 | tie   67.4 | deep1  0.142 | deep2  0.011 (0.003 to 0.022; 28%) | D  0.381 seam share  103%
+egerton_stock_10f_s4_amb6.2         21700 w kinds  3272 cover 51% bits  9.97 | tie  152.1 | deep1  0.369 | deep2  0.043 (0.035 to 0.049; 28%) | D  0.761 seam share   99%
+egerton_stock_5f_s4_SHUFFLED        21700 w kinds  3385 cover 50% bits 10.31 | tie   79.5 | deep1  0.237 | deep2  0.054 (0.043 to 0.062; 29%) | D  0.493 seam share  101%
+dutch_stock_5f_s2_amb3.4            21700 w kinds  3419 cover 50% bits 10.52 | tie   71.6 | deep1  0.097 | deep2  0.025 (0.013 to 0.033; 28%) | D  0.267 seam share  106%
+dutch_stock_5f_s4_amb3.5            21700 w kinds  3363 cover 50% bits 10.25 | tie  128.8 | deep1  0.237 | deep2  0.057 (0.047 to 0.068; 28%) | D  0.511 seam share  100%
+dutch_stock_10f_s2_amb5.2           21700 w kinds  3409 cover 50% bits 10.44 | tie   53.3 | deep1  0.132 | deep2  0.016 (0.011 to 0.021; 28%) | D  0.366 seam share  106%
+dutch_stock_10f_s4_amb5.3           21700 w kinds  3275 cover 51% bits 10.01 | tie  138.6 | deep1  0.366 | deep2  0.033 (0.022 to 0.046; 28%) | D  0.745 seam share  101%
+dutch_stock_5f_s4_SHUFFLED          21700 w kinds  3397 cover 50% bits 10.28 | tie   78.3 | deep1  0.227 | deep2  0.052 (0.045 to 0.058; 29%) | D  0.510 seam share  102%
+german137_stock_5f_s2_amb2.9        21600 w kinds  3404 cover 50% bits 10.53 | tie   97.8 | deep1  0.118 | deep2  0.033 (0.032 to 0.034; 28%) | D  0.276 seam share  104%
+german137_stock_5f_s4_amb2.9        21600 w kinds  3370 cover 50% bits 10.27 | tie  159.5 | deep1  0.266 | deep2  0.082 (0.066 to 0.099; 28%) | D  0.528 seam share  100%
+german137_stock_10f_s2_amb4.3       21600 w kinds  3394 cover 50% bits 10.42 | tie   66.7 | deep1  0.135 | deep2  0.029 (0.027 to 0.030; 27%) | D  0.363 seam share  108%
+german137_stock_10f_s4_amb4.4       21600 w kinds  3289 cover 51% bits 10.01 | tie  154.6 | deep1  0.351 | deep2  0.034 (0.026 to 0.046; 27%) | D  0.737 seam share  102%
+german137_stock_5f_s4_SHUFFLED      21600 w kinds  3356 cover 50% bits 10.28 | tie   75.2 | deep1  0.212 | deep2  0.044 (0.041 to 0.051; 28%) | D  0.499 seam share  101%

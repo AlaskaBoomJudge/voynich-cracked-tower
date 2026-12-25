@@ -1,0 +1,1 @@
+Voynich ZL 2+3, order bits per ORIGINAL word: uncut 0.256 | cut before e, whole words shuffled 0.303 | cut before e, pieces shuffled 1.706

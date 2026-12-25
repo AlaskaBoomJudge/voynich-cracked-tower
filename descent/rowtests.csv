@@ -1,0 +1,115 @@
+sample,cue,match,target,n,used,groups,sheets,points,lo,hi,drop_min,drop_max
+all,up,page role rowtype,ch,14562,14473,668,48,-2.888,-3.563,-2.197,-3.062,-2.726
+all,up,page role rowtype,marked,4135,3954,419,48,5.636,3.793,7.407,5.198,6.264
+all,up,page role rowtype,sh,14562,14473,668,48,0.567,0.008,1.137,0.447,0.719
+all,up,page role rowtype,tall,14562,14473,668,48,2.138,1.502,2.896,1.995,2.324
+all,up,page role rowtype,benches,14562,14473,668,48,-2.321,-3.156,-1.42,-2.548,-2.159
+all,up,page role rowtype,d,14562,14473,668,48,-0.375,-0.975,0.166,-0.462,-0.279
+all,up,page role rowtype,o,14562,14473,668,48,-0.379,-1.125,0.391,-0.518,-0.201
+all,up,page role rowtype,q,14562,14473,668,48,-0.057,-0.86,0.846,-0.276,0.125
+all,up,page role rowtype,l,14562,14473,668,48,0.155,-0.401,0.671,-0.024,0.29
+all,up,page role rowtype,a,14562,14473,668,48,0.308,-0.137,0.733,0.199,0.427
+all,up,page role rowtype,r,14562,14473,668,48,0.29,-0.078,0.631,0.154,0.357
+all,up,page role rowtype,s,14562,14473,668,48,0.179,-0.072,0.395,0.129,0.213
+all,up,page role rowtype,y,14562,14473,668,48,0.036,-0.361,0.37,-0.033,0.09
+all,up,page,ch,14562,14562,169,48,-2.817,-3.535,-2.091,-2.928,-2.572
+all,up,page,marked,4135,4134,168,48,5.995,4.545,7.414,5.511,6.25
+all,up,page,sh,14562,14562,169,48,0.776,0.333,1.25,0.709,0.918
+all,up,page,tall,14562,14562,169,48,1.893,1.33,2.516,1.798,2.017
+all,up,page,benches,14562,14562,169,48,-2.041,-2.854,-1.159,-2.152,-1.838
+all,up,page role rowtype hit,ch,14562,14306,916,48,-2.967,-3.628,-2.325,-3.143,-2.845
+all,up,page role rowtype hit,marked,4135,3819,515,48,5.89,4.068,7.743,5.458,6.521
+all,up,page role rowtype hit,sh,14562,14306,916,48,0.522,-0.016,1.091,0.407,0.664
+all,up,page role rowtype hit,tall,14562,14306,916,48,2.155,1.525,2.921,2.006,2.339
+all,up,page role rowtype hit,benches,14562,14306,916,48,-2.445,-3.295,-1.564,-2.684,-2.268
+all,up,page role prev,ch,14562,5009,1651,45,-3.694,-5.84,-1.57,-4.391,-3.121
+all,up,page role prev,marked,4135,898,347,35,3.96,-3.73,9.786,0.403,4.952
+all,up,page role prev,sh,14562,5009,1651,45,-0.037,-1.838,1.348,-0.562,0.235
+all,up,page role prev,tall,14562,5009,1651,45,2.202,1.315,3.389,2.031,2.423
+all,up,page role prev,benches,14562,5009,1651,45,-3.731,-6.354,-1.575,-4.543,-3.354
+all,up,page line,ch,14562,14349,2553,48,-1.519,-2.807,-0.097,-1.752,-1.171
+all,up,page line,marked,4135,3095,1142,48,1.006,-2.139,4.15,0.254,1.647
+all,up,page line,sh,14562,14349,2553,48,-0.523,-1.279,0.21,-0.651,-0.398
+all,up,page line,tall,14562,14349,2553,48,2.4,1.384,3.593,2.09,2.686
+all,up,page line,benches,14562,14349,2553,48,-2.042,-3.501,-0.492,-2.274,-1.711
+all,up,page role tail,marked,4135,1669,494,42,9.607,6.319,12.613,8.755,10.213
+no_qy,up,page role rowtype,ch,12528,12431,652,48,-2.599,-3.347,-1.913,-2.786,-2.497
+no_qy,up,page role rowtype,marked,3425,3238,392,48,4.994,3.252,7.153,4.49,5.492
+no_qy,up,page role rowtype,sh,12528,12431,652,48,0.31,-0.243,0.946,0.2,0.464
+no_qy,up,page role rowtype,tall,12528,12431,652,48,2.084,1.388,2.885,1.944,2.281
+no_qy,up,page role rowtype,benches,12528,12431,652,48,-2.289,-3.215,-1.376,-2.5,-2.095
+qy,up,page role rowtype,ch,2034,1875,264,47,-5.579,-7.44,-3.013,-5.927,-4.965
+qy,up,page role rowtype,marked,710,581,123,35,11.0,4.574,15.368,9.908,12.466
+qy,up,page role rowtype,sh,2034,1875,264,47,2.029,-0.012,3.577,1.551,2.578
+qy,up,page role rowtype,tall,2034,1875,264,47,2.653,1.487,4.608,2.433,3.054
+qy,up,page role rowtype,benches,2034,1875,264,47,-3.549,-5.75,-0.971,-4.222,-3.072
+ordinary,up,page role rowtype,ch,9457,9456,168,48,-3.357,-4.47,-2.316,-3.559,-3.162
+ordinary,up,page role rowtype,marked,2697,2689,160,48,5.623,3.452,7.689,5.273,6.039
+ordinary,up,page role rowtype,sh,9457,9456,168,48,0.729,0.019,1.398,0.624,0.87
+ordinary,up,page role rowtype,tall,9457,9456,168,48,2.3,1.38,3.428,2.026,2.554
+ordinary,up,page role rowtype,benches,9457,9456,168,48,-2.628,-3.97,-1.392,-2.869,-2.426
+1,up,page role rowtype,ch,3345,3288,344,27,-2.869,-4.279,-1.234,-3.165,-2.59
+1,up,page role rowtype,marked,1090,981,189,27,5.906,3.488,8.556,5.448,6.472
+1,up,page role rowtype,sh,3345,3288,344,27,1.24,0.301,2.34,1.067,1.655
+1,up,page role rowtype,tall,3345,3288,344,27,2.386,0.852,3.744,1.849,2.619
+1,up,page role rowtype,benches,3345,3288,344,27,-1.629,-3.339,0.58,-1.951,-1.172
+2,up,page role rowtype,ch,4919,4897,169,10,-2.89,-3.781,-2.026,-3.401,-2.749
+2,up,page role rowtype,marked,1345,1302,107,10,6.437,3.692,7.838,5.506,6.745
+2,up,page role rowtype,sh,4919,4897,169,10,0.515,-0.948,1.545,-0.08,0.96
+2,up,page role rowtype,tall,4919,4897,169,10,1.887,1.073,3.047,1.64,2.421
+2,up,page role rowtype,benches,4919,4897,169,10,-2.375,-4.537,-0.538,-3.481,-1.846
+3,up,page role rowtype,ch,5889,5884,127,8,-2.737,-3.846,-1.613,-3.107,-2.349
+3,up,page role rowtype,marked,1576,1557,105,8,4.88,1.449,8.438,3.723,6.274
+3,up,page role rowtype,sh,5889,5884,127,8,0.329,-0.564,1.146,0.099,0.633
+3,up,page role rowtype,tall,5889,5884,127,8,2.046,1.186,3.206,1.728,2.464
+3,up,page role rowtype,benches,5889,5884,127,8,-2.408,-3.434,-1.315,-2.784,-2.053
+paired_earlier,up,page role rowtype,ch,12070,11987,637,47,-2.99,-3.744,-2.17,-3.175,-2.85
+paired_earlier,up,page role rowtype,marked,3512,3329,383,47,6.346,3.699,8.817,5.746,7.249
+paired_earlier,up,page role rowtype,sh,12070,11987,637,47,0.656,-0.033,1.376,0.503,0.831
+paired_earlier,up,page role rowtype,tall,12070,11987,637,47,2.271,1.604,3.068,2.066,2.451
+paired_earlier,up,page role rowtype,benches,12070,11987,637,47,-2.334,-3.341,-1.196,-2.672,-2.131
+paired_earlier,earlier,page role rowtype,ch,12070,11987,637,47,-0.277,-0.881,0.283,-0.422,-0.14
+paired_earlier,earlier,page role rowtype,marked,3512,3332,385,47,0.869,-0.682,2.403,0.548,1.198
+paired_earlier,earlier,page role rowtype,sh,12070,11987,637,47,0.248,-0.174,0.68,0.146,0.327
+paired_earlier,earlier,page role rowtype,tall,12070,11987,637,47,-0.342,-0.879,0.118,-0.423,-0.231
+paired_earlier,earlier,page role rowtype,benches,12070,11987,637,47,-0.029,-0.708,0.614,-0.182,0.138
+paired_down,up,page role rowtype,ch,12238,12130,623,47,-2.877,-3.717,-2.101,-3.068,-2.696
+paired_down,up,page role rowtype,marked,3492,3313,370,47,6.001,3.827,8.15,5.43,6.653
+paired_down,up,page role rowtype,sh,12238,12130,623,47,0.729,0.055,1.389,0.552,0.95
+paired_down,up,page role rowtype,tall,12238,12130,623,47,2.071,1.406,2.822,1.88,2.236
+paired_down,up,page role rowtype,benches,12238,12130,623,47,-2.148,-3.208,-1.113,-2.474,-1.896
+paired_down,down,page role rowtype,ch,12238,12128,622,47,0.153,-0.7,1.162,-0.107,0.373
+paired_down,down,page role rowtype,marked,3492,3309,368,47,-0.528,-2.018,0.983,-0.94,-0.245
+paired_down,down,page role rowtype,sh,12238,12128,622,47,-0.305,-0.746,0.102,-0.403,-0.201
+paired_down,down,page role rowtype,tall,12238,12128,622,47,0.118,-0.385,0.641,0.029,0.207
+paired_down,down,page role rowtype,benches,12238,12128,622,47,-0.151,-1.054,0.841,-0.447,0.039
+paired_up_box,up,page role rowtype,ch,14562,14473,668,48,-2.888,-3.563,-2.197,-3.062,-2.726
+paired_up_box,up,page role rowtype,marked,4135,3954,419,48,5.636,3.793,7.407,5.198,6.264
+paired_up_box,up,page role rowtype,sh,14562,14473,668,48,0.567,0.008,1.137,0.447,0.719
+paired_up_box,up,page role rowtype,tall,14562,14473,668,48,2.138,1.502,2.896,1.995,2.324
+paired_up_box,up,page role rowtype,benches,14562,14473,668,48,-2.321,-3.156,-1.42,-2.548,-2.159
+paired_up_box,up_box,page role rowtype,ch,14562,14475,669,48,-2.738,-3.35,-2.105,-2.927,-2.577
+paired_up_box,up_box,page role rowtype,marked,4135,3964,424,48,2.185,0.243,4.025,1.703,2.65
+paired_up_box,up_box,page role rowtype,sh,14562,14475,669,48,-0.514,-1.081,0.051,-0.6,-0.399
+paired_up_box,up_box,page role rowtype,tall,14562,14475,669,48,1.89,1.348,2.591,1.715,1.989
+paired_up_box,up_box,page role rowtype,benches,14562,14475,669,48,-3.251,-3.958,-2.56,-3.387,-3.109
+paired_up_left,up,page role rowtype,ch,14108,14021,663,48,-2.967,-3.64,-2.308,-3.093,-2.793
+paired_up_left,up,page role rowtype,marked,3971,3789,411,48,5.501,3.709,7.22,5.042,6.125
+paired_up_left,up,page role rowtype,sh,14108,14021,663,48,0.625,0.076,1.206,0.491,0.757
+paired_up_left,up,page role rowtype,tall,14108,14021,663,48,2.199,1.587,2.891,2.044,2.379
+paired_up_left,up,page role rowtype,benches,14108,14021,663,48,-2.342,-3.169,-1.407,-2.602,-2.219
+paired_up_left,up_left,page role rowtype,ch,14108,14011,658,48,-2.141,-2.682,-1.626,-2.234,-2.049
+paired_up_left,up_left,page role rowtype,marked,3971,3783,408,48,5.004,3.619,6.437,4.808,5.482
+paired_up_left,up_left,page role rowtype,sh,14108,14011,658,48,0.864,0.367,1.499,0.715,0.992
+paired_up_left,up_left,page role rowtype,tall,14108,14011,658,48,1.854,1.354,2.45,1.754,1.966
+paired_up_left,up_left,page role rowtype,benches,14108,14011,658,48,-1.277,-2.01,-0.406,-1.482,-1.112
+paired_up_right,up,page role rowtype,ch,13389,13288,640,48,-3.239,-4.063,-2.45,-3.414,-3.089
+paired_up_right,up,page role rowtype,marked,3880,3702,392,48,5.89,4.191,7.631,5.567,6.242
+paired_up_right,up,page role rowtype,sh,13389,13288,640,48,0.551,0.049,1.082,0.445,0.733
+paired_up_right,up,page role rowtype,tall,13389,13288,640,48,2.321,1.649,3.13,2.134,2.508
+paired_up_right,up,page role rowtype,benches,13389,13288,640,48,-2.687,-3.609,-1.665,-2.968,-2.534
+paired_up_right,up_right,page role rowtype,ch,13389,13290,641,48,-1.889,-2.417,-1.387,-2.047,-1.822
+paired_up_right,up_right,page role rowtype,marked,3880,3691,387,48,2.445,1.137,3.647,2.217,2.756
+paired_up_right,up_right,page role rowtype,sh,13389,13290,641,48,-0.103,-0.459,0.251,-0.171,0.003
+paired_up_right,up_right,page role rowtype,tall,13389,13290,641,48,1.456,0.879,2.142,1.313,1.603
+paired_up_right,up_right,page role rowtype,benches,13389,13290,641,48,-1.991,-2.703,-1.314,-2.161,-1.83

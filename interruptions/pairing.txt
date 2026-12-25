@@ -1,0 +1,28 @@
+ZL False pairs 273
+ordinary table left, contact, right and mean flanks minus contact
+ 273 +0.634 [+0.595,+0.669]  273 +0.507 [+0.456,+0.558]  273 +0.623 [+0.556,+0.676]  273 +0.121 [+0.051,+0.188]
+edge left, contact, right and mean flanks minus contact
+ 273 +0.608 [+0.562,+0.651]  273 +0.493 [+0.443,+0.541]  273 +0.538 [+0.472,+0.606]  273 +0.081 [+0.032,+0.134]
+extended left, contact, right and mean flanks minus contact
+ 273 +0.610 [+0.547,+0.672]  273 +0.509 [+0.451,+0.567]  273 +0.564 [+0.520,+0.611]  273 +0.078 [+0.014,+0.145]
+IT False pairs 293
+ordinary table left, contact, right and mean flanks minus contact
+ 293 +0.654 [+0.607,+0.693]  293 +0.510 [+0.453,+0.560]  293 +0.606 [+0.532,+0.673]  293 +0.119 [+0.054,+0.196]
+edge left, contact, right and mean flanks minus contact
+ 293 +0.608 [+0.546,+0.661]  293 +0.473 [+0.430,+0.511]  293 +0.561 [+0.505,+0.628]  293 +0.112 [+0.072,+0.159]
+extended left, contact, right and mean flanks minus contact
+ 293 +0.589 [+0.517,+0.657]  293 +0.454 [+0.401,+0.515]  293 +0.556 [+0.505,+0.612]  293 +0.119 [+0.061,+0.171]
+RF False pairs 287
+ordinary table left, contact, right and mean flanks minus contact
+ 287 +0.657 [+0.619,+0.691]  287 +0.512 [+0.459,+0.561]  287 +0.618 [+0.552,+0.675]  287 +0.125 [+0.064,+0.191]
+edge left, contact, right and mean flanks minus contact
+ 287 +0.594 [+0.545,+0.636]  287 +0.498 [+0.452,+0.544]  287 +0.544 [+0.498,+0.595]  287 +0.071 [+0.026,+0.116]
+extended left, contact, right and mean flanks minus contact
+ 287 +0.570 [+0.502,+0.631]  287 +0.517 [+0.457,+0.578]  287 +0.573 [+0.514,+0.626]  287 +0.054 [-0.033,+0.137]
+ZL True pairs 260
+ordinary table left, contact, right and mean flanks minus contact
+ 260 +0.627 [+0.590,+0.660]  260 +0.504 [+0.451,+0.553]  260 +0.617 [+0.550,+0.672]  260 +0.118 [+0.060,+0.181]
+edge left, contact, right and mean flanks minus contact
+ 260 +0.583 [+0.543,+0.617]  260 +0.477 [+0.427,+0.524]  260 +0.542 [+0.476,+0.614]  260 +0.086 [+0.024,+0.157]
+extended left, contact, right and mean flanks minus contact
+ 260 +0.594 [+0.533,+0.657]  260 +0.483 [+0.423,+0.550]  260 +0.538 [+0.495,+0.592]  260 +0.084 [+0.007,+0.159]

@@ -1,0 +1,45 @@
+WIRING, bits (x100)
+                       beg-mid  mid-end  beg-end  beg>beg  beg>mid  beg>end  mid>beg  mid>mid  mid>end  end>beg  end>mid  end>end
+Voynich A                136.9    151.8     46.5      6.0      4.1      2.0     10.1      5.6      3.0      8.5      3.1      2.6
+Voynich B                157.8    168.9     60.3     10.0      3.8      2.5     20.3      8.4      4.4     14.7      5.9      3.9
+Latin medicine           253.1    128.5     54.2      6.9     24.3      7.7     19.7     63.6     30.2      5.0     20.9     11.1
+Latin herbal             256.9    167.8     61.0      9.1     24.9     11.9     26.2     72.5     38.5      8.3     27.1     17.2
+Latin stars              248.6    139.2     58.3      5.7     13.2      7.3     13.1     30.3     17.4      6.3     11.7      9.6
+Italian                  166.2    109.4     48.3      7.4     13.5     10.0     21.5     34.2     24.6      7.9     15.3     15.3
+Castilian                238.0    100.0     63.6     14.4     20.7     16.0     18.1     34.2     21.3      7.7     13.9     20.6
+German                   264.5    136.5     62.7      9.0     13.6      7.2     14.2     24.3     13.7      5.5     11.1      3.7
+Old Turkish              215.7    164.9     68.0     11.4     23.8      6.9     29.2     50.6     20.6     10.4     23.9      9.5
+Fake: letter chain       164.0    166.6     56.5      3.0      0.8      0.4     13.9      3.7      1.4     14.3      3.6      1.4
+Fake: self-copying       159.3    174.4     49.8      3.0      3.0      1.1      2.5      4.2      0.9      1.7      2.9      1.9
+Latin medicine 2         245.2    133.6     51.5      5.7     26.0      6.7     18.8     65.0     25.8      4.8     23.3     12.2
+Castilian stones         233.3    113.2     70.1     20.1     30.0     19.6     36.3     57.9     37.0     15.8     24.1     22.3
+Italian colours          184.2    117.6     64.0     18.0     27.7     19.5     32.2     49.9     31.3     14.2     23.0     17.0
+
+BLIND MATCHING: fit, same-spelled pieces paired right
+  one language: Latin medicine / Latin herbal: fit 0.44, right 39 of 44 (89%)
+  one language: Latin medicine / Latin stars: fit 0.34, right 10 of 35 (29%)
+  one language: Latin herbal / Latin stars: fit 0.33, right 13 of 35 (37%)
+  one language: Latin medicine / Latin medicine 2: fit 0.57, right 47 of 49 (96%)
+  one language: Castilian / Castilian stones: fit 0.39, right 30 of 41 (73%)
+  one language: Italian / Italian colours: fit 0.36, right 10 of 33 (30%)
+  two languages: Latin medicine / Italian: fit 0.34
+  two languages: Latin herbal / Castilian: fit 0.32
+  two languages: Latin medicine / German: fit 0.32
+  two languages: Latin medicine / Old Turkish: fit 0.26
+  two languages: Italian / Castilian: fit 0.36
+
+fit onto:                   Latin medici  Latin herbal   Latin stars       Italian     Castilian        German   Old Turkish
+Voynich A                           0.24          0.24          0.25          0.25          0.24          0.25          0.26
+Voynich B                           0.27          0.27          0.28          0.28          0.26          0.29          0.26
+Fake: letter chain                  0.27          0.27          0.26          0.27          0.27          0.29          0.25
+Traceback (most recent call last):
+  File "PROJECT\parts\parts.py", line 41, in <module>
+    for t in("Voynich A","Voynich B","Fake: letter chain","Fake: self-copying"): print(f"{t:26s} "+" ".join(f"{match(t,g,40)[0]:13.2f}" for g in G),flush=True)
+                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "PROJECT\parts\parts.py", line 41, in <genexpr>
+    for t in("Voynich A","Voynich B","Fake: letter chain","Fake: self-copying"): print(f"{t:26s} "+" ".join(f"{match(t,g,40)[0]:13.2f}" for g in G),flush=True)
+                                                                                                               ^^^^^^^^^^^^^
+  File "PROJECT\parts\parts.py", line 35, in match
+    if x in bt: n+=1; ok+=bt[best[1][u][i]]==x
+                          ~~^^^^^^^^^^^^^^^
+IndexError: list index out of range

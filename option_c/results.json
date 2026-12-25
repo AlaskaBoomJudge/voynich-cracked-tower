@@ -1,0 +1,296 @@
+{
+ "P1 word overlap": {
+  "r": 0.06058055020042232,
+  "nn": 0.505050505050505,
+  "p_permute": 0.12993503248375812,
+  "p_nn_permute": 0.2733633183408296,
+  "nn_chance_permute": 0.4989696007696008,
+  "p_rotate": 0.09695152423788106,
+  "p_nn_rotate": 0.239880059970015,
+  "nn_chance_rotate": 0.4981547288359788
+ },
+ "P1 word parts": {
+  "r": 0.03283472288479199,
+  "nn": 0.5066077441077441,
+  "p_permute": 0.296351824087956,
+  "p_nn_permute": 0.22438780609695153,
+  "nn_chance_permute": 0.4986430796055796,
+  "p_rotate": 0.2898550724637681,
+  "p_nn_rotate": 0.21639180409795103,
+  "nn_chance_rotate": 0.4974849146224146
+ },
+ "P2 words": {
+  "n_pages": 85,
+  "variables": [
+   "root fibrous",
+   "root tap",
+   "root bulb",
+   "leaf entire",
+   "leaf lobed",
+   "leaf divided",
+   "flowers several",
+   "flower blue",
+   "flower red",
+   "stems several",
+   "root painted",
+   "blue paint",
+   "red paint"
+  ],
+  "units": 185,
+  "hits": 8,
+  "max_z": 3.7048192951743997,
+  "p_hits_permute": 0.3373253493013972,
+  "p_max_permute": 0.6107784431137725,
+  "null_hits_mean_permute": 6.548,
+  "p_hits_rotate": 0.38323353293413176,
+  "p_max_rotate": 0.5888223552894212,
+  "null_hits_mean_rotate": 6.794,
+  "top": [
+   [
+    3.7,
+    "root fibrous",
+    "dchor",
+    10,
+    4.1,
+    19,
+    18
+   ],
+   [
+    -3.51,
+    "root painted",
+    "cheey",
+    3,
+    7.5,
+    64,
+    10
+   ],
+   [
+    -3.36,
+    "blue paint",
+    "sheol",
+    0,
+    4.2,
+    51,
+    7
+   ],
+   [
+    3.23,
+    "stems several",
+    "okchy",
+    6,
+    2.1,
+    16,
+    11
+   ],
+   [
+    -3.18,
+    "root painted",
+    "dam",
+    11,
+    16.6,
+    64,
+    22
+   ],
+   [
+    3.17,
+    "root fibrous",
+    "qokor",
+    5,
+    1.6,
+    19,
+    7
+   ],
+   [
+    3.08,
+    "leaf lobed",
+    "dchy",
+    8,
+    3.4,
+    16,
+    18
+   ],
+   [
+    3.06,
+    "leaf lobed",
+    "tol",
+    4,
+    1.1,
+    16,
+    6
+   ],
+   [
+    2.99,
+    "leaf lobed",
+    "ar",
+    7,
+    2.9,
+    16,
+    15
+   ],
+   [
+    -2.96,
+    "root tap",
+    "chor",
+    4,
+    7.7,
+    10,
+    64
+   ],
+   [
+    2.95,
+    "root tap",
+    "shan",
+    3,
+    0.7,
+    10,
+    6
+   ],
+   [
+    -2.88,
+    "red paint",
+    "pchor",
+    0,
+    3.4,
+    48,
+    6
+   ]
+  ]
+ },
+ "P2 cores": {
+  "n_pages": 85,
+  "variables": [
+   "root fibrous",
+   "root tap",
+   "root bulb",
+   "leaf entire",
+   "leaf lobed",
+   "leaf divided",
+   "flowers several",
+   "flower blue",
+   "flower red",
+   "stems several",
+   "root painted",
+   "blue paint",
+   "red paint"
+  ],
+  "units": 58,
+  "hits": 1,
+  "max_z": 3.2272758698799735,
+  "p_hits_permute": 0.846307385229541,
+  "p_max_permute": 0.6586826347305389,
+  "null_hits_mean_permute": 1.888,
+  "p_hits_rotate": 0.8363273453093812,
+  "p_max_rotate": 0.6646706586826348,
+  "null_hits_mean_rotate": 1.866,
+  "top": [
+   [
+    -3.23,
+    "red paint",
+    "chke",
+    2,
+    7.3,
+    48,
+    13
+   ],
+   [
+    2.97,
+    "root bulb",
+    "chtch",
+    5,
+    1.7,
+    10,
+    14
+   ],
+   [
+    2.95,
+    "root bulb",
+    "shkch",
+    3,
+    0.7,
+    10,
+    6
+   ],
+   [
+    -2.63,
+    "root painted",
+    "kshe",
+    6,
+    9.8,
+    64,
+    13
+   ],
+   [
+    2.6,
+    "root bulb",
+    "chpch",
+    3,
+    0.8,
+    10,
+    7
+   ],
+   [
+    -2.56,
+    "blue paint",
+    "cphe",
+    1,
+    4.2,
+    51,
+    7
+   ],
+   [
+    2.55,
+    "leaf divided",
+    "ee",
+    5,
+    2.0,
+    11,
+    15
+   ],
+   [
+    -2.49,
+    "root painted",
+    "p",
+    20,
+    24.8,
+    64,
+    33
+   ],
+   [
+    2.43,
+    "leaf entire",
+    "fch",
+    11,
+    6.7,
+    35,
+    16
+   ],
+   [
+    2.34,
+    "flower blue",
+    "chpch",
+    6,
+    3.0,
+    37,
+    7
+   ],
+   [
+    2.31,
+    "root tap",
+    "psh",
+    3,
+    1.0,
+    10,
+    8
+   ],
+   [
+    2.31,
+    "root bulb",
+    "ckhe",
+    3,
+    1.0,
+    10,
+    8
+   ]
+  ]
+ }
+}

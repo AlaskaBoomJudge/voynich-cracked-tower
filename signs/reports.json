@@ -1,0 +1,1976 @@
+[
+ {
+  "findings": [
+   {
+    "claim": "HISTORY. The people who cut the alphabet never agreed on what one letter is, and the cut has swung between 'whole signs' and 'pen strokes'. First Study Group (Friedman, 1940s): ch=T, sh=S, cth=HZ, in=N, iin=M, so mostly whole signs. Bennett (1976): ch=CT, sh=ET, cth=CHT, but iin=M. Currier (1970s, talk in 1976): ch=S, sh=Z, cth=Q, in=N, iin=M, 36 signs. Frogguy (Jacques Guy, 1991): strokes, ch=ct, sh=c't, cth=cqpt, iin=iiv, k and t as two parts each (lp, qp). EVA (Landini and Zandbergen, 1990s, with Guy's advice): ch, sh, cth, iin spelled out so older files can be converted into it. v101 (Glen Claston, a few years later): stroke groups that look like one sign get one code.",
+    "status": "solid",
+    "evidence": "Conversion table of all five older systems plus Zandbergen's history page. For k/t in Frogguy, Guy's tutorial gives Currier F=lp and P=qp; that these are EVA k and t is my reading of the Currier table. I found no page describing a Second Study Group alphabet.",
+    "source": "http://www.voynich.nu/transcr.html ; https://ic.unicamp.br/~stolfi/voynich/alphabet-gabriel/eva.htm ; https://voynich.nu/hist/guy/tutorial.html"
+   },
+   {
+    "claim": "EVA was declared a typing aid by its own maker, not a list of letters. Guy said the same of Frogguy. Currier was the one who claimed to aim at real letters, and he admitted it was judgement.",
+    "status": "solid",
+    "evidence": "Zandbergen: Eva 'is not attempting to identify semantic units in the text'; deciding which combinations are units is left to later analysts. By paraphrase: Guy says we cannot be certain what a Voynich letter is, so his symbols are probable letters or parts of letters; Currier says he kept as far as possible to letters in their own right; Pelling calls EVA partly stroke-based and unparsed. I found no such statement by Claston himself, only Zandbergen's description of his aim.",
+    "source": "http://www.voynich.nu/transcr.html ; https://voynich.nu/hist/guy/tutorial.html ; http://www.voynich.nu/extra/curr_main.html ; https://ciphermysteries.com/2017/06/02/voynichese-task-2-parsing-voynichese-tokens"
+   },
+   {
+    "claim": "TABLE 1, letters far more predictable than language: SURVIVES every alphabet if the languages get the same treatment, but the SIZE depends on the alphabet. If only the Voynich pairs are joined, most of the gap closes.",
+    "status": "solid",
+    "evidence": "Uncertainty about the next sign in bits, Voynich against the range of Latin (Pliny and Caesar), Italian and German treated alike. EVA 2.11 v 3.17-3.35; ch/sh/benched joined 2.23 v 3.32-3.53; Currier 2.34 v 3.47-3.70; plus ee/aiin 2.47 v 3.54-3.79; strokes 1.72 v 2.21-2.29; k=t ch=sh 2.09 v 3.09-3.25; pairs 2.47 v 3.44-3.67; everything joined 2.78 v 3.64-3.87. Against languages in plain letters, the all-joined Voynich inside words is 3.01 v 2.99 German and 3.03 Italian. The IT transcription gives the same to 0.01.",
+    "source": "own count, recount.py, table.txt"
+   },
+   {
+    "claim": "The alphabet-proof form of that result: a Voynich word holds less information than a word of real text, and no way of cutting letters changes that.",
+    "status": "solid",
+    "evidence": "Bits to spell one word with a learning model, 15,900 words each: Voynich 12.1-12.4 in every alphabet that loses nothing (11.2 if k=t, ch=sh, p=f). Italian 13.5, German 14.3-14.5, Caesar 15.0, Pliny 16.7 (strokes 14.1-17.5). So the gap is about 10 to 27%, much milder than 'far more predictable' suggests. Latin in the Naibbe cipher gives 11.6 and the self-copying program 12.4, so this does not choose between cipher and filler.",
+    "source": "own count, extra.py section 1"
+   },
+   {
+    "claim": "You cannot rescue plain letter-for-letter language just by joining signs: fixing the predictability breaks the word length.",
+    "status": "likely",
+    "evidence": "Joining the commonest neighbours step by step, the Voynich reaches plain Italian and German predictability (3.2) only after about 30 joins. By then words average 2.5 signs, against 5.1-5.9 letters in plain language, and there are about 39 effective signs. That would suit syllables, abbreviations or a many-signs-per-letter cipher better than simple letters.",
+    "source": "own count, extra.py section 2"
+   },
+   {
+    "claim": "TABLE 2, 'short, even word lengths'. EVEN survives every alphabet. SHORT is weak. The 'coin-toss' (binomial) length curve is good in letter-like alphabets and fails in strokes.",
+    "status": "solid",
+    "evidence": "Spread over average for different words: Voynich 0.27-0.30, languages 0.30-0.36, always lower but not by much. Running words average 5.0 EVA letters, German 5.1, so not short; different words 6.4 v 7.8-8.1. Stolfi's fair-coin curve misplaces 2.6% of words in his ch/sh/benched alphabet, 2.3% with ee/aiin joined, 3.9% EVA, 5.7-5.9% Currier and pairs, 8.1% all joined, 14% strokes. Languages miss it by 8-20%.",
+    "source": "own count, table.txt, extra2.txt; Stolfi's counting rule: https://mail.voynich.nu/hist/stolfi/word-length-distr.html"
+   },
+   {
+    "claim": "TABLE 3, 'about 20 letters': ARTEFACT of the alphabet. It is a choice, not a finding.",
+    "status": "solid",
+    "evidence": "Signs needed to cover 99% of the text: strokes 13, EVA 16, k=t etc 16, ch/sh joined 19, Currier 22, pairs 24, plus ee/aiin 25, all joined 33. Plain Latin and Italian 20, German 25.",
+    "source": "own count, table.txt"
+   },
+   {
+    "claim": "TABLE 4, signs keep fixed places inside words: SURVIVES all alphabets as an ordering rule, but 'each word fits one line-up of slots' fails for strokes.",
+    "status": "solid",
+    "evidence": "Of pairs of different signs in one word, 86-89% stand in their usual order (strokes 78%); languages treated alike 61-76% (strokes 57-62%); mixed-up words 53-60%. Words fitting a single fixed line-up: 49-65% v 4-33% in languages, but strokes 10% v 9-15%, no difference.",
+    "source": "own count, table.txt"
+   },
+   {
+    "claim": "TABLE 5, weak word order: SURVIVES, and is nearly independent of the alphabet because joining letters does not change which words are the same.",
+    "status": "solid",
+    "evidence": "What a word tells about the next (300 commonest words, chance removed): Voynich 0.15 bits (0.17 with k=t, ch=sh, p=f), Latin 0.22-0.25, German 0.39, Italian 0.53. Against Latin the gap is modest.",
+    "source": "own count, table.txt"
+   },
+   {
+    "claim": "TABLE 6, end of a word tied to the start of the next, stopping at the line end: SURVIVES all alphabets, but the lead over language shrinks as signs are joined.",
+    "status": "solid",
+    "evidence": "Inside lines 0.18 bits in EVA, 0.12 strokes, 0.19-0.21 the rest; same-treated languages 0.02-0.06 in EVA and 0.06-0.16 when all joined. So 3 to 9 times language becomes 1.3 to 3.6 times. Over the line end 0.000-0.006, never clearly above chance (z 2.0 or less in both transcriptions). The language line breaks here are artificial, so they are no test of the line-end part.",
+    "source": "own count, table.txt"
+   },
+   {
+    "claim": "TABLE 7, doubled and look-alike neighbours: SURVIVES all alphabets.",
+    "status": "solid",
+    "evidence": "Same word twice running: 1.26-1.31 times chance (IT 1.32-1.37), languages 0.05 or less. Look-alike neighbours (one sign different): 1.26-1.44 times chance, languages 0.49-0.98. If k=t, ch=sh, p=f, exact doubles rise from 0.9% to 1.3% of neighbours.",
+    "source": "own count, table.txt"
+   },
+   {
+    "claim": "TABLE 8, line starts avoid the sign above: SURVIVES for whole signs, much WEAKER for pen strokes. The habit works on whole signs, not on the first stroke.",
+    "status": "solid",
+    "evidence": "Seen over expected 0.49-0.55 in all letter alphabets, both transcriptions (resampled pages 0.43-0.62); strokes 0.83 (still z -14), because e, ch, o, a, y, d and s all start with the same curve. Languages 0.94-1.15.",
+    "source": "own count, table.txt, extra.txt"
+   },
+   {
+    "claim": "TABLE 9, no bare k/t after a drawing: SURVIVES all alphabets, but is too narrow. After a drawing nearly all of q, l, r, k, t, p and f fall away together, and a drops; y, s and d fill in.",
+    "status": "solid",
+    "evidence": "First sign after a drawing, seen/expected, ZL (IT): k 1/27 (1/26), t 1/14 (1/14), l 4/33 (3/33), r 2/12 (4/11), q 24/118 (27/123), a 17/43 (17/42), p 0/4; against y 108/25 (112/24), s 71/17 (67/18), d 129/62 (133/66). The likeness of l, r and k here may already be in the project's own notes; I did not search them all.",
+    "source": "own count, extra.txt section 6, extra2.txt"
+   },
+   {
+    "claim": "TABLE 10, scribal dialects A and B differ: SURVIVES all alphabets, also on plant pages alone, but the size triples with the alphabet.",
+    "status": "solid",
+    "evidence": "Distance between A and B sign counts 0.016 EVA, 0.018 ch/sh joined, 0.022 ee/aiin joined, 0.044 pairs, 0.054 all joined, 0.005 strokes; always beyond 100 shuffles of pages. Leaving a page out, its dialect is guessed right 91% (EVA) to 99% (pairs). Much of the difference sits in pairs such as dy (1.9% v 6.3%) and in lone o. Scribes 2 and 3 differ far less (0.005-0.011).",
+    "source": "own count, table.txt, zl.txt"
+   },
+   {
+    "claim": "SECOND LOOK 1: 'no language writes the same letter three times running, so this is not letters' rests on EVA alone.",
+    "status": "solid",
+    "evidence": "Words with the same sign twice running: EVA 24.8%, Currier 12.8%, with ee and aiin joined 0.4%. Three times running: 1.5%, 1.0%, 0.00%. Latin 8.1% and 0.07%. If ee, eee and iin are single signs, there is nothing to explain.",
+    "source": "own count, extra.txt section 3"
+   },
+   {
+    "claim": "SECOND LOOK 2: 'a, o, e, y are the vowels' depends partly on the alphabet.",
+    "status": "likely",
+    "evidence": "The usual vowel-finding rule gives o h a y n (EVA), o a e y n (ch/sh joined), o a e y (Currier), o y a e ee aiin ain (chunks) and nonsense such as k and t when all is joined. Only a, o are named in seven of the eight cuts; strokes cannot say. The same rule finds i e u a o in Latin, so it works on real letters.",
+    "source": "own count, extra.txt section 4"
+   },
+   {
+    "claim": "SECOND LOOK 3: 'too predictable to be a cipher or language' was judged with one EVA sign or one Currier sign as one letter. It rules out one sign for one letter; it does not rule out several signs for one letter.",
+    "status": "likely",
+    "evidence": "Lindemann and Bowern's abstract says changing how glyphs are composed is not enough to match languages; my same-treatment table agrees. But joining only the Voynich pairs does reach plain Italian/German, and Naibbe-ciphered Latin matches the Voynich h2 and sign order closely under all eight alphabets (2.08 v 2.11 in EVA, 2.76 v 2.78 all joined). Koen Gheuens also reports lifting the figure by joining groups.",
+    "source": "own count, extra.txt sections 1-2; https://arxiv.org/abs/2010.14697 ; https://www.voynich.ninja/thread-3408.html"
+   },
+   {
+    "claim": "SECOND LOOK 4: other ideas tied to one cut. (a) The binomial word length and the binary-code or number-system ideas built on it need a letter-like alphabet. (b) Readings of i, ii, iii as numerals or minims need iin to be split. (c) Letter-count matching to a 20-odd letter alphabet has no firm footing. (d) Any measure of how strongly A and B differ should be quoted with its alphabet.",
+    "status": "likely",
+    "evidence": "Follows from the counts above. (b) is reasoning about what the reading needs, not a test of it.",
+    "source": "own count and reasoning"
+   },
+   {
+    "claim": "ch and sh are treated as the same thing when a scribe avoids the sign above, though they are separate signs in EVA, Currier and most systems.",
+    "status": "likely",
+    "evidence": "ch over sh or the reverse at line starts: 4 seen, 16.7 expected (IT 4 v 16.3), p 0.001 or less, as strong as avoiding a true repeat (o over o 0.16, q over q 0.22). But q/t (16 v 41) and ch/s (9 v 22) are avoided too, so this is likeness, not proof of one letter. The project saw the ch/sh part earlier.",
+    "source": "own count, extra.txt section 5, extra2.txt"
+   },
+   {
+    "claim": "Whether k and t are one letter or two is undecided by these tests.",
+    "status": "undecided",
+    "evidence": "Setting k=t (with ch=sh, p=f) changes no main result by much, so nothing here needs them to differ, and nothing shows they are the same. At line starts k over t is 1 seen, 4.1-4.6 expected (p 0.03 and 0.05), too few to tell.",
+    "source": "own count, extra2.txt"
+   }
+  ],
+  "per_sign": [
+   {
+    "sign": "EVA ch",
+    "strokes": "two small curves joined by a bar",
+    "likely_origin": "not examined in this task",
+    "other_matches": "not examined in this task",
+    "one_letter": "Treated as one letter by the First Study Group and Currier, as two pieces by Bennett, Frogguy and EVA. Joining it changes no main result. One sign is the sensible working choice; my counts do not prove it.",
+    "confidence": "medium"
+   },
+   {
+    "sign": "EVA sh",
+    "strokes": "ch plus one plume above",
+    "likely_origin": "not examined in this task",
+    "other_matches": "not examined in this task",
+    "one_letter": "One sign like ch. At line starts scribes avoid sh under ch as if it were a repeat (4 seen, about 17 expected), so it may be a variant of ch; q/t and ch/s are avoided too, so not proven.",
+    "confidence": "medium"
+   },
+   {
+    "sign": "EVA aiin / ain / iin",
+    "strokes": "a, then one to three short slanted strokes, the last with an upward flourish",
+    "likely_origin": "not examined in this task",
+    "other_matches": "not examined in this task",
+    "one_letter": "The iin part behaves as one unit: n follows i 98% of the time, and nearly all runs of i start after a (about 95%). Whether a belongs to it is open: a is followed by i only 49% of the time, otherwise mostly by r, l or m. Currier, the First Study Group and Bennett all wrote a + M.",
+    "confidence": "medium"
+   },
+   {
+    "sign": "EVA ee / eee",
+    "strokes": "two or three small curves in a row",
+    "likely_origin": "not examined in this task",
+    "other_matches": "not examined in this task",
+    "one_letter": "Undecided. Runs of one 8,960, two 3,872, three 341, four 6. Taken as single signs, the odd triple letters disappear; no older alphabet in the table I read does so.",
+    "confidence": "low"
+   },
+   {
+    "sign": "EVA qo",
+    "strokes": "q head and leg, then a closed o",
+    "likely_origin": "not examined in this task",
+    "other_matches": "not examined in this task",
+    "one_letter": "Undecided. q is followed by o 97.8% of the time, but that proves little: Latin q is followed by u every time and is still two letters.",
+    "confidence": "low"
+   },
+   {
+    "sign": "EVA cth / ckh / cph / cfh",
+    "strokes": "ch with a tall sign standing through its bar",
+    "likely_origin": "not examined in this task",
+    "other_matches": "not examined in this task",
+    "one_letter": "After a drawing cth is as common as elsewhere (12 seen, 11 expected; IT 14 v 12), as ch is, while bare t nearly vanishes (1 v 14). So cth does not count as 'starting with t'; it goes with the ch family or stands as its own sign. ckh is too rare to say (2 v 4).",
+    "confidence": "medium"
+   },
+   {
+    "sign": "EVA k and t",
+    "strokes": "two tall legs with a loop at top right; t adds a second loop at top left and a joining bar",
+    "likely_origin": "not examined in this task",
+    "other_matches": "not examined in this task",
+    "one_letter": "Undecided. No main result changes much if they are made equal. All the systems I read write them differently.",
+    "confidence": "low"
+   }
+  ],
+  "files": [
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/what_depends/table.txt",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/what_depends/recount.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/what_depends/recount_ZL.json",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/what_depends/recount_IT.json",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/what_depends/extra.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/what_depends/extra.txt",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/what_depends/extra2.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/what_depends/extra2.txt",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/what_depends/zl.txt",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/what_depends/it.txt"
+  ],
+  "problems": [
+   "I looked at no page photos. Origins of the shapes and other-script matches were outside this task and are left blank. Stroke descriptions come from the project notes and usual accounts; the stroke spellings are my own rough cut, and another cut would give other numbers.",
+   "'Treated the same way' for languages means joining the same number of commonest letter pairs, making c=t, n=u, f=s equal, and a rough stroke spelling of book-hand letters. For the languages the Currier column is simply 14 joins and the ch/sh column 6 joins. Other choices are possible.",
+   "The verdict rules were written before the first run and are in recount.py, but I applied them with judgement: several results marked 'survives' also change size. The follow-ups in extra.py and extra2.py were chosen after seeing the first table.",
+   "The Italian (18,908 words) and Caesar (15,910) texts are shorter than the Voynich (34,163). Predictability, bits per word and sign order were redone at 15,900 words each; the other measures were not. The Italian is a modern text and the German is from the 17th century; no 15th-century text was included here.",
+   "The line starts test compared about 45 sign pairs. The ch/sh, q/t and ch/s results are strong enough to stand that; weaker ones are not.",
+   "History sources were read through a tool that summarises pages, so wording should be checked before quoting. I could not read Lindemann and Bowern's full paper (too large), only its abstract, so their own table of alphabets is not reported. Bennett's book, Currier's original print and Claston's notes were not seen directly.",
+   "The Voynich counts mix dialects A and B and all scribes, except where stated."
+  ],
+  "surprises": [
+   "After a drawing the gap is not only k and t: words starting with l, r, q, p and f nearly vanish too. The rule looks like 'start with y, s, d, o or ch', and cth counts as a ch-type sign, not a t-type sign.",
+   "The famous low letter predictability shrinks to 10-27% fewer bits per word than real texts once measured in a way the alphabet cannot affect.",
+   "Joining only the Voynich's own common pairs makes the inside of words as unpredictable as plain Italian or German, but the words become about three signs long.",
+   "Tripled letters, often held against a language, disappear if ee, eee and aiin are single signs.",
+   "Latin in the Naibbe cipher tracks the Voynich closely in predictability and sign order under all eight alphabets, so changing the alphabet does not separate them.",
+   "The strong habit of not repeating the sign above works on whole signs and barely on first strokes, which suggests the scribes thought in signs, not strokes."
+  ]
+ },
+ {
+  "findings": [
+   {
+    "claim": "Most Voynich signs are built from two starting strokes, a small open curve (EVA e) or a short slanted stroke (EVA i), plus a small set of finishing strokes. Three endings occur on both starts: plume (s on the curve, r on the slant), big sweep (b, n), loop with tail (g, m). d and l look like a fourth pair, but fit less well.",
+    "status": "solid",
+    "evidence": "Seen on enlarged cut-outs, 6 each of s, r, n, m, d and l (scribes 2 and 3), 3 of b and 4 of g. The foot of s is a c-curve, the foot of r is a thick slanted stroke. b is an e with the same sweep as n. d and l are weaker: the loop of d closes back into the curve, while l crosses itself and ends in a thin tail.",
+    "source": "own look, signs.png sections 1 to 3. The idea itself is not new; I did not trace who said it first"
+   },
+   {
+    "claim": "k and t are two clearly separate shapes, with no in-between forms. t is k with the crossbar carried left into a loop.",
+    "status": "solid",
+    "evidence": "I measured how far the ink sticks out to the left of the left leg, in line spacings. 74 of 80 k lie between -0.05 and 0.10, and 43 of 47 t lie between 0.15 and 0.35. The 9 that fell on the wrong side of the cut were all viewed: 8 are bad cut-outs or have a neighbour's ink attached, 1 labelled t looks like a k. On f57v the row holds both k (place 7) and t (place 11), and all four copies agree.",
+    "source": "own count (meas.py) and own look"
+   },
+   {
+    "claim": "In the single-sign lists, f and p stand in for each other, unlike k and t.",
+    "status": "likely",
+    "evidence": "In the 17-sign row of f57v, place 9 is f, f, p, p in the four copies. This is one place on one page, so it could also be a copying slip. On f49v the run f/p, o, r/@192, y, e, @140 comes three times, opening with f, p, p, but the first sign there is faded and may already be a p.",
+    "source": "own look, lists.png A and C. The f, f, p, p change was already noticed on a forum, where Stolfi calls the differences between copies unintentional: https://www.voynich.ninja/printthread.php?tid=4836"
+   },
+   {
+    "claim": "On f57v 'aiin' is one item among single signs, and the transcription is right.",
+    "status": "solid",
+    "evidence": "In the innermost circle (transcription line 5) the order is o v l r m [aiin] d @170 c f r y l k x l r @171. Roughly 12 to 20 photo pixels separate the items, against about 0 to 3 between the strokes inside aiin. I see a curve, a very faint right side of a, two slanted strokes, then n. The faint part means 'ain' cannot be fully excluded.",
+    "source": "own look at 24x enlargement, lists.png B"
+   },
+   {
+    "claim": "That 'aiin' stands as one item on f57v proves it is one letter.",
+    "status": "undecided",
+    "evidence": "The same circle also holds ar, dar, teodar, otodal, sheky and oteeody, so it is not a pure list of letters. aiin is also a common free-standing word (504 times in my count of the ZL text). It could be a letter or simply a short word. In its favour, it is the only multi-stroke group among the first 18 items, and 'air' stands the same way in the f66r column.",
+    "source": "own look and own count"
+   },
+   {
+    "claim": "As pen work, ain and aiin are rows of loose strokes, not one drawn shape.",
+    "status": "solid",
+    "evidence": "Of 24 aligned copies of the word aiin, 12 fell into exactly 4 ink pieces (a, i, i, n) and 4 into 5; only 8 had fewer. Loose strokes do not rule out one letter: an m in many book hands is also loose strokes.",
+    "source": "own count, simple ink-piece count"
+   },
+   {
+    "claim": "ch is drawn as one shape: a curve with a long top bar and a second small curve hanging from the bar. ee has no bar and is two loose curves.",
+    "status": "likely",
+    "evidence": "All ch viewed at high enlargement show the bar joining the two curves. 135 of 146 ch cut-outs were one connected piece, but that number is biased, because the cut-outs came from words where each sign was already one piece.",
+    "source": "own look and own count"
+   },
+   {
+    "claim": "The lists do not treat ch as one letter; if anything they show its left half alone.",
+    "status": "undecided",
+    "evidence": "ch never stands alone in the f57v circle of 17, on f49v or in the f66r column. A curve with a long bar, like the left half of ch (EVA c), stands alone in all four copies of the 17-sign row, once in the inner circle of f57v and once on f66r, each time next to other odd signs. sh does stand alone, twice on f66r.",
+    "source": "own look, lists.png"
+   },
+   {
+    "claim": "sh is ch plus one added plume.",
+    "status": "solid",
+    "evidence": "In 42 of 81 sh cut-outs the plume is a separate piece of ink, in 39 it touches the ch. Its place along the bar varies.",
+    "source": "own count and own look"
+   },
+   {
+    "claim": "cth, ckh, cph and cfh are a ch whose long bar runs through a tall sign. Whether each is one letter or two written on top of each other cannot be read from the shape.",
+    "status": "undecided",
+    "evidence": "The bar passes through the legs in all 17 examples kept (5 ckh, 5 cth, 4 cph, 3 cfh). None of the four stands alone in the lists viewed.",
+    "source": "own look"
+   },
+   {
+    "claim": "qo is two signs that nearly always go together.",
+    "status": "likely",
+    "evidence": "q is followed by o in 5,277 of 5,425 cases (97%). The o is a normal separate o; the bar of q often reaches and touches it. q never stands alone in the lists viewed.",
+    "source": "own count on the ZL text and own look"
+   },
+   {
+    "claim": "The transcription of the lists on f57v, f49v and f66r is right in number and order.",
+    "status": "solid",
+    "evidence": "17 signs x 4 on f57v, 26 on f49v and 34 on f66r all match the ZL transcription. Doubts on single signs: f66r sign 9 (given as @169) is too faded to name and does not look like @169 on f57v; f49v sign 3 (r) has a dark curved foot and could be s; f49v sign 1 (f) could be p; f57v inner circle sign 11 may be r or s; sign 22 (a or unsure in ZL) looks like y. The IT transcription reads p, not f, in no copy that I read as f, but gives k for m in several copies, where I see m.",
+    "source": "own look against ZL3b-n.txt and IT2a-n.txt"
+   },
+   {
+    "claim": "The 17-sign row is a plain alphabet.",
+    "status": "unlikely",
+    "evidence": "The sign r appears twice in the row (places 4 and 12), with the same slanted foot in both places in nearly all copies. The very common a, e, n, i, q, s, ch and sh are missing, while five odd signs are present.",
+    "source": "own look, lists.png A"
+   },
+   {
+    "claim": "The shapes point to one earlier script as the model.",
+    "status": "undecided",
+    "evidence": "I did not compare other scripts in this step. The shapes are so simple (curve, short stroke, loop, 9, 8, 4, 2) that a likeness to Latin letters, abbreviation marks or numerals proves little by itself. A reference page also says some signs resemble Latin letters, medieval abbreviations and the numerals 2, 4, 8 and 9, and that the tall signs are not typical abbreviation signs.",
+    "source": "https://www.voynich.nu/writing.html (their claim, read through a page summary)"
+   }
+  ],
+  "per_sign": [
+   {
+    "sign": "e",
+    "strokes": "One stroke. From upper right, round to the left and down, ending lower right. Thick at lower left, thin at the ends.",
+    "likely_origin": "not tested here; looks like Latin c",
+    "other_matches": "very many scripts have a small c shape; worthless as evidence alone",
+    "one_letter": "yes as a stroke unit",
+    "confidence": "high"
+   },
+   {
+    "sign": "i",
+    "strokes": "One short slanted stroke, top left to bottom right, thick all along, often a tiny foot tick.",
+    "likely_origin": "not tested; looks like a Latin minim",
+    "other_matches": "any pen script",
+    "one_letter": "undecided: never alone in the lists, may be only a part of ain/aiin/n",
+    "confidence": "medium"
+   },
+   {
+    "sign": "c",
+    "strokes": "The e curve with a long flat bar to the right at the top.",
+    "likely_origin": "left half of ch",
+    "other_matches": "many",
+    "one_letter": "stands alone in the f57v row (all 4 copies), in the inner circle and once on f66r; rare",
+    "confidence": "medium"
+   },
+   {
+    "sign": "ee",
+    "strokes": "Two e curves side by side, usually not touching, no shared bar.",
+    "likely_origin": "none, two e",
+    "other_matches": "not applicable",
+    "one_letter": "drawn as two; never found alone in the lists, so undecided as a letter",
+    "confidence": "medium"
+   },
+   {
+    "sign": "a",
+    "strokes": "The e curve, then a thick slanted stroke that closes it on the right.",
+    "likely_origin": "not tested; looks like Latin a",
+    "other_matches": "common in Latin book hands",
+    "one_letter": "one joined shape, but never clearly alone in the lists",
+    "confidence": "medium"
+   },
+   {
+    "sign": "o",
+    "strokes": "The left curve, then a right curve that closes it; a small corner or gap at the top shows in some.",
+    "likely_origin": "not tested; looks like Latin o or a zero",
+    "other_matches": "nearly every script",
+    "one_letter": "yes, often stands alone",
+    "confidence": "high"
+   },
+   {
+    "sign": "y",
+    "strokes": "The e curve at upper left, then a stroke over the top and down in a long thinning tail to lower left.",
+    "likely_origin": "not tested; looks like the 9-shaped Latin abbreviation or the numeral 9",
+    "other_matches": "numeral 9, letter g or q forms in several hands",
+    "one_letter": "yes, often stands alone",
+    "confidence": "high"
+   },
+   {
+    "sign": "s",
+    "strokes": "Curved foot like e, then a thin plume rising right and swinging back to the left.",
+    "likely_origin": "not tested; looks a bit like a 2",
+    "other_matches": "numeral 2, z and r forms",
+    "one_letter": "yes, stands alone",
+    "confidence": "high"
+   },
+   {
+    "sign": "r",
+    "strokes": "Thick slanted foot like i, then the same thin plume starting from its upper part.",
+    "likely_origin": "not tested; looks like a 2 or a round r",
+    "other_matches": "numeral 2, round r",
+    "one_letter": "yes, stands alone; differs from s only in the foot",
+    "confidence": "high"
+   },
+   {
+    "sign": "n",
+    "strokes": "Slanted stroke that turns at the foot, then sweeps right, up and back over to the left, thinning.",
+    "likely_origin": "not tested; looks like a last minim with a flourish",
+    "other_matches": "final minims with a flourish exist in many Latin hands",
+    "one_letter": "undecided: never clearly alone in the lists, may be the ending of ain/aiin",
+    "confidence": "medium"
+   },
+   {
+    "sign": "b",
+    "strokes": "The e curve with the big sweep of n. Rare, mostly after two or three e.",
+    "likely_origin": "the curve partner of n",
+    "other_matches": "not tested",
+    "one_letter": "probably an ending form, undecided",
+    "confidence": "low"
+   },
+   {
+    "sign": "m",
+    "strokes": "Slanted stroke, then a thin line up into a small loop and down in a long tail to the left. On f57v the tail is a long flat line.",
+    "likely_origin": "not tested",
+    "other_matches": "Latin abbreviation endings look alike; not checked",
+    "one_letter": "yes, stands alone on f57v",
+    "confidence": "medium"
+   },
+   {
+    "sign": "g",
+    "strokes": "The e curve with the same loop and tail as m.",
+    "likely_origin": "the curve partner of m",
+    "other_matches": "resembles d with a tail",
+    "one_letter": "undecided, rare",
+    "confidence": "low"
+   },
+   {
+    "sign": "d",
+    "strokes": "The e curve below, then a stroke up into a small upper loop and back, making an 8. The upper loop is sometimes open or filled with ink.",
+    "likely_origin": "not tested; looks like the numeral 8 or a looped d",
+    "other_matches": "numeral 8, looped Latin d, several other scripts",
+    "one_letter": "yes, often stands alone",
+    "confidence": "high"
+   },
+   {
+    "sign": "l",
+    "strokes": "Thick slanted stroke with a loop on top that returns and crosses it, ending in a thin tail to lower left.",
+    "likely_origin": "not tested",
+    "other_matches": "resembles some loop signs and an early 4; not checked",
+    "one_letter": "yes, stands alone",
+    "confidence": "high"
+   },
+   {
+    "sign": "q",
+    "strokes": "Closed narrow triangle at the left, bar to the right, long straight leg down. Like a 4.",
+    "likely_origin": "not tested; looks like the numeral 4",
+    "other_matches": "numeral 4 and others",
+    "one_letter": "yes as a shape, but nearly tied to o (97%) and never alone in the lists",
+    "confidence": "medium"
+   },
+   {
+    "sign": "qo",
+    "strokes": "q and then a normal o; the bar of q often touches the o.",
+    "likely_origin": "two signs",
+    "other_matches": "not applicable",
+    "one_letter": "drawn as two; undecided whether read as one",
+    "confidence": "medium"
+   },
+   {
+    "sign": "k",
+    "strokes": "Straight left leg; a bar from it to the right, up round a loop, then down the right leg with a small foot tick. Pen order is inferred.",
+    "likely_origin": "not tested",
+    "other_matches": "not checked",
+    "one_letter": "yes, stands alone; own shape, clearly apart from t",
+    "confidence": "high"
+   },
+   {
+    "sign": "t",
+    "strokes": "As k, but the bar starts in a loop to the left of the left leg.",
+    "likely_origin": "k plus one loop",
+    "other_matches": "not checked",
+    "one_letter": "yes in the lists: k and t have separate places in the f57v row in all 4 copies",
+    "confidence": "high"
+   },
+   {
+    "sign": "f",
+    "strokes": "Long left leg; bar and right loop as in k, but the second line bends back left, crosses the leg and runs out in a flourish.",
+    "likely_origin": "a one-legged k",
+    "other_matches": "not checked",
+    "one_letter": "yes, but swaps with p in the f57v row",
+    "confidence": "medium"
+   },
+   {
+    "sign": "p",
+    "strokes": "As f, plus the loop at the left.",
+    "likely_origin": "f plus one loop",
+    "other_matches": "not checked",
+    "one_letter": "probably the same letter as f, shown at one place only",
+    "confidence": "medium"
+   },
+   {
+    "sign": "ch",
+    "strokes": "Curve with a long bar at the top, then a second small curve hanging from the end of the bar.",
+    "likely_origin": "two curves tied by a bar",
+    "other_matches": "joined cc or ct forms in Latin hands look alike; not checked",
+    "one_letter": "one joined shape, but never alone in the lists viewed; undecided",
+    "confidence": "medium"
+   },
+   {
+    "sign": "sh",
+    "strokes": "ch, then a plume above, about half the time a separate piece of ink.",
+    "likely_origin": "ch plus a mark",
+    "other_matches": "a mark over letters is common in Latin abbreviation; not checked",
+    "one_letter": "stands alone twice on f66r, so probably one item",
+    "confidence": "medium"
+   },
+   {
+    "sign": "ckh",
+    "strokes": "A ch whose long bar runs through both legs of k.",
+    "likely_origin": "ch and k combined",
+    "other_matches": "not checked",
+    "one_letter": "undecided",
+    "confidence": "low"
+   },
+   {
+    "sign": "cth",
+    "strokes": "A ch whose long bar runs through both legs of t.",
+    "likely_origin": "ch and t combined",
+    "other_matches": "not checked",
+    "one_letter": "undecided",
+    "confidence": "low"
+   },
+   {
+    "sign": "cph",
+    "strokes": "A ch whose bar runs through the single leg of p.",
+    "likely_origin": "ch and p combined",
+    "other_matches": "not checked",
+    "one_letter": "undecided",
+    "confidence": "low"
+   },
+   {
+    "sign": "cfh",
+    "strokes": "A ch whose bar runs through the single leg of f. Only 3 clean examples found.",
+    "likely_origin": "ch and f combined",
+    "other_matches": "not checked",
+    "one_letter": "undecided",
+    "confidence": "low"
+   },
+   {
+    "sign": "ain",
+    "strokes": "a, one loose slanted stroke, n.",
+    "likely_origin": "looks like Latin minim writing",
+    "other_matches": "any minim-based book hand",
+    "one_letter": "undecided; the related 'air' stands as one item on f66r",
+    "confidence": "low"
+   },
+   {
+    "sign": "aiin",
+    "strokes": "a, two loose slanted strokes, n.",
+    "likely_origin": "looks like Latin minim writing",
+    "other_matches": "any minim-based book hand",
+    "one_letter": "one item on f57v, but words stand in that circle too; undecided",
+    "confidence": "medium"
+   },
+   {
+    "sign": "x",
+    "strokes": "Flat bar on two spreading legs; the right leg has a foot.",
+    "likely_origin": "not tested",
+    "other_matches": "resembles Greek pi or a capital lambda with a bar",
+    "one_letter": "yes, stands alone many times in the lists, rare in text",
+    "confidence": "high"
+   },
+   {
+    "sign": "v",
+    "strokes": "A tent: thin rising stroke, thick falling stroke.",
+    "likely_origin": "not tested",
+    "other_matches": "numeral 7 in early forms, lambda, a caret",
+    "one_letter": "yes, mostly on f57v",
+    "confidence": "medium"
+   },
+   {
+    "sign": "j, u, z",
+    "strokes": "j: like d with a pointed foot. u: a with a raised end. z: bar with one leg. One example each.",
+    "likely_origin": "probably slips or variants",
+    "other_matches": "not checked",
+    "one_letter": "undecided",
+    "confidence": "none"
+   },
+   {
+    "sign": "@169, @170, @171, @172 (f57v)",
+    "strokes": "@169: angular base with a curl, joined to a tent. @170: bent stroke and a dot. @171: one-legged tall sign with two extra loops. @172: three arms.",
+    "likely_origin": "not tested",
+    "other_matches": "not checked",
+    "one_letter": "each stands as one item in all four copies of the row",
+    "confidence": "medium"
+   },
+   {
+    "sign": "@140, @164, @192 (f49v), @195 (f66r)",
+    "strokes": "@140: short hook. @164: S-like. @192: like a 2 with a separate foot. @195: stroke and dot.",
+    "likely_origin": "@192 may be a careless r (same place in the repeated run)",
+    "other_matches": "@192 looks like the numeral 2",
+    "one_letter": "undecided, blurred photos",
+    "confidence": "low"
+   }
+  ],
+  "files": [
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/catalogue/signs.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/catalogue/lists.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/catalogue/cuts.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/catalogue/build.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/catalogue/lists.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/catalogue/meas.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/catalogue/polar.py"
+  ],
+  "problems": [
+   "Fewer than 5 clean examples for q alone (3; five more with qo), cph (4), cfh (3), g (4), b (3), v (3), and one or two for j, u, z and the odd signs.",
+   "The common signs in signs.png come only from scribes 2 and 3 (f76 to f80 and f103 to f107). Scribe 1 is missing there because his sharp pages are faded or mostly drawings.",
+   "f57v, f49v and f66r exist only as 1400 px photos. Stroke order and pen lifts are inferred from thickness and joins, not seen directly.",
+   "The cut-outs of common signs come from words where the number of ink pieces equalled the number of signs, so counts of how often a sign is one piece are biased.",
+   "Two or three cut-outs in signs.png still carry a scrap of a neighbouring stroke (one cth, one cph, one p).",
+   "Question 1, the earlier writing the shapes may come from, was not researched in this step; the origin notes are only what the shapes look like.",
+   "I wrote only in my own folder. Some files inside the ASTRA folder (assumptions, levels) changed while I worked; I did not make those changes."
+  ],
+  "surprises": [
+   "In the 17-sign row of f57v the same place holds f, f, p, p, while k and t never swap. That fits f and p being one letter and k and t being two, but it rests on one place on one page.",
+   "On f49v a run of six signs comes back three times (f/p, o, r/@192, y, e, @140), so that margin list also repeats, a little like f57v.",
+   "The sign r stands twice in the 17-sign row, which speaks against a plain alphabet.",
+   "The left half of ch (EVA c, a curve with a long bar) stands alone in the lists, whole ch never does.",
+   "'air' stands as a single item in the f66r column, a second case like aiin on f57v."
+  ]
+ },
+ {
+  "findings": [
+   {
+    "claim": "Most of the low, common signs (o, a, e, i/n, d, y, l, r) need no exotic source. They look like ordinary Latin letters, numerals and abbreviation signs of about 1400-1450.",
+    "status": "likely",
+    "evidence": "I saw a picture chart of Central European Latin numerals labelled c. 1425 whose 4 (looped, crossing legs), 8, 9 and 2 have the shapes of EVA l, d, y and r. A second chart shows the manuscript's own quire numbers using the same looped 4, 8 and 9. Cappelli's introduction, which I read in rough scanned Italian text, describes a 9-shaped sign for con/cum on the line, a 2-shaped sign for ur/tur, usually raised, and a separate final sign used mostly for -is. The likeness in shape is good. That the maker actually copied these signs is inferred.",
+    "source": "Own look at https://voynichportal.com/wp-content/uploads/2017/10/CompareNumerals.png and https://voynichportal.com/wp-content/uploads/2018/04/NumeralsVMSGlyphs.png (J.K. Petersen); https://archive.org/stream/CappelliDizionarioDiAbbreviature/CappelliDizionarioDiAbbreviature_djvu.txt"
+   },
+   {
+    "claim": "The best single parallel found for the tall signs is not a letter but charter ornament. A document from Piacenza of 13 June 1172 has tall paired stems with a loop at the upper left and a bar across the feet, very like EVA t standing on a bench (cth).",
+    "status": "likely",
+    "evidence": "I looked at the plate extract. About eight tall paired stems rise from the first line, nearly all with an upper-left loop and a foot bar. By my reading they decorate the ordinary tall letters (long s, f, d, st) and carry no sound of their own. The 1929 Cappelli text dates the plate and places it at the monastery of S. Savino, with the original in the Parma state archive. Rene Zandbergen's page calls it a striking comparison and does not say who noticed it first. Caveats: it is about 230-265 years older than the vellum (1404-38), it has no matching right-hand loop like k and t, and I found no 15th-century example.",
+    "source": "Own look at https://voynich.nu/img/simil/capelli_gallows.jpg; https://www.voynich.nu/writing.html; plate IV text in the Cappelli link above"
+   },
+   {
+    "claim": "The gallows (k, t, p, f) have no proven source as letters of any alphabet.",
+    "status": "likely",
+    "evidence": "voynich.nu says they are not typical of medieval manuscripts or of abbreviation signs, and that none of the Tranchedino ciphers (1450-96) uses them. I saw none in the three cipher keys I looked at. In my shape test k, t and p had no close match in any of 22 scripts. Rival ideas, all unproven: the Latin 'Item' or '-tis' joined form (Petersen); a 'de' joined form from Spanish hands (Petersen, answering a claim by Janick and Tucker about 16th-century Mexican codices); a sign in a 9th-century Greek Ptolemy copy, Vat. gr. 1291 (the cusanusvoynich blog); abbreviations in Dresden P.33, about 1441 (Thomas Ernst, as relayed in a blog comment; I could not check it).",
+    "source": "https://www.voynich.nu/writing.html; https://voynichportal.com/2017/06/03/on-the-gallows/; https://voynichportal.com/2018/10/30/the-ligature-legacy/; https://cusanusvoynich.blogspot.com/2024/04/ptolemys-tablesgallows-glyphs.html; https://ciphermysteries.com/2025/07/12/towards-a-secret-history-of-voynichese-gallows; own test"
+   },
+   {
+    "claim": "The pair '4o' (EVA qo) has the most specific parallel of all: it appears as one sign in several northern Italian cipher keys from 1424 on, separate from plain 4.",
+    "status": "likely",
+    "evidence": "Reported by Nick Pelling, partly from Meister's 1902 book: Florence 1424, 4o = q; Modena 'In Milano' 1435, 4 = Q and 4o = Qua; Leonello d'Este 1440, 4 = null and 4o = quo; Tristano Sforza 1450, 4 = c and 4o = s; Orfeo da Ricavo 1455, 4 = b and 4o = u; a Ferrara name 1456, 4 = a and 4o = i. I did not see these keys myself. Limits: Petersen says 4o was also an abbreviation in alchemical and astrological books from the mid or later 14th century, and Cappelli lists 4 with a small raised ending for 'quarto modo'. So it does not prove a cipher.",
+    "source": "https://ciphermysteries.com/?p=2611; https://ciphermysteries.com/?p=3700; https://ciphermysteries.com/2011/06/28/milanese-enciphered-letters-call-for-help"
+   },
+   {
+    "claim": "In the text, qo behaves and looks like a joined pair.",
+    "status": "solid",
+    "evidence": "q is followed by o 97.7% of the time (5,236 cases, ZL transcription) and 97.6% (5,224, IT). In all 12 of the most typical q cut-outs the bar of the 4 runs into the o, and by eye the same holds for most of a random 36. The other 2.3% (mostly qe, qk, qc) show that q can stand without o.",
+    "source": "Own count (qo.py, paragraph text only) and own look (exemplars.png, sheet_q.png)"
+   },
+   {
+    "claim": "Northern Italian cipher keys share the numeral-like signs with the manuscript, but not its special ones.",
+    "status": "solid",
+    "evidence": "In the Mantua key of 1401 I saw 4, 9, a barred 8 and 2- and 3-like signs as extra vowels. In an undated Milan key of about 1450-55 I saw 4, 8, 9, 2, 7, o, y and q. In the Mantua key dated 1450 I saw mostly crosses, bars and carets. None of the three has a gallows or a bench. This covers three keys only.",
+    "source": "Own look at images linked from https://ciphermysteries.com/2016/07/06/fifteenth-century-cryptography (crema-1401.gif, milanese-cipher-part-1.jpg, mantua-cipher-part-1.jpg)"
+   },
+   {
+    "claim": "EVA m is the Latin ending sign for -ris/-tis/-cis, or at least drawn like it, and it stands where that sign stands.",
+    "status": "likely",
+    "evidence": "Petersen's cut-outs of the Latin sign (a small stem, then a loop with a descending tail) match my m cut-outs closely. Of the m's in paragraph text, 70.5% (662 of 939, ZL) and 71.4% (713 of 999, IT) are in the last word of a line. Line-end position could equally be a flourish or a line-filler, so the shape match does not fix a meaning.",
+    "source": "Own count and look (sheet_m.png); https://voynichportal.com/2018/06/07/lego-my-lego/ and its image SA-Ris-Tis-Cis.png"
+   },
+   {
+    "claim": "EVA y copies the Latin 9-sign (con- at the start, -us at the end).",
+    "status": "likely",
+    "evidence": "The shape fits. y ends a word 84.5% of the time and starts one 8.5% (ZL; 84.9% and 9.1% in IT), which are the two places the Latin sign is used. Against a literal reading: the Latin -us form is normally raised, while y sits on the line, and y is far too common to be only -us.",
+    "source": "Own count; Cappelli link above; https://voynichportal.com/2017/09/09/the-gang-of-four/"
+   },
+   {
+    "claim": "No foreign alphabet (Greek, Cyrillic, Glagolitic, Georgian, Armenian, Hebrew, Syriac, Coptic, Gothic, runes, Arabic, Ethiopic) fits the signs as a set better than scripts that cannot be the source.",
+    "status": "likely",
+    "evidence": "I compared 14 signs with letters of 22 scripts and took the best match in each (lower is better). Candidates: Cyrillic 1.80, Georgian capitals 1.90, Armenian 1.91, Latin 1.92, Hebrew 1.98, Greek 2.00, Glagolitic 2.01, Syriac 2.51. Scripts that cannot be the source: Burmese 1.80, Cherokee (1821) 1.89, Canadian syllabics (1840) 1.99. Weak test: modern printed fonts, not medieval hands, and bigger alphabets score better by luck.",
+    "source": "Own test (lookalike3.py, lookalike3.txt)"
+   },
+   {
+    "claim": "Likeness is cheap for the simple signs.",
+    "status": "solid",
+    "evidence": "Scripts out of 22 with a match under a loose cut-off of 1.6: o 18, d 13, e 8, y 3, l 3, r 3, ch 3, q 2; and s, k, t, p, m, sh none. So a match for o, 8 or c says nothing about origin. The 'none' for s, p, m and sh is less safe because their sample shapes were few or badly cut.",
+    "source": "Own test (lookalike3.txt)"
+   },
+   {
+    "claim": "The writing has been upside down all along (the user's joke).",
+    "status": "unlikely",
+    "evidence": "Turned 180 degrees, the signs match the 22 scripts about as well overall (2.06 against 2.03 upright), so the test cannot rule it out by itself. But numerals fit worse upside down (2.23 against 2.02), as do Hebrew and Cyrillic, and Latin is equal (1.93 against 1.92). The -is sign, the raised plume and the gallows with their loops at the top all make sense only the right way up.",
+    "source": "Own test"
+   },
+   {
+    "claim": "The tail on n and r is the Latin upswept flourish meaning 'letters left out here', and the i-strokes are ordinary minims.",
+    "status": "undecided",
+    "evidence": "Petersen argues the tail is a scribal omission sign. A German verse manuscript in his image, Heidelberg Hs. 1012 (about 1460 in his post), fills short lines with rows of red minims ending in a flourish, much like iin. That shows the shape was in use, once even as meaningless filler, but not what it does here.",
+    "source": "https://voynichportal.com/2017/02/12/voynich-glyph-structure/; own look at https://voynichportal.com/wp-content/uploads/2020/07/PaddingHeidHs1012b-1024x346.png; https://voynichportal.com/2020/07/31/medieval-padding/"
+   },
+   {
+    "claim": "The hand is 15th-century Italian humanist.",
+    "status": "undecided",
+    "evidence": "Sergio Toresella said so in 1995, and Lisa Fagin Davis is reported as seeing humanistic influence (I saw this only in search summaries). Against: Painter and Bowern (Yale, 2022) scored ten Latin-like signs against 52 manuscripts and found no single tradition. Shape alone came closest to Beneventan (southern Italy), and the link to Uncial was an artefact of missing serifs. They left out the gallows and benches. Forum members call several forms Gothic.",
+    "source": "https://www.voynich.nu/writing.html; https://ceur-ws.org/Vol-3313/paper11.pdf (read in full)"
+   },
+   {
+    "claim": "The mixture suggests a maker trained in ordinary Latin writing, with its abbreviations and the newer numerals, who then built the odd signs from a small kit of strokes.",
+    "status": "likely",
+    "evidence": "Common signs have Latin parallels, while the unusual ones share parts: the left head of t looks like the head of the 4-sign (q), t is k plus a loop, sh is ch plus a plume, and cth is t standing on ch. The numeral shapes fit the vellum date but were in use from the 14th to the early 16th century, so they do not narrow it. Place: 4o in cipher keys leans to northern Italy, while the numerals and abbreviations were used across Europe, southern Germany included. Mild lean to northern Italy, not proof.",
+    "source": "Own look at the cut-outs (exemplars.png, sheets.png) with the sources above"
+   },
+   {
+    "claim": "Fontana's and Hildegard's invented alphabets are not the source.",
+    "status": "likely",
+    "evidence": "In the Fontana page I saw (Italian, first half of the 15th century) nearly every sign is a circle with ticks or bars, a different system. In Hildegard's letters (12th century) I saw a few 9-, 2- and 3-like shapes, which come from the same Latin stock, and no gallows or benches. What Fontana does show is that an Italian of the right period invented a script from a stroke kit.",
+    "source": "Own look at FontanaIntroCipher-1024x288.png and LinguaIgnota.png in https://voynichportal.com/2020/07/20/fontanas-cipher-design/"
+   },
+   {
+    "claim": "Alchemical signs are the source.",
+    "status": "unlikely",
+    "evidence": "D'Imperio's figure 42 (after Gessmann, 1922) shows some resemblance, but Zandbergen says it may be chance and knows of no use of those signs in the early 15th century. I did not see the figure, and I found nothing on pharmacy signs.",
+    "source": "https://www.voynich.nu/writing.html"
+   }
+  ],
+  "per_sign": [
+   {
+    "sign": "o",
+    "strokes": "closed ring",
+    "likely_origin": "Latin o",
+    "other_matches": "zero and nearly everything: 18 of 22 scripts in my test",
+    "one_letter": "yes",
+    "confidence": "high"
+   },
+   {
+    "sign": "a",
+    "strokes": "c-curve plus a short closing stroke",
+    "likely_origin": "Latin single-storey a",
+    "other_matches": "not in my shape test; two joined c's also stood for a in early medieval Latin (Petersen)",
+    "one_letter": "the shape is one letter, but it is almost always followed by i, n, l, r or m; undecided",
+    "confidence": "medium"
+   },
+   {
+    "sign": "e and ee",
+    "strokes": "one c-curve; ee is two in a row",
+    "likely_origin": "Latin c (or an uncrossed e)",
+    "other_matches": "8 of 22 scripts. cc = a in early medieval Latin is some 500 years too early",
+    "one_letter": "e yes; ee undecided, sources do not settle it",
+    "confidence": "medium"
+   },
+   {
+    "sign": "i, n, aiin",
+    "strokes": "short leaning strokes (minims), the last with an upswept tail",
+    "likely_origin": "Latin minims with a final flourish or omission tail",
+    "other_matches": "line-filler rows in a German manuscript of about 1460; Roman numerals (Peter Long's idea, reported in Tiltman's 1967 paper)",
+    "one_letter": "ordinary scribes wrote m, n, u and iii this way, so in as one sign and iin as one group are both natural; undecided from sources",
+    "confidence": "medium"
+   },
+   {
+    "sign": "y",
+    "strokes": "small bowl with a long descending tail, one pull",
+    "likely_origin": "Latin 9-sign for con-/com- and -us; numeral 9",
+    "other_matches": "3 of 22 scripts at the loose cut-off; Hildegard's q; Hebrew qof or final pe loosely",
+    "one_letter": "yes",
+    "confidence": "high"
+   },
+   {
+    "sign": "d",
+    "strokes": "8 drawn in one or two loops",
+    "likely_origin": "numeral 8, or the 8-shaped Latin d or s",
+    "other_matches": "13 of 22 scripts; c plus the -is sign when drawn with a straight leg (Petersen)",
+    "one_letter": "yes",
+    "confidence": "medium"
+   },
+   {
+    "sign": "l",
+    "strokes": "loop with two crossed legs",
+    "likely_origin": "the looped numeral 4 normal in Latin manuscripts until the later 15th century; also in the manuscript's own quire numbers",
+    "other_matches": "the Latin -rum sign (a 2 with its tail cut by a slanting stroke); 3 of 22 scripts",
+    "one_letter": "yes",
+    "confidence": "medium"
+   },
+   {
+    "sign": "r",
+    "strokes": "short stem or i-stroke with a tail curling back over the top, like a 2",
+    "likely_origin": "Latin 2-shaped r, or i with an upswept omission tail",
+    "other_matches": "the raised ur/tur sign, numeral 2; 3 of 22 scripts",
+    "one_letter": "yes in use, though built as i plus tail",
+    "confidence": "medium"
+   },
+   {
+    "sign": "s",
+    "strokes": "c-curve with the same back-curling tail",
+    "likely_origin": "c or t with a Latin omission tail (Petersen)",
+    "other_matches": "2-shaped r; the Greek 'kai' abbreviation; none of 22 scripts in my test, with rough samples",
+    "one_letter": "yes in use, though built as c plus tail",
+    "confidence": "low"
+   },
+   {
+    "sign": "q / qo",
+    "strokes": "straight stem with an open or triangular head and a cross-bar that runs on into the o",
+    "likely_origin": "angular 4, and '4o' as a ready-made sign in northern Italian cipher keys (1424, 1435, 1440, 1450s)",
+    "other_matches": "Latin abbreviation 4o for quo or quarto; a Latin q or p with a broken loop; a Visigothic abbreviation (Petersen, unconfirmed). Davidsch: this straight 4 is rare in manuscripts of 1300-1475",
+    "one_letter": "probably one sign: 97.7% of q's are followed by o, and cipher keys list 4o as its own entry; q alone does occur",
+    "confidence": "medium"
+   },
+   {
+    "sign": "ch",
+    "strokes": "two c-curves joined by a bar along the top",
+    "likely_origin": "no good source; closest is two joined Latin c's or a ct-like joined pair",
+    "other_matches": "3 of 22 scripts, best Ethiopic; Greek pi or the bar on Greek numeral letters (Petersen)",
+    "one_letter": "drawn as one joined shape; sources do not settle it",
+    "confidence": "low"
+   },
+   {
+    "sign": "sh",
+    "strokes": "ch with a small plume, sometimes detached",
+    "likely_origin": "ch plus a Latin omission mark or curl above the line",
+    "other_matches": "none of 22 scripts, with poor samples. The added mark is standard Latin practice; the base is not",
+    "one_letter": "by the Latin model, a base sign plus a mark that changes it: one unit related to ch, not two letters",
+    "confidence": "medium"
+   },
+   {
+    "sign": "k",
+    "strokes": "two tall stems, bar, one loop at upper right",
+    "likely_origin": "no good source as a letter; best idea is a decorated tall letter from documents",
+    "other_matches": "Latin 'Item' or -tis joined form (Petersen); none of 22 scripts",
+    "one_letter": "yes",
+    "confidence": "low"
+   },
+   {
+    "sign": "t",
+    "strokes": "k plus a loop at upper left; that left head looks like the head of the 4-sign",
+    "likely_origin": "no good source as a letter; Piacenza charter of 1172 shows paired stems with the upper-left loop",
+    "other_matches": "'de' joined form in Spanish hands of the 14th-16th century; Greek tau (Petersen); none of 22 scripts",
+    "one_letter": "one sign; whether it is a letter of its own or k plus a mark is undecided from sources",
+    "confidence": "low"
+   },
+   {
+    "sign": "p, f",
+    "strokes": "one tall stem with the same loops and a long arm; f relates to p as k does to t",
+    "likely_origin": "no good source; probably show forms made for this script. 31% stand on first lines of paragraphs",
+    "other_matches": "a P-shape exists in Greek, Latin, Armenian and Cyrillic; paragraph marks; none of 22 scripts for p, f not testable",
+    "one_letter": "possibly k and t in display dress; undecided",
+    "confidence": "low"
+   },
+   {
+    "sign": "cth, ckh, cph, cfh",
+    "strokes": "gallows standing through the bar of ch",
+    "likely_origin": "no letter source; the foot bar across tall stems in the 1172 Piacenza charter is the nearest thing seen",
+    "other_matches": "barred Greek rho or tau; the Ptolemy table sign (blog claim)",
+    "one_letter": "drawn as one joined shape. In the charter the bar is pure ornament, but one paper in the same 2022 volume is reported to argue against a simple merger with ch; undecided",
+    "confidence": "low"
+   },
+   {
+    "sign": "m",
+    "strokes": "short stem plus a loop with a long falling tail",
+    "likely_origin": "Latin -ris/-tis/-cis ending sign (Petersen; Cappelli describes a final sign for -is)",
+    "other_matches": "none of 22 scripts, with rough samples; could be a line-end flourish of l or r",
+    "one_letter": "in Latin it is a letter plus the -is sign; here undecided",
+    "confidence": "medium"
+   },
+   {
+    "sign": "g",
+    "strokes": "like d or c with a falling looped tail",
+    "likely_origin": "Latin -cis (Petersen)",
+    "other_matches": "not tested, only 2 cut-outs",
+    "one_letter": "undecided",
+    "confidence": "low"
+   },
+   {
+    "sign": "red bird-like sign on f1r",
+    "strokes": "wide v with an upright squiggle",
+    "likely_origin": "Latin v with an abbreviation squiggle, or a paragraph mark (Petersen)",
+    "other_matches": "Coptic and Greek letter forms; the Aries sign",
+    "one_letter": "probably a marker, not a letter",
+    "confidence": "low"
+   }
+  ],
+  "files": [
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/sources/exemplars.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/sources/sheets.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/sources/sheet_q.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/sources/sheet_m.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/sources/exemplars.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/sources/lookalike3.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/sources/lookalike3.txt",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/sources/qo.py"
+  ],
+  "problems": [
+   "D'Imperio's 'Elegant Enigma' was NOT read. Both official copies (dtic.mil and defense.gov) refused access and I did not try to get round that. What I say about it comes from voynich.nu.",
+   "The English version of Cappelli's introduction was also refused. I used the scanned text of the 1929 Italian edition on archive.org, which is badly garbled in places, and did not see its abbreviation pictures.",
+   "Most web pages were read through a summarising tool, not word for word. Who said what should be checked before quoting.",
+   "The cipher-key values for 4o come from Pelling's comments, not from the keys or from Meister's book. One date is inconsistent in what I was shown: the Milan key with 4o = z appears as both 1448 and 1483.",
+   "Many forum replies on elongated tall letters and on numeral shapes are hidden behind a login. I did not log in.",
+   "Much of the abbreviation evidence rests on one blogger, J.K. Petersen, and his picture charts often do not name the manuscript.",
+   "The shape test took three versions. The first two failed or partly failed the known-match check; the third passes for o, c, 8 and 2, but the numeral 9 still ranks only third for y. It uses modern fonts, an arbitrary cut-off, and cut-outs from scribes 2 and 3 only.",
+   "I found no good source on when the looped 4 gave way to the modern 4 in Italy as against Germany, and none for charter-style tall letters in the 15th century. Both would matter for date and place.",
+   "Tironian notes, pharmacy signs, the Urbino 1440 key and Glagolitic manuscripts were not examined at first hand.",
+   "The browser pane reported that the tab I used had earlier been on digitale-sammlungen.de. Another task may have lost its page."
+  ],
+  "surprises": [
+   "The script seems to hold both kinds of 4: the old looped 4 (EVA l) and the straight 4 (EVA q). A maker who saw them as numerals would hardly use both for different letters, so he was probably choosing handy shapes, not numbers.",
+   "In the 1172 Piacenza charter the 'gallows' and their foot bars sit on ordinary tall letters as decoration. If the maker borrowed from that habit, the bench under cth could be ornament with no sound value.",
+   "Italian cipher keys give 4 and 4o different values in the same key (for example 1435: 4 = Q, 4o = Qua). That is a real precedent for counting qo as one sign.",
+   "The left head of t looks like the head of the 4-sign, so t reads as '4-head plus k'. That fits a kit of parts better than a copied alphabet.",
+   "Burmese, which cannot be a source, ties with Cyrillic as the best match in my test. Claims of the kind 'it looks like script X' are worth very little."
+  ]
+ },
+ {
+  "findings": [
+   {
+    "claim": "A unit finder that joins signs by surprise recovers true letters from strokes on known texts. It repeatedly joins the pair with the highest count(xy)/sqrt(count(x)*count(y)) and stops at a cut-off near 0.30-0.36.",
+    "status": "solid",
+    "evidence": "20 tests of 10,000 words each: Caesar, Pliny, German, Italian and shorthand recipes, each in 4 rewritings (plain letters, gothic minims, cursive strokes, a verbose cipher of 2-3 signs per letter). The cut-off was learned only on other languages and other tables. Boundary score F (1 = perfect) averaged 0.93: 0.77-0.90 for the minim table (where n = u = ii cannot be fully recovered), 0.88-0.99 for cursive, 0.91-0.99 for the verbose cipher, 0.93-1.00 for plain letters. Leaving every stroke separate scores 0.52-0.71 on the rewritten texts. Alphabet size came out on average 1.16 times the truth, word length 0.97 times.",
+    "source": "own count: run_ctl.py, stops.py"
+   },
+   {
+    "claim": "Shortest total description does not find letters. It finds letters plus syllables.",
+    "status": "solid",
+    "evidence": "The one-sign version scored F 0.53-0.78 with 73-283 units; the two-sign version F 0.66-0.88 with 52-111 units, where the truth is 21-42. It joins about as much even when given the plain letters. Proposed cuts are usually right, but about half the letter boundaries are missing.",
+    "source": "own count: ctl0-2.log"
+   },
+   {
+    "claim": "The other methods worked only in part. Evenness of what may follow works for the verbose cipher, stopping by likeness to languages works fairly well, and swapping chunks in the same word frame fails.",
+    "status": "solid",
+    "evidence": "Evenness: F 0.91-0.96 on the verbose cipher and 0.78-0.84 on cursive strokes, but it joined nothing on the minim table. Language-likeness as a stopping rule: mean F 0.91, but poor on shorthand (0.75-0.82). Swapping: F 0.49-0.78 on rewritten texts and 0.36-0.42 on plain letters.",
+    "source": "own count: ctl0-2.log, stops.py"
+   },
+   {
+    "claim": "The finder cannot tell a real letter from a tightly bound letter combination.",
+    "status": "solid",
+    "evidence": "Given plain letters, it still joins German ch (surprise 0.68), ck (0.42), en and er (about 0.36), recipe ch, ck and cz (0.60-0.68), and Latin qu (0.34-0.36) at the looser cut-off. EVA ch (0.64-0.75), sh (0.51-0.64) and in/iin (0.51-0.65) lie in the same range. A Voynich join is therefore 'one letter, or a combination as fixed as German ch'.",
+    "source": "own count: stops.py, glue.py"
+   },
+   {
+    "claim": "EVA ch, sh and the i-n run come out as fixed blocks for every scribe in both transcriptions when starting from EVA.",
+    "status": "solid",
+    "evidence": "In all 3 scribes and in both halves of each scribe's ZL and IT text, ch, sh and in/iin were left whole 100% of the time at both cut-offs. From pen strokes this is weaker: at the strict cut-off ch and sh are often still cut, while at the looser one they are whole in 68-100% of cases.",
+    "source": "own count: glue.py, run_voy.py"
+   },
+   {
+    "claim": "qo, dy, da, ol, al, ar and or are borderline joins that depend on the scribe and the cut-off. ee is mostly two signs.",
+    "status": "likely",
+    "evidence": "dy joins for scribes 2 and 3 (0.36-0.45) and never for scribe 1. qo joins for scribes 2 and 3 (0.37-0.42) and only at the looser cut-off for scribe 1 (0.34). ee is never joined at the strict cut-off; at the looser one it joins only for scribe 3 (0.32), and not from the fullest stroke table. Its strength (0.21-0.32) is similar to doubled letters such as Italian zz (0.27) or recipe ff (0.30).",
+    "source": "own count: run_voy.py, glue.py"
+   },
+   {
+    "claim": "The recovered alphabet has roughly 21-23 working units at the strict cut-off or 26-35 at the looser one, and words are about 3.6-4.1 or 3.0-3.7 units long.",
+    "status": "likely",
+    "evidence": "From EVA, scribes 1-3, both transcriptions. The figures count units covering 99% of the text; including rare ones gives 24-29 and 31-49. For comparison, Latin, German and Italian words here average 5.2-5.9 letters and shorthand recipe words 4.04. The count shifts with the cut-off, so there is no single firm alphabet size.",
+    "source": "own count: compare.py"
+   },
+   {
+    "claim": "The units that come out do not behave like single letters of the languages tested. The next unit is too predictable.",
+    "status": "solid",
+    "evidence": "Next-unit uncertainty for the Voynich units is 2.35-2.44 bits (strict) and 2.58-2.77 bits (looser). True letters have 3.11-3.35 bits. Units recovered from the disguised Pliny, German and recipe texts have 3.19-3.47 at the looser cut-off. The Voynich reaches 3.1 bits only with 65-108 different units and words of 2.3-2.7 units, which does not look like an alphabet.",
+    "source": "own count: compare.py, fit.py"
+   },
+   {
+    "claim": "A simple cipher writing each letter with one fixed group of 2-3 signs is unlikely.",
+    "status": "unlikely",
+    "evidence": "In four of the five such ciphers there is a clear cliff: most joins are above 0.40, then few until the letters are complete (Pliny: 35 above 0.40, 1 between 0.30 and 0.40). The recipe text is less sharp (55 and 10). Voynich EVA has no cliff: 13-18 above 0.40, 11-19 at 0.30-0.40 and 5-11 at 0.25-0.30. The evenness method, which cracks these ciphers, joins nothing in Voynich EVA.",
+    "source": "own count: compare.py, last.py"
+   },
+   {
+    "claim": "A Naibbe-type cipher (many alternative groups per letter) can neither be solved nor excluded by this method.",
+    "status": "solid",
+    "evidence": "On Naibbe text with 308-323 true groups, the best point on the joining path scored only F 0.66 from EVA and 0.31 from strokes. Its joins run without a cliff, as in the Voynich (15, 20, 4), and its next-unit uncertainty is 2.36 and 2.84 bits, close to the Voynich values.",
+    "source": "own count: ctl logs, compare.py"
+   },
+   {
+    "claim": "k/t and ch/sh behave almost like one letter in two dresses, and unlike any real letter pair of similar frequency in Latin, German or Italian. This does not prove they are one letter.",
+    "status": "likely",
+    "evidence": "Measure: bits per use saved by keeping two signs apart, after paying for a free coin, by running words. A real letter split at random: -0.05 to -0.02 (48 tests). Real letter pairs of similar frequency: lowest +0.05, 5% point +0.13 (338 pairs). Voynich ch/sh: -0.001 to +0.011. k/t: +0.001 to +0.036, highest for scribe 3. They sit between the two groups. By word types, meaningless self-copied text gives k/t -0.08 and ch/sh +0.01, and Naibbe gives -0.06 and +0.01, so the pattern also arises when k and t are simply different symbols.",
+    "source": "own count: pairs.py, pairs2.py, last.py"
+   },
+   {
+    "claim": "p/f, cth/ckh, cph/cfh and in/iin cannot be decided by the pair test.",
+    "status": "undecided",
+    "evidence": "Their scores are negative (p/f -0.13 to -0.26, cth/ckh -0.23 to -0.54 by word types), but rare pairs go negative automatically: randomly split letters with 100-300 uses average -0.43, and those with 300-700 uses average -0.19.",
+    "source": "own count: pairs2.py"
+   }
+  ],
+  "per_sign": [
+   {
+    "sign": "ch",
+    "strokes": "curve + bench bar + curve",
+    "likely_origin": "not studied in this task",
+    "other_matches": "not studied",
+    "one_letter": "One block from EVA in every scribe, both transcriptions and all halves (surprise 0.64-0.75). From strokes it is whole mainly at the looser cut-off. As fixed as German 'ch', so it is one letter or a frozen combination.",
+    "confidence": "medium"
+   },
+   {
+    "sign": "sh",
+    "strokes": "curve + plume + bench bar + curve",
+    "likely_origin": "not studied in this task",
+    "other_matches": "not studied",
+    "one_letter": "One block from EVA (0.51-0.64). Against ch it behaves almost like a free variant (-0.001 to +0.011 bits; random split about -0.03, lowest real pair +0.05). One letter plus optional plume is possible but not proven.",
+    "confidence": "medium"
+   },
+   {
+    "sign": "cth, ckh, cph, cfh",
+    "strokes": "left bench curve + gallows + bench bar + right curve",
+    "likely_origin": "not studied in this task",
+    "other_matches": "not studied",
+    "one_letter": "Not reliably joined, because the finder only joins neighbours left to right and c + t starts weakly (0.23-0.37). Once c + gallows is joined, adding h is strong (0.39-0.72). Probably a unit, but the method is weak here.",
+    "confidence": "low"
+   },
+   {
+    "sign": "ee",
+    "strokes": "curve + curve",
+    "likely_origin": "not studied in this task",
+    "other_matches": "not studied",
+    "one_letter": "Mostly two signs. Its bond (0.21-0.32) is about that of doubled letters such as zz or ff. It joins only for scribe 3 at the looser cut-off.",
+    "confidence": "medium"
+   },
+   {
+    "sign": "aiin, ain",
+    "strokes": "curve + minim + 1 or 2 minims + minim with tail",
+    "likely_origin": "not studied in this task",
+    "other_matches": "not studied",
+    "one_letter": "The i-n run is a fixed block everywhere (0.51-0.65). Whether 'a' belongs to it is undecided: joined at the strict cut-off for scribe 1 only, usually at the looser one for scribe 2, and in half the runs for scribe 3. From strokes the cut between a and i depends on the stroke table.",
+    "confidence": "medium"
+   },
+   {
+    "sign": "qo",
+    "strokes": "curve + long leg, then curve + closing curve",
+    "likely_origin": "not studied in this task",
+    "other_matches": "not studied",
+    "one_letter": "Two signs or a fixed combination like Latin 'qu'. Joins at 0.37-0.42 for scribes 2 and 3 and 0.34 for scribe 1; Latin 'qu' scores 0.34-0.36 on the same scale. The method cannot decide.",
+    "confidence": "low"
+   },
+   {
+    "sign": "k and t",
+    "strokes": "k = stem + right loop; t = extra left loop + stem + right loop",
+    "likely_origin": "not studied in this task",
+    "other_matches": "not studied",
+    "one_letter": "Each comes out as one whole sign. Between them: closer to one letter with a nearly free extra loop (+0.001 to +0.036 bits) than to any tested pair of real letters (lowest +0.05), but two arbitrary cipher or meaningless symbols look the same.",
+    "confidence": "medium"
+   },
+   {
+    "sign": "p and f",
+    "strokes": "stem + hooked arm; p has an extra left loop",
+    "likely_origin": "not studied in this task",
+    "other_matches": "not studied",
+    "one_letter": "Each comes out whole. Whether they are one letter is undecided because they are too rare for the pair test.",
+    "confidence": "low"
+   },
+   {
+    "sign": "dy",
+    "strokes": "curve + tall loop, then curve + tail",
+    "likely_origin": "not studied in this task",
+    "other_matches": "not studied",
+    "one_letter": "A fixed block for scribes 2 and 3 (0.36-0.45), never joined for scribe 1. That difference suggests a common ending rather than one letter.",
+    "confidence": "medium"
+   },
+   {
+    "sign": "ol, or, al, ar",
+    "strokes": "o or a followed by l (minim + crossing loop) or r (minim + plume)",
+    "likely_origin": "not studied in this task",
+    "other_matches": "not studied",
+    "one_letter": "Borderline joins (mostly 0.28-0.42) that change with scribe, half and cut-off, much like German 'en' and 'er' (0.36). More likely common combinations, but undecided.",
+    "confidence": "low"
+   }
+  ],
+  "files": [
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/texts_ctl.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/finder.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/run_ctl.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/stops.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/run_voy.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/voy0.log",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/voy1.log",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/voy2.log",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/compare.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/compare.log",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/fit.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/fit.log",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/glue.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/glue.log",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/pairs.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/pairs.log",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/pairs2.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/pairs2.log",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/calibrated_units/last.py"
+  ],
+  "problems": [
+   "The stroke tables, for the known scripts and for EVA, are my own. No page photos were examined in this task. A stroke that occurs in only one sign (the loop of l, the tail of y, the gallows stem) is bound to be joined, so recovering k, l, d or y as whole signs is weak evidence.",
+   "From strokes, the split between a and the following i depends on the table, because both contain the same minim. Results for 'a' and 'aiin' from strokes are therefore not reliable.",
+   "The third Voynich stroke table (ch drawn without the bench bar) and the two others give somewhat different unit lists. Only results that hold across tables should be leaned on.",
+   "The cut-off is a range (0.30-0.36), not a point. ch, sh and in/iin do not depend on it when starting from EVA; qo, dy, ol, ar, ee and the alphabet size do.",
+   "The finder joins only neighbouring signs, so it is badly suited to cth and ckh, where the bench wraps round the gallows.",
+   "The pair test looks only at the immediate neighbours of a sign, not at the whole word or the page. It cannot separate one letter with variants, a cipher with alternative symbols, and meaningless text. In the shorthand recipes, known variants of one letter that depend on position (long and round s, u and v) look like different letters, so a high score does not prove two letters either.",
+   "The language-likeness distance does not rule out shorthand: the real recipe text is itself 0.39 away from the nearest other language, further than the Voynich (0.16-0.30).",
+   "Only paragraph text was used, for scribes 1-3, about 10,000-11,700 words each. Words with unreadable signs and very rare signs were dropped. For uncertain readings the first alternative was taken.",
+   "The finder was tested on five texts in three printed languages plus mixed German and Latin shorthand recipes. Hebrew and other scripts were not tested.",
+   "Question 1 (what earlier writing the shapes come from) was outside this task and is not answered here."
+  ],
+  "surprises": [
+   "Shortest description, the method one would trust most on paper, was a poor letter finder. The simple surprise measure was the best and gave almost the same cut-off for every language and stroke table.",
+   "The recovered Voynich word length (3.6-4.1 units at the strict cut-off) matches the shorthand recipe manuscripts (4.04 signs), not spelled-out Latin, German or Italian (5.2-5.9). This is a weak hint only, because the next-unit predictability does not match the recipes (2.4 against 3.1 bits).",
+   "After ch, sh, the benched gallows and the whole a-i-n groups are treated as single letters, the Voynich still has 9 to 12 further joins above 0.30 for each scribe (such as ol, al, ar, or, qo, dy, che). Plain-letter texts have 1 to 5.",
+   "ch/sh and k/t come out about as close to free variants as their counterparts do in meaningless self-copied text and in the Naibbe cipher, so the closeness of these pairs is no evidence for or against a real language."
+  ]
+ },
+ {
+  "findings": [
+   {
+    "claim": "k and t are two different signs to the person who wrote the f57v ring, while p and f are one sign written with or without a loop.",
+    "status": "likely",
+    "evidence": "The second ring of f57v writes the same 17 items four times. The k place holds k in all 4 rounds and the t place holds t in all 4. The next tall-sign place holds f, f, p, p. I zoomed in and see this, and both transcriptions read it so. If the extra loop on k/t were free (t is 36% of k+t in the text), so tidy a k/t split would come up about 1 time in 180. The same swap appears on f49v: 'f o r y e @140' is followed twice by 'p o @192 y e @140', so f stands where p stands later (read from the transcriptions, not checked by eye). Limits: this is one or two writers. Each round may have been copied from the last, and p/f could be a slip. f49v and f66r also contain both p and f.",
+    "source": "own look: ring2_kt_pf.png, ring2.jpg; own count from ZL and IT transcriptions"
+   },
+   {
+    "claim": "ch and sh are each drawn as one connected sign.",
+    "status": "solid",
+    "evidence": "Blind check by eye: ch joined 10 of 10; sh 9 of 9, plus one unclear. By machine: ch joined 87% (506 cases) and sh 86% (244), by scribe 1/2/3: ch 82/88/87%, sh 88/93/81%. The machine misses faint bars. Ordinary neighbours join 1-20% of the time, and pairs starting with e about 50%. Circular in part: the transcribers write 'ch' only where they see the bar, and 'ee' where they do not. A joined drawing does not prove one sound.",
+    "source": "own count and look, scribes 1, 2, 3"
+   },
+   {
+    "claim": "The bar of ch is a movable part: with a tall sign standing in it, the left or right half is sometimes replaced by i, y or o.",
+    "status": "solid",
+    "evidence": "In ZL about 118 odd forms stand beside about 2,035 normal benched tall signs (roughly 5%): i+h 73, c+o 13, c+y 12, y+h 8, others about 12. The i-form usually follows a or o. I looked at four and see three clearly: ykhey on f99r line 51, and oikhy on f79r line 20 and f80v line 30. Plain ch and sh have a swapped half in only about 60 of 15,600 cases (0.4%).",
+    "source": "own count from ZL; own look: c1.png, c2.png"
+   },
+   {
+    "claim": "In cth and ckh the bench and the tall sign are two separate items laid over each other, and the bench stays whole.",
+    "status": "likely",
+    "evidence": "On first lines such as f99v line 37 and f42r line 1, one stretched tall sign puts its left foot in the first letter of one word and its right foot in the bench of a later word (seen by eye). ZL marks this left-foot/right-foot pair on about 8 lines. The tall sign can therefore stretch away while the bench stays put. Against splitting them: the pair is written as one block, and cth stands alone twice in the running text.",
+    "source": "own look: e1.png; own count from ZL"
+   },
+   {
+    "claim": "ee looks like the sign e written twice, not a special pair.",
+    "status": "likely",
+    "evidence": "ee is joined 58% of the time (1/2/3: 41/59/61%). But e also joins y 53%, o 49% and d 43%. In scribe 3 ee is 10 points more joined than e with other signs (range +3 to +17); in scribe 1 there is no difference. In eee the joins are even: 63%, 59%, then 63% into the next sign. By eye: 4 joined, 4 apart, 2 unclear. e stands alone four times on f49v. Runs in ZL: e 9,175, ee 3,956, eee 350, eeee 7. Caution: ee is tighter than ch+e (34%) in scribes 2 and 3.",
+    "source": "own count and look"
+   },
+   {
+    "claim": "The strokes of aiin are separate pen strokes, spaced like the strokes in other close pairs. Pen joins do not show it to be one sign.",
+    "status": "solid",
+    "evidence": "Joined: a-i 17%, i-i 10%, i-n 18%. Mean gaps 2.7-2.9 px, spread 2.1-2.2, which is the same as a-l (2.7, spread 2.1) and close to k-e (3.2). By eye, over a-i, i-i and i-n: 22 apart, 3 joined, 5 unclear. In scribes 1 and 3 these gaps are smaller and slightly steadier than d-y and d-a. Unjoined short strokes are normal inside m, n and u in medieval hands (general knowledge, not checked), so this does not rule out one letter.",
+    "source": "own count and look"
+   },
+   {
+    "claim": "i behaves as a counted stroke that needs a before it and an ending after it, not as a letter of its own.",
+    "status": "likely",
+    "evidence": "i never stands alone in about 11,100 uses or in any of eight single-sign lists. Only 11 words start with i. It comes in counts before n: one 1,679, two 3,873, three 157. aiin stands as one item among single signs in the inner ring of f57v (seen by eye), and air once in the f66r column. The f57v ring also holds ordinary words, so that case is weak.",
+    "source": "own count; own look: ring4.jpg"
+   },
+   {
+    "claim": "The single-sign lists leave out ch, i, n, cth and ckh. That is unlikely to be luck if all common signs had an equal chance, but may be luck if chance follows use.",
+    "status": "likely",
+    "evidence": "I took eight lists: f49v, f66r, f76r, three rings of f57v, f69r, f75v. Five of the 20 commonest signs are missing. With equal chances 0.3 would be missing, and five never came up in 20,000 trials. Weighted by use, 3.2 would be missing, and five or more came up 12% of the time. The lists are not independent (three are on one page) and I chose which to include. a is not fully absent: it stands alone in the outer ring of f57v, and perhaps in the inner ring.",
+    "source": "own count and simulation (alone.py)"
+   },
+   {
+    "claim": "One-letter words show which signs can both start and end a word. They do not show which signs are letters.",
+    "status": "solid",
+    "evidence": "ch stands alone 3 times in 10,189 uses, against 2.5 expected from how often it starts and ends words. a 1 (1.7), k 1 (1.4), t 0 (1.1), e 0 (0.2). k, t, p, f and e stand alone in the lists yet almost never in the text. s does so far more than expected (174 against 33), o far less (40 against 168) and y far less (69 against 692). sh stands alone 8 times (1.9 expected), and ch having only 3 of the 11 ch/sh one-letter words has a chance of 0.4%.",
+    "source": "own count, ZL; IT gives the same picture"
+   },
+   {
+    "claim": "The join between q and o comes from the shape of q, so it does not make qo one sign.",
+    "status": "likely",
+    "evidence": "q-o is joined 89% of the time (1/2/3: 72/85/93%; by eye 7 of 10). But in the only 7 cases where q is followed by something else, the bar joins that sign too, 7 of 7. q stands alone once, on f76r. q is still nearly tied to o: 5,234 of about 5,356 uses, with no half-space ever recorded between them.",
+    "source": "own count and look"
+   },
+   {
+    "claim": "The pairs ol, or, ok, ot and dy look like two signs each on the page. ar and al sit tighter in scribe 3, but not tightly enough to be one sign.",
+    "status": "likely",
+    "evidence": "Joined: ol 6%, or 4%, ok 7%, ot 9%, dy 8%, ar 11%, al 17%, against 1-10% for plain neighbours such as od, da, ka and lk. ZL half-spaces per 1,000: ol 17, or 20, ok 10, ot 6, dy 2, ar 2.4, al 0.8, against 20 for all pairs. In scribe 3 a-l has a 2.8 px gap against 6.3 for o-l, and a-r 3.5 against 5.9. Scribe 1 shows no clear difference. a leans into whatever follows it.",
+    "source": "own count and look"
+   },
+   {
+    "claim": "Half-spaces almost never fall inside aiin, ee, qo or ch+e, but that does not single these out as units.",
+    "status": "solid",
+    "evidence": "a-i, i-i and i-n together have 1 half-space in about 16,450 cases, where the average pair would give about 330. ee has 1 in 4,677 and qo 0 in 5,234. Ordinary pairs are just as clean: e-d 1 in 4,839, e-y 1 in 3,757, k-e 2 in 3,607. The signs a, e, i, q, ch and k simply never end a word; y, l, r, s and o do.",
+    "source": "own count, ZL"
+   },
+   {
+    "claim": "Drawings, holes and line ends do not settle the question.",
+    "status": "undecided",
+    "evidence": "Of 746 breaks at drawings, no piece after a break starts with i or n, and only 3 lines or pieces end in i. The scribes seem to break at word spaces, so there are almost no true mid-word cuts to learn from.",
+    "source": "own count, ZL"
+   },
+   {
+    "claim": "Corrections give no usable evidence about units.",
+    "status": "undecided",
+    "evidence": "ZL has about 20 'corr?' notes and one 'erased?', nearly all with a question mark and without saying what was changed. One note says 'separated ch' (f44r line 8) and one 'bar interrupted' (f54v line 1). At the photo size I had, I could not confirm either.",
+    "source": "own count, ZL; own look"
+   },
+   {
+    "claim": "Decoration stretches the tall signs and the final flourish, not ch, ee or the body of aiin.",
+    "status": "likely",
+    "evidence": "On first lines the crossbar of the tall signs runs over several letters (seen on f99v, f42r, f8r, f80v). In aiin the flourish sits only on the last stroke. About 75 tall-sign benches carry a third curve under the bar (ZL's ckhh, cthh and so on). I found no stretched ch or ee, but I did not search every page.",
+    "source": "own look: e1.png; own count from ZL"
+   },
+   {
+    "claim": "The machine measure of joins is good enough for these comparisons.",
+    "status": "solid",
+    "evidence": "I judged 186 junctions by eye before seeing any machine score: 55 joined, 114 apart, 17 unclear. On the 169 clear ones the machine agreed 90%. It found 76% of the joins and 97% of the gaps, so its join rates are a little low. I could recognise the letters, so the check was blind to the score but not to the sign.",
+    "source": "own look and count: blind0-4.png, blind_verdicts.json, eye.py"
+   }
+  ],
+  "per_sign": [
+   {
+    "sign": "ch",
+    "strokes": "two c curves tied by a bar on top",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "one sign as drawn; the bar is a movable part",
+    "confidence": "medium"
+   },
+   {
+    "sign": "sh",
+    "strokes": "ch plus a plume above the bar",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "one sign as drawn; stands alone in f66r (twice) and f57v; not s+h. Whether it is a different letter from ch is undecided",
+    "confidence": "medium"
+   },
+   {
+    "sign": "cth / ckh / cph / cfh",
+    "strokes": "a tall sign standing through a bench",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "two items laid over each other: tall sign plus bench",
+    "confidence": "medium"
+   },
+   {
+    "sign": "k and t",
+    "strokes": "two legs and a crossbar; t has an extra loop on the left",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "two signs in the f57v ring (kept apart 4 times out of 4); whether they mean different things in the running text is undecided",
+    "confidence": "medium"
+   },
+   {
+    "sign": "p and f",
+    "strokes": "one leg with a long arm; p has an extra loop on the left",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "probably one sign with an optional loop: they swap in the same place on f57v and f49v",
+    "confidence": "medium"
+   },
+   {
+    "sign": "ee",
+    "strokes": "two c curves with no bar",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "two signs (e repeated)",
+    "confidence": "medium"
+   },
+   {
+    "sign": "aiin",
+    "strokes": "a, two short strokes, one last stroke with a flourish; pen lifted between them",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "undecided as a whole; i alone is not a letter, so '-iin' may be one counted ending",
+    "confidence": "low"
+   },
+   {
+    "sign": "ain",
+    "strokes": "as aiin with one short stroke fewer",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "undecided, same as aiin",
+    "confidence": "low"
+   },
+   {
+    "sign": "ar",
+    "strokes": "a, then a stroke with a flourish",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "two signs likely; sits tighter than or in scribe 3 only",
+    "confidence": "low"
+   },
+   {
+    "sign": "al",
+    "strokes": "a, then a looped stroke with a tail",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "two signs likely; sits tighter than ol in scribes 2 and 3",
+    "confidence": "low"
+   },
+   {
+    "sign": "ol",
+    "strokes": "o, then l, almost never joined",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "two signs",
+    "confidence": "medium"
+   },
+   {
+    "sign": "or",
+    "strokes": "o, then r, almost never joined",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "two signs",
+    "confidence": "medium"
+   },
+   {
+    "sign": "dy",
+    "strokes": "d, then y, joined 8% of the time",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "two signs; both stand alone in the lists",
+    "confidence": "medium"
+   },
+   {
+    "sign": "qo",
+    "strokes": "q with a bar running right into o",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "two signs as drawn, though q almost never appears without o",
+    "confidence": "medium"
+   },
+   {
+    "sign": "ok / ot",
+    "strokes": "o, then a tall sign, joined 7-9% of the time",
+    "likely_origin": "not studied in this part",
+    "other_matches": "not studied in this part",
+    "one_letter": "two signs",
+    "confidence": "medium"
+   }
+  ],
+  "files": [
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/ring2_kt_pf.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/ring2.jpg",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/ring4.jpg",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/ring1.jpg",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/c2.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/e1.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/a2.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/a3.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/blind0.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/blind_verdicts.json",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/pair_table.json",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/joins.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/stats.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/alone.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/splits.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/scribe_units/lig.py"
+  ],
+  "problems": [
+   "ch against ee is partly circular: the transcribers call it ch because they see the bar. Joins can show ch is one drawing, not that it is one letter.",
+   "I found no sure case of a single letter made of unjoined strokes in this script, so 'gaps inside a letter' has no clean yardstick. That is why aiin stays undecided.",
+   "Scribe 1 rests on 254 words from two pages only (f99r and f99v). Scribe 2 has 525 words, scribe 3 has 1,326. Scribes 4 and 5 were not measured.",
+   "Pen joins depend on shape: e ends in a tail and q in a bar, so they join whatever follows. Only comparisons with matched shapes are fair, and I had few of those.",
+   "The letter cuts come from an automatic aligner. The check sheets looked right for most words, but some word labels in the older aligned.json are wrong (for example a word labelled 'otain' that does not show it). I dropped the poorest fits, about one word in five to seven.",
+   "The f57v ring evidence for k/t and p/f is one page, possibly each round copied from the last. It is the best single clue here but not proof for the whole book.",
+   "The odd bench forms are counted from ZL's own notes; I looked at only four in the photos.",
+   "Question 1 (where the shapes come from) was not part of this task, so those fields say so.",
+   "I removed my large flattened page copies after use; prep.py rebuilds them, except f80v, which I flattened in a separate one-off step."
+  ],
+  "surprises": [
+   "In the f57v ring the same place is written f, f, p, p while k and t never swap. That suggests the extra loop matters for k/t but not for p/f, although all the pairs behave alike in the running text.",
+   "The q-o join looked like strong evidence for one sign until I checked q before other letters: its bar runs into those as well, 7 times out of 7.",
+   "One stretched tall sign can stand with its two feet in two different words (f99v line 37, f42r line 1).",
+   "After a or o, the left half of a bench under a tall sign often turns into i. The bench adapts to its neighbour, as separate strokes would.",
+   "The earlier note that a almost never stands alone holds for the text, but a does stand alone in the outer ring of f57v."
+  ]
+ },
+ {
+  "findings": [
+   {
+    "claim": "The shape score works on known cases.",
+    "status": "solid",
+    "evidence": "The same letter in another font was the closest letter of its own script 48-100% of the time, mostly 70-95%; guessing gives 1-10%. Related scripts found each other: Greek capitals are closest to Coptic (7.5), then Latin capitals (7.4). Latin capitals are closest to Lisu (12.2, a script made from Latin capitals), Greek (8.2) and Cyrillic (5.8). Devanagari-Gurmukhi scored 8.4 and Telugu-Kannada 6.8. The figures are spreads above equally large random mixes of signs. Five handwriting-style or italic Latin fonts all put 'Latin small' first (4.6 to 7.0).",
+    "source": "own count: a_sign.py, a_cal.py"
+   },
+   {
+    "claim": "The method sees partly invented scripts only weakly. A script half made up from Latin could slip past it.",
+    "status": "solid",
+    "evidence": "With 19 signs each, Latin capitals came 4th for Cherokee (3.0), 4th for Deseret (2.8) and 5th for Shavian (3.1). Latin small came 2nd for Cherokee and Shavian and 17th for Deseret. Known relatives also stay hidden at times: Glagolitic against small Greek came 38th, and Hebrew against Syriac 43rd.",
+    "source": "own count: a_cal.py"
+   },
+   {
+    "claim": "No script on this computer stands out as the source of the Voynich signs as a set.",
+    "status": "solid",
+    "evidence": "19 signs were scored against 75 sign sets (3,218 signs), each sign paired with a different partner. The best scores are Phoenician 2.5, Lisu 2.5, Latin abbreviation signs 2.2, digits 2.1 and Deseret 1.9. Of the 75 sets, 96% have a closer relative than that (typical best 4.2). Lisu and Deseret did not exist before the 1800s-1900s, so they cannot be sources. This rules out a clear match to these modern font shapes, not every possible source.",
+    "source": "own count: a_voy.py, a_final.py"
+   },
+   {
+    "claim": "Turned upside down or mirrored, the Voynich signs match other scripts just as well, so a likeness taken sign by sign means very little.",
+    "status": "solid",
+    "evidence": "Best set score: as written 2.5, upside down 3.5, mirrored 3.5, flipped top to bottom 3.2. The three turned versions are all won by Deseret (published in the 1850s). Average score over all scripts: -1.9 in all four positions. Signs with a fairly close look-alike are found in 6.3 scripts on average as written, and also 6.3 upside down.",
+    "source": "own count: a_voy.py, a_sign.py, picture matches.png"
+   },
+   {
+    "claim": "The simple signs match almost everything, and the complicated ones match nothing well.",
+    "status": "solid",
+    "evidence": "Number of the 75 sets with a fairly close look-alike: o 54, d (figure 8) 17, e 15, i 12, r 7, q 7, y 3, n 3, k 1. For a, l, s, m, ch, sh, t, p, f and ckh it is 0. 'Fairly close' means as close as three quarters of same-letter pairs in different fonts. The limit is strict for shaky pen signs: two examples of one Voynich sign typically differ by almost that much (0.217 against a limit of 0.226).",
+    "source": "own count: a_sign.py, per_sign.json"
+   },
+   {
+    "claim": "Medieval Latin abbreviation signs plus digits are the best supported source among scripts a scribe about 1420 could have known, but the support is weak.",
+    "status": "undecided",
+    "evidence": "Abbreviation signs score 2.2 as written against -0.2, 0.2 and -0.1 when turned. All 56 small letters of the medieval Latin block, not picked by me, give 2.35 against 0.7 or less when turned. Small letters, digits and abbreviations together give 2.7 against 0.3 to 1.7. After taking off what each script scores for everybody, abbreviations come first. Against this: 2 other sets of 75 (Phoenician, Thaana) gain even more from being upright, and Phoenician is a very unlikely source. So this can happen by luck.",
+    "source": "own count: a_final.py"
+   },
+   {
+    "claim": "Half or more of the common Voynich signs being ordinary small Latin letters, in shapes like those in modern fonts, is unlikely.",
+    "status": "unlikely",
+    "evidence": "I built artificial sets of 19 signs with some truly Latin (handwriting-style or italic fonts) and the rest from unrelated scripts. With 8 Latin signs the typical score was 3.5, with 10 it was 4.1. Voynich against small Latin letters scores 0.7. With 4 to 6 copied signs the test is blind. Zero copied signs already gave 1.5.",
+    "source": "own count: a_final.py part H"
+   },
+   {
+    "claim": "Glagolitic, Armenian small, Georgian Mkhedruli, Hebrew, Arabic, Syriac, Ethiopic, Runic, Gothic, Coptic and Greek show no sign of being the model.",
+    "status": "unlikely",
+    "evidence": "Set scores as written: Hebrew 0.3, small Greek -0.1, Coptic -0.7, Armenian small -0.9, Ethiopic -0.9, Gothic -1.1, Glagolitic -1.8, Runic -2.3, Arabic -2.3, Georgian Mkhedruli -2.6, Syriac -3.3. Zero is what a random mix of signs gives. Georgian Asomtavruli (0.8) and Armenian capitals (0.5) are slightly above zero but far below any real relative. The caveat is that fonts show modern printed forms.",
+    "source": "own count: a_voy.py"
+   },
+   {
+    "claim": "A few single signs do have a familiar Latin partner that is also their best or nearly best match.",
+    "status": "likely",
+    "evidence": "d and the digit 8: nothing in the 75 sets is closer in Times (0.146). k and the abbreviation sign U+A777 (a t with a looped stem, 'tum'): nothing closer in Times italic (0.211). t and the same sign: 1 closer. s and the round r (U+A75B): 2 closer. o and round o. Weaker than usually claimed: y and 9 or the 9-shaped 'con' sign have 13 to 16 closer signs in 9 to 10 scripts. I let these partners choose their best of up to 8 fonts, which flatters them.",
+    "source": "own count: a_known.py"
+   },
+   {
+    "claim": "Fonts cannot settle where the signs came from.",
+    "status": "solid",
+    "evidence": "Fonts hold cleaned modern shapes. They lack 15th-century joined and looped hands, local letter variants, the open or looped medieval 4, 5 and 7, private shorthand and cipher alphabets, and pen lift and stroke order. They also lose size and position on the line. In the margin note on f116v the d and the last letter of 'oladabas' look to me close to a figure 8, a shape the plain fonts do not give for those letters. A real test needs dated handwriting samples or a scanned abbreviation dictionary.",
+    "source": "own look at f116v.jpg, plus reasoning"
+   },
+   {
+    "claim": "Whether k/t, ch/sh and the like are one letter or two was not tested here.",
+    "status": "undecided",
+    "evidence": "Shape only: in the cut-outs the t loop is one extra loop on k, and the sh plume is a separate stroke not touching the ch below in all three examples used.",
+    "source": "own look: voy_check.png"
+   }
+  ],
+  "per_sign": [
+   {
+    "sign": "o",
+    "strokes": "one closed ring",
+    "likely_origin": "cannot be told; same as o or 0",
+    "other_matches": "54 of 75 sets have it",
+    "one_letter": "not tested here",
+    "confidence": "none"
+   },
+   {
+    "sign": "a",
+    "strokes": "ring or open bowl plus a short right stroke",
+    "likely_origin": "single-storey Latin a (the shape of U+0251) fits; 5 signs in 4 scripts fit better",
+    "other_matches": "Telugu, Inscriptional Pahlavi, Tai Le, Syriac, Armenian, all only middling",
+    "one_letter": "not tested here",
+    "confidence": "low"
+   },
+   {
+    "sign": "y",
+    "strokes": "small ring with a long curved tail",
+    "likely_origin": "9 or the 9-shaped Latin 'con/us' sign is possible, but 13 to 16 signs in 9 to 10 scripts are closer",
+    "other_matches": "Hebrew final pe, Tibetan, Deseret, Myanmar",
+    "one_letter": "not tested here",
+    "confidence": "low"
+   },
+   {
+    "sign": "e",
+    "strokes": "one open curve",
+    "likely_origin": "cannot be told; c",
+    "other_matches": "15 of 75 sets",
+    "one_letter": "not tested here; 'ee' was not scored as a unit",
+    "confidence": "none"
+   },
+   {
+    "sign": "i",
+    "strokes": "one short slanting stroke with a foot",
+    "likely_origin": "cannot be told; a plain minim",
+    "other_matches": "12 of 75 sets as written, 15 upside down",
+    "one_letter": "not tested here",
+    "confidence": "none"
+   },
+   {
+    "sign": "d",
+    "strokes": "two rings, a figure 8",
+    "likely_origin": "digit 8 is the closest shape found; the Latin 'um' sign (U+A778) is also close",
+    "other_matches": "17 of 75 sets, including Old Italic, Lydian, Cypriot",
+    "one_letter": "not tested here",
+    "confidence": "low"
+   },
+   {
+    "sign": "l",
+    "strokes": "loop on top, crossing, two legs, the left one long",
+    "likely_origin": "none found",
+    "other_matches": "Old Turkic, Carian, Georgian, none close; script small l (U+2113) is similar in quality",
+    "one_letter": "not tested here",
+    "confidence": "none"
+   },
+   {
+    "sign": "r",
+    "strokes": "short base stroke plus a hook rising and curling left",
+    "likely_origin": "none found; round r is beaten by 38 signs in 21 scripts",
+    "other_matches": "7 of 75 sets, mostly simple hooks",
+    "one_letter": "not tested here",
+    "confidence": "none"
+   },
+   {
+    "sign": "s",
+    "strokes": "small curve plus a hook rising and curling left",
+    "likely_origin": "Latin round r (U+A75B) or 2 is among the nearest: 2 signs beat round r",
+    "other_matches": "Thai, Inscriptional Parthian, Shavian",
+    "one_letter": "not tested here",
+    "confidence": "low"
+   },
+   {
+    "sign": "n",
+    "strokes": "minim whose tail swings up and back",
+    "likely_origin": "cannot be told; a reversed c shape",
+    "other_matches": "Georgian Mkhedruli 'e' is closest, then Lydian and Georgian Nuskhuri; upside down it matches 11 sets",
+    "one_letter": "not tested here; 'aiin' was not scored as a unit",
+    "confidence": "none"
+   },
+   {
+    "sign": "q",
+    "strokes": "small pointed loop on a long straight stem; the link stroke to o was cut off",
+    "likely_origin": "4-shaped as seen by eye, but the font digit 4 scores badly (467 signs closer), partly because I cut off the cross stroke",
+    "other_matches": "7 of 75 sets: Old Turkic, Old South Arabian, NKo, Shavian, Runic, Phoenician",
+    "one_letter": "not tested here; the cross stroke often runs straight into the o",
+    "confidence": "low"
+   },
+   {
+    "sign": "m",
+    "strokes": "base stroke, loop above, long tail curving down",
+    "likely_origin": "the Latin 'is' sign (U+A76D) is among the better matches, but not close",
+    "other_matches": "none close",
+    "one_letter": "not tested here",
+    "confidence": "low"
+   },
+   {
+    "sign": "ch",
+    "strokes": "two c-curves joined by a top bar",
+    "likely_origin": "none found",
+    "other_matches": "none close",
+    "one_letter": "not tested here; in the cut-outs it is one connected drawing",
+    "confidence": "none"
+   },
+   {
+    "sign": "sh",
+    "strokes": "ch plus a separate hook above",
+    "likely_origin": "none found; it looks like a base sign with a mark above",
+    "other_matches": "none close",
+    "one_letter": "not tested here; the plume is detached in the 3 examples used",
+    "confidence": "none"
+   },
+   {
+    "sign": "k",
+    "strokes": "two tall stems, bar, loop at the right",
+    "likely_origin": "the Latin abbreviation 't with looped stem' (U+A777, 'tum') is the closest shape in the best font",
+    "other_matches": "Sora Sompeng, Mongolian, Runic at similar distance",
+    "one_letter": "not tested here",
+    "confidence": "low"
+   },
+   {
+    "sign": "t",
+    "strokes": "k plus a second loop at the left",
+    "likely_origin": "same abbreviation sign as k; only a Vai sign is closer",
+    "other_matches": "none close",
+    "one_letter": "not tested here",
+    "confidence": "low"
+   },
+   {
+    "sign": "p",
+    "strokes": "one stem, two loops, a bar turning back across the stem",
+    "likely_origin": "none found; the crossed-p abbreviations score badly (385 signs closer)",
+    "other_matches": "none close",
+    "one_letter": "not tested here",
+    "confidence": "none"
+   },
+   {
+    "sign": "f",
+    "strokes": "p without the left loop",
+    "likely_origin": "none found",
+    "other_matches": "none close",
+    "one_letter": "not tested here",
+    "confidence": "none"
+   },
+   {
+    "sign": "ckh",
+    "strokes": "k standing through a ch bar",
+    "likely_origin": "none found; looks like a combination of ch and k",
+    "other_matches": "none close; upside down it even resembles the 'tum' sign",
+    "one_letter": "not tested here; only 2 examples used",
+    "confidence": "none"
+   }
+  ],
+  "files": [
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/matches.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/voy_check.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/scripts_check.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/per_sign.json",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/coverage.json",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/cover.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/lib.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/voy.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/scripts.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/dist.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/a_voy.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/a_cal.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/baserate/a_final.py"
+  ],
+  "problems": [
+   "I chose the Voynich cut-outs and their boxes by eye: 3 per sign, 2 for ckh, all from scribes 2 and 3. cth, g and x were left out. Averages of all cut-outs were too blurred to thin, so I used the best single examples and took the middle score.",
+   "Swapping which example stands for each sign changes the winner. As written, digits won 18 of 40 draws and Phoenician 14. The low overall level did not change.",
+   "The random mixes combine many styles, while a real script has one style, so most scripts score below zero. Compare scripts with each other, not with zero.",
+   "The digits set has only 10 signs, so just the 10 best-fitting Voynich signs are paired with it and its score is not fully comparable.",
+   "I listed the 52 abbreviation signs myself, knowing the usual claims. The check with the whole unpicked block gave the same result (2.35).",
+   "The score is weak on complicated signs. For p, f, ckh, ch and sh the 'closest' signs often do not look alike to the eye.",
+   "Fonts on this computer have no Linear B, Avestan, Old Permic or Old Hungarian, and no cipher alphabets or medieval handwriting. The f116v note was too small in the available photo to cut letters from.",
+   "'Could a scribe have known it' is my own rough yes/no label from general knowledge.",
+   "The shape settings were compared on known letters only, not on Voynich signs. The turned-Voynich comparison used the same settings.",
+   "When I restarted a run, three of my own processes stayed alive for about two minutes beside the new ones, so I briefly had six running instead of three. I checked they were mine and stopped only those."
+  ],
+  "surprises": [
+   "The joke has a real answer: upside down, the signs fit other alphabets slightly better (best score 3.5 against 2.5). The winner is Deseret, an alphabet from 1850s Utah, which shows how cheap such likenesses are.",
+   "Phoenician, a very unlikely source, scores as well as anything and also loses its fit when the signs are turned. Being better upright is therefore not proof of descent.",
+   "Latin abbreviation signs lose nearly all their fit when the Voynich signs are turned or mirrored, while Lisu, Deseret and Latin capitals do not. It is a weak hint, but it points to the source most often proposed.",
+   "The famous 'y is a 9' likeness is weaker by this measure than 'd is an 8' or 'k is the looped-t abbreviation'."
+  ]
+ },
+ {
+  "findings": [
+   {
+    "claim": "k and t are not one letter with a loop added at random. The loop follows a rule set by the sign before it.",
+    "status": "solid",
+    "evidence": "I shuffled the k/t labels within the same page and the same kind of line. The real link to the sign before scored 639, and the highest of 1,000 shuffles was 94 (IT: 657 against 84). It holds in scribes 1, 2 and 3 separately, though weakly in scribe 1. After l only 9% are t, after o 37%. A true coin split of k showed nothing. This does not prove two letters: a variant chosen by its neighbour, like long and round s, would also do this.",
+    "source": "own count: judge/recount.py, follow.py"
+   },
+   {
+    "claim": "The 'nearly free variant' result for k/t and ch/sh is right about size but wrong if read as 'free'.",
+    "status": "solid",
+    "evidence": "The effect is small (about 0.01 to 0.03 bits per use) but far beyond chance. For ch/sh the score is 611 against a shuffle maximum of 110. It stays clear when word position is also held fixed (611 against 461). sh is 35% of ch+sh at word start, 15 to 17% after k or t, and 8 to 9% after p or f.",
+    "source": "own count, settling calibrated_units against scribe_units"
+   },
+   {
+    "claim": "The left loop drops out after l by about the same factor in both tall pairs.",
+    "status": "likely",
+    "evidence": "Compared with after o, inside the same page and line type, the odds of the loop after l are 0.16 for t/k (1,114 uses, z -18.6) and 0.20 for p/f (73 uses, z -5.0). IT gives 0.16 and 0.23. So the loop looks like one added part obeying one rule in both pairs. Lack of room after l is a possible plain cause. I found this while exploring, so it needs a fresh test on the photos.",
+    "source": "own count: judge/mh.py"
+   },
+   {
+    "claim": "On f57v the k place never has the left loop, the t place always has it, and place 9 is f, f, p, p.",
+    "status": "solid",
+    "evidence": "I viewed all 12 signs enlarged and all are clear. Whoever wrote this row kept k and t apart.",
+    "source": "own look: judge/loops.png"
+   },
+   {
+    "claim": "p and f are one letter with an optional loop.",
+    "status": "undecided",
+    "evidence": "For: the f57v swap, which is one place on one page and could be a slip. The second case, on f49v, is not usable: the first sign there has a faded left leg and head and could be f or p. Against a free swap: f is chosen more often after l and e (p share 53% and 64%, against 80% after o), with 72 against a shuffle maximum of 44. What follows them does not differ (p 0.13). One letter with a rule-bound variant fits best, but is not proven.",
+    "source": "own look (judge/f49e.png) and own count"
+   },
+   {
+    "claim": "cth and ckh differ only by place in the word, as far as neighbours show.",
+    "status": "likely",
+    "evidence": "cth is 72% of the pair at word start and 33 to 44% elsewhere. With word position held fixed, the sign before gives no difference (p 0.59, IT 0.52) and the sign after gives little (p 0.13, IT 0.04). There are only about 1,750 cases, so a small difference could be missed.",
+    "source": "own count"
+   },
+   {
+    "claim": "The 17-sign row of f57v is not a plain alphabet.",
+    "status": "likely",
+    "evidence": "I compared places 4 and 12 in all four copies. All eight are the same sign r, with a slanted foot. The common signs a, e, ch and sh and the n endings are absent. It may still be a list of symbols of some kind.",
+    "source": "own look: catalogue/work/rslots.png"
+   },
+   {
+    "claim": "ch is one drawn sign and ee is not. sh is ch plus a plume.",
+    "status": "solid",
+    "evidence": "In signs.png all ch show the bar running from the first curve over the second. No ee does. On f66r both lone sh have a small closed loop on a stalk above the bench. Drawn as one does not prove sounded as one.",
+    "source": "own look: signs.png, judge/f66.png"
+   },
+   {
+    "claim": "aiin or iin is one letter.",
+    "status": "undecided",
+    "evidence": "The strokes are loose but evenly spaced, as minims normally are. Against 5,709 runs ending in n, I count only about 120 n without an i, so -in and -iin work as fixed endings. i also comes before r, l and m, and a often stands without i. That favours 'a' plus an ending over one sign 'aiin'. The lone aiin on f57v and air on f66r may simply be short words, because the f57v circle holds other words too.",
+    "source": "own count and look"
+   },
+   {
+    "claim": "qo is one sign.",
+    "status": "undecided",
+    "evidence": "q is followed by o in 5,234 of 5,359 cases (97.7%; IT 97.6%), and q's bar touches the o. But the bar touches other followers too (7 of 7, per scribe_units). Latin q and u are just as tied and are two letters. The cipher keys that list 4o as its own sign are a precedent, but they are known here only at second hand.",
+    "source": "own count; other studies"
+   },
+   {
+    "claim": "The nearest known relative of the tall signs is charter ornament, not a letter of any alphabet.",
+    "status": "likely",
+    "evidence": "I looked at the 1172 Piacenza strip myself. It shows eight paired tall stems with a loop at the upper left, a curl at the upper right and a bar across the foot. They stand on the first line, rising from ordinary letters such as s and d. That is one document, more than 200 years too early. WEAK as an origin, since it rests on one likeness.",
+    "source": "own look: https://voynich.nu/img/simil/capelli_gallows.jpg"
+   },
+   {
+    "claim": "The script as a whole was copied from one known foreign alphabet.",
+    "status": "unlikely",
+    "evidence": "Two separate shape tests found no script that stands out. Impossible sources (Burmese, Deseret, Lisu) score as well as real candidates. Both tests used modern fonts, so they rule out only a clear match.",
+    "source": "sources and baserate studies; matches.png viewed"
+   },
+   {
+    "claim": "The simple signs come from everyday Latin writing: letters, numerals and abbreviation signs of about 1400.",
+    "status": "likely",
+    "evidence": "Several signs fit one ordinary kit (o, a, c, 8, 9, 2, looped 4, minims, the -is ending), and the place in the word fits for y and m. Each single match is weak, because o, c and 8 occur almost everywhere. The two shape studies disagree in strength: baserate finds the Latin score too low for half the signs to be plain font-shaped letters. A few copied shapes plus home-made ones fits both.",
+    "source": "weighing sources against baserate, plus own look"
+   },
+   {
+    "claim": "The maker built the script from a small set of strokes and add-on parts.",
+    "status": "likely",
+    "evidence": "In signs.png the same endings sit on two starts (s/r, b/n, g/m), the same left loop on two tall frames (t, p), and the same bench under four tall signs. The head of q looks like the left head of t. This suggests someone used to a pen and to Latin abbreviation, designing a tidy set. It does not show a profession, a place or a language. The lean to northern Italy is weak.",
+    "source": "own look"
+   },
+   {
+    "claim": "MAIN LIST of working letters, about 18 common ones: o, a, e, y, d, l, r, s, q, ch, sh, k, t, p (with f as its variant), m, and the endings n, in, iin.",
+    "status": "likely",
+    "evidence": "Write cth, ckh, cph and cfh as ch laid over a tall sign, and ee as e twice. Rare signs stay separate: g, b, x, v, c, iiin and the f57v signs. It rests on drawn units, the f57v row and my neighbour tests. As a working choice it is sound. As the maker's true alphabet it is unproven.",
+    "source": "own judgement from all studies"
+   },
+   {
+    "claim": "RIVAL LIST 1, small, about 14: loops and plumes are marks or neighbour-bound variants. k=t, p=f, ch=sh, with one n-ending whose stroke count varies.",
+    "status": "undecided",
+    "evidence": "Helped by the shared after-l rule and the near-equal behaviour of the pairs. Hurt by the f57v row keeping k and t apart.",
+    "source": "own judgement"
+   },
+   {
+    "claim": "RIVAL LIST 2, large, about 25 to 30: whole groups are signs, so add ee, eee, cth, ckh, cph, cfh and qo, and perhaps ain and aiin, with p and f apart.",
+    "status": "undecided",
+    "evidence": "Helped by the lone aiin and air, the 4o entries in cipher keys and the vanishing of triple letters. Hurt by e also joining other signs and by q's bar touching any follower.",
+    "source": "own judgement"
+   },
+   {
+    "claim": "REDO with other alphabets: next-sign predictability; alphabet size; word length and its coin-toss curve; triple-letter arguments; vowel finding; letter-count matching to languages; the size of the A/B dialect gap; how far the word-end link exceeds real languages; and any 'same first stroke' test.",
+    "status": "solid",
+    "evidence": "The size, and sometimes the conclusion, changes with the alphabet in the what_depends study. My own cover count shows it too: 22 to 23 signs cover 99% with ch, sh, benches and i-runs joined, against 16 in plain EVA. Run each with the main list and both rivals, treating the comparison languages alike.",
+    "source": "what_depends study plus own count"
+   },
+   {
+    "claim": "NO REDO needed for: weak word order, repeated and look-alike neighbours, fixed order of signs in a word, line starts avoiding the sign above, and rare k/t after a drawing. The last one should be widened.",
+    "status": "solid",
+    "evidence": "I recounted the drawing result. After a drawing (746 cases) k 1 (27 expected), t 1 (14), l 4 (33), r 2 (12), q 24 (118), but cth 12 (11) and ch 119 (133). IT agrees. The bench, not the tall sign inside it, decides how cth behaves here.",
+    "source": "own count: judge/mh.py; what_depends for the rest"
+   },
+   {
+    "claim": "NEXT TEST 1: is the missing loop after l just lack of room?",
+    "status": "undecided",
+    "evidence": "On sharp photos, measure the gap to the sign before for about 300 k/t and all p/f after l, o and e. Fix the rule first. If lack of room is the cause, the loop should also shrink or vanish at narrow gaps after o. If narrow gaps after o keep the loop, it is a spelling rule and k/t are more likely two letters.",
+    "source": "proposal"
+   },
+   {
+    "claim": "NEXT TEST 2: is cth = t+ch, ch+t, or its own sign?",
+    "status": "undecided",
+    "evidence": "Compare the neighbours, line places and page counts of cth with those of written-out tch and cht, and ckh with kch and chk. Set the pass mark with split halves of the same sign. A match to one order gives the reading order, and no match supports rival list 2.",
+    "source": "proposal"
+   },
+   {
+    "claim": "NEXT TEST 3: test the origin against real handwriting, not fonts.",
+    "status": "undecided",
+    "evidence": "Take about 20 dated samples from northern Italy and 20 from southern Germany, 1380 to 1450 (books, charters, notaries), viewed online. Fix a list of 8 features first: looped 4, straight 4, 8-shaped d, the 9-sign, the -is loop, a final minim with an upswept tail, tall stems with a left loop, a bar across tall stems. Score them without knowing the place, and add 10 samples from 1150 to 1250 as a check on the charter idea.",
+    "source": "proposal"
+   },
+   {
+    "claim": "The whole thing has been upside down (the user's joke).",
+    "status": "unlikely",
+    "evidence": "In the picture of matches the turned signs find as many poor look-alikes as the upright ones, so shape alone cannot refute it. The writing can: paragraphs start at the top left with large tall signs, short last lines end at the left, and the plants and people stand upright with the text.",
+    "source": "own look at matches.png and pages; last part is general knowledge of the pages"
+   }
+  ],
+  "per_sign": [
+   {
+    "sign": "o",
+    "strokes": "closed ring in two curves",
+    "likely_origin": "Latin o. WEAK: one likeness",
+    "other_matches": "54 of 75 sign sets",
+    "one_letter": "yes, stands alone in every list",
+    "confidence": "high"
+   },
+   {
+    "sign": "a",
+    "strokes": "curve closed by a slanted stroke",
+    "likely_origin": "Latin one-storey a. WEAK: one likeness",
+    "other_matches": "no close font match; a few middling ones",
+    "one_letter": "probably yes. It is followed by many signs (i, r, l, m), so it is not just part of aiin",
+    "confidence": "medium"
+   },
+   {
+    "sign": "e",
+    "strokes": "one open curve",
+    "likely_origin": "Latin c or e. WEAK: one likeness",
+    "other_matches": "15 of 75 sets",
+    "one_letter": "yes, alone four times on f49v",
+    "confidence": "high"
+   },
+   {
+    "sign": "ee, eee",
+    "strokes": "loose curves with no bar",
+    "likely_origin": "e repeated",
+    "other_matches": "cc is common in Latin writing",
+    "one_letter": "more likely repeated e than one sign; undecided",
+    "confidence": "low"
+   },
+   {
+    "sign": "i",
+    "strokes": "one short slanted stroke",
+    "likely_origin": "Latin minim. WEAK: one likeness",
+    "other_matches": "any pen script",
+    "one_letter": "no, more likely a counted part of an ending; never alone",
+    "confidence": "medium"
+   },
+   {
+    "sign": "n, in, iin",
+    "strokes": "slanted strokes, the last one swept up and back",
+    "likely_origin": "Latin minims with a final flourish. Medium: shape and word-end place both fit",
+    "other_matches": "any minim-based book hand",
+    "one_letter": "probably one ending each (-in, -iin). Whether the count of strokes matters is undecided",
+    "confidence": "medium"
+   },
+   {
+    "sign": "ain, aiin",
+    "strokes": "a plus the ending above, loose strokes",
+    "likely_origin": "Latin minim writing",
+    "other_matches": "same as above",
+    "one_letter": "more likely two units (a + ending); the lone aiin may be a word",
+    "confidence": "low"
+   },
+   {
+    "sign": "y",
+    "strokes": "small bowl with a long falling tail",
+    "likely_origin": "Latin 9-sign for con-/-us, or the numeral 9. Medium: shape and word place both fit",
+    "other_matches": "13 to 16 closer signs in 9 to 10 scripts by font",
+    "one_letter": "yes",
+    "confidence": "medium"
+   },
+   {
+    "sign": "d",
+    "strokes": "8 made of a curve and an upper loop",
+    "likely_origin": "numeral 8 or an 8-shaped Latin d or s. WEAK: one likeness",
+    "other_matches": "17 of 75 sets",
+    "one_letter": "yes",
+    "confidence": "medium"
+   },
+   {
+    "sign": "l",
+    "strokes": "slanted stroke with a crossing loop and thin tail",
+    "likely_origin": "old looped numeral 4, or home-made. WEAK: one likeness",
+    "other_matches": "none close in fonts",
+    "one_letter": "yes",
+    "confidence": "medium"
+   },
+   {
+    "sign": "r",
+    "strokes": "slanted foot with a plume curling back left",
+    "likely_origin": "2-shaped Latin r, numeral 2, or i plus an abbreviation tail. WEAK: one likeness",
+    "other_matches": "7 of 75 sets",
+    "one_letter": "yes. Very different neighbours from s in my count",
+    "confidence": "medium"
+   },
+   {
+    "sign": "s",
+    "strokes": "curved foot with the same plume",
+    "likely_origin": "c or 2-shaped r with an abbreviation tail. WEAK: one likeness",
+    "other_matches": "Thai, Parthian, Shavian",
+    "one_letter": "yes, separate from r",
+    "confidence": "medium"
+   },
+   {
+    "sign": "q",
+    "strokes": "straight leg, pointed head, bar to the right",
+    "likely_origin": "straight numeral 4. WEAK: one likeness",
+    "other_matches": "7 of 75 sets",
+    "one_letter": "yes as a shape, almost never without o",
+    "confidence": "medium"
+   },
+   {
+    "sign": "qo",
+    "strokes": "q whose bar runs into a normal o",
+    "likely_origin": "the '4o' of Latin abbreviation and of some Italian cipher keys. WEAK: keys reported second-hand",
+    "other_matches": "4o for quo or quarto",
+    "one_letter": "drawn as two; read as one or two is undecided",
+    "confidence": "low"
+   },
+   {
+    "sign": "ch",
+    "strokes": "curve, long bar, second curve hanging from the bar",
+    "likely_origin": "none found; perhaps two joined c's. WEAK",
+    "other_matches": "none close",
+    "one_letter": "yes as a working letter: one drawing, a fixed block in every scribe. Never alone in the lists",
+    "confidence": "medium"
+   },
+   {
+    "sign": "sh",
+    "strokes": "ch plus a plume, often a separate stroke",
+    "likely_origin": "ch plus a Latin-style mark above. WEAK: the habit fits, the shape is not matched",
+    "other_matches": "none close",
+    "one_letter": "one unit, stands alone on f66r. Not a random variant of ch; separate letter or bound variant undecided",
+    "confidence": "medium"
+   },
+   {
+    "sign": "k",
+    "strokes": "two tall legs, bar, loop at upper right",
+    "likely_origin": "probably invented after tall ornamental letters in documents. WEAK: one 1172 charter. The font sign 'tum' (U+A777) is similar",
+    "other_matches": "Sora Sompeng, Mongolian, none close",
+    "one_letter": "yes",
+    "confidence": "medium"
+   },
+   {
+    "sign": "t",
+    "strokes": "k plus a loop at upper left",
+    "likely_origin": "same as k; the left loop is clear in the 1172 charter. WEAK: one likeness",
+    "other_matches": "a Vai sign, none close",
+    "one_letter": "probably separate from k: always kept apart on f57v and never a coin flip. A variant bound to its neighbour is not excluded",
+    "confidence": "medium"
+   },
+   {
+    "sign": "p",
+    "strokes": "one leg, two loops, arm turning back across the leg",
+    "likely_origin": "display form made for this script. WEAK",
+    "other_matches": "none close",
+    "one_letter": "probably the same letter as f; about 84% stand on paragraph first lines",
+    "confidence": "low"
+   },
+   {
+    "sign": "f",
+    "strokes": "p without the left loop",
+    "likely_origin": "as p. WEAK",
+    "other_matches": "none close",
+    "one_letter": "probably a variant of p chosen partly by the sign before; not proven",
+    "confidence": "low"
+   },
+   {
+    "sign": "cth, ckh, cph, cfh",
+    "strokes": "tall sign standing through the bar of ch",
+    "likely_origin": "ch and tall sign laid together. The foot bar in the 1172 charter is a WEAK parallel",
+    "other_matches": "none close",
+    "one_letter": "probably two signs written together. After drawings cth behaves like ch, not t. Undecided whether it is its own letter",
+    "confidence": "low"
+   },
+   {
+    "sign": "m",
+    "strokes": "slanted stroke, loop, long falling tail",
+    "likely_origin": "Latin -ris/-tis/-is ending. Medium: shape and line-end place both fit (place counted by another study)",
+    "other_matches": "none close in fonts",
+    "one_letter": "yes, alone on f57v; may be a line-end form of another sign",
+    "confidence": "medium"
+   },
+   {
+    "sign": "g, b",
+    "strokes": "the curve start with the endings of m and n",
+    "likely_origin": "made from the same kit",
+    "other_matches": "not tested",
+    "one_letter": "undecided, too rare",
+    "confidence": "low"
+   },
+   {
+    "sign": "c (curve with long bar)",
+    "strokes": "left half of ch",
+    "likely_origin": "the kit; Latin c with a bar. WEAK",
+    "other_matches": "many",
+    "one_letter": "yes in the lists (f57v, f66r), almost absent from text",
+    "confidence": "medium"
+   },
+   {
+    "sign": "x",
+    "strokes": "flat bar on two spreading legs",
+    "likely_origin": "Greek pi or a barred lambda. WEAK: one likeness",
+    "other_matches": "many bar-and-legs signs",
+    "one_letter": "yes, very rare in text",
+    "confidence": "low"
+   },
+   {
+    "sign": "v and the f57v signs @169, @170, @171, @172",
+    "strokes": "tent; box with curl and tent; bent stroke with dot; one-legged tall sign with extra loops; three arms",
+    "likely_origin": "unknown. @171 looks built from the tall-sign kit",
+    "other_matches": "not checked",
+    "one_letter": "each is one item in all four copies; probably symbols for that page rather than text letters",
+    "confidence": "low"
+   }
+  ],
+  "files": [
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/judge/loops.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/judge/f49e.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/judge/f66.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/judge/recount.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/judge/follow.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/judge/mh.py",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/catalogue/signs.png",
+   "PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/signs/catalogue/lists.png"
+  ],
+  "problems": [
+   "The best evidence for k and t being two letters by the maker's own hand is one row on one page (f57v), possibly copied from itself four times.",
+   "I noticed the after-l loop rule while looking through the counts, so it is a lead, not a tested prediction. Its p/f side rests on only 73 uses.",
+   "My shuffle test treats each sign as independent. Repeated words on a page break that, so the exact scores are somewhat inflated. The k/t and ch/sh gaps are far too large for that to explain; the p/f result is less safe.",
+   "f49v, f57v and f66r exist only as 1,400-pixel photos. The first sign on f49v cannot be settled as f or p from them.",
+   "In the sources study's shape test the p, m and sh samples were badly cut (visible in exemplars.png), so its 'no match' for those three carries little weight.",
+   "My counts of one-sign words are higher than those of scribe_units (for example ch alone 8 against 3), because I split at uncertain spaces and they did not. IT gives 3. Neither set should carry weight.",
+   "I did not re-check the cipher keys with 4o, the numeral charts, the join measurements, the unit finder or the language comparisons. I took those from the other studies.",
+   "The main letter list is a judgement, not a computed result, and no test here can show it is the maker's own alphabet.",
+   "Checking the 1172 charter opened one more tab (voynich.nu) in the browser pane, which I left open."
+  ],
+  "surprises": [
+   "Two studies pointed opposite ways on k/t ('nearly a free variant' and 'two signs'), and both hold: the pair behaves almost alike, but the small difference is lawful, not random.",
+   "The left loop is avoided after l about equally strongly in k/t and in p/f. If this holds up, the loop is a part with its own rule, which no usual alphabet of the signs shows.",
+   "The plume of sh is also rarer right after a tall sign (8 to 17%, against 35% at word start). That may just be lack of room next to the tall loops.",
+   "cth and ckh seem to differ only by position: cth is favoured at word start.",
+   "The f49v 'swap' of f and p, cited by two studies, does not survive a closer look: the first sign is too faded.",
+   "The 1172 charter strip is more striking than its description. Paired stems, left loop, right curl and foot bar all occur together, on a first line. It is still only one document, and far too early."
+  ]
+ }
+]

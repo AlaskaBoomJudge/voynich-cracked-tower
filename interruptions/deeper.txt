@@ -1,0 +1,40 @@
+ZL False
+controls ['line', 'position', 'a', 'b'] 21894 50 metric, residual corr, gap change per SD of residual, approx 95%
+    contact  -0.1175 -0.00504 [-0.00589,-0.00420]
+     firsts  -0.0359 -0.00154 [-0.00226,-0.00083]
+      lasts  -0.0105 -0.00045 [-0.00116,+0.00026]
+      outer  -0.0069 -0.00030 [-0.00111,+0.00052]
+      inner  -0.0730 -0.00313 [-0.00402,-0.00225]
+   twobytwo  -0.1007 -0.00432 [-0.00523,-0.00341]
+      whole  -0.0345 -0.00148 [-0.00224,-0.00072]
+controls ['line', 'position', 'a', 'b', 'contact'] 21894 50 metric, residual corr, gap change per SD of residual, approx 95%
+     firsts  -0.0276 -0.00116 [-0.00191,-0.00041]
+      lasts  -0.0183 -0.00077 [-0.00141,-0.00012]
+      outer  -0.0053 -0.00022 [-0.00102,+0.00057]
+      inner  -0.0198 -0.00083 [-0.00153,-0.00014]
+   twobytwo  -0.0185 -0.00078 [-0.00162,+0.00007]
+      whole  -0.0139 -0.00058 [-0.00136,+0.00019]
+IT False
+controls ['line', 'position', 'a', 'b', 'contact'] 26725 50 metric, residual corr, gap change per SD of residual, approx 95%
+     firsts  -0.0222 -0.00095 [-0.00163,-0.00028]
+      lasts  -0.0124 -0.00053 [-0.00105,-0.00001]
+      outer  -0.0087 -0.00037 [-0.00110,+0.00035]
+      inner  -0.0191 -0.00082 [-0.00151,-0.00013]
+   twobytwo  -0.0193 -0.00083 [-0.00150,-0.00016]
+      whole  -0.0105 -0.00045 [-0.00110,+0.00019]
+RF False
+controls ['line', 'position', 'a', 'b', 'contact'] 21307 50 metric, residual corr, gap change per SD of residual, approx 95%
+     firsts  -0.0250 -0.00104 [-0.00179,-0.00030]
+      lasts  -0.0199 -0.00083 [-0.00148,-0.00018]
+      outer  -0.0088 -0.00037 [-0.00112,+0.00038]
+      inner  -0.0138 -0.00058 [-0.00128,+0.00013]
+   twobytwo  -0.0115 -0.00048 [-0.00133,+0.00038]
+      whole  -0.0209 -0.00087 [-0.00159,-0.00015]
+ZL True
+controls ['line', 'position', 'a', 'b', 'contact'] 20242 50 metric, residual corr, gap change per SD of residual, approx 95%
+     firsts  -0.0243 -0.00096 [-0.00154,-0.00037]
+      lasts  -0.0270 -0.00106 [-0.00160,-0.00053]
+      outer  -0.0024 -0.00010 [-0.00092,+0.00073]
+      inner  -0.0096 -0.00038 [-0.00109,+0.00034]
+   twobytwo  -0.0159 -0.00063 [-0.00148,+0.00023]
+      whole  +0.0009 +0.00004 [-0.00068,+0.00075]

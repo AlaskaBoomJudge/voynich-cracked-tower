@@ -1,0 +1,350 @@
+[
+ {
+  "verdicts": [
+   {
+    "claim": "Nobody has already published this test (rare Voynich words shared between scribes, sections or quires, compared with what spelling rules give).",
+    "status": "holds",
+    "evidence": "About 17 web searches and the pages below turned up no such test. I read pages through a fetch tool that summarises them, so 'read' means that.\n\nREAD, all or in large part:\n- Sterneck, Polish and Bowern 2021 (https://ar5iv.labs.arxiv.org/html/2107.02858): page topics follow scribe plus subject. No single-use-word test, no spelling-rule comparison.\n- Rozanova and Temerev 2026 (https://arxiv.org/html/2608.17096v1): 69.7% of word types occur once (A 72.2%, B 68.6%). No sharing by scribe or quire.\n- Zhang and Sheng 2026 (https://arxiv.org/html/2610.34499v1): the nearest method. Whole-vocabulary difference between scribes 2 and 3 is 0.27, against 0.53 to 0.74 in copying programs. No rare-word test.\n- Parisel 2026 (https://arxiv.org/html/2604.25979 and https://arxiv.org/html/2604.19762): no shared-word test.\n- Layfield and Davis 2026 (https://dhq.digitalhumanities.org/vol/20/1/000857/000857.html): single-use words play no part in the similarity scores.\n- Montemurro and Zanette 2013 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3689824): sections linked by informative words; the comparison is shuffling, not spelling rules.\n- Zandbergen (https://voynich.nu/extra/lang.html, https://www.voynich.nu/a4_word.html, https://www.voynich.nu/a3_para.html): words tend to occur in both languages or only in B. Frequent words only, no formal comparison model.\n- Zattera's note 009 (https://mzattera.github.io/v4j/009): says section differences lie in word structure, but gives no shared-word counts.\n- Feaster 2021 (https://griffonagedotcom.wordpress.com/2021/09/20/transitional-probabilities-in-the-voynich-manuscript/), first two thirds: no count of generated against real word types.\n- Edwards's blog (https://goodreads.com/author_blog_posts/24890557-voynich-reconsidered-scribes-and-languages): single-use words per Davis scribe, descriptive only.\n\nABSTRACT ONLY: Kummervold, December 2026 (https://arxiv.org/abs/2612.17262). It is the closest in aim and concludes the text is rule-built composition, not a conserved text.\n\nNOT READ in full, because only PDF or blocked: Reddy and Knight 2011, Timm 2014, Timm and Schinner 2020, Zattera's 2022 paper, Bowern and Lindemann, Davis 2020, Farrugia et al. 2022, Stolfi's word grammar.",
+    "corrected_wording": "I found no published test of this exact question. The closest are Kummervold (arXiv 2612.17262, abstract read only) and Zhang and Sheng (arXiv 2610.34499). Several older papers were not read in full, so 'first' should not be claimed."
+   },
+   {
+    "claim": "The other project's fact list (fakta.toml) already contains this test.",
+    "status": "refuted",
+    "evidence": "Searched by keyword, not read line by line (7,399 lines). Related facts, none of which compares rare-word sharing between scribes with a spelling rule:\n- A37: 574 word parts glued together give 70% single-use words (manuscript 66%); a list of 716 whole words gives 0%.\n- C7: single-use words are longer (6.0 against 4.9 signs) and less likely by the rules.\n- C3: the vocabulary is open.\n- F13: a stream of rare words shows no link between neighbours.\n- H1 and line 1392: A and B are one vocabulary in two forms. Extra bits per word are 0.52 to 0.68 between the two B hands and 2.0 to 3.7 between A and B.",
+    "corrected_wording": "The fact list has related measurements (A37, C3, C7, F13, H1) but, on a keyword search, not this test. A37 points the same way as a rule or word-parts account."
+   },
+   {
+    "claim": "Voynich scribes 2 and 3 share odd words beyond rule-written books (+4.2 / +5.6 / +6.7 against +2.0 / +2.8 / +3.7), so something more than a spelling rule is at work.",
+    "status": "refuted",
+    "evidence": "The rule-written books were made with a SEPARATE rule fitted to each scribe's 8,000 words. Fitting noise makes the two rules differ more than two people using one system would.\n\nI wrote memory-free books with one common rule (8 seeds each, odd half, test rules looking back 2 / 3 / 4 signs, mean and range):\n- One common 3-back rule: +7.7 [6.1, 8.7] / +8.9 [7.7, 9.8] / +11.6 [10.4, 12.8]. This is ABOVE the Voynich at every length.\n- One common 2-back rule: +2.3 [1.2, 3.2] / +5.2 [4.3, 6.3] / +7.4 [6.5, 8.2].\n- Separate 3-back rules, each borrowing 10% weight from the other scribe: +4.9 [4.0, 6.5] / +5.7 [5.0, 7.2] / +7.2 [6.0, 8.3]. This matches the Voynich.\n- Fully separate rules: +2.2 / +3.0 / +3.9, which repeats the project's control.\n\nWhen the common-rule books are scored with the TRUE rule instead of one learned from the text, the excess vanishes: +0.29 [-0.91, +1.25] for 3-back and -0.08 [-1.20, +0.89] for 2-back. So the excess comes from learning the rule from a small sample, not from memory.\n\nCaveat: the common rule was learned from both scribes' real words, so a 3-back rule may carry traces of whole short words. ZL only, scribes 2 and 3 only.",
+    "corrected_wording": "Scribes 2 and 3 share more odd words than books made from two separately learned rules, but no more than two memory-free scribes using one common, or slightly shared, spelling rule. The result is no evidence for stored words."
+   },
+   {
+    "claim": "A low score rules out a language, code book or invented vocabulary.",
+    "status": "weakened",
+    "evidence": "Simulations with Voynich-like word shapes (3 seeds each, odd half, 2 / 3 / 4 back). The shared-rule baseline in this set-up is +7.8 / +9.0 / +11.5.\n- Code book, same Latin subject: +22.8 / +22.1 / +21.9, clearly high.\n- Code book, scribes on different subjects (Pliny and Caesar): +8.9 / +7.9 / +7.3, the same as no memory.\n- Two different code books: +7.7 / +7.3 / +9.4.\n- Code book with one sign changed in 30% / 60% of words: about +8 / +5.\n- Code book with a random filler sign in 50% / 100% of words: about +4 / +3.\n- Code book with 10% of words glued: about +13.\n- Code book with a short 5-step running key: about +18.\n- Shared invented vocabulary of 6,000 words: about +40. With only 25% / 10% of words taken from it: +13 to +17 / +10 to +13.\n\nThe project's own recipe books by different scribes, which are real language, score only +0.2 to +4.2.",
+    "corrected_wording": "A low score counts against one fixed, consistently spelled vocabulary or code book used by both scribes on the same subject. It does not count against free spelling, different subjects, different code books, or random filler signs."
+   },
+   {
+    "claim": "Interpretation: which theories would give a low sharing of odd words?",
+    "status": "weakened",
+    "evidence": "Judgement, backed by the project's controls and my simulations where stated.\n- Freely spelled language: LOW is possible (recipe books +0.2 to +4.2; simulated respelling about +5 to +8).\n- Cipher with random fillers: LOW (about +3 to +4).\n- Position-dependent cipher: depends on the key. A short repeating key stays HIGH (about +18). A long or never-repeating key should be low, but I did not test that.\n- Naibbe-like table cipher: HIGH (+25 to +28), because both halves use the same fixed tables.\n- Code book: HIGH on the same subject, LOW with different subjects or different code books.\n- Invented vocabulary: HIGH if learned and shared, LOW if made up on the spot.\n- Self-copying filler: LOW between separate runs (+2 to +4), a little higher inside one book (+5 to +7).\n- Word tables: about +2 to +6 when each scribe's table is learned separately. One table used by both scribes was not tested and should score higher.",
+    "corrected_wording": "Low sharing fits free spelling, random fillers, a long changing key, self-copying, invention on the spot, and rules or loose tables. High sharing is expected from Naibbe-like tables, one shared code book on one subject, or a learned vocabulary."
+   },
+   {
+    "claim": "The result should move the theory odds.",
+    "status": "weakened",
+    "evidence": "The Voynich score sits inside the range of memory-free books with one common rule, and also inside the range of several meaningful systems (free spelling, fillers, different subjects).\n\nMAY MOVE, slightly down: the narrow versions of 2 (one language, consistently spelled by both scribes), 11 (one learned invented vocabulary), and within 3 only the plain shared code book and the plain Naibbe table cipher.\n\nSHOULD NOT MOVE: 1, 12 and 13 (rule-only fits them, but it also fits others); 3 as a whole; 4, 5, 6, 7, 8, 9 and 10.\n\nThe main reason to keep any change to about a point is that the written verdict rule used rule books that were too weak.",
+    "corrected_wording": "At most one point down for theory 11, or none at all. Theory 2 only loses its 'consistently spelled' version. Theory 3 keeps its odds, because only two of its many forms are touched. Theories 1, 12 and 13 should not rise on this result."
+   }
+  ],
+  "bugs": [
+   "CONTROL TOO WEAK (oddwords/run.py, job()): the '3', '5' and 'table' books are built from a rule or table fitted separately to each scribe's sample (RX from X, RY from Y). They therefore stand for two people with two slightly different rules, not two people sharing one system. Shared-rule books score +7.7 / +8.9 / +11.6, above the Voynich. The verdict rule 'above all 40 rule-written books' cannot separate memory from a shared rule. Fix: add books made from one pooled rule, and from partly shared rules.",
+   "ZERO IS NOT THE NO-MEMORY POINT (oddwords/odd.py, one()): real words were seen 1 to 3 times in X, while make-believe words are kept only if X never wrote them. Likeliness comes from a noisy rule learned from Y. A word already seen in X is on average likelier than its estimated score says, so the excess is positive even with no memory. Scoring with the true rule brings it to +0.29 [-0.91, +1.25] and -0.08 [-1.20, +0.89]. Excess figures should be read only against matching shared-rule books, never against zero.",
+   "The three-part table control has the same weakness: each scribe gets a separate table. One table common to both scribes was not tested by the project or by me.",
+   "Limits of my own simulations: 3 seeds for the theory types and 8 for the shared-rule books; ZL only; scribes 2 and 3 only. The partly shared rules use counts multiplied by 20, which makes the rule slightly sharper; with no sharing this gave nearly the same result as the project's control (+2.2 / +3.0 / +3.9 against +2.0 / +2.8 / +3.7)."
+  ],
+  "surprises": [
+   "Two memory-free scribes sharing one 3-back spelling rule score HIGHER on this test than the real Voynich scribes 2 and 3. Borrowing only 10% weight from each other's words is enough to match the Voynich numbers.",
+   "Kummervold's preprint 'Combinatorial grammar without lexical conservation in the Voynich codex' (arXiv 2612.17262, first posted 10 December 2026, revised 21 December) reaches a similar conclusion by another route. I read only the abstract page. It is worth reading in full before publishing anything, and the project's fact list marks it 'not verified'.",
+   "NO-DOWNLOAD RULE, one slip: when I opened that preprint's PDF address with the page reader, the tool saved an 8 MB copy by itself at PROJECT/.claude/projects/C--Users-USER-Desktop-Claude-Code-Voynich-Manuscript/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/tool-results/webfetch-1798050516647-jnz6o2.pdf. I did not open or use it, and I opened no further PDFs. It can be deleted.",
+   "I went beyond the two jobs by running small simulations, because the interpretation depended on them. Scripts and output: PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/oddattack/literature/sim.py, sim.txt, shared.py and shared.txt in the same folder. Nothing in the project folder was changed.",
+   "When I read oddwords/run.txt it held only ZL results; the IT part had just its heading. The verdict rule needs both, so it could not yet be applied.",
+   "The relayed user message 'I can get to issues page' has no clear link to this task, and I took no action on it."
+  ]
+ },
+ {
+  "verdicts": [
+   {
+    "claim": "Scribes 2 and 3 share odd rare words beyond a simple spelling rule (reported ZL +4.2 / +5.6 / +6.7 for rules looking back 2 / 3 / 4 signs).",
+    "status": "holds",
+    "evidence": "My own code, Witten-Bell smoothed rule, 8,000 words a scribe, 8 page samples. ZL +4.1 / +4.3 / +4.0; IT +4.5 / +5.1 / +5.1. The error is about +-1.2: a jackknife over ten page groups gives +4.4 +- 1.2 at 3 back, which includes some simulation noise. The 2-back figure matches the reported one; my 3-back and 4-back figures are lower and do not rise with rule length. A second smoothing (add 0.1, no back-off) gives +3.9 / +4.6 / +4.5. Leaving out words that split into two common words changes nothing (+4.0 / +4.2 / +4.2). Restricting to words rare in both scribes gives +4.1 / +4.1 / +3.8.",
+    "corrected_wording": "Scribes 2 and 3 share about 4 to 5 more odd rare words per 100 than a simple sign rule predicts (+-1.2). The rise from +4.2 to +6.7 with rule length depends on the smoothing and did not reproduce."
+   },
+   {
+    "claim": "The Voynich excess for scribes 2 and 3 stands above rule-written books, including the harsher ones.",
+    "status": "weakened",
+    "evidence": "Books written separately for each scribe, odd words at 2 / 3 / 4 back, ZL. 5-back rule +2.6 / +2.6 / +2.4 (0 of 16 books reach the Voynich). Slot table with independent parts +1.4 / +1.9 / +2.1 (3 books only). Table of word-thirds +2.4 / +3.5 / +3.9 (0, 1 and 7 of 16 reach it). Linked slot table +3.1 / +3.3 / +3.1 (2, 1 and 2 of 16 reach it). In IT the Voynich mean is above all 16 books of each of the three kinds at every length. The gap over the harsher books is only about 0 to 2 points against an error of about 1.2. With scribe 2 cut to the bath pages and scribe 3 to the star pages, the Voynich gives +2.2 / +3.4 / +3.1 and the thirds table +2.3 / +3.0 / +3.6, so the gap vanishes.",
+    "corrected_wording": "The Voynich is above books written by a simple or 5-back rule learned separately from each scribe. It is not clearly above books built from word-part tables: they overlap in ZL, while IT stays slightly above. By the protocol's rule this is 'more than a simple rule, but tables are enough', not stored words."
+   },
+   {
+    "claim": "The no-memory control is fair when each scribe's book is written by a rule learned only from that scribe.",
+    "status": "weakened",
+    "evidence": "If scribes 2 and 3 used one common rule, the control should be one rule learned from both. Such books score (ZL, 2 / 3 / 4 back): 2-back rule +2.3 / +4.1 / +4.4; slot table +3.0 / +3.3 / +3.7; thirds table +3.1 / +4.2 / +4.7; 3-back rule +7.4 / +7.3 / +7.9; 4-back rule +13.5 / +14.0 / +14.3. The Voynich is +4.1 / +4.3 / +4.0. Caveat: the shared 3-back and 4-back rules mostly re-make words from the text they were learned from; counting only words absent from that text they fall to about +1.1 and +2.4 at 3 back. The shared thirds table does not have this problem (+3.6 at 3 back on invented words only).",
+    "corrected_wording": "One word-part table shared by both scribes, with no word list, gives the ZL excess at 3 and 4 back and falls about 1 point short at 2 back and in IT. The excess is therefore weak evidence for stored words. The test should include shared-rule books, not only separate ones."
+   },
+   {
+    "claim": "Real languages of the same size score +10 to +22, clearly above the Voynich.",
+    "status": "weakened",
+    "evidence": "Halves of one book: Pliny +16.3 / +15.3 / +14.4, Italian +22.2 / +21.0 / +20.4, German +14.7 / +14.8 / +15.4, Caesar +20.6 / +17.6 / +17.3. Two different Latin authors, Caesar against Pliny, give only +2.1 / +1.7 / +1.7. Recipe book pairs: b4-w1 about +12, gr1-b4 +5 to +6, gr1-w1 about +5, w4-wo4 about +3, m11-w1 under +1.",
+    "corrected_wording": "Halves of one book in one language score +14 to +22. Different authors or books in the same language can score as low as +1 to +5, at or below the Voynich. A Voynich score of about +4 does not by itself rule out a language written by different people on different subjects."
+   },
+   {
+    "claim": "Second method: adding scribe X's list of rare words to the spelling rules improves prediction of scribe Y's new words on unseen pages.",
+    "status": "weakened",
+    "evidence": "Five-fold test on unseen pages. Baseline is a mix of Y's rule and X's rule; gain is bits per new word, minus the gain from an equal list of made-up words, at 2 / 3 / 4 back. Voynich 2-3: ZL 0.040 / 0.070 / 0.112, IT 0.048 / 0.075 / 0.130. Separate-rule books, ZL: 5-back 0.015 / 0.031 / 0.066, thirds 0.019 / 0.046 / 0.077, linked table 0.026 / 0.061 / 0.103 (maxima 0.044 / 0.076 / 0.125; 4 books each). Shared thirds table 0.040 / 0.067 / 0.111, the same as the Voynich in ZL. Halves of one real text 1.0 to 2.3; Caesar-Pliny 0.36 / 0.25 / 0.22; the weakest recipe pair (m11-w1) 0.12 / 0.13 / 0.15; separate runs of the self-copying program 0.03 to 0.09, two halves of one run 0.11 to 0.19. The fitted share of new words drawn from the other scribe's list is 4 to 7% for the Voynich against 17 to 21% for halves of a real text.",
+    "corrected_wording": "The other scribe's rare-word list helps by 0.04 to 0.13 bits per new word. That is above most separate-rule books, equal to books from one shared word-part table in ZL, 10 to 40 times less than halves of a real text, and below every real-language pair tried (closest: m11-w1; at 4 back the IT figure of 0.130 is nearly level with its 0.15)."
+   },
+   {
+    "claim": "Scribes 1 and 2, and 1 and 3, show shared stored words.",
+    "status": "refuted",
+    "evidence": "Scribes 1-2: ZL +1.1 / +1.4 / +1.4, IT +1.1 / +1.2 / +1.5. Scribes 1-3: ZL +0.8 / +1.1 / +1.2, IT +0.7 / +0.9 / +0.9. The thirds-table books score as much or more (1-2: about +1.2 to +2.0; 1-3: about +1.0 to +1.5). Only 2 to 3 books of each kind were run for these pairs. The prediction test agrees: gains of 0.008 to 0.061 bits, inside the range of the rule-written books.",
+    "corrected_wording": "For scribes 1-2 and 1-3 there is no excess beyond what word-part tables give. Few control books were run, but both methods and both transcriptions agree."
+   },
+   {
+    "claim": "The scribes share a remembered vocabulary (language, code book or invented word list).",
+    "status": "weakened",
+    "evidence": "Sharing between scribes 2 and 3 (5,000 words each: +4.2 / +4.7 at 2 / 3 back) is as large as sharing between random halves of one scribe's own pages (scribe 1 +5.1 / +5.5, scribe 2 +4.5 / +4.3, scribe 3 +3.7 / +4.3). Real texts split the same way give +14 to +23 and the self-copying program +5.8 / +6.4. Planting a word list in 5-back books at 3 back: a list of 1,000 words must supply about 10 to 12% of rare-word slots to reach the Voynich level; a list of 4,000 about 20 to 25%.",
+    "corrected_wording": "No good evidence for a remembered store of odd words. Even a single scribe hardly repeats his own odd words, 3 to 5 times less than real texts of that size. If a list of 1,000 to 4,000 words existed, it supplied at most roughly 10 to 25% of the rare words of scribes 2 and 3. This does not refute a language with free spelling."
+   },
+   {
+    "claim": "The Naibbe cipher scores +25 to +28 and separate runs of the self-copying program +2 to +4.",
+    "status": "holds",
+    "evidence": "Naibbe Pliny +24.8 / +25.3 / +24.3, Naibbe Caesar +27.8 / +26.3 / +26.8. Self-copying program, different seeds +2.3 to +3.1; two halves of one run +6.3 to +7.9.",
+    "corrected_wording": "Both figures reproduce. Two halves of one self-copying run score +6 to +8, above the Voynich, so copying from a common stock of pages is enough to give the Voynich figure. The Voynich lies far below this table cipher when one table set is used throughout."
+   }
+  ],
+  "bugs": [
+   "I did not open the .py files in oddwords, so I cannot point to a code error there. I read oddwords/run.txt only after my own results were in.",
+   "Design gap: rule-written books are made only from separate rules per scribe. The matching no-memory case for two scribes using one system is a single shared rule, and it scores higher.",
+   "Design gap: a rule of 3 or more signs learned from the scribes' own text carries many of their real rare words with it. Books by a shared 3-back rule drop from about +8 to +1 when words of the source text are left out. Detailed-rule books are thus partly a stored word list, not a clean no-memory control.",
+   "The summary 'real languages +10 to +22' covers only halves of single books. Caesar against Pliny, same language and different authors, gives about +2 and should be listed with it.",
+   "The reported 3-back and 4-back Voynich values (+5.6, +6.7) are higher than mine (+4.3, +4.0). Their table books also rise (+5.9 at 4 back), so the rise looks like an effect of the smoothing or make-believe words, not of the Voynich.",
+   "Repeated page samples of 8,000 words from about 10,800 overlap heavily, so their spread (about 0.4) understates the error. A page jackknife gives about 1.2.",
+   "Limits of my run: 16 control books each for the 5-back, thirds and linked tables for scribes 2-3, but only 3 for the 3-back rule and slot table and 2 to 3 of each kind for the other scribe pairs, not the 40 the protocol asks for. The prediction test has 3 to 4 books of each kind. Most real texts were run once or twice. Some batches stopped at my time limit; no job returned an error."
+  ],
+  "surprises": [
+   "Scribes 2 and 3 share odd words with each other as much as each shares with himself (+4 to +5 in both cases). On this measure they behave like one system.",
+   "Within a single scribe the Voynich repeats its odd words 3 to 5 times less than any real text I tried.",
+   "Two Latin authors in standard spelling score lower on this test (+2) than Voynich scribes 2 and 3 (+4 to +5), so the main test cannot separate 'language, different authors' from 'rule only' at this size.",
+   "The prediction test in bits separates better than the excess count: halves of real texts 1.0 to 2.3, Caesar-Pliny 0.22 to 0.36, Voynich 0.04 to 0.13.",
+   "Many shared odd words are short or slightly irregular forms such as kas, qot, ot, Sam, Cty, kag (C = ch, S = sh). I did not check them against the page images, so misread or wrongly split words remain possible."
+  ]
+ },
+ {
+  "verdicts": [
+   {
+    "claim": "The Voynich value is reproducible: scribes 2 and 3, odd half, 8,000 words, +4.2 / +5.6 / +6.7 per 100 (rules looking back 2 / 3 / 4 signs).",
+    "status": "holds",
+    "evidence": "My re-run from the raw files. ZL: +4.3 / +5.5 / +6.7. IT: +4.8 / +6.1 / +7.2. Spread between cuts is 0.5-0.8. The cuts overlap heavily, so counting error on about 117 found words (roughly +-0.5 to 0.6) is the fairer uncertainty. My loader gives exactly the same pages and words as odd.py. Bands are sound: every odd band holds hundreds of make-believe words with matching likelihood, except the lowest band, where the make-believe words are about 1 log unit less likely.",
+    "corrected_wording": "Scribes 2 and 3 share about 4 to 7 odd rare words per 100 beyond a sign-by-sign rule, in both transcriptions."
+   },
+   {
+    "claim": "The low Voynich value is an artefact of taking the word out of the counts, bands, 1-3 uses, 8,000-word cuts, sign grouping or doubtful spaces.",
+    "status": "refuted",
+    "evidence": "ZL, 2 back / 3 back, Voynich against books by a 5-back rule. 6 bands: +4.4/+5.6 v +2.5/+3.5. 30 bands: +4.3/+5.6 v +2.5/+3.4. 4,000 words: +4.0/+5.6 v +2.8/+3.5. All pages: +4.6/+5.3 v +2.8/+3.9. Single EVA letters: +4.0/+4.7 v +2.8/+3.0. ee, iin, qo as one sign: +4.4/+6.3 v +3.3/+4.6. Doubtful spaces joined: +3.1/+3.8 v +1.5/+2.1. Words at doubtful spaces dropped: +4.4/+5.7 v +3.0/+3.4. Used once only: +2.6/+3.5 v +1.3/+1.9. All words: +5.5/+7.3 v +4.0/+5.5. Leaving the word in its own counts gives +2.2/+0.5 v +0.7/0.0. The one choice that changes the size is words used 2-3 times: +22/+26 v +7/+9 for the 5-back rule and +14/+22 for the three-part table, but these are only about 90-110 odd words.",
+    "corrected_wording": "No setting lifts the main figure to language level (+10 to +22), and none removes the small extra. Only the 2-3 use words, a small subset, score high, and slip-made books match that too (+21 to +30)."
+   },
+   {
+    "claim": "The low value could come from two scribes spelling differently, as in the two recipe books.",
+    "status": "refuted",
+    "evidence": "4,500 words a side. A Voynich scribe against himself scores no higher than scribe 2 against scribe 3. ZL random sets of sheets, 2/3 back: scribe 1 +4.8/+6.4, scribe 2 +4.9/+6.4, scribe 3 +3.8/+5.2; scribes 2 v 3 +4.0/+5.3. IT: +4.7/+6.1, +4.5/+5.7, +3.5/+5.0; 2 v 3 +4.0/+5.3. Known texts split the same way: four German recipe books, each by one hand, +12.0 to +18.8; Pliny +12.9/+12.2; Italian +17.5/+17.4; German +11.7/+12.3; Naibbe +18.3/+20.3; one self-copying book +4.5/+5.4. Between different recipe books the same test gives only +0.1 to +6.2 (six pairs), so the between-scribe comparison alone would have been weak.",
+    "corrected_wording": "Even one scribe against himself repeats odd rare words three to four times less often than known one-hand books do, and about as often as the self-copying program. Different spelling between scribes cannot explain the low value."
+   },
+   {
+    "claim": "Sharing falls with distance between pages, as if words were remembered or copied locally.",
+    "status": "weakened",
+    "evidence": "ZL, 3 back, alternate pages / random sheets / first v second half. Scribe 1: +7.1 / +6.4 / +3.7. Scribe 2: +7.0 / +6.4 / +6.6. Scribe 3: +5.8 / +5.2 / +5.3. IT gives the same pattern. Books by the 3-back rule fall too for scribe 1 (+3.3 / +3.3 / +2.3). Spread is 0.3-1.1.",
+    "corrected_wording": "Only scribe 1 shows a clear fall with distance, and part of it is a change in his spelling rule. Scribes 2 and 3 show at most a small one."
+   },
+   {
+    "claim": "The small extra above rule-written books (about +2) is real.",
+    "status": "holds",
+    "evidence": "The extra over the 3-back rule is +2.4/+2.7 (ZL) and +2.8/+3.7 (IT). Over the harsh 5-back rule it is +1.3 to +2.2. It appears in all my ZL settings and in every subset (about 11 a transcription), and within each scribe. Words read alike in both transcriptions: found 146 (2 back) and 161 (3 back) v expected 41 and 44, excess +5.4/+6.0, against +1.8/+2.5 (3-back rule) and +2.5/+3.4 (5-back rule). It is not outside every control: at 2 back the 5-back rule reaches +4.3, and at 4 back the three-part table reaches +7.6 in the main run.",
+    "corrected_wording": "The extra is real, about +2 to +3 over a simple rule and +1 to +2 over a detailed one. It does not clear every no-memory book at every rule length."
+   },
+   {
+    "claim": "The extra comes from a few words, glued words, one section, language-B herbal pages, or shared sheets.",
+    "status": "refuted",
+    "evidence": "It is spread over 114-153 different odd shared words, most used once or twice by each scribe. Glued words (two common words joined) are about 21% of odd words and give +0.5 to +1.0 of the +4 to +6 points. Scribes 2 and 3 share no sheet and no quire. Without plain herbal pages: ZL +4.2/+5.2, IT +4.3/+5.3. Bath pages v stars pages are lower: ZL +2.4/+4.0 v +1.7/+2.4 for the 5-back rule. Scribe 2 without bath pages: ZL +4.4/+6.0. Mid-line words outside first paragraph lines: ZL +6.4/+7.5 v +4.3/+5.2. Words of 3 or more signs: ZL +4.2/+4.5 v +2.4/+2.8.",
+    "corrected_wording": "The extra is spread thinly over many words and most pages. It is weakest between the bath pages and the stars pages."
+   },
+   {
+    "claim": "The extra comes from habits that change by page, sheet, section or place in the line.",
+    "status": "refuted",
+    "evidence": "Books by a 3-back rule that drifts, ZL 2/3 back: by section +1.8/+2.7, place in line +2.3/+3.3, sheet +2.1/+2.7, page +2.2/+2.9, sheet and place +2.3/+3.1; no drift +1.5/+2.8; real +4.4/+5.5. IT is the same (+2.0 to +2.4 / +2.7 to +3.0 v real +4.8/+6.2).",
+    "corrected_wording": "A drifting rule adds at most about +0.8 at 2 back and +0.5 at 3 back. It explains little of the extra."
+   },
+   {
+    "claim": "The extra needs stored odd words.",
+    "status": "refuted",
+    "evidence": "I made books with no memory of odd words: every rare word is replaced by a common word of the same scribe with one or two signs changed. Only 4% of the real odd words come back by chance. Odd excess 2/3/4 back, scribes 2 and 3: ZL slips +4.2/+5.8/+7.3 v real +4.3/+5.5/+6.7; IT slips +4.5/+5.8/+7.2 v real +4.8/+6.1/+7.2. Slips made from a rule-written book also match: ZL +4.2/+5.9/+7.7, IT +4.1/+5.9/+7.6. Scribes 1 v 2 (ZL): +0.9/+1.7/+2.4 v real +1.0/+2.0/+2.7. Scribes 1 v 3 (ZL): +1.3/+1.9/+2.9 v real +1.1/+1.8/+2.9. The slip settings were a first guess, not tuned, but I tried this kind of book only after the drifting rules had failed.",
+    "corrected_wording": "Changing a sign or two in common words, with no list of odd words, gives the same excess for all three pairs, three rule lengths and both transcriptions."
+   },
+   {
+    "claim": "Slips from common words are how the scribes really made the odd words.",
+    "status": "weakened",
+    "evidence": "The slip books match the totals but not all details. Shared odd words one sign from a common word: real 40-58% (ZL) and 37-55% (IT), slip books 79-87%. When that nearness is also held equal, the Voynich keeps +4.2/+5.1 (ZL) and +4.6/+5.5 (IT) against +3.1/+4.3 and +2.7/+3.9 for slip books. Slip books also have shorter words (4.8 v 5.3 signs) and about 10% fewer kinds of word.",
+    "corrected_wording": "Slips show that memory is not needed. They are not a full model: about 1 to 2 words per 100 stay unexplained in this stricter comparison."
+   },
+   {
+    "claim": "At most a small part of the text could come from a shared stored vocabulary.",
+    "status": "holds",
+    "evidence": "Made-up books, ZL 2/3 back, where a share of all words comes from a common list with arbitrary frequencies and the rest from a 3-back rule: 2% gives +3.5/+4.1, 5% +5.5/+6.1, 10% +7.9/+8.9, 20% +12.9/+13.6, 100% +53. The Voynich (+4.4/+5.5) falls between 2% and 5%. If the list's frequencies follow the spelling rule, 10% gives +3.4/+4.4 and 50% +15.2/+16.3.",
+    "corrected_wording": "If a shared word list exists beside a simple rule, it supplies roughly 2 to 5% of the words, or 10 to 15% if frequent words are also the easily spelled ones. This assumes both scribes spell the list alike."
+   },
+   {
+    "claim": "The odd shared words look like real vocabulary.",
+    "status": "weakened",
+    "evidence": "60 words are odd at 2 and 3 back and shared by scribes 2 and 3 in both ZL and IT (C=ch, S=sh, K/T/P/F=benched gallows). 34 are one sign from a word used 20+ times, 18 are two common words joined, 5 have only one or two signs (C, Cr, Sl, an, m), 10 contain p or f, and 19 are also used by scribe 1. Examples: qokdy, Csky, Sl, Tol, arl, korCy, lCar, solSedy, dalSdy, dolor, qolCeedy. 18 fit none of the first three groups: Ceeteey Seeeky Soikhy aithy arodl dkSey lCs oikhy oithy oltydy opCsd pSdar polarar qeedar qoPdy qoeeo toeedy yfCey. The longer list at 3 back alone also holds scraps such as k, p, d, a, ly, ry, yk, ot.",
+    "corrected_wording": "Most are common words with a sign added, dropped or changed, scraps of one or two signs, or two words run together. About 18 are not, and they form no visible group."
+   },
+   {
+    "claim": "Overall: rare, odd words are remembered, not remade by rules.",
+    "status": "refuted",
+    "evidence": "The Voynich is three to four times below one-hand natural books, does not rise when a scribe is compared with himself, and is matched in total by books with no memory of odd words. Limits: a low value cannot rule out a language written with very free spelling even within one hand. No such text was tested.",
+    "corrected_wording": "No sign of a remembered stock of odd words. The scribes share the rules, the common words and a habit of varying them. A small remembered part, a few percent of the text, cannot be excluded."
+   }
+  ],
+  "bugs": [
+   "No error found in odd.py that changes the result. Its page reading, bands and own-word removal all checked out.",
+   "The reported ranges for the Voynich come from 10 cuts that reuse most of the same 10,800 and 10,953 words, so they understate the uncertainty. Counting error alone is about +-0.5 to 0.6 per 100.",
+   "The 5-back rule and my length-aware rule are not memory-free: 45% and 26% of the real odd words come back in their books, against 17% for the 3-back rule. The length rule matched the Voynich (+4.1/+5.3 v +4.3/+5.5 in ZL), but the same rule run on a rule-written book gave only +2.8/+3.5, so I do not count that match.",
+   "At 4 back the make-believe words often run short (3,982 to 5,031 instead of 6,000 in ZL), so that column is noisier.",
+   "The main run's table of known texts lacks one-hand recipe books split in two. Without them, the +0.2 to +4.2 between recipe books makes a low Voynich score look less telling than it is.",
+   "Two of my own scripts first failed on an import or name error and were fixed and re-run. No results were lost. My runs used few repeats (3 to 12 a line), so differences under about 1 point should not be trusted. I ran the settings table for ZL only."
+  ],
+  "surprises": [
+   "A Voynich scribe is no better at repeating his own odd words than at repeating another scribe's: scribe 2 or 3 with himself is about the same as 2 with 3.",
+   "One book of the self-copying program split in two (+4.5/+5.4) scores almost the same as a Voynich scribe with himself (+3.8 to +4.9 / +5.2 to +6.4).",
+   "Odd words used 2 or 3 times on several pages return in the other scribe far more often than rule-written books predict (+23/+28 v +6 to +13 per 100, about 90-110 words). Slip-made books show the same (+21/+28).",
+   "Scribes 2 and 3 share no sheet or quire, so shared pages cannot be the source.",
+   "Letting the rule drift by page or sheet hardly changed the score."
+  ]
+ },
+ {
+  "verdicts": [
+   {
+    "claim": "The odd-word test would see a full stored vocabulary written in Voynich-like words (its power).",
+    "status": "weakened",
+    "evidence": "I gave each distinct word of a real text its own Voynich-like code word and measured 8,000 words a scribe (4-8 runs per world). Below, 'odd mean' is the odd-half excess averaged over rules looking back 2, 3 and 4 signs. Voynich ZL scribes 2-3: 5.4, sampling SD 0.9-1.2.\n(a) Code words invented by a 3-back rule as needed, commonest word first: Italian 20.6, Pliny 14.8, two German recipe books in folded (normalised) spelling 20.6, the same pair as written 9.6. All are 3 to 11 SD above the Voynich. With a 5-back rule: 19.9, 14.6, 19.6, 9.2.\n(b) Code words dealt at random: 29.7, 24.5, 28.2, 14.6.\n(c) Commoner words get likelier code words, tuned so that frequency follows rule likelihood about as in the Voynich (rank correlation 0.63 there): only 5.1, 1.7, 8.6, 1.1. Three of the four are at or below the Voynich.\n(d) Actual Voynich words used as the code book, matched by frequency rank: 10.8, 10.2, 7.8, 2.3.\nSo the test is strong against (a) and (b), and nearly blind to (c).",
+    "corrected_wording": "The test would see a stored vocabulary if the two scribes shared one code book and subject and the shape of a code word had little to do with how common it is. It would largely miss one where common words were given the most regular shapes, as the Voynich's own words are arranged."
+   },
+   {
+    "claim": "The Voynich's low excess on odd words (+4.2 / +5.6 / +6.7) rules out remembered vocabulary, because real languages of the same size give +10 to +22.",
+    "status": "refuted",
+    "evidence": "I built 67 fully stored worlds for each way of making code words (7 text pairs, with and without weakening, no filler). Number with an odd mean no higher than the Voynich's: 31 of 67 (invented as needed), 62 of 67 (likelihood-matched), 50 of 67 (real Voynich words). Allowing 2 SD: 39, 63 and 59.\nPlain texts can be that low too: Pliny against Caesar +2.2 / +1.6 / +1.7, and recipe books b4 and gr1 +3.8 / +3.6 / +3.9.",
+    "corrected_wording": "A low odd-word excess does not by itself exclude a stored vocabulary. It excludes a clean, shared, consistently spelled one whose word shapes are unrelated to word frequency."
+   },
+   {
+    "claim": "Step-by-step weakening: which stored-vocabulary worlds fall as low as the Voynich on odd words?",
+    "status": "holds",
+    "evidence": "Code words invented as needed. Odd mean for Italian / Pliny / recipe books folded / recipe books as written; Voynich 5.4.\nNo weakening: 20.6 / 14.8 / 20.6 / 9.6.\n2 spellings per word: 17.4 / 13.3 / 19.9 / 9.5. 4 spellings: 13.4 / 9.1 / 19.6 / 9.2. 8 spellings: 10.7 / 7.1 / 19.1 / 8.0.\n5% wrong signs: 8.8 / 6.7 / 9.8 / 6.3. 10%: 4.9 / 3.1 / 7.3 / 3.8. 20%: 2.3 / 1.2 / 3.4 / 1.9.\nScribe-specific endings on 25% of words: 13.9 / 8.7 / 14.5 / 5.9. On 50%: 7.9 / 5.9 / 8.7 / 2.9. On 75%: 2.2 / 1.7 / 2.3 / 0.1.\nGlued and split words, 5% each: 13.8 / 11.3 / 12.3 / 6.6. 10%: 9.8 / 8.3 / 8.7 / 4.2. 20%: 4.8 / 4.4 / 5.1 / 2.3.\n3-back filler, 25%: 18.4 / 16.0 / 15.0 / 10.9. 50%: 13.0 / 13.1 / 11.2 / 8.5. 75%: 8.9 / 8.0 / 5.8 / 6.1. 90%: 5.6 / 4.8 / 4.2 / 4.1.\nDifferent subjects: Pliny-Caesar 2.7, Pliny-Apicius 3.8.\nMild mixture (2 spellings, 5% errors, 25% endings, 5% glue): 3.0 / 2.1 / 3.9 / 2.0.",
+    "corrected_wording": "Extra spellings alone, up to 8 per word, rarely hide a stored vocabulary. About 10% wrong signs, 50-75% scribe-specific endings, 10-20% broken word spaces, different subjects, 75-90% filler, or a mild mixture of these does bring it down to the Voynich's level."
+   },
+   {
+    "claim": "The likelier half of the rare words gives extra power against stored vocabulary.",
+    "status": "holds",
+    "evidence": "Voynich likelier half: +13.6 / +11.8 / +15.7, mean 13.7, SD 2.4-3.3. Rule-made books give 10-11.\nWorlds where scribes use different subjects: -18 to -29 on that half. Worlds with 75% scribe-specific endings: -8 to -17. Both are far off the Voynich.\nRequiring both halves to fit leaves 10, 8 and 10 of the 67 stored worlds per type. Also requiring 1,500-3,000 distinct words (Voynich 2,224) and a frequency-likelihood correlation above 0.53 leaves 0, 2 and 5. The survivors have 5-10% wrong signs or 5-10% glued and split words. Example: Italian in likelihood-matched code words with 10% glued and split words gives +2.1 / +2.8 / +4.2 odd and +14.3 / +12.1 / +18.1 likelier.\nThis combined filter was chosen after seeing the odd-half results, so it is exploratory.",
+    "corrected_wording": "Using both halves removes most fully stored worlds, including different subjects or strongly different spelling habits as the only explanation. A few remain: a shared code book with regular shapes for common words and 5-10% copying errors or wrong word breaks."
+   },
+   {
+    "claim": "How much stored vocabulary (share of odd rare words) do the data still allow?",
+    "status": "holds",
+    "evidence": "I mixed stored words with rule-made filler (3-back, 5-back, three-part table) in 0-100% steps and kept shares that fit within 95% limits. 15 text and filler combinations per code-book type.\nInvented as needed, odd half only: best values 8-30% where the scribes share a subject. Upper limits 18-52% there, but 99-100% if the scribes write on different subjects (Pliny with Caesar or Apicius).\nInvented as needed, both halves: 0% up to 16-68%, median upper limit 37%.\nReal Voynich words as code words, both halves: 0% up to 12-79%, median upper limit 53%.\nLikelihood-matched, both halves: 0% up to 29-100%, median upper limit 81%.\nWith both halves, 0% fits in every combination. With the odd half only and 3-back filler, the lower limit is 1-7%.",
+    "corrected_wording": "The allowed share runs from 0% to about 35-40% (worst case 68%) if code words were invented without regard to frequency. It runs up to about 80%, and in one case 100%, if common words got the most regular shapes. These limits hold only for the worlds I built; errors, glued words or different subjects on top would loosen them. The test cannot give a useful upper limit without assuming how the code words were made."
+   },
+   {
+    "claim": "The Voynich excess for scribes 2 and 3 stands above rule-made books, so something more than rules is present.",
+    "status": "weakened",
+    "evidence": "The 10 samples in the main result share about 74% of their words, so their range understates the sampling error by roughly half. Corrected SD of the Voynich odd mean: 1.17 from repeated samples, 0.87 from leaving out pages (0.98 for IT).\nRule-made books, odd mean: 2.6 (3-back), 3.4 (5-back), 3.8 (three-part table); Voynich ZL 5.4. The gap is about 2.2-2.9 SD, 1.6-2.0 SD and 1.3-1.6 SD. On both halves together no rule-made book is rejected at 5% (chi-square 5.8, 3.3 and 2.6 on 2 degrees of freedom; limit 5.99).",
+    "corrected_wording": "The Voynich lies above rule-made books on odd words, but once page-to-page variation is counted the gap is only about 1.3 to 2.9 SD, smallest against the three-part table. It is a hint, not proof, of anything stored."
+   }
+  ],
+  "bugs": [
+   "odd.py: I found no scoring error. Its likelihood with a word's own occurrences removed matched a full refit without that word on all 4 words tried. Its word maker matched its own stated chances. My faster copy gave identical likelihoods (largest gap 0.0) and reproduced the published Pliny, recipe-book and self-copying values within draw noise.",
+   "run.py reporting problem, not a code error: the bracketed Voynich ranges come from 10 samples of 8,000 out of about 10,900 words, so they overlap by about 74% and are too narrow by a factor of about 2. 'Above all 40 rule-written books' therefore overstates the certainty.",
+   "odd.py minor: at 4 back the make-believe list stops short of its 6,000 target (3,840 words in my check), and a band with no make-believe words would silently count as expected 0. That did not happen in the Voynich bands I checked: the smallest held 72 words, across 2, 3 and 4 back.",
+   "My own bug, fixed: the first ladder run hung because one job ran out of new 5-back words and killed its worker. I stopped only my own processes, switched the extra words for the 'real Voynich words' code book to the 3-back rule, deleted all 63 affected results and reran them. All 1,628 main-ladder jobs then finished with no failures. The first check of that code book (12 jobs in cal2.jsonl) used the old 5-back extension and is pooled into its unweakened values for three texts."
+  ],
+  "surprises": [
+   "In the Voynich, word frequency follows rule likelihood much more closely than in real texts: rank correlation 0.62-0.64, against 0.35-0.42 for Pliny, Italian, German and the recipe books, and 0.53-0.60 for rule-made books. Code words invented as needed give only about 0.3. This may separate rule-made text from stored vocabulary better than the odd-word count, but it was noticed after the fact and needs its own test fixed in advance.",
+   "The outcome depends more on how code words are matched to common and rare words than on 2, 4 or 8 spellings per word. The same Italian text gives an odd mean of 20.6 or 5.1 depending only on that choice.",
+   "Different subjects push the odd half down to the Voynich's level but drive the likelier half to about -18 to -29, where the Voynich has +14. Different subjects alone therefore do not explain the Voynich in these worlds.",
+   "Limits of this work: 4-8 runs per world; the likelihood-matched code book was tuned to the Voynich's own correlation; wrong signs are random swaps rather than realistic look-alike errors; filler was drawn from rules learned from the same Voynich samples; many worlds were compared, so a few fits are expected by chance. The A/B spelling worlds (second scribe using scribe 1's rule) were run but not formally compared with the scribe 1-2 result.",
+   "Scripts and raw results are in PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/oddattack/power (w.py builds the worlds, j3.py is the ladder, fin.py and bound.py give the tables, main.jsonl holds the raw values). I wrote nothing in the project folder."
+  ]
+ },
+ {
+  "verdicts": [
+   {
+    "claim": "Scribes 2 and 3 share odd rare words beyond a simple spelling rule: +4.2 / +5.6 / +6.7 per 100 at 2 / 3 / 4 signs back.",
+    "status": "holds",
+    "evidence": "My rerun used 20 cuts of 8,000 words. ZL +4.3 / +5.6 / +6.7, mean 5.5. IT +4.5 / +5.8 / +7.0, mean 5.8. Leaving out page groups gives an error on the mean of +-0.9 (ZL) and +-0.6 (IT). That is about twice the +-0.4 spread between overlapping cuts. ZL and IT read the same pages, so they are not two independent proofs. The scoring code passed two checks: a faster copy gave identical values, and taking a word out of its own counts equalled a full refit on all 15 words tried. The rebuild attacker's flat +4.1 / +4.3 / +4.0 shows that the rise with rule length depends on the scoring method.",
+    "corrected_wording": "Scribes 2 and 3 share about 4 to 7 more odd rare words per 100 than a sign-by-sign rule learned from their pages predicts. The error is about +-1, and the result is the same in both transcriptions."
+   },
+   {
+    "claim": "The excess stands above rule-written books, so something beyond rules is present.",
+    "status": "weakened",
+    "evidence": "Leftover = Voynich mean minus book mean, averaged over 2 / 3 / 4 back. Books are full length (20 of each kind in ZL, 7 in IT). Errors in brackets are the Voynich's own page-to-page error in ZL / IT.\nSeparate rule for each scribe:\n- 3-back: ZL +2.4, IT +2.8 (2.6 / 4.5 errors).\n- 5-back: +1.4 / +1.6 (1.5 / 2.5).\n- Three-part table: +1.4 / +1.8 (1.5 / 2.9).\n- Word-thirds table: +1.6 / +2.1 (1.8 / 3.3).\nOne rule shared by both scribes:\n- 2-back: +0.7 / +1.1 (0.8 / 1.7).\n- Three-part table: +0.1 / +0.1. The books reach the Voynich in 10 of 20 (ZL) and 2 of 7 (IT).\n- Word-thirds table: +0.8 / +1.3 (0.8 / 2.1).\n- 3-back: -3.1 / -3.1, so these books score above the Voynich every time.\nThe project's own run points the same way. The best 5-back book reaches +4.3 at 2 back against the Voynich's +4.2 (ZL). The best table book reaches +7.6 (ZL) and +7.9 (IT) at 4 back against +6.7 and +7.1.",
+    "corrected_wording": "The leftover is about +2.5 per 100 over a simple rule and about +1.5 over a detailed rule or word table learned separately from each scribe. It is about zero against one word table shared by both scribes. By the protocol's rule the verdict is: more than a simple rule, but word tables or a detailed rule are enough."
+   },
+   {
+    "claim": "The rule-written control is unfair because two scribes using one system would share one rule.",
+    "status": "weakened",
+    "evidence": "I measured how different the scribes' spelling rules are: extra bits per word when one scribe is spelled by the other's rule (ZL, 8 runs).\n- Real scribes 2 and 3: 0.45 to 0.49 (SD 0.11). One scribe against himself: about 0.\n- Separate 3-back books: 1.0, too different. Fully shared books: 0, too alike. The truth lies between.\nBooks matched to the real difference (Voynich mean 5.5):\n- 3-back rule borrowing 20% of the other scribe's words: +3.9 / +5.3 / +6.9, mean 5.4, no leftover.\n- Three-part table borrowing 10%: mean 4.0, leftover about +1.6.\n- 2-back rule borrowing 10%: mean 3.2, leftover about +2.3.\nCaveat: a detailed rule learned from the other scribe's words carries some real words with it. Counting only words absent from the source text, shared 3-back books fall to +2.8 / +2.1 / +2.8. Shared three-part tables keep +2.9 / +4.0 / +6.2.",
+    "corrected_wording": "Both controls miss: separate rules make the scribes too different, one shared rule too alike. With the difference matched, the leftover is 0 to +2.3, depending on how detailed the rule is. A detailed shared rule is already partly a word store, so this test cannot cleanly separate the two."
+   },
+   {
+    "claim": "The test would see a stored vocabulary written in Voynich-like code words (the control everything hangs on).",
+    "status": "weakened",
+    "evidence": "I built my own code books: each plain word gets one code word made by a 3-back rule, 6 runs each. Odd mean for Italian / Pliny / recipe books in evened-out spelling / the same as written. Voynich 5.5 +- 0.9.\n- Code words dealt at random: 29.5 / 25.0 / 27.9 / 15.2. Clearly seen.\n- Invented as needed, commonest word first: 20.0 / 15.2 / 20.7 / 10.5. Clearly seen.\n- Commoner words given more regular shapes, about as in the Voynich: 4.8 / 1.3 / 7.0 / 1.3. Not seen.\nThese agree with the power attacker's figures. In the third kind the likelier half gives 24 / 6 / 31 / 3 against the Voynich's 14 +- 2.5, so each fully stored book misses there, but books with 41 to 90% stored words fit both halves. The tie between word frequency and regular shape is 0.64 in the Voynich, 0.61 in simple rule-made books, 0.64 to 0.70 in the third kind and 0.29 to 0.33 in the second.",
+    "corrected_wording": "The test would clearly see a shared, consistently spelled code book or invented vocabulary if word shape had little to do with how common a word is. It is nearly blind if common words were given the most regular shapes, and the Voynich's words are arranged that way."
+   },
+   {
+    "claim": "The largest share of stored rare words still allowed.",
+    "status": "weakened",
+    "evidence": "Stored code words were mixed with filler from separate 3-back rules (ZL, four text pairs). Below is the highest share of odd rare words that stays within the one-sided 95% limit.\n- Code words dealt at random: 11 to 25%.\n- Invented as needed: 16 to 33% (up to 38% when both halves must fit). This is about 20 to 40% of running words. Best fits are 8 to 16%.\n- Shapes matched to frequency: no limit from the odd half in three of four texts. With both halves, up to 41 to 90%.\nThe lower end is about 1% with simple filler. It is 0% with shared-table filler, which leaves nothing over. The power attacker found up to 68% when scribes write on different subjects. Copying errors, glued words or free spelling would raise every limit.",
+    "corrected_wording": "Zero stored words is allowed. If word shape had nothing to do with frequency, at most about a third of the odd rare words could be stored (up to about two thirds if the scribes wrote on different subjects). If common words got the most regular shapes, up to about 90% could be stored, so there is no useful limit."
+   },
+   {
+    "claim": "A low score rules out a language, because real languages give +10 to +22.",
+    "status": "refuted",
+    "evidence": "The +10 to +22 comes from halves of one book. Known pairs by different hands or authors, from the project's run and the attackers: Caesar against Pliny about +2, recipe books m11 and w1 +0.2 to +0.5, b4 and gr1 +3.1 to +3.4. These are at or below the Voynich. The within-scribe result is stronger but not decisive. The refute attacker reports that one Voynich scribe against himself scores +3.5 to +4.9 at 2 back, against +11.7 to +18.8 for known one-hand books. I did not repeat that. No text with very free spelling was tested.",
+    "corrected_wording": "The low score counts against one consistently spelled vocabulary used throughout. It does not rule out a language with free spelling, different subjects or many copying errors. Within one scribe, odd words return about three to four times less often than in the known one-hand books tried."
+   },
+   {
+    "claim": "Changing a sign or two in common words, with no memory of odd words, fully reproduces the excess.",
+    "status": "weakened",
+    "evidence": "The refute attacker's recipe gave +4.2 / +5.8 / +7.3 (ZL). I wrote a similar recipe that differs mainly in choosing the new sign without regard to its neighbour and copying only words used 10 or more times. It gave +2.8 / +3.6 / +4.3 in ZL and +2.5 / +3.1 / +4.0 in IT, leaving +2.0 and +2.5. The match therefore depends on the recipe. Both recipes keep the real common words, so they are not free of stored words altogether.",
+    "corrected_wording": "Slips from common words can reproduce the excess if the changed signs also follow the usual sign order. Another reasonable recipe explains only about two thirds of it. Slips are a possible source, not a proven one."
+   },
+   {
+    "claim": "Scribes 1 and 2, and 1 and 3, share stored odd words.",
+    "status": "refuted",
+    "evidence": "From the project's run at 2 / 3 / 4 back; I did not recompute these pairs. ZL 1-2: +1.2 / +2.1 / +2.8 against table books +0.6 / +1.4 / +2.1 with a maximum of +3.5 at 4 back. ZL 1-3: +1.0 / +1.7 / +2.8 against +0.7 / +1.4 / +2.3. IT 1-3: +0.8 / +1.3 / +2.0, below the table books at 3 and 4 back (+1.6 / +2.5). Two attackers agree.",
+    "corrected_wording": "Scribe 1 shares almost no odd words with scribes 2 and 3 beyond what word tables give. A small amount cannot be excluded."
+   },
+   {
+    "claim": "Rare, oddly shaped words are remembered, as with a language, code book or invented vocabulary.",
+    "status": "weakened",
+    "evidence": "The excess is well below +10 to +22 (one-hand books) and +25 to +28 (Naibbe cipher). It is near the +2 to +7 of the self-copying program and matched by one shared word table. The same score is also possible for stored vocabularies whose common words have regular shapes.",
+    "corrected_wording": "There is no good evidence that odd words were remembered. A shared way of building words is enough to explain what scribes 2 and 3 have in common. The test does not prove that nothing was remembered."
+   },
+   {
+    "claim": "The result should move the odds of theories 1, 2, 3, 4, 7, 11, 12 and 13.",
+    "status": "weakened",
+    "evidence": "The protocol was amended before any Voynich result: if tables or a detailed rule are enough, the odds stay almost still and 12 must not go down. That case applies. Reasons not to go further: the leftover runs from about 0 to +2.8 depending on the control, the test is blind to one plausible kind of code book, and real texts by different hands can score just as low. Rule-only fits 1, 12 and 13, but also free spelling, fillers and a changing key.",
+    "corrected_wording": "Move nothing. 1: 0. 2: 0 (only its version with one consistent spelling is weaker). 3: 0 (only a plain shared code book and one fixed Naibbe-type table set are weaker). 4: 0. 7: 0. 11: 0, or half a point down at most, for the version with one learned vocabulary. 12: 0. 13: 0."
+   }
+  ],
+  "bugs": [
+   "No scoring error found in odd.py. The weakness is in the controls: run.py learns a separate rule for each scribe, which makes the books' spelling rules about twice as different as the real scribes' (1.0 against 0.45 to 0.49 bits a word for the 3-back rule).",
+   "Zero is not the no-memory point. Rule-written books with no word list score +2 to +11. The excess must be read against matched books, never against zero.",
+   "The bracketed Voynich ranges in run.txt come from overlapping cuts and understate the error by about half.",
+   "The protocol says the test is usable only if real vocabularies stand clear of rule-written books. Recipe books m11 and w1 (+0.2 to +0.5) do not, so for different scribes the test arguably fails its own entry condition.",
+   "The literature attacker's headline that a shared 3-back rule beats the Voynich is correct (mean 8.6 against 5.5) but overstated as a control. That rule makes the scribes more alike than they are and carries real words from its source text.",
+   "The refute attacker's limit of 2 to 5% stored words, or 10 to 15%, holds only for its own kind of word list. My limits are much looser.",
+   "My own error, corrected: a first check of one scribe against himself used unequal text sizes and gave a meaningless -0.38 bits. The equal-size rerun gave -0.01 +- 0.10.",
+   "Limits of my run: 7 books of each kind for IT, 6 runs for each stored-word case, and 8 for the matched controls, which were ZL only. The matched controls and the frequency-matched code books were designed after the Voynich results were known. No job returned an error."
+  ],
+  "surprises": [
+   "The size of the leftover depends more on how alike the two scribes' rules are assumed to be than on whether words are stored.",
+   "A single three-part word table used by both scribes gives the Voynich's average score almost exactly (5.4 against 5.5 in ZL, 5.7 against 5.8 in IT). It still makes too many different words: about 3,060 against 2,230 per 8,000.",
+   "The Voynich's tie between common words and regular shapes (0.64) is far stronger than in code books invented as needed (about 0.3) and close to simple rule-made books (0.61). It may be a better test of stored words, but it was noticed afterwards and needs its own plan, with known texts run first.",
+   "A 5-back rule that borrows only 20% of the other scribe's words scores +10 to +12, twice the Voynich. A rule that detailed is really a word list.",
+   "The relayed user message, 'I can get to issues page', has no clear link to this task. I took no action on it.",
+   "I wrote only in PROJECT/AppData/Local/Temp/claude/5ace7cd52e6b76f1/b6093fee-ceb9-43ae-9a08-eeb3c21bc3b5/scratchpad/oddattack/judge (j.py builds the controls, an.py the tables, d.py and e.py the matched controls, A.jsonl and S.jsonl hold the raw values). Some project files outside oddwords, such as ASSUMPTIONS.md and signs/FINDINGS.md, changed while I was working. My scripts do not write there."
+  ]
+ }
+]

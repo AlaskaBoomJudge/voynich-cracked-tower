@@ -1,0 +1,11 @@
+ZL observed {'raw': 0.35, 'off': 0.27, 'gaponly': 0.06} | per plant: median (5-95%), runs at or below observed; 200 runs
+straight, real words           raw  1.00 ( 0.78 to  1.35) low   0 | off  1.00 ( 0.57 to  1.46) low   0 | gaponly  0.28 ( 0.17 to  0.39) low   1 | raw,off both<=obs 0 | all three<=obs 0
+straight, handy after          raw  1.00 ( 0.72 to  1.41) low   0 | off  0.62 ( 0.27 to  1.00) low  12 | gaponly  0.11 ( 0.00 to  0.22) low  96 | raw,off both<=obs 0 | all three<=obs 0
+straight, handy both sides     raw  0.94 ( 0.63 to  1.22) low   0 | off  0.64 ( 0.33 to  1.00) low   9 | gaponly  0.11 ( 0.00 to  0.22) low  76 | raw,off both<=obs 0 | all three<=obs 0
+real words, fronts REPLACED    raw  0.17 (-0.06 to  0.47) low 179 | off  1.00 ( 0.57 to  1.50) low   0 | gaponly  0.28 ( 0.17 to  0.41) low   1 | raw,off both<=obs 0 | all three<=obs 0
+real words, sign ADDED on top  raw  0.76 ( 0.50 to  1.00) low   1 | off  1.00 ( 0.57 to  1.46) low   0 | gaponly  0.28 ( 0.17 to  0.39) low   1 | raw,off both<=obs 0 | all three<=obs 0
+real, half first words swapped raw  0.53 ( 0.18 to  0.88) low  39 | off  0.36 (-0.00 to  0.79) low  72 | gaponly  0.06 (-0.06 to  0.18) low 114 | raw,off both<=obs 19 | all three<=obs 14
+real, all first words swapped  raw  0.00 (-0.31 to  0.35) low 190 | off  0.00 (-0.46 to  0.46) low 159 | gaponly  0.00 (-0.18 to  0.19) low 144 | raw,off both<=obs 153 | all three<=obs 122
+table carries, repainted       raw  0.21 ( 0.00 to  0.47) low 171 | off  1.00 ( 0.71 to  1.35) low   0 | gaponly  0.26 ( 0.16 to  0.40) low   1 | raw,off both<=obs 0 | all three<=obs 0
+table half, repainted          raw  0.10 (-0.11 to  0.33) low 191 | off  0.50 ( 0.24 to  0.79) low  18 | gaponly  0.15 ( 0.00 to  0.25) low  44 | raw,off both<=obs 18 | all three<=obs 13
+pen (forgets), repainted       raw  0.00 (-0.21 to  0.22) low 197 | off  0.00 (-0.24 to  0.24) low 194 | gaponly  0.00 (-0.11 to  0.11) low 177 | raw,off both<=obs 191 | all three<=obs 173

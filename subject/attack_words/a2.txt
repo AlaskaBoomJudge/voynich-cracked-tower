@@ -1,0 +1,48 @@
+
+## scribe1 plants v jars Voynich ALL 0.76 spelling 0.77
+ real   size-matched n 430; movement 0.78; spelling mid 0.16 95% 0.43 share>=Voynich 0.000; 'shift'>=.8 0.09; 'subject'>=.8 0.91
+ fam3   size-matched n 66; share of running words in the topic families 0.14; movement 0.66; spelling mid 0.70 95% 0.86 share>=Voynich 0.258; 'shift'>=.8 0.18; 'subject'>=.8 0.26
+ fam6   size-matched n 110; share of running words in the topic families 0.21; movement 0.76; spelling mid 0.67 95% 0.83 share>=Voynich 0.173; 'shift'>=.8 0.12; 'subject'>=.8 0.30
+ fam12  size-matched n 183; share of running words in the topic families 0.37; movement 0.69; spelling mid 0.66 95% 0.82 share>=Voynich 0.142; 'shift'>=.8 0.13; 'subject'>=.8 0.38
+ tilt   size-matched n 391; movement 0.64; spelling mid 0.69 95% 0.79 share>=Voynich 0.097; 'shift'>=.8 0.50; 'subject'>=.8 0.06
+ base rates among size-matched practice: shift true 0.66 (Voynich-like 0.74 ) subject true 0.74
+  all: 'shift' yes>=.8 when truth SUBJECT only 0.10 (n 498), when shift true 0.61
+  Voynich-like: 'shift' yes>=.8 when truth SUBJECT only 0.17 (n 149), when shift true 0.74
+ classifier choices, shift/subject:
+   l2 0.3 0.94 0.28
+   l2 30 0.92 0.31
+   l2 300 0.85 0.35
+   without top10 0.95 0.34
+   without r11-50 0.91 0.24
+   without r51-200 0.94 0.3
+   without spelling 0.8 0.66
+   without five-word share 0.94 0.3
+   without wobble top10 0.94 0.27
+   without wobble rest 0.94 0.27
+   without spelling inside 0.94 0.29
+   trained on similar size only 0.97 0.3
+   refits on resampled practice, 10-90%: [[0.92, 0.26], [0.96, 0.32]]
+
+## scribe2 plants v bathing Voynich ALL 0.92 spelling 0.71
+ real   size-matched n 422; movement 0.81; spelling mid 0.16 95% 0.42 share>=Voynich 0.000; 'shift'>=.8 0.15; 'subject'>=.8 0.93
+ fam3   size-matched n 102; share of running words in the topic families 0.21; movement 0.78; spelling mid 0.79 95% 0.91 share>=Voynich 0.745; 'shift'>=.8 0.84; 'subject'>=.8 0.07
+ fam6   size-matched n 150; share of running words in the topic families 0.31; movement 0.78; spelling mid 0.78 95% 0.89 share>=Voynich 0.707; 'shift'>=.8 0.81; 'subject'>=.8 0.11
+ fam12  size-matched n 216; share of running words in the topic families 0.47; movement 0.84; spelling mid 0.74 95% 0.90 share>=Voynich 0.667; 'shift'>=.8 0.80; 'subject'>=.8 0.07
+ tilt   size-matched n 379; movement 0.78; spelling mid 0.72 95% 0.83 share>=Voynich 0.565; 'shift'>=.8 0.66; 'subject'>=.8 0.17
+ base rates among size-matched practice: shift true 0.68 (Voynich-like 0.77 ) subject true 0.78
+  all: 'shift' yes>=.8 when truth SUBJECT only 0.11 (n 437), when shift true 0.69
+  Voynich-like: 'shift' yes>=.8 when truth SUBJECT only 0.26 (n 113), when shift true 0.80
+ classifier choices, shift/subject:
+   l2 0.3 0.65 0.72
+   l2 30 0.7 0.6
+   l2 300 0.71 0.45
+   without top10 0.75 0.57
+   without r11-50 0.68 0.73
+   without r51-200 0.71 0.59
+   without spelling 0.73 0.61
+   without five-word share 0.71 0.63
+   without wobble top10 0.67 0.7
+   without wobble rest 0.74 0.67
+   without spelling inside 0.9 0.65
+   trained on similar size only 0.82 0.55
+   refits on resampled practice, 10-90%: [[0.6, 0.63], [0.73, 0.75]]

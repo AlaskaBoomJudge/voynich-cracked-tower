@@ -1,0 +1,5 @@
+# Beginnings, middles, endings as separate tokens (user's idea, 2026-12-24; not attacked). wiring.png, result.txt, result2.txt
+- Wiring to the next word: in seven real books every piece is tied to every piece, middle to middle strongest (24 to 73 hundredths of a bit). Voynich 6 (A) and 8 (B), fakes 4. The Voynich's strongest ties run from middle and end to the next START (B 20 and 15; letter chain 14 and 14), as in the letter chain.
+- Blind matching without spelling works between books in one language: 29 to 89% of pieces right with separate cuts, 59 to 88% with a shared cut (luck about 5%).
+- Voynich onto Latin: fit 0.24 to 0.28, the same as onto Italian, Castilian, German, Old Turkish (0.24 to 0.29) and the same as both fakes (0.24 to 0.29). No Latin preference. The preset fit condition was not cleanly met: one language 0.33 to 0.44, two languages 0.26 to 0.36, overlapping.
+- Voynich A onto B: 31 of 48 right (65%), like two books in one language; a letter chain of A onto a letter chain of B 48%. So A and B share a build, and much but perhaps not all of that is spelling rules.

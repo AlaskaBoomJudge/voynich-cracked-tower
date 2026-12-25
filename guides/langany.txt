@@ -1,0 +1,36 @@
+
+== guide LM
+Spanish gospels              95 words | same word in both halves 9% (luck 2, 99th 5)
+English gospels              98 words | same word in both halves 24% (luck 2, 99th 6)
+Hungarian gospels            93 words | same word in both halves 6% (luck 1, 99th 4)
+Turkish gospels              86 words | same word in both halves 3% (luck 1, 99th 3)
+Hebrew gospels               96 words | same word in both halves 5% (luck 1, 99th 3)
+Korean gospels               96 words | same word in both halves 11% (luck 2, 99th 5)
+Spanish shuffled             95 words | same word in both halves 2% (luck 1, 99th 4)
+Turkish shuffled             86 words | same word in both halves 2% (luck 0, 99th 2)
+Korean shuffled              97 words | same word in both halves 1% (luck 1, 99th 3)
+Naibbe cipher                99 words | same word in both halves 2% (luck 1, 99th 3)
+
+== guide IT
+Spanish gospels              95 words | same word in both halves 28% (luck 3, 99th 7)
+English gospels              98 words | same word in both halves 11% (luck 2, 99th 6)
+Hungarian gospels            93 words | same word in both halves 2% (luck 1, 99th 2)
+Turkish gospels              86 words | same word in both halves 0% (luck 1, 99th 5)
+Hebrew gospels               96 words | same word in both halves 0% (luck 1, 99th 3)
+Korean gospels               96 words | same word in both halves 2% (luck 1, 99th 2)
+Spanish shuffled             95 words | same word in both halves 0% (luck 1, 99th 3)
+Turkish shuffled             86 words | same word in both halves 2% (luck 1, 99th 3)
+Korean shuffled              97 words | same word in both halves 1% (luck 1, 99th 3)
+Naibbe cipher                99 words | same word in both halves 0% (luck 1, 99th 3)
+
+== guide CA
+Spanish gospels              95 words | same word in both halves 37% (luck 3, 99th 8)
+English gospels              98 words | same word in both halves 5% (luck 1, 99th 3)
+Hungarian gospels            93 words | same word in both halves 2% (luck 1, 99th 3)
+Turkish gospels              86 words | same word in both halves 2% (luck 1, 99th 3)
+Hebrew gospels               96 words | same word in both halves 1% (luck 1, 99th 3)
+Korean gospels               96 words | same word in both halves 2% (luck 1, 99th 3)
+Spanish shuffled             95 words | same word in both halves 2% (luck 1, 99th 4)
+Turkish shuffled             86 words | same word in both halves 1% (luck 1, 99th 3)
+Korean shuffled              97 words | same word in both halves 1% (luck 1, 99th 4)
+Naibbe cipher                99 words | same word in both halves 3% (luck 1, 99th 3)

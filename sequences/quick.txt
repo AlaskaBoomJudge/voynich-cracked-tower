@@ -1,0 +1,27 @@
+n 16384 starts Counter({'k': 5614, 'ch': 4896, 't': 3294, 'sh': 2580})
+prior ending, eligible, family, fixed member, repeat if known, avoid if known
+all 16384 [10526  6802  6642  4703]
+y 7660 [5355 3489 3399 2375]
+n 3242 [1913 1261 1217  897]
+l 2968 [1681 1075 1063  728]
+r 2514 [1577  977  963  703]
+context accuracy, bits and bits by half 35.455 1.94255 1.94006 1.9451
+edge accuracy, bits and bits by half 39.996 1.88756 1.89104 1.88399
+recent accuracy, bits and bits by half 40.515 1.87046 1.87204 1.86884
+two accuracy, bits and bits by half 41.016 1.86505 1.86632 1.86375
+combined accuracy, bits and bits by half 40.942 1.86396 1.86513 1.86277
+combined vs recent gain 0.0065
+joined
+n 15642 starts Counter({'k': 5362, 'ch': 4659, 't': 3209, 'sh': 2412})
+prior ending, eligible, family, fixed member, repeat if known, avoid if known
+all 15642 [10023  6510  6323  4553]
+y 7408 [5180 3381 3275 2329]
+n 3252 [1901 1255 1209  902]
+l 2573 [1459  947  930  655]
+r 2409 [1483  927  909  667]
+context accuracy, bits and bits by half 35.341 1.94201 1.93854 1.94553
+edge accuracy, bits and bits by half 39.809 1.89001 1.8913 1.8887
+recent accuracy, bits and bits by half 40.698 1.87346 1.87282 1.8741
+two accuracy, bits and bits by half 41.018 1.86851 1.86758 1.86946
+combined accuracy, bits and bits by half 40.935 1.86805 1.86721 1.86891
+combined vs recent gain 0.0054

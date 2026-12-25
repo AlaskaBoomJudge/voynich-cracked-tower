@@ -1,0 +1,37 @@
+
+hidden Columella, 21700 words
+   guide mixed 30,000   (   30,000 words): right 15 of 77 = 19%
+   guide mixed 100,000  (  100,000 words): right 37 of 82 = 45%
+   guide mixed 300,000  (  300,000 words): right 54 of 84 = 64%
+   guide mixed, all     (1,051,211 words): right 62 of 85 = 73%
+   guide Bible 30,000   (   30,000 words): right 3 of 54 = 6%
+   guide Bible 300,000  (  300,000 words): right 4 of 56 = 7%
+   guide everything     (1,460,035 words): right 58 of 82 = 71%
+
+hidden Livy, 21700 words
+   guide mixed 30,000   (   30,000 words): right 23 of 71 = 32%
+   guide mixed 100,000  (  100,000 words): right 19 of 72 = 26%
+   guide mixed 300,000  (  300,000 words): right 27 of 70 = 39%
+   guide mixed, all     (  818,059 words): right 39 of 71 = 55%
+   guide Bible 30,000   (   30,000 words): right 2 of 55 = 4%
+   guide Bible 300,000  (  300,000 words): right 2 of 58 = 3%
+   guide everything     (1,226,883 words): right 29 of 74 = 39%
+
+hidden Jerome, 21700 words
+   guide mixed 30,000   (   30,000 words): right 9 of 59 = 15%
+   guide mixed 100,000  (  100,000 words): right 22 of 63 = 35%
+   guide mixed 300,000  (  300,000 words): right 33 of 65 = 51%
+   guide mixed, all     (  842,601 words): right 35 of 65 = 54%
+   guide Bible 30,000   (   30,000 words): right 9 of 76 = 12%
+   guide Bible 300,000  (  300,000 words): right 32 of 77 = 42%
+   guide everything     (1,251,425 words): right 50 of 82 = 61%
+
+hidden Italian gospels, Latin guide
+      30,000 words: right group 12% (luck 9, 99th 15) | evened 8% (luck 7, 99th 13) | lead 0.38
+     100,000 words: right group 18% (luck 8, 99th 15) | evened 15% (luck 8, 99th 13) | lead 0.45
+     408,824 words: right group 20% (luck 9, 99th 15) | evened 16% (luck 8, 99th 14) | lead 0.47
+
+hidden German gospels, Latin guide
+      30,000 words: right group 27% (luck 8, 99th 15) | evened 28% (luck 8, 99th 15) | lead 0.54
+     100,000 words: right group 24% (luck 8, 99th 14) | evened 23% (luck 8, 99th 14) | lead 0.54
+     408,824 words: right group 31% (luck 9, 99th 16) | evened 28% (luck 9, 99th 15) | lead 0.53

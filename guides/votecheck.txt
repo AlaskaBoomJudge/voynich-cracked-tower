@@ -1,0 +1,29 @@
+== without word order
+Spanish gospels          13% (luck 9, 99th 17, 95 words)
+Turkish gospels          13% (luck 9, 99th 16, 86 words)
+Korean gospels           5% (luck 7, 99th 12, 96 words)
+Columella                11% (luck 9, 99th 16, 92 words)
+Voynich ZL 23            9% (luck 7, 99th 13, 100 words)
+Voynich IT 23            12% (luck 7, 99th 13, 98 words)
+seam book 1 (ZL)         11% (luck 8, 99th 15, 102 words)
+seam book 2 (ZL)         9% (luck 8, 99th 15, 103 words)
+seam book 3 (ZL)         14% (luck 8, 99th 14, 99 words)
+seam book 4 (ZL)         7% (luck 8, 99th 15, 102 words)
+seam book 1 (IT)         15% (luck 8, 99th 15, 101 words)
+seam book 2 (IT)         10% (luck 8, 99th 15, 98 words)
+seam book 3 (IT)         11% (luck 8, 99th 14, 97 words)
+seam book 4 (IT)         12% (luck 8, 99th 14, 96 words)
+self-copying 1           12% (luck 9, 99th 16, 86 words)
+self-copying 2           24% (luck 9, 99th 16, 100 words)
+== agreed groups that are right, full vote
+Spanish                  35% (luck 10, 99th 17, 95 words) | agreed and has a key 33, right 24; all keyed 85, right 46
+Turkish                  14% (luck 8, 99th 14, 86 words) | agreed and has a key 10, right 1; all keyed 73, right 5
+Korean                   20% (luck 10, 99th 17, 96 words) | agreed and has a key 14, right 5; all keyed 72, right 20
+== combined by company, chosen on one half
+Spanish, misspelled      joins [68, 58] | full 37% (luck 10, 99th 17, 86 words) | without word order 16% (luck 8, 99th 16, 86 words)
+Voynich ZL 23            joins [21, 21] | full 11% (luck 8, 99th 14, 95 words) | without word order 12% (luck 9, 99th 15, 95 words)
+Voynich IT 23            joins [22, 17] | full 13% (luck 9, 99th 15, 94 words) | without word order 10% (luck 8, 99th 15, 94 words)
+seam book 1 (ZL)         joins [4, 9] | full 14% (luck 8, 99th 15, 100 words) | without word order 8% (luck 8, 99th 14, 100 words)
+seam book 2 (ZL)         joins [11, 4] | full 8% (luck 8, 99th 15, 102 words) | without word order 11% (luck 8, 99th 14, 102 words)
+seam book 1 (IT)         joins [4, 4] | full 12% (luck 9, 99th 16, 99 words) | without word order 12% (luck 8, 99th 14, 99 words)
+self-copying 1           joins [0, 0] | full 8% (luck 8, 99th 15, 86 words) | without word order 12% (luck 9, 99th 16, 86 words)

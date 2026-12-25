@@ -1,0 +1,110 @@
+VOYNICH     ZL23        preset                 seed101 K315 rep   0.9 grp  -0.1 alt   1.0
+VOYNICH     ZL23        preset                 seed102 K315 rep   0.9 grp   0.2 alt  -0.2
+VOYNICH     ZL23        preset                 seed103 K315 rep   1.0 grp  -0.9 alt  -1.5
+VOYNICH     ZL23        preset                 seed104 K315 rep   1.1 grp  -1.1 alt  -0.1
+VOYNICH     ZL23        preset                 seed105 K315 rep   1.2 grp   0.9 alt   1.0
+VOYNICH     IT23        preset                 seed101 K329 rep   3.1 grp   0.8 alt   0.5
+VOYNICH     IT23        preset                 seed102 K329 rep   2.6 grp   1.5 alt   1.2
+VOYNICH     IT23        preset                 seed103 K329 rep   2.8 grp   0.5 alt   1.3
+VOYNICH     IT23        preset                 seed104 K329 rep   2.5 grp  -0.3 alt   0.9
+VOYNICH     IT23        preset                 seed105 K329 rep   3.0 grp  -0.6 alt   0.3
+look-alike  ZL0         preset                 seed101 K309 rep  -0.6 grp  -2.0 alt  -0.9
+look-alike  ZL1         preset                 seed101 K307 rep  -1.1 grp   0.3 alt  -0.1
+look-alike  ZL2         preset                 seed101 K292 rep   0.3 grp   0.1 alt  -0.2
+look-alike  ZL3         preset                 seed101 K297 rep   0.1 grp   1.1 alt   1.1
+look-alike  IT0         preset                 seed101 K308 rep   1.2 grp  -0.1 alt   0.7
+look-alike  IT1         preset                 seed101 K322 rep   0.3 grp   0.2 alt  -0.7
+self        1           preset                 seed101 K336 rep   2.9 grp   1.7 alt   2.7
+naibbe      1           preset                 seed101 K270 rep  11.0 grp  10.5 alt  20.6
+one form    german137   preset                 seed101 K326 rep  59.8 grp  21.5 alt  37.3
+seven       german137   preset                 seed101 K344 rep  17.7 grp   7.3 alt   9.5
+one form    salamanca   preset                 seed101 K295 rep  42.5 grp  11.8 alt  19.3
+seven       salamanca   preset                 seed101 K313 rep  14.4 grp   6.4 alt  12.5
+one form    paris412    preset                 seed101 K296 rep  51.7 grp  16.4 alt  22.9
+seven       paris412    preset                 seed101 K329 rep  26.9 grp   7.5 alt  12.2
+one form    vienna2875  preset                 seed101 K317 rep  42.7 grp  15.3 alt  21.3
+seven       vienna2875  preset                 seed101 K310 rep   6.6 grp   2.2 alt   3.1
+VOYNICH     ZL23        span1000               seed201 K315 rep   0.1 grp  -1.1 alt   0.2
+VOYNICH     IT23        span1000               seed201 K329 rep   1.8 grp   1.8 alt   1.3
+look-alike  ZL0         span1000               seed201 K309 rep  -0.9 grp  -1.4 alt  -0.2
+look-alike  ZL1         span1000               seed201 K307 rep  -0.3 grp   0.1 alt  -0.1
+look-alike  ZL2         span1000               seed201 K292 rep   0.1 grp  -1.7 alt  -3.0
+look-alike  ZL3         span1000               seed201 K297 rep  -0.5 grp   1.3 alt   0.9
+look-alike  IT0         span1000               seed201 K308 rep   0.8 grp   1.4 alt   1.5
+look-alike  IT1         span1000               seed201 K322 rep   0.3 grp   0.1 alt  -0.2
+one form    salamanca   span1000               seed201 K295 rep  37.0 grp   9.1 alt  16.0
+seven       salamanca   span1000               seed201 K313 rep  12.0 grp   7.3 alt  13.9
+one form    vienna2875  span1000               seed201 K317 rep  34.2 grp  11.9 alt  15.8
+seven       vienna2875  span1000               seed201 K310 rep   7.1 grp   0.5 alt   0.4
+VOYNICH     ZL23        block300               seed201 K314 rep   1.6 grp   2.2 alt   1.4
+VOYNICH     IT23        block300               seed201 K316 rep   1.6 grp  -1.6 alt  -1.0
+look-alike  ZL0         block300               seed201 K334 rep  -0.5 grp   1.4 alt   1.0
+look-alike  ZL1         block300               seed201 K323 rep  -2.2 grp  -1.4 alt  -1.2
+look-alike  ZL2         block300               seed201 K315 rep   0.7 grp   1.1 alt   0.6
+look-alike  ZL3         block300               seed201 K328 rep  -2.1 grp  -0.5 alt  -1.1
+look-alike  IT0         block300               seed201 K328 rep   2.4 grp  -0.1 alt   0.9
+look-alike  IT1         block300               seed201 K343 rep   1.4 grp  -0.6 alt   1.1
+one form    salamanca   block300               seed201 K294 rep  38.0 grp  15.1 alt  24.5
+seven       salamanca   block300               seed201 K319 rep  14.0 grp   4.5 alt   9.4
+one form    vienna2875  block300               seed201 K320 rep  37.3 grp  11.1 alt  16.0
+seven       vienna2875  block300               seed201 K310 rep  10.1 grp   1.9 alt   2.3
+VOYNICH     ZL23        6 dirs                 seed201 K315 rep   1.2 grp  -0.3 alt   0.2
+VOYNICH     IT23        6 dirs                 seed201 K329 rep   3.5 grp   0.4 alt   1.7
+look-alike  ZL0         6 dirs                 seed201 K309 rep  -0.7 grp  -0.6 alt  -0.8
+look-alike  ZL1         6 dirs                 seed201 K307 rep  -0.7 grp  -0.1 alt  -0.6
+look-alike  ZL2         6 dirs                 seed201 K292 rep   0.1 grp  -1.6 alt  -1.6
+look-alike  ZL3         6 dirs                 seed201 K297 rep  -0.0 grp   0.9 alt   1.3
+look-alike  IT0         6 dirs                 seed201 K308 rep   1.3 grp   2.6 alt   1.5
+look-alike  IT1         6 dirs                 seed201 K322 rep   0.4 grp  -0.3 alt  -0.4
+one form    salamanca   6 dirs                 seed201 K295 rep  48.3 grp  11.3 alt  18.7
+seven       salamanca   6 dirs                 seed201 K313 rep  16.8 grp   5.7 alt  10.6
+one form    vienna2875  6 dirs                 seed201 K317 rep  40.1 grp  10.1 alt  19.1
+seven       vienna2875  6 dirs                 seed201 K310 rep   8.9 grp   2.4 alt   2.5
+VOYNICH     ZL23        exact place            seed201 K315 rep   0.0 grp   0.5 alt   0.9
+VOYNICH     IT23        exact place            seed201 K329 rep   3.2 grp  -0.6 alt  -0.1
+look-alike  ZL0         exact place            seed201 K309 rep  -0.5 grp   0.9 alt   0.9
+look-alike  ZL1         exact place            seed201 K307 rep  -1.0 grp  -0.2 alt  -1.1
+look-alike  ZL2         exact place            seed201 K292 rep   0.5 grp  -1.2 alt  -1.1
+look-alike  ZL3         exact place            seed201 K297 rep   2.1 grp   0.6 alt   1.0
+look-alike  IT0         exact place            seed201 K308 rep   1.0 grp   2.0 alt   1.3
+look-alike  IT1         exact place            seed201 K322 rep   0.1 grp  -0.7 alt  -0.8
+one form    salamanca   exact place            seed201 K295 rep  30.1 grp   7.2 alt   9.6
+seven       salamanca   exact place            seed201 K313 rep  11.9 grp   4.0 alt   8.8
+one form    vienna2875  exact place            seed201 K317 rep  22.5 grp   5.1 alt   8.8
+seven       vienna2875  exact place            seed201 K310 rep   6.3 grp   0.1 alt   0.7
+VOYNICH     ZL23        one sign held          seed201 K315 rep   3.1 grp   1.9 alt   2.9
+VOYNICH     IT23        one sign held          seed201 K329 rep   4.9 grp   2.7 alt   3.2
+look-alike  ZL0         one sign held          seed201 K309 rep   1.3 grp  -0.6 alt  -1.0
+look-alike  ZL1         one sign held          seed201 K307 rep   0.9 grp   1.6 alt   1.5
+look-alike  ZL2         one sign held          seed201 K292 rep   1.0 grp  -0.5 alt  -1.8
+look-alike  ZL3         one sign held          seed201 K297 rep  -0.3 grp   0.8 alt   0.8
+look-alike  IT0         one sign held          seed201 K308 rep   1.1 grp  -0.2 alt   1.7
+look-alike  IT1         one sign held          seed201 K322 rep   1.5 grp  -0.1 alt   0.1
+one form    salamanca   one sign held          seed201 K295 rep 101.0 grp  43.4 alt  59.6
+seven       salamanca   one sign held          seed201 K313 rep  23.9 grp  17.1 alt  22.0
+one form    vienna2875  one sign held          seed201 K317 rep  70.0 grp  32.3 alt  52.0
+seven       vienna2875  one sign held          seed201 K310 rep  17.2 grp   9.3 alt  13.3
+VOYNICH     ZL23        one sign, whole book   seed201 K315 rep   6.3 grp   5.1 alt   6.8
+VOYNICH     IT23        one sign, whole book   seed201 K329 rep   5.8 grp   4.7 alt   6.3
+look-alike  ZL0         one sign, whole book   seed201 K309 rep   2.9 grp  -0.2 alt  -0.5
+look-alike  ZL1         one sign, whole book   seed201 K307 rep   2.2 grp   0.5 alt   0.2
+look-alike  ZL2         one sign, whole book   seed201 K292 rep   2.3 grp  -0.5 alt  -1.1
+look-alike  ZL3         one sign, whole book   seed201 K297 rep   1.6 grp   1.7 alt   1.2
+look-alike  IT0         one sign, whole book   seed201 K308 rep   2.4 grp   0.1 alt   1.8
+look-alike  IT1         one sign, whole book   seed201 K322 rep   1.6 grp  -0.4 alt   0.6
+one form    salamanca   one sign, whole book   seed201 K295 rep  89.0 grp  39.9 alt  73.0
+seven       salamanca   one sign, whole book   seed201 K313 rep  27.5 grp  26.5 alt  27.1
+one form    vienna2875  one sign, whole book   seed201 K317 rep  74.6 grp  49.2 alt  72.2
+seven       vienna2875  one sign, whole book   seed201 K310 rep  23.3 grp   9.8 alt  15.9
+VOYNICH     ZL23        two signs, whole book  seed201 K315 rep   3.8 grp   1.3 alt   2.0
+VOYNICH     IT23        two signs, whole book  seed201 K329 rep   3.8 grp   1.6 alt   2.3
+look-alike  ZL0         two signs, whole book  seed201 K309 rep   0.8 grp   0.1 alt  -0.0
+look-alike  ZL1         two signs, whole book  seed201 K307 rep   0.0 grp  -0.4 alt  -0.5
+look-alike  ZL2         two signs, whole book  seed201 K292 rep   0.7 grp   0.8 alt  -0.6
+look-alike  ZL3         two signs, whole book  seed201 K297 rep   0.7 grp   2.2 alt   1.2
+look-alike  IT0         two signs, whole book  seed201 K308 rep   1.9 grp   1.1 alt   1.2
+look-alike  IT1         two signs, whole book  seed201 K322 rep   0.3 grp  -0.1 alt  -0.8
+one form    salamanca   two signs, whole book  seed201 K295 rep  75.9 grp  23.1 alt  35.9
+seven       salamanca   two signs, whole book  seed201 K313 rep  24.5 grp  11.8 alt  17.7
+one form    vienna2875  two signs, whole book  seed201 K317 rep  60.1 grp  17.8 alt  28.6
+seven       vienna2875  two signs, whole book  seed201 K310 rep  13.5 grp   3.8 alt   5.4

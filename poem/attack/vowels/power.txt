@@ -1,0 +1,44 @@
+1 exact search vs their search, exact null p (theirs = margins drift; fair = margins kept); 1000 draws
+Vergil      N 11946 (14, 20) MI 0.1155 bits, G/N bias 0.0149 | share 0.551 | their null 0.20 p 0.005 | fair null 0.21 p 0.005 | eamiocdu|strnbx -> aieoh|scputmfndlrqgvb
+Ovid        N  9082 (14, 20) MI 0.2014 bits, G/N bias 0.0196 | share 0.685 | their null 0.20 p 0.005 | fair null 0.21 p 0.005 | tsrncdxb|eamiou -> psctmnfdvlqrgb|aieohu
+Macer       N 11704 (14, 21) MI 0.2711 bits, G/N bias 0.0160 | share 0.755 | their null 0.20 p 0.005 | fair null 0.21 p 0.005 | emaiou|strcnldx -> eaihou|scpmvdtfqrnljgb
+Aegidius    N 26669 (15, 19) MI 0.1496 bits, G/N bias 0.0068 | share 0.773 | their null 0.22 p 0.005 | fair null 0.21 p 0.005 | strncxlb|eamiodu -> cspmudfrtnqlgb|eaiho
+Archpoet    N  3275 (11, 19) MI 0.2262 bits, G/N bias 0.0396 | share 0.629 | their null 0.19 p 0.005 | fair null 0.20 p 0.005 | emiao|strndc -> eiaoh|psvmcdtnflqrgb
+Yunus       N  3853 (17, 20) MI 0.1395 bits, G/N bias 0.0569 | share 0.192 | their null 0.17 p 0.189 | fair null 0.17 p 0.149 | nrmklztşsh|eiauıüp -> bdgksayhmcnvtşç|ieouı
+Platearius  N 35131 (15, 21) MI 0.0443 bits, G/N bias 0.0057 | share 0.169 | their null 0.20 p 0.771 | fair null 0.19 p 0.667 | nxcu|stmaeroildb -> eivrnuy|csapfdmqtholbg
+ZL1         N  8738 (8, 14) MI 0.1450 bits, G/N bias 0.0075 | share 0.372 | their null 0.39 p 0.564 | fair null 0.35 p 0.293 | yo|lrnsdm -> CodScysae|qktrl
+ZL2         N  9393 (8, 13) MI 0.2698 bits, G/N bias 0.0065 | share 0.523 | their null 0.44 p 0.203 | fair null 0.43 p 0.162 | ydo|nlrsm -> oCSaykc|qdlstr
+ZL3         N 10338 (8, 14) MI 0.2469 bits, G/N bias 0.0063 | share 0.506 | their null 0.39 p 0.099 | fair null 0.41 p 0.159 | ylod|nrsm -> oCaSyc|qldkrtsp
+IT1         N  8606 (8, 13) MI 0.1210 bits, G/N bias 0.0070 | share 0.371 | their null 0.40 p 0.550 | fair null 0.35 p 0.338 | yo|lrnsmd -> CodScysa|qktrl
+IT2         N  9346 (8, 14) MI 0.2546 bits, G/N bias 0.0070 | share 0.549 | their null 0.43 p 0.132 | fair null 0.44 p 0.150 | ydo|nlrsm -> oCSaykc|qdlstrp
+IT3         N 10222 (8, 14) MI 0.2343 bits, G/N bias 0.0064 | share 0.522 | their null 0.40 p 0.077 | fair null 0.41 p 0.138 | ylod|nrsm -> oCaSyc|qldkrtsp
+sizes {'ZL1': ((8, 14), 8738), 'ZL2': ((8, 13), 9393), 'ZL3': ((8, 14), 10338), 'IT1': ((8, 13), 8606), 'IT2': ((8, 14), 9346), 'IT3': ((8, 14), 10222)}
+2 power: verse cut to Voynich size. share of 25 reductions with p<.05 under their null / fair null (100 draws each)
+ZL1 8x14 N8738 full          Vergil    share 0.53 null 0.20/0.21 power 1.00/1.00
+ZL1 8x14 N8738 full          Ovid      share 0.68 null 0.20/0.20 power 1.00/1.00
+ZL1 8x14 N8738 full          Macer     share 0.74 null 0.20/0.21 power 1.00/1.00
+ZL1 8x14 N8738 full          Aegidius  share 0.72 null 0.20/0.21 power 1.00/1.00
+ZL1 8x14 N8738 top           Vergil    share 0.61 null 0.25/0.26 power 1.00/1.00
+ZL1 8x14 N8738 top           Ovid      share 0.79 null 0.25/0.25 power 1.00/1.00
+ZL1 8x14 N8738 top           Macer     share 0.82 null 0.24/0.26 power 1.00/1.00
+ZL1 8x14 N8738 top           Aegidius  share 0.83 null 0.24/0.25 power 1.00/1.00
+ZL1 8x14 N8738 class merge   Vergil    share 0.60 null 0.30/0.31 power 1.00/1.00
+ZL1 8x14 N8738 class merge   Ovid      share 0.72 null 0.30/0.32 power 1.00/1.00
+ZL1 8x14 N8738 class merge   Macer     share 0.76 null 0.32/0.37 power 1.00/1.00
+ZL1 8x14 N8738 class merge   Aegidius  share 0.79 null 0.31/0.33 power 1.00/1.00
+ZL1 8x14 N8738 same merge    Vergil    share 0.51 null 0.28/0.29 power 0.84/0.76
+ZL1 8x14 N8738 same merge    Ovid      share 0.57 null 0.28/0.30 power 0.92/0.84
+ZL1 8x14 N8738 same merge    Macer     share 0.54 null 0.30/0.32 power 0.64/0.64
+ZL1 8x14 N8738 same merge    Aegidius  share 0.65 null 0.28/0.29 power 0.96/0.88
+ZL1 8x14 N8738 random merge  Vergil    share 0.54 null 0.33/0.35 power 0.64/0.52
+ZL1 8x14 N8738 random merge  Ovid      share 0.60 null 0.33/0.35 power 0.76/0.72
+ZL1 8x14 N8738 random merge  Macer     share 0.49 null 0.34/0.37 power 0.48/0.36
+ZL1 8x14 N8738 random merge  Aegidius  share 0.63 null 0.32/0.34 power 0.84/0.72
+411 s
+ZL2 8x13 N9393 full          Vergil    share 0.53 null 0.20/0.21 power 1.00/1.00
+ZL2 8x13 N9115 full          Ovid      share 0.68 null 0.20/0.21 power 1.00/1.00
+ZL2 8x13 N9393 full          Macer     share 0.74 null 0.20/0.21 power 1.00/1.00
+ZL2 8x13 N9393 full          Aegidius  share 0.73 null 0.20/0.21 power 1.00/1.00
+ZL2 8x13 N9393 top           Vergil    share 0.62 null 0.26/0.26 power 1.00/1.00
+ZL2 8x13 N9115 top           Ovid      share 0.81 null 0.25/0.26 power 1.00/1.00
+ZL2 8x13 N9393 top           Macer     share 0.84 null 0.25/0.27 power 1.00/1.00

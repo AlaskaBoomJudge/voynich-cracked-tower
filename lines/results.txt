@@ -1,0 +1,405 @@
+
+### base.py
+all 484
+          o        y        q        d        s        B        T        .
+o     10/ 51   66/ 70  113/ 65   42/ 56   37/ 31   35/ 37   34/ 23   10/ 10
+y     84/ 70   46/ 70   33/ 53  100/ 77   24/ 35   39/ 34   34/ 39   15/ 13
+q     73/ 65   71/ 53   18/ 70   64/ 71   64/ 54  106/ 50    9/ 24   16/ 12
+d     43/ 56   65/ 77  115/ 71   40/ 70   54/ 54   47/ 43   58/ 43   17/ 14
+s     13/ 31   33/ 35   71/ 54   48/ 54   55/ 54   11/ 27   34/ 26    9/  9
+B     46/ 37   35/ 34   54/ 50   40/ 43   21/ 27   10/ 31   26/ 18    7/  7
+T     28/ 23   53/ 39   17/ 24   41/ 43   32/ 26   15/ 18   21/ 31    9/ 10
+.     13/ 10   14/ 13    9/ 12   10/ 14   11/  9    5/  7   12/ 10    1/  4
+1 197
+          o        y        q        d        s        B        T        .
+o      2/ 36   30/ 38   75/ 40   26/ 31   15/ 10   27/ 27   19/ 11    4/  5
+y     54/ 38   19/ 29   11/ 23   37/ 31    6/ 11   15/ 15   15/ 15    1/  3
+q     45/ 40   32/ 23    1/ 18   22/ 26   12/ 12   46/ 27    0/  5    5/  2
+d     27/ 31   26/ 31   38/ 26   14/ 26    9/ 13   32/ 23   23/ 16    3/  3
+s      4/ 10   10/ 11   18/ 12   11/ 13   11/  8    6/ 11    4/  5    0/  1
+B     39/ 27   18/ 15   28/ 27   18/ 23    8/ 11    8/ 23    9/  8    1/  1
+T     17/ 11   23/ 15    1/  5   13/ 16    6/  5   10/  8    2/  7    2/  1
+.      7/  5    3/  3    1/  2    1/  3    2/  1    1/  1    1/  1    0/  1
+2 132
+          o        y        q        d        s        B        T        .
+o      3/  6   16/ 13   28/ 18    4/ 10    9/ 11    1/  4    7/  6    5/  4
+y     13/ 13   14/ 19   15/ 21   29/ 17    9/ 11    5/  6   11/ 14   11/  7
+q     19/ 18   28/ 21   15/ 44   34/ 33   44/ 34   43/ 16    6/ 15    8/  8
+d      5/ 10   14/ 17   56/ 33    8/ 19   20/ 21    3/  8   23/ 17   10/  8
+s      6/ 11    6/ 11   46/ 34   22/ 21   27/ 31    1/  8   21/ 16    8/  6
+B      3/  4    7/  6   18/ 16    9/  8    5/  8    1/  4   10/  5    2/  3
+T      3/  6   16/ 14   12/ 15   18/ 17   21/ 16    1/  5   12/ 15    5/  6
+.      5/  4    5/  7    5/  8    6/  8    6/  6    1/  3    9/  6    1/  2
+3 129
+          o        y        q        d        s        B        T        .
+o      5/  8   20/ 18   10/  6   12/ 13   12/ 10    7/  7    7/  5    1/  1
+y     17/ 18   11/ 19    5/  6   27/ 22    9/ 11   14/  9    6/  8    2/  3
+q      6/  6    8/  6    1/  6    5/  8    7/  7   14/  5    3/  4    3/  2
+d     11/ 13   19/ 22   12/  8   15/ 19   25/ 19    6/  8    9/  8    2/  2
+s      3/ 10   13/ 11    7/  7   15/ 19   16/ 14    3/  6    9/  4    1/  2
+B      4/  7    9/  9    5/  5    9/  8    7/  6    0/  2    5/  3    3/  2
+T      8/  5    8/  8    4/  4    8/  8    5/  4    3/  3    6/  7    1/  2
+.      1/  1    6/  3    2/  2    2/  2    3/  2    2/  2    1/  2    0/  1
+
+### switch.py
+            main all  183/207 ( 88.4%) oo   7, oQ 111, Qo  72, QQ  17
+            main   1  118/120 ( 98.3%) oo   1, oQ  73, Qo  45, QQ   1
+            main   2   47/ 64 ( 73.4%) oo   3, oQ  28, Qo  19, QQ  14
+            main   3   15/ 19 ( 78.9%) oo   3, oQ  10, Qo   5, QQ   1
+          word 2 all  110/262 ( 42.0%) oo  82, oQ  63, Qo  47, QQ  70
+          word 2   1   15/ 45 ( 33.3%) oo  21, oQ   8, Qo   7, QQ   9
+          word 2   2   70/161 ( 43.5%) oo  39, oQ  39, Qo  31, QQ  52
+          word 2   3   24/ 49 ( 49.0%) oo  18, oQ  15, Qo   9, QQ   7
+          word 3 all  163/356 ( 45.8%) oo  94, oQ  73, Qo  90, QQ  99
+          word 3   1   34/ 75 ( 45.3%) oo  22, oQ  16, Qo  18, QQ  19
+          word 3   2   76/185 ( 41.1%) oo  41, oQ  33, Qo  43, QQ  68
+          word 3   3   43/ 80 ( 53.8%) oo  27, oQ  21, Qo  22, QQ  10
+          word 4 all  148/346 ( 42.8%) oo 105, oQ  68, Qo  80, QQ  93
+          word 4   1   28/ 58 ( 48.3%) oo  18, oQ  12, Qo  16, QQ  12
+          word 4   2   69/178 ( 38.8%) oo  56, oQ  33, Qo  36, QQ  53
+          word 4   3   48/102 ( 47.1%) oo  29, oQ  21, Qo  27, QQ  25
+      after gaps all  119/299 ( 39.8%) oo  54, oQ  44, Qo  75, QQ 126
+      after gaps   1   75/133 ( 56.4%) oo  40, oQ  22, Qo  53, QQ  18
+      after gaps   2   35/130 ( 26.9%) oo   4, oQ  18, Qo  17, QQ  91
+      after gaps   3    9/ 33 ( 27.3%) oo  10, oQ   4, Qo   5, QQ  14
+short paragraphs all   12/ 15 ( 80.0%) oo   3, oQ  12, Qo   0, QQ   0
+short paragraphs   1    3/  3 (100.0%) oo   0, oQ   3, Qo   0, QQ   0
+short paragraphs   2    2/  2 (100.0%) oo   0, oQ   2, Qo   0, QQ   0
+short paragraphs   3    7/ 10 ( 70.0%) oo   3, oQ   7, Qo   0, QQ   0
+ first to second all    6/  8 ( 75.0%) oo   2, oQ   4, Qo   2, QQ   0
+ first to second   2    3/  3 (100.0%) oo   0, oQ   2, Qo   1, QQ   0
+ first to second   3    3/  5 ( 60.0%) oo   2, oQ   2, Qo   1, QQ   0
+     across para all    6/  9 ( 66.7%) oo   1, oQ   4, Qo   2, QQ   2
+     across para   1    2/  3 ( 66.7%) oo   0, oQ   1, Qo   1, QQ   1
+     across para   2    0/  1 (  0.0%) oo   0, oQ   0, Qo   0, QQ   1
+     across para   3    4/  5 ( 80.0%) oo   1, oQ   3, Qo   1, QQ   0
+          fold 0 all   84/ 97 ( 86.6%) oo   4, oQ  51, Qo  33, QQ   9
+          fold 0   1   56/ 57 ( 98.2%) oo   0, oQ  35, Qo  21, QQ   1
+          fold 0   2   23/ 33 ( 69.7%) oo   2, oQ  14, Qo   9, QQ   8
+          fold 0   3    3/  5 ( 60.0%) oo   2, oQ   2, Qo   1, QQ   0
+          fold 1 all   99/110 ( 90.0%) oo   3, oQ  60, Qo  39, QQ   8
+          fold 1   1   62/ 63 ( 98.4%) oo   1, oQ  38, Qo  24, QQ   0
+          fold 1   2   24/ 31 ( 77.4%) oo   1, oQ  14, Qo  10, QQ   6
+          fold 1   3   12/ 14 ( 85.7%) oo   1, oQ   8, Qo   4, QQ   1
+        parity 0 all   99/112 ( 88.4%) oo   5, oQ  71, Qo  28, QQ   8
+        parity 0   1   64/ 65 ( 98.5%) oo   1, oQ  48, Qo  16, QQ   0
+        parity 0   2   28/ 35 ( 80.0%) oo   1, oQ  17, Qo  11, QQ   6
+        parity 0   3    7/ 11 ( 63.6%) oo   3, oQ   6, Qo   1, QQ   1
+        parity 1 all   84/ 95 ( 88.4%) oo   2, oQ  40, Qo  44, QQ   9
+        parity 1   1   54/ 55 ( 98.2%) oo   0, oQ  25, Qo  29, QQ   1
+        parity 1   2   19/ 29 ( 65.5%) oo   2, oQ  11, Qo   8, QQ   8
+        parity 1   3    8/  8 (100.0%) oo   0, oQ   4, Qo   4, QQ   0
+Hand 1, exceptions
+[('f5v', '3', 'qotcho'), ('f5v', '4', 'qotor')]
+[('f10r', '9', 'oykchor'), ('f10r', '10', 'oqotor')]
+all switch count [adjacent, skipped], observed [183. 119.] mean [128.57711542 123.19523905] upper p [2.000e-04 7.974e-01]
+1 switch count [adjacent, skipped], observed [118.  75.] mean [81.01740348 67.87437487] upper p [0.0002 0.0492]
+2 switch count [adjacent, skipped], observed [47. 35.] mean [32.98859772 44.29865973] upper p [2.000e-04 9.986e-01]
+3 switch count [adjacent, skipped], observed [15.  9.] mean [11.47829566 10.35127025] upper p [0.0108 0.8458]
+
+### prefix.py
+o 729
+o 111/118=0.94  y 31/115=0.27  q 17/90=0.19  d 114/157=0.73  s 71/84=0.85  B 54/100=0.54  T 17/45=0.38  . 9/20=0.45  
+('grp',) oq   7 strata  204 examples  94.1 vs  16.2, diff +77.9
+('stem',) oq  23 strata  107 examples  92.9 vs  18.4, diff +74.5
+('grp', 'stem') oq  20 strata   75 examples 100.0 vs  20.5, diff +79.5
+('page', 'stem') oq   5 strata   11 examples 100.0 vs   0.0, diff +100.0
+fold 0   7 strata   20 examples 100.0 vs  18.7, diff +81.3
+fold 1   9 strata   30 examples 100.0 vs  21.6, diff +78.4
+1  12 strata   43 examples 100.0 vs   3.7, diff +96.3
+2   6 strata   28 examples 100.0 vs  47.0, diff +53.0
+3   2 strata    4 examples 100.0 vs   0.0, diff +100.0
+parity 0   7 strata   24 examples 100.0 vs  24.8, diff +75.2
+parity 1   9 strata   27 examples 100.0 vs  23.7, diff +76.3
+fuse  17 strata   65 examples 100.0 vs  25.3, diff +74.7
+ol Counter({('q', 'ol'): 7, ('o', 'qol'): 3, ('o', 'ol'): 1})
+okaiin Counter({('o', 'qokaiin'): 7, ('q', 'okaiin'): 2, ('q', 'qokaiin'): 1})
+okeey Counter({('o', 'qokeey'): 5, ('q', 'okeey'): 3})
+okedy Counter({('o', 'qokedy'): 6, ('q', 'qokedy'): 1})
+okain Counter({('o', 'qokain'): 4, ('q', 'qokain'): 2, ('q', 'okain'): 1})
+okchor Counter({('o', 'qokchor'): 5, ('q', 'okchor'): 1})
+otchy Counter({('o', 'qotchy'): 4, ('q', 'otchy'): 2})
+or Counter({('q', 'or'): 3, ('o', 'qor'): 2, ('q', 'qor'): 1})
+otol Counter({('o', 'qotol'): 4, ('q', 'otol'): 2})
+o Counter({('o', 'qo'): 3, ('q', 'o'): 2})
+okeedy Counter({('o', 'qokeedy'): 2, ('q', 'okeedy'): 2, ('q', 'qokeedy'): 1})
+okchy Counter({('o', 'qokchy'): 3, ('q', 'okchy'): 1})
+bench 550
+o 33/66=0.50  y 39/96=0.41  q 106/169=0.63  d 45/85=0.53  s 11/44=0.25  B 10/34=0.29  T 15/43=0.35  . 5/13=0.38  
+('grp',) qs   6 strata  193 examples  63.8 vs  24.3, diff +39.5
+('stem',) qs  15 strata  103 examples  49.7 vs  28.6, diff +21.1
+('grp', 'stem') qs  10 strata   55 examples  42.8 vs  15.8, diff +27.0
+('page', 'stem') qs   3 strata    9 examples  15.4 vs   0.0, diff +15.4
+fold 0   3 strata   13 examples  35.6 vs   0.0, diff +35.6
+fold 1   5 strata   25 examples  55.2 vs  16.0, diff +39.2
+a 317
+o 26/39=0.67  y 51/63=0.81  q 19/39=0.49  d 19/46=0.41  s 26/45=0.58  B 20/30=0.67  T 29/45=0.64  . 6/10=0.60  
+('grp',) sd   7 strata   90 examples  57.6 vs  43.4, diff +14.2
+('stem',) sd   5 strata   80 examples  58.7 vs  46.9, diff +11.8
+('grp', 'stem') sd   9 strata   63 examples  60.2 vs  44.0, diff +16.2
+('page', 'stem') sd  11 strata   32 examples  46.8 vs  32.0, diff +14.7
+fold 0   4 strata   19 examples  41.3 vs  40.2, diff +1.1
+fold 1   7 strata   38 examples  62.7 vs  45.6, diff +17.1
+gallows 270
+o 25/27=0.93  y 19/47=0.40  q 30/70=0.43  d 20/37=0.54  s 7/8=0.88  B 18/35=0.51  T 27/37=0.73  . 5/9=0.56  
+('grp',) oy   5 strata   68 examples  93.8 vs  42.2, diff +51.6
+('stem',) oy   6 strata   20 examples 100.0 vs  13.3, diff +86.7
+('grp', 'stem') oy   4 strata   10 examples 100.0 vs  21.4, diff +78.6
+('page', 'stem') oy   1 strata    2 examples 100.0 vs 100.0, diff +0.0
+fold 0   3 strata    7 examples 100.0 vs  30.0, diff +70.0
+fold 1 -
+dy 286
+o 7/33=0.21  y 42/57=0.74  q 33/63=0.52  d 16/40=0.40  s 17/33=0.52  B 14/24=0.58  T 12/28=0.43  . 2/8=0.25  
+('grp',) yd   8 strata   89 examples  70.1 vs  39.8, diff +30.3
+('stem',) yd  10 strata   47 examples  81.4 vs  53.4, diff +28.0
+('grp', 'stem') yd   6 strata   20 examples  81.5 vs  50.8, diff +30.8
+('page', 'stem') yd -
+fold 0   2 strata    5 examples 100.0 vs 100.0, diff +0.0
+fold 1   1 strata    2 examples 100.0 vs 100.0, diff +0.0
+
+### export.py
+eligible 207 distinct pages 105
+1 120 64 25
+2 64 26 10
+3 19 12 6
+conservative same remainder
+strata 20 pooled Counter({(0, 1): 43, (1, 0): 25, (1, 1): 7})
+scan examples
+['okeey', 'qokeey', 'okeey', 'qokeeol']
+
+### wheel.py
+wheel oqsydBT [0.51 1.37 1.1  0.91 1.32 0.83 1.03]
+adaptive oyqdBTs [0.51 0.97 1.36 0.97 0.97 0.97 1.36]
+cutouts oyqdBTs [0.51 0.97 1.36 0.97 0.97 0.97 1.36]
+one step osydqBT [0.51 1.47 1.03 1.03 1.03 1.03 1.03]
+table [[0.35 0.97 1.7  0.8  1.15 1.03 1.22 0.75]
+ [1.18 0.65 0.78 1.3  0.79 0.96 0.89 1.15]
+ [1.13 1.22 0.3  0.95 1.26 1.81 0.56 1.52]
+ [0.83 0.87 1.56 0.57 0.89 1.14 1.32 1.15]
+ [0.6  1.03 1.24 0.95 1.01 0.68 1.25 0.89]
+ [1.03 1.   1.09 1.   0.83 0.4  1.37 0.91]
+ [1.15 1.27 0.95 1.04 0.96 0.89 0.61 0.94]
+ [1.12 1.15 0.68 0.8  1.34 0.81 1.29 0.63]]
+0 [0.58978328 0.58978328 0.6501548  0.67801858 0.64009288 0.6377709
+ 0.6377709  0.64164087]
+one step hits 214.0 of 1062.0 expected 148.7077326616036
+cutouts hits 407.0 of 1062.0 expected 302.77920804106276
+wheel osdqBTy [0.59 1.41 0.94 1.33 0.88 0.97 0.9 ]
+adaptive oyTBqds [0.59 0.92 0.92 0.92 1.37 0.92 1.37]
+cutouts oyTBqds [0.59 0.92 0.92 0.92 1.37 0.92 1.37]
+one step osTydqB [0.59 1.49 0.98 0.98 0.98 0.98 0.98]
+table [[0.31 0.93 1.59 0.78 1.14 0.9  1.41 1.27]
+ [1.16 0.76 0.57 1.23 0.73 1.27 0.91 1.04]
+ [1.09 1.39 0.42 0.87 1.04 2.1  0.54 0.79]
+ [0.78 0.86 1.53 0.69 1.14 1.   1.24 1.11]
+ [0.53 0.89 1.32 0.84 1.04 0.46 1.18 1.07]
+ [1.34 1.04 1.05 0.87 0.86 0.58 1.23 1.05]
+ [1.14 1.31 0.6  0.87 1.34 0.93 0.89 1.  ]
+ [1.17 0.96 1.08 0.87 0.87 0.92 1.   0.96]]
+1 [0.62759067 0.62759067 0.70012953 0.6865285  0.68588083 0.69041451
+ 0.69041451 0.67940415]
+one step hits 244.0 of 1166.0 expected 166.02715330083484
+cutouts hits 463.0 of 1166.0 expected 342.3592480935786
+swaps 1418 sheets 50
+        avoid:  61.0%  [59.0, 62.8]  bits  0.078   wins/ties/losses 456 819 143
+  each repeat:  61.0%  [59.0, 62.8]  bits  0.104   wins/ties/losses 456 819 143
+        hints:  67.7%  [64.9, 70.5]  bits  0.172   wins/ties/losses 701 519 198
+        table:  68.3%  [65.6, 70.9]  bits  0.181   wins/ties/losses 882 172 364
+        wheel:  66.5%  [63.3, 70.0]  bits  0.116   wins/ties/losses 851 184 383
+     adaptive:  66.6%  [63.7, 69.8]  bits  0.113   wins/ties/losses 768 354 296
+      cutouts:  66.6%  [63.7, 69.8]  bits  0.113   wins/ties/losses 768 354 296
+     one step:  66.2%  [63.8, 68.5]  bits  0.107   wins/ties/losses 761 356 301
+
+### checks.py
+clean
+swaps 1391 sheets 50
+        table:  68.8%  [66.2, 71.5]  bits  0.186   wins/ties/losses 873 169 349
+hand 1
+swaps 564 sheets 27
+        table:  71.7%  [68.8, 74.6]  bits  0.212   wins/ties/losses 385 39 140
+variety A
+swaps 615 sheets 28
+        table:  71.5%  [68.8, 74.2]  bits  0.215   wins/ties/losses 418 44 153
+no q
+swaps 555 sheets 46
+        table:  62.3%  [58.1, 66.7]  bits  0.091   wins/ties/losses 294 103 158
+disjoint
+swaps 509 sheets 50
+        table:  68.3%  [64.2, 72.5]  bits  0.176   wins/ties/losses 315 65 129
+first glyph only
+swaps 826 sheets 49
+        table:  70.7%  [66.8, 74.8]  bits  0.208   wins/ties/losses 531 106 189
+     raw char:  66.0%  [62.2, 69.9]  bits  0.151   wins/ties/losses 486 119 221
+no last line
+swaps 1058 sheets 49
+        table:  70.3%  [67.2, 73.0]  bits  0.198   wins/ties/losses 684 119 255
+all distinct
+swaps 447 sheets 48
+        table:  68.0%  [63.2, 72.7]  bits  0.138   wins/ties/losses 304 0 143
+hand 2
+swaps 567 sheets 11
+        table:  67.9%  [62.7, 71.5]  bits  0.180   wins/ties/losses 339 92 136
+variety B
+swaps 764 sheets 20
+        table:  66.4%  [61.7, 70.2]  bits  0.162   wins/ties/losses 445 124 195
+hand 3
+swaps 214 sheets 8
+        table:  62.4%  [56.7, 70.6]  bits  0.124   wins/ties/losses 116 35 63
+swaps 1245 sheets 50
+        start:  69.9%  [67.3, 72.6]  bits  0.181   wins/ties/losses 799 142 304
+swaps 1245 sheets 50
+    next unit:  53.8%  [50.6, 56.7]  bits  0.009   wins/ties/losses 473 394 378
+swaps 1245 sheets 50
+       word 2:  50.8%  [47.7, 53.7]  bits -0.015   wins/ties/losses 466 332 447
+swaps 1245 sheets 50
+       word 3:  48.6%  [45.8, 51.4]  bits -0.027   wins/ties/losses 447 317 481
+swaps 1245 sheets 50
+   last start:  51.4%  [48.1, 54.6]  bits -0.017   wins/ties/losses 492 296 457
+swaps 1245 sheets 50
+    last unit:  51.0%  [47.7, 54.2]  bits -0.011   wins/ties/losses 416 438 391
+swaps 484 sheets 50
+      forward:  63.1%  [59.1, 67.1]  bits  0.097   wins/ties/losses 277 57 150
+       closed:  60.2%  [56.9, 63.7]  bits  0.073   wins/ties/losses 229 125 130
+
+### bodies.py
+       ao  0.51  0.89  0.96  0.68
+  bigrams  0.52  2.40  2.23  2.06
+     chsh  0.53  2.16  2.95  1.21
+       ds  0.49 -1.12 -1.18 -0.78
+       ee  0.50  0.53  1.17 -0.20
+      end  0.51  1.07 -0.12  1.88
+   ending  0.53  1.46  1.03  1.48
+       ii  0.50  0.89 -0.22  2.09
+       kt  0.50  1.52  0.03  2.02
+   length  0.50  0.01  0.68 -0.55
+       lr  0.50  0.54 -1.64  2.23
+     near  0.52  1.44  0.32  2.40
+  opening  0.52  1.10  1.19  1.14
+    start  0.53  1.31  1.00  1.44
+      u_a  0.52  2.00  1.45  2.01
+     u_ch  0.53  1.97  3.21  1.18
+      u_d  0.52  0.27  2.06 -1.13
+      u_e  0.50 -0.14  0.24 -0.40
+     u_ee  0.51  1.42  1.37  0.75
+      u_i  0.51 -1.28 -2.28 -0.06
+     u_ii  0.50  0.77  0.10  1.34
+      u_k  0.49 -0.29 -0.91  0.33
+      u_l  0.53  2.65  1.12  3.48
+      u_n  0.52 -0.51 -1.43  0.44
+      u_o  0.49  0.49  0.70  0.10
+      u_q  0.49 -1.23 -0.88 -1.14
+      u_r  0.50 -1.16 -2.88  0.85
+      u_s  0.48 -0.94 -0.04 -1.29
+     u_sh  0.51  1.23  1.45  0.47
+      u_t  0.52  2.07  0.97  2.33
+      u_y  0.49  0.30 -0.85  1.21
+    units  0.52  1.94  1.26  2.08
+     word  0.49 -0.06  0.69 -0.71
+swaps 1418 sheets 50
+      initial:  68.3%  [65.6, 70.9]  bits  0.181   wins/ties/losses 882 172 364
+         near:  52.0%  [49.6, 54.4]  bits -0.001   wins/ties/losses 636 204 578
+    init+near:  67.8%  [65.1, 70.5]  bits  0.181   wins/ties/losses 950 24 444
+        units:  51.8%  [49.0, 54.8]  bits  0.003   wins/ties/losses 733 2 683
+   init+units:  67.5%  [64.7, 70.4]  bits  0.183   wins/ties/losses 957 1 460
+      bigrams:  51.6%  [48.4, 54.7]  bits  0.004   wins/ties/losses 728 6 684
+ init+bigrams:  68.0%  [65.5, 70.5]  bits  0.183   wins/ties/losses 964 1 453
+         word:  50.2%  [47.3, 53.4]  bits -0.001   wins/ties/losses 658 109 651
+    init+word:  68.0%  [64.8, 71.1]  bits  0.180   wins/ties/losses 960 8 450
+     7 traits:  49.9%  [46.9, 52.8]  bits -0.007   wins/ties/losses 706 4 708
+init+7 traits:  67.7%  [64.3, 70.8]  bits  0.174   wins/ties/losses 959 1 458
+    14 traits:  50.0%  [47.2, 52.5]  bits -0.010   wins/ties/losses 708 1 709
+init+14 traits:  66.5%  [63.2, 69.6]  bits  0.172   wins/ties/losses 943 0 475
+    33 traits:  52.1%  [48.9, 54.8]  bits -0.009   wins/ties/losses 738 1 679
+init+33 traits:  67.0%  [63.8, 70.1]  bits  0.174   wins/ties/losses 950 0 468
+
+### cycles.py
+147 paragraphs with alternative paths, containing 1506 eligible lines
+       repeat 2:  402 vs 399.8  z= 0.28  p=0.8080
+    same pair 2:   79 vs  76.7  z= 0.37  p=0.7464
+       repeat 3:  260 vs 250.9  z= 1.10  p=0.2846
+    same pair 3:   41 vs  44.9  z=-0.74  p=0.5060
+            dqB:   25 vs  25.6  z=-0.30  p=0.8158
+            oqB:   24 vs  26.0  z=-1.07  p=0.3078
+            ydq:   14 vs  13.7  z= 0.20  p=1.0000
+           ydqB:    4 vs   4.2  z=-0.20  p=1.0000
+           qBqB:    7 vs   6.6  z= 0.26  p=1.0000
+           oqoq:    7 vs   7.0  z=-0.03  p=1.0000
+           qoqo:    4 vs   4.1  z=-0.05  p=1.0000
+           dqBq:    4 vs   6.3  z=-1.60  p=0.1684
+            qBq:   23 vs  26.0  z=-2.10  p=0.0720
+            BqB:   18 vs  14.4  z= 1.94  p=0.0580
+            oqo:   26 vs  25.8  z= 0.10  p=1.0000
+            qdq:   21 vs  21.6  z=-0.27  p=0.8390
+       repeat 4:  215 vs 209.8  z= 0.56  p=0.5868
+    same pair 4:   55 vs  41.5  z= 2.35  p=0.0230
+       repeat 5:  144 vs 155.9  z=-1.32  p=0.2086
+    same pair 5:   32 vs  32.3  z=-0.06  p=1.0000
+       repeat 6:  130 vs 115.3  z= 1.75  p=0.0846
+    same pair 6:   27 vs  23.6  z= 0.69  p=0.5470
+       repeat 7:   92 vs  95.3  z=-0.42  p=0.7026
+    same pair 7:   14 vs  21.1  z=-1.54  p=0.1350
+       repeat 8:   65 vs  77.3  z=-1.67  p=0.1004
+    same pair 8:   10 vs  16.2  z=-1.48  p=0.1536
+       repeat 9:   72 vs  63.3  z= 1.24  p=0.2332
+    same pair 9:   16 vs  13.2  z= 0.70  p=0.5398
+      repeat 10:   39 vs  49.4  z=-1.68  p=0.1044
+   same pair 10:   10 vs  11.3  z=-0.36  p=0.7796
+max-statistic tail fraction over all diagnostics 0.3402
+
+### spatial.py
+thirds
+0   9512  1.37/ 1.33 z  0.4  4.29/ 4.20 z  0.5
+1  14094  1.14/ 1.12 z  0.3  3.76/ 3.66 z  0.7
+2   9512  1.24/ 1.08 z  1.7  3.75/ 3.59 z  0.9
+3  13546  1.23/ 1.12 z  1.3  4.09/ 3.65 z  2.9
+4  20560  1.25/ 1.18 z  1.2  3.83/ 3.60 z  2.1
+5  13546  1.04/ 1.12 z -0.9  3.72/ 3.62 z  0.7
+6   9512  1.27/ 1.08 z  1.9  4.22/ 3.59 z  3.6
+7  14094  1.18/ 1.11 z  0.9  3.90/ 3.62 z  1.9
+8   9512  1.22/ 1.17 z  0.5  4.27/ 3.86 z  2.5
+offset
+0   9129  1.10/ 1.03 z  0.6  4.12/ 3.65 z  2.4
+1   5358  1.42/ 1.06 z  2.6  4.01/ 3.55 z  1.8
+2   7077  0.99/ 1.11 z -1.0  3.91/ 3.53 z  1.8
+3   8877  1.26/ 1.10 z  1.5  4.24/ 3.65 z  3.0
+4  10670  1.26/ 1.20 z  0.5  3.89/ 3.53 z  2.0
+5  12294  1.23/ 1.15 z  0.8  4.04/ 3.81 z  1.4
+6  13504  1.40/ 1.32 z  1.0  4.08/ 4.03 z  0.4
+7  11817  1.30/ 1.16 z  1.6  4.05/ 3.81 z  1.5
+8   9830  1.25/ 1.21 z  0.4  3.88/ 3.55 z  1.9
+9   7842  0.91/ 1.10 z -1.7  3.80/ 3.65 z  0.8
+10   6005  1.18/ 1.12 z  0.5  3.45/ 3.53 z -0.4
+11   4394  1.14/ 1.06 z  0.5  3.85/ 3.56 z  1.1
+12   7091  1.09/ 1.03 z  0.5  3.62/ 3.66 z -0.2
+forward
+0      0  0.00/ 0.00 z  0.0  0.00/ 0.00 z  0.0
+1   6909  1.49/ 1.10 z  3.5  4.13/ 3.60 z  2.6
+2  14655  1.33/ 1.17 z  1.9  4.11/ 3.55 z  3.9
+3  19718  1.20/ 1.15 z  0.8  4.02/ 3.71 z  2.4
+4  21395  1.29/ 1.16 z  2.0  4.13/ 3.82 z  2.5
+5  18858  1.14/ 1.20 z -0.9  3.61/ 3.61 z -0.0
+6  13799  1.05/ 1.07 z -0.2  3.89/ 3.68 z  1.4
+7   8752  1.10/ 1.11 z -0.1  3.94/ 3.70 z  1.3
+8   4878  1.05/ 1.06 z -0.1  3.96/ 3.74 z  0.8
+9   2390  1.05/ 1.04 z  0.0  3.56/ 3.73 z -0.5
+10   2534  1.34/ 1.24 z  0.5  3.75/ 3.96 z -0.6
+backward
+0      0  0.00/ 0.00 z  0.0  0.00/ 0.00 z  0.0
+1   6909  1.33/ 1.10 z  2.1  3.72/ 3.60 z  0.6
+2  14655  1.17/ 1.17 z  0.0  3.77/ 3.55 z  1.6
+3  19718  1.27/ 1.15 z  1.7  3.99/ 3.72 z  2.2
+4  21395  1.26/ 1.17 z  1.3  3.83/ 3.82 z  0.1
+5  18858  1.20/ 1.20 z -0.1  3.86/ 3.61 z  1.8
+6  13799  1.05/ 1.06 z -0.1  4.20/ 3.68 z  3.5
+7   8752  1.27/ 1.11 z  1.5  4.11/ 3.69 z  2.2
+8   4878  1.19/ 1.06 z  0.9  3.77/ 3.74 z  0.1
+9   2390  1.00/ 1.04 z -0.2  4.56/ 3.71 z  2.3
+10   2534  1.22/ 1.25 z -0.1  4.89/ 3.98 z  2.6
+halves
+0  24930  1.36/ 1.24 z  2.0  4.07/ 3.93 z  1.4
+1  28514  1.14/ 1.09 z  0.9  3.74/ 3.61 z  1.2
+2  28162  1.18/ 1.09 z  1.6  4.16/ 3.61 z  5.3
+3  32282  1.19/ 1.17 z  0.3  3.86/ 3.65 z  2.3
+[46] [45] [0.00039059 0.00423122] [0.44450433 2.63013271]
+[22, 23, 24] [33, 34, 35] [0.00105385 0.00248816] [1.53261641 2.09909698]
+[6] [2] [0.00031539 0.00462574] [0.21066612 1.73820063]

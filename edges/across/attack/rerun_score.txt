@@ -1,0 +1,18 @@
+IT ALL plant pages   pairs 425 pages 73 sheets 31 S +0.172 [+0.075,+0.279] | gap +0.211 [+0.09,+0.33] turn +0.091 [-0.01,+0.18] leftblock -0.002 rightblock -0.041 | gap one row off -0.079, gap minus that +0.290 [+0.17,+0.42]
+IT scribe 1          pairs 316 pages 57 sheets 22 S +0.185 [+0.075,+0.302] | gap +0.212 [+0.07,+0.34] turn +0.106 [-0.01,+0.21] leftblock +0.027 rightblock -0.079 | gap one row off -0.054, gap minus that +0.266 [+0.10,+0.41]
+IT scribe 2          pairs 77 pages 10 sheets 5 S +0.086 [-0.069,+0.467] | gap +0.230 [-0.13,+0.59] turn +0.010 [-0.15,+0.12] leftblock +0.023 rightblock +0.044 | gap one row off -0.119, gap minus that +0.349 [+0.04,+0.89]
+IT scribe 3 too few 5
+IT scribe 5          pairs 27 pages 4 sheets 2 S +0.239 [+0.239,+0.262] | gap +0.072 [+0.02,+0.07] turn +0.131 [+0.13,+0.27] leftblock -0.357 rightblock +0.082 | gap one row off -0.346, gap minus that +0.418 [+0.37,+0.42]
+IT scribe 23         pairs 82 pages 12 sheets 7 S +0.112 [-0.038,+0.560] | gap +0.241 [-0.09,+0.60] turn +0.017 [-0.14,+0.14] leftblock -0.010 rightblock +0.042 | gap one row off -0.118, gap minus that +0.358 [+0.08,+0.88]
+IT right-hand pages  pairs 210 pages 39 sheets 27 S +0.158 [+0.052,+0.278] | gap +0.282 [+0.13,+0.43] turn +0.103 [-0.03,+0.24] leftblock +0.064 rightblock +0.005 | gap one row off -0.101, gap minus that +0.383 [+0.20,+0.56]
+IT left-hand pages   pairs 215 pages 34 sheets 25 S +0.184 [+0.040,+0.339] | gap +0.125 [-0.02,+0.26] turn +0.079 [-0.10,+0.23] leftblock -0.066 rightblock -0.098 | gap one row off -0.060, gap minus that +0.186 [+0.02,+0.35]
+IT other sections    pairs 44 pages 4 sheets 3 S +0.014 [-0.030,+0.263] | gap +0.353 [-0.07,+0.93] turn -0.062 [-0.27,+0.00] leftblock +0.141 rightblock +0.122 | gap one row off +0.058, gap minus that +0.296 [+0.19,+0.80]
+ZL ALL plant pages   pairs 352 pages 69 sheets 29 S +0.199 [+0.097,+0.316] | gap +0.236 [+0.14,+0.34] turn +0.073 [-0.03,+0.17] leftblock -0.017 rightblock -0.071 | gap one row off -0.110, gap minus that +0.345 [+0.23,+0.47]
+ZL scribe 1          pairs 267 pages 55 sheets 22 S +0.209 [+0.083,+0.341] | gap +0.262 [+0.17,+0.35] turn +0.054 [-0.05,+0.18] leftblock -0.007 rightblock -0.093 | gap one row off -0.106, gap minus that +0.368 [+0.26,+0.48]
+ZL scribe 2          pairs 58 pages 9 sheets 4 S +0.123 [-0.013,+0.520] | gap +0.203 [-0.25,+0.58] turn +0.153 [-0.10,+0.29] leftblock +0.061 rightblock +0.050 | gap one row off -0.073, gap minus that +0.275 [-0.10,+0.90]
+ZL scribe 3 too few 4
+ZL scribe 5          pairs 23 pages 4 sheets 2 S +0.293 [+0.293,+0.330] | gap -0.083 [-0.19,-0.08] turn +0.111 [+0.11,+0.30] leftblock -0.379 rightblock -0.179 | gap one row off -0.312, gap minus that +0.229 [+0.11,+0.23]
+ZL scribe 23         pairs 62 pages 10 sheets 5 S +0.134 [+0.011,+0.480] | gap +0.199 [-0.22,+0.51] turn +0.155 [-0.10,+0.29] leftblock +0.038 rightblock +0.048 | gap one row off -0.083, gap minus that +0.282 [-0.07,+0.89]
+ZL right-hand pages  pairs 170 pages 36 sheets 25 S +0.242 [+0.153,+0.344] | gap +0.280 [+0.17,+0.40] turn +0.138 [-0.01,+0.29] leftblock +0.044 rightblock -0.111 | gap one row off -0.115, gap minus that +0.394 [+0.27,+0.53]
+ZL left-hand pages   pairs 182 pages 33 sheets 24 S +0.146 [-0.008,+0.323] | gap +0.181 [+0.06,+0.31] turn +0.016 [-0.15,+0.19] leftblock -0.075 rightblock -0.020 | gap one row off -0.110, gap minus that +0.291 [+0.14,+0.47]
+ZL other sections    pairs 46 pages 5 sheets 4 S +0.118 [-0.144,+0.447] | gap +0.290 [+0.00,+0.62] turn -0.133 [-0.59,+0.20] leftblock +0.050 rightblock -0.128 | gap one row off +0.053, gap minus that +0.237 [+0.16,+0.30]

@@ -1,0 +1,5 @@
+exec(open("levels/spread.py",encoding="utf8").read().split('A_,B_=sty("A")')[0])
+I="italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento.txt"; I2="italianmed_libro_dei_colori_sec15.txt"; L="latin_platearius_practica.txt"; C="castilian_sevillana_medicina.txt"
+pr("Italian herbs / Italian colours",book(I,11300),book(I2,21700)); pr("Italian / Castilian",book(I,11300),book(C,21700)); pr("Latin / Italian",book("latin_herbarium_egerton747.txt",11300),book(I,21700)); pr("Latin / Castilian",book("latin_herbarium_egerton747.txt",11300),book(C,21700))
+g=norm(open("data/raw/rt2026/lm_german.txt",encoding="utf8").read())[:21700]; pr("Latin / German",book("latin_herbarium_egerton747.txt",11300),[g[i:i+170] for i in range(0,21700,170)])
+pr("Voynich A plants / B plants",[[w for l in Lx for w in l[0]] for nn,Lx in PG if (meta.get(nn) or {}).get("L")=="A" and (meta.get(nn) or {}).get("I")=="H"],[[w for l in Lx for w in l[0]] for nn,Lx in PG if (meta.get(nn) or {}).get("L")=="B" and (meta.get(nn) or {}).get("I")=="H"])

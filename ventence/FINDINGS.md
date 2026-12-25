@@ -1,0 +1,6 @@
+# Varagraphs (first called ventences): how long does the spelling recipe hold? (2026-12-24, not attacked)
+The user's word for the stretch over which the spelling stays about the same.
+1. **Length: not pinned down.** The drifting part halves over 4.6 lines for scribe 2 [2.0, 15.5] and 5.6 for scribe 3 [2.8, 17.2]; scribe 1 gives no usable answer. The preset mark (range narrower than a factor 4) is missed, so it is not used to cut the book. Pages are used instead.
+2. **Several layers.** Fading over the first ten lines or so; closest lines more alike inside a paragraph than across its edge (1-2 lines apart: 1.69/1.06, 1.44/0.91, 1.02/0.71); a part that holds for the page and drops at the turn (1.36 to 0.61, 1.04 to 0.68, 0.72 to 0.36).
+3. **Wheel turning one notch per line:** no rhythm found; the Voynich score is ordinary among non-wheels (beaten by 0.85, 0.27, 0.46 of them). Smoothly turning wheels of 7, 12 or 20 lines were found in 92 to 100% of fakes when they carried all of the likeness. Wheels with unrelated notches are mostly missed by this score, but they leave neighbouring lines unalike, and in the Voynich neighbouring lines are as alike as words on one line. Not covered: a weak wheel on top of drift, or one turned per word, per paragraph or irregularly.
+The tests were amended twice after the first curves were seen (PROTOCOL.md).

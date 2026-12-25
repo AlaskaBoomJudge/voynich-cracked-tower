@@ -1,0 +1,20 @@
+2+3          real borders: S 4.7 D 2.0 S-D 2.7 cliff 0.58 fade 0.55 | slid borders: S-D median 0.5 cliff median 0.13, 95% below 0.39; share at or above real: S-D 0.003 cliff 0.004; fade median 0.86
+2            real borders: S 4.3 D 1.5 S-D 2.8 cliff 0.65 fade 0.49 | slid borders: S-D median 0.6 cliff median 0.18, 95% below 0.47; share at or above real: S-D 0.005 cliff 0.007; fade median 0.89
+3            real borders: S 5.0 D 2.3 S-D 2.7 cliff 0.54 fade 0.63 | slid borders: S-D median 0.6 cliff median 0.14, 95% below 0.47; share at or above real: S-D 0.019 cliff 0.019; fade median 0.86
+stars        real borders: S 5.0 D 3.2 S-D 1.8 cliff 0.36 fade 0.64 | slid borders: S-D median -0.4 cliff median -0.09, 95% below 0.31; share at or above real: S-D 0.026 cliff 0.026; fade median 0.86
+bath         real borders: S 4.5 D 0.3 S-D 4.3 cliff 0.94 fade 0.60 | slid borders: S-D median 0.0 cliff median 0.00, 95% below 0.44; share at or above real: S-D 0.008 cliff 0.008; fade median 0.82
+1            real borders: S 3.3 D 4.2 S-D -0.9 cliff -0.27 fade 0.48 | slid borders: S-D median -1.6 cliff median -0.60, 95% below 0.26; share at or above real: S-D 0.296 cliff 0.297; fade median 1.15
+Latin ch/pg  real borders: S 1.8 D -0.6 S-D 2.4 cliff 1.33 fade 0.88 | slid borders: S-D median -0.1 cliff median -0.04, 95% below 0.67; share at or above real: S-D 0.000 cliff 0.000; fade median 1.03
+Seville ch/pg real borders: S 4.2 D 0.7 S-D 3.4 cliff 0.82 fade 0.54 | slid borders: S-D median 0.5 cliff median 0.17, 95% below 0.49; share at or above real: S-D 0.000 cliff 0.000; fade median 0.94
+Seville run on real borders: S 3.7 D 2.6 S-D 1.1 cliff 0.29 fade 0.94 | slid borders: S-D median 0.8 cliff median 0.24, 95% below 0.50; share at or above real: S-D 0.351 cliff 0.388; fade median 0.84
+run-on books, 25 starts each: cliff at or above 0.58 | and fade 0.42 to 0.78
+latin_herbarium_egerton747        run on             cliff median 0.66, >=.58: 0.56, fade median 1.08, in .42-.78 0.00, both cliff .35-.93 and fade 0.00, S 1.3
+latin_herbarium_egerton747        chapter per page   cliff median 1.14, >=.58: 0.80, fade median 1.10, in .42-.78 0.00, both cliff .35-.93 and fade 0.00, S 1.2
+castilian_lilio_medicina_gordoni  run on             cliff median 0.28, >=.58: 0.08, fade median 0.93, in .42-.78 0.20, both cliff .35-.93 and fade 0.00, S 2.0
+castilian_lilio_medicina_gordoni  chapter per page   cliff median 1.04, >=.58: 0.76, fade median 0.76, in .42-.78 0.52, both cliff .35-.93 and fade 0.24, S 2.9
+castilian_sevillana_medicina      run on             cliff median 0.22, >=.58: 0.00, fade median 0.81, in .42-.78 0.40, both cliff .35-.93 and fade 0.12, S 3.1
+castilian_sevillana_medicina      chapter per page   cliff median 0.87, >=.58: 1.00, fade median 0.73, in .42-.78 0.72, both cliff .35-.93 and fade 0.52, S 3.9
+latin_trotula                     run on             cliff median 0.44, >=.58: 0.24, fade median 0.82, in .42-.78 0.36, both cliff .35-.93 and fade 0.24, S 1.3
+latin_trotula                     chapter per page   cliff median 0.76, >=.58: 0.80, fade median 0.73, in .42-.78 0.68, both cliff .35-.93 and fade 0.48, S 1.5
+italianmed_crescenzi_libro_sesto  run on             cliff median 0.43, >=.58: 0.44, fade median 1.00, in .42-.78 0.08, both cliff .35-.93 and fade 0.00, S 1.0
+italianmed_crescenzi_libro_sesto  chapter per page   cliff median 1.60, >=.58: 1.00, fade median 0.97, in .42-.78 0.24, both cliff .35-.93 and fade 0.00, S 0.8

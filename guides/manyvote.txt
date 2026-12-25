@@ -1,0 +1,54 @@
+words with a group: {'Latin': 220, 'Italian': 220, 'German': 219, 'Spanish': 220, 'English': 218, 'Hungarian': 218, 'Finnish': 220, 'Turkish': 220, 'Hebrew': 220, 'Korean': 220}
+{'god': 'God/Lord', 'earth': 'place', 'in': 'in/to/from/with', 'heauen': 'place', 'of': 'in/to/from/with', 'was': 'be', 'face': 'body', 'upon': 'in/to/from/with', 'let': 'that/because/if/as', 'there': 'not', 'said': 'say', 'that': 'who/what', 'it': 'that/because/if/as', 'good': 'thing', 'saw': 'that/because/if/as', 'were': 'be', 'called': 'thing', 'day': 'time', 'a': 'that/because/if/as', 'be': 'not', 'from': 'in/to/from/with', 'which': 'who/what', 'so': 'that/because/if/as', 'made': 'do/come/give', 'place': 'place'}
+
+hidden German
+  Latin      right group 26% (luck 9, 99th 15) | evened 28% (luck 8, 99th 15) | lead 0.51
+  Italian    right group 28% (luck 9, 99th 16) | evened 28% (luck 7, 99th 13) | lead 0.41
+  Spanish    right group 19% (luck 10, 99th 17) | evened 14% (luck 7, 99th 13) | lead 0.31
+  English    right group 43% (luck 11, 99th 18) | evened 41% (luck 9, 99th 16) | lead 0.48
+  Hungarian  right group 31% (luck 9, 99th 16) | evened 29% (luck 8, 99th 14) | lead 0.42
+  Finnish    right group 37% (luck 9, 99th 16) | evened 38% (luck 8, 99th 15) | lead 0.45
+  Turkish    right group 10% (luck 7, 99th 13) | evened 10% (luck 6, 99th 12) | lead 0.36
+  Hebrew     right group 6% (luck 8, 99th 14) | evened 5% (luck 7, 99th 12) | lead 0.29
+  Korean     right group 13% (luck 9, 99th 15) | evened 8% (luck 7, 99th 12) | lead 0.29
+  ALL VOTING right group 53% (luck 13, 99th 19) | evened 52% (luck 11, 99th 18) | lead 0.22
+     und:and/but/so da:that/because/if/as er:he/they/his zu:in/to/from/with sie:he/they/his nicht:you aber:and/but/so ist:be ihr:you sprach:say ihm:I/we uon:in/to/from/with in:in/to/from/with ihn:he/they/his ich:I/we auf:in/to/from/with denn:and/but/so sich:he/they/his wird:be ihnen:people/names euch:God/Lord du:you mit:in/to/from/with iesus:people/names so:that/because/if/as was:who/what an:he/they/his werden:people/names sein:he/they/his wie:that/because/if/as auch:that/because/if/as aus:people/names sprachen:say seine:people/names war:people/names
+
+hidden German, words shuffled
+  Latin      right group 10% (luck 8, 99th 13) | evened 11% (luck 7, 99th 13) | lead 0.29
+  Italian    right group 9% (luck 9, 99th 14) | evened 6% (luck 6, 99th 12) | lead 0.23
+  Spanish    right group 9% (luck 7, 99th 13) | evened 6% (luck 6, 99th 11) | lead 0.24
+  English    right group 9% (luck 8, 99th 14) | evened 5% (luck 6, 99th 11) | lead 0.24
+  Hungarian  right group 12% (luck 8, 99th 13) | evened 10% (luck 6, 99th 12) | lead 0.26
+  Finnish    right group 14% (luck 8, 99th 14) | evened 9% (luck 7, 99th 14) | lead 0.25
+  Turkish    right group 8% (luck 7, 99th 13) | evened 8% (luck 6, 99th 11) | lead 0.24
+  Hebrew     right group 10% (luck 8, 99th 14) | evened 6% (luck 7, 99th 13) | lead 0.24
+  Korean     right group 9% (luck 8, 99th 13) | evened 6% (luck 6, 99th 10) | lead 0.26
+  ALL VOTING right group 17% (luck 10, 99th 16) | evened 12% (luck 8, 99th 14) | lead 0.15
+     und:he/they/his da:people/names er:people/names zu:he/they/his sie:people/names nicht:people/names aber:people/names ist:he/they/his ihr:people/names sprach:people/names ihm:people/names uon:people/names in:people/names ihn:people/names ich:people/names auf:people/names denn:place sich:people/names wird:people/names ihnen:people/names euch:people/names du:people/names mit:in/to/from/with iesus:people/names so:people/names was:people/names an:in/to/from/with werden:people/names sein:people/names wie:in/to/from/with auch:be aus:in/to/from/with sprachen:people/names seine:people/names war:people/names
+
+hidden Italian
+  Latin      right group 20% (luck 10, 99th 17) | evened 20% (luck 10, 99th 16) | lead 0.40
+  German     right group 28% (luck 11, 99th 17) | evened 27% (luck 9, 99th 15) | lead 0.41
+  Spanish    right group 32% (luck 10, 99th 16) | evened 32% (luck 9, 99th 16) | lead 0.43
+  English    right group 25% (luck 9, 99th 15) | evened 25% (luck 8, 99th 14) | lead 0.39
+  Hungarian  right group 9% (luck 8, 99th 14) | evened 10% (luck 7, 99th 14) | lead 0.36
+  Finnish    right group 20% (luck 8, 99th 14) | evened 18% (luck 8, 99th 13) | lead 0.41
+  Turkish    right group 15% (luck 9, 99th 15) | evened 13% (luck 8, 99th 14) | lead 0.35
+  Hebrew     right group 15% (luck 9, 99th 14) | evened 11% (luck 7, 99th 13) | lead 0.29
+  Korean     right group 15% (luck 7, 99th 13) | evened 14% (luck 6, 99th 12) | lead 0.29
+  ALL VOTING right group 40% (luck 13, 99th 19) | evened 41% (luck 10, 99th 16) | lead 0.20
+     e:and/but/so di:in/to/from/with che:in/to/from/with a:in/to/from/with non:he/they/his in:in/to/from/with si:do/come/give per:that/because/if/as loro:he/they/his ma:and/but/so gesu:people/names del:people/names con:in/to/from/with perche:that/because/if/as disse:say se:that/because/if/as da:in/to/from/with egli:God/Lord ui:I/we figlio:people/names nel:in/to/from/with ed:that/because/if/as allora:that/because/if/as dei:in/to/from/with uoi:people/names ne:I/we al:in/to/from/with dio:place della:in/to/from/with uomo:God/Lord chi:people/names come:that/because/if/as lui:he/they/his io:who/what era:people/names anche:in/to/from/with
+
+hidden Italian, words shuffled
+  Latin      right group 10% (luck 8, 99th 14) | evened 8% (luck 7, 99th 13) | lead 0.28
+  German     right group 9% (luck 8, 99th 14) | evened 3% (luck 6, 99th 11) | lead 0.25
+  Spanish    right group 7% (luck 8, 99th 14) | evened 6% (luck 6, 99th 10) | lead 0.24
+  English    right group 10% (luck 8, 99th 14) | evened 3% (luck 6, 99th 10) | lead 0.24
+  Hungarian  right group 12% (luck 8, 99th 14) | evened 8% (luck 7, 99th 13) | lead 0.25
+  Finnish    right group 8% (luck 9, 99th 14) | evened 7% (luck 7, 99th 12) | lead 0.25
+  Turkish    right group 9% (luck 8, 99th 14) | evened 6% (luck 7, 99th 12) | lead 0.25
+  Hebrew     right group 7% (luck 8, 99th 13) | evened 5% (luck 6, 99th 11) | lead 0.23
+  Korean     right group 10% (luck 8, 99th 14) | evened 8% (luck 7, 99th 12) | lead 0.26
+  ALL VOTING right group 12% (luck 11, 99th 16) | evened 9% (luck 7, 99th 13) | lead 0.14
+     e:he/they/his di:in/to/from/with che:people/names a:people/names non:people/names in:people/names si:people/names per:people/names loro:in/to/from/with ma:people/names gesu:people/names del:people/names con:people/names perche:people/names disse:people/names se:people/names da:that/because/if/as egli:in/to/from/with ui:people/names figlio:be nel:in/to/from/with ed:be allora:in/to/from/with dei:people/names uoi:people/names ne:he/they/his al:people/names dio:people/names della:place uomo:people/names chi:people/names come:in/to/from/with lui:in/to/from/with io:people/names era:people/names anche:he/they/his

@@ -1,0 +1,10 @@
+IT scribe 1: lines 1470 | A rhyme z -1.3 (2) | A2 2.5 at 2, next word 7.7
+    B two groups explain 0.37: ends ['slrndm', 'yo'] starts ['yaScoCds', 'krtlq'] rows [[0.91, 0.09], [0.71, 0.29]]
+    D first words [ 0.9 -0.7] second [0.2 0.9] third [-0.2  1.5] last [0.8 0.9]
+IT scribe 23: lines 2397 | A rhyme z 1.2 (0) | A2 5.7 at 2, next word 13.1
+    B two groups explain 0.53: ends ['rnsm', 'ydloe'] starts ['oCyaSec', 'qdlspktrf'] rows [[0.87, 0.13], [0.46, 0.54]]
+    D first words [ 3.1 -0.6] second [ 1.1 -0.1] third [-1.1 -0.8] last [-0.6  2.3]
+IT scribe 2: lines 1213 | A rhyme z 1.8 (0) | A2 2.9 at 10, next word 6.8
+    B two groups explain 0.55: ends ['ydo', 'rnlsm'] starts ['oCyaSck', 'qdlsptr'] rows [[0.42, 0.58], [0.83, 0.17]]
+IT scribe 3: lines 1184 | A rhyme z -1.3 (3) | A2 3.7 at 2, next word 9.2
+    B two groups explain 0.52: ends ['yldo', 'rmns'] starts ['dtskqrpl', 'CSocya'] rows [[0.53, 0.47], [0.14, 0.86]]

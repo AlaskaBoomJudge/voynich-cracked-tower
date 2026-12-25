@@ -1,0 +1,6 @@
+ZL middle = whole word: cases 11730; made by the middle word, topic removed: LR-FF +1.08 [+0.89,+1.28]   LR+FF-2LF +0.76 [+0.59,+0.93]
+ZL middle = first2+last2: cases 13195; made by the middle word, topic removed: LR-FF +0.92 [+0.74,+1.10]   LR+FF-2LF +0.61 [+0.49,+0.74]
+ZL middle = first+last: cases 14088; made by the middle word, topic removed: LR-FF +0.64 [+0.47,+0.82]   LR+FF-2LF +0.39 [+0.30,+0.48]
+IT middle = whole word: cases 11258; made by the middle word, topic removed: LR-FF +1.25 [+1.03,+1.45]   LR+FF-2LF +0.81 [+0.63,+0.97]
+IT middle = first2+last2: cases 12804; made by the middle word, topic removed: LR-FF +1.01 [+0.83,+1.17]   LR+FF-2LF +0.70 [+0.58,+0.82]
+IT middle = first+last: cases 13694; made by the middle word, topic removed: LR-FF +0.71 [+0.54,+0.88]   LR+FF-2LF +0.44 [+0.34,+0.53]

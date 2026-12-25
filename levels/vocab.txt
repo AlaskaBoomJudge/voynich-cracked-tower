@@ -1,0 +1,36 @@
+all of B: 23182 words, 4878 different
+text                                                       words  different  once  top-ten%  length
+castilian_libros_saber_astronomia                          21700     1541    603      27     4.4
+gospels English                                            21700     1982    813      26     4.1
+castilian_macer_herbolario_1518                            21700     2191   1037      26     4.8
+castilian_lapidario_alfonso_x                              21700     2263   1139      30     4.3
+VOYNICH B scribe 2                                         10841     2471   1679      18     4.5
+castilian_sevillana_medicina                               21700     2609   1329      31     4.4
+gospels German                                             21700     2730   1289      23     4.5
+gospels Spanish                                            21700     3076   1621      29     4.3
+castilian_picatrix                                         21700     3278   1859      24     4.6
+castilian_compendio_medicina_gomez_salamanca               21700     3295   1799      27     4.5
+VOYNICH A, all                                             11337     3311   2304      16     4.2
+castilian_lilio_medicina_gordonio                          21700     3373   1798      23     4.9
+gospels Italian                                            21700     3462   1876      21     4.5
+castilian_chirino_espejo_menor_dano_medicina               21700     3486   2049      26     4.6
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento 21700     3581   2094      26     4.5
+italianmed_libro_dei_colori_sec15                          21700     3632   2346      28     4.1
+castilian_medicina_tratados_menores                        21700     4119   2461      30     4.4
+latin_herbarium_egerton747                                 21700     4488   2470      22     5.8
+gospels Latin                                              21700     4553   2485      21     5.3
+VOYNICH B, all                                             21700     4633   3159      15     4.6
+VOYNICH B scribes 2+3                                      21700     4645   3160      15     4.6
+gospels Finnish                                            21700     4980   2816      21     5.9
+latin_platearius_practica                                  21700     4990   2759      20     5.8
+gospels Hungarian                                          21700     5013   3096      28     5.0
+latin_michael_scot_liber_introductorius                    21700     5129   3150      21     5.3
+FAKE self-copying                                          21700     5253   3194      17     5.5
+gospels Hebrew                                             21700     5260   2884      15     3.9
+german_lm                                                  21700     5375   3502      17     5.1
+latin_torrella_imaginibus_astrologicis                     21700     5791   3492      15     6.1
+gospels Turkish                                            21700     5908   3246      10     6.1
+latin_bacon_secretum_secretorum                            21700     6132   3735      21     5.7
+oldturkish_dede_korkut                                     21700     6177   3716       9     5.5
+gospels Korean                                             21700     6511   3666       9     6.7
+latin_aegidius_corboliensis_medicaminum                    21700     7836   4841      11     6.0

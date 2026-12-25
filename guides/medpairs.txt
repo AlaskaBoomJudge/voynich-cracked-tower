@@ -1,0 +1,12 @@
+castilian_chirino_espejo_menor_dano_medicina agreed 64 right 44 
+   true spelling not in guide list: [('medecina', 'sangre'), ('nin', 'y'), ('onde', 'como'), ('delo', 'fasta'), ('yo', 'tu'), ('quel', 'enel'), ('cetera', 'seca'), ('obras', 'senales'), ('rrazon', 'tierra'), ('mesmo', 'mismo'), ('sigue', 'faze'), ('asy', 'asi'), ('syn', 'sin'), ('pueden', 'deuen')] 
+   in guide list: [('sy', 'si'), ('como', 'commo'), ('segun', 'quando'), ('quando', 'sy'), ('asi', 'assi'), ('conuiene', 'ay')]
+castilian_lapidario_alfonso_x agreed 43 right 25 
+   true spelling not in guide list: [('obras', 'altura'), ('tierra', 'agua'), ('seca', 'menudos'), ('guisa', 'humor'), ('propriedat', 'uirtud'), ('grand', 'grande'), ('pora', 'para'), ('aries', 'dentro'), ('tauro', 'fuera')] 
+   in guide list: [('la', 'el'), ('el', 'la'), ('dela', 'del'), ('si', 'sy'), ('otra', 'otro'), ('assi', 'asi'), ('sus', 'ell'), ('sobre', 'contra'), ('qual', 'alguna')]
+latin_herbarium_egerton747 agreed 24 right 18 
+   true spelling not in guide list: [('gradu', 'parte'), ('secundo', 'ea'), ('nota', 'ita'), ('ponatur', 'luna'), ('tertio', 'omni')] 
+   in guide list: [('habet', 'sunt')]
+latin_platearius_practica agreed 34 right 26 
+   true spelling not in guide list: [('signa', 'esse'), ('notandum', 'nota'), ('decoccionis', 'decoctionis'), ('bulliant', 'ponatur'), ('fieri', 'uirtutem'), ('sirupus', 'puluis')] 
+   in guide list: [('sunt', 'dicitur'), ('causa', 'parte')]

@@ -1,0 +1,48 @@
+ZL 34367 windows 3550
+adjacency 214 vs 162.7 p+=0.0020
+line counts 214 vs 198.6 p+=0.0760
+kt same line pairs 16457 obs 59.01 expected 57.00 delta +2.01
+bench same line pairs 9472 obs 62.29 expected 58.58 delta +3.70
+d r/s vs y or later vs earlier 12.99 88.26
+kt r/s vs y or later vs earlier 36.87 70.32
+sh r/s vs y or later vs earlier 29.01 40.13
+Pliny 34367 windows 1585
+adjacency 42 vs 43.8 p+=0.5860
+line counts 42 vs 39.4 p+=0.3240
+kt same line pairs 16757 obs 52.09 expected 52.60 delta -0.52
+bench same line pairs 4475 obs 49.47 expected 49.64 delta -0.17
+d r/s vs y or later vs earlier 48.87 50.76
+kt r/s vs y or later vs earlier 67.05 65.70
+sh r/s vs y or later vs earlier 49.61 48.43
+Caesar 34367 windows 1517
+adjacency 46 vs 41.2 p+=0.2800
+line counts 46 vs 46.4 p+=0.5680
+kt same line pairs 17084 obs 52.56 expected 52.95 delta -0.40
+bench same line pairs 4290 obs 50.70 expected 50.38 delta +0.32
+d r/s vs y or later vs earlier 46.46 45.19
+kt r/s vs y or later vs earlier 67.34 65.47
+sh r/s vs y or later vs earlier 46.97 47.81
+cite1 34367 windows 1227
+adjacency 36 vs 36.0 p+=0.5280
+line counts 36 vs 35.2 p+=0.4620
+kt same line pairs 3246 obs 54.87 expected 53.42 delta +1.45
+bench same line pairs 17424 obs 60.91 expected 60.46 delta +0.45
+d r/s vs y or later vs earlier 26.48 29.50
+kt r/s vs y or later vs earlier 27.82 27.83
+sh r/s vs y or later vs earlier 32.75 33.04
+cite2 34367 windows 554
+adjacency 13 vs 8.0 p+=0.0900
+line counts 13 vs 14.9 p+=0.9680
+kt same line pairs 737 obs 57.94 expected 54.89 delta +3.05
+bench same line pairs 15987 obs 75.41 expected 74.48 delta +0.93
+d r/s vs y or later vs earlier 14.36 16.06
+kt r/s vs y or later vs earlier 15.73 17.56
+sh r/s vs y or later vs earlier 23.04 22.52
+cite3 34367 windows 1523
+adjacency 44 vs 37.6 p+=0.1760
+line counts 44 vs 36.5 p+=0.0420
+kt same line pairs 2675 obs 53.08 expected 52.52 delta +0.56
+bench same line pairs 21405 obs 61.74 expected 61.23 delta +0.51
+d r/s vs y or later vs earlier 24.67 29.90
+kt r/s vs y or later vs earlier 22.58 26.51
+sh r/s vs y or later vs earlier 31.56 32.35

@@ -1,0 +1,25 @@
+sample,letters,match,contrast,added,lo,hi,odds_ratio,orlo,orhi,sheets
+main,lkt,page pre role,aligned,12.268129,4.752001,21.36295,1.519567,1.008096,2.499973,16
+main,lkt,page pre role,blocked,8.21238,-9.683752,28.034362,1.394291,0.365768,5.057724,13
+main,lkt,page pre rest,aligned,3.186711,-1.422797,8.51731,6.556801,,,16
+main,lkt,page pre rest,blocked,10.752619,0.0,27.816327,,,,11
+main,lk,page pre role,aligned,9.012347,1.129008,18.292326,1.428923,0.975788,2.520356,16
+main,lk,page pre role,blocked,13.958447,-3.931815,32.52676,2.06712,0.655265,9.750882,13
+main,lk,page pre rest,aligned,0.547608,-6.793628,5.870166,2.146007,,,15
+main,lk,page pre rest,blocked,14.264028,0.0,34.450684,,,,10
+main,lt,page pre role,aligned,15.333677,1.985539,32.864155,2.112388,1.065902,4.730147,15
+main,lt,page pre role,blocked,-9.858524,-45.728649,29.187087,0.775358,,,12
+main,lt,page pre rest,aligned,6.654057,-0.722627,15.441521,12.414286,,,13
+main,lt,page pre rest,blocked,18.181818,0.0,50.0,,,,6
+main,kt,page pre role,aligned,10.048146,1.61341,17.815328,1.955423,1.157105,3.885115,16
+main,kt,page pre role,blocked,8.50689,-1.903174,22.328777,3.098953,,,13
+main,kt,page pre rest,aligned,14.137245,2.978475,23.157529,2.442523,1.158257,7.508971,16
+main,kt,page pre rest,blocked,0.63476,-36.111111,30.356228,,,,10
+expanded,lkt,page pre role,aligned,9.191976,1.852253,16.77786,1.201557,0.787904,1.801419,18
+expanded,lkt,page pre role,blocked,6.883451,-10.20856,28.850634,1.273313,0.368083,5.322019,16
+expanded,lkt,page pre rest,aligned,2.037513,-2.041074,5.627804,1.995064,0.513113,6.499528,18
+expanded,lkt,page pre rest,blocked,14.073395,0.0,30.149393,,,,12
+IT,lkt,page pre role,aligned,7.625581,-0.391878,16.463148,1.163089,0.728361,1.951413,19
+IT,lkt,page pre role,blocked,4.662552,-13.667954,26.682363,1.194224,0.402293,4.361402,17
+IT,lkt,page pre rest,aligned,1.28514,-3.077169,4.314453,2.213049,0.623068,12.808066,19
+IT,lkt,page pre rest,blocked,1.892576,-10.910366,13.580815,,,,12

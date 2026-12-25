@@ -1,0 +1,36 @@
+ZL1 Vergil   one letter one sign  tie 0.078 share 0.57 (null 0.33/0.35) beats null p<.05: theirs 0.90 fair 0.65 vowel agreement ends 0.85 starts 0.96
+ZL1 Vergil   merged at random     tie 0.103 share 0.48 (null 0.33/0.35) beats null p<.05: theirs 0.50 fair 0.30
+ZL1 Vergil   merged within kind   tie 0.099 share 0.45 (null 0.33/0.35) beats null p<.05: theirs 0.40 fair 0.25
+ZL1 Ovid     one letter one sign  tie 0.136 share 0.64 (null 0.33/0.36) beats null p<.05: theirs 0.85 fair 0.70 vowel agreement ends 0.86 starts 0.98
+ZL1 Ovid     merged at random     tie 0.184 share 0.51 (null 0.33/0.36) beats null p<.05: theirs 0.60 fair 0.45
+ZL1 Ovid     merged within kind   tie 0.238 share 0.62 (null 0.33/0.36) beats null p<.05: theirs 0.90 fair 0.80
+ZL1 Macer    one letter one sign  tie 0.397 share 0.83 (null 0.34/0.36) beats null p<.05: theirs 1.00 fair 1.00 vowel agreement ends 0.88 starts 0.93
+ZL1 Macer    merged at random     tie 0.268 share 0.57 (null 0.33/0.35) beats null p<.05: theirs 0.85 fair 0.75
+ZL1 Macer    merged within kind   tie 0.375 share 0.70 (null 0.34/0.36) beats null p<.05: theirs 0.90 fair 0.90
+ZL1 Aegidius one letter one sign  tie 0.152 share 0.78 (null 0.33/0.35) beats null p<.05: theirs 1.00 fair 0.95 vowel agreement ends 0.88 starts 0.93
+ZL1 Aegidius merged at random     tie 0.118 share 0.55 (null 0.33/0.36) beats null p<.05: theirs 0.65 fair 0.60
+ZL1 Aegidius merged within kind   tie 0.161 share 0.64 (null 0.33/0.35) beats null p<.05: theirs 0.95 fair 0.85
+ZL2 Vergil   one letter one sign  tie 0.061 share 0.54 (null 0.40/0.44) beats null p<.05: theirs 0.40 fair 0.10 vowel agreement ends 0.82 starts 0.92
+ZL2 Vergil   merged at random     tie 0.102 share 0.49 (null 0.40/0.44) beats null p<.05: theirs 0.25 fair 0.05
+ZL2 Vergil   merged within kind   tie 0.092 share 0.48 (null 0.39/0.44) beats null p<.05: theirs 0.20 fair 0.00
+ZL2 Ovid     one letter one sign  tie 0.138 share 0.72 (null 0.41/0.45) beats null p<.05: theirs 0.95 fair 0.60 vowel agreement ends 0.85 starts 0.98
+ZL2 Ovid     merged at random     tie 0.209 share 0.58 (null 0.40/0.45) beats null p<.05: theirs 0.45 fair 0.35
+ZL2 Ovid     merged within kind   tie 0.244 share 0.63 (null 0.40/0.46) beats null p<.05: theirs 0.55 fair 0.35
+ZL2 Macer    one letter one sign  tie 0.335 share 0.80 (null 0.42/0.47) beats null p<.05: theirs 0.95 fair 0.80 vowel agreement ends 0.88 starts 0.92
+ZL2 Macer    merged at random     tie 0.238 share 0.58 (null 0.40/0.46) beats null p<.05: theirs 0.50 fair 0.30
+ZL2 Macer    merged within kind   tie 0.341 share 0.72 (null 0.41/0.46) beats null p<.05: theirs 0.80 fair 0.75
+ZL2 Aegidius one letter one sign  tie 0.120 share 0.76 (null 0.41/0.44) beats null p<.05: theirs 0.80 fair 0.70 vowel agreement ends 0.87 starts 0.92
+ZL2 Aegidius merged at random     tie 0.100 share 0.50 (null 0.40/0.43) beats null p<.05: theirs 0.30 fair 0.05
+ZL2 Aegidius merged within kind   tie 0.147 share 0.67 (null 0.40/0.45) beats null p<.05: theirs 0.65 fair 0.60
+ZL3 Vergil   one letter one sign  tie 0.082 share 0.61 (null 0.38/0.41) beats null p<.05: theirs 0.65 fair 0.40 vowel agreement ends 0.82 starts 0.96
+ZL3 Vergil   merged at random     tie 0.100 share 0.48 (null 0.38/0.41) beats null p<.05: theirs 0.20 fair 0.10
+ZL3 Vergil   merged within kind   tie 0.116 share 0.50 (null 0.38/0.42) beats null p<.05: theirs 0.25 fair 0.15
+ZL3 Ovid     one letter one sign  tie 0.152 share 0.67 (null 0.39/0.42) beats null p<.05: theirs 0.80 fair 0.65 vowel agreement ends 0.84 starts 0.98
+ZL3 Ovid     merged at random     tie 0.173 share 0.59 (null 0.38/0.42) beats null p<.05: theirs 0.65 fair 0.40
+ZL3 Ovid     merged within kind   tie 0.229 share 0.58 (null 0.39/0.42) beats null p<.05: theirs 0.60 fair 0.50
+ZL3 Macer    one letter one sign  tie 0.399 share 0.82 (null 0.40/0.43) beats null p<.05: theirs 1.00 fair 0.95 vowel agreement ends 0.86 starts 0.92
+ZL3 Macer    merged at random     tie 0.236 share 0.55 (null 0.39/0.42) beats null p<.05: theirs 0.45 fair 0.30
+ZL3 Macer    merged within kind   tie 0.325 share 0.67 (null 0.39/0.43) beats null p<.05: theirs 0.75 fair 0.65
+ZL3 Aegidius one letter one sign  tie 0.124 share 0.75 (null 0.39/0.42) beats null p<.05: theirs 0.90 fair 0.70 vowel agreement ends 0.89 starts 0.92
+ZL3 Aegidius merged at random     tie 0.113 share 0.59 (null 0.38/0.42) beats null p<.05: theirs 0.50 fair 0.35
+ZL3 Aegidius merged within kind   tie 0.153 share 0.67 (null 0.39/0.41) beats null p<.05: theirs 0.90 fair 0.70

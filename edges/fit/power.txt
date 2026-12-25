@@ -1,0 +1,20 @@
+kind 3, splitting 50% where room allows: mean 0.345, range 0.273 to 0.398, found 100%
+kind 3, splitting 70% where room allows: mean 0.287, range 0.208 to 0.356, found 100%
+kind 3, splitting 100% where room allows: mean 0.063, range 0.019 to 0.135, found 10%
+salamanca cut to about 785 lines: r 0.035 (spread 0.030), found 5%
+paris412 cut to about 785 lines: r 0.033 (spread 0.029), found 5%
+vienna4135 cut to about 785 lines: r 0.036 (spread 0.028), found 5%
+kloster48 cut to about 785 lines: r 0.085 (spread 0.031), found 42%
+vienna2875 cut to about 785 lines: r 0.070 (spread 0.026), found 30%
+herne3093 cut to about 785 lines: r 0.106 (spread 0.029), found 78%
+frederick cut to about 785 lines: r 0.043 (spread 0.028), found 10%
+salamanca cut to about 2000 lines: r 0.040 (spread 0.015), found 15%
+paris412 cut to about 2000 lines: r 0.032 (spread 0.017), found 10%
+vienna4135 cut to about 2000 lines: r 0.039 (spread 0.017), found 28%
+kloster48 cut to about 2000 lines: r 0.083 (spread 0.014), found 100%
+vienna2875 cut to about 2000 lines: r 0.065 (spread 0.016), found 70%
+herne3093 cut to about 2000 lines: r 0.111 (spread 0.017), found 100%
+
+real	2m17.548s
+user	0m0.015s
+sys	0m0.000s

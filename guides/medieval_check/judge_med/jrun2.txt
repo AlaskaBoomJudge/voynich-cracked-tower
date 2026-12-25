@@ -1,0 +1,7 @@
+6 rows + 0
+[1m] Egerton spaces .1 then 70/15/15            4 of 89 = 4% (luck 1, 99th 4) right 1 | [('et~0', 'et'), ('et~2', 'atque'), ('e~0', 'si'), ('t~0', 'uero')]
+[3m] Egerton same, 10481 words                  5 of 75 = 7% (luck 1, 99th 5) right 2 | [('et~0', 'et'), ('in~0', 'in'), ('et~1', 'ut'), ('alii~0', 'aut'), ('aloes~0', 'dies')]
+[4m] Platearius spaces .1 then 70/15/15         13 of 89 = 15% (luck 2, 99th 6) right 8 | [('et~0', 'et'), ('ex~0', 'ex'), ('in~0', 'in'), ('uel~0', 'uel'), ('et~2', 'ut'), ('si~0', 'si'), ('t~0', 'tamen'), ('fit~0', 'fit'), ('uel~1', 'aut'), ('que~0', 'qui'), ('fuerit~0', 'fuerit'), ('uero~0', 'uero')]
+[5m] Crescenzi spaces .1 then 70/15/15          8 of 99 = 8% (luck 1, 99th 4) right 4 | [('e~0', 'e'), ('e~2', 'cioe'), ('o~0', 'o'), ('con~0', 'per'), ('per~0', 'da'), ('se~0', 'se'), ('quale~0', 'quale'), ('secco~0', 'sugo')]
+[6m] Chirino spaces .1 then 70/15/15            17 of 96 = 18% (luck 2, 99th 6) right 13 | [('e~0', 'e'), ('que~0', 'que'), ('de~0', 'de'), ('a~0', 'a'), ('e~2', 'y'), ('e~1', 'pero'), ('lo~0', 'lo'), ('los~0', 'los'), ('las~0', 'las'), ('n~0', 'despues'), ('qual~0', 'qual'), ('cosas~0', 'cosas')]
+[7m] Chirino same, 10481 words                  10 of 89 = 11% (luck 2, 99th 6) right 7 | [('e~0', 'e'), ('que~0', 'que'), ('de~0', 'de'), ('es~0', 'es'), ('non~0', 'no'), ('lo~0', 'lo'), ('los~0', 'los'), ('qual~0', 'qual'), ('los~1', 'sus'), ('non~1', 'quando')]

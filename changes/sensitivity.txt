@@ -1,0 +1,56 @@
+ZL False
+vocabulary [84, 83, 86]
+1 r to 2 l fold 0 rank 1 top l r olor
+2 l to 1 r fold 0 rank 1 top r cheor l
+1 r to 2 l fold 1 rank 1 top l r kain
+2 l to 1 r fold 1 rank 2 top l r tchey
+1 r to 2 l fold 2 rank 1 top l r ar
+2 l to 1 r fold 2 rank 2 top l r cheor
+1 r to 3 l fold 0 rank 1 top l r lkaiin
+3 l to 1 r fold 0 rank 2 top l r o
+1 r to 3 l fold 1 rank 3 top lor lkaiin l
+3 l to 1 r fold 1 rank 1 top r l chey
+1 r to 3 l fold 2 rank 1 top l lkaiin lkain
+3 l to 1 r fold 2 rank 2 top l r chey
+IT False
+vocabulary [89, 85, 88]
+1 r to 2 l fold 0 rank 27 top kor kar chol
+2 l to 1 r fold 0 rank 31 top an dy am
+1 r to 2 l fold 1 rank 8 top r or ar
+2 l to 1 r fold 1 rank 12 top d sol al
+1 r to 2 l fold 2 rank 20 top r kar kor
+2 l to 1 r fold 2 rank 20 top an d dy
+1 r to 3 l fold 0 rank 3 top raiin lkaiin l
+3 l to 1 r fold 0 rank 1 top r l cheo
+1 r to 3 l fold 1 rank 2 top lor l lkaiin
+3 l to 1 r fold 1 rank 1 top r l ckhy
+1 r to 3 l fold 2 rank 2 top lkaiin l lor
+3 l to 1 r fold 2 rank 1 top r l cheo
+RF False
+vocabulary [85, 86, 86]
+1 r to 2 l fold 0 rank 19 top kol kain r
+2 l to 1 r fold 0 rank 21 top dy ky an
+1 r to 2 l fold 1 rank 2 top shy l r
+2 l to 1 r fold 1 rank 5 top choky tor dor
+1 r to 2 l fold 2 rank 2 top r l kain
+2 l to 1 r fold 2 rank 4 top an dy dor
+1 r to 3 l fold 0 rank 1 top l dy lkain
+3 l to 1 r fold 0 rank 2 top l r choty
+1 r to 3 l fold 1 rank 1 top l lkaiin s
+3 l to 1 r fold 1 rank 1 top r chey tchey
+1 r to 3 l fold 2 rank 1 top l dy lkaiin
+3 l to 1 r fold 2 rank 1 top r l chy
+ZL True
+vocabulary [78, 79, 78]
+1 r to 2 l fold 0 rank 32 top tol kar kain
+2 l to 1 r fold 0 rank 24 top dy cthy ain
+1 r to 2 l fold 1 rank 19 top r kar ain
+2 l to 1 r fold 1 rank 13 top al choky ain
+1 r to 2 l fold 2 rank 36 top r kain kar
+2 l to 1 r fold 2 rank 20 top sar dy am
+1 r to 3 l fold 0 rank 7 top raiin lkeey kain
+3 l to 1 r fold 0 rank 6 top chey cthol chol
+1 r to 3 l fold 1 rank 1 top l lkaiin raiin
+3 l to 1 r fold 1 rank 1 top r tchey l
+1 r to 3 l fold 2 rank 1 top l raiin lkeey
+3 l to 1 r fold 2 rank 2 top l r chey

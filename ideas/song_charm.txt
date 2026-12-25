@@ -1,0 +1,18 @@
+SONG 1. Refrains: share of words inside a phrase that occurs more than once
+   Voynich                    3 words  2.64%   4 words  0.03%   5 words  0.00%
+   Voynich, prefixes undone   3 words  5.79%   4 words  0.17%   5 words  0.00%
+   Latin herbal               3 words  7.27%   4 words  1.04%   5 words  0.15%
+   German                     3 words 10.35%   4 words  1.70%   5 words  0.70%
+   fake text                  3 words  1.55%   4 words  0.06%   5 words  0.00%
+SONG 2. Rhyme: does a line end like the next one, or the one after?  (same last two signs; lines shuffled within page)
+   1 apart: 382 vs 377 ± 16  z +0.3
+   2 apart: 370 vs 356 ± 17  z +0.8
+SONG 3. Breath or page width?  Line length in signs as a share of the page's usual line
+   lines inside a paragraph shorter than 3/4 of the page's usual: 5.8% of 2702;  last lines: 72.2% of 615
+
+MAGIC 1. When two neighbours differ by one sign, where is the change?  (shuffled within page)
+   start    717 (52%)  shuffled 565  ratio 1.27  z +6.4
+   middle   440 (32%)  shuffled 348  ratio 1.26  z +4.6
+   end      223 (16%)  shuffled 156  ratio 1.43  z +5.6
+MAGIC 2. Runs of 3+ neighbours, each one sign from the last (or the same)
+   150 runs vs 82 ± 8  z +8.2

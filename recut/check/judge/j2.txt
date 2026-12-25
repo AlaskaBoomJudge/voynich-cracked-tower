@@ -1,0 +1,14 @@
+Voynich_ZL_23                       21700 w kinds  4512 cover 50% bits 10.33 | tie   53.0 | deep1  0.106 | deep2  0.077 (0.065 to 0.091; 29%) | D  0.258 seam share   95%
+Voynich_IT_23                       21523 w kinds  4552 cover 48% bits 10.43 | tie   42.9 | deep1  0.083 | deep2  0.069 (0.061 to 0.080; 29%) | D  0.234 seam share   91%
+Voynich_ZL_1                        10481 w kinds  2985 cover 48% bits 10.99 | tie   18.5 | deep1  0.098 | deep2  0.069 (0.054 to 0.093; 17%) | D  0.148 seam share  111%
+Voynich_IT_1                        10349 w kinds  2993 cover 46% bits 11.08 | tie   13.5 | deep1  0.074 | deep2  0.046 (0.009 to 0.065; 17%) | D  0.123 seam share  110%
+Vienna_4135_Latin                   21700 w kinds  8243 cover 33% bits 15.49 | tie   56.7 | deep1  0.389 | deep2  0.281 (0.075 to 0.428; 2%) | D  0.235 seam share  130%
+seam_of_Vienna_1                    21700 w kinds  5640 cover 34% bits 14.60 | tie   38.8 | deep1  0.559 | deep2 -0.033 (-0.097 to 0.028; 1%) | D  0.296 seam share  175%
+seam_of_Vienna_2                    21700 w kinds  5735 cover 34% bits 14.63 | tie   36.0 | deep1  0.532 | deep2 -0.145 (-0.235 to -0.093; 1%) | D  0.293 seam share  187%
+seam_of_Vienna_3                    21700 w kinds  5747 cover 34% bits 14.63 | tie   42.0 | deep1  0.600 | deep2 -0.070 (-0.167 to 0.004; 1%) | D  0.319 seam share  179%
+vienna_in_Voynich_clothes_1         21700 w kinds  8243 cover 33% bits 14.01 | tie   52.9 | deep1  0.102 | deep2  0.166 (0.150 to 0.187; 24%) | D  0.069 seam share   59%
+vienna_in_Voynich_clothes_2         21700 w kinds  8243 cover 33% bits 14.01 | tie   52.9 | deep1  0.099 | deep2  0.158 (0.138 to 0.173; 24%) | D  0.070 seam share   53%
+vienna_in_Voynich_clothes_3         21700 w kinds  8243 cover 33% bits 14.02 | tie   52.9 | deep1  0.096 | deep2  0.160 (0.154 to 0.167; 24%) | D  0.061 seam share   64%
+vienna_in_Voynich_clothes_4         21700 w kinds  8243 cover 33% bits 14.00 | tie   52.9 | deep1  0.095 | deep2  0.176 (0.160 to 0.186; 24%) | D  0.071 seam share   40%
+seam_of_dressed_vienna_1            21700 w kinds  5816 cover 34% bits 13.66 | tie    0.0 | deep1  0.033 | deep2 -0.020 (-0.032 to -0.011; 26%) | D  0.039 seam share  183%
+seam_of_dressed_vienna_2            21700 w kinds  5787 cover 33% bits 13.66 | tie   -0.1 | deep1  0.043 | deep2  0.012 (0.005 to 0.022; 26%) | D  0.038 seam share  165%

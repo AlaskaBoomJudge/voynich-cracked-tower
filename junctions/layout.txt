@@ -1,0 +1,34 @@
+all, gap, gap pages 26205 641 104
+G ordinary then gap: positive/total
+all [(1829, 2263), (211, 213)]
+1 [(770, 1036), (105, 106)]
+2 [(870, 989), (63, 64)]
+3 [(69, 81), (14, 14)]
+same page and previous ending strata 117 n 1122 rates & delta pp [ 76.75 100.    23.25] CI [18.4 28.9]
+same hand, previous ending and base strata 74 n 735 rates & delta pp [ 79.6 100.   20.4] CI [14.73 26.55]
+q ordinary then gap: positive/total
+all [(1094, 2409), (22, 178)]
+1 [(412, 991), (6, 93)]
+2 [(610, 1210), (14, 59)]
+3 [(29, 83), (0, 9)]
+same page and previous ending strata 108 n 1119 rates & delta pp [ 40.6   14.7  -25.89] CI [-35.1  -16.01]
+same hand, previous ending and base strata 66 n 576 rates & delta pp [ 54.27  21.02 -33.25] CI [-40.56 -22.53]
+d ordinary then gap: positive/total
+all [(461, 613), (59, 73)]
+1 [(310, 349), (42, 50)]
+2 [(123, 215), (15, 21)]
+3 [(7, 15), (0, 0)]
+same page and previous ending strata 31 n 115 rates & delta pp [84.5  89.33  4.83] CI [-8.31 15.12]
+same hand, previous ending and base strata 29 n 393 rates & delta pp [85.86 83.12 -2.74] CI [-13.19   4.04]
+ch/sh ordinary then gap: positive/total
+all [(2175, 6957), (156, 641)]
+1 [(1314, 3791), (121, 422)]
+2 [(652, 2551), (28, 157)]
+3 [(52, 178), (4, 22)]
+same page and previous ending strata 263 n 4408 rates & delta pp [29.69 23.2  -6.49] CI [-10.02  -3.4 ]
+same hand, previous ending and base strata 38 n 7459 rates & delta pp [30.48 24.07 -6.41] CI [-10.94  -2.42]
+aligned lines, eligible pairs and pages 233 1385 15
+rule d agrees False 6 median absolute ink difference 0.04106
+rule d agrees True 85 median absolute ink difference 0.02997
+rule q agrees False 149 median absolute ink difference 0.03421
+rule q agrees True 325 median absolute ink difference 0.02511

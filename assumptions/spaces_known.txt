@@ -1,0 +1,17 @@
+Pliny (Latin), as written                    chunks   7992 mean length  5.9 | crossing: last sign +0.132, four signs +0.428 | space guessed: precision 0.80 recall 0.64
+Pliny (Latin), spaces moved at random        chunks   7992 mean length  5.9 | crossing: last sign +0.902, four signs +1.537 | space guessed: precision 0.14 recall 0.02
+Pliny (Latin), spaces after syllables        chunks  18347 mean length  2.6 | crossing: last sign +0.836, four signs +2.454 | space guessed: precision 0.97 recall 0.99
+Pliny (Latin), long cipher, true spaces      chunks   7992 mean length 15.0 | crossing: last sign +0.038, four signs +0.211 | space guessed: precision 0.80 recall 0.37
+Pliny (Latin), long cipher, syllable spaces  chunks  18347 mean length  6.0 | crossing: last sign +0.396, four signs +1.439 | space guessed: precision 0.77 recall 0.85
+Italian, as written                          chunks   7992 mean length  5.2 | crossing: last sign +0.329, four signs +1.087 | space guessed: precision 0.86 recall 0.74
+Italian, spaces moved at random              chunks   7992 mean length  5.2 | crossing: last sign +1.071, four signs +1.928 | space guessed: precision 0.18 recall 0.03
+Italian, spaces after syllables              chunks  16315 mean length  2.5 | crossing: last sign +1.108, four signs +2.910 | space guessed: precision 0.98 recall 0.99
+Italian, long cipher, true spaces            chunks   7992 mean length 13.4 | crossing: last sign +0.136, four signs +0.486 | space guessed: precision 0.74 recall 0.52
+Italian, long cipher, syllable spaces        chunks  16315 mean length  5.9 | crossing: last sign +0.577, four signs +1.672 | space guessed: precision 0.82 recall 0.86
+German, as written                           chunks   7992 mean length  5.1 | crossing: last sign +0.194, four signs +0.616 | space guessed: precision 0.81 recall 0.72
+German, spaces moved at random               chunks   7992 mean length  5.1 | crossing: last sign +1.071, four signs +1.602 | space guessed: precision 0.19 recall 0.03
+German, spaces after syllables               chunks  13677 mean length  3.0 | crossing: last sign +1.241, four signs +2.847 | space guessed: precision 0.94 recall 0.95
+German, long cipher, true spaces             chunks   7992 mean length 12.6 | crossing: last sign +0.073, four signs +0.267 | space guessed: precision 0.73 recall 0.48
+German, long cipher, syllable spaces         chunks  13677 mean length  6.7 | crossing: last sign +0.782, four signs +2.019 | space guessed: precision 0.82 recall 0.71
+Naibbe cipher of Latin                       chunks   7992 mean length  4.8 | crossing: last sign +0.005, four signs +0.114 | space guessed: precision 0.93 recall 0.92
+self-copying program                         chunks   7992 mean length  4.8 | crossing: last sign +0.055, four signs +0.212 | space guessed: precision 0.79 recall 0.86

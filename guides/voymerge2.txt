@@ -1,0 +1,36 @@
+
+Columella, half misspelled: 45 merges from 165 candidate pairs | true pairs joined 44 of 79 possible, 1 false | own-half score 40 -> 94; same-size random groups 25 (20 to 27)
+    groups: ins in; hest est; non dnon; uh ut; quoud quod; qcuam quam; qgae quae; so si; sqed sed; ual uel; nec nfec; ngm nam; etiam etiem; atque atqfue; af ac; ex ax; a t; minus tminus
+
+German, half misspelled: 133 merges from 339 candidate pairs | true pairs joined 112 of 124 possible, 21 false | own-half score 168 -> 285; same-size random groups 75 (68 to 80)
+    groups: und unsd; hda da; ddie die; deh der; zuu zu; sge sie; eo er; das dcas; nqicht nicht; ifst ist; iar ihr; ager aber; den dgn dem fem; sprnch sprach; ich iche; denf denn; in inm an tan; ihm ihl
+
+Columella: 8 merges from 117 candidate pairs | own-half score 99 -> 102; same-size random groups 94 (92 to 96)
+    groups: quae quas; sit sint; a ad; quo qua; ea eo; haec hanc; his iis; eam eum
+
+German: 17 merges from 235 candidate pairs | own-half score 278 -> 279; same-size random groups 264 (261 to 269)
+    groups: uon uor; ein eine; seine meine deine; im am; dir mir; seinen seinem seiner deinen deinem meinen meinem; en e; tun tut; werde wurde; gehe geht gehet
+
+Voynich ZL 23: 104 merges from 865 candidate pairs | own-half score 36 -> 57; same-size random groups -11 (-14 to -8)
+    groups: Cedy Sedy Seey Seedy Ceedy SeKy CeTy; aiin ain air aiiin aiir oiin; qokeedy qokedy qokeey qokey qotedy qoteedy qoty qoteey qokCey qotey qokeed; daiin saiin sain sair; qokain qokaiin qotain; ar or s r sar Car lor Cear Cor Sar qor; Cey Sey Ceey SKy Cy Ceeky Seeky; al am aly ary; dar Cdar; qokal qotal qokol qotol; okaiin okain olkaiin; y o Ceo Co; qol sol; Cdy Cody; okeey ykeey okeeo qokeeo; CKy CTy; lCedy lCey lkeey lkeedy lkedy lSey lCeey; otar otaiin otal otain otam otair
+
+Voynich IT 23: 97 merges from 887 candidate pairs | own-half score 34 -> 59; same-size random groups -12 (-20 to -8)
+    groups: Cedy Sedy Seedy SeKy SeTy; aiin ain air aiiin oiin aiir; qokeedy qokeey qokedy qotedy qokey qoteedy qoty qoteey qotey qokeed; daiin saiin sain; qokain qokaiin qotain qodaiin; Cey Sey Ceey Seey Ceedy Cy Ceo keey Cl Seeky; or ar sar s tar Car lor r Ceor Cor olor Cear Sar Cdar; al l; okaiin olkaiin; qokal qokol qotal qotol qokor; qol sol sor tol qor; Cdy Cody; lCedy lCey lkeey lkeedy lkedy lSey lCeey; dain raiin lkaiin kaiin lkain taiin rain; otar otaiin otal otain otam otair odain; dy Sdy; okedy okey okCdy; okeedy ykeedy okCedy
+
+Voynich ZL 1: 25 merges from 451 candidate pairs | own-half score 8 -> 17; same-size random groups -0 (-3 to 3)
+    groups: Col sol; s os; ol ar al; or dor; dar dair; Cey Ceey; aiin oiin; o Co Ceo Com; Sey Seey; r l; Tol To; qotCy otCy; okeol qokeol oteol; okeey keey ykeey okey; kCy tCy ky kCey ty; odaiin oaiin
+
+seam book 1: 103 merges from 891 candidate pairs | own-half score 1 -> 21; same-size random groups -22 (-28 to -19)
+    groups: Cedy Sedy Cey Sey Ceey Seey Seedy CTy Ceody Sy ody SeKy Sody Ced SeTy Seody; ol oly dol; aiin ar al ain am air aiiin ary aly aiir oiiin; qokeedy qokeey qokedy okeey qoky qotedy qoteedy qokey qokCdy qokCedy qopCedy qoteey qokCey okeeey qokCy qotCy; daiin dain saiin sain; qokaiin qokain qotaiin qotain qodaiin Codaiin; or dar s r tar kar dair lor Ceor sor Cor Cees Ceos Ces lkar lr ytar Cos Sar qor Sear olkar odar ols ls Seor; qokal qokar qotar qotal; okaiin otaiin taiin oraiin; otedy okedy okey; lCedy lCey dSedy dCedy; Ceol Col Ceal; okal okol; okar otar otor; dal Cal; o Cl Ceo Seo Ceeo Co lo yCeo; keedy lkeey kedy keey kCedy
+
+seam book 2: 87 merges from 913 candidate pairs | own-half score -4 -> 18; same-size random groups -25 (-28 to -20)
+    groups: Cedy Sedy Seey Seedy keedy Ceody oky Ceedy tCedy Cody ody CeTy Ceeky kCedy; aiin ar al ain am air aiiin aiir oiin aly; daiin lkaiin kaiin raiin lkain; qokeedy qokedy qokeey qokey qotedy qoteedy qokCdy qokCedy qoeedy okCdy qolCey qolCedy; qokain qokaiin qotaiin qotain; Cey Cy; or dar otar okar s r kar Car tar Ceor Ces olor otor lor sor ykar Cear Ceos Cos aror Sar qor ror lr odar; okaiin okain otaiin otain olkain otair orain; qol dol; l d; qokar qotar qotal; Cdy CKy dy CeKy; Col Seol Sol; o Ceo Cl Seo Ceeo lo Co; qoky qoty
+
+seam book 3: 85 merges from 875 candidate pairs | own-half score -5 -> 12; same-size random groups -24 (-28 to -18)
+    groups: Cedy Sedy Cey Sey Seedy SKy Ceedy Ceody Seky Ceky CKdy; aiin ar al ain am air aiiin aiir oiin; qokeedy qokeey qokedy okeedy qokey qoteedy qoky qotedy qoty qokCdy qopCedy qokCedy lkeedy qokeeey qoeedy qotCedy qotey qokeed qody qotCey; qokain qokaiin qotain; or s r sar sor olor Ces Seor Cor Cees lor Ceos Ceor otor lr qor Sor; okaiin okain otaiin otain lkaiin ykaiin lkain odaiin olkain Cokaiin; dar okar kar dair; y o lo; Cdy dy; qol dol lol; CKy CeKy; dain sain; lCedy lSedy lCey; okeey lkeey; CTy STy; keedy kedy keey tedy teedy; kaiin kain taiin; Ceo Seo
+
+self-copying 1: 12 merges from 539 candidate pairs | own-half score 2 -> 3; same-size random groups -4 (-6 to 0)
+    groups: ol yol; daiin taiin paiin; char shar ochar oshar qochar; chor shor ochor ychor; aiinal ainal; shchteedy shchkeedy
+
+self-copying 2: 26 merges from 498 candidate pairs | own-half score 11 -> 11; same-size random groups -3 (-7 to 0)
+    groups: ochy ychy; chy kchy; char shar oshar qoshar; ar am; chor ychor yshor; aiinol daiinol; aiinar daiinar aiirar; oshy qoshy ysho yshy osho qosho; or om; shol shal; shy sho; shor oshor; airar ainar airor; ockhy qockhy; okchy qokchy; chdy shdy; kar par

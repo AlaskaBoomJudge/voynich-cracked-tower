@@ -1,0 +1,37 @@
+['edy', 'eey', 'aiin', 'ey', 'ol', 'ar', 'ain', 'y', 'eedy', 'al', 'or', 'eol'] test counts 4909 17103 observed cells 48 min 3
+['edy', 'eey', 'eedy', 'ol', 'aiin', 'ey', 'y', 'al', 'ar', 'ain', 'or', 'eol'] test counts 5056 17060 observed cells 48 min 6
+common cells 48 combined 9965
+all starts in grid 19457 types 2690
+additional grouping experiment
+KT [34163, 5641, 3859, 394, 21.58, 47.97, 57.73, 66.8, 77.22, 57, 405, 2225]
+KT and benches [34163, 5356, 3651, 380, 22.54, 50.88, 60.28, 68.78, 78.77, 48, 347, 1940]
+all four [34163, 5093, 3458, 355, 28.17, 55.01, 63.28, 71.12, 80.25, 36, 290, 1677]
+tails including standalone [34163, 4648, 3139, 343, 36.69, 58.76, 66.42, 73.85, 82.52, 24, 225, 1371]
+comparison KT 6390
+base logloss 0.9434 gain 0.0000 halves 0.0000 0.0000 accuracy 0.624
+base+slot logloss 0.9449 gain -0.0015 halves -0.0014 -0.0017 accuracy 0.623
+base+slot+left logloss 0.9217 gain 0.0217 halves 0.0230 0.0203 accuracy 0.644
+base+slot+right logloss 0.9327 gain 0.0107 halves 0.0118 0.0096 accuracy 0.636
+base+slot+left+right logloss 0.9141 gain 0.0293 halves 0.0308 0.0277 accuracy 0.649
+comparison bench 3575
+base logloss 0.9844 gain 0.0000 halves 0.0000 0.0000 accuracy 0.581
+base+slot logloss 0.9785 gain 0.0059 halves 0.0055 0.0062 accuracy 0.582
+base+slot+left logloss 0.9736 gain 0.0108 halves 0.0133 0.0085 accuracy 0.597
+base+slot+right logloss 0.9542 gain 0.0302 halves 0.0326 0.0280 accuracy 0.613
+base+slot+left+right logloss 0.9496 gain 0.0348 halves 0.0408 0.0292 accuracy 0.622
+comparison group 9965
+base logloss 0.7431 gain 0.0000 halves 0.0000 0.0000 accuracy 0.725
+base+slot logloss 0.7255 gain 0.0176 halves 0.0173 0.0179 accuracy 0.737
+base+slot+left logloss 0.6550 gain 0.0880 halves 0.0871 0.0890 accuracy 0.786
+base+slot+right logloss 0.7141 gain 0.0290 halves 0.0275 0.0305 accuracy 0.748
+base+slot+left+right logloss 0.6460 gain 0.0971 halves 0.0946 0.0996 accuracy 0.790
+joined
+['edy', 'eey', 'aiin', 'ey', 'ol', 'ain', 'ar', 'eedy', 'y', 'al', 'or', 'eol'] test counts 4455 15911 observed cells 48 min 3
+['edy', 'eey', 'eedy', 'ol', 'aiin', 'ey', 'y', 'al', 'ar', 'ain', 'eol', 'or'] test counts 4531 15833 observed cells 48 min 6
+common cells 48 combined 8986
+all starts in grid 18564 types 3216
+additional grouping experiment
+KT [31744, 6561, 4708, 387, 20.41, 43.75, 52.78, 61.68, 72.29, 81, 648, 3387]
+KT and benches [31744, 6256, 4463, 374, 21.6, 46.6, 55.25, 63.65, 73.9, 66, 559, 3082]
+all four [31744, 5975, 4250, 349, 27.05, 50.21, 58.18, 66.05, 75.51, 50, 474, 2801]
+tails including standalone [31744, 5497, 3899, 339, 33.74, 53.52, 61.31, 68.9, 78.01, 36, 363, 2323]

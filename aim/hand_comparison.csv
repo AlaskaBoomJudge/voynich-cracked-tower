@@ -1,0 +1,97 @@
+sample,outcome,area,match,groups,n,sheets2,sheets3,h2,h3,diff,lo,hi,valid
+original,firm,middle,none,1,176,6,7,3.07692,12.61261,9.53569,1.94029,20.18356,6000
+original,firm,right,none,1,176,6,7,60.0,63.06306,3.06306,-6.59651,14.00177,6000
+original,firm,lateral_R,none,1,160,6,7,61.90476,72.16495,10.26019,2.71739,19.81838,6000
+original,firm,middle,kind letter,4,176,6,7,3.51285,10.3281,6.81525,-0.00719,15.80169,6000
+original,firm,right,kind letter,4,176,6,7,61.73235,62.86666,1.1343,-9.28413,12.23086,6000
+original,firm,lateral_R,kind letter,4,160,6,7,63.88644,70.40648,6.52004,-1.1504,16.31295,6000
+original,firm,middle,kind letter short,8,176,6,7,3.33721,7.89573,4.55852,-3.32225,15.03862,6000
+original,firm,right,kind letter short,8,176,6,7,59.4122,66.98122,7.56902,-5.07452,23.05115,6000
+original,firm,lateral_R,kind letter short,8,160,6,7,61.84114,72.37147,10.53033,-1.3186,26.04545,6000
+original,firm,middle,kind letter short side,12,160,6,7,3.53082,8.6401,5.10927,-3.19864,16.44911,6000
+original,firm,right,kind letter short side,12,160,6,7,59.28815,66.56069,7.27254,-6.52367,22.39092,6000
+original,firm,lateral_R,kind letter short side,12,147,6,7,62.3126,72.31802,10.00542,-1.86868,25.37045,6000
+original,visual,middle,none,1,217,8,7,5.95238,12.78195,6.82957,-0.82522,17.01133,6000
+original,visual,right,none,1,217,8,7,54.7619,65.41353,10.65163,-0.08635,25.07307,6000
+original,visual,lateral_R,none,1,195,8,7,58.22785,75.0,16.77215,9.72715,29.7259,6000
+original,visual,middle,kind letter,4,217,8,7,5.76598,10.6828,4.91683,-1.88202,13.02435,6000
+original,visual,right,kind letter,4,217,8,7,56.04258,65.53848,9.4959,-0.71153,23.21874,6000
+original,visual,lateral_R,kind letter,4,195,8,7,59.38855,73.82413,14.43558,7.88705,26.68611,6000
+original,visual,middle,kind letter short,8,217,8,7,5.92569,9.69356,3.76787,-3.50565,13.27813,6000
+original,visual,right,kind letter short,8,217,8,7,53.76028,67.80697,14.04669,2.00852,30.31639,6000
+original,visual,lateral_R,kind letter short,8,195,8,7,57.62631,75.043,17.41669,7.60945,32.80267,6000
+original,visual,middle,kind letter short side,13,206,8,7,5.85568,9.96457,4.10889,-3.53456,15.02722,6000
+original,visual,right,kind letter short side,13,206,8,7,53.1494,68.69089,15.54149,1.53829,33.00676,6000
+original,visual,lateral_R,kind letter short side,13,186,8,7,57.03784,76.21637,19.17853,8.36417,35.61862,6000
+main,firm,middle,none,1,128,6,7,0.0,13.33333,13.33333,4.54545,26.53061,6000
+main,firm,right,none,1,128,6,7,66.03774,64.0,-2.03774,-19.23077,15.5359,6000
+main,firm,lateral_R,none,1,118,6,6,66.03774,73.84615,7.80842,-6.55946,23.23275,6000
+main,firm,middle,kind letter,4,128,6,7,0.0,11.14593,11.14593,3.79192,23.35474,6000
+main,firm,right,kind letter,4,128,6,7,69.14087,65.69586,-3.44501,-21.02112,12.92194,6000
+main,firm,lateral_R,kind letter,4,118,6,6,69.1251,73.88055,4.75546,-9.59039,19.43356,6000
+main,firm,middle,kind letter short,8,128,6,7,0.0,8.58377,8.58377,2.01948,20.61418,6000
+main,firm,right,kind letter short,8,128,6,7,65.52224,69.47504,3.9528,-14.42359,22.56789,6000
+main,firm,lateral_R,kind letter short,8,118,6,6,65.59863,75.47503,9.8764,-7.09745,27.80702,6000
+main,firm,middle,kind letter short side,12,119,6,7,0.0,9.86873,9.86873,2.15629,23.30547,6000
+main,firm,right,kind letter short side,12,119,6,7,63.46627,69.50198,6.03571,-9.30219,22.52278,6000
+main,firm,lateral_R,kind letter short side,12,110,6,6,63.47328,76.32248,12.8492,0.48466,30.24322,6000
+main,visual,middle,none,1,146,7,7,1.53846,13.58025,12.04179,1.6666,25.0,6000
+main,visual,right,none,1,146,7,7,63.07692,65.4321,2.35518,-12.51941,19.44488,6000
+main,visual,lateral_R,none,1,134,6,6,64.0625,75.71429,11.65179,-0.34883,26.29367,6000
+main,visual,middle,kind letter,4,146,7,7,1.24157,11.4237,10.18213,0.54776,22.41688,6000
+main,visual,right,kind letter,4,146,7,7,65.77726,66.40675,0.62949,-12.89391,16.54071,6000
+main,visual,lateral_R,kind letter,4,134,6,6,66.53936,75.06401,8.52465,-2.28702,21.24366,6000
+main,visual,middle,kind letter short,8,146,7,7,1.24593,9.22157,7.97564,-1.57203,20.97256,6000
+main,visual,right,kind letter short,8,146,7,7,62.82512,68.88026,6.05514,-9.1636,23.92319,6000
+main,visual,lateral_R,kind letter short,8,134,6,6,63.80592,75.45755,11.65163,-1.2171,26.98852,6000
+main,visual,middle,kind letter short side,13,139,7,7,1.28805,9.13956,7.8515,-2.16731,21.94097,6000
+main,visual,right,kind letter short side,13,139,7,7,61.65414,69.93552,8.28138,-6.89872,24.63112,6000
+main,visual,lateral_R,kind letter short side,13,128,6,6,62.3995,76.62634,14.22684,3.91067,29.53853,6000
+bands,firm,middle,none,1,136,6,7,2.0,13.95349,11.95349,1.52206,25.67664,6000
+bands,firm,right,none,1,136,6,7,64.0,62.7907,-1.2093,-13.86084,12.82143,6000
+bands,firm,lateral_R,none,1,123,6,7,65.30612,72.97297,7.66685,-0.72784,18.74231,6000
+bands,firm,middle,kind letter,4,136,6,7,2.29199,11.47765,9.18566,-1.34748,23.30913,6000
+bands,firm,right,kind letter,4,136,6,7,66.90952,63.19448,-3.71504,-17.94898,10.5484,6000
+bands,firm,lateral_R,kind letter,4,123,6,7,68.504,71.59116,3.08715,-5.2855,13.48422,6000
+bands,firm,middle,kind letter short,8,136,6,7,2.13914,8.93765,6.79851,-3.27606,20.29603,6000
+bands,firm,right,kind letter short,8,136,6,7,63.4752,69.68224,6.20704,-9.44417,23.38594,6000
+bands,firm,lateral_R,kind letter short,8,123,6,7,65.39453,75.98595,10.59142,-3.0645,24.2136,6000
+bands,firm,middle,kind letter short side,12,122,6,7,1.9009,10.18063,8.27974,-2.20042,22.59089,6000
+bands,firm,right,kind letter short side,12,122,6,7,62.74995,69.29345,6.54349,-7.24078,21.68379,6000
+bands,firm,lateral_R,kind letter short side,12,111,6,6,64.92608,76.64033,11.71426,1.3675,23.96934,6000
+bands,visual,middle,none,1,161,7,7,3.27869,14.0,10.72131,-2.01046,24.40657,6000
+bands,visual,right,none,1,161,7,7,60.65574,64.0,3.34426,-10.74567,19.8993,6000
+bands,visual,lateral_R,none,1,145,6,7,62.71186,74.4186,11.70674,2.84452,23.07714,6000
+bands,visual,middle,kind letter,4,161,7,7,3.18196,11.09052,7.90857,-5.08326,20.57265,6000
+bands,visual,right,kind letter,4,161,7,7,62.32864,64.60309,2.27446,-11.21558,17.93352,6000
+bands,visual,lateral_R,kind letter,4,145,6,7,64.2791,73.03213,8.75303,0.90109,18.6684,6000
+bands,visual,middle,kind letter short,8,161,7,7,2.83376,9.23385,6.40009,-6.76706,19.97733,6000
+bands,visual,right,kind letter short,8,161,7,7,59.52449,69.88755,10.36306,-6.03125,28.52104,6000
+bands,visual,lateral_R,kind letter short,8,145,6,7,61.78758,76.57188,14.7843,2.70651,27.40353,6000
+bands,visual,middle,kind letter short side,13,150,7,7,2.62221,9.46864,6.84643,-6.11229,21.25719,6000
+bands,visual,right,kind letter short side,13,150,7,7,58.2799,70.69781,12.41791,-1.88131,28.36686,6000
+bands,visual,lateral_R,kind letter short side,13,136,6,6,60.83402,77.87354,17.03952,7.61345,28.01165,6000
+agree,firm,middle,none,1,157,6,7,3.44828,12.12121,8.67294,0.51185,19.25412,6000
+agree,firm,right,none,1,157,6,7,62.06897,66.66667,4.5977,-6.50792,18.71724,6000
+agree,firm,lateral_R,none,1,143,6,7,64.28571,75.86207,11.57635,2.84485,23.86931,6000
+agree,firm,middle,kind letter,4,157,6,7,4.18872,10.57259,6.38387,-1.44218,15.92391,6000
+agree,firm,right,kind letter,4,157,6,7,64.25031,66.97746,2.72715,-8.60093,16.65467,6000
+agree,firm,lateral_R,kind letter,4,143,6,7,67.1195,74.98931,7.86982,-1.55828,20.19345,6000
+agree,firm,middle,kind letter short,8,157,6,7,3.88161,7.26844,3.38683,-4.33463,13.41019,6000
+agree,firm,right,kind letter short,8,157,6,7,62.03638,74.45703,12.42065,1.18001,26.96667,6000
+agree,firm,lateral_R,kind letter short,8,143,6,7,65.09763,79.69588,14.59824,4.70073,28.30665,6000
+agree,firm,middle,kind letter short side,11,135,6,7,4.14966,7.79645,3.64679,-4.31699,12.56882,6000
+agree,firm,right,kind letter short side,11,135,6,7,61.04754,74.07628,13.02874,1.53121,27.60794,6000
+agree,firm,lateral_R,kind letter short side,11,125,6,7,64.8226,79.38601,14.56342,4.56016,26.40544,6000
+agree,visual,middle,none,1,193,8,7,6.75676,12.60504,5.84829,-2.89304,16.25714,6000
+agree,visual,right,none,1,193,8,7,56.75676,68.90756,12.15081,2.4101,26.46437,6000
+agree,visual,lateral_R,none,1,173,7,7,60.86957,78.84615,17.97659,10.26491,31.35447,6000
+agree,visual,middle,kind letter,4,193,8,7,6.6546,10.89195,4.23736,-4.18621,13.1519,6000
+agree,visual,right,kind letter,4,193,8,7,58.81053,69.63834,10.8278,2.0646,24.7018,6000
+agree,visual,lateral_R,kind letter,4,173,7,7,62.94709,78.34611,15.39902,8.02114,27.32219,6000
+agree,visual,middle,kind letter short,8,193,8,7,6.76824,9.05574,2.28751,-5.55651,11.41857,6000
+agree,visual,right,kind letter short,8,193,8,7,56.3719,74.39912,18.02723,10.06479,31.46465,6000
+agree,visual,lateral_R,kind letter short,8,173,7,7,61.12794,81.51634,20.3884,13.90753,32.17503,6000
+agree,visual,middle,kind letter short side,13,184,8,7,6.72484,9.23407,2.50923,-6.18282,11.4135,6000
+agree,visual,right,kind letter short side,13,184,8,7,55.55633,74.78258,19.22625,9.60418,33.39019,6000
+agree,visual,lateral_R,kind letter short side,13,165,7,7,60.48092,82.08577,21.60485,13.38936,32.85146,6000

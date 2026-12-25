@@ -1,0 +1,96 @@
+main 1
+all [(('ch', 'sh'), 425, 717), ('che', 161, 198), ('cho', 73, 146), ('she', 118, 163), ('sho', 31, 137)]
+Hand 1 exceptions [('f99r', '31', 'chees')]
+by section and fold Counter({('H', 1, True): 20, ('H', 0, True): 17, ('P', 0, True): 10, ('P', 1, True): 5, ('T', 1, True): 2, ('P', 1, False): 1})
+1 [(('ch', 'sh'), 177, 337), ('che', 54, 55), ('cho', 62, 124), ('she', 14, 20), ('sho', 20, 98)]
+2 [(('ch', 'sh'), 117, 177), ('che', 43, 60), ('cho', 4, 9), ('she', 56, 76), ('sho', 6, 17)]
+3 [(('ch', 'sh'), 104, 157), ('che', 52, 66), ('cho', 5, 10), ('she', 40, 56), ('sho', 3, 14)]
+main 2
+all [(('ch', 'sh'), 21, 1150), ('che', 8, 334), ('cho', 4, 236), ('she', 2, 292), ('sho', 1, 93)]
+1 [(('ch', 'sh'), 11, 521), ('che', 2, 101), ('cho', 4, 204), ('she', 1, 52), ('sho', 1, 70)]
+2 [(('ch', 'sh'), 3, 335), ('che', 1, 116), ('cho', 0, 11), ('she', 0, 136), ('sho', 0, 10)]
+3 [(('ch', 'sh'), 5, 238), ('che', 3, 95), ('cho', 0, 17), ('she', 1, 82), ('sho', 0, 11)]
+short 1
+all [(('ch', 'sh'), 83, 107), ('che', 42, 45), ('cho', 6, 13), ('she', 26, 31), ('sho', 5, 11)]
+1 [(('ch', 'sh'), 11, 15), ('che', 3, 3), ('cho', 2, 5), ('she', 1, 1), ('sho', 3, 4)]
+2 [(('ch', 'sh'), 7, 7), ('che', 4, 4), ('cho', 0, 0), ('she', 3, 3), ('sho', 0, 0)]
+3 [(('ch', 'sh'), 57, 76), ('che', 31, 33), ('cho', 4, 8), ('she', 18, 23), ('sho', 2, 7)]
+short 2
+all [(('ch', 'sh'), 2, 158), ('che', 1, 70), ('cho', 1, 21), ('she', 0, 35), ('sho', 0, 14)]
+1 [(('ch', 'sh'), 1, 23), ('che', 0, 3), ('cho', 1, 9), ('she', 0, 2), ('sho', 0, 4)]
+2 [(('ch', 'sh'), 0, 9), ('che', 0, 3), ('cho', 0, 1), ('she', 0, 1), ('sho', 0, 2)]
+3 [(('ch', 'sh'), 1, 117), ('che', 1, 58), ('cho', 0, 10), ('she', 0, 30), ('sho', 0, 8)]
+merge False
+bench position 1 N 425 original, front removed, last group removed
+  425 [189, 380, 53]
+  189 [75, 169, 22]
+  236 [114, 211, 31]
+newly found examples [(('ychor', 'chor'), 13), (('ycheey', 'cheey'), 6), (('yshedy', 'shedy'), 6), (('dcheey', 'cheey'), 5), (('ycho', 'cho'), 4), (('ycheor', 'cheor'), 4)]
+bench position 2 N 21 original, front removed, last group removed
+  21 [11, 19, 4]
+  6 [4, 6, 2]
+  15 [7, 13, 2]
+four position 1 N 1729 original, front removed, last group removed
+  1729 [1238, 1541, 481]
+  819 [591, 734, 246]
+  910 [647, 807, 235]
+newly found examples [(('ychor', 'chor'), 13), (('ycheey', 'cheey'), 6), (('yshedy', 'shedy'), 6), (('dcheey', 'cheey'), 5), (('ycho', 'cho'), 4), (('ycheor', 'cheor'), 4)]
+four position 2 N 616 original, front removed, last group removed
+  616 [523, 553, 236]
+  300 [269, 277, 118]
+  316 [254, 276, 118]
+q position 1 N 459 original, front removed, last group removed
+  459 [405, 414, 185]
+  208 [189, 190, 76]
+  251 [216, 224, 109]
+newly found examples [(('qokchor', 'okchor'), 4), (('qoteees', 'oteees'), 2), (('qokeeaiin', 'okeeaiin'), 1), (('qokchaiin', 'okchaiin'), 1), (('qokalchdy', 'okalchdy'), 1), (('qotchar', 'otchar'), 1)]
+q position 2 N 387 original, front removed, last group removed
+  387 [338, 344, 169]
+  185 [172, 172, 82]
+  202 [166, 172, 87]
+one position 1 N 2763 original, front removed, last group removed
+  2763 [1960, 2360, 880]
+  1344 [944, 1164, 431]
+  1419 [1016, 1196, 449]
+newly found examples [(('ychor', 'chor'), 13), (('ycheey', 'cheey'), 6), (('yshedy', 'shedy'), 6), (('dcheey', 'cheey'), 5), (('ycho', 'cho'), 4), (('ycheor', 'cheor'), 4)]
+one position 2 N 2723 original, front removed, last group removed
+  2723 [2356, 1961, 1422]
+  1308 [1148, 944, 741]
+  1415 [1208, 1017, 681]
+four matched first words 1676 strata 164 mean changes [np.float64(0.1724), np.float64(0.1142)]
+one matched first words 2675 strata 371 mean changes [np.float64(0.1421), np.float64(0.0561)]
+merge True
+bench position 1 N 462 original, front removed, last group removed
+  462 [211, 402, 54]
+  205 [91, 179, 28]
+  257 [120, 223, 26]
+bench position 2 N 28 original, front removed, last group removed
+  28 [15, 24, 6]
+  7 [4, 7, 3]
+  21 [11, 17, 3]
+four position 1 N 1783 original, front removed, last group removed
+  1783 [1220, 1526, 378]
+  843 [592, 726, 176]
+  940 [628, 800, 202]
+four position 2 N 685 original, front removed, last group removed
+  685 [562, 591, 234]
+  331 [286, 293, 114]
+  354 [276, 298, 120]
+q position 1 N 458 original, front removed, last group removed
+  458 [390, 400, 165]
+  208 [183, 183, 70]
+  250 [207, 217, 95]
+q position 2 N 437 original, front removed, last group removed
+  437 [375, 382, 172]
+  207 [187, 187, 82]
+  230 [188, 195, 90]
+one position 1 N 2833 original, front removed, last group removed
+  2833 [1892, 2286, 696]
+  1373 [916, 1131, 315]
+  1460 [976, 1155, 381]
+one position 2 N 2771 original, front removed, last group removed
+  2771 [2310, 1872, 1197]
+  1329 [1133, 920, 608]
+  1442 [1177, 952, 589]
+four matched first words 1729 strata 179 mean changes [np.float64(0.1718), np.float64(0.1109)]
+one matched first words 2729 strata 390 mean changes [np.float64(0.1378), np.float64(0.0526)]

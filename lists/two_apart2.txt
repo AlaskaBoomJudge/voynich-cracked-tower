@@ -1,0 +1,28 @@
+
+ZL: extra likeness by distance; null keeps each line's own words
+  real                                           1: +0.84        2: +2.50        3: +1.25        4: +1.34       
+  (a) line's words in any order                  1: +1.47 ± 0.13 2: +1.24 ± 0.11 3: +1.11 ± 0.15 4: +0.92 ± 0.23
+  (b) neighbour rules obeyed, strength 1.0       1: +1.52 ± 0.09 2: +1.68 ± 0.15 3: +0.85 ± 0.08 4: +0.70 ± 0.15
+  (b) neighbour rules obeyed, strength 2.0       1: +1.76 ± 0.15 2: +2.02 ± 0.11 3: +0.53 ± 0.18 4: +0.42 ± 0.19
+     join info: real 0.560, null 0.921;  class info: real 0.702, null 1.079
+
+IT: extra likeness by distance; null keeps each line's own words
+  real                                           1: +0.86        2: +2.67        3: +1.26        4: +1.33       
+  (a) line's words in any order                  1: +1.38 ± 0.12 2: +1.34 ± 0.13 3: +1.21 ± 0.11 4: +1.01 ± 0.11
+  (b) neighbour rules obeyed, strength 1.0       1: +1.53 ± 0.10 2: +1.86 ± 0.14 3: +0.87 ± 0.19 4: +0.76 ± 0.14
+  (b) neighbour rules obeyed, strength 2.0       1: +1.66 ± 0.14 2: +2.16 ± 0.13 3: +0.53 ± 0.19 4: +0.59 ± 0.18
+     join info: real 0.503, null 0.863;  class info: real 0.659, null 1.032
+
+RF: extra likeness by distance; null keeps each line's own words
+  real                                           1: +0.86        2: +2.50        3: +1.09        4: +1.26       
+  (a) line's words in any order                  1: +1.28 ± 0.13 2: +1.16 ± 0.17 3: +1.00 ± 0.20 4: +1.03 ± 0.27
+  (b) neighbour rules obeyed, strength 1.0       1: +1.49 ± 0.12 2: +1.65 ± 0.14 3: +0.83 ± 0.26 4: +0.56 ± 0.19
+  (b) neighbour rules obeyed, strength 2.0       1: +1.66 ± 0.11 2: +1.87 ± 0.16 3: +0.43 ± 0.22 4: +0.36 ± 0.11
+     join info: real 0.542, null 0.910;  class info: real 0.690, null 1.075
+
+Other alphabets, ZL: real minus the same line's words in any order
+  EVA letters                   1: -0.53 (z -5.2)  2: +1.25 (z +11.7)  3: +0.13 (z +0.8)  4: +0.31 (z +2.4)
+  joined signs                  1: -0.38 (z -9.5)  2: +1.20 (z +15.8)  3: +0.18 (z +1.1)  4: +0.27 (z +1.5)
+  Currier style, big units      1: -0.25 (z -4.1)  2: +1.05 (z +6.4)  3: +0.04 (z +0.3)  4: +0.24 (z +2.0)
+  pen strokes                   1: +0.15 (z +1.3)  2: +0.89 (z +7.8)  3: -0.01 (z -0.1)  4: +0.10 (z +0.7)
+  without o a e y i             1: -0.14 (z -1.3)  2: +1.02 (z +6.2)  3: +0.26 (z +2.3)  4: +0.03 (z +0.1)

@@ -1,0 +1,14 @@
+guide words 280082
+hidden Hebrew, Kings           90 words | same word 54% (luck 5, 99th 11) | same group 67% (luck 13, 99th 21) | right word, each half 72% and 72%
+hidden modern Hebrew gospels   96 words | same word 30% (luck 3, 99th 7) | same group 45% (luck 11, 99th 18) | right word, each half 41% and 37%
+hidden Turkish gospels         86 words | same word 5% (luck 1, 99th 5) | same group 15% (luck 9, 99th 15)
+hidden Spanish gospels         95 words | same word 6% (luck 1, 99th 4) | same group 17% (luck 12, 99th 18)
+Hebrew Kings, words shuffled   90 words | same word 0% (luck 1, 99th 4) | same group 11% (luck 13, 99th 20) | right word, each half 0% and 2%
+Voynich ZL 23                  100 words | same word 1% (luck 1, 99th 3) | same group 13% (luck 10, 99th 16)
+Voynich IT 23                  98 words | same word 5% (luck 1, 99th 3) | same group 10% (luck 12, 99th 18)
+Voynich ZL scribe 1            90 words | same word 0% (luck 1, 99th 3) | same group 13% (luck 10, 99th 16)
+seam book 1                    102 words | same word 1% (luck 1, 99th 4) | same group 12% (luck 10, 99th 17)
+seam book 2                    103 words | same word 2% (luck 1, 99th 4) | same group 10% (luck 9, 99th 16)
+seam book 1 (IT)               101 words | same word 4% (luck 1, 99th 3) | same group 11% (luck 7, 99th 13)
+self-copying 1                 86 words | same word 1% (luck 1, 99th 3) | same group 13% (luck 10, 99th 17)
+self-copying 2                 100 words | same word 8% (luck 1, 99th 3) | same group 14% (luck 12, 99th 18)

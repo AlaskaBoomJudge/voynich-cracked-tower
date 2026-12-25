@@ -1,0 +1,172 @@
+{
+ "first group of each line / real manuscript": {
+  "variety": 3.1473142874512408,
+  "link": 0.12379628746844422,
+  "z": 18.847662428749597,
+  "pairs": 2386
+ },
+ "first group of each line / wheel, no message": {
+  "variety": 3.3458224768702327,
+  "link": -4.246112935207824e-05,
+  "z": -0.0077566400352117575,
+  "pairs": 2386
+ },
+ "first group of each line / Latin letters as an acrostic": {
+  "variety": 3.0708015378445164,
+  "link": 0.14167327980631475,
+  "z": 26.072148918520053,
+  "pairs": 2386
+ },
+ "last group of each line / real manuscript": {
+  "variety": 2.632390321930376,
+  "link": 0.006348819364061772,
+  "z": 1.1963301054978268,
+  "pairs": 2386
+ },
+ "last group of each line / wheel, no message": {
+  "variety": 2.583200651209509,
+  "link": 0.0038214956502803446,
+  "z": 0.8942850333961453,
+  "pairs": 2386
+ },
+ "last group of each line / Latin letters as an acrostic": {
+  "variety": 2.5722108447653955,
+  "link": 0.10527324907725485,
+  "z": 23.182752399666427,
+  "pairs": 2386
+ },
+ "first group of 2nd word / real manuscript": {
+  "variety": 3.2638519015271372,
+  "link": 0.006100398928534645,
+  "z": 0.8621827620429988,
+  "pairs": 2386
+ },
+ "first group of 2nd word / wheel, no message": {
+  "variety": 3.319914081250952,
+  "link": -0.010147611157531586,
+  "z": -1.6094689444001622,
+  "pairs": 2386
+ },
+ "first group of 2nd word / Latin letters as an acrostic": {
+  "variety": 3.114933355031049,
+  "link": 0.16347619718885034,
+  "z": 27.621165554921987,
+  "pairs": 2386
+ },
+ "initials lag 1 / real line-initials": {
+  "link": 0.12379628746844422,
+  "z": 18.847662428749597,
+  "repeat_ratio": 0.5330672748004561
+ },
+ "initials lag 2 / real line-initials": {
+  "link": 0.02846292147383421,
+  "z": 3.5972170262997682,
+  "repeat_ratio": 1.313072920967875
+ },
+ "initials lag 3 / real line-initials": {
+  "link": 0.007239819809745904,
+  "z": 0.6519455000022448,
+  "repeat_ratio": 1.1299962644751589
+ },
+ "initials differing only / real line-initials": {
+  "link": 0.08254095178798448,
+  "z": 11.498391949189172
+ },
+ "initials lag 1 / Latin acrostic": {
+  "link": 0.14167327980631475,
+  "z": 26.072148918520053,
+  "repeat_ratio": 0.8004363860593628
+ },
+ "initials lag 2 / Latin acrostic": {
+  "link": 0.02322591160478127,
+  "z": 3.988875102765435,
+  "repeat_ratio": 1.0217563639566636
+ },
+ "initials lag 3 / Latin acrostic": {
+  "link": 0.03569567163907442,
+  "z": 4.73520382849112,
+  "repeat_ratio": 0.979620061082192
+ },
+ "initials differing only / Latin acrostic": {
+  "link": 0.12816448090553503,
+  "z": 23.72583315820543
+ },
+ "initials lag 1 / ordinary Latin, first letter of line": {
+  "link": -0.011700709233877463,
+  "z": -1.4134402024915773,
+  "repeat_ratio": 1.0077563267848046
+ },
+ "initials lag 2 / ordinary Latin, first letter of line": {
+  "link": 0.010457272879856011,
+  "z": 1.05711125428996,
+  "repeat_ratio": 1.1909289721403442
+ },
+ "initials lag 3 / ordinary Latin, first letter of line": {
+  "link": -0.0017441808914915036,
+  "z": -0.1320556869489056,
+  "repeat_ratio": 0.8384464647113625
+ },
+ "initials differing only / ordinary Latin, first letter of line": {
+  "link": -0.010268344140588387,
+  "z": -1.1633109985994627
+ },
+ "initials lag 1 / wheel, no message": {
+  "link": -4.246112935207824e-05,
+  "z": -0.0077566400352117575,
+  "repeat_ratio": 0.967233735940305
+ },
+ "initials lag 2 / wheel, no message": {
+  "link": 0.0019139324165004107,
+  "z": 0.2944217530771096,
+  "repeat_ratio": 1.0449927431059507
+ },
+ "initials lag 3 / wheel, no message": {
+  "link": -0.015352752346521656,
+  "z": -1.637834816695952,
+  "repeat_ratio": 1.0183927910134551
+ },
+ "initials differing only / wheel, no message": {
+  "link": -0.002977219829095379,
+  "z": -0.49404044814664827
+ },
+ "lengths / real manuscript": {
+  "lag1": [
+   0.021841890096028112,
+   27.08907874258591
+  ],
+  "lag2": [
+   -0.0023841245669376492,
+   -2.3207153463813257
+  ]
+ },
+ "lengths / wheel, no message": {
+  "lag1": [
+   0.0012840276539307551,
+   3.2574233022714845
+  ],
+  "lag2": [
+   0.00014265977410857092,
+   0.2562467783659995
+  ]
+ },
+ "lengths / latin (Pliny)": {
+  "lag1": [
+   0.012259792059885645,
+   22.840903914129434
+  ],
+  "lag2": [
+   0.0009980616530559949,
+   1.9429191038042304
+  ]
+ },
+ "lengths / german": {
+  "lag1": [
+   0.011191942992023921,
+   17.849945467758538
+  ],
+  "lag2": [
+   0.0035187905528155736,
+   5.5920142502908625
+  ]
+ }
+}

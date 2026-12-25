@@ -1,0 +1,140 @@
+===== ZL 227 pages 3311 lines 21418 words
+scribe 1                                     same   11.8 over    5.4 | JUMP    6.3 [3.8, 9.3] | cliff 0.54 [0.38, 0.68] | turns 96 sheets 27
+   identical words out                       same    9.6 over    3.9 | JUMP    5.7 [3.3, 8.9] | cliff 0.59 [0.42, 0.77] | turns 96 sheets 27
+   recto to verso of one leaf                same   11.8 over    5.6 | JUMP    6.2 [2.6, 9.8] | cliff 0.53 [0.27, 0.77] | turns 52 sheets 27
+   verso to next recto                       same   11.9 over    3.3 | JUMP    8.6 [5.2, 12.2] | cliff 0.72 [0.52, 0.89] | turns 38 sheets 27
+   same-page pairs in another paragraph      same   10.4 over    5.3 | JUMP    5.1 [2.5, 8.3] | cliff 0.49 [0.31, 0.68] | turns 96 sheets 27
+scribe 1 herbal                              same   14.1 over    6.1 | JUMP    8.0 [5.2, 11.0] | cliff 0.57 [0.40, 0.77] | turns 82 sheets 24
+   identical words out                       same   12.0 over    4.2 | JUMP    7.8 [5.5, 10.5] | cliff 0.65 [0.50, 0.83] | turns 82 sheets 24
+   recto to verso of one leaf                same   13.8 over    6.8 | JUMP    7.0 [3.5, 11.0] | cliff 0.51 [0.30, 0.74] | turns 46 sheets 24
+   verso to next recto                       same   13.6 over    3.7 | JUMP    9.9 [5.7, 14.2] | cliff 0.73 [0.48, 0.94] | turns 34 sheets 24
+   same-page pairs in another paragraph      same   12.3 over    6.1 | JUMP    6.2 [3.4, 9.3] | cliff 0.51 [0.34, 0.74] | turns 82 sheets 24
+scribes 2+3                                  same    6.4 over    2.9 | JUMP    3.5 [1.9, 5.2] | cliff 0.55 [0.30, 0.80] | turns 56 sheets 19
+   identical words out                       same    4.3 over    1.9 | JUMP    2.5 [0.7, 4.3] | cliff 0.57 [0.20, 0.96] | turns 56 sheets 19
+   recto to verso of one leaf                same    6.0 over    3.0 | JUMP    3.0 [0.9, 5.0] | cliff 0.50 [0.16, 0.81] | turns 32 sheets 19
+   verso to next recto                       same    6.3 over    2.6 | JUMP    3.7 [1.2, 6.6] | cliff 0.59 [0.19, 0.98] | turns 21 sheets 19
+   same-page pairs in another paragraph      same    6.3 over    3.0 | JUMP    3.3 [0.9, 5.2] | cliff 0.53 [0.17, 0.82] | turns 56 sheets 19
+scribe 2                                     same    5.4 over    1.8 | JUMP    3.6 [1.2, 5.6] | cliff 0.67 [0.24, 0.96] | turns 30 sheets 11
+   identical words out                       same    3.6 over    1.3 | JUMP    2.3 [-0.4, 4.7] | cliff 0.63 [-0.18, 1.13] | turns 30 sheets 11
+   recto to verso of one leaf                same    4.9 over    1.2 | JUMP    3.8 [1.4, 6.2] | cliff 0.76 [0.35, 1.08] | turns 19 sheets 11
+   verso to next recto                       same    5.1 over    2.2 | JUMP    2.9 [-1.8, 5.9] | cliff 0.57 [-0.51, 1.04] | turns 10 sheets 11
+   same-page pairs in another paragraph      same    5.6 over    1.9 | JUMP    3.7 [0.8, 5.5] | cliff 0.67 [0.20, 0.94] | turns 30 sheets 11
+scribe 3                                     same    7.8 over    4.4 | JUMP    3.4 [1.2, 6.3] | cliff 0.44 [0.15, 0.77] | turns 26 sheets 8
+   identical words out                       same    5.3 over    2.5 | JUMP    2.8 [1.1, 5.4] | cliff 0.52 [0.20, 1.04] | turns 26 sheets 8
+   recto to verso of one leaf                same    7.6 over    5.7 | JUMP    1.9 [-1.9, 5.0] | cliff 0.25 [-0.28, 0.73] | turns 13 sheets 8
+   verso to next recto                       same    7.8 over    3.1 | JUMP    4.7 [0.7, 10.2] | cliff 0.60 [0.10, 1.30] | turns 11 sheets 8
+   same-page pairs in another paragraph      same    7.2 over    4.4 | JUMP    2.8 [-0.3, 5.7] | cliff 0.39 [-0.05, 0.70] | turns 26 sheets 8
+2 bathing                                    same    5.3 over    0.4 | JUMP    4.9 [2.7, 7.0] | cliff 0.93 [0.66, 1.22] | turns 17 sheets 5
+   identical words out                       same    3.2 over    0.3 | JUMP    2.8 [-0.5, 6.1] | cliff 0.90 [-0.31, 1.41] | turns 17 sheets 5
+   recto to verso of one leaf                same    5.2 over   -0.0 | JUMP    5.3 [2.9, 7.7] | cliff 1.01 [0.76, 1.29] | turns 9 sheets 5
+   verso to next recto                       same    5.2 over    1.0 | JUMP    4.3 [1.6, 6.4] | cliff 0.81 [0.40, 1.13] | turns 8 sheets 5
+   same-page pairs in another paragraph      same    5.5 over    0.4 | JUMP    5.0 [2.8, 6.8] | cliff 0.92 [0.65, 1.18] | turns 17 sheets 5
+3 star pages                                 same    8.3 over    4.7 | JUMP    3.6 [1.2, 6.4] | cliff 0.43 [0.16, 0.76] | turns 21 sheets 7
+   identical words out                       same    5.7 over    2.9 | JUMP    2.8 [0.7, 5.5] | cliff 0.49 [0.12, 0.90] | turns 21 sheets 7
+   recto to verso of one leaf                same    8.3 over    6.2 | JUMP    2.1 [-1.8, 5.8] | cliff 0.25 [-0.21, 0.74] | turns 11 sheets 7
+   verso to next recto                       same    8.3 over    3.3 | JUMP    5.0 [0.9, 11.0] | cliff 0.60 [0.12, 1.17] | turns 10 sheets 7
+   same-page pairs in another paragraph      same    7.7 over    4.7 | JUMP    2.9 [0.2, 6.1] | cliff 0.38 [0.03, 0.70] | turns 21 sheets 7
+herbal B 2+3                                 same    3.3 over    3.5 | JUMP   -0.2 [-3.7, 3.6] | cliff -0.05 [-3.38, 1.23] | turns 17 sheets 6
+   identical words out                       same    3.3 over    2.1 | JUMP    1.2 [-1.5, 4.1] | cliff 0.37 [-1.56, 4.92] | turns 17 sheets 6
+   recto to verso of one leaf                same    3.4 over    3.3 | JUMP    0.2 [-2.9, 3.7] | cliff 0.05 [-4.35, 1.37] | turns 12 sheets 6
+   verso to next recto                       same    2.6 over    6.7 | JUMP   -4.2 [-11.8, 3.5] | cliff -1.62 [-36.39, 15.75] | turns 3 sheets 6
+   same-page pairs in another paragraph      same    3.4 over    3.7 | JUMP   -0.3 [-3.7, 3.5] | cliff -0.09 [-4.08, 1.27] | turns 17 sheets 6
+2+3 without herbal                           same    6.9 over    2.8 | JUMP    4.1 [2.5, 6.0] | cliff 0.60 [0.36, 0.87] | turns 39 sheets 13
+   identical words out                       same    4.5 over    1.8 | JUMP    2.7 [0.6, 4.7] | cliff 0.60 [0.15, 0.94] | turns 39 sheets 13
+   recto to verso of one leaf                same    6.7 over    2.9 | JUMP    3.8 [1.3, 5.8] | cliff 0.56 [0.18, 0.89] | turns 20 sheets 13
+   verso to next recto                       same    6.8 over    2.1 | JUMP    4.6 [2.1, 7.9] | cliff 0.68 [0.36, 1.05] | turns 18 sheets 13
+   same-page pairs in another paragraph      same    6.7 over    2.9 | JUMP    3.8 [1.6, 5.8] | cliff 0.57 [0.25, 0.83] | turns 39 sheets 13
+scribe 1 top/middle/bottom taken out         same   12.1 over    5.6 | JUMP    6.5 [4.4, 9.3] | cliff 0.54 [0.40, 0.68] | turns 96 sheets 27
+scribe 1 quires redrawn                      same   11.8 over    5.4 | JUMP    6.3 [4.4, 10.2] | cliff 0.54 [0.43, 0.71] | turns 96 sheets 10
+scribe 1 distance 45+                        same   10.5 over    4.6 | JUMP    5.9 [3.1, 9.1] | cliff 0.56 [0.36, 0.77] | turns 96 sheets 27
+scribes 2+3 top/middle/bottom taken out      same    6.4 over    3.6 | JUMP    2.7 [1.1, 4.2] | cliff 0.43 [0.19, 0.65] | turns 56 sheets 19
+scribes 2+3 quires redrawn                   same    6.4 over    2.9 | JUMP    3.5 [-0.5, 4.5] | cliff 0.55 [-0.17, 0.85] | turns 56 sheets 9
+scribes 2+3 distance 45+                     same    6.1 over    3.1 | JUMP    3.1 [0.9, 4.9] | cliff 0.50 [0.18, 0.76] | turns 56 sheets 19
+scribe 1  | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(26.9), np.float64(16.3), np.float64(15.8), np.float64(12.0), np.float64(13.5), np.float64(1.1)] pairs [666, 1853, 940, 451, 146, 41]
+   same page other par  [np.float64(-42.7), np.float64(10.4), np.float64(10.2), np.float64(11.3), np.float64(7.0), np.float64(3.9)] pairs [2, 355, 899, 927, 458, 187]
+   over the turn        [np.float64(-45.0), np.float64(6.6), np.float64(7.3), np.float64(4.5), np.float64(6.7), np.float64(5.9)] pairs [1, 291, 932, 1885, 2833, 2800]
+scribe 1 identical out | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(23.8), np.float64(13.0), np.float64(13.4), np.float64(9.0), np.float64(12.1), np.float64(2.9)] pairs [666, 1853, 940, 451, 146, 41]
+   same page other par  [np.float64(-37.4), np.float64(6.7), np.float64(7.9), np.float64(9.2), np.float64(4.5), np.float64(2.8)] pairs [2, 355, 899, 927, 458, 187]
+   over the turn        [np.float64(-39.7), np.float64(4.8), np.float64(5.2), np.float64(2.8), np.float64(5.1), np.float64(4.8)] pairs [1, 291, 932, 1885, 2833, 2800]
+scribes 2+3  | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(18.3), np.float64(11.5), np.float64(9.6), np.float64(7.9), np.float64(6.6), np.float64(7.3)] pairs [289, 2442, 1431, 1032, 711, 494]
+   same page other par  [np.float64(-10.5), np.float64(10.9), np.float64(8.2), np.float64(7.5), np.float64(5.9), np.float64(5.9)] pairs [1, 526, 1545, 2324, 2795, 3459]
+   over the turn        [np.float64(47.7), np.float64(-0.5), np.float64(1.4), np.float64(3.2), np.float64(2.0), np.float64(3.8)] pairs [1, 90, 313, 640, 1124, 1916]
+scribes 2+3 identical out | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(9.7), np.float64(7.2), np.float64(6.0), np.float64(3.8), np.float64(3.4), np.float64(4.0)] pairs [289, 2442, 1431, 1032, 711, 494]
+   same page other par  [np.float64(-2.9), np.float64(8.1), np.float64(5.8), np.float64(4.8), np.float64(3.7), np.float64(4.0)] pairs [1, 526, 1545, 2324, 2795, 3459]
+   over the turn        [np.float64(53.2), np.float64(-0.4), np.float64(0.5), np.float64(2.4), np.float64(0.6), np.float64(2.0)] pairs [1, 90, 313, 640, 1124, 1916]
+bathing  | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float32(16.9), np.float32(12.3), np.float32(8.8), np.float32(6.3), np.float32(2.0), np.float32(3.0)] pairs [165, 1037, 780, 580, 348, 194]
+   same page other par  [np.float32(-10.5), np.float32(14.8), np.float32(7.1), np.float32(6.0), np.float32(5.1), np.float32(4.9)] pairs [1, 143, 436, 787, 1098, 1447]
+   over the turn        [np.float32(0.0), np.float32(-3.3), np.float32(-2.3), np.float32(0.3), np.float32(-0.9), np.float32(1.9)] pairs [0, 33, 118, 259, 474, 867]
+bathing identical out | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float32(8.1), np.float32(7.1), np.float32(5.7), np.float32(2.5), np.float32(0.8), np.float32(4.4)] pairs [165, 1037, 780, 580, 348, 194]
+   same page other par  [np.float32(-2.9), np.float32(11.8), np.float32(4.5), np.float32(3.3), np.float32(2.5), np.float32(3.2)] pairs [1, 143, 436, 787, 1098, 1447]
+   over the turn        [np.float32(0.0), np.float32(-2.6), np.float32(-0.1), np.float32(0.4), np.float32(-1.1), np.float32(1.4)] pairs [0, 33, 118, 259, 474, 867]
+stars  | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(33.3), np.float64(11.9), np.float64(10.4), np.float64(9.4), np.float64(7.9), np.float64(7.9)] pairs [47, 818, 330, 276, 254, 218]
+   same page other par  [np.float64(0.0), np.float64(10.5), np.float64(8.8), np.float64(8.0), np.float64(6.4), np.float64(6.3)] pairs [0, 285, 823, 1091, 1296, 1633]
+   over the turn        [np.float64(0.0), np.float64(4.9), np.float64(4.2), np.float64(7.4), np.float64(2.6), np.float64(4.6)] pairs [0, 23, 84, 170, 293, 568]
+stars identical out | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(18.7), np.float64(7.9), np.float64(5.2), np.float64(4.3), np.float64(3.2), np.float64(3.6)] pairs [47, 818, 330, 276, 254, 218]
+   same page other par  [np.float64(0.0), np.float64(7.1), np.float64(6.0), np.float64(4.7), np.float64(4.1), np.float64(4.1)] pairs [0, 285, 823, 1091, 1296, 1633]
+   over the turn        [np.float64(0.0), np.float64(3.9), np.float64(2.1), np.float64(4.6), np.float64(0.9), np.float64(1.2)] pairs [0, 23, 84, 170, 293, 568]
+===== IT 225 pages 3278 lines 20834 words
+scribe 1                                     same   12.1 over    5.8 | JUMP    6.3 [3.2, 9.6] | cliff 0.52 [0.32, 0.69] | turns 96 sheets 27
+   identical words out                       same    9.8 over    3.8 | JUMP    6.0 [2.7, 10.0] | cliff 0.61 [0.39, 0.80] | turns 96 sheets 27
+   recto to verso of one leaf                same   11.9 over    5.8 | JUMP    6.1 [2.2, 9.9] | cliff 0.51 [0.22, 0.79] | turns 52 sheets 27
+   verso to next recto                       same   12.0 over    3.0 | JUMP    8.9 [5.8, 13.1] | cliff 0.75 [0.54, 0.93] | turns 38 sheets 27
+   same-page pairs in another paragraph      same   10.6 over    5.6 | JUMP    5.0 [1.8, 8.8] | cliff 0.47 [0.21, 0.69] | turns 96 sheets 27
+scribe 1 herbal                              same   14.4 over    6.1 | JUMP    8.3 [5.3, 11.9] | cliff 0.57 [0.40, 0.79] | turns 82 sheets 24
+scribes 2+3                                  same    6.8 over    2.9 | JUMP    3.9 [1.9, 5.7] | cliff 0.57 [0.31, 0.83] | turns 57 sheets 19
+   identical words out                       same    4.5 over    2.0 | JUMP    2.6 [0.8, 4.3] | cliff 0.57 [0.19, 0.93] | turns 57 sheets 19
+   recto to verso of one leaf                same    6.3 over    3.1 | JUMP    3.2 [1.0, 5.1] | cliff 0.50 [0.17, 0.83] | turns 32 sheets 19
+   verso to next recto                       same    6.7 over    2.1 | JUMP    4.6 [1.8, 7.4] | cliff 0.69 [0.29, 1.05] | turns 21 sheets 19
+   same-page pairs in another paragraph      same    6.7 over    3.0 | JUMP    3.7 [1.9, 5.7] | cliff 0.55 [0.28, 0.85] | turns 57 sheets 19
+scribe 2                                     same    5.5 over    1.6 | JUMP    4.0 [0.8, 6.3] | cliff 0.72 [0.16, 1.05] | turns 31 sheets 11
+scribe 3                                     same    8.5 over    4.7 | JUMP    3.8 [1.3, 7.4] | cliff 0.44 [0.17, 0.79] | turns 26 sheets 8
+2 bathing                                    same    5.5 over   -0.1 | JUMP    5.7 [2.9, 8.0] | cliff 1.02 [0.72, 1.26] | turns 17 sheets 5
+3 star pages                                 same    9.0 over    5.1 | JUMP    3.8 [0.7, 7.5] | cliff 0.43 [0.09, 0.74] | turns 21 sheets 7
+herbal B 2+3                                 same    3.0 over    3.2 | JUMP   -0.1 [-3.1, 3.8] | cliff -0.05 [-1.59, 0.99] | turns 17 sheets 6
+2+3 without herbal                           same    7.4 over    2.9 | JUMP    4.5 [2.1, 6.7] | cliff 0.61 [0.30, 0.89] | turns 40 sheets 13
+scribe 1 top/middle/bottom taken out         same   12.4 over    6.0 | JUMP    6.5 [3.6, 10.2] | cliff 0.52 [0.35, 0.72] | turns 96 sheets 27
+scribe 1 quires redrawn                      same   12.1 over    5.8 | JUMP    6.3 [4.1, 10.0] | cliff 0.52 [0.38, 0.71] | turns 96 sheets 10
+scribe 1 distance 45+                        same   10.3 over    5.0 | JUMP    5.2 [2.0, 9.2] | cliff 0.51 [0.24, 0.74] | turns 96 sheets 27
+scribes 2+3 top/middle/bottom taken out      same    6.7 over    3.7 | JUMP    3.1 [1.2, 4.8] | cliff 0.46 [0.19, 0.71] | turns 57 sheets 19
+scribes 2+3 quires redrawn                   same    6.8 over    2.9 | JUMP    3.9 [-0.9, 5.0] | cliff 0.57 [-0.31, 0.94] | turns 57 sheets 9
+scribes 2+3 distance 45+                     same    6.6 over    3.1 | JUMP    3.5 [1.6, 5.1] | cliff 0.53 [0.27, 0.77] | turns 57 sheets 19
+scribe 1  | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(25.0), np.float64(18.0), np.float64(15.0), np.float64(13.7), np.float64(14.8), np.float64(-0.1)] pairs [682, 1819, 896, 407, 140, 43]
+   same page other par  [np.float64(-6.6), np.float64(11.0), np.float64(12.3), np.float64(10.7), np.float64(8.0), np.float64(2.0)] pairs [4, 393, 922, 913, 432, 179]
+   over the turn        [np.float64(-41.2), np.float64(6.2), np.float64(7.3), np.float64(4.6), np.float64(7.7), np.float64(6.2)] pairs [1, 306, 939, 1937, 2838, 2688]
+scribe 1 identical out | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(21.2), np.float64(14.0), np.float64(13.2), np.float64(8.2), np.float64(11.2), np.float64(1.4)] pairs [682, 1819, 896, 407, 140, 43]
+   same page other par  [np.float64(-1.2), np.float64(8.4), np.float64(10.0), np.float64(8.8), np.float64(5.6), np.float64(-0.4)] pairs [4, 393, 922, 913, 432, 179]
+   over the turn        [np.float64(-35.8), np.float64(4.0), np.float64(4.4), np.float64(3.2), np.float64(5.5), np.float64(4.5)] pairs [1, 306, 939, 1937, 2838, 2688]
+scribes 2+3  | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(15.6), np.float64(12.0), np.float64(10.1), np.float64(8.4), np.float64(6.6), np.float64(8.0)] pairs [301, 2444, 1421, 1025, 658, 458]
+   same page other par  [np.float64(-9.7), np.float64(11.0), np.float64(8.5), np.float64(8.4), np.float64(6.3), np.float64(6.4)] pairs [1, 516, 1548, 2345, 2815, 3480]
+   over the turn        [np.float64(45.8), np.float64(0.5), np.float64(1.5), np.float64(2.7), np.float64(2.2), np.float64(3.2)] pairs [1, 87, 318, 668, 1154, 1937]
+scribes 2+3 identical out | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(10.0), np.float64(7.6), np.float64(6.4), np.float64(4.4), np.float64(3.4), np.float64(3.9)] pairs [301, 2444, 1421, 1025, 658, 458]
+   same page other par  [np.float64(-2.1), np.float64(7.9), np.float64(6.0), np.float64(5.3), np.float64(3.9), np.float64(4.3)] pairs [1, 516, 1548, 2345, 2815, 3480]
+   over the turn        [np.float64(51.1), np.float64(0.7), np.float64(0.8), np.float64(2.2), np.float64(0.8), np.float64(1.7)] pairs [1, 87, 318, 668, 1154, 1937]
+bathing  | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float32(17.2), np.float32(12.6), np.float32(8.9), np.float32(5.8), np.float32(1.5), np.float32(4.9)] pairs [175, 1063, 803, 577, 327, 184]
+   same page other par  [np.float32(-9.7), np.float32(15.3), np.float32(7.2), np.float32(7.0), np.float32(5.8), np.float32(4.8)] pairs [1, 124, 414, 805, 1105, 1469]
+   over the turn        [np.float32(0.0), np.float32(-6.2), np.float32(-2.8), np.float32(-0.7), np.float32(-0.5), np.float32(1.1)] pairs [0, 32, 117, 272, 475, 869]
+bathing identical out | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float32(10.4), np.float32(7.3), np.float32(5.8), np.float32(2.5), np.float32(0.5), np.float32(4.5)] pairs [175, 1063, 803, 577, 327, 184]
+   same page other par  [np.float32(-2.1), np.float32(12.2), np.float32(4.5), np.float32(3.9), np.float32(3.1), np.float32(3.0)] pairs [1, 124, 414, 805, 1105, 1469]
+   over the turn        [np.float32(0.0), np.float32(-4.8), np.float32(-0.5), np.float32(-0.6), np.float32(-0.6), np.float32(0.7)] pairs [0, 32, 117, 272, 475, 869]
+stars  | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(19.3), np.float64(12.8), np.float64(11.5), np.float64(10.0), np.float64(7.3), np.float64(6.7)] pairs [52, 813, 325, 278, 227, 196]
+   same page other par  [np.float64(0.0), np.float64(11.0), np.float64(9.2), np.float64(9.0), np.float64(6.8), np.float64(7.2)] pairs [0, 289, 833, 1096, 1304, 1647]
+   over the turn        [np.float64(0.0), np.float64(7.5), np.float64(3.9), np.float64(6.7), np.float64(3.1), np.float64(5.1)] pairs [0, 22, 85, 172, 314, 581]
+stars identical out | words apart 0-8,8-25,25-45,45-70,70-100,100-140
+   same page same par   [np.float64(13.4), np.float64(8.8), np.float64(6.4), np.float64(5.0), np.float64(2.9), np.float64(2.1)] pairs [52, 813, 325, 278, 227, 196]
+   same page other par  [np.float64(0.0), np.float64(7.1), np.float64(6.3), np.float64(5.3), np.float64(4.4), np.float64(4.9)] pairs [0, 289, 833, 1096, 1304, 1647]
+   over the turn        [np.float64(0.0), np.float64(5.0), np.float64(2.6), np.float64(4.6), np.float64(1.0), np.float64(2.1)] pairs [0, 22, 85, 172, 314, 581]

@@ -1,0 +1,18 @@
+shuffled 0 within-line 2-apart excess -0.08
+shuffled 0 middle = whole word: cases 11776; made by the middle word, topic removed: LR-FF +0.10 [-0.04,+0.24]   LR+FF-2LF -0.07 [-0.19,+0.06]
+shuffled 0 middle = first2+last2: cases 13190; made by the middle word, topic removed: LR-FF +0.21 [+0.11,+0.32]   LR+FF-2LF -0.03 [-0.12,+0.06]
+shuffled 1 within-line 2-apart excess 0.14
+shuffled 1 middle = whole word: cases 11706; made by the middle word, topic removed: LR-FF -0.18 [-0.33,-0.02]   LR+FF-2LF -0.22 [-0.34,-0.10]
+shuffled 1 middle = first2+last2: cases 13217; made by the middle word, topic removed: LR-FF -0.01 [-0.13,+0.11]   LR+FF-2LF -0.08 [-0.17,+0.01]
+shuffled 2 within-line 2-apart excess 0.27
+shuffled 2 middle = whole word: cases 11697; made by the middle word, topic removed: LR-FF -0.05 [-0.18,+0.12]   LR+FF-2LF +0.01 [-0.10,+0.14]
+shuffled 2 middle = first2+last2: cases 13185; made by the middle word, topic removed: LR-FF +0.03 [-0.09,+0.16]   LR+FF-2LF +0.05 [-0.03,+0.14]
+first-order pseudo-book 20 within-line 2-apart excess 1.0
+first-order pseudo-book 20 middle = whole word: cases 11781; made by the middle word, topic removed: LR-FF +1.15 [+0.88,+1.39]   LR+FF-2LF +0.55 [+0.36,+0.75]
+first-order pseudo-book 20 middle = first2+last2: cases 13228; made by the middle word, topic removed: LR-FF +1.03 [+0.82,+1.23]   LR+FF-2LF +0.46 [+0.29,+0.60]
+first-order pseudo-book 21 within-line 2-apart excess 0.88
+first-order pseudo-book 21 middle = whole word: cases 11730; made by the middle word, topic removed: LR-FF +0.72 [+0.53,+0.91]   LR+FF-2LF +0.41 [+0.26,+0.57]
+first-order pseudo-book 21 middle = first2+last2: cases 13226; made by the middle word, topic removed: LR-FF +0.75 [+0.58,+0.92]   LR+FF-2LF +0.42 [+0.28,+0.55]
+first-order pseudo-book 22 within-line 2-apart excess 0.95
+first-order pseudo-book 22 middle = whole word: cases 11737; made by the middle word, topic removed: LR-FF +0.76 [+0.48,+1.01]   LR+FF-2LF +0.54 [+0.38,+0.68]
+first-order pseudo-book 22 middle = first2+last2: cases 13219; made by the middle word, topic removed: LR-FF +0.80 [+0.58,+0.98]   LR+FF-2LF +0.38 [+0.24,+0.50]

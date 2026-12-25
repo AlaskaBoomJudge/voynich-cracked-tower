@@ -1,0 +1,425 @@
+page,locus,left,right,left_points,right_points,gap_estimate,rule,longer,L,S,E,SE,SEP,SEPLI
+f1v,2,yteey char or ochy,dcho lkody okodar chody,0,0,3.75,0.0,0.0,-0.7751775,-0.124157,-0.0527874,-0.0488511,0.0702869,0.0847794
+f1v,3,da ckhy ckhockhy shy,dksheey cthy kotchody dal,0,0,2.875,0.0,0.0,-0.7613153,-0.5486709,-0.2608837,-0.6338856,-0.6239179,-1.5720889
+f1v,4,dol chokeo dair dam,sochey chokody,-1,0,2.6875,-1.0,2.0,0.9324826,0.4099479,-2.3885971,-1.9504735,-1.9641576,0.1920726
+f1v,6,choky chol ctho l shol okal,dolchey chodo lol chy cthy,0,0,1.0,0.0,1.0,0.8685618,-0.827976,0.5971774,-0.1964651,-0.2023421,2.1780532
+f1v,7,qo ol choees cheol dol cthey,ykol dol dolo ykol do lchiody,1,0,0.8125,1.0,0.0,0.6129548,1.379491,0.2900164,1.6040867,1.4853059,4.1226785
+f1v,8,okolshol kol kechy chol ky,chol cthol chody chol daiin,0,0,0.6875,0.0,0.0,0.0,-0.341166,0.327066,0.1855627,0.7189402,-0.7071527
+f1v,9,shor okol chol dol ky dar,shol dchor o tcho dar shody,0,0,0.5,0.0,0.0,0.0138622,0.0,-0.772524,-0.5684336,-0.9993024,2.1159961
+f1v,10,taor chotchey dal chody,schody pol chodar,1,0,0.8125,1.0,1.0,1.0192963,1.767042,0.772524,2.3056837,1.8138414,2.1672669
+f2r,7,shor ckhy daiiny,chol dan,0,0,0.5,0.0,1.0,0.6806226,0.9754225,1.0397215,1.8906403,1.7641263,0.8602541
+f2r,9,dls sho kol sheey qokey ykody so,chol yky dain daiisol,0,0,1.35714,0.0,3.0,-0.6382613,0.4833055,-0.3131423,0.7405199,0.479599,3.2413753
+f2r,10,qoky cholaiin shol sheky daiin,cthey keol saiin eaiin,1,0,1.28571,1.0,1.0,-0.7967471,1.0679969,0.0,0.9229739,0.97524,0.9747071
+f2r,11,ychain dal chy dalor shan dan,olsaiin sheey ckhor,0,0,1.0,0.0,3.0,1.091111,0.0458432,-0.9628917,-0.6431932,-1.3526473,0.8618032
+f2r,12,okol chy chor cthor yor an chan,saiin chety chyky sal,0,0,0.85714,0.0,3.0,-0.6382613,-1.579922,-1.3006052,-2.6637681,-2.0578498,-2.4955238
+f2v,2,kcho kchy sho shol qotcho loeees qoty,chor daiin,1,0,1.0,1.0,5.0,1.494118,2.052163,0.2314828,2.302075,2.1972547,4.8758607
+f2v,3,otchy chor lshy chol chody chodain,chcthy daiin,0,0,0.6875,0.0,4.0,3.1475453,-0.8030812,0.1007482,-0.8240214,-0.4073979,2.9679528
+f2v,6,dor chol chor chol keol chy chty,daiin o tchor chan,0,0,0.625,0.0,3.0,0.1369162,0.8933414,0.8252817,1.3609129,0.7919302,4.2239633
+f2v,7,daiin chotchey qoteeey chokeos,chees chr cheaiin,0,0,0.5625,0.0,1.0,1.4600398,-0.0112277,0.443887,0.5586245,-0.056084,1.8026209
+f3r,16,oteol chol s cheol ekshy qokeom qokol daiin,soleeg,0,-1,0.6875,1.0,7.0,1.8153227,-1.5818527,0.7004927,-0.693928,-0.0903543,2.4842845
+f3r,19,otchor ol cheor qoeor dair qoteol qosaiin,chor cthy,0,0,0.9375,0.0,5.0,1.7769236,-1.1638246,-0.1096288,-0.7489594,-0.83157,1.2791311
+f4r,3,otchol chol chy chaiin qotaiin,daiin shain,0,0,2.32258,0.0,3.0,1.8949818,-0.5362366,-0.0770572,-0.7361114,0.0944304,1.5020904
+f4v,2,ol chey chy cthy shkchor sheo cheory,choldy,0,0,1.88889,0.0,6.0,3.6566617,0.9743414,-0.6929138,0.1823187,0.1481099,3.7422249
+f4v,3,sho sho chaiin shaiin daiin qodaiin,o aram,0,-1,2.0,1.0,4.0,2.2829842,0.1465073,0.5259387,0.473624,0.2366965,2.162544
+f4v,4,qokshy qocthy choteol daiin cthey,choaiin,1,0,1.66667,1.0,4.0,2.2033863,2.3914,1.0742582,3.3853521,3.7183488,5.5762326
+f4v,5,shor sheey cto otoiin shey qotchoiin,chodain,0,0,1.55556,0.0,5.0,2.9075152,1.2580199,-0.0770572,1.2409303,1.6110973,4.6114158
+f6r,2,daiin chckhy chor chor kar cthy,cthor chotols,0,0,1.35294,0.0,4.0,1.7794749,-0.5992033,-0.4333012,-0.9110586,-0.436332,3.5604804
+f6r,3,foeear kshor choky os cheoeees,ykeor ytaiin dam,1,-1,,2.0,2.0,0.4533031,1.6397835,2.0617397,3.4535526,3.3534398,4.6583758
+f6r,4,dar cho s sheor choithy otcham,yaiir chy,-1,0,1.05882,-1.0,4.0,2.0024874,-1.0345301,-2.3358098,-3.1999645,-3.2020665,2.2058628
+f6r,5,tar okoiin shees ytaly cthaiin,odam,1,-1,1.11765,2.0,4.0,0.8544223,1.8110305,1.5726075,3.4461132,2.9883917,4.0598238
+f6r,6,or al daiin ckham okom cthaiin,ydaiin,0,0,0.52941,0.0,5.0,2.1553916,-0.57949,0.0,-0.7060224,-0.3452486,-0.0414354
+f6v,3,qoair ckhy chol oechockhy chekchoy ckhy okol,rychos,1,0,0.9375,1.0,6.0,1.7442868,0.4173861,0.3813489,0.4704608,0.6299818,2.968747
+f6v,4,y shckhy ytchoy s os y jajy dchy dey okody,ytody,0,0,1.6875,0.0,9.0,1.5684562,0.5552007,0.0,0.570533,0.5856588,0.9503771
+f6v,5,dair cha chodam dam okor oty,doldom,0,-1,0.875,1.0,5.0,2.7683464,-0.8933414,1.4707214,0.8936052,1.3369809,2.9747889
+f7r,2,dcheey keo r shor dold,dchey kchey otchy cheody,0,0,0.94444,0.0,1.0,-0.1560678,0.0,0.5434215,0.4717262,0.2132321,0.741008
+f7r,3,oeeees cheodaiin sheey,ytcheey qotchy chald,0,0,1.0,0.0,0.0,0.0,0.300642,-0.8886802,-0.6200533,-0.6655005,0.6836399
+f7r,4,qokcho cho lochey daiin,ychey kchos odaiin,1,0,1.22222,1.0,1.0,1.0192963,0.8449917,0.0,0.7013077,0.5880754,1.6682722
+f7r,5,oaiir,otaiin,0,0,1.05556,0.0,0.0,0.4324075,2.1742375,0.1580398,1.893857,2.4121227,1.5803713
+f7r,7,dshoy cthol chol otchol dain,shody shol chotchy,0,0,0.5,0.0,2.0,0.2225492,-0.4757475,-0.662454,-1.1451211,-0.7677947,1.4146958
+f7r,8,okchey deeeese choty qokchy,shol keey choty dain,0,0,0.55556,0.0,0.0,0.1483605,-1.3165885,0.662454,-0.1953825,0.1858446,-1.4581536
+f7r,9,qokechy ol choiin chol cphey,shckhy chochy kchod,1,0,0.66667,1.0,2.0,0.2225492,1.1296745,0.1477663,1.254902,1.457923,3.0611145
+f7v,7,okshodeeeb chorcheor odaiin shotcho,dol dol dor aiin,0,0,0.1875,0.0,0.0,0.5033235,-1.169142,0.2505464,-0.6382192,-0.1566132,1.086749
+f7v,8,qoteeeo r cho cheeody qotchey tey,o kcho r daiin,1,0,,1.0,2.0,2.4458165,1.6715369,1.1060061,2.2407141,2.2504531,4.2961951
+f7v,9,sho keeo daiir chokchy dor deol dy,dol daiin,0,0,0.6875,0.0,5.0,2.3599719,0.1474465,0.8159896,0.6668136,0.4285279,3.1479222
+f8r,2,tchty sh kcheals sho,okche do dchy dain al,1,0,2.8125,1.0,-1.0,0.1699301,2.8827031,-0.0266053,2.7765842,2.8013033,4.9350958
+f8r,3,chodar shy sy,chodaiin shokchy chor dy,0,0,,0.0,-1.0,-1.5366979,0.0,-0.6417887,-0.5393775,-0.4975514,-1.9125774
+f8r,4,qotor chor chor sheey,dchol shesed chof chy dam,1,-1,0.8125,2.0,-1.0,0.1837923,1.3487555,2.0433385,2.9412294,3.0957594,2.6766929
+f8r,5,okchey do r cheeey dy ky,scho chky ckooaiin chy taiin,0,0,0.3125,0.0,1.0,1.4953788,-1.05911,0.327066,-0.6197168,-0.7309081,-1.8695192
+f8r,6,tosh ckcheey koltoldy,shy choety cheeody sol,1,0,0.5625,1.0,-1.0,-0.2441188,2.3005631,-0.0092463,2.7778732,2.840225,1.4345578
+f8r,10,daiin cheey teeodan dy,cheocthy oksheo dol dairg,0,-1,0.9375,1.0,0.0,0.0138622,0.2051608,1.5164823,1.7035764,1.9924991,1.0016001
+f8r,11,shol cheodaiin daiin do,y tchody chot choty otariin,0,0,,0.0,-1.0,0.1837923,0.2365965,0.5120936,0.4234887,0.359228,0.6148098
+f8r,12,qo chodaiin shotokody,chotol,1,0,0.5625,1.0,2.0,1.8394581,1.4847049,-0.0092463,1.8298793,2.1888237,4.044003
+f8r,15,dchey ckhol chol chey kccs,chy ctodaiin dol daiiirihy ckhy,0,0,,0.0,0.0,-0.4546057,0.2877499,-0.3326185,0.1446002,-0.0418855,2.1171994
+f8r,16,ychey kchekchy chsey kchy,scheaiin cthaiihar cthy dar,0,0,0.5,0.0,0.0,0.6129548,0.0936021,0.7197366,0.9110006,0.1119648,-0.1028728
+f8r,17,chol dchy qokar chl,aiin chean cky char chaiin,0,0,1.0,0.0,-1.0,-0.5913852,-0.0211175,0.5971829,-0.112388,-0.190481,-1.987859
+f8r,18,okar cfhaiin chaiin cl,daiin chor cha rchealcham,0,-1,,1.0,0.0,0.0138622,-0.2758006,2.1697904,1.5437041,1.3822114,0.3657252
+f8r,19,sair cheain cphol dar,shol kaiin shol kaiin dai kam,0,-1,0.75,1.0,-2.0,-0.0718147,0.2633335,1.6160732,1.9928203,1.4915868,1.980401
+f8r,20,or cho kesey shey o kal,chal,0,0,,0.0,5.0,2.3498011,0.3078863,0.0,0.3062139,0.561551,3.8594115
+f8v,2,shcthal sar,chor sheaiin shor chykchy otaiin cty,0,0,0.76471,0.0,-4.0,-2.204194,0.5268633,-0.1880171,0.4048428,0.34613,-2.8782222
+f8v,5,chol chol dar,otchar etaiin cthol dar,0,0,3.88235,0.0,-1.0,-1.5505601,1.1638246,0.0,0.8559348,1.0089577,0.359039
+f8v,6,daiin cthan,ytchy chey kaiin dain ar,0,0,3.52941,0.0,-3.0,-1.83824,-0.2489908,-0.6372647,-0.7459151,-0.3800877,-1.8948282
+f8v,7,sho kchol,dar shey cthar chotain ry,0,0,3.23529,0.0,-3.0,-1.7468804,1.0407879,0.0410904,0.5099572,0.4685137,-3.4692242
+f8v,8,okcholksh,chol chol chol cthaiin dain,0,0,,0.0,-4.0,-1.977282,-0.341166,0.109722,0.0937839,0.3665135,-3.8600348
+f8v,9,shol orchl,chokchy chol cthor chaiin,0,0,2.70588,0.0,-2.0,-1.9943079,0.9754225,0.5971829,1.2542556,1.0754805,-2.3227193
+f8v,10,scharchy,oeesody kchey pchy cpharom,0,-1,2.94118,1.0,-3.0,-2.0697147,0.1525219,2.0024409,2.3766011,2.3932494,0.2004789
+f8v,13,kchor otchar oky,chokain keoky otorchy satar,1,0,0.58824,1.0,-1.0,-0.6232331,2.052163,0.2836003,2.5251351,2.6679461,0.6629873
+f8v,14,shor okol lokaiin,shol kol char cthey tchy ckham,0,-1,0.58824,1.0,-3.0,-1.091111,0.0,1.5726075,1.6253819,2.1769094,0.3732639
+f8v,15,or chol chan chcky,chor cheain char cheeky chor ry,0,0,0.47059,0.0,-2.0,-0.8469922,0.1817618,-0.4570795,0.1297441,0.1767643,-1.7285841
+f8v,16,chor cheor chear,oteey dchor chodey cho raiin,0,0,0.76471,0.0,-2.0,-0.4533031,1.1638246,0.0434657,0.8258449,0.9121521,0.6861531
+f9r,2,oykeey chol ytaiin okchody toeoky okoiin dy,or chaiin,0,0,2.46667,0.0,5.0,3.6312882,-0.2943118,1.0152694,0.68982,1.279015,5.2189247
+f9r,3,toiin cphy qotod otaiin cthy okor chey,ctho d ram,1,-1,,2.0,4.0,3.1474382,2.5808405,1.6001969,3.6464467,3.9287626,6.4799512
+f9r,4,yshy chokcho chcthod shor shaiin otar dor,ytol dayty,0,0,1.93333,0.0,5.0,2.9204982,0.9757442,-0.3432033,1.0153828,1.1002226,4.9673727
+f9r,5,daiin chor sor cthy chokoiin shol dsholdy,otchol ot dy,0,0,2.0,0.0,4.0,2.6561956,0.5362366,0.0,0.8232228,1.1291736,4.3328271
+f9r,7,or chol chy tchy tchol ytor qotol chyky,chodar aiin,0,0,2.06667,0.0,6.0,2.3130969,1.5055553,1.4272705,2.7509063,3.2425937,6.2282835
+f9r,9,ocho cthy choctoy chodykchy saiin dchy,daiin,0,0,2.86667,0.0,5.0,2.3951148,0.1103896,0.3824769,0.2636573,0.5891319,2.156282
+f9v,2,dchor qoaiin chkaiin cthor chol chor cphol dy,oty qokaiin dy,0,0,1.33333,0.0,5.0,1.9357588,0.7654444,0.0,0.895444,1.2102612,3.9688725
+f9v,3,ykey chor ykaiin daiin cthy otaiin oky,oeees daiin,0,0,1.86667,0.0,5.0,3.0532884,-1.1193673,1.4272705,0.5133888,0.528196,3.2511768
+f9v,8,soiin daiin qokcho rokyd,daly,0,0,1.86667,0.0,3.0,1.1054619,-0.4525893,0.0417019,0.0142256,-0.2985744,-0.0935993
+f9v,9,daiin chy tor chyty dary,ytoldy,0,0,1.6,0.0,4.0,2.5809024,0.7887224,-0.6929138,0.0525158,-0.01677,2.1546201
+f10r,7,dchy qokchol y kchaiin yty daiin cth,dain dair am,0,-1,0.25,1.0,4.0,1.036508,0.3731478,1.7830777,1.9508276,2.1980748,2.1012051
+f10r,8,qotchor chor otol chol cholor,chol daiin dar,1,0,0.625,1.0,2.0,0.4533031,1.6565378,0.325627,1.8721487,1.9648575,3.7614418
+f10r,9,oykchor shor chor chy kaiiin dy,chodaiin,0,0,0.5625,0.0,5.0,2.1553916,0.6739556,0.8159896,1.2628706,1.7317799,4.0423956
+f10r,10,oqotor otor cfhy cthor osain,ytoiin,0,0,0.5,0.0,4.0,1.2868298,0.5905154,0.1007482,0.1350147,0.4334871,0.7600265
+f11v,2,shol dy chckhy shcthy daiin dam,ykchy dain dchy,-1,0,1.23529,-1.0,3.0,1.3218648,0.8702087,-2.3358098,-1.6446667,-1.702156,0.2479428
+f11v,3,otchor dy kchy tchy *ar qokchd,oky choldy dy,0,0,1.05882,0.0,3.0,1.6223748,-0.8226586,-0.0614546,-0.7927718,-0.8441144,-1.8048069
+f11v,4,qokchor chololcr chyky dchy qoky,ctho tchey tu,1,0,1.0,1.0,2.0,1.8213735,1.1227,0.1165958,1.2245282,1.1252439,2.7120771
+f11v,6,soydy qoteey qot chor dy ddy,cthor shy arg,0,-1,1.17647,1.0,3.0,2.2353296,-0.1158098,1.5164823,1.1363102,0.7657442,1.3318818
+f13r,7,dchy qoky chol dy qokhy d oldy,okchor doaiin,0,0,0.64706,0.0,5.0,1.0693989,0.6489483,0.8159896,1.2277832,0.7565512,2.4691283
+f13r,8,shochy qokchy torchy kchky,s okchey daiin,0,0,,0.0,1.0,1.2361879,0.916255,0.327066,1.0590009,0.2257142,-0.1080433
+f13r,9,oldy shey chol doiin ykoly,okchal daldy,0,0,1.76471,0.0,3.0,1.8243778,1.1068689,-0.4929642,0.6586925,0.7145528,2.9021166
+f14r,9,sody chody otchody qotchy koiin sy,sho ty dy,0,0,,0.0,3.0,2.6124379,-0.5573944,-0.6417887,-0.8810996,-0.4072735,3.2637529
+f14r,10,qotchor chod shoty chody dol dy dy,okchydy,1,0,,1.0,6.0,2.5128761,1.9977038,0.0,1.8392982,1.9492081,5.5767349
+f14r,11,dchokchy schol dy shey dar qoty,ykeeyky,0,0,,0.0,5.0,2.1553916,0.2025685,-0.0955833,0.0775874,-0.1897078,2.9106413
+f14r,12,oeeeb chey keor chey tchyky,chodalg,0,-1,,1.0,4.0,1.8997846,0.3667822,1.1561567,1.661195,1.8902527,2.5256882
+f14v,9,dykchy ctholdg,dchckhy,-1,0,1.07692,-1.0,1.0,0.3759168,0.3787384,-1.6595948,-0.9991081,-1.1378866,-0.5382893
+f15r,2,otchor qokchor oly,okor shy koly,0,0,1.11765,0.0,0.0,0.5312638,-0.8226586,0.0,-0.7213612,-0.7260215,-1.1165402
+f15r,3,qokaiin qotchy tydy,daiin chol cthy,1,0,0.94118,1.0,0.0,0.2307538,1.7219033,0.7063609,2.0964806,2.0734203,0.3246906
+f15r,4,scheaiin chodaiin chl,sol ckhaiin sal,0,0,0.88235,0.0,0.0,1.0059313,0.2999159,-0.1096233,-0.0102227,0.1078617,1.0807147
+f15r,5,qotchy r shor cthy,daiin cthy dy,1,0,1.52941,1.0,1.0,0.7753826,1.7219033,-0.7063609,0.8058423,0.7978668,1.1997948
+f15r,6,dchy ko kaiin chdy,saiin okear,0,0,1.35294,0.0,2.0,1.2329926,-0.9309736,0.772524,-0.2220257,-0.2094408,2.2244081
+f15r,7,daiin shkaiin cthy,sho keocthy,0,0,1.52941,0.0,1.0,0.9888738,-1.0407879,0.0,-0.6942337,-0.6566896,1.9947216
+f15r,8,shocthy tol kaiin s,dain ctholy,0,0,1.29412,0.0,2.0,1.2329926,1.0407879,0.5777958,0.9920214,0.3032964,1.8090638
+f15r,9,octhain qokaiin chos,odaiin cthl s y,0,0,0.88235,0.0,-1.0,0.7618125,-0.1896882,-0.0536991,-0.3140939,-0.2414465,-0.8827203
+f15r,10,ychain chckhhy okshy,saiiin dolchds,0,0,0.52941,0.0,1.0,1.4635414,-0.4272098,0.0983701,-0.2123463,-0.6254427,1.1639729
+f15r,11,okaiin otaiin chl sy,chor choross,0,0,0.64706,0.0,2.0,1.2329926,-0.341166,-0.3149312,-0.4082896,-0.4237194,1.5090953
+f15r,14,otcho kchy chol daiin ithar,ytol dor dom,0,-1,,1.0,2.0,1.3667678,-1.3474499,1.2827043,0.0845932,-0.0114088,2.2210109
+f16r,2,ychykchy otey kol shor ody otody qoy,oeesordy,0,0,2.93333,0.0,6.0,3.6566617,1.1900575,-0.2183795,0.5452332,1.2333129,7.3372338
+f17r,5,ychekchy cthy chor shor cphor cphaldy,dair cthey qody,0,0,2.0,0.0,3.0,1.7072565,0.800896,0.0,0.4113154,0.8085327,3.250869
+f18r,2,otshol qokchol chykchy okchal daiin dy,chol dain,0,0,3.33333,0.0,4.0,2.4869996,-1.1638246,0.7152414,-0.1133765,0.4251791,2.3141078
+f18r,3,qokchor chor c*h*key or chey qokchol dy,ytcharg,1,-1,,2.0,6.0,1.9298278,1.4729125,1.5164823,2.6495647,2.395694,4.9716913
+f18r,7,oshor shaiin cthy sholdy doldy,doldaiin,0,0,1.05556,0.0,4.0,1.2868298,-0.3437087,0.8159896,0.3046297,0.7560492,2.0415875
+f18r,8,qokchor ckhol olody okal dy,dary,1,0,,1.0,4.0,1.4673771,1.7219033,0.0318441,1.4915157,1.4349037,3.1418376
+f20v,7,shocthy sho cthy daiin sheoy tey s,soaiin,0,0,1.8,0.0,6.0,3.5168874,0.7244962,1.1716646,1.6339064,1.3772117,3.948436
+f21v,4,sho chodaiin choty chol daiin daiin chty,chtol,0,0,0.38889,0.0,6.0,3.1442613,1.085761,-0.2117033,0.2773649,0.1322624,2.7495848
+f22r,5,ol daiin qokchy dar daiin chor oldor oky,y choldchy,0,0,1.0,0.0,6.0,1.9254569,0.026877,-0.4361363,-0.4534623,-0.5637047,-0.1743314
+f22r,11,doiin yckhody qokchy oky otoldy yty dol or,dchchy daiin,0,0,,0.0,6.0,1.9254569,0.5201937,0.3690927,0.4017953,-0.5076033,0.0011078
+f22r,12,odchaiin cthy okchy kchy dchol daiin,ydaiin,0,0,3.2,0.0,5.0,2.2796008,-0.0872962,0.0,-0.2918214,0.0272658,1.4990906
+f22v,2,daiin y kaiin qotchy kchy otchyd,dshor ychy,0,0,,0.0,4.0,3.1475453,-0.5650404,0.5131837,-0.1191704,-0.3044107,2.7821722
+f22v,3,qoky kchorl otchy cthy otchyky,ytchol otam,1,-1,2.52941,2.0,3.0,1.211423,1.4729125,1.8996735,3.2886577,3.2754755,4.3054983
+f22v,10,qokchy daiin s,or ytal,1,0,3.11765,1.0,1.0,0.6806226,1.4747761,0.194015,1.4001985,1.6464609,2.4066706
+f23r,8,qokshy char daiir qokaiin olol qoaiin ykchy s,dal okchy,1,0,,1.0,6.0,1.6624185,1.7219033,0.1376189,1.2873457,0.7080586,2.7446395
+f23v,2,qotcotor chy okchaldy qokchey dol,otchol chal otchg,1,-1,0.66667,2.0,2.0,1.2901097,2.8203624,1.5257286,3.6424538,3.4319201,2.3845603
+f23v,3,ycho okaiin okeol eees o l daiin okeeor,daiin qotcholg,0,-1,0.53333,1.0,6.0,1.2646439,0.8769116,1.1981834,1.7650211,1.157943,1.2547171
+f23v,4,okchey dair sholol ol dal,otchor dar,0,0,,0.0,3.0,1.8243778,0.8226586,0.6633405,1.2673374,1.0830597,3.3027296
+f23v,7,otor oiin sho shol qokol daiin,sol daiin ylg,0,-1,2.13333,1.0,3.0,1.6223748,-1.5818527,0.8290907,-0.5841763,0.0044648,2.0674974
+f23v,8,qokaiin dain qokor okal g dam,chor olol dam,0,-1,2.0,1.0,3.0,1.6223748,1.6565378,0.0,1.7047245,1.625571,1.5622696
+f23v,9,otshy dal dar oldar ar or,qoto l chees g,0,0,2.66667,0.0,2.0,2.005073,-2.8203624,1.0695854,-1.6552436,-1.6192614,-2.4462556
+f23v,11,y okaiin doroiin olols oiin,ol cheeb ols,0,0,3.26667,0.0,2.0,1.3667678,-0.026877,-0.5429299,-0.1906313,-0.6191072,-0.4777927
+f24v,2,ydals ckhor shy cho dchor otol otaiir,otchos okchom okcho,0,0,0.25,0.0,4.0,1.6214004,0.2762412,-1.0472042,-0.314296,-0.0475145,3.9252223
+f25v,6,qokcho r ochy qotchy qotoral,cho * chain deeaiir s,1,0,,1.0,0.0,0.0473434,2.3914,-0.4483358,2.4155638,2.6099955,2.9155432
+f25v,7,oco chkey daiiol daiin shckh,orchaiin,0,0,,0.0,4.0,2.4983551,-0.4090528,0.8242533,0.2379261,0.7319325,3.4284108
+f26r,10,shese aiin sheos cheody,otal,0,0,0.75,0.0,3.0,2.1778293,0.3278242,0.2919406,0.3240835,0.4304354,2.8247687
+f27r,2,dy coain shol dain dar shokyd,dchol cthey ds,0,0,0.53333,0.0,3.0,1.8624511,0.1266246,0.5324143,1.0327849,0.5500719,2.6109598
+f27r,3,chol shy keol chol chy shol chy,daiin chey dam,0,-1,0.6,1.0,4.0,2.6115976,-0.986113,0.9084156,-0.2339138,0.079794,4.7438402
+f27r,4,qokey chor char chy dchy keey,chos cthody,1,0,1.33333,1.0,4.0,2.4593364,2.3914,-0.067023,2.2351616,2.2117115,5.4463075
+f27r,5,dor chees ctho shy c*har y,daiin dair,0,0,,0.0,4.0,1.4695163,-0.3988714,-0.237869,-0.6113129,-0.5281308,0.7496659
+f27r,6,chy t chols chor cholohaiin,shy kchal dy,0,0,,0.0,2.0,0.640859,-0.1979788,-1.0152694,-1.3335886,-1.4100476,-1.4232763
+f27r,8,ytchy chy t chol dy t chey dain,chol dal,0,0,0.4,0.0,6.0,2.826744,0.1973906,-0.6462716,-0.4655597,-0.7600782,1.8399951
+f27r,9,dchey keeod shotchey chol oty,chy tolg,0,-1,0.46667,1.0,3.0,2.2534344,1.0683931,1.8903748,2.9182313,2.6009002,3.2669253
+f27v,4,okcho chy kcheed chl chol kod,o oksho do cheesg,0,-1,1.8,1.0,2.0,1.4701635,-0.2720184,1.8459159,1.3570348,1.8933516,2.0378623
+f27v,5,qoky sh keeo scho dar shkol,chotchy ctho dol,1,0,2.26667,1.0,3.0,0.8726309,2.3914,0.0,2.57589,2.571009,4.4388836
+f28r,2,otchor otchor cthol cty ctheol dy,dchar chakod dly,0,0,0.58824,0.0,3.0,1.5674823,-0.7654444,-0.0413472,-0.5804621,-1.0075402,1.2125256
+f28r,3,qotchaiin shor cthol cthol shor,chotchy tchodar,1,0,0.64706,1.0,3.0,1.2674303,2.3914,0.2986098,3.1578612,2.7440345,2.7847073
+f28r,4,choty chtol otol chotchy cthol,otol choky qoty,0,0,0.76471,0.0,2.0,1.2980965,-0.4498764,0.2117033,0.3684424,0.3625401,3.1915971
+f28r,5,oksho otorchy kchoror chodaiin,sho cthody okoy,0,0,1.05882,0.0,1.0,0.9796649,-0.4185257,-0.7968899,-1.2347913,-1.4904602,0.5021828
+f28r,6,qokchol qodaiin otcholchy daiin,cho qokol o kam,1,-1,1.11765,2.0,0.0,0.5873773,2.3914,0.5259387,3.1144221,3.6388145,2.40369
+f28r,7,sho otor shockhy shocthy otoldy,dshor dol dar,0,0,0.82353,0.0,2.0,1.3357104,-0.6646997,0.6474043,-0.4564721,-0.9693271,1.049566
+f28r,8,oschotshl daiin okchey kol daiin,shol dsho otaiin,0,0,0.41176,0.0,2.0,1.0031277,-0.1615173,0.0,-0.1177156,0.282773,1.1552035
+f29r,3,qokchy qoty kchaiin shear cthor,dchor choly,1,0,1.5,1.0,3.0,1.6000131,1.1760792,-0.3901417,1.7536246,1.309003,1.5284102
+f29r,6,chokshy shocthy shor shor daiin,qokaiiin,0,1,0.9375,-1.0,4.0,2.2033863,-2.3914,-0.3832204,-2.8225606,-3.2939706,0.7415411
+f29r,7,qokchy chol shokchy qokaiin choety,choty kaiin,1,0,0.75,1.0,3.0,1.7397873,2.3914,1.0096782,3.3019402,3.6280529,4.5148716
+f29r,8,shor chor shosheky shy qoty kody,daiin cthy,0,0,0.625,0.0,4.0,2.1643677,0.2719069,0.5727665,0.498935,0.1935785,3.4627302
+f29v,2,qotcheaiin s chol chol cthy chey cthold,ytchor dary,1,0,1.13333,1.0,5.0,2.9204982,2.1940094,0.7526867,2.6347564,2.9409682,5.0575338
+f29v,3,chol chol kor shey odaiin qotchy taiin,s she otey sy,0,0,1.06667,0.0,3.0,2.3966981,-0.417723,-1.3334258,-1.7828042,-1.4499913,0.8372793
+f29v,4,ysho otshy okaiin cthy oltchy ctos,shot sho okaiin,0,0,0.6,0.0,3.0,1.5674823,-0.0848851,0.7836787,0.8768013,0.9231515,3.3753894
+f30r,9,dchey qochar chol keeaiin chcthey,chor cheky,0,0,0.94118,0.0,3.0,1.6000131,1.2153208,-0.3530123,0.7121748,0.8728604,2.7716104
+f30r,10,chokchaiin dchor chkchean qotchy,chctho rchody,0,0,0.70588,0.0,2.0,1.2439675,0.0200583,-0.6327925,-0.5437377,-0.6484933,0.2381224
+f32r,2,okor okchor sheor ckhy dal,dshodar qotchol,0,0,1.33333,0.0,3.0,0.572579,-1.0832254,-0.4980527,-2.0362576,-1.9650297,1.1695366
+f32r,3,qokchor chor cthol chol dol,dcheodain daiin,1,0,1.0,1.0,3.0,0.572579,1.1760792,1.2213815,2.7749387,3.072304,3.8851546
+f32r,4,schor dshor ytsho dain,daiin choddal,0,0,2.53333,0.0,2.0,1.6214836,0.1197433,-0.6462716,-1.0334292,-0.4404474,0.6966688
+f32v,2,daiin odar chy daiin chey tchy l dy,dain teor,0,0,,0.0,6.0,2.5317752,0.0,0.3487945,-0.1116874,-0.0494128,4.0429806
+f32v,3,shor daiin chckhy dsho dain daiin s,shokey ka,0,0,1.53333,0.0,5.0,3.2719667,0.0,0.6260971,0.5578827,0.5228866,2.5176175
+f32v,4,or chr chor dor chaiin qotcho r chy,dcho daiin,0,0,1.46667,0.0,6.0,2.1733227,0.2902345,0.3824769,0.5600172,0.8609421,3.8297367
+f32v,5,chokchy daiin shy chor qo kaiin dain,dchol dosg,0,-1,0.8,1.0,5.0,3.0532884,-1.2153208,0.6162917,-0.6926576,-0.4851944,1.5113744
+f32v,9,qotchy cfhy skey chocthy daiin cthaiin,daiin,1,0,0.6,1.0,5.0,2.3951148,1.405287,0.0,1.3991765,2.0478763,3.7220907
+f32v,10,sho keol chor chol daiin cpho l cthol da,ar,0,0,0.46667,0.0,8.0,1.8841588,0.6570892,0.1777025,0.2930458,-0.131306,3.5141603
+f33v,6,ycheo dar olaiin okar chdy chdy oldy,okar chdy,0,0,0.53846,0.0,5.0,3.4117409,0.9475148,0.0,0.9702183,1.6476356,5.6952816
+f34r,2,ytar sheody o lam,octhedy otedy chdain oltey kchy ty,-1,0,,-1.0,-2.0,-2.1453065,-0.300642,-1.8040903,-1.9765758,-1.6367056,-2.8263323
+f34r,3,qotedy chyty chdaly,dar chd otedy qotol okedy dody ody kam,1,-1,1.11111,2.0,-5.0,-0.5762801,1.7219033,1.8956329,3.2977132,3.380163,3.0203036
+f34r,4,ytedy daiin chey aiin,shy chckhyoltchedy otedy dam checthy,0,0,0.37037,0.0,-1.0,0.6725379,-0.1464583,-0.1096288,0.2044877,0.6327682,1.1562369
+f34r,5,qoteedy shedy shedy ol,okes arykeed l chedy otey okaiin,1,0,0.2963,1.0,-2.0,-1.1393752,1.9977038,0.8252359,2.1530111,1.9802811,2.3486176
+f34r,6,oteol chekey chetey oll,chesydaiin cheky fas aiir amg,0,-1,,1.0,-1.0,0.7967471,-0.8932983,1.2976756,0.3621937,0.5792755,1.6399672
+f34r,12,char aiin okor ar tol,qokar chckhy chdal ked qokar ar daiin dam,0,0,0.74074,0.0,-3.0,-0.8623944,-1.7826624,2.3978434,0.2357537,0.1758582,-2.6558571
+f34r,13,ykeo lor ochey oly,okaly kechdy qokchdy chor ar aiiin daly,0,0,1.11111,0.0,-3.0,-0.6214284,0.4463798,0.0,0.4188818,0.6816578,-0.5179793
+f34r,14,or ar y kar ol al oky,chody qokal chedy chcthedy cheky daram,0,-1,1.18519,1.0,1.0,-1.3429487,0.1817618,1.8996735,2.2531155,2.2511361,-1.3114598
+f34r,15,sair chekar cheky shek,cholchedy qokedy yk cheolchcthy,0,0,1.33333,0.0,0.0,-0.4407435,1.238756,0.1008415,1.4764434,1.6752355,2.5827689
+f35r,11,shoheaiin chol cthaiin l chaiin lchal dal,dair aldy n,0,0,0.41176,0.0,4.0,1.396811,1.0407879,0.8074022,1.4959884,1.303126,3.3303027
+f35r,12,olor chy chaiin chy taiin kchey koldy,chetchaiin,0,0,0.41176,0.0,6.0,1.6470222,1.0362292,0.8159896,1.5232246,2.0914819,3.2374819
+f35r,13,qokoiin chaiin qokchaiin lshy lodaly,oteey taiin,1,0,0.70588,1.0,3.0,1.3356322,2.8203624,0.3230254,2.7818292,2.8282002,3.7336416
+f35r,14,cthol chol aiin qotchy otchor daiin,shol qotaiin,0,0,0.52941,0.0,4.0,2.204194,-0.4415846,0.0,-0.171607,-0.0135087,2.2497223
+f36v,3,dchytchy ytor s,otaiin qopchor otar otchaiin s,0,0,1.33333,0.0,-2.0,-1.2980965,0.7654444,0.0,0.895444,0.7873952,-0.8312111
+f36v,4,qotchor y ky ty dy,daiin cthor,1,0,1.22222,1.0,3.0,1.0126358,1.405287,0.3487945,1.287489,1.1051554,2.4420074
+f37r,6,shor shol qokchy qotomody,dchol daiin,0,0,3.0,0.0,2.0,0.8816988,0.0426991,1.0152694,0.908469,0.821353,2.1426871
+f37r,9,ykchody qotchy ykaiin chy qotordy,otcho loldaiin,0,0,,0.0,3.0,1.2674303,-0.3580002,1.0152694,0.8706133,0.8566202,2.4836977
+f37r,10,qoto o kchochor dchor chy shy daiin,ychey kol daiir,1,0,0.94118,1.0,4.0,2.3166288,0.604391,-0.3222339,0.6259004,0.4060536,3.1067724
+f38r,2,okshey chodys,ytoiin otaiin otaiin cthar,0,0,0.73684,0.0,-2.0,-1.6937979,-0.5247913,0.4456665,-0.1933866,-0.2967275,-2.2558845
+f38r,3,qokor okaiin,otaiin qo kchol chokokor,1,0,0.68421,1.0,-2.0,-1.9943079,2.8203624,-0.3690927,2.4233251,2.0747909,-0.2546788
+f38r,4,ychok chey chckh,chy chko r odaiin d aiin sy,0,0,0.57895,0.0,-4.0,-1.2247436,0.7915136,0.2167281,0.8949928,0.8051602,-0.3472988
+f38r,5,o kor chey kain,chor ctho dain ckholdy,0,0,0.57895,0.0,0.0,-1.0059313,-0.014999,-0.7152414,-0.4570578,-0.5603916,-1.0518819
+f38r,6,ysho sho kos,daiin okoy chochor daiin,0,0,0.68421,0.0,-1.0,-1.5366979,1.1612479,0.443887,1.3974802,0.8132042,0.0070042
+f38v,2,choiin shey key sho oiin s chol ldy,okeaiin o kom,0,-1,0.82353,1.0,5.0,2.0508952,0.341166,2.0552283,2.0051203,2.2036168,6.5893438
+f38v,3,qokeey keor daiin okey keey daiin,dair daiin s,1,0,0.88235,1.0,3.0,2.6899353,1.7219033,-0.9008212,0.9322039,1.6714559,3.0795121
+f38v,4,okeey d aiin qokeey chotey tody,oky aiiin d,0,0,0.70588,0.0,3.0,1.6223748,0.0,0.0746105,-0.1248828,-0.0495635,0.5263017
+f38v,5,qoty daiin chol oteeol dody,cheod chody,1,0,1.05882,1.0,3.0,1.8243778,1.9270641,0.0,1.8483126,1.9906503,3.6052935
+f38v,6,sho keeey key tey daiin daiiin,dain dain,0,0,0.76471,0.0,4.0,2.0024874,1.0407879,-0.3211478,0.3171611,0.5015707,1.1101226
+f38v,7,daiin qol chy dain * or daiin,dain daldy,0,0,,0.0,5.0,1.9828636,0.0,-0.8159896,-0.5383437,-0.0205441,1.6183026
+f39v,8,oekar aiin olkaiin olky dar ald,shek chek qokchy dar ain,0,0,1.69231,0.0,1.0,0.2417448,0.3255642,1.2586629,1.550683,1.6783669,-0.175093
+f39v,9,tar aiin dal ar ain cheor ydam,shody okal shd y kshy or,0,0,1.69231,0.0,1.0,-1.336893,1.5095635,-1.9417002,-0.1679834,-0.4263052,-1.6637404
+f39v,10,dar ar ykar or yky chdy fchor,qokain ar sheedy olchef,0,1,1.92308,-1.0,3.0,-0.0253065,-1.7219033,0.1586225,-1.3379701,-1.2236499,-1.9268558
+f39v,11,sarol chedy shekam qokar chl,ykeedy chckhy dalor dy,0,0,2.30769,0.0,1.0,-0.7967471,1.1335421,-0.2188067,0.829132,1.0299048,0.9584593
+f39v,12,paiin alaiin otal chd okar am,okar cheodal ockhy,0,0,2.76923,0.0,3.0,1.091111,2.4231383,-2.3943582,0.2393976,0.6845721,1.1903951
+f39v,13,dain ockhedy otedy okedy,lchdy okaiin daiiin y,0,0,3.69231,0.0,0.0,-0.0138622,-0.7634591,0.3184035,-0.558374,-0.6759968,-0.1071611
+f40r,2,qokar okar okedy dar,ykchey kaiin okas chedy okar a ralos,1,0,1.26667,1.0,-3.0,-1.2291128,2.2995238,-0.4158136,1.9802541,1.9727673,1.2867357
+f40r,3,shy qokal chdy chckhd,otor aiir o ky okolchy qokar okam,0,-1,1.73333,1.0,-3.0,-0.9594478,-0.10497,1.4027873,1.3887674,2.021009,-0.1071547
+f40r,4,or aiin chekody dar,qokol okaiin okar oky okoldy ol,0,1,,-1.0,-2.0,-0.6351608,-0.8858447,-0.8535164,-2.085888,-1.9506828,-4.5678763
+f40r,5,lokar qokar okar,okol ol chedy qokchd ar ar or dag,0,-1,2.33333,1.0,-5.0,-1.8714061,0.1930041,0.9886016,1.9886708,2.2157377,-2.1301351
+f40r,6,tor or ar shok or am,o lshedy qokam chdy kar oraiin,0,0,,0.0,0.0,-0.0473434,1.7119777,-0.5259387,1.0487497,1.0119153,3.2323292
+f40r,7,yaiin chekaiin oky,ycheey,0,0,2.73333,0.0,2.0,2.0352613,-1.0585379,0.479024,-0.2353501,-0.2663064,1.8253259
+f40r,9,taiin ol olaiin or,dain okaiin okaiin okaiin daram,1,-1,2.13333,2.0,-1.0,0.2241626,2.0719691,1.1924136,3.6175812,3.4129335,3.2550365
+f40r,10,saiin olcheey chdy,ychey ka*ar oky ykedy okair ody,0,0,2.0,0.0,-3.0,-1.0274484,-1.0713822,0.0,-0.8948219,-1.6032577,-3.3327382
+f40v,14,saiin o lchey kchedy okar qokchdy dy,qokees am chdy,0,1,4.0,-1.0,4.0,2.456403,-1.6757732,0.0,-1.882683,-1.9326819,2.2895071
+f40v,15,qokchey qody or aiiin o kaiin o ckhy,sheod faimy,1,0,3.73333,1.0,6.0,2.1733227,1.6136994,-0.2515016,1.8717262,1.7698563,4.2240191
+f40v,16,shol kedy lor ar okar qoky kedy r,yteey qokam,0,-1,3.53333,1.0,6.0,2.4682914,1.0606293,0.9893222,1.7977499,1.8526466,5.7632644
+f40v,17,tochey qokeedy qokaiin okeos qokar,okees ar oky,1,0,3.33333,1.0,2.0,1.4754846,1.9839961,-1.0594054,1.3752772,1.6386233,2.2083531
+f40v,18,saiin otain chckhy okal okair arol,qokey okary,0,1,3.06667,-1.0,4.0,2.1643677,-1.6757732,0.8990259,-0.8101284,-1.0341063,3.2583386
+f41r,2,ykeeo alshey ykedy kesh dy dy,dor ycheoky qokeed chpy qokedy dy,0,0,2.55172,0.0,0.0,-1.0675605,-0.7227622,0.0,-0.5350187,-0.3231627,-3.0321264
+f41r,3,qok say qokedy ychdykchdy,qokedy qokedy shekchy cheky daly,1,1,,0.0,-1.0,-0.2846756,0.0,0.4929642,0.3171739,0.2998452,-1.0576152
+f41r,4,chdchy ytcheeky ypchedy schdy,ytedy cthhy chees oteey otal dam,0,-1,2.06897,1.0,-2.0,-1.7661922,-0.3482115,2.3885971,1.87368,1.8783148,-1.2819947
+f41r,5,qotchy sal yteedy kchdy,dchedy keedy dchedy dalain,1,0,3.65517,1.0,0.0,0.0138622,1.3487555,0.7152414,1.892417,1.9121273,2.5405953
+f41r,7,parchdy kchey yteedy qokeodo,okedy chkedy qokedy chedy qokedy,1,0,,1.0,-1.0,-0.8976304,2.4231383,-0.303896,2.1259139,2.3388854,1.1063765
+f41r,8,dair chedy chckhy qokey lchdy,qokedy qokal chekedy qodar ag,0,0,2.41379,0.0,0.0,0.0,-1.7219033,1.6620831,-0.0734425,0.0673293,-0.0123963
+f41r,9,qokeedy okedy chekedy chedy,chckheody chekol daiin cheo al otedy,1,0,2.89655,1.0,-2.0,-0.8228408,1.7106756,0.0,1.6162306,1.7620966,-0.9611034
+f41r,10,sshok shedy qekchdy dchdaldy,ykedy qokeedy qokedy qokeg,0,-1,2.82759,1.0,0.0,-0.6129548,0.1342979,1.5164823,1.4412762,1.0288121,1.6264013
+f41v,3,dshedy tchey s aiin shekey okedy okaly,daiin okedy ykeeody choy keoy dam,0,-1,0.92857,1.0,1.0,-1.6534273,0.5650404,1.8956329,2.2826523,2.7954298,0.5473935
+f41v,4,qokeody okey qokeody oleeol lkedy,lkeeody qokeedy okeey qokol sheols,1,0,1.21429,1.0,0.0,0.9433513,0.9584442,0.2730597,1.1827946,1.2175823,2.5393308
+f41v,5,ycheos olchey daiin or cholalaiin,oteedy qoteol oteodar orain,0,0,,0.0,1.0,0.8976304,1.9753707,-0.1007482,2.0635662,1.7504387,1.6021666
+f41v,6,tadaiin ol cheos yteedy okal old,oteol qokal or oteody,1,0,2.71429,1.0,2.0,1.1393752,3.6488106,0.5434215,3.8701905,4.1344424,4.8861957
+f41v,7,ykeey okey ykeeol ckhdy chdal,ykeo aiin okeody oly,0,0,3.64286,0.0,1.0,-0.0215696,0.0,0.3837808,0.2947165,0.2707166,0.1649451
+f42r,10,choty dol ksheo cthor otol cthol chol,shol dain,0,0,0.23529,0.0,5.0,1.4166206,-0.9754225,0.7244876,-0.4298693,-0.8052065,3.176791
+f42r,11,qotor cho chody daiin shol ctheey dar,chy daiidy,1,0,0.17647,1.0,5.0,1.494118,1.6365054,-0.772524,0.8450113,0.853881,4.4942142
+f42r,12,dcheey chol shol chokaiin choeky dcky,dain dal,0,0,0.41176,0.0,4.0,2.1266966,0.3731478,-0.3797402,0.1055527,0.0021424,4.0548314
+f42r,13,qopor shol shot shol shol daiin dain s,cheam,1,-1,0.41176,2.0,7.0,1.2081531,1.9270641,2.4734287,3.9926522,3.8923641,8.5654055
+f42r,14,sho kshey choty chdain chodaiin daiin,dam,0,-1,0.23529,1.0,5.0,1.8471932,1.0407879,1.5726075,2.3196156,3.0761492,4.8272112
+f42v,2,dshey tchey y kchey chtchy c*hy dan,dain otol daiin,0,0,0.38889,0.0,4.0,1.6793493,0.5650404,-0.593799,-0.2318825,-0.237891,1.5388584
+f42v,3,sho chotody chotol oky chol chol,dl chcthy otoy,0,0,0.44444,0.0,3.0,2.3894253,0.492117,0.3866489,0.4928283,0.5375801,3.7451828
+f42v,7,chok sheo key keeeyd,chekeesshy,0,0,,0.0,3.0,1.3858968,0.2705262,0.8304635,0.868431,0.483548,2.7894635
+f42v,10,schor okchey chy shol olor cheaiin,ctchy tcheeb d,0,0,0.55556,0.0,3.0,2.3894253,0.0747,-0.7413791,-0.6452585,-0.8771069,3.6082838
+f42v,11,qo aiin qokeey kchol cheal o t eold,shey teaiin d,1,0,,1.0,5.0,2.0508952,1.3260018,0.618032,1.7028776,1.566254,4.7834383
+f42v,12,chotcheey chol ol chaiin oteeaiin,chkchy taiin y,0,0,0.72222,0.0,2.0,1.5208636,0.0541377,-0.4975862,-0.6599577,-0.6920177,3.5309706
+f42v,13,sho chey teor shey checthhy daiin,chokeey daiin,0,0,0.44444,0.0,4.0,2.8470354,0.9754225,0.0,0.9477968,0.6900232,4.5405489
+f42v,14,qoteey chy kchy cthy ctsees choly,sarar aral,1,0,0.66667,1.0,4.0,3.1475453,0.4177819,-0.3837808,0.064683,-0.0950358,3.8868038
+f45v,2,okol chor daiin cthy okchol chom okolor dy,okchol s,0,0,1.71429,0.0,6.0,1.8479595,0.0,-0.0848315,0.0193861,0.0168401,2.8837437
+f45v,3,qokchy l or cheol qotol qotol chy ky cthod,ykar yd,1,0,,1.0,7.0,1.8479595,1.551324,-0.3181462,1.1299267,1.3947655,5.8582698
+f45v,7,tchtcho kchol dshy o tyol,ytchom,1,-1,,2.0,4.0,1.8997846,2.3579118,2.0644746,3.8693615,3.5697286,5.072106
+f45v,8,yksheor odal sho dy pchom,otor oaiir,-1,0,1.42857,-1.0,3.0,1.8243778,1.2690384,-1.3972785,-0.1258361,-0.036325,1.9945083
+f45v,9,ychor cthy chol qokom sy,sa ykchom,0,-1,1.5,1.0,3.0,1.7607426,-0.4272098,1.4134396,0.9892608,0.6571034,2.6121486
+f45v,10,dshor otshy oky tsholol,ytchord,0,0,,0.0,3.0,2.0835769,0.3160497,-0.3228159,-0.2749438,-0.2183312,1.8585062
+f47v,2,dsheey shy cphy otchey daiidy chory,daiiy,0,0,0.33333,0.0,5.0,1.8471932,0.5650404,0.338223,0.6592294,0.7221936,1.6676239
+f47v,3,shol char oteol dor otchol chkchy,daiin,0,0,0.22222,0.0,5.0,2.7905446,1.0407879,0.7632023,1.377007,0.9941304,3.6261876
+f47v,4,qotol sheey kol sho keechy qoty,cthy,1,0,0.5,1.0,5.0,1.7229841,1.0679969,0.121854,1.1571154,1.0055806,4.6485374
+f47v,5,dsholy shees chor ody shy sy,sary,0,0,0.61111,0.0,5.0,2.3359389,-0.739081,-0.6099446,-1.1546847,-1.4649779,2.9585359
+f47v,6,chody cheor saiin dochod,chol,0,0,0.27778,0.0,3.0,1.6373072,0.0,0.1330038,0.3955009,0.0409631,2.8713407
+f47v,10,chotcho ltchey o tcho tchy dy,chol chody dar,0,0,0.83333,0.0,3.0,1.3218648,0.0,0.772524,0.5684336,0.7095793,-0.5074878
+f47v,11,oteey cho chdy chy key chyky,dchy daiin chy,0,0,0.83333,0.0,3.0,1.9348196,-1.4716069,-0.4361363,-1.7734376,-1.7225251,1.7832524
+f47v,12,chy cho keesy chy chy cheky,chochy daiin,0,0,1.05556,0.0,4.0,2.6929396,0.0200325,0.327066,0.6114159,0.68182,4.0253367
+f47v,13,dshy daiin chdlety chaiin,dcheey otald,0,0,1.22222,0.0,2.0,1.9943079,0.1918926,-1.3594112,-0.8752721,0.0162274,1.7890079
+f48v,2,chey tedy otchody ykeedy otar yotedy cthdy,okain chety choolkeey,0,0,1.92308,0.0,4.0,-0.0951713,0.0706397,0.3452587,0.3633405,0.3203641,-0.3334425
+f48v,3,alchey kor y keody olkeeey chody chedy daly,okeeor aiin otar air am,0,-1,2.46154,1.0,3.0,-0.0983242,0.6017787,1.8956329,2.5762303,2.7138045,4.6166614
+f48v,4,dchedy tchddy otsh okeey ty otar alchdy,yteedy oteed y kedy m,0,-1,2.76923,1.0,2.0,0.7913585,0.124157,1.7071784,1.7220087,1.9829508,1.69514
+f48v,5,lkeey qocthedy taiin shed qokar otedy dy,dain tolkain otam,0,-1,2.38462,1.0,4.0,0.8655472,0.7634591,2.3885971,2.6889796,2.6672863,2.277438
+f48v,6,shdy qokain okar otar or otees ol or ain,otal ok y tar chedy am,0,-1,1.92308,1.0,3.0,-0.3664704,1.6906879,1.6733557,2.839201,2.6403269,2.9570918
+f48v,11,ykeedal chckhy,ykal y tam or cheedls sary,0,0,0.46154,0.0,-4.0,-2.3924296,0.0,0.0376051,-0.1063213,-0.1387894,-2.0582173
+f49r,3,dsho,dchor dchor daiin dor cheoraiin,0,0,1.6875,0.0,-4.0,-1.8237761,0.7073988,1.4329257,1.797358,1.3158948,0.0256271
+f49v,30,dcho d chol chokchodaiin chokchy tchol,okchokol,0,0,0.55556,0.0,5.0,2.774725,0.3758266,0.0,0.6311241,0.6282183,2.376026
+f49v,32,tchotchey chokeeodol rcheey otchodar,dcho dchog,1,-1,0.38889,2.0,2.0,1.5835343,1.6883901,1.0575252,2.9198795,2.5324546,3.0775396
+f49v,38,chokeo sho cheor cheokchet chor daiin dy,daiin qokg,0,-1,0.27778,1.0,5.0,2.9204982,-0.986113,1.5545039,0.4702599,0.1737309,2.5903129
+f49v,40,oaiin chy daiin chol chaiin kshardy,chokchy,0,0,0.66667,0.0,5.0,2.9075152,1.251358,0.6327925,1.7544293,1.5496252,3.7829503
+f49v,42,qokeaiin cheo chor choteey kcheol dain,cho daisin,1,0,0.33333,1.0,4.0,2.1713518,2.3914,0.0,2.57589,3.1276994,5.0980164
+f49v,44,chokaiin cho dls chariin daiin chain dy,chetcho dy,0,0,0.27778,0.0,5.0,2.9204982,0.2461569,0.0,-0.0157486,-0.0930091,1.7204952
+f49v,46,oaiin cheky * cho rchseesy kchor sol,chctho s,0,0,0.44444,0.0,5.0,3.4117409,1.2714163,0.0497168,1.6238589,1.2829204,3.2405634
+f49v,48,qotcheol chey chor chokaly chor dal,chaiin d,1,0,,1.0,4.0,2.6625944,1.9149777,0.4474223,2.7176768,2.9085222,5.1632817
+f49v,50,chol chor ches chkalchy chokeeoky,chokoran,0,0,0.55556,0.0,4.0,2.2033863,0.0,0.688035,0.7360644,0.5881925,2.8116185
+f50r,9,ytchdy kchedy,ykeey kaiin qokain ald alosam,0,-1,2.94444,1.0,-3.0,-1.5623991,0.1055144,1.5412081,1.8176394,0.8129718,0.9001009
+f50r,10,solkaiin,opalke chckhy darin chky,0,0,4.27778,0.0,-3.0,-1.4850721,-0.3308741,-1.4272705,-1.5295909,-2.1356796,-2.9082847
+f50v,9,ytsheod ain sheshy echedy kchdy,otaiin okaiin oky,0,0,2.16667,0.0,2.0,0.168125,-0.2524858,-0.4120011,-0.2000863,0.1684014,-0.0508331
+f50v,10,dchedy okaiin olchdy oloeedy,ykeeod ar arood,0,0,3.05556,0.0,1.0,1.2746336,1.1234446,-0.291412,0.7174378,0.5133571,1.9180274
+f51r,15,qokol cheor ckhal s or aldy,otal,1,0,0.375,1.0,5.0,1.6932793,1.9415236,0.2919406,2.3514943,2.5038874,5.8844386
+f51v,2,dshody ckhody qokol dykaiin chy,qokey daiin cthy,0,1,2.0625,-1.0,2.0,1.0031277,-0.4686804,-0.060026,-0.5728028,-0.4230763,1.7456693
+f51v,3,tchody cthy chckhey qod ytchody,dchol saiin ytam,1,-1,2.25,2.0,2.0,1.0031277,1.6883901,1.5412081,3.126412,2.9949709,1.7964448
+f51v,4,otaiin qodal ytol cheodar s ody,oteo daiin shokog,0,-1,,1.0,3.0,1.0274484,0.0,1.7049295,1.8058683,2.2237227,3.9064887
+f51v,5,todaiin ytady qokol shodol qockhy,ykol otaiin dar y,1,0,1.625,1.0,1.0,0.6108401,2.731614,0.2302228,2.8261612,2.5576838,2.8605421
+f51v,6,okor ctheody qocphy qokal qotaiin,otykol chol daiin,0,0,1.5,0.0,2.0,0.168125,0.3896177,0.0,0.2643198,0.2900706,-0.3711152
+f51v,7,qotol chodaiin qokcheody cho r chod,ycthol s olcheety,1,0,1.5,1.0,3.0,0.8722539,1.4449567,0.2970033,2.1915081,2.2680897,2.082075
+f52r,2,oty shor ykoldy qoky koldal oteees dals,otar dl,0,0,,0.0,5.0,1.7769236,0.0,-0.054253,-0.0250023,0.2164276,2.7946866
+f52r,3,tchotshey qoty okchol tchody qotam oky,ytoldy,1,0,1.93548,1.0,5.0,2.6399038,2.3579118,-0.4889236,2.0052383,2.2193711,2.9711248
+f52r,4,l shopchy qoky qotchy oty dar oty dam,ychcthod,-1,0,2.0,-1.0,7.0,1.6405607,-0.178053,-2.5308472,-2.6389836,-2.5429269,-0.9396806
+f52r,5,oky chor okchal okchar shor tol ykair,ytchdam,0,-1,2.06452,1.0,6.0,1.5695248,-0.5247913,1.5521476,1.018005,1.0496134,4.4921609
+f52r,6,daiin shedaiin qodal dy chokam otchordy,okchol do,0,0,1.74194,0.0,4.0,2.4869996,0.2758006,0.303896,0.5186705,0.6048688,3.5316755
+f52r,7,qokchy qockhom dals shodaim tcham dody,ykeey daig am,1,-1,0.70968,2.0,3.0,2.106887,1.551324,2.3885971,3.584142,3.511915,4.4479147
+f52v,5,yteey cthor cheos cpheodar dy,sarg,0,-1,2.17647,1.0,4.0,0.8544223,-1.0551306,1.5164823,0.3226852,-0.202432,0.8109731
+f53r,5,oksh otol cfhy cphodol ykody qokchod,otcho qot oty,0,0,0.5625,0.0,3.0,1.7465839,0.8226586,0.726757,1.3034089,1.2238735,1.7955109
+f53r,6,ykeodar oqoor ocki odor chain qokod,ykchdy chees dal,0,0,0.625,0.0,3.0,1.446074,0.0,0.2514336,0.1933275,0.4275281,0.6391048
+f53r,7,sodar otos qoy tchy otey chos okod,ykchody qokchy,0,0,0.5,0.0,5.0,2.1369594,0.3128143,0.1950374,0.348207,0.9029272,4.0702406
+f53r,8,qotchol dar qoty chtor oltsho cto,ykeeod o y toyd,1,0,0.5,1.0,2.0,2.1453065,1.551324,-0.7642923,0.8285228,1.2398518,4.3949618
+f53v,12,ycheey kchy oky kody,ydam,0,-1,,1.0,3.0,0.8759919,0.0502943,2.3885971,2.1535227,2.0552583,3.193775
+f54r,2,ytodaiin otchey otchey qockhodal,sockhody sar,0,0,,0.0,2.0,1.5765502,-0.3361331,0.3554637,0.2825018,0.1925674,1.8079319
+f54r,3,daiir cthody otal ekchody ol s or y,ytchey dam,0,-1,1.5,1.0,6.0,2.1733227,0.7887224,0.8751115,1.5383875,1.6830216,5.3157602
+f54r,7,dor s sheey ksheody sho or cheey chety,sol desh dam dam,0,-1,0.58333,1.0,4.0,1.3239239,0.0537178,1.5356169,1.6593427,2.3529039,4.8555492
+f54r,8,toshey kodl ckho dar sheekal s aiin,okeam etchal,1,0,,1.0,5.0,2.9135141,1.9839961,-0.7233288,1.3137082,0.873668,4.6925499
+f54r,9,oaiin or ol sal qokor chor ckhol s,s sho chol daiin,0,0,1.08333,0.0,4.0,1.1841497,0.833635,1.1716646,1.6918955,1.7840157,5.4896532
+f54r,10,tor ol dol or chol chol ckhol okol oky,ytchor ol koldy,1,0,1.0,1.0,6.0,1.7162115,2.6260997,0.4120011,2.6526042,2.4059193,7.2441513
+f54r,11,daiin okor or ol ckhol chor cho* dam,or sho chol dom,-1,-1,1.25,0.0,4.0,1.1841497,-0.5194424,0.0107546,-0.3318928,0.1948538,4.2120708
+f55v,2,oeeed yteey okeedy qoaiin,okeody ykeesan,0,0,2.875,0.0,2.0,0.5491161,0.3717494,-0.7392355,-0.1746158,-0.0684175,0.8397581
+f55v,3,qokeeey os ain qool al chedy,sar aiin ol kar am,1,-1,,2.0,1.0,0.4568805,1.6757732,1.5412081,3.4248,3.8282185,4.3796802
+f55v,4,okar chckhdy cheody keeyfar al,ochedy qokain ody,0,0,,0.0,2.0,0.4630938,-0.2570084,-0.2919406,-0.5473877,-0.6524933,0.5105315
+f55v,5,qokaiin chaiin ykain ykan ody,daiin chedy talam,1,-1,1.625,2.0,2.0,0.4630938,1.405287,1.5412081,2.9412935,3.0334935,2.262776
+f55v,8,tar chedy qokaiin okar qol,otar cho*ar talody okar y,1,0,,1.0,0.0,0.0,2.6082057,0.8722087,3.9157995,3.8679321,3.8134726
+f55v,9,ykaky qokchy okal chey or,or aiin okaiin ykain otaky,0,0,0.6875,0.0,0.0,0.0,-1.4136791,-0.7607956,-1.4151148,-0.9477603,0.8698838
+f55v,10,oaiin ol s aiin okaiin oky,ytaiin otar y kal ykar ol,0,0,0.6875,0.0,0.0,-1.0723675,1.0539674,0.205889,0.5573092,0.2749901,-2.2771164
+f55v,11,ykaiin cheoar cheeky oldy,aiin okal oltchy or y orain,0,0,0.625,0.0,-2.0,-0.5878174,-0.1542725,0.9382122,0.7096986,0.5122953,-2.1116554
+f55v,12,daiin ar cheky olkeechy sl,ar aiin daiin otam,0,-1,0.75,1.0,1.0,-0.919014,0.3851823,1.4267509,1.9068462,2.4826188,2.5900841
+f56r,4,qot chor chor chokor chkor chy,okar chdy,1,0,1.88235,1.0,4.0,2.817789,1.5519059,-0.6327925,1.3587622,1.380978,5.1045627
+f56r,18,sho chokchy kchoar,sotodan,0,0,0.82353,0.0,2.0,2.0352613,0.7244962,-0.3713704,0.5222338,0.4937991,2.436806
+f56v,4,schy t chey daiin d eey tad,dain,0,0,,0.0,6.0,2.4424258,0.1197433,0.7997914,0.9000638,0.4195065,1.394625
+f57r,7,daiis sheedy qokeedy chetey,oteeod shekey tedy okaldg,0,-1,,1.0,0.0,0.9898202,0.5362366,1.2710667,1.9618857,1.9923794,3.3784574
+f57r,8,tair sheedy ochedy ckhhhdy,okchy chedy dal qokedam,1,-1,,2.0,0.0,-1.0723675,2.2185879,1.5412081,4.0647967,4.2026236,2.9673481
+f57r,9,adair sheeo ckhy sar al daiidy,dcheckhey daiin chedy cthedy,0,0,1.64706,0.0,2.0,0.5878174,-0.6143901,0.0,-0.4445294,-0.5645397,2.1298469
+f57r,10,qoetchey kedy shedaiin,s cheos ykeos qcthhy tcfhy,1,0,2.58824,1.0,-2.0,0.6566171,1.5761543,-0.8308972,0.891942,1.196091,0.4846172
+f65v,2,daiin sheek l ody,yteo qops air cheoteey dalom,0,-1,2.14286,1.0,-1.0,-0.2091843,-0.2489908,2.0552283,1.7625247,2.0400611,2.5988875
+f65v,3,ytal cheot shky y,sas cheody,0,0,,0.0,2.0,1.0022388,-1.0551306,-0.3184035,-0.95062,-1.1980659,0.8838334
+f65v,5,dshedy okeody qokd,shckhy choky chokeody okey dy,0,0,1.35714,0.0,-2.0,-0.2225492,-0.0271883,0.1797132,0.3395582,0.1972105,-0.2097918
+f65v,6,qo ytchey sh ckhhcphy,ykchedy chedy shckhdy,1,0,,1.0,1.0,0.2441188,1.379491,-0.3700671,1.0574572,0.958825,1.194649
+f66v,13,ydees shey daiin dalkal,ykedaiin shedar okchdy oty,0,0,0.83333,0.0,0.0,1.0723675,0.6342414,-0.2863494,0.686079,1.6285623,2.1532686
+f68r1,3,ykor shey qocheey chokal,okeey ror eckhear daram,0,-1,3.46667,1.0,0.0,-1.0723675,-0.7476179,1.2492675,1.0157306,0.3684621,0.8570284
+f68r2,5,kcheoey cheody,sain ykeody chykchy,1,0,3.94118,1.0,-1.0,-1.0993053,1.9023071,0.6327925,2.2951132,2.3586454,-0.0007931
+f68v3,3,sho chokar sor chor cheky daiin dar aiiin,ytey tol cheeetchol sam,0,-1,,1.0,4.0,0.2262404,1.0606293,0.9091591,1.4429799,1.7913665,2.6867525
+f68v2,5,scheos seekey okey chody,okeos cheo sal ar oallchdm,0,-1,1.44828,1.0,-1.0,-0.0234628,0.2663621,1.2632622,1.6871464,1.9361573,1.5333861
+f75r,2,dain shey ly,ssheol qolchhdy chedykar chekeedy ror,0,0,5.2,0.0,-2.0,-1.3426945,-0.1538037,0.3901417,-0.3700107,0.0884695,0.4240765
+f75r,3,qokain chal,orchey qey kain sheeky ltain olkar or,1,0,4.93333,1.0,-5.0,-3.0532884,0.8858447,0.0568539,0.9304233,0.9388672,-1.3171066
+f75r,4,dackhy lkamo,ykeey lshey kal dy shey ok shey qokeedy,0,0,4.8,0.0,-6.0,-2.3130969,0.8942367,0.2528106,0.8730406,1.3354384,-2.5457075
+f75r,5,shey kar chey,ckhey r ain ol olsheedy qokeey qoky,0,0,4.73333,0.0,-4.0,-2.6492115,-0.1390722,-0.3530123,-0.9743624,-0.9665864,-3.9160541
+f75r,6,pcheykeeor olky,dar okey qokain chcthy qokeedy qoky,1,0,4.26667,1.0,-4.0,-1.9715592,1.6007598,0.0,1.3065573,1.245295,-1.6225921
+f75r,7,pchedy qokshdy,ytain chedy qokar chy lol chedy qoky,1,0,4.33333,1.0,-5.0,-2.7207057,2.3894822,-0.4120011,1.6445921,1.3976719,-2.598844
+f75r,8,sor chey qokardy,dsheckhy qokain chckhy lshedy okeedy,0,0,,0.0,-2.0,-1.1429019,-1.3891959,0.0,-1.5258462,-1.7442989,-1.9440119
+f75r,9,qokchdy chcthy lo,qokedy qokan checkhy qokar olchedy sal,1,1,3.6,0.0,-3.0,-0.7394637,0.0,0.5447512,0.0459413,-0.03787,-1.1878459
+f75r,10,dshor qotar chdy,shey qokain chckhy dy otey tedy lchedy,0,0,3.6,0.0,-4.0,-2.456403,1.145019,0.0,1.5320954,1.6000804,-1.0099893
+f75r,11,qokeedy qokair oly,qokeedy dy qokal okar shedy dor chekam,1,0,3.4,1.0,-4.0,-1.6214004,0.0,1.5825553,1.2271351,1.6928156,-0.7917617
+f75r,12,ssheckhy qokal oly,shey r ol cheey shey dy olshedy qoky,0,0,3.26667,0.0,-5.0,-0.7414346,0.362216,-0.3706539,-0.0860433,-0.2033526,-3.516759
+f75r,13,pchedy keedy qokedy,qokedy qokedy qokedy qokain olshedy,1,1,2.93333,0.0,-2.0,-0.3078993,0.1954727,0.0,-0.0926191,0.1073382,0.5310044
+f75r,14,sain al keishy qokain dy,olshedy qokain chckhy qokain otar aly,0,0,2.26667,0.0,-1.0,-0.3266128,-0.2587146,-0.0413472,0.197714,-0.013174,-0.411295
+f75r,18,sol sheedy qol shedy qol,otain char sar oly,0,0,4.73333,0.0,1.0,0.1533535,0.0836473,0.1647649,0.9606181,0.7825477,1.2769795
+f75r,19,qokshedy qol shey qoky,shey ithey qokain ar,1,0,5.06667,1.0,0.0,0.1298907,1.6136994,1.0594054,2.8403317,2.7033499,2.2610774
+f75r,20,ry shey qor chey lchey lo,ydain shey qokain,0,0,5.26667,0.0,3.0,1.1099957,-0.0247704,1.1910228,1.0937065,1.2326617,2.4445738
+f75r,21,oqokain chey qckhsy or,ysheor ol lor am,0,-1,5.26667,1.0,0.0,0.9648934,0.0548527,1.1924136,1.7417979,1.042452,-0.2329893
+f75r,22,odar shey qokain chedy,or shey kar chedy sar,0,0,4.93333,0.0,-1.0,0.1064279,-0.500898,0.6474043,0.0849478,-0.1809962,-1.0183562
+f75r,23,pchey kshey qokeey qokal,sshey qol chedyqokam,1,-1,4.73333,2.0,1.0,-0.6800799,1.4469561,1.2492675,2.7762379,2.6028567,1.7548377
+f75r,24,qokain olkeey qolkary,sain checthy lor ol,1,0,4.86667,1.0,-1.0,-0.2623969,1.6757732,-0.8990259,0.8101284,1.0341063,-0.3433823
+f75r,25,sain shckhy qokeedy shy dy,qokeedy lchedy ram,0,0,4.8,0.0,2.0,-0.5267264,-1.6757732,1.5412081,-0.340566,-0.0941923,0.9112515
+f75r,26,dain ol sheol dain ol qoly,dar ajy,0,0,4.8,0.0,4.0,1.8279688,0.0,0.2257195,-0.0269368,0.0193072,4.0294699
+f75r,28,tchedy pchedy qokeey sol oldair shecthy qol,l sheedy qokeedy lolchedy,1,0,1.06667,1.0,3.0,2.3911368,1.5659796,0.2061121,1.6155286,1.6767334,4.797992
+f75r,44,dchedy sain okedy qokedy otedy okoldy otar otam olaiin ch,dar dy,0,0,,0.0,8.0,2.5114864,0.2292078,-0.4697019,-0.4544303,-0.2488238,5.3915728
+f75v,3,sor sheky qokain okal dal olchedy,daiin chckhy lkar chckhy rom,0,-1,1.28571,1.0,1.0,0.2693858,-0.4525893,1.5519627,0.8162098,0.8388112,2.1303472
+f75v,5,dl shckhy kain olchey qokain dalyrd,dl shedy qoteedy cthedy loly,0,0,,0.0,1.0,0.4091601,0.0,-0.3650487,0.146199,0.1388424,0.5735348
+f75v,7,qokchdy qokal dal ol chety lchdy,shedy ched otedy qotedy otar,1,0,,1.0,1.0,0.2693858,1.6136994,0.6474043,2.4976946,2.2991523,3.631355
+f75v,10,qokeed chedy ky okedy lchedy dar ody,dchedy dar olchedy otedy qoky,1,0,0.78571,1.0,2.0,1.1583066,1.1760792,-0.4120011,0.9843181,0.6526716,0.9110001
+f75v,12,qokedy rshey qol chey ol chey keed,sol key dy kedy qokal dar oly,1,0,0.71429,1.0,0.0,0.6948514,1.8578763,-0.179768,2.2173389,1.6318806,2.3328789
+f75v,13,ocheain cheedy qokal dain sheeky qoky,sshedy tedy otedy tedy taral,0,0,0.57143,0.0,1.0,0.4091601,-0.0434141,0.7039417,0.3877804,0.5581912,1.4752276
+f75v,14,qol sheckhy qokedy qokedy qokaly,sor chedy qoky olshty qokydy,1,0,0.5,1.0,0.0,-0.2949688,1.4603536,0.0413472,1.2358042,1.4258377,0.2878617
+f75v,15,sal ol olain olkey olshed qokaly,qokar chedy qokain ty lshdy qo,0,1,0.92857,-1.0,0.0,-0.2949688,-1.6757732,-0.2114634,-2.1145111,-1.7181786,-0.599884
+f75v,17,sal shed ykain qokain sheckhy ld,saiin ckhy lshedy,0,0,0.85714,0.0,3.0,0.7324796,0.0,0.0597729,-0.0732482,-0.595666,-1.0732688
+f76v,2,sshedy keedy cholkeeey otedor okor shedy chedy qokeedy oly,shey qoyky,0,0,0.73333,0.0,7.0,1.7399159,0.0808086,-0.0040406,0.0709784,0.4736414,4.6803657
+f76v,3,dchedy qokeedy oteedy chedaiin chey qokeedy olkedy ror,oteedy okal,0,0,0.73333,0.0,6.0,1.7399159,1.4716069,-0.3377135,1.0322485,1.0809724,2.3856751
+f76v,4,salkeey sor shecthy daiin okor chpchedy cpchy oty olor,otchy r alchl,0,0,0.93333,0.0,6.0,1.2823058,2.4025805,-0.2280902,2.0321353,1.8277208,3.273843
+f76v,5,s otain okain chcthedy qoteed y kedy okedy chedy,otedy teyteg,0,-1,1.06667,1.0,7.0,1.7399159,1.222992,1.5164823,2.3712922,2.3969711,3.7957343
+f76v,6,qotees olkeey okeedy qoeeedy chckhey sheor aiin otar,cheedy lchedy,1,0,1.2,1.0,6.0,1.4394059,1.7106756,-0.772524,1.047797,1.0525173,2.8686563
+f78r,36,qotchedy lchedy lchedykedy qol,saiin ckhain or,1,0,0.25,1.0,1.0,1.6907936,0.4177819,0.4561432,0.5357781,0.9262257,0.979478
+f78v,25,teeol olkeshey qolcheol ol or sheckhedy,or ol sham,1,-1,0.25,2.0,3.0,2.0293896,2.1984139,2.3885971,4.3276382,4.3090599,5.5418712
+f82r,2,dchedy qolchedy qokain dy,qokeedy qokal lcheckhy lched,0,1,1.0,-1.0,0.0,0.6129548,-1.3487555,-0.3824772,-1.648122,-1.4845678,-0.1614315
+f82r,3,qokeey lcheckhedy qokaly,solkaiin chckhy qokaiin,1,0,1.1875,1.0,0.0,0.0,1.2385097,0.3230254,1.3198197,0.8416466,-0.5740072
+f82r,4,qokaiin octheol chkeey ldy,oteey qokal sheckhy qoky,1,0,0.9375,1.0,0.0,0.0,2.8203624,0.4889236,2.7788667,2.8613796,3.3765175
+f82r,5,sol lkchedy qokeedy qokal,cthol chedy qoteedy qokal,0,0,0.8125,0.0,0.0,0.0,-0.1158098,0.0,-0.1701151,-0.5587971,-1.2389963
+f86v3,16,dcheody skeeody qokshey cheodain ykched,sar aldy,0,0,,0.0,3.0,1.9654497,0.499694,-0.3456421,0.0858937,-0.05438,1.2079144
+f87v,2,schey ctheey qocthsy s,dcheoky s cth,0,0,2.05556,0.0,1.0,1.5505601,0.4101617,0.6903509,0.7452283,0.1363901,1.0036148
+f87v,3,y cheockhy okey cthy,yteeor ctos,0,0,2.72222,0.0,2.0,1.2329926,0.5552007,-0.3342583,0.0700023,-0.0572563,1.7911761
+f87v,4,dcheecthey cthosy,ykeeor oky,0,0,2.94444,0.0,0.0,0.5312638,0.2025685,-0.1528651,-0.0506125,-0.2570522,1.2794062
+f87v,5,ycheey keeo salckhy,eoiin scheom,0,-1,,1.0,1.0,0.9888738,0.1683021,2.0609893,1.9399764,1.8042171,2.4555562
+f87v,6,dcheos shey solchiyd,oteos cthey,0,0,,0.0,1.0,1.7640513,1.4716069,0.1703799,1.589014,1.5106801,3.3943952
+f87v,7,qotechoep cheos cthey,qokeod qokeog,1,0,1.83333,1.0,1.0,1.4635414,0.0,2.0204181,1.7124715,1.5810564,2.9192597
+f87v,8,shoeey cthey qo cthodol,yteodaiin sheol,0,0,,0.0,2.0,1.7076602,0.7917972,0.0,0.5862117,0.8119799,2.8809291
+f87v,11,kchor ol cheeol qok odal,lseeey keodam,1,-1,,2.0,3.0,1.5377301,1.3540693,2.2794137,3.5373601,3.4481221,6.2065529
+f87v,12,ytcheoqo chos ckheos cheoy,s cheol sal dain,0,0,,0.0,0.0,0.9920691,0.1244579,0.3378388,0.4791259,0.006104,-1.4974252
+f87v,13,ksheol qoar cfhs ykaiin,saral aiim am,1,-1,1.44444,2.0,1.0,1.5505601,0.6598242,1.5726075,2.2874096,2.7825392,3.7474759
+f87v,14,san ainy keol dair old,ain atolg,0,-1,,1.0,3.0,1.7607426,0.9781433,2.1885018,2.6381232,2.1010139,2.3454163
+f89r1,9,yshor s,oiiin daiin qokeey daiin ckhol qokain cheamy,0,0,,0.0,-5.0,-3.6312882,0.0766322,0.3407675,0.4053753,0.9710301,-1.556041
+f89r1,10,tdain s,chol cheoky cheody qokar dal chor ckhhy daiin,1,0,0.875,1.0,-6.0,-2.8910967,2.7847981,1.1716646,3.7834269,3.7340239,-1.1006411
+f90r1,4,talchor chodaiin chocfhor qokchor chockhy,okchod qofchol,1,0,0.70588,1.0,3.0,1.2098842,2.826152,-0.0034852,2.7550584,2.9372712,5.4619824
+f90r2,2,saiin ckheo saiin qockhey s ykeeody,s cheey chos ckhs,0,0,0.77778,0.0,2.0,1.2019552,1.1795885,0.3268575,1.4020545,0.4379931,0.4352747
+f90r2,3,dsheeos qokeod qokeo chol ol okal,saiin ctheo s ar,0,0,1.05556,0.0,2.0,2.1453065,-0.739081,0.6633405,-0.1096853,0.756661,3.1935957
+f90r2,4,al s oin cheo ro sokeey qokeeas,al aral oyr,0,0,,0.0,4.0,0.9122988,0.0,0.3229373,0.2724169,0.2471328,1.9098187
+f90r2,5,ychor ckhor qoeeor okaiin dom,olcheo rodaiin,-1,0,,-1.0,3.0,0.9109131,0.0458432,-1.2392387,-1.1700788,-0.9096965,0.6341705
+f90v2,2,podchey ctheod ikheeos cheey ykeey s ois,qokchas s oin sam,1,0,,1.0,3.0,0.8521822,0.4254344,2.0617397,2.3152136,2.0253134,2.3918118
+f90v2,3,saiin sheom sheey keeos ol cheeor chy,shy tchody okeeom,0,-1,0.58824,1.0,4.0,0.5052442,0.9086723,2.0024409,3.0962286,2.8972433,4.8630024
+f90v2,6,sal sheol shey qokeey qokeol cheody s,ykeeol dar chody y,0,0,0.64706,0.0,3.0,0.2611254,1.1335421,0.403235,1.0085107,1.3139241,3.8527056
+f90v2,7,shey s sheeyl sheol sheody tol sheocty,oteey chodar chog,0,-1,0.58824,1.0,4.0,0.5052442,1.3225277,1.1458948,2.1232966,2.239656,4.7440995
+f90v1,8,daiin okeeey cheo qotecheor cthodaim s,cheol chor okeam,0,-1,0.92857,1.0,3.0,1.806377,0.2051608,2.4734287,2.5414907,2.8351848,3.6771056
+f90v1,9,sheor ol qokeeoky okeeol okeeodaiin ytol,sor asiin aiin,0,0,,0.0,3.0,1.806377,-0.259325,0.8252359,-0.0431475,-0.0292579,1.4257535
+f90v1,10,ykeeor cheos qkhey cheos oteol okechod,oeey keeos aiiin,0,0,1.21429,0.0,3.0,1.806377,-0.4602083,1.1786393,1.1311546,1.2461412,2.2628712
+f93r,2,ycham s chol chotom cthodar sheo s oteodal s,ofchoshy cthoshol,0,0,0.73333,0.0,7.0,1.3650588,0.9226111,-0.0497168,0.4367643,0.368942,3.1842737
+f93r,3,dsho dal dalody ytchchy dam chody dal ol,schodchy qotchd,0,0,1.8,0.0,6.0,1.847724,0.8168633,0.1069187,1.2741162,1.0609033,4.0897572
+f93r,4,sol shotol qokchodal shody chotol s,otol ytchdg,0,-1,,1.0,4.0,2.3041419,0.0836473,1.3684732,1.5652546,1.9929047,6.0370656
+f93r,5,ol chody cfhol dol qokol otodar,chodain,0,0,5.0,0.0,5.0,3.0627097,0.9743414,0.2908079,1.4308875,1.8584999,6.3817495
+f93v,5,tshoky cthody qotchol ckhol dchog s,olo oteo? chodaiindy,1,0,1.28571,1.0,3.0,0.7423632,1.8104567,0.1563952,1.9693671,2.0432744,3.4724101
+f93v,7,oees ckheody qkcheey koldy tchodaiin ctheos,shodain qokeeam,0,-1,1.85714,1.0,4.0,2.1911065,-0.6610684,1.3096174,1.0311251,0.9631625,3.1389351
+f93v,8,dcho chody teol sheol cheeoldair okchey cthey,dsheog okeey dama,0,0,1.35714,0.0,4.0,1.8409476,-0.7073988,0.5286906,-0.4991112,-0.5492261,2.2333265
+f94r,7,pchedar oraiin cheor kas or als,o xockhhy olkain am,1,-1,,2.0,2.0,0.6351608,1.4753602,0.8716594,2.345628,2.5622135,3.8879074
+f94r,8,yty qokaiin ykal chdy qoky,osain chykaidy dam,0,-1,2.35714,1.0,2.0,-0.5267264,-0.899112,1.9532092,1.3446925,0.8181061,1.2430558
+f94v,2,ol teedy oteey qekeey oteey teedal,ykeedy qotarain,0,0,2.06667,0.0,4.0,1.831785,0.8824652,0.6462716,1.551557,2.6333851,4.2484337
+f94v,3,yshedy chdaiin otedy sdal tamdy,chdy qokeey tam,0,-1,,1.0,2.0,1.0031277,0.7757875,1.5412081,2.4033099,1.8391648,3.5406496
+f94v,4,dchdy otar otchy kedy qokchdy ol,okchy,0,0,2.13333,0.0,5.0,2.3881307,0.3758266,0.8389046,1.6748398,1.8553133,4.7277919
+f94v,6,ycheeo lkeol otor opchdy qotar aral,otor otchy tody oty,0,0,1.53333,0.0,2.0,0.4799663,1.3371326,-0.2863494,1.3829778,1.9093693,4.4098838
+f94v,9,ytar okedy okeedy qokshey otaiin y,ypchdair ol s aiin oly,0,0,1.13333,0.0,1.0,0.1868385,-0.2836196,-0.7074438,-0.5054921,-0.6266251,0.6909549
+f94v,10,ol air cheey okchaiin shy tararain,otody qodar oteey dar,0,0,,0.0,2.0,0.2103013,0.524465,-0.2908079,-0.1634284,-0.9063333,-0.4618349
+f94v,11,todaiin shcthhy qokar chetaiin chdy,ykol qoky or eedy oky,1,0,0.6,1.0,0.0,-0.1078512,2.731614,-0.4120011,2.2428523,1.8495696,-0.2024896
+f95v2,4,daiin olkain qokan shar shekydy dain alkain,okalaiin s,0,0,,0.0,5.0,3.2728357,0.1466188,-1.0946075,-0.5630246,-1.3580792,2.5056513
+f95v2,5,tar fcheey shos aiin okar olkaiin otalain,okaiin ar,1,0,1.51515,1.0,5.0,3.2789508,2.2185879,-0.2908079,1.9022671,1.5614261,4.4550779
+f95v2,7,qokeey dar chdykain,ytasal otain,1,0,,1.0,1.0,1.431888,2.1940094,0.0,2.0798484,2.5428863,3.6467698
+f99v,11,okoiin choty qokchol qokeol okoldy,qkholdy toly daiin,0,0,1.0,0.0,2.0,0.3467584,-1.4051405,0.8159896,-0.7925099,-0.4456145,0.9117917
+f99v,12,qokeo qokeol chockhy otol daiin oty,otockey da chor aiin,1,0,1.0625,1.0,2.0,0.9712014,2.8203624,0.2314828,2.6878254,2.6978384,3.8421139
+f99v,13,okoraiin okol shocthy,qokor oloiram,0,0,0.0625,0.0,1.0,1.4635414,-1.9977038,1.6822363,-0.3208916,-0.5133529,1.6218327
+f99v,38,ol cheey qokeol okeol okeol shokol,ykey,0,0,0.5,0.0,5.0,2.7905446,0.6604891,-0.2807702,0.0492074,-0.1954479,3.9718895
+f99v,39,dar shol okchey ckhey qokololal,okeol,0,0,0.4375,0.0,4.0,1.9219828,0.2758006,-0.1184297,0.5903101,0.5008441,4.2533439
+f99v,40,or aiin okeody okol odaiin qoky,olaldy,0,0,0.5625,0.0,5.0,2.1553916,-0.5839412,-0.4889236,-0.7519029,-0.7063422,0.2786377
+f99v,41,qockhol oiin shody qokol aiidal,aiidaiim,1,-1,,2.0,4.0,2.3543903,1.4635873,1.597995,2.6926723,2.7681173,5.4245449
+f99v,42,ol sheol olkeol okol or oraloly,ykeol okal okaldaly,0,0,0.875,0.0,3.0,1.091111,0.6604891,0.0,0.5569845,0.3327402,2.0632652
+f102r1,9,daiin orsheoldy qokeol,oteeody lshodykeodal qokshdy sy,0,0,0.63158,0.0,-1.0,-0.6848623,1.0984591,0.651035,1.4242446,1.3153947,0.4711669
+f102r1,17,ydar arody,oldaiin sody chockhy oly,0,0,0.57895,0.0,-2.0,-1.9943079,-0.0044512,0.4929642,0.4895009,0.701926,-1.5549942

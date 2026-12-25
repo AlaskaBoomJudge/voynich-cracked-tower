@@ -1,0 +1,78 @@
+all fused False
+swaps 1391 sheets 50
+       intact:  69.5%  [67.0, 71.9]  bits  0.182   wins/ties/losses 889 156 346
+            q:  61.2%  [58.2, 63.8]  bits  0.066   wins/ties/losses 685 332 374
+        bench:  67.5%  [64.6, 70.6]  bits  0.150   wins/ties/losses 865 147 379
+     qo+bench:  58.0%  [55.3, 60.8]  bits  0.038   wins/ties/losses 645 324 422
+          yds:  63.8%  [60.9, 66.8]  bits  0.115   wins/ties/losses 794 187 410
+         four:  53.7%  [51.0, 56.3]  bits  0.001   wins/ties/losses 516 463 412
+          one:  53.6%  [50.2, 56.6]  bits  0.011   wins/ties/losses 525 441 425
+       q flag:  55.2%  [53.4, 57.0]  bits  0.066   wins/ties/losses 157 1223 11
+   bench flag:  49.5%  [48.7, 50.3]  bits -0.003   wins/ties/losses 47 1283 61
+   four flags:  61.4%  [58.8, 63.9]  bits  0.105   wins/ties/losses 640 428 323
+last of first:  49.5%  [47.1, 51.8]  bits -0.008   wins/ties/losses 419 538 434
+no one-unit words fused False
+swaps 1236 sheets 50
+       intact:  69.8%  [66.8, 72.6]  bits  0.189   wins/ties/losses 791 143 302
+            q:  60.9%  [58.0, 63.5]  bits  0.066   wins/ties/losses 600 305 331
+        bench:  67.6%  [64.8, 70.6]  bits  0.153   wins/ties/losses 769 133 334
+     qo+bench:  57.8%  [55.2, 60.4]  bits  0.036   wins/ties/losses 566 296 374
+          yds:  64.0%  [61.2, 66.7]  bits  0.119   wins/ties/losses 705 171 360
+         four:  53.7%  [51.2, 56.0]  bits -0.001   wins/ties/losses 451 425 360
+          one:  53.6%  [49.8, 56.8]  bits  0.010   wins/ties/losses 457 412 367
+       q flag:  55.5%  [53.6, 57.2]  bits  0.069   wins/ties/losses 145 1081 10
+   bench flag:  49.6%  [48.5, 50.5]  bits -0.002   wins/ties/losses 44 1137 55
+   four flags:  62.0%  [59.2, 64.8]  bits  0.111   wins/ties/losses 585 363 288
+last of first:  49.0%  [46.7, 51.2]  bits -0.010   wins/ties/losses 359 493 384
+no q starts fused False
+swaps 555 sheets 46
+       intact:  63.3%  [59.7, 67.1]  bits  0.093   wins/ties/losses 303 97 155
+            q:  60.9%  [57.1, 64.8]  bits  0.055   wins/ties/losses 290 96 169
+        bench:  63.6%  [59.0, 68.5]  bits  0.084   wins/ties/losses 313 80 162
+     qo+bench:  60.0%  [55.7, 64.3]  bits  0.041   wins/ties/losses 293 80 182
+          yds:  54.5%  [49.3, 59.9]  bits  0.003   wins/ties/losses 249 107 199
+         four:  52.3%  [48.9, 56.1]  bits -0.016   wins/ties/losses 237 107 211
+          one:  53.1%  [48.6, 57.3]  bits  0.009   wins/ties/losses 222 145 188
+       q flag:  50.0%  [50.0, 50.0]  bits  0.000   wins/ties/losses 0 555 0
+   bench flag:  48.6%  [47.4, 50.1]  bits -0.006   wins/ties/losses 21 498 36
+   four flags:  54.9%  [51.5, 58.4]  bits  0.026   wins/ties/losses 175 259 121
+last of first:  45.6%  [41.9, 49.2]  bits -0.024   wins/ties/losses 155 196 204
+all fused True
+swaps 1389 sheets 50
+       intact:  69.5%  [66.9, 72.0]  bits  0.183   wins/ties/losses 887 156 346
+            q:  61.2%  [58.3, 63.9]  bits  0.067   wins/ties/losses 685 331 373
+        bench:  66.7%  [64.0, 69.5]  bits  0.147   wins/ties/losses 851 150 388
+     qo+bench:  58.3%  [55.5, 60.9]  bits  0.034   wins/ties/losses 647 326 416
+          yds:  63.1%  [60.5, 65.8]  bits  0.116   wins/ties/losses 780 194 415
+         four:  53.6%  [50.9, 56.2]  bits -0.001   wins/ties/losses 508 473 408
+          one:  53.2%  [50.4, 55.7]  bits  0.009   wins/ties/losses 513 451 425
+       q flag:  55.3%  [53.4, 57.0]  bits  0.066   wins/ties/losses 157 1221 11
+   bench flag:  50.6%  [49.7, 51.5]  bits -0.001   wins/ties/losses 67 1271 51
+   four flags:  62.6%  [59.9, 65.4]  bits  0.114   wins/ties/losses 670 400 319
+last of first:  51.4%  [48.7, 53.9]  bits -0.004   wins/ties/losses 426 575 388
+no one-unit words fused True
+swaps 1356 sheets 50
+       intact:  69.9%  [67.1, 72.6]  bits  0.190   wins/ties/losses 872 152 332
+            q:  61.4%  [58.3, 64.1]  bits  0.067   wins/ties/losses 670 324 362
+        bench:  67.1%  [64.3, 69.9]  bits  0.152   wins/ties/losses 836 147 373
+     qo+bench:  58.3%  [55.5, 61.0]  bits  0.033   wins/ties/losses 630 320 406
+          yds:  63.2%  [60.4, 65.9]  bits  0.117   wins/ties/losses 762 189 405
+         four:  53.3%  [50.8, 55.7]  bits -0.002   wins/ties/losses 491 464 401
+          one:  53.5%  [50.7, 56.1]  bits  0.010   wins/ties/losses 502 447 407
+       q flag:  55.3%  [53.5, 57.1]  bits  0.067   wins/ties/losses 156 1189 11
+   bench flag:  50.6%  [49.6, 51.5]  bits -0.001   wins/ties/losses 66 1239 51
+   four flags:  62.9%  [60.0, 65.7]  bits  0.117   wins/ties/losses 659 387 310
+last of first:  51.1%  [48.5, 53.7]  bits -0.005   wins/ties/losses 413 561 382
+no q starts fused True
+swaps 555 sheets 46
+       intact:  63.3%  [59.7, 67.1]  bits  0.093   wins/ties/losses 303 97 155
+            q:  60.9%  [57.1, 64.8]  bits  0.055   wins/ties/losses 290 96 169
+        bench:  62.7%  [58.6, 66.8]  bits  0.084   wins/ties/losses 306 84 165
+     qo+bench:  60.9%  [57.1, 64.6]  bits  0.038   wins/ties/losses 296 84 175
+          yds:  53.6%  [49.0, 58.4]  bits -0.003   wins/ties/losses 241 113 201
+         four:  52.3%  [48.6, 56.3]  bits -0.021   wins/ties/losses 234 113 208
+          one:  54.0%  [50.4, 57.5]  bits  0.012   wins/ties/losses 224 151 180
+       q flag:  50.0%  [50.0, 50.0]  bits  0.000   wins/ties/losses 0 555 0
+   bench flag:  50.1%  [48.9, 51.4]  bits -0.003   wins/ties/losses 32 492 31
+   four flags:  56.1%  [52.5, 59.9]  bits  0.029   wins/ties/losses 191 241 123
+last of first:  48.7%  [44.7, 52.8]  bits -0.017   wins/ties/losses 167 207 181

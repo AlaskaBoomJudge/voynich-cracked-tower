@@ -1,0 +1,62 @@
+image False
+unmarked only incl overlaps
+-10 0.1 0 no comparisons
+0.1 0.2 395  393 +0.557 [+0.485,+0.672]
+0.2 0.3 693  693 +0.381 [+0.328,+0.451]
+0.3 10 279  278 +0.166 [+0.095,+0.255]
+scan quartile edges [0.1086262  0.19402985 0.23642173 0.28719226 4.97761194]
+quartile 341  339 +0.560 [+0.489,+0.683]
+quartile 341  341 +0.511 [+0.417,+0.633]
+quartile 343  342 +0.273 [+0.231,+0.336]
+quartile 342  341 +0.194 [+0.121,+0.271]
+page N 1340 sheets 8 score removed 0.011 slope -0.02017 [-0.03182,-0.00851] residual correlation -0.191
+line position u v N 1340 sheets 8 score removed 0.337 slope -0.01565 [-0.02364,-0.00766] residual correlation -0.152
+line position a b N 1340 sheets 8 score removed 0.960 slope -0.01245 [-0.02126,-0.00363] residual correlation -0.095
+ZL False
+unmarked only incl overlaps
+-10 0.1 8941 8939 +0.537 [+0.469,+0.586]
+0.1 0.2 9556 9556 +0.280 [+0.242,+0.311]
+0.2 0.3 4093 4078 +0.152 [+0.120,+0.180]
+0.3 10 586  540 +0.063 [+0.029,+0.099]
+by ordinary width for selected previous ends. Prefix present / eligible
+q -10 0.1 rs y ln 94/570 1029/1224 217/718
+d -10 0.1 rs y ln 57/644 179/195 245/410
+q 0.1 0.2 rs y ln 97/504 1430/2223 332/1142
+d 0.1 0.2 rs y ln 54/182 307/345 217/303
+q 0.2 0.3 rs y ln 22/182 422/1120 88/555
+d 0.2 0.3 rs y ln 16/50 120/136 62/81
+q 0.3 10 rs y ln 1/23 36/168 9/101
+d 0.3 10 rs y ln 1/1 23/25 13/15
+page N 22526 sheets 50 score removed 0.026 slope -0.01784 [-0.02059,-0.01509] residual correlation -0.158
+line position u v N 22526 sheets 50 score removed 0.291 slope -0.01233 [-0.01444,-0.01022] residual correlation -0.118
+line position a b N 22526 sheets 50 score removed 0.652 slope -0.01180 [-0.01422,-0.00938] residual correlation -0.109
+line position a b N 13261 sheets 50 score removed 0.478 slope -0.01202 [-0.01502,-0.00902] residual correlation -0.110
+line position a b N 11040 sheets 25 score removed 0.720 slope -0.00990 [-0.01278,-0.00703] residual correlation -0.086
+line position a b N 11486 sheets 25 score removed 0.727 slope -0.01336 [-0.01711,-0.00961] residual correlation -0.126
+RF False
+unmarked only incl overlaps
+-10 0.1 8612 8610 +0.513 [+0.444,+0.561]
+0.1 0.2 9332 9332 +0.273 [+0.235,+0.305]
+0.2 0.3 3955 3942 +0.144 [+0.112,+0.172]
+0.3 10 576  533 +0.051 [+0.015,+0.087]
+page N 21876 sheets 50 score removed 0.030 slope -0.01926 [-0.02220,-0.01633] residual correlation -0.165
+line position u v N 21876 sheets 50 score removed 0.283 slope -0.01296 [-0.01522,-0.01070] residual correlation -0.121
+line position a b N 21876 sheets 50 score removed 0.653 slope -0.01200 [-0.01465,-0.00936] residual correlation -0.108
+IT False
+unmarked only incl overlaps
+-10 0.1 11378 11378 +0.528 [+0.459,+0.578]
+0.1 0.2 11488 11488 +0.272 [+0.234,+0.303]
+0.2 0.3 4946 4937 +0.144 [+0.114,+0.171]
+0.3 10 716  670 +0.070 [+0.031,+0.108]
+page N 27525 sheets 50 score removed 0.025 slope -0.01914 [-0.02164,-0.01663] residual correlation -0.167
+line position u v N 27525 sheets 50 score removed 0.267 slope -0.01283 [-0.01474,-0.01091] residual correlation -0.121
+line position a b N 27525 sheets 50 score removed 0.646 slope -0.01233 [-0.01440,-0.01026] residual correlation -0.113
+ZL True
+unmarked only incl overlaps
+-10 0.1 7480 7477 +0.475 [+0.411,+0.521]
+0.1 0.2 9163 9163 +0.264 [+0.227,+0.295]
+0.2 0.3 3889 3877 +0.147 [+0.115,+0.175]
+0.3 10 558  517 +0.059 [+0.023,+0.094]
+page N 20684 sheets 50 score removed 0.026 slope -0.01862 [-0.02185,-0.01540] residual correlation -0.159
+line position u v N 20684 sheets 50 score removed 0.298 slope -0.01259 [-0.01489,-0.01030] residual correlation -0.116
+line position a b N 20684 sheets 50 score removed 0.682 slope -0.01234 [-0.01507,-0.00961] residual correlation -0.109

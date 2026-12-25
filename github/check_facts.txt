@@ -1,0 +1,14 @@
+
+ZL
+1. words opening with a bare gallows: line starts inside a paragraph 260/2917, beside a drawing (either side) 1/607, inside lines 1624/26495
+2. a line opens with the same sign as the line above: 330; lines dealt again 511.2 (lowest 458, highest 568)
+3. order in B: n>y 1195 y>n 740 | y>qo 2247 qo>y 1498 | qo>n 387 n>qo 191
+4. A B A repeats, language A: 68 seen, 47.1 expected from neighbour pairs of the whole language = 1.44
+4. A B A repeats, language B: 215 seen, 117.7 expected from neighbour pairs of the whole language = 1.83
+
+IT
+1. words opening with a bare gallows: line starts inside a paragraph 253/2878, beside a drawing (either side) 1/619, inside lines 1528/26012
+2. a line opens with the same sign as the line above: 317; lines dealt again 502.8 (lowest 457, highest 566)
+3. order in B: n>y 1207 y>n 775 | y>qo 2254 qo>y 1529 | qo>n 414 n>qo 189
+4. A B A repeats, language A: 59 seen, 46.2 expected from neighbour pairs of the whole language = 1.28
+4. A B A repeats, language B: 197 seen, 117.8 expected from neighbour pairs of the whole language = 1.67

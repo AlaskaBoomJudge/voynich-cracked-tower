@@ -1,0 +1,6 @@
+mode,variant,condition,adjust,relation,hand,n,pages,sheets,favored,obs,exp,closer,low,high
+main,sweep,different,0,skip_clean,all,372,71,31,22,1.224996,1.353866,9.518662,4.956302,15.035107
+main,sweep,different,0,skip_clean,1,25,17,12,8,1.22994,1.34676,8.674174,-8.944145,26.643722
+main,sweep,different,0,skip_clean,2,231,28,9,7,1.309756,1.406431,6.873792,2.257869,12.234969
+main,sweep,different,0,skip_clean,3,112,22,8,6,1.060368,1.250374,15.195951,4.521823,25.209821
+main,sweep,different,0,skip_clean,5,4,4,2,1,0.908825,1.260439,27.896161,,

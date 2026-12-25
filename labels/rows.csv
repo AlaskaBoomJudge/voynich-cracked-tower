@@ -1,0 +1,9 @@
+test,page,label_start,label_stop,text_start,text_stop,label_word,text_word,match
+rows,f88r,12,17,18,22,okol,okol,exact
+rows,f89r1,11,14,15,23,chol,chol,exact
+rows,f89r2,9,11,12,15,okol,qokol,prefix
+rows,f89v2,1,6,7,10,sheol,sheol,exact
+rows,f99r,19,27,28,31,oky,qoky,prefix
+rows,f99v,25,31,32,35,doldam,doldam,exact
+rows,f102v1,1,6,7,14,okeody,qokeody,prefix
+rows,f102v1,1,6,7,14,okeody,qokeody,prefix

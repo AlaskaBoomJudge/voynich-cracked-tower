@@ -1,0 +1,13 @@
+corema_b4      n 236 numerals 0.05 per entry, z -1.6 | measures 0.02 per entry, z +0.0 | either 0.06 per entry, z -1.9
+corema_gr1     n 211 numerals 0.17 per entry, z -0.4 | measures 0.01 per entry, z +0.0 | either 0.18 per entry, z -0.9
+corema_ka1     n 100 numerals 0.22 per entry, z -0.2 | measures 0.03 per entry, z -1.5 | either 0.25 per entry, z -0.0
+corema_w1      n 233 numerals 0.26 per entry, z +0.0 | measures 0.04 per entry, z +0.3 | either 0.30 per entry, z +0.1
+corema_w4      n 155 numerals 0.10 per entry, z -1.6 | measures 0.00 per entry, z +0.0 | either 0.10 per entry, z -1.6
+corema_wo4     n 113 numerals 0.24 per entry, z -0.1 | measures 0.04 per entry, z +0.7 | either 0.28 per entry, z -0.5
+apicius        n 283 numerals 0.61 per entry, z -1.5 | measures 0.25 per entry, z -3.0 | either 0.86 per entry, z -0.9
+frati          n  98 numerals 0.34 per entry, z -0.6 | measures 0.22 per entry, z -2.6 | either 0.56 per entry, z -2.0
+colori         n 216 numerals 0.92 per entry, z -2.5 | measures 0.66 per entry, z -5.6 | either 1.58 per entry, z -1.7
+galante        n 242 numerals 0.14 per entry, z +0.7 | measures 0.38 per entry, z -2.7 | either 0.52 per entry, z -2.2
+guerrini       n  37 numerals 0.78 per entry, z -0.9 | measures 0.62 per entry, z -0.7 | either 1.41 per entry, z -1.1
+trotula        n 258 numerals 0.16 per entry, z -1.6 | measures 0.14 per entry, z -4.2 | either 0.30 per entry, z -3.5
+egerton_herbs  n 241 numerals 0.17 per entry, z -1.8 | measures 0.03 per entry, z +0.7 | either 0.20 per entry, z -1.7

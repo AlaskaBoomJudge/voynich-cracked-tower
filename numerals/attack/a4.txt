@@ -1,0 +1,35 @@
+signs 32 different hash values 32
+Voynich 1 number of e [0.136, 0.108, 0.086, 0.077, 0.072] (1, 5, 20, 100, 500 words apart, averaged round each)
+Voynich 1 d [0.051, 0.039, 0.028, 0.01, 0.001] (1, 5, 20, 100, 500 words apart, averaged round each)
+Voynich 2+3 number of e [0.072, 0.054, 0.05, 0.034, 0.017] (1, 5, 20, 100, 500 words apart, averaged round each)
+Voynich 2+3 d [0.13, 0.082, 0.07, 0.042, 0.012] (1, 5, 20, 100, 500 words apart, averaged round each)
+self-copying 1 number of e [0.072, 0.041, 0.048, 0.018, -0.005] (1, 5, 20, 100, 500 words apart, averaged round each)
+self-copying 1 d [0.063, 0.069, 0.066, 0.022, -0.006] (1, 5, 20, 100, 500 words apart, averaged round each)
+self-copying 2 number of e [0.049, 0.022, 0.02, 0.004, -0.012] (1, 5, 20, 100, 500 words apart, averaged round each)
+self-copying 2 d [0.099, 0.114, 0.105, 0.066, 0.067] (1, 5, 20, 100, 500 words apart, averaged round each)
+('v', '1') facts again {'order': 0.795, 'signs': 21.0, 'twins': 0.868, 'len': 4.129, 'lensd': 1.626, 'kinds': 0.291, 'top100': 0.471, 'top1': 0.046, 'wo': 0.079, 'tie': 0.139, 'over': -0.009, 'ls': 0.068, 'le': 0.046, 'look': 1.349, 'dbl': 1.115, 'pgdiff': 2.888, 'fade': 1.026, 'pr': 1.618}
+('v', '23') facts again {'order': 0.805, 'signs': 18.0, 'twins': 0.88, 'len': 4.612, 'lensd': 1.638, 'kinds': 0.212, 'top100': 0.489, 'top1': 0.021, 'wo': 0.164, 'tie': 0.249, 'over': 0.021, 'ls': 0.115, 'le': 0.055, 'look': 1.222, 'dbl': 1.137, 'pgdiff': 3.913, 'fade': 1.806, 'pr': 2.209}
+('c', 'c4', 'latin') facts again {'order': 0.83, 'signs': 18.0, 'twins': 0.784, 'len': 6.98, 'lensd': 2.697, 'kinds': 0.137, 'top100': 0.464, 'top1': 0.077, 'wo': 0.587, 'tie': 0.012, 'over': 0.01, 'ls': -0.0, 'le': -0.0, 'look': 1.209, 'dbl': 0.284, 'pgdiff': 1.614, 'fade': 0.246, 'pr': 1.767}
+('t', 'selfcopy_1') met 14 missed ['tie', 'ls', 'le'] pr 1.60
+('t', 'selfcopy_2') met 13 missed ['tie', 'ls', 'le', 'dbl'] pr 1.51
+('t', 'seam_ZL_23_2') met 12 missed ['over', 'ls', 'le', 'pgdiff', 'fade'] pr 1.52
+('pr', 'latin', 'reuse .8') repeated pairs x7.69 word order 0.206
+('pr', 'latin', 'reuse .85 + 25% nulls') repeated pairs x1.76 word order 0.109
+('pr', 'latin', 'uneven spellings (8)') repeated pairs x3.82 word order 0.178
+('pr', 'latin', 'uneven spellings (8) + 25% nulls') repeated pairs x1.34 word order 0.068
+('pr', 'latin', 'list + 40% nulls') repeated pairs x1.23 word order 0.120
+('pr', 'castilian', 'reuse .8') repeated pairs x4.50 word order 0.166
+('pr', 'castilian', 'reuse .85 + 25% nulls') repeated pairs x1.69 word order 0.119
+('pr', 'castilian', 'uneven spellings (8)') repeated pairs x3.07 word order 0.169
+('pr', 'castilian', 'uneven spellings (8) + 25% nulls') repeated pairs x1.41 word order 0.071
+('pr', 'castilian', 'list + 40% nulls') repeated pairs x1.46 word order 0.182
+('p', 'latin', 0.7, 1.0) met 11 missed ['len', 'lensd', 'top100', 'tie', 'ls', 'le'] kinds 0.24 top100 0.22 order 0.172 pr 10.71 strongest blind slot [0.06, 0.05, 0.05, 0.04] true top digit [0.07, 0.07, 0.07, 0.07]
+('p', 'latin', 0.8, 1.0) met 10 missed ['len', 'lensd', 'top100', 'tie', 'ls', 'le', 'dbl'] kinds 0.21 top100 0.27 order 0.237 pr 5.95 strongest blind slot [0.03, 0.03, 0.03, 0.02] true top digit [0.04, 0.04, 0.04, 0.04]
+('p', 'latin', 0.8, 0.5) met 9 missed ['len', 'lensd', 'top100', 'tie', 'ls', 'le', 'pgdiff', 'fade'] kinds 0.24 top100 0.25 order 0.227 pr 13.61 strongest blind slot [0.02, 0.01, 0.01, 0.01] true top digit [0.02, 0.01, 0.01, 0.02]
+('p', 'latin', 0.85, 1.0) met 9 missed ['len', 'lensd', 'top100', 'wo', 'tie', 'ls', 'le', 'dbl'] kinds 0.20 top100 0.30 order 0.268 pr 5.69 strongest blind slot [0.02, 0.01, 0.02, 0.02] true top digit [0.03, 0.04, 0.03, 0.03]
+('p', 'latin', 0.9, 1.0) met 9 missed ['len', 'lensd', 'wo', 'tie', 'ls', 'le', 'dbl', 'fade'] kinds 0.18 top100 0.34 order 0.375 pr 3.92 strongest blind slot [0.02, 0.02, 0.01, 0.01] true top digit [0.02, 0.02, 0.03, 0.02]
+('p', 'castilian', 0.7, 1.0) met 9 missed ['len', 'top100', 'top1', 'tie', 'ls', 'le', 'look', 'dbl'] kinds 0.20 top100 0.26 order 0.124 pr 5.22 strongest blind slot [0.05, 0.06, 0.05, 0.05] true top digit [0.08, 0.08, 0.07, 0.07]
+('p', 'castilian', 0.8, 1.0) met 12 missed ['len', 'tie', 'ls', 'le', 'dbl'] kinds 0.18 top100 0.33 order 0.186 pr 4.28 strongest blind slot [0.03, 0.04, 0.04, 0.03] true top digit [0.04, 0.05, 0.05, 0.04]
+('p', 'castilian', 0.8, 0.5) met 10 missed ['len', 'tie', 'ls', 'le', 'dbl', 'pgdiff', 'fade'] kinds 0.21 top100 0.32 order 0.175 pr 4.93 strongest blind slot [0.01, 0.01, 0.01, 0.01] true top digit [0.01, 0.01, 0.01, 0.01]
+('p', 'castilian', 0.85, 1.0) met 11 missed ['len', 'wo', 'tie', 'ls', 'le', 'dbl'] kinds 0.16 top100 0.38 order 0.267 pr 3.94 strongest blind slot [0.02, 0.03, 0.03, 0.02] true top digit [0.03, 0.04, 0.03, 0.03]
+('p', 'castilian', 0.9, 1.0) met 10 missed ['len', 'kinds', 'wo', 'tie', 'ls', 'le', 'dbl'] kinds 0.14 top100 0.45 order 0.370 pr 3.57 strongest blind slot [0.01, 0.03, 0.02, 0.02] true top digit [0.01, 0.03, 0.02, 0.02]

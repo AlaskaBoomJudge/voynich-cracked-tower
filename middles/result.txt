@@ -1,0 +1,90 @@
+
+######## scribe 1 5852 words
+
+scribe 1, blunt cut
+  bits start/middle/end/whole 3.40 4.46 4.42 8.87 | kinds [26, 431, 121] | no middle 0.43
+  tie in bits (z): end > next start 0.155 (22.9); middle > next middle 0.015 (2.5); end > next middle 0.061 (8.8); middle > next start 0.034 (7.4); word > next word 0.032 (5.2); middle > next middle, edges held 0.008 (1.6)
+  page clumping: start 1.22, middle 1.02, end 1.31
+  commonest middles [('', 2489), ('e', 371), ('ai', 366), ('o', 236), ('k', 160), ('ok', 127), ('a', 124), ('t', 120), ('ke', 112), ('C', 105), ('oke', 75), ('i', 69)]
+
+scribe 1, my own word parts
+  bits start/middle/end/whole 4.16 5.60 3.44 8.87 | kinds [114, 402, 72] | no middle 0.18
+  tie in bits (z): end > next start 0.147 (31.5); middle > next middle 0.043 (5.5); end > next middle 0.059 (10.7); middle > next start 0.078 (12.2); word > next word 0.033 (5.9); middle > next middle, edges held 0.029 (5.0)
+  page clumping: start 1.20, middle 1.13, end 1.11
+  commonest middles [('', 1032), ('o', 789), ('aii', 364), ('eo', 235), ('ai', 229), ('e', 207), ('a', 187), ('ee', 169), ('ke', 108), ('od', 91), ('ii', 82), ('Co', 82)]
+
+######## scribe 2 7152 words
+
+scribe 2, blunt cut
+  bits start/middle/end/whole 3.16 5.15 3.82 8.47 | kinds [22, 446, 110] | no middle 0.28
+  tie in bits (z): end > next start 0.265 (69.3); middle > next middle 0.096 (19.4); end > next middle 0.170 (33.0); middle > next start 0.135 (33.2); word > next word 0.094 (18.1); middle > next middle, edges held 0.025 (4.6)
+  page clumping: start 1.14, middle 1.07, end 1.13
+  commonest middles [('', 2037), ('e', 906), ('ok', 257), ('oke', 243), ('k', 172), ('ai', 156), ('ee', 152), ('t', 147), ('oka', 147), ('ke', 135), ('o', 132), ('okee', 130)]
+
+scribe 2, my own word parts
+  bits start/middle/end/whole 4.01 5.97 3.01 8.47 | kinds [98, 407, 57] | no middle 0.12
+  tie in bits (z): end > next start 0.258 (58.2); middle > next middle 0.126 (25.1); end > next middle 0.145 (34.9); middle > next start 0.190 (42.0); word > next word 0.094 (22.4); middle > next middle, edges held 0.056 (8.0)
+  page clumping: start 1.15, middle 1.16, end 1.08
+  commonest middles [('', 881), ('ed', 537), ('ke', 307), ('ka', 293), ('a', 272), ('ai', 255), ('o', 253), ('ee', 251), ('e', 241), ('kee', 202), ('oka', 178), ('kai', 176)]
+
+latin_herbarium_egerton747, blunt cut
+  bits start/middle/end/whole 3.99 7.66 5.71 9.26 | kinds [24, 1466, 129] | no middle 0.25
+  tie in bits (z): end > next start 0.170 (36.6); middle > next middle 0.161 (34.3); end > next middle 0.188 (35.4); middle > next start 0.107 (26.6); word > next word 0.223 (53.2); middle > next middle, edges held 0.039 (9.9)
+  page clumping: start 1.07, middle 1.05, end 1.16
+  commonest middles [('', 1761), ('i', 226), ('u', 156), ('ont', 120), ('l', 118), ('er', 86), ('o', 69), ('ab', 55), ('al', 50), ('ut', 49), ('olor', 49), ('q', 49)]
+
+latin_michael_scot_liber_introductorius, blunt cut
+  bits start/middle/end/whole 4.01 7.21 5.71 9.58 | kinds [24, 1722, 133] | no middle 0.33
+  tie in bits (z): end > next start 0.068 (14.8); middle > next middle 0.034 (8.2); end > next middle 0.052 (14.8); middle > next start 0.049 (13.6); word > next word 0.112 (30.5); middle > next middle, edges held 0.008 (3.2)
+  page clumping: start 1.05, middle 1.03, end 1.16
+  commonest middles [('', 2333), ('u', 299), ('i', 126), ('o', 104), ('er', 82), ('e', 77), ('n', 62), ('l', 48), ('a', 45), ('q', 43), ('ic', 41), ('at', 32)]
+
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento, blunt cut
+  bits start/middle/end/whole 4.08 5.62 5.78 8.71 | kinds [28, 972, 167] | no middle 0.45
+  tie in bits (z): end > next start 0.285 (57.9); middle > next middle 0.164 (46.1); end > next middle 0.233 (47.3); middle > next start 0.203 (52.7); word > next word 0.309 (71.9); middle > next middle, edges held 0.014 (5.3)
+  page clumping: start 1.02, middle 1.01, end 1.06
+  commonest middles [('', 3187), ('el', 144), ('e', 135), ('o', 109), ('i', 95), ('a', 95), ('l', 95), ('u', 73), ('r', 60), ('on', 60), ('al', 54), ('ol', 54)]
+
+castilian_macer_herbolario_ms, blunt cut
+  bits start/middle/end/whole 3.92 5.19 5.59 7.96 | kinds [24, 770, 121] | no middle 0.48
+  tie in bits (z): end > next start 0.430 (95.0); middle > next middle 0.201 (49.9); end > next middle 0.432 (75.8); middle > next start 0.227 (55.4); word > next word 0.703 (133.9); middle > next middle, edges held 0.022 (5.1)
+  page clumping: start 1.02, middle 0.99, end 1.04
+  commonest middles [('', 3430), ('a', 152), ('u', 91), ('i', 87), ('j', 83), ('o', 79), ('el', 75), ('ue', 71), ('er', 70), ('s', 67), ('ol', 56), ('euj', 49)]
+
+######## scribe 3 6237 words
+
+scribe 3, blunt cut
+  bits start/middle/end/whole 3.07 5.65 3.86 8.89 | kinds [22, 499, 97] | no middle 0.24
+  tie in bits (z): end > next start 0.278 (77.9); middle > next middle 0.098 (16.4); end > next middle 0.147 (28.8); middle > next start 0.144 (32.8); word > next word 0.055 (11.7); middle > next middle, edges held 0.039 (6.3)
+  page clumping: start 1.05, middle 1.11, end 1.11
+  commonest middles [('', 1504), ('e', 599), ('oke', 203), ('ke', 185), ('i', 167), ('k', 150), ('ai', 144), ('t', 136), ('ok', 133), ('okee', 130), ('ee', 123), ('kai', 122)]
+
+scribe 3, my own word parts
+  bits start/middle/end/whole 4.12 6.07 3.36 8.89 | kinds [94, 412, 63] | no middle 0.11
+  tie in bits (z): end > next start 0.268 (61.7); middle > next middle 0.097 (15.9); end > next middle 0.135 (24.2); middle > next start 0.172 (34.3); word > next word 0.055 (11.9); middle > next middle, edges held 0.052 (7.5)
+  page clumping: start 1.09, middle 1.21, end 1.10
+  commonest middles [('', 655), ('ee', 360), ('ai', 344), ('kee', 278), ('ed', 267), ('e', 246), ('ke', 238), ('ka', 226), ('kai', 220), ('ii', 178), ('o', 154), ('a', 153)]
+
+latin_herbarium_egerton747, blunt cut
+  bits start/middle/end/whole 3.99 7.58 5.69 9.13 | kinds [24, 1311, 127] | no middle 0.24
+  tie in bits (z): end > next start 0.185 (29.7); middle > next middle 0.188 (39.6); end > next middle 0.208 (39.9); middle > next start 0.129 (27.4); word > next word 0.253 (53.6); middle > next middle, edges held 0.046 (12.6)
+  page clumping: start 1.05, middle 1.00, end 1.11
+  commonest middles [('', 1519), ('i', 211), ('u', 138), ('l', 114), ('ont', 112), ('er', 82), ('o', 60), ('ab', 50), ('olor', 46), ('et', 43), ('q', 43), ('ra', 42)]
+
+latin_michael_scot_liber_introductorius, blunt cut
+  bits start/middle/end/whole 4.01 7.12 5.70 9.48 | kinds [24, 1552, 130] | no middle 0.33
+  tie in bits (z): end > next start 0.064 (14.1); middle > next middle 0.022 (4.8); end > next middle 0.046 (8.8); middle > next start 0.045 (10.7); word > next word 0.109 (24.6); middle > next middle, edges held 0.008 (2.9)
+  page clumping: start 1.04, middle 1.06, end 1.13
+  commonest middles [('', 2056), ('u', 265), ('i', 112), ('o', 92), ('er', 70), ('e', 69), ('n', 56), ('a', 39), ('q', 39), ('l', 37), ('ic', 35), ('mn', 28)]
+
+italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento, blunt cut
+  bits start/middle/end/whole 4.07 5.60 5.77 8.66 | kinds [28, 899, 163] | no middle 0.44
+  tie in bits (z): end > next start 0.282 (63.3); middle > next middle 0.159 (43.4); end > next middle 0.212 (45.8); middle > next start 0.199 (42.5); word > next word 0.296 (59.0); middle > next middle, edges held 0.018 (5.9)
+  page clumping: start 1.01, middle 1.00, end 1.04
+  commonest middles [('', 2773), ('el', 125), ('e', 119), ('o', 97), ('l', 90), ('a', 89), ('i', 69), ('u', 63), ('on', 59), ('r', 52), ('ua', 48), ('ol', 46)]
+
+castilian_macer_herbolario_ms, blunt cut
+  bits start/middle/end/whole 3.91 5.19 5.59 7.95 | kinds [24, 723, 118] | no middle 0.48
+  tie in bits (z): end > next start 0.429 (87.7); middle > next middle 0.196 (44.5); end > next middle 0.422 (80.8); middle > next start 0.235 (58.5); word > next word 0.682 (110.2); middle > next middle, edges held 0.030 (7.6)
+  page clumping: start 1.01, middle 0.99, end 1.05
+  commonest middles [('', 2979), ('a', 136), ('u', 84), ('i', 79), ('j', 75), ('o', 68), ('el', 66), ('ue', 63), ('er', 61), ('s', 59), ('ol', 48), ('euj', 42)]

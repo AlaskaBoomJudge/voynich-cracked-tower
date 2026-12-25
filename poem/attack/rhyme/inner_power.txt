@@ -1,0 +1,45 @@
+poems written on as prose: (poem, share of lines rhymed, spelling variants per sign, merged to m signs)
+poem ('Archpoet songs (rhymed)', 0, 1, 0)       >4.5: 0.00 median   0.4 min -1.6 max 2.5
+poem ('Archpoet songs (rhymed)', 0.3, 1, 0)     >4.5: 0.00 median   1.0 min -0.1 max 2.0
+poem ('Archpoet songs (rhymed)', 0.5, 1, 0)     >4.5: 0.33 median   3.0 min 0.4 max 10.4
+poem ('Archpoet songs (rhymed)', 0.7, 1, 0)     >4.5: 0.92 median   9.9 min 4.4 max 14.1
+poem ('hymns (rhymed)', 0, 1, 0)                >4.5: 0.00 median   2.4 min 0.0 max 4.4
+poem ('hymns (rhymed)', 0.3, 1, 0)              >4.5: 0.17 median   2.9 min 0.0 max 7.4
+poem ('hymns (rhymed)', 0.5, 1, 0)              >4.5: 0.67 median   6.8 min 3.0 max 12.6
+poem ('hymns (rhymed)', 0.7, 1, 0)              >4.5: 1.00 median  10.4 min 8.1 max 13.1
+poem ('Yunus Emre (rhymed)', 0, 1, 0)           >4.5: 0.08 median   0.8 min -0.2 max 4.5
+poem ('Yunus Emre (rhymed)', 0.3, 1, 0)         >4.5: 0.25 median   3.2 min 1.0 max 10.4
+poem ('Yunus Emre (rhymed)', 0.5, 1, 0)         >4.5: 0.75 median   6.6 min 3.3 max 9.8
+poem ('Yunus Emre (rhymed)', 0.7, 1, 0)         >4.5: 1.00 median   8.3 min 6.3 max 14.3
+poem ('Archpoet songs (rhymed)', 1, 2, 0)       >4.5: 0.92 median   9.1 min 4.2 max 22.3
+poem ('Archpoet songs (rhymed)', 1, 3, 0)       >4.5: 0.50 median   4.9 min 2.2 max 10.2
+poem ('hymns (rhymed)', 1, 2, 0)                >4.5: 0.75 median   6.9 min 3.3 max 13.7
+poem ('hymns (rhymed)', 1, 3, 0)                >4.5: 0.25 median   4.0 min 1.2 max 13.1
+poem ('Yunus Emre (rhymed)', 1, 2, 0)           >4.5: 0.92 median   7.4 min 4.1 max 13.8
+poem ('Yunus Emre (rhymed)', 1, 3, 0)           >4.5: 0.50 median   4.6 min 1.9 max 8.6
+poem ('Archpoet songs (rhymed)', 1, 1, 3)       >4.5: 0.50 median   4.4 min 1.8 max 8.0
+poem ('Archpoet songs (rhymed)', 1, 1, 5)       >4.5: 1.00 median  10.7 min 5.0 max 15.5
+poem ('Archpoet songs (rhymed)', 1, 1, 8)       >4.5: 1.00 median  14.1 min 10.9 max 18.6
+poem ('hymns (rhymed)', 1, 1, 3)                >4.5: 0.67 median   6.0 min 2.6 max 10.8
+poem ('hymns (rhymed)', 1, 1, 5)                >4.5: 0.92 median   8.8 min 4.5 max 13.1
+poem ('hymns (rhymed)', 1, 1, 8)                >4.5: 1.00 median  10.7 min 8.3 max 14.0
+poem ('Yunus Emre (rhymed)', 1, 1, 3)           >4.5: 0.42 median   3.6 min 0.6 max 13.5
+poem ('Yunus Emre (rhymed)', 1, 1, 5)           >4.5: 1.00 median   7.4 min 5.5 max 13.1
+poem ('Yunus Emre (rhymed)', 1, 1, 8)           >4.5: 1.00 median  11.8 min 7.2 max 15.0
+rhyme planted in shuffled Voynich: (scribe, letters per verse, scatter, share of possible rhymes, scheme)
+plant ('1', 30, 2.5, 0, 'aabb')                  >4.5: 0.08 median  -0.1 min -1.3 max 6.8
+plant ('1', 30, 2.5, 0.3, 'aabb')                >4.5: 0.17 median   3.0 min 0.5 max 5.4
+plant ('1', 30, 2.5, 0.5, 'aabb')                >4.5: 0.58 median   5.0 min 1.0 max 6.5
+plant ('1', 30, 2.5, 1, 'aabb')                  >4.5: 1.00 median  10.9 min 7.1 max 17.2
+plant ('1', 30, 5, 1, 'aabb')                    >4.5: 0.42 median   2.8 min 0.6 max 5.2
+plant ('1', 30, 8, 1, 'aabb')                    >4.5: 0.25 median   0.2 min -1.0 max 5.4
+plant ('23', 30, 2.5, 0, 'aabb')                 >4.5: 0.00 median   0.2 min -1.0 max 2.3
+plant ('23', 30, 2.5, 0.3, 'aabb')               >4.5: 0.08 median   1.8 min 0.1 max 5.3
+plant ('23', 30, 2.5, 0.5, 'aabb')               >4.5: 0.83 median   7.5 min 3.2 max 12.7
+plant ('23', 30, 2.5, 1, 'aabb')                 >4.5: 1.00 median  18.9 min 13.0 max 22.1
+plant ('23', 30, 5, 1, 'aabb')                   >4.5: 0.67 median   5.1 min 3.2 max 7.5
+plant ('23', 30, 8, 1, 'aabb')                   >4.5: 0.00 median   1.2 min -1.1 max 2.4
+plant ('1', 30, 2.5, 1, 'abab')                  >4.5: 0.67 median   4.9 min 0.6 max 7.3
+plant ('1', 30, 2.5, 1, 'abcb')                  >4.5: 0.00 median   0.9 min -0.2 max 2.4
+plant ('23', 30, 2.5, 1, 'abab')                 >4.5: 0.92 median   8.4 min 4.0 max 14.0
+plant ('23', 30, 2.5, 1, 'abcb')                 >4.5: 0.08 median   2.7 min 0.2 max 6.1

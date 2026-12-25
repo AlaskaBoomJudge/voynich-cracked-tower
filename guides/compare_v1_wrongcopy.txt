@@ -1,0 +1,83 @@
+their text: 37730 words, 8135 kinds, 979 used 5+ times; same vocabulary as voynich-3.vec: True
+
+== 1 and 3. Agreement with their published map, 450 words
+mine                                           nearest ten shared 10% (luck 3, max 3) | pair correlation +0.21 (luck +0.01, max +0.02)
+mine, lines kept apart                         nearest ten shared 10% (luck 3, max 3) | pair correlation +0.17 (luck +0.01, max +0.02)
+theirs, 2-letter pieces                        nearest ten shared 20% (luck 2, max 3) | pair correlation +0.49 (luck +0.01, max +0.02)
+theirs, quran copy                             nearest ten shared 38% (luck 3, max 3) | pair correlation +0.90 (luck +0.01, max +0.03)
+spelling alone                                 nearest ten shared 22% (luck 2, max 3) | pair correlation +0.25 (luck +0.00, max +0.01)
+rebuilt: their recipe #1                       nearest ten shared 11% (luck 2, max 3) | pair correlation +0.11 (luck +0.00, max +0.02)
+rebuilt: their recipe #2                       nearest ten shared 12% (luck 2, max 3) | pair correlation +0.10 (luck +0.00, max +0.02)
+rebuilt: without spelling #1                   nearest ten shared 3% (luck 3, max 3) | pair correlation +0.03 (luck +0.02, max +0.03)
+rebuilt: their recipe 50 passes #1             nearest ten shared 28% (luck 2, max 3) | pair correlation +0.71 (luck +0.01, max +0.02)
+rebuilt: without spelling 50 passes #1         nearest ten shared 9% (luck 2, max 3) | pair correlation +0.31 (luck +0.00, max +0.01)
+rebuilt: their recipe, words shuffled #1       nearest ten shared 12% (luck 2, max 3) | pair correlation +0.09 (luck +0.00, max +0.02)
+rebuilt: their recipe, words shuffled #2       nearest ten shared 12% (luck 3, max 3) | pair correlation +0.10 (luck +0.00, max +0.02)
+
+== Agreement with mine
+mine, lines kept apart                         nearest ten shared 42% (luck 3, max 4) | pair correlation +0.73 (luck +0.17, max +0.18)
+theirs, 2-letter pieces                        nearest ten shared 8% (luck 2, max 3) | pair correlation +0.18 (luck +0.00, max +0.01)
+theirs, quran copy                             nearest ten shared 10% (luck 3, max 3) | pair correlation +0.22 (luck +0.01, max +0.02)
+spelling alone                                 nearest ten shared 13% (luck 2, max 3) | pair correlation +0.16 (luck -0.00, max +0.01)
+rebuilt: their recipe #1                       nearest ten shared 8% (luck 3, max 3) | pair correlation +0.12 (luck +0.08, max +0.10)
+rebuilt: their recipe #2                       nearest ten shared 8% (luck 3, max 3) | pair correlation +0.12 (luck +0.08, max +0.10)
+rebuilt: without spelling #1                   nearest ten shared 3% (luck 3, max 4) | pair correlation +0.22 (luck +0.21, max +0.21)
+rebuilt: their recipe 50 passes #1             nearest ten shared 12% (luck 2, max 3) | pair correlation +0.32 (luck +0.00, max +0.01)
+rebuilt: without spelling 50 passes #1         nearest ten shared 18% (luck 2, max 3) | pair correlation +0.50 (luck +0.01, max +0.02)
+rebuilt: their recipe, words shuffled #1       nearest ten shared 8% (luck 3, max 3) | pair correlation +0.11 (luck +0.08, max +0.09)
+rebuilt: their recipe, words shuffled #2       nearest ten shared 8% (luck 3, max 3) | pair correlation +0.11 (luck +0.08, max +0.10)
+
+== 2. correlation with spelling | correlation with my company map once spelling is taken out
+mine                                           +0.16 | +1.00
+mine, lines kept apart                         +0.14 | +0.73
+theirs                                         +0.25 | +0.18
+theirs, 2-letter pieces                        +0.26 | +0.14
+theirs, quran copy                             +0.25 | +0.19
+rebuilt: their recipe #1                       +0.10 | +0.10
+rebuilt: their recipe #2                       +0.10 | +0.10
+rebuilt: without spelling #1                   +0.00 | +0.22
+rebuilt: their recipe 50 passes #1             +0.25 | +0.29
+rebuilt: without spelling 50 passes #1         +0.15 | +0.48
+rebuilt: their recipe, words shuffled #1       +0.09 | +0.10
+rebuilt: their recipe, words shuffled #2       +0.09 | +0.10
+
+== nearest five
+daiin    theirs: qodaiin odaiin chkaiin chodaiin aiin | mine: shy chol choty dchor qokchy
+chedy    theirs: ychedy kchedy dshedy sheedy tchedy | mine: shedy sheedy cheedy chckhey chckhy
+qokeey   theirs: qokeeo qokeed qokeeody okeedy qokeedy | mine: qokeedy okeey qokey lchey lchedy
+ol       theirs: keol orol teol olol sheol | mine: qol sol olkeey olkain chey
+aiin     theirs: aiiin taiin ykaiin chkaiin otaiin | mine: air aiiin aly ain am
+chol     theirs: okchol otchol okchor chocthy cthol | mine: shol chor cthol choky otchol
+shedy    theirs: olchedy lchedy dchedy sheedy ychedy | mine: chedy sheedy shecthy sheckhy shed
+otaiin   theirs: aiin chkaiin ykaiin opaiin taiin | mine: otair okaiin qokor otal otain
+dar      theirs: odar sar oteody ytar otam | mine: otar otchdy dair sair okeos
+chor     theirs: chos choty okchol chol okchy | mine: cthol chaiin tchor cthor cthy
+
+== 4. Known answers at 37,000 words
+Latin: 172 words with a known group
+   mine                           unlike spelling 66% (luck 50, 99th 53) | all pairs 67% (luck 50, 99th 52)
+   spelling alone                 unlike spelling 50% (luck 50, 99th 50) | all pairs 62% (luck 50, 99th 51)
+   their recipe                   unlike spelling 51% (luck 50, 99th 53) | all pairs 52% (luck 50, 99th 53)
+   without spelling               unlike spelling 53% (luck 50, 99th 54) | all pairs 54% (luck 50, 99th 53)
+   their recipe 50 passes         unlike spelling 58% (luck 50, 99th 52) | all pairs 65% (luck 50, 99th 53)
+   without spelling 50 passes     unlike spelling 57% (luck 51, 99th 54) | all pairs 60% (luck 51, 99th 54)
+German: 108 words with a known group
+   mine                           unlike spelling 68% (luck 50, 99th 53) | all pairs 69% (luck 50, 99th 53)
+   spelling alone                 unlike spelling 50% (luck 50, 99th 50) | all pairs 55% (luck 50, 99th 52)
+   their recipe                   unlike spelling 54% (luck 50, 99th 54) | all pairs 53% (luck 50, 99th 53)
+   without spelling               unlike spelling 53% (luck 50, 99th 54) | all pairs 55% (luck 50, 99th 54)
+   their recipe 50 passes         unlike spelling 54% (luck 50, 99th 53) | all pairs 57% (luck 50, 99th 53)
+   without spelling 50 passes     unlike spelling 54% (luck 51, 99th 53) | all pairs 56% (luck 51, 99th 53)
+Italian: 118 words with a known group
+   mine                           unlike spelling 65% (luck 50, 99th 54) | all pairs 67% (luck 50, 99th 54)
+   spelling alone                 unlike spelling 50% (luck 50, 99th 50) | all pairs 56% (luck 50, 99th 51)
+   their recipe                   unlike spelling 52% (luck 50, 99th 53) | all pairs 52% (luck 50, 99th 53)
+   without spelling               unlike spelling 52% (luck 50, 99th 54) | all pairs 53% (luck 50, 99th 55)
+   their recipe 50 passes         unlike spelling 57% (luck 50, 99th 54) | all pairs 60% (luck 50, 99th 54)
+   without spelling 50 passes     unlike spelling 58% (luck 51, 99th 54) | all pairs 60% (luck 51, 99th 54)
+
+== 5. Their Latin Bible model
+526247 words of text, 220 with a known group
+   mine                           unlike spelling 72% (luck 51, 99th 53) | all pairs 75% (luck 51, 99th 53)
+   theirs                         unlike spelling 69% (luck 50, 99th 52) | all pairs 74% (luck 50, 99th 52)
+   spelling alone                 unlike spelling 50% (luck 50, 99th 50) | all pairs 60% (luck 50, 99th 51)

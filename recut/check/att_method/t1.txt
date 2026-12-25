@@ -1,0 +1,28 @@
+pages 58 words 28797 in scored 21,700 words: checked pages used: 0 of 10
+page nr, set, copyist, words: [(23, 'Done', '670', 456), (32, 'Done', '496', 459), (33, 'Done', '229', 435), (34, 'Done', '229', 477), (37, 'Done', '594', 516), (38, 'Done', '594', 517), (40, 'Done', '473', 493), (41, 'Done', '473', 549), (42, 'Done', '473', 537), (44, 'Done', '457', 498), (45, 'Done', '457', 535), (46, 'Done', '457', 490), (52, 'Done', '372', 572), (53, 'Done', '372', 482), (54, 'Done', '372', 494), (67, 'Done', '496', 541), (68, 'Done', '614', 576), (69, 'Done', '614', 528), (70, 'Done', '614', 514), (76, 'Done', '628', 426), (77, 'Done', '628', 115), (78, 'Done', '628', 477), (84, 'Done', '704', 505), (85, 'Done', '704', 489), (88, 'Done', '702', 560), (92, 'Done', '043', 472), (93, 'Done', '043', 434), (108, 'Done', '397', 460), (109, 'Done', '397', 455), (110, 'Done', '397', 391), (340, 'Done', '129', 637), (341, 'Done', '129', 721), (342, 'Done', '129', 562), (343, 'Done', '129', 655), (364, 'Done', '615', 447), (365, 'Done', '615', 488), (366, 'Done', '615', 472), (367, 'Done', '615', 483), (372, 'Done', '607', 534), (373, 'Done', '607', 555), (374, 'Done', '607', 496), (375, 'Done', '607', 473), (510, 'Done', '487', 447), (511, 'Done', '487', 459), (512, 'Done', '487', 495), (513, 'Done', '487', 488), (529, 'Done', '043', 443), (530, 'Done', '043', 456), (22, 'Final', '457', 535), (31, 'Final', '457', 554), (39, 'Final', '457', 546), (43, 'Final', '457', 588), (51, 'Final', '457', 570), (75, 'Final', '457', 402), (533, 'Final', '373', 475), (534, 'Final', '373', 472), (535, 'Final', '373', 438), (536, 'Final', '373', 453)]
+lone marks: 1022 slashes etc [('⁊', 579), ('∕', 98), ('÷', 83), ('ͦ', 48), ('ͣ', 40), ('᷑', 29), ('ͭ', 25), ('ͤ', 21), ('ͫ', 20), ('ͨ', 18), ('ͥ', 10), ('⟦⟧', 6), ('̃', 5), ('ͬ', 5), ('ͩ', 5), ('‸', 4), ('ͣ̃', 4), ('∕∕', 3), ('ᷠ', 3), ('\ue681', 2)]
+V4135 project (first 21,700)                                  21700 | project   43.0 | 4 offsets   44.5 (38.8 to 48.2) | shuffled   0.9 | 100 cover 28.8% kinds 9752
+V4135 last 21,700                                             21700 | project   38.1 | 4 offsets   37.2 (35.7 to 38.9) | shuffled   0.4 | 100 cover 29.3% kinds 9198
+V4135 all, project order                                      28797 | project   48.2 | 4 offsets   46.7 (42.3 to 49.2) | shuffled  -0.2 | 100 cover 29.1% kinds 11923
+V4135 all, true page order                                    28797 | project   49.6 | 4 offsets   49.7 (46.7 to 52.8) | shuffled  -0.3 | 100 cover 29.1% kinds 11923
+V4135 true order first 21,700                                 21700 | project   57.4 | 4 offsets   54.9 (52.3 to 57.4) | shuffled  -1.0 | 100 cover 29.1% kinds 9576
+V4135 true order last 21,700                                  21700 | project   32.1 | 4 offsets   35.9 (32.1 to 39.9) | shuffled  -1.5 | 100 cover 29.0% kinds 9319
+Voynich ZL 23                                                 21700 | project   55.2 | 4 offsets   53.0 (47.0 to 55.7) | shuffled  -1.5 | 100 cover 49.7% kinds 4512
+Voynich IT 23                                                 21523 | project   44.8 | 4 offsets   42.9 (40.9 to 44.8) | shuffled   0.3 | 100 cover 48.4% kinds 4552
+5000 V4135 [np.float64(30.4), np.float64(103.9), np.float64(40.1), np.float64(24.1), np.float64(72.5)] 54.2
+5000 Voynich ZL23 [np.float64(10.5), np.float64(19.5), np.float64(9.2), np.float64(29.3)] 17.1
+5000 Voynich IT23 [np.float64(7.4), np.float64(9.7), np.float64(7.4), np.float64(15.9)] 10.1
+10300 V4135 [np.float64(72.5), np.float64(33.1)] 52.8
+10300 Voynich ZL23 [np.float64(34.9), np.float64(20.1)] 27.5
+10300 Voynich IT23 [np.float64(30.8), np.float64(14.7)] 22.8
+15000 V4135 [np.float64(66.4)] 66.4
+15000 Voynich ZL23 [np.float64(47.3)] 47.3
+15000 Voynich IT23 [np.float64(38.9)] 38.9
+single copyists over 1,800 words, against Latin, German and Voynich stretches of that length
+289457 4718 33.8 | Voynich ZL23 same length 11.5 | torrella 91.2
+253043 1805 83.1 | Voynich ZL23 same length 14.5 | torrella 73.7
+290129 2575 42.2 | Voynich ZL23 same length 9.1 | torrella 72.8
+292615 1890 70.4 | Voynich ZL23 same length 10.6 | torrella 74.5
+303607 2058 61.6 | Voynich ZL23 same length 9.3 | torrella 81.2
+288487 1889 92.8 | Voynich ZL23 same length 10.5 | torrella 74.5
+8373 1838 57.0 | Voynich ZL23 same length 13.3 | torrella 76.9

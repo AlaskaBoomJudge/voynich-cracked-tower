@@ -1,0 +1,14 @@
+panel      n        k     t     p     f     a     o     C     S     d     s     l     y    ring words starting t / k
+f70v2     24        9    11     1     .     .     .     1     .     1     1     .     .    34/5 of 83
+f70v1      9        3     5     .     .     .     1     .     .     .     .     .     .    12/8 of 55
+f71r      13        2    10     .     .     .     .     1     .     .     .     .     .    20/17 of 66
+f71v      10        2     4     .     1     1     .     1     1     .     .     .     .    22/16 of 69
+f72r1      9        1     5     .     1     .     1     1     .     .     .     .     .    19/15 of 73
+f72r2     27       15     7     .     1     1     1     1     .     .     .     .     .    21/13 of 70
+f72r3     20        2     1     1     2     1    13     .     .     .     .     .     .    20/23 of 107
+f72v3     26       10     4     1     1     .     5     3     .     .     .     1     .    21/16 of 76
+f72v2     29        8     4     2     2     .     8     4     1     .     .     .     .    19/11 of 67
+f72v1     28        9     5     1     .     1    11     1     .     .     .     .     .    26/5 of 65
+f73r      29       12     9     1     .     1     1     4     1     .     .     .     .    11/3 of 57
+f73v      28       14     4     2     2     .     2     .     1     .     .     .     .    20/13 of 61
+t-against-k lean, labels vs ring text of the same panel: r = -0.15, share of shuffles as high 0.676

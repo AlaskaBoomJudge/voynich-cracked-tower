@@ -1,0 +1,19 @@
+predict prefix given class only vs position + previous end + hand, without remainder identity
+a n, baseline correct, contextual correct, changed forms, nonempty restored 3813 2070 3219 2070 1781
+o n, baseline correct, contextual correct, changed forms, nonempty restored 3615 2811 2767 804 116
+G n, baseline correct, contextual correct, changed forms, nonempty restored 12251 4051 6365 9491 5120
+all n, baseline correct, contextual correct, changed forms, nonempty restored 19679 8932 12351 12365 7017
+threshold 0 attempted/correct/nonempty restored 19679 12351 7017 types, n50 6730 127
+threshold 0.7 attempted/correct/nonempty restored 6586 5737 1850 types, n50 6867 138
+threshold 0.8 attempted/correct/nonempty restored 4722 4369 1192 types, n50 6871 137
+threshold 0.9 attempted/correct/nonempty restored 3410 3236 946 types, n50 6879 137
+joined
+predict prefix given class only vs position + previous end + hand, without remainder identity
+a n, baseline correct, contextual correct, changed forms, nonempty restored 3224 1946 2730 1946 1750
+o n, baseline correct, contextual correct, changed forms, nonempty restored 3365 2581 2550 784 116
+G n, baseline correct, contextual correct, changed forms, nonempty restored 11768 4044 6118 9465 5286
+all n, baseline correct, contextual correct, changed forms, nonempty restored 18357 8571 11398 12195 7152
+threshold 0 attempted/correct/nonempty restored 18357 11398 7152 types, n50 7699 172
+threshold 0.7 attempted/correct/nonempty restored 5775 5028 1737 types, n50 7818 184
+threshold 0.8 attempted/correct/nonempty restored 4085 3763 1181 types, n50 7819 182
+threshold 0.9 attempted/correct/nonempty restored 2880 2729 916 types, n50 7831 183

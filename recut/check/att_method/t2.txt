@@ -1,0 +1,43 @@
+V at 21,700 = 50.0
+V4135 true page order, cleaning step 0                             | tie   54.9 (52 to 57) =  1.1 V | first 10,300   52.8 | cover 29% kinds 9576
+V4135 true page order, cleaning step 1                             | tie   51.7 (47 to 55) =  1.0 V | first 10,300   54.3 | cover 29% kinds 9541
+V4135 true page order, cleaning step 2                             | tie   56.0 (52 to 58) =  1.1 V | first 10,300   54.1 | cover 31% kinds 9045
+V4135 true page order, cleaning step 3                             | tie   65.3 (60 to 71) =  1.3 V | first 10,300   61.3 | cover 33% kinds 8253
+V4135 project page order, cleaning step 1                          | tie   46.5 (40 to 52) =  0.9 V | first 10,300   42.5 | cover 29% kinds 9700
+V4135 project page order, cleaning step 2                          | tie   50.4 (45 to 56) =  1.0 V | first 10,300   47.0 | cover 30% kinds 9255
+V4135 project page order, cleaning step 3                          | tie   57.3 (54 to 60) =  1.1 V | first 10,300   61.1 | cover 32% kinds 8461
+['et 1310', 'in 772', 'non 490', 'quod 458', 'est 451', 'ad 326', 'ut 273', 'per 242', 'de 231', 'que 176', 'hoc 166', 'ex 155', 'cum 147', 'qui 146', 's 119', 'qr 114', 'a 109', 'si 108', 'se 89', 'quo 80', 'autem 80', 'dei 73', 'sic 70', 'sub 68', 'spem 68', 'pro 65', 'q 65', 'eius 65', 'sunt 64', 'go 61', 'fuit 61', 'p 61', 'd 59', 'super 58', 'sit 57', 'enim 55', 'un 54', 'i 54', 'eis 50', 'sicut 50', 'eccime 50', 'tamen 50', 'eciam 47', 'pt 47', 'nisi 47', 'ab 46', 'xpi 45', 'uł 45', '2ᵐ 44', 'xpim 44', 'qua 42', 'eos 42', 'illa 41', 'dni 41', 'eum 41', 'ui 39', 'ne 39', 'ubi 39', 'dt 38', 'quam 38']
+herbarium_egerto written out                                       | tie  327.6 (323 to 334) =  6.6 V | first 10,300  266.8 | cover 44% kinds 4762
+   herbarium_egerto abbreviated: same     | tie  329.5 (330 to 330) =  6.6 V | cover 44% kinds 4747
+   herbarium_egerto abbreviated: random   | tie  176.6 (172 to 183) =  3.5 V | cover 38% kinds 6685
+   herbarium_egerto abbreviated: habits   | tie  188.0 (177 to 201) =  3.8 V | cover 38% kinds 6625
+   herbarium_egerto 18 habits + loose marks 10% + 10% joined + 5% split | tie  124.3 (116 to 133) =  2.5 V | cover 34% kinds 8493
+   herbarium_egerto written out, half the words joined | tie   53.7 =  1.1 V (words 14635)
+michael_scot_lib written out                                       | tie  203.0 (197 to 206) =  4.1 V | first 10,300  180.6 | cover 42% kinds 5384
+   michael_scot_lib abbreviated: same     | tie  203.0 (203 to 203) =  4.1 V | cover 42% kinds 5370
+   michael_scot_lib abbreviated: random   | tie  120.6 (117 to 123) =  2.4 V | cover 37% kinds 7221
+   michael_scot_lib abbreviated: habits   | tie  125.9 (124 to 129) =  2.5 V | cover 37% kinds 7114
+   michael_scot_lib 18 habits + loose marks 10% + 10% joined + 5% split | tie   87.5 (83 to 90) =  1.8 V | cover 33% kinds 8748
+   michael_scot_lib written out, half the words joined | tie   31.8 =  0.6 V (words 14650)
+platearius_pract written out                                       | tie  263.8 (253 to 272) =  5.3 V | first 10,300  215.5 | cover 40% kinds 4955
+   platearius_pract abbreviated: same     | tie  263.9 (264 to 264) =  5.3 V | cover 40% kinds 4952
+   platearius_pract abbreviated: random   | tie  157.3 (155 to 161) =  3.1 V | cover 35% kinds 6998
+   platearius_pract abbreviated: habits   | tie  164.5 (162 to 167) =  3.3 V | cover 36% kinds 6821
+   platearius_pract 18 habits + loose marks 10% + 10% joined + 5% split | tie  109.9 (104 to 113) =  2.2 V | cover 32% kinds 8605
+   platearius_pract written out, half the words joined | tie   39.2 =  0.8 V (words 14720)
+torrella_imagini written out                                       | tie  104.9 (100 to 109) =  2.1 V | first 10,300   85.9 | cover 34% kinds 6048
+   torrella_imagini abbreviated: same     | tie  105.5 (106 to 106) =  2.1 V | cover 34% kinds 6025
+   torrella_imagini abbreviated: random   | tie   55.2 (54 to 58) =  1.1 V | cover 29% kinds 8212
+   torrella_imagini abbreviated: habits   | tie   55.7 (53 to 57) =  1.1 V | cover 29% kinds 8056
+   torrella_imagini 18 habits + loose marks 10% + 10% joined + 5% split | tie   39.5 (37 to 42) =  0.8 V | cover 26% kinds 9699
+   torrella_imagini written out, half the words joined | tie    8.8 =  0.2 V (words 14660)
+bacon_secretum_s written out                                       | tie  181.7 (177 to 190) =  3.6 V | first 10,300  177.8 | cover 39% kinds 6115
+   bacon_secretum_s abbreviated: same     | tie  181.7 (182 to 182) =  3.6 V | cover 39% kinds 6112
+   bacon_secretum_s abbreviated: random   | tie  127.3 (125 to 131) =  2.5 V | cover 34% kinds 8264
+   bacon_secretum_s abbreviated: habits   | tie  128.7 (127 to 131) =  2.6 V | cover 34% kinds 8123
+   bacon_secretum_s 18 habits + loose marks 10% + 10% joined + 5% split | tie   83.7 (79 to 90) =  1.7 V | cover 31% kinds 9807
+   bacon_secretum_s written out, half the words joined | tie   27.5 =  0.6 V (words 14613)
+
+real	1m0.651s
+user	0m0.015s
+sys	0m0.016s

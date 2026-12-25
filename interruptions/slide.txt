@@ -1,0 +1,64 @@
+model; gaps, all, slide n, random, correct, avg gain in bits
+ZL False P 111.667 16.0 91.0 17.316 26.0 0.221
+ZL False L 82.0 5.5 91.0 17.316 26.0 0.106
+ZL False PL 108.0 16.0 91.0 17.316 30.0 0.345
+ZL False ESC 118.5 19.333 91.0 17.316 42.0 0.56
+ZL False ESCWX 129.0 22.0 91.0 17.316 52.0 0.808
+ZL False ESCW 136.0 26.0 91.0 17.316 59.0 0.98
+ZL False PESCW 143.0 31.0 91.0 17.316 61.0 0.968
+ESCW minus PL free sheets 25 per line [0.3043 0.1087] 95% by sheet [[0.0678, 0.5806], [-0.023, 0.2597]]
+ESCW minus PL slide sheets 25 per line [0.3187 0.6357] 95% by sheet [[0.1845, 0.4699], [0.2478, 1.1302]]
+PESCW minus PL free sheets 25 per line [0.3804 0.163 ] 95% by sheet [[0.187, 0.6111], [0.0721, 0.2785]]
+PESCW minus PL slide sheets 25 per line [0.3407 0.6239] 95% by sheet [[0.2268, 0.4588], [0.3599, 0.939]]
+ESC minus PL free sheets 25 per line [0.1141 0.0362] 95% by sheet [[-0.1277, 0.3744], [-0.1053, 0.1783]]
+ESC minus PL slide sheets 25 per line [0.1319 0.2149] 95% by sheet [[-0.0185, 0.2794], [-0.2284, 0.8058]]
+PESCW minus ESCW free sheets 25 per line [0.0761 0.0543] 95% by sheet [[-0.0606, 0.2065], [-0.0366, 0.1354]]
+PESCW minus ESCW slide sheets 25 per line [ 0.022  -0.0118] 95% by sheet [[-0.0549, 0.0947], [-0.4641, 0.2857]]
+model; gaps, all, slide n, random, correct, avg gain in bits
+IT False P 123.0 19.0 98.0 19.495 34.0 0.303
+IT False L 111.0 12.0 98.0 19.495 40.5 0.272
+IT False PL 133.0 21.0 98.0 19.495 43.0 0.522
+IT False ESC 140.333 22.667 98.0 19.495 51.0 0.593
+IT False ESCWX 140.0 23.0 98.0 19.495 56.0 0.761
+IT False ESCW 148.0 25.0 98.0 19.495 58.0 0.933
+IT False PESCW 153.0 29.0 98.0 19.495 63.0 0.984
+ESCW minus PL free sheets 27 per line [0.15 0.04] 95% by sheet [[-0.0974, 0.4286], [-0.0974, 0.1979]]
+ESCW minus PL slide sheets 27 per line [0.1531 0.4106] 95% by sheet [[-0.0385, 0.3505], [-0.0312, 0.9114]]
+PESCW minus PL free sheets 27 per line [0.2  0.08] 95% by sheet [[0.0, 0.4286], [-0.0088, 0.1867]]
+PESCW minus PL slide sheets 27 per line [0.2041 0.4617] 95% by sheet [[0.062, 0.3462], [0.1554, 0.8048]]
+ESC minus PL free sheets 27 per line [0.0733 0.0167] 95% by sheet [[-0.1497, 0.3278], [-0.1078, 0.1579]]
+ESC minus PL slide sheets 27 per line [0.0816 0.0711] 95% by sheet [[-0.105, 0.2609], [-0.4076, 0.5826]]
+PESCW minus ESCW free sheets 27 per line [0.05 0.04] 95% by sheet [[-0.0682, 0.1579], [-0.046, 0.1209]]
+PESCW minus ESCW slide sheets 27 per line [0.051  0.0511] 95% by sheet [[-0.05, 0.1441], [-0.2121, 0.2737]]
+model; gaps, all, slide n, random, correct, avg gain in bits
+RF False P 120.5 17.0 98.0 19.322 35.0 0.356
+RF False L 94.5 8.5 98.0 19.322 35.0 0.113
+RF False PL 126.5 17.0 98.0 19.322 43.0 0.469
+RF False ESC 138.0 23.833 98.0 19.322 46.0 0.607
+RF False ESCWX 142.0 28.0 98.0 19.322 61.0 0.86
+RF False ESCW 146.0 26.0 98.0 19.322 61.0 0.988
+RF False PESCW 157.0 37.0 98.0 19.322 64.0 1.085
+ESCW minus PL free sheets 25 per line [0.197  0.0909] 95% by sheet [[0.0217, 0.3762], [-0.041, 0.225]]
+ESCW minus PL slide sheets 25 per line [0.1837 0.5189] 95% by sheet [[0.06, 0.3191], [0.1759, 0.9454]]
+PESCW minus PL free sheets 25 per line [0.3081 0.202 ] 95% by sheet [[0.1975, 0.4467], [0.114, 0.3167]]
+PESCW minus PL slide sheets 25 per line [0.2143 0.6159] 95% by sheet [[0.1176, 0.3232], [0.4019, 0.8824]]
+ESC minus PL free sheets 25 per line [0.1162 0.069 ] 95% by sheet [[-0.0574, 0.2967], [-0.0664, 0.1942]]
+ESC minus PL slide sheets 25 per line [0.0306 0.1378] 95% by sheet [[-0.1277, 0.1854], [-0.2911, 0.6496]]
+PESCW minus ESCW free sheets 25 per line [0.1111 0.1111] 95% by sheet [[0.0, 0.2237], [0.0194, 0.2076]]
+PESCW minus ESCW slide sheets 25 per line [0.0306 0.097 ] 95% by sheet [[-0.084, 0.1233], [-0.2073, 0.3219]]
+model; gaps, all, slide n, random, correct, avg gain in bits
+ZL True P 118.0 15.0 91.0 18.827 33.0 0.367
+ZL True L 97.0 9.5 91.0 18.827 33.0 0.092
+ZL True PL 124.0 19.0 91.0 18.827 39.0 0.422
+ZL True ESC 125.333 24.333 91.0 18.827 43.0 0.54
+ZL True ESCWX 134.0 26.0 91.0 18.827 53.0 0.725
+ZL True ESCW 137.0 28.0 91.0 18.827 58.0 0.878
+ZL True PESCW 143.0 32.0 91.0 18.827 59.0 0.932
+ESCW minus PL free sheets 25 per line [0.1413 0.0978] 95% by sheet [[-0.036, 0.3671], [-0.0196, 0.2346]]
+ESCW minus PL slide sheets 25 per line [0.2088 0.4564] 95% by sheet [[0.0645, 0.3846], [0.0693, 0.9676]]
+PESCW minus PL free sheets 25 per line [0.2065 0.1413] 95% by sheet [[0.0778, 0.3704], [0.0392, 0.2667]]
+PESCW minus PL slide sheets 25 per line [0.2198 0.5097] 95% by sheet [[0.1111, 0.35], [0.2677, 0.7838]]
+ESC minus PL free sheets 25 per line [0.0145 0.058 ] 95% by sheet [[-0.1559, 0.2222], [-0.057, 0.1914]]
+ESC minus PL slide sheets 25 per line [0.044  0.1181] 95% by sheet [[-0.0843, 0.2042], [-0.316, 0.6978]]
+PESCW minus ESCW free sheets 25 per line [0.0652 0.0435] 95% by sheet [[-0.0488, 0.1692], [-0.0256, 0.1209]]
+PESCW minus ESCW slide sheets 25 per line [0.011  0.0534] 95% by sheet [[-0.0886, 0.1029], [-0.3289, 0.3133]]

@@ -1,0 +1,35 @@
+amount PHRASES: per entry | exactly-one z (share, chance share) | bunching z (+ = bunched, - = even)
+corema_b4      digits yes n 236 0.35 | -1.4 (0.19,0.21) | +0.3
+corema_b4      digits no  n 236 0.35 | -1.4 (0.19,0.21) | +0.3
+corema_gr1     digits yes n 215 0.29 | -2.2 (0.17,0.20) | +0.6
+corema_gr1     digits no  n 215 0.29 | -2.2 (0.17,0.20) | +0.6
+corema_ka1     digits yes n 100 0.19 | -0.9 (0.07,0.09) | +3.2
+corema_ka1     digits no  n 100 0.19 | -0.9 (0.07,0.09) | +3.2
+corema_w1      digits yes n 234 0.35 | +1.6 (0.26,0.23) | -1.4
+corema_w1      digits no  n 234 0.35 | +1.6 (0.26,0.23) | -1.4
+corema_w4      digits yes n 155 0.31 | -3.0 (0.12,0.19) | +2.8
+corema_w4      digits no  n 155 0.31 | -3.0 (0.12,0.19) | +2.8
+corema_wo4     digits yes n 113 0.42 | +0.6 (0.23,0.21) | +1.0
+corema_wo4     digits no  n 113 0.22 | +0.1 (0.15,0.15) | +0.8
+apicius        digits yes n 399 1.13 | -2.4 (0.22,0.27) | +15.0
+apicius        digits no  n 399 0.90 | +2.4 (0.28,0.24) | +15.0
+frati          digits yes n 102 0.81 | -2.0 (0.18,0.24) | +2.1
+frati          digits no  n 102 0.66 | -0.7 (0.19,0.21) | +1.7
+colori         digits yes n 217 1.43 | -1.6 (0.22,0.26) | +0.9
+colori         digits no  n 217 1.13 | -3.4 (0.15,0.22) | +1.0
+galante        digits yes n 244 0.89 | -2.3 (0.21,0.27) | +4.4
+galante        digits no  n 244 0.76 | -2.7 (0.20,0.27) | +5.2
+trotula        digits yes n 262 0.39 | -5.2 (0.08,0.18) | +6.4
+trotula        digits no  n 262 0.39 | -5.2 (0.08,0.18) | +6.4
+egerton_herbs  digits yes n 250 0.33 | -1.1 (0.18,0.19) | +2.7
+egerton_herbs  digits no  n 250 0.21 | +0.1 (0.15,0.15) | +1.9
+guerrini       digits yes n  38 1.66 | -0.7 (0.26,0.30) | +1.2
+guerrini       digits no  n  38 1.42 | -1.4 (0.21,0.30) | +2.9
+
+place of the winning word (0 start..1 end of entry; word number from start / from end, medians)
+corema_w4 ['machen'] per entry 0.86 exactly-one 0.81 vs 0.40 z +10.4; within first 6 words 0.91, last 6 0.02; body only 0.04 z +0.0
+corema_gr1 ['machen'] per entry 0.65 exactly-one 0.54 vs 0.33 z +7.2; within first 6 words 0.60, last 6 0.01; body only 0.10 z +0.5
+corema_b4 ['gib'] per entry 0.44 exactly-one 0.41 vs 0.28 z +5.8; within first 6 words 0.00, last 6 0.79; body only 0.08 z -1.7
+corema_w1 ['gib'] per entry 0.44 exactly-one 0.41 vs 0.28 z +5.5; within first 6 words 0.00, last 6 0.77; body only 0.08 z -1.5
+apicius ['liquamen'] per entry 0.63 exactly-one 0.51 vs 0.34 z +8.0; within first 6 words 0.08, last 6 0.18; body only 0.51 z +6.4
+linnaeus ['foliis'] per entry 0.54 exactly-one 0.54 vs 0.31 z +6.5; within first 6 words 0.83, last 6 0.03; body only 0.18 z +0.7

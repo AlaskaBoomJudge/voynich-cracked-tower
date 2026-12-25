@@ -1,0 +1,14 @@
+hidden Columella             92 words | same word in both halves 41% (luck 4, 99th 9) | of 38 agreed, 37 right
+hidden Livy                  95 words | same word in both halves 18% (luck 2, 99th 6) | of 17 agreed, 17 right
+hidden Jerome                88 words | same word in both halves 18% (luck 2, 99th 6) | of 16 agreed, 15 right
+Spanish gospels              95 words | same word in both halves 0% (luck 1, 99th 3)
+German gospels               99 words | same word in both halves 1% (luck 0, 99th 2)
+Voynich ZL 23                100 words | same word in both halves 0% (luck 1, 99th 3)
+Voynich IT 23                98 words | same word in both halves 0% (luck 1, 99th 3)
+Voynich ZL scribe 1          90 words | same word in both halves 3% (luck 1, 99th 4)
+Voynich IT scribe 1          87 words | same word in both halves 1% (luck 1, 99th 2)
+seam book 1 (ZL)             102 words | same word in both halves 0% (luck 1, 99th 3)
+seam book 2 (ZL)             103 words | same word in both halves 1% (luck 1, 99th 3)
+seam book 1 (IT)             101 words | same word in both halves 0% (luck 1, 99th 4)
+self-copying 1               86 words | same word in both halves 0% (luck 1, 99th 3)
+self-copying 2               100 words | same word in both halves 2% (luck 1, 99th 3)

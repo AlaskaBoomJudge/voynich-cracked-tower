@@ -1,0 +1,20 @@
+spellings completely reversible 34163 predicted 19995
+aiin 1243 2 1106
+KaL 1188 16 238
+Bedy 902 2 539
+also dropping possible terminal y after l/r/s [34163, 4940, 3347, 353, 27.92, 55.15, 63.72, 71.84, 81.04, 36, 268, 1559, np.float64(422.0)]
+pair examples 2420
+four-word records 36
+closing-y True 63 sites 22 pages 15
+closing-y False 1 sites 1 pages 1
+word 490 242.0
+raw 490 242.0
+s_both 490 204.0
+ZL disjoint sheet counts [25, 25]
+IT disjoint sheet counts [25, 25]
+RF disjoint sheet counts [25, 25]
+ring rotation invariance 73
+zodiac group 146 only e 4
+zodiac group 147 only e 80
+report links 175
+simulated pairs 810 targets 173 controls 332

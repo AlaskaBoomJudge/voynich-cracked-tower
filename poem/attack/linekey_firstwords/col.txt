@@ -1,0 +1,123 @@
+ZL 23 | base seen 106 mean 73.8 z 2.8 p 0.0060 n 1902
+    with top lines seen 79 mean 59.2 z 2.1 p 0.0270 n 2354
+    shuffle in windows of 6 seen 106 mean 79.9 z 2.4 p 0.0120 n 1902
+    2 apart seen 87 mean 68.2 z 1.7 p 0.0629 n 1902  3 apart seen 53 mean 61.9 z -0.9 p 0.8162 n 1902
+    word 1 seen 124 mean 104.7 z 1.6 p 0.0731 n 1902
+    word 2 seen 69 mean 64.9 z 0.4 p 0.3289 n 1902
+    word 3 seen 68 mean 66.4 z 0.2 p 0.4153 n 1902
+    word -2 seen 50 mean 63.3 z -1.4 p 0.9568 n 1902
+    word -1 seen 18 mean 19.1 z -0.3 p 0.6611 n 1902
+    unreadables kept in place, unique seen 104 mean 73.9 z 2.6 p 0.0110 n 1959
+ZL 2 | base seen 37 mean 21.9 z 2.9 p 0.0100 n 1029
+    with top lines seen 35 mean 19.0 z 3.5 p 0.0020 n 1187
+    shuffle in windows of 6 seen 37 mean 23.7 z 2.6 p 0.0140 n 1029
+    2 apart seen 27 mean 20.3 z 1.4 p 0.0999 n 1029  3 apart seen 20 mean 19.0 z 0.2 p 0.4535 n 1029
+    word 1 seen 61 mean 44.3 z 2.1 p 0.0498 n 1029
+    word 2 seen 32 mean 32.2 z -0.0 p 0.5382 n 1029
+    word 3 seen 42 mean 36.9 z 0.8 p 0.2226 n 1029
+    word -2 seen 28 mean 30.0 z -0.3 p 0.6445 n 1029
+    word -1 seen 9 mean 10.3 z -0.4 p 0.6611 n 1029
+    unreadables kept in place, unique seen 38 mean 22.7 z 3.0 p 0.0060 n 1067
+ZL 3 | base seen 30 mean 24.8 z 0.8 p 0.2188 n 873
+    with top lines seen 16 mean 17.6 z -0.3 p 0.6304 n 1167
+    shuffle in windows of 6 seen 30 mean 28.4 z 0.2 p 0.4246 n 873
+    2 apart seen 33 mean 22.2 z 1.6 p 0.0749 n 873  3 apart seen 15 mean 21.0 z -1.0 p 0.8751 n 873
+    word 1 seen 18 mean 20.9 z -0.5 p 0.7243 n 873
+    word 2 seen 16 mean 8.9 z 2.1 p 0.0233 n 873
+    word 3 seen 6 mean 6.7 z -0.3 p 0.6512 n 873
+    word -2 seen 7 mean 9.5 z -0.8 p 0.8372 n 873
+    word -1 seen 2 mean 2.1 z -0.0 p 0.5880 n 873
+    unreadables kept in place, unique seen 30 mean 24.5 z 0.8 p 0.2068 n 892
+ZL 1 | base seen 17 mean 12.4 z 1.1 p 0.1518 n 1125
+    with top lines seen 12 mean 10.6 z 0.4 p 0.3976 n 1346
+    shuffle in windows of 6 seen 17 mean 12.9 z 1.1 p 0.1838 n 1125
+    2 apart seen 9 mean 10.0 z -0.3 p 0.6264 n 1125  3 apart seen 4 mean 7.4 z -1.2 p 0.9341 n 1125
+    word 1 seen 36 mean 35.0 z 0.1 p 0.4684 n 1125
+    word 2 seen 20 mean 28.9 z -1.3 p 0.9369 n 1125
+    word 3 seen 31 mean 31.7 z -0.1 p 0.5050 n 1125
+    word -2 seen 35 mean 26.2 z 1.5 p 0.0831 n 1125
+    word -1 seen 33 mean 31.9 z 0.1 p 0.4219 n 1125
+    unreadables kept in place, unique seen 20 mean 13.3 z 1.7 p 0.0729 n 1250
+IT 23 | base seen 90 mean 60.6 z 2.9 p 0.0050 n 1886
+    with top lines seen 78 mean 51.5 z 3.2 p 0.0030 n 2351
+    shuffle in windows of 6 seen 90 mean 66.6 z 2.4 p 0.0200 n 1886
+    2 apart seen 67 mean 55.6 z 1.3 p 0.1129 n 1886  3 apart seen 34 mean 51.2 z -1.9 p 0.9900 n 1886
+    word 1 seen 125 mean 114.2 z 0.9 p 0.1993 n 1886
+    word 2 seen 51 mean 59.9 z -1.1 p 0.8870 n 1886
+    word 3 seen 54 mean 63.7 z -1.1 p 0.8671 n 1886
+    word -2 seen 46 mean 57.7 z -1.4 p 0.9269 n 1886
+    word -1 seen 18 mean 21.1 z -0.6 p 0.7674 n 1886
+    unreadables kept in place, unique seen 90 mean 60.8 z 3.0 p 0.0060 n 1940
+IT 2 | base seen 35 mean 21.6 z 2.7 p 0.0080 n 1019
+    with top lines seen 37 mean 19.4 z 3.7 p 0.0010 n 1185
+    shuffle in windows of 6 seen 35 mean 22.7 z 2.5 p 0.0130 n 1019
+    2 apart seen 26 mean 19.7 z 1.3 p 0.1159 n 1019  3 apart seen 14 mean 18.6 z -0.9 p 0.8541 n 1019
+    word 1 seen 65 mean 50.2 z 1.7 p 0.0532 n 1019
+    word 2 seen 25 mean 32.4 z -1.1 p 0.8904 n 1019
+    word 3 seen 33 mean 35.8 z -0.4 p 0.6877 n 1019
+    word -2 seen 21 mean 27.0 z -1.1 p 0.9070 n 1019
+    word -1 seen 9 mean 10.9 z -0.5 p 0.7375 n 1019
+    unreadables kept in place, unique seen 35 mean 22.3 z 2.4 p 0.0160 n 1056
+IT 3 | base seen 29 mean 19.0 z 1.8 p 0.0559 n 867
+    with top lines seen 17 mean 14.3 z 0.6 p 0.2807 n 1166
+    shuffle in windows of 6 seen 29 mean 23.9 z 0.8 p 0.2148 n 867
+    2 apart seen 23 mean 17.6 z 1.0 p 0.1788 n 867  3 apart seen 8 mean 15.9 z -1.6 p 0.9710 n 867
+    word 1 seen 15 mean 20.3 z -1.1 p 0.8970 n 867
+    word 2 seen 11 mean 6.6 z 1.6 p 0.0963 n 867
+    word 3 seen 5 mean 7.5 z -1.0 p 0.8970 n 867
+    word -2 seen 10 mean 9.6 z 0.1 p 0.4651 n 867
+    word -1 seen 2 mean 2.7 z -0.4 p 0.7774 n 867
+    unreadables kept in place, unique seen 29 mean 19.0 z 1.8 p 0.0599 n 884
+IT 1 | base seen 14 mean 11.2 z 0.8 p 0.2507 n 1116
+    with top lines seen 11 mean 9.3 z 0.5 p 0.3177 n 1343
+    shuffle in windows of 6 seen 14 mean 11.0 z 0.8 p 0.2098 n 1116
+    2 apart seen 5 mean 8.8 z -1.2 p 0.9291 n 1116  3 apart seen 3 mean 6.6 z -1.3 p 0.9530 n 1116
+    word 1 seen 37 mean 34.0 z 0.4 p 0.3156 n 1116
+    word 2 seen 28 mean 30.3 z -0.3 p 0.5980 n 1116
+    word 3 seen 28 mean 30.4 z -0.3 p 0.6379 n 1116
+    word -2 seen 28 mean 24.8 z 0.5 p 0.3156 n 1116
+    word -1 seen 35 mean 29.5 z 0.7 p 0.2193 n 1116
+    unreadables kept in place, unique seen 17 mean 11.6 z 1.4 p 0.1029 n 1233
+repeated pairs 58
+(5, ('daiin', 'saiin'), [26, 26, 49, 67, 70])
+(5, ('daiin', 'qokaiin'), [27, 37, 46, 46, 72])
+(4, ('daiin', 'y'), [9, 18, 52, 71])
+(4, ('daiin', 'dar'), [45, 55, 55, 63])
+(3, ('y', 'dain'), [25, 56, 67])
+(3, ('y', 'daiin'), [17, 46, 71])
+(3, ('sol', 'daiin'), [29, 31, 39])
+(3, ('sain', 'dain'), [23, 25, 64])
+(3, ('saiin', 'yCeey'), [60, 66, 67])
+(3, ('saiin', 'qokaiin'), [27, 36, 68])
+(3, ('o', 'y'), [29, 57, 72])
+(3, ('dain', 'qokain'), [23, 32, 38])
+(3, ('dain', 'daiin'), [56, 68, 70])
+(3, ('daiin', 'sain'), [56, 64, 66])
+(2, ('yteey', 'daiin'), [56, 56])
+(2, ('ykaiin', 'daiin'), [19, 59])
+(2, ('yCeey', 'daiin'), [60, 64])
+(2, ('y', 'tCo'), [18, 71])
+(2, ('y', 'sol'), [29, 31])
+(2, ('y', 'qokain'), [31, 42])
+(2, ('y', 'dSedy'), [30, 52])
+(2, ('todaiin', 'daiin'), [50, 52])
+(2, ('taiin', 'saiin'), [10, 64])
+(2, ('soraiin', 'sar'), [46, 62])
+(2, ('sar', 'sain'), [69, 76])
+(2, ('sain', 'y'), [31, 35])
+(2, ('sain', 'saiin'), [70, 70])
+(2, ('sain', 'dar'), [76, 76])
+(2, ('sain', 'daiin'), [66, 66])
+(2, ('saiin', 'sSey'), [26, 55])
+(2, ('saiin', 'qokain'), [38, 64])
+(2, ('saiin', 'pCedy'), [11, 25])
+(2, ('saiin', 'daiin'), [0, 70])
+(2, ('qol', 'ol'), [40, 40])
+(2, ('qokeey', 'ykeedy'), [32, 42])
+(2, ('qokeey', 'okeey'), [66, 66])
+(2, ('qokeedy', 'dol'), [34, 37])
+(2, ('qokedy', 'solCedy'), [25, 33])
+(2, ('qokedy', 'saiin'), [0, 36])
+(2, ('qokal', 'Sol'), [31, 36])
+same-page repeats 10 of 78
+column tokens 1902 types 798 [('daiin', 88), ('saiin', 48), ('y', 45), ('dain', 33), ('sain', 32), ('qokeedy', 27), ('sar', 26), ('dSedy', 26), ('sol', 26), ('qokaiin', 25), ('qokain', 25), ('qokeey', 24), ('dar', 21), ('qokedy', 20), ('sor', 20), ('dair', 19), ('ol', 17), ('dCedy', 16), ('tCedy', 15), ('or', 14)]

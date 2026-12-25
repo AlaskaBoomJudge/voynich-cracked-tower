@@ -1,0 +1,9 @@
+PLAN (written before my runs). Own code unless said.
+1 MAP: own rewrite of the score (own strata, own expected counts, own low-rank guess). Voynich ZL/IT with 5 new seeds, plus settings: span 1000, block 300, 6 directions, place exact; one sign held; one sign held + whole book. Beside: 6 page-kept look-alikes, 4 fresh dressed books. Claim 1/2 hold if Voynich groups stay under 2 on average and dressed one-form books over 3.
+2 POWER: own dresser. 8 books. one form per word, seven forms; with 35% filler; with 10/20/35% wrong word spaces (also on one form: attacker only did seven forms); lines in order. Record groups and repeat.
+3 ALPHABET: one-form book, then (a) each word written with free variants of signs taken for different signs; (b) different signs confused. Does the score die? Then Voynich with likely sign merges: does it rise? Look-alikes given the same merges.
+4 ONE SIDE: q / first / last dropped on Voynich, my code.
+5 BUNDLE: project's own measure on (i) author's fakes, new seeds, (ii) my own partial-record fake (six wholly separate settings, a share of words obey them). Claim 5 falls if (ii) covers 5.6/6.2 or (i) overlap.
+6 LINE END: own reading of the source files, true line ends inside a paragraph against paragraph ends and gaps; resampled by page.
+7 SHAPE: likeness at 1..40 apart with luck over 1000 words; same line in random order; books dressed one to one (claim 7).
+8 CYCLES: 3000 reshuffles; e step.

@@ -1,0 +1,37 @@
+I 462 c854ccbca8b17ce4a91dd8d95b2119f5525dc17a055efc98dda519aa34711e42
+II 440 b2a22799b7dccc93544878dbb170a5a262537aa0713ccc000120ccb233ebe14c
+III 600 f2f747c111b7c7b965782f7fa68d260b356d2c0282359f4d816eef5b730863ed
+length and alphabet 1502 20
+one Counter({'d': 519, 'y': 476, 'q': 465, 'o': 411, 's': 345, 't': 190, 'sh': 171, 'ch': 121, 'l': 59, 'p': 41, 'k': 23, 'cth': 9, 'r': 9, 'a': 7, 'c': 3, 'f': 2, 'e': 1, 'ee': 1})
+full 2361 loss 0..4 [3.184  3.0999 3.1863 3.2487 3.258 ] gain lag1 0.0842 higher -0.1582
+joined within pages 2653 loss 0..4 [3.1621 3.1086 3.207  3.3041 3.3295] gain lag1 0.0535 higher -0.2210
+matched length 1248 loss 0..4 [3.2242 3.1844 3.2696 3.3159 3.3192] gain lag1 0.0398 higher -0.1348
+Boccaccio, raw 1248 loss 0..4 [3.9864 3.645  3.6243 3.6126 3.6116] gain lag1 0.3414 higher 0.0334
+Pliny, raw 1248 loss 0..4 [4.0149 3.6862 3.6652 3.6418 3.6375] gain lag1 0.3287 higher 0.0488
+Boccaccio folded to 18 first and higher gains [5%,median,95%] [[ 0.2117 -0.0117]
+ [ 0.2964  0.0182]
+ [ 0.356   0.0391]]
+four Counter({'-': 1122, 'd': 517, 'q': 459, 'y': 424, 's': 331})
+full 2361 loss 0..4 [2.1715 2.1154 2.1427 2.1961 2.229 ] gain lag1 0.0561 higher -0.1137
+joined within pages 2653 loss 0..4 [2.1698 2.1261 2.1404 2.2214 2.2808] gain lag1 0.0437 higher -0.1547
+matched length 1248 loss 0..4 [2.1337 2.0839 2.112  2.1489 2.1723] gain lag1 0.0499 higher -0.0884
+Boccaccio, raw 1248 loss 0..4 [3.9864 3.645  3.6243 3.6126 3.6116] gain lag1 0.3414 higher 0.0334
+Pliny, raw 1248 loss 0..4 [4.0149 3.6862 3.6652 3.6418 3.6375] gain lag1 0.3287 higher 0.0488
+Boccaccio folded to 5 first and higher gains [5%,median,95%] [[-0.0187 -0.106 ]
+ [ 0.0215 -0.0646]
+ [ 0.0917 -0.014 ]]
+Boccaccio folded to 8 first and higher gains [5%,median,95%] [[ 0.0101 -0.072 ]
+ [ 0.0752 -0.0415]
+ [ 0.1568  0.004 ]]
+Boccaccio folded to 16 first and higher gains [5%,median,95%] [[ 0.1427 -0.0148]
+ [ 0.2331  0.0088]
+ [ 0.3294  0.0298]]
+four-only Counter({'d': 517, 'q': 459, 'y': 424, 's': 331})
+full 1251 loss 0..4 [1.9971 1.9646 1.9967 2.0387 2.0411] gain lag1 0.0325 higher -0.0766
+joined within pages 1532 loss 0..4 [1.9916 1.9726 1.985  2.0282 2.053 ] gain lag1 0.0190 higher -0.0804
+matched length 1093 loss 0..4 [1.9903 1.9529 1.9804 2.036  2.0415] gain lag1 0.0375 higher -0.0886
+Boccaccio, raw 1093 loss 0..4 [3.9771 3.6275 3.6375 3.6398 3.6416] gain lag1 0.3497 higher -0.0142
+Pliny, raw 1093 loss 0..4 [4.0221 3.7188 3.6811 3.6823 3.6829] gain lag1 0.3034 higher 0.0358
+Boccaccio folded to 4 first and higher gains [5%,median,95%] [[-0.0124 -0.0912]
+ [ 0.0096 -0.0517]
+ [ 0.0631 -0.0209]]

@@ -1,0 +1,178 @@
+{
+ "real, whole text": {
+  "share": {
+   "start": 0.431510557661072,
+   "middle": 0.3914455874390904,
+   "end": 0.17704385489983757
+  },
+  "excess": {
+   "start": 1.4543955724236663,
+   "middle": 1.5252538688189627,
+   "end": 1.4920334160811857
+  },
+  "near_counts": {
+   "middle": 3422,
+   "start": 3597,
+   "end": 1514
+  },
+  "far_counts": {
+   "start": 2391,
+   "end": 981,
+   "middle": 2169
+  }
+ },
+ "real, language A only": {
+  "share": {
+   "start": 0.39177101967799643,
+   "middle": 0.3151035011500128,
+   "end": 0.2931254791719908
+  },
+  "excess": {
+   "start": 1.3075596582661502,
+   "middle": 1.3844306266293078,
+   "end": 1.3840255799915748
+  },
+  "near_counts": {
+   "middle": 1928,
+   "end": 1793,
+   "start": 2264
+  },
+  "far_counts": {
+   "start": 1533,
+   "middle": 1233,
+   "end": 1147
+  }
+ },
+ "real, language B only": {
+  "share": {
+   "start": 0.4351286813478376,
+   "middle": 0.4271690103475723,
+   "end": 0.13770230830459007
+  },
+  "excess": {
+   "start": 1.311611149107408,
+   "middle": 1.3567792570207593,
+   "end": 1.3049359795091502
+  },
+  "near_counts": {
+   "middle": 4451,
+   "start": 4383,
+   "end": 1380
+  },
+  "far_counts": {
+   "start": 3280,
+   "middle": 3220,
+   "end": 1038
+  }
+ },
+ "self-citation (published)": {
+  "share": {
+   "start": 0.4269327827483368,
+   "middle": 0.2713925212204634,
+   "end": 0.30167469603119984
+  },
+  "excess": {
+   "start": 1.3844138893621514,
+   "middle": 2.083590393527218,
+   "end": 1.4571532639954579
+  },
+  "near_counts": {
+   "end": 1959,
+   "middle": 2520,
+   "start": 2634
+  },
+  "far_counts": {
+   "end": 1315,
+   "middle": 1183,
+   "start": 1861
+  }
+ },
+ "latin (Pliny), same layout": {
+  "share": {
+   "start": 0.18112049117421336,
+   "middle": 0.22947045280122794,
+   "end": 0.5894090560245587
+  },
+  "excess": {
+   "start": 0.954477291085252,
+   "middle": 1.1058000361444138,
+   "end": 1.0574010762291017
+  },
+  "near_counts": {
+   "end": 840,
+   "middle": 342,
+   "start": 233
+  },
+  "far_counts": {
+   "end": 768,
+   "middle": 299,
+   "start": 236
+  }
+ },
+ "latin (Caesar)": {
+  "share": {
+   "start": 0.24866785079928952,
+   "middle": 0.11456483126110124,
+   "end": 0.6367673179396093
+  },
+  "excess": {
+   "start": 1.1218990445868597,
+   "middle": 1.0053287790195884,
+   "end": 1.0624734553165642
+  },
+  "near_counts": {
+   "start": 327,
+   "end": 793,
+   "middle": 135
+  },
+  "far_counts": {
+   "end": 717,
+   "middle": 129,
+   "start": 280
+  }
+ },
+ "italian": {
+  "share": {
+   "start": 0.5422077922077922,
+   "middle": 0.07224025974025974,
+   "end": 0.38555194805194803
+  },
+  "excess": {
+   "start": 0.9949314070366907,
+   "middle": 0.9007580805716694,
+   "end": 1.112000378821864
+  },
+  "near_counts": {
+   "start": 2056,
+   "end": 1634,
+   "middle": 248
+  },
+  "far_counts": {
+   "start": 2004,
+   "end": 1425,
+   "middle": 267
+  }
+ },
+ "german": {
+  "share": {
+   "start": 0.559106830122592,
+   "middle": 0.059982486865148864,
+   "end": 0.3809106830122592
+  },
+  "excess": {
+   "start": 1.0114332880847197,
+   "middle": 1.0796737579181817,
+   "end": 1.1734547509994682
+  },
+  "near_counts": {
+   "start": 1336,
+   "end": 1056,
+   "middle": 153
+  },
+  "far_counts": {
+   "start": 1277,
+   "end": 870,
+   "middle": 137
+  }
+ }
+}

@@ -1,0 +1,30 @@
+
+## ZL words early plants 4047 late plants 510 jars 1488
+  all plants v jars      movement 0.76 spelling 0.77 shift 0.93 subject 0.28
+  early plants v jars    movement 0.90 spelling 0.78 shift 0.98 subject 0.37
+  early v late plants    movement 0.74 spelling 0.68 shift 0.95 subject 0.62
+  late plants v jars     movement 0.26 spelling 0.47 shift 0.73 subject 0.63
+  early v late: any 2 of the 24 plant sheets differ this much from the rest: movement p 0.004, spelling p 0.011 (n 276)
+  jars v late plants 0.26; jars v any 2 early plant sheets: middle 0.62, share as SMALL as late 0.095
+  late plants v jars, the 10 ways to deal 5 sheets 2/3: rank of true deal 1 of 10; all [0.26, 0.0, -0.01, -0.05, -0.07, -0.1, -0.14, -0.17, -0.2, -0.22]
+  per 1000 early plants / late plants / jars: okeol 1/2/18 qokeol 0/4/15 okeey 1/2/14 qokeey 1/4/12 Ceol 4/14/22 ol 7/18/22 aiin 5/2/18 or 8/10/17 Cy 21/2/3 Ty 14/4/1 Cor 28/8/12 Col 45/20/28 dy 13/2/3 daiin 52/6/46
+
+## IT words early plants 3920 late plants 513 jars 1432
+  all plants v jars      movement 0.75 spelling 0.77 shift 0.90 subject 0.28
+  early plants v jars    movement 0.87 spelling 0.77 shift 0.97 subject 0.40
+  early v late plants    movement 0.63 spelling 0.69 shift 0.89 subject 0.43
+  late plants v jars     movement 0.20 spelling 0.48 shift 0.56 subject 0.52
+  early v late: any 2 of the 24 plant sheets differ this much from the rest: movement p 0.004, spelling p 0.004 (n 276)
+  jars v late plants 0.20; jars v any 2 early plant sheets: middle 0.64, share as SMALL as late 0.082
+  late plants v jars, the 10 ways to deal 5 sheets 2/3: rank of true deal 1 of 10; all [0.2, 0.03, -0.01, -0.01, -0.11, -0.11, -0.11, -0.15, -0.18, -0.19]
+  per 1000 early plants / late plants / jars: okeol 1/2/19 qokeol 1/4/15 okeey 1/2/15 qokeey 1/4/12 Ceol 5/12/22 ol 8/18/21 aiin 4/6/16 or 7/14/15 Cy 20/2/3 Ty 15/6/1 Cor 29/14/13 Col 48/21/29 dy 12/2/2 daiin 55/10/47
+
+## ZL no words beside drawing gaps words early plants 3473 late plants 401 jars 1461
+  all plants v jars      movement 0.77 spelling 0.77 shift 0.93 subject 0.30
+  early plants v jars    movement 0.90 spelling 0.77 shift 0.98 subject 0.42
+  early v late plants    movement 0.77 spelling 0.66 shift 0.96 subject 0.62
+  late plants v jars     movement 0.25 spelling 0.50 shift 0.72 subject 0.84
+  early v late: any 2 of the 24 plant sheets differ this much from the rest: movement p 0.004, spelling p 0.007 (n 276)
+  jars v late plants 0.25; jars v any 2 early plant sheets: middle 0.61, share as SMALL as late 0.104
+  late plants v jars, the 10 ways to deal 5 sheets 2/3: rank of true deal 1 of 10; all [0.25, 0.0, -0.02, -0.05, -0.05, -0.09, -0.1, -0.18, -0.19, -0.21]
+  per 1000 early plants / late plants / jars: okeol 1/2/18 qokeol 1/5/14 okeey 1/2/14 qokeey 1/5/12 Ceol 5/15/22 ol 8/15/23 aiin 5/0/18 or 8/10/17 Cy 21/0/3 Ty 15/2/1 Cor 30/10/12 Col 50/20/28 dy 8/0/3 daiin 51/2/47

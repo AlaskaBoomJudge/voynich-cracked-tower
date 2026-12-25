@@ -1,0 +1,18 @@
+IDEA 3 control. Neighbours that are identical or one sign apart, against the page's words in random order
+  Voynich            look-alike pairs  5.45% vs  4.25% shuffled (ratio 1.28, z +10.9);  runs of 3+:  150 vs  82.4 (z +9.0)
+  Voynich, letters   look-alike pairs  4.17% vs  3.11% shuffled (ratio 1.34, z +11.9);  runs of 3+:  100 vs  48.5 (z +7.5)
+  Latin herbal       look-alike pairs  0.27% vs  0.92% shuffled (ratio 0.30, z  -9.3);  runs of 3+:    0 vs   9.4 (z -3.0)
+  German             look-alike pairs  0.64% vs  1.46% shuffled (ratio 0.44, z -10.3);  runs of 3+:    1 vs  11.2 (z -3.3)
+  fake text          look-alike pairs  3.54% vs  2.92% shuffled (ratio 1.21, z  +5.3);  runs of 3+:   40 vs  36.2 (z +0.6)
+  Naibbe cipher      look-alike pairs  1.50% vs  1.92% shuffled (ratio 0.78, z  -5.0);  runs of 3+:    8 vs  15.4 (z -1.8)
+  fake text seed 2   look-alike pairs  3.97% vs  4.17% shuffled (ratio 0.95, z  -1.7);  runs of 3+:   64 vs  66.1 (z -0.3)
+
+IDEA 4 control. Zodiac labels again, comparing panels only within the first seven or the last five (Astra's spelling change)
+  panels ['f70v2', 'f70v1', 'f71r', 'f71v', 'f72r1', 'f72r2', 'f72r3', 'f72v3', 'f72v2', 'f72v1', 'f73r', 'f73v']
+  first sign (undone)  first seven +0.131 (z +7.9)   last five +0.017 (z +1.7)
+  first tall/bench     first seven +0.071 (z +4.0)   last five +0.010 (z +1.1)
+  prefix               first seven -0.001 (z -0.0)   last five +0.006 (z +0.6)
+  e length             first seven +0.014 (z +0.4)   last five +0.016 (z +1.3)
+  i length             first seven +0.050 (z +1.9)   last five -0.001 (z -0.2)
+  vowel a or e         first seven +0.048 (z +1.8)   last five +0.022 (z +2.2)
+  ending               first seven +0.008 (z +0.8)   last five -0.000 (z -0.0)

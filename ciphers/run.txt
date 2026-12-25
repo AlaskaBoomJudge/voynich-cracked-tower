@@ -1,0 +1,12 @@
+L       latin    join 1  message    21700w kinds  3376 | repeat  12.3 groups  12.9 (25.1 24.0) | tie   44.7 | order 0.131 join  114%
+L       latin    join 1  shuffled   21700w kinds  3318 | repeat  -0.4 groups   0.9 (1.9 1.0) | tie    2.2 | order 0.136 join  117%
+L       latin    join 2  message    21700w kinds  3363 | repeat  15.5 groups   8.7 (15.0 12.3) | tie  109.4 | order 0.466 join  104%
+L       latin    join 2  shuffled   21700w kinds  3355 | repeat  -0.3 groups   0.4 (1.3 0.8) | tie   31.2 | order 0.454 join  110%
+L       italian  join 1  message    21700w kinds  3333 | repeat  16.3 groups  13.0 (22.7 17.8) | tie   53.0 | order 0.137 join  115%
+L       italian  join 1  shuffled   21700w kinds  3358 | repeat   0.8 groups   1.0 (1.0 0.2) | tie    2.1 | order 0.133 join  126%
+L       italian  join 2  message    21700w kinds  3348 | repeat  24.2 groups  16.0 (18.9 21.8) | tie  119.5 | order 0.471 join  102%
+L       italian  join 2  shuffled   21700w kinds  3339 | repeat  -2.1 groups   0.8 (0.1 0.3) | tie   34.6 | order 0.456 join  108%
+L       german   join 1  message    21700w kinds  3358 | repeat  22.2 groups  17.8 (15.1 21.3) | tie  110.0 | order 0.146 join  104%
+L       german   join 1  shuffled   21700w kinds  3345 | repeat  -1.5 groups  -0.3 (-0.4 -0.5) | tie    1.5 | order 0.126 join  129%
+L       german   join 2  message    21700w kinds  3366 | repeat  18.1 groups  11.3 (13.9 12.9) | tie  101.0 | order 0.453 join  105%
+L       german   join 2  shuffled   21700w kinds  3346 | repeat   0.8 groups  -0.7 (-0.9 -0.6) | tie   36.0 | order 0.451 join  102%

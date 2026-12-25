@@ -1,0 +1,14 @@
+
+guide others: truth 2336; best found, on the same words 2414; islands [2965, 2837, 2836, 2808, 2796, 2792, 2788, 2786]
+  best island {'exact': {30: '19/27', 100: '34/65'}, 'all': '36/75', 'classes': 0.41, 'gram': 0.76}
+  all islands, right among 100 commonest: ['34/65', '30/65', '17/65', '10/65', '22/65', '17/65', '29/65', '16/65', '14/65', '22/65', '13/65', '9/65', '17/65', '13/65', '13/65', '14/65']
+    [('et', 'et'), ('in', 'in'), ('cum', 'cum'), ('est', 'est'), ('ex', 'ex'), ('ad', 'per'), ('uino', 'eo'), ('non', 'non'), ('quae', 'quae'), ('aut', 'uel'), ('item', 'item'), ('ut', 'ut'), ('eius', 'qui'), ('contra', 'quasi'), ('quoque', 'quoque'), ('quod', 'quod'), ('folia', 'uinum'), ('aqua', 'toto'), ('quam', 'quam'), ('si', 'si'), ('a', 'a'), ('e', 'ab'), ('aceto', 'aceto'), ('melle', 'melle'), ('uel', 'aut'), ('nec', 'nec'), ('sed', 'sed'), ('uocant', 'uocant'), ('ac', 'recte'), ('qui', 'ne'), ('uero', 'uero'), ('etiam', 'etiam'), ('hoc', 'opus'), ('aluum', 'tum'), ('foliis', 'illa'), ('autem', 'ergo'), ('per', 'post'), ('oleo', 'uino'), ('sunt', 'sunt'), ('diximus', 'supra'), ('ab', 'de'), ('esse', 'esse'), ('se', 'cibum'), ('eadem', 'eadem'), ('semen', 'is')]
+
+guide pliny: truth 4386; best found, on the same words 4337; islands [4766, 4766, 4766, 4766, 4766, 4766, 4766, 4762]
+  best island {'exact': {30: '30/30', 100: '72/80'}, 'all': '83/93', 'classes': 0.64, 'gram': 0.89}
+  all islands, right among 100 commonest: ['72/80', '72/80', '72/80', '72/80', '72/80', '72/80', '72/80', '73/80', '73/80', '72/80', '72/80', '72/80', '72/80', '72/80', '72/80', '69/80']
+    [('et', 'et'), ('in', 'in'), ('cum', 'cum'), ('est', 'est'), ('ex', 'ex'), ('ad', 'ad'), ('uino', 'uino'), ('non', 'non'), ('quae', 'quae'), ('aut', 'aut'), ('item', 'item'), ('ut', 'ut'), ('eius', 'eius'), ('contra', 'contra'), ('quoque', 'quoque'), ('quod', 'quod'), ('folia', 'folia'), ('aqua', 'aqua'), ('quam', 'quam'), ('si', 'si'), ('a', 'a'), ('e', 'e'), ('aceto', 'aceto'), ('melle', 'melle'), ('uel', 'uel'), ('nec', 'nec'), ('sed', 'sed'), ('uocant', 'uocant'), ('ac', 'ac'), ('qui', 'qui'), ('uero', 'uero'), ('etiam', 'etiam'), ('hoc', 'hoc'), ('aluum', 'diebus'), ('foliis', 'foliis'), ('autem', 'autem'), ('per', 'per'), ('oleo', 'oleo'), ('sunt', 'sunt'), ('diximus', 'diximus'), ('ab', 'ab'), ('esse', 'esse'), ('se', 'se'), ('eadem', 'eadem'), ('semen', 'ratio')]
+
+real	3m18.086s
+user	0m0.000s
+sys	0m0.030s

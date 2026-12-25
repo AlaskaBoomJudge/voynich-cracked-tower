@@ -1,0 +1,124 @@
+source ZL False reps 399
+literal12 pairs, wins, losses, ties, %, once-n, once-% [318.   177.   103.    38.    61.64 148.    62.84]
+page_role N 276.8 rate 51.23 [46.60,56.42] >= 0.003 once 51.61
+edges_role N 278.8 rate 57.80 [52.82,63.62] >= 0.075 once 57.00
+page_edges N 276.5 rate 57.65 [52.80,62.32] >= 0.048 once 57.42
+all N 289.5 rate 57.94 [53.76,61.91] >= 0.040 once 58.76
+literal13 pairs, wins, losses, ties, %, once-n, once-% [268.   135.    93.    40.    57.84 131.    56.49]
+page_role N 268.0 rate 50.81 [45.03,56.30] >= 0.005 once 51.47
+edges_role N 264.6 rate 55.54 [51.02,60.40] >= 0.193 once 55.34
+page_edges N 263.6 rate 55.99 [50.98,60.88] >= 0.212 once 56.34
+all N 270.7 rate 57.06 [52.25,61.87] >= 0.360 once 57.04
+literal23 pairs, wins, losses, ties, %, once-n, once-% [876.   489.   244.   143.    63.98 373.    63.81]
+page_role N 829.2 rate 51.23 [48.06,54.16] >= 0.003 once 51.83
+edges_role N 834.1 rate 60.32 [57.69,63.13] >= 0.013 once 59.26
+page_edges N 815.6 rate 61.08 [58.60,63.84] >= 0.022 once 59.98
+all N 835.9 rate 61.47 [59.15,64.05] >= 0.033 once 60.13
+core12 pairs, wins, losses, ties, %, once-n, once-% [443.   226.   147.    70.    58.92 162.    64.2 ]
+page_role N 436.1 rate 51.42 [47.37,55.52] >= 0.003 once 51.62
+edges_role N 431.4 rate 54.45 [50.44,58.38] >= 0.015 once 54.12
+page_edges N 432.0 rate 53.69 [49.52,57.44] >= 0.013 once 54.44
+all N 439.2 rate 55.13 [51.48,58.88] >= 0.028 once 57.17
+core13 pairs, wins, losses, ties, %, once-n, once-% [457.   211.   168.    78.    54.7  173.    54.34]
+page_role N 478.9 rate 51.16 [47.72,54.63] >= 0.028 once 51.69
+edges_role N 475.5 rate 52.97 [49.19,56.79] >= 0.190 once 53.15
+page_edges N 470.7 rate 53.17 [49.46,57.01] >= 0.220 once 53.90
+all N 479.0 rate 54.73 [51.29,58.37] >= 0.515 once 55.18
+core23 pairs, wins, losses, ties, %, once-n, once-% [1050.    533.    307.    210.     60.76  349.     59.03]
+page_role N 1073.2 rate 51.16 [48.76,53.96] >= 0.003 once 51.63
+edges_role N 1088.3 rate 56.50 [54.15,59.00] >= 0.005 once 55.69
+page_edges N 1059.1 rate 56.62 [54.12,58.96] >= 0.003 once 55.52
+all N 1070.9 rate 57.45 [54.96,59.71] >= 0.007 once 55.90
+source ZL True reps 99
+literal12 pairs, wins, losses, ties, %, once-n, once-% [206.   115.    68.    23.    61.41 101.    64.36]
+page_role N 178.5 rate 51.88 [45.10,59.33] >= 0.010 once 52.44
+edges_role N 185.0 rate 55.66 [50.28,60.77] >= 0.030 once 55.10
+page_edges N 178.0 rate 55.71 [50.00,62.14] >= 0.070 once 56.29
+all N 192.9 rate 57.25 [52.59,61.75] >= 0.050 once 58.67
+literal13 pairs, wins, losses, ties, %, once-n, once-% [174.    87.    66.    21.    56.03  89.    50.56]
+page_role N 165.4 rate 50.62 [43.54,57.75] >= 0.060 once 51.29
+edges_role N 171.2 rate 53.37 [47.49,59.41] >= 0.220 once 53.98
+page_edges N 164.4 rate 54.02 [47.77,60.97] >= 0.340 once 53.12
+all N 172.1 rate 53.60 [46.21,59.22] >= 0.250 once 53.46
+literal23 pairs, wins, losses, ties, %, once-n, once-% [668.   364.   193.   111.    62.8  310.    65.48]
+page_role N 623.3 rate 51.10 [47.82,55.06] >= 0.010 once 51.66
+edges_role N 633.6 rate 58.39 [55.56,61.52] >= 0.020 once 57.75
+page_edges N 615.0 rate 59.46 [56.03,62.13] >= 0.030 once 59.02
+all N 638.3 rate 60.19 [57.15,63.15] >= 0.070 once 59.66
+core12 pairs, wins, losses, ties, %, once-n, once-% [318.   157.   111.    50.    57.23 132.    63.64]
+page_role N 305.9 rate 51.70 [46.77,56.83] >= 0.030 once 51.48
+edges_role N 307.6 rate 53.03 [48.68,57.56] >= 0.050 once 53.20
+page_edges N 302.7 rate 52.73 [49.00,56.98] >= 0.030 once 52.54
+all N 320.0 rate 54.33 [50.16,58.23] >= 0.080 once 55.33
+core13 pairs, wins, losses, ties, %, once-n, once-% [341.   158.   122.    61.    55.28 145.    51.03]
+page_role N 328.9 rate 50.61 [45.68,55.12] >= 0.040 once 51.24
+edges_role N 330.7 rate 51.84 [47.29,55.85] >= 0.080 once 52.42
+page_edges N 322.0 rate 52.11 [47.74,56.83] >= 0.090 once 51.61
+all N 334.1 rate 53.51 [49.61,57.21] >= 0.180 once 53.57
+core23 pairs, wins, losses, ties, %, once-n, once-% [848.   425.   253.   170.    60.14 305.    59.67]
+page_role N 863.9 rate 51.18 [48.29,53.65] >= 0.010 once 51.70
+edges_role N 878.3 rate 55.33 [52.74,58.28] >= 0.010 once 54.86
+page_edges N 848.0 rate 55.84 [52.68,58.89] >= 0.010 once 55.44
+all N 872.8 rate 56.70 [54.49,59.58] >= 0.020 once 55.48
+source IT False reps 99
+literal12 pairs, wins, losses, ties, %, once-n, once-% [294.   159.    77.    58.    63.95 124.    68.55]
+page_role N 259.0 rate 51.25 [45.58,56.77] >= 0.010 once 51.38
+edges_role N 258.5 rate 57.02 [52.02,61.94] >= 0.020 once 56.20
+page_edges N 254.1 rate 57.41 [52.97,62.62] >= 0.030 once 56.79
+all N 269.8 rate 57.75 [53.75,61.92] >= 0.010 once 57.50
+literal13 pairs, wins, losses, ties, %, once-n, once-% [257.   125.    86.    46.    57.59 118.    52.54]
+page_role N 248.7 rate 50.58 [44.77,56.84] >= 0.010 once 51.27
+edges_role N 249.4 rate 54.88 [49.07,59.93] >= 0.200 once 54.35
+page_edges N 247.5 rate 55.83 [50.93,60.44] >= 0.290 once 55.17
+all N 253.5 rate 57.10 [52.74,62.22] >= 0.420 once 56.86
+literal23 pairs, wins, losses, ties, %, once-n, once-% [859.   467.   258.   134.    62.17 387.    63.05]
+page_role N 801.3 rate 51.19 [47.44,54.15] >= 0.010 once 51.60
+edges_role N 807.8 rate 59.75 [57.48,62.17] >= 0.040 once 58.88
+page_edges N 799.8 rate 59.88 [57.29,62.97] >= 0.080 once 59.14
+all N 810.1 rate 60.16 [58.02,62.08] >= 0.030 once 59.45
+core12 pairs, wins, losses, ties, %, once-n, once-% [433.   218.   131.    84.    60.05 150.    63.33]
+page_role N 414.5 rate 51.54 [47.37,56.00] >= 0.010 once 51.72
+edges_role N 414.3 rate 54.36 [50.89,58.12] >= 0.010 once 53.98
+page_edges N 411.5 rate 53.24 [49.69,56.47] >= 0.010 once 54.52
+all N 418.9 rate 54.64 [51.00,58.22] >= 0.010 once 55.22
+core13 pairs, wins, losses, ties, %, once-n, once-% [470.   203.   168.    99.    53.72 177.    51.98]
+page_role N 455.7 rate 51.10 [47.47,54.10] >= 0.090 once 51.50
+edges_role N 458.3 rate 52.52 [49.44,56.11] >= 0.280 once 53.12
+page_edges N 448.9 rate 52.56 [48.90,55.90] >= 0.260 once 52.95
+all N 458.8 rate 54.87 [51.82,58.53] >= 0.750 once 55.25
+core23 pairs, wins, losses, ties, %, once-n, once-% [1038.    509.    305.    224.     59.83  361.     60.66]
+page_role N 1054.7 rate 51.23 [48.55,53.82] >= 0.010 once 51.61
+edges_role N 1067.3 rate 56.34 [53.80,58.44] >= 0.020 once 55.63
+page_edges N 1049.3 rate 56.27 [54.09,58.59] >= 0.010 once 55.52
+all N 1059.7 rate 57.07 [55.02,59.13] >= 0.020 once 56.24
+source RF False reps 99
+literal12 pairs, wins, losses, ties, %, once-n, once-% [296.   163.    91.    42.    62.16 130.    66.15]
+page_role N 268.6 rate 51.14 [46.27,56.90] >= 0.010 once 51.82
+edges_role N 264.8 rate 56.96 [50.94,61.70] >= 0.020 once 55.98
+page_edges N 263.6 rate 57.34 [52.96,62.41] >= 0.050 once 56.83
+all N 274.5 rate 58.09 [53.86,61.96] >= 0.030 once 59.08
+literal13 pairs, wins, losses, ties, %, once-n, once-% [264.   135.    87.    42.    59.09 120.    55.  ]
+page_role N 254.7 rate 50.57 [44.75,55.24] >= 0.010 once 51.34
+edges_role N 254.5 rate 55.44 [50.18,60.89] >= 0.130 once 54.99
+page_edges N 251.4 rate 57.06 [52.02,61.66] >= 0.200 once 56.51
+all N 259.6 rate 57.31 [52.45,61.90] >= 0.260 once 56.53
+literal23 pairs, wins, losses, ties, %, once-n, once-% [857.   481.   229.   147.    64.7  365.    65.75]
+page_role N 840.1 rate 50.97 [48.36,53.19] >= 0.010 once 51.33
+edges_role N 839.9 rate 60.68 [57.89,63.27] >= 0.010 once 59.53
+page_edges N 814.8 rate 60.53 [57.84,63.08] >= 0.010 once 58.89
+all N 842.2 rate 61.28 [58.64,63.91] >= 0.020 once 59.68
+core12 pairs, wins, losses, ties, %, once-n, once-% [427.   211.   146.    70.    57.61 161.    60.87]
+page_role N 417.1 rate 51.41 [47.56,55.38] >= 0.010 once 52.20
+edges_role N 410.5 rate 53.51 [48.86,57.93] >= 0.060 once 52.73
+page_edges N 410.2 rate 53.02 [49.72,57.24] >= 0.030 once 52.80
+all N 425.1 rate 54.10 [50.91,57.79] >= 0.050 once 54.23
+core13 pairs, wins, losses, ties, %, once-n, once-% [438.   202.   145.    91.    56.51 144.    53.47]
+page_role N 456.6 rate 50.53 [46.66,54.07] >= 0.010 once 50.18
+edges_role N 452.8 rate 52.16 [48.64,55.97] >= 0.020 once 51.66
+page_edges N 445.7 rate 53.70 [50.82,57.19] >= 0.050 once 53.49
+all N 457.3 rate 55.60 [51.99,58.91] >= 0.320 once 55.09
+core23 pairs, wins, losses, ties, %, once-n, once-% [1046.    542.    294.    210.     61.85  356.     62.64]
+page_role N 1071.1 rate 51.23 [48.72,53.62] >= 0.010 once 51.68
+edges_role N 1083.5 rate 56.64 [54.04,58.85] >= 0.010 once 55.82
+page_edges N 1056.7 rate 56.63 [54.57,59.06] >= 0.010 once 55.75
+all N 1074.1 rate 57.86 [54.94,60.19] >= 0.020 once 56.84

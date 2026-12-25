@@ -1,0 +1,364 @@
+VOYNICH 23 ZL
+  luck 250    lag1-8:  1.23±0.26  2.45±0.18  1.45±0.24  1.54±0.20  1.25±0.22  1.21±0.21  1.46±0.28  0.86±0.39
+  luck 100    lag1-8:  0.84±0.25  2.06±0.17  1.06±0.22  1.16±0.18  0.88±0.22  0.85±0.21  1.12±0.26  0.53±0.36
+  luck 50     lag1-8:  0.57±0.24  1.79±0.17  0.79±0.22  0.89±0.18  0.60±0.22  0.56±0.21  0.84±0.25  0.21±0.34
+  luck exact  lag1-8:  1.08±0.24  2.33±0.17  1.39±0.23  1.50±0.19  1.26±0.23  1.28±0.21  1.60±0.29  1.12±0.38
+  luck line   lag1-8: -0.15±0.21  1.06±0.17 -0.04±0.25  0.04±0.18 -0.43±0.22 -0.46±0.32 -0.76±0.38 -1.41±0.49
+  over a written line end, beyond other lines of the page at the same places: 1 apart 1.89±0.58, 2-4 apart 1.31±0.18
+  2-4 apart, inside a line                           1.74 ± 0.13   pairs 42692
+  2-4 apart, inside, both in first 5                 1.92 ± 0.23   pairs 12967
+  2-4 apart, inside, both in last 5                  1.37 ± 0.22   pairs 12823
+  2-4 apart, inside, middle only                     1.81 ± 0.18   pairs 18460
+  2-4 apart, their 'line end' (all kinds)            0.84 ± 0.15   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line       1.56 ± 0.66   pairs 1616
+  2-4 apart, real line end, same paragraph           1.43 ± 0.18   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words     1.41 ± 0.22   pairs 13320
+  2-4 apart, paragraph end, same page               -1.75 ± 0.43   pairs 3356
+  2-4 apart, page end                               -3.36 ± 0.98   pairs 666
+    kept: real line end, same paragraph / inside a line: 0.82 (90% range 0.67 to 1.00)
+    kept: real line end, same paragraph / inside, both in first 5: 0.75 (90% range 0.58 to 1.00)
+    kept: real line end, same paragraph / inside, both in last 5: 1.05 (90% range 0.80 to 1.51)
+    kept: real, same par, both lines 7+ words / inside a line: 0.81 (90% range 0.60 to 1.05)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 0.74 (90% range 0.55 to 1.04)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 1.03 (90% range 0.74 to 1.59)
+  1 edge word(s) dropped, 3-6 apart: inside 1.48±0.16, over a line end in the same paragraph 1.07±0.20
+  2 edge word(s) dropped, 5-8 apart: inside 2.23±0.43, over a line end in the same paragraph 0.72±0.19
+
+VOYNICH 23 IT
+  luck 250    lag1-8:  1.16±0.29  2.42±0.19  1.42±0.24  1.40±0.22  1.29±0.23  1.05±0.26  1.16±0.30  0.89±0.31
+  luck 100    lag1-8:  0.75±0.26  2.02±0.19  1.03±0.21  1.02±0.20  0.92±0.23  0.68±0.26  0.82±0.28  0.60±0.29
+  luck 50     lag1-8:  0.51±0.26  1.78±0.18  0.78±0.21  0.78±0.19  0.66±0.22  0.42±0.27  0.56±0.28  0.32±0.28
+  luck exact  lag1-8:  0.96±0.27  2.35±0.18  1.38±0.22  1.39±0.21  1.32±0.22  1.15±0.25  1.38±0.29  1.20±0.31
+  luck line   lag1-8: -0.19±0.23  1.14±0.20 -0.01±0.23 -0.23±0.20 -0.29±0.24 -0.59±0.31 -0.72±0.37 -1.46±0.49
+  over a written line end, beyond other lines of the page at the same places: 1 apart 1.62±0.56, 2-4 apart 1.17±0.18
+  2-4 apart, inside a line                           1.71 ± 0.13   pairs 42327
+  2-4 apart, inside, both in first 5                 2.02 ± 0.22   pairs 13078
+  2-4 apart, inside, both in last 5                  1.39 ± 0.20   pairs 13027
+  2-4 apart, inside, middle only                     1.79 ± 0.17   pairs 17769
+  2-4 apart, their 'line end' (all kinds)            0.70 ± 0.14   pairs 21721
+  2-4 apart, drawing/unreadable gap, same line       1.18 ± 0.78   pairs 1412
+  2-4 apart, real line end, same paragraph           1.34 ± 0.16   pairs 16561
+  2-4 apart, real, same par, both lines 7+ words     1.29 ± 0.20   pairs 13410
+  2-4 apart, paragraph end, same page               -1.87 ± 0.39   pairs 3495
+  2-4 apart, page end                               -3.52 ± 0.98   pairs 666
+    kept: real line end, same paragraph / inside a line: 0.79 (90% range 0.63 to 0.98)
+    kept: real line end, same paragraph / inside, both in first 5: 0.67 (90% range 0.52 to 0.91)
+    kept: real line end, same paragraph / inside, both in last 5: 0.97 (90% range 0.75 to 1.33)
+    kept: real, same par, both lines 7+ words / inside a line: 0.75 (90% range 0.55 to 0.99)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 0.64 (90% range 0.46 to 0.91)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 0.93 (90% range 0.67 to 1.33)
+  1 edge word(s) dropped, 3-6 apart: inside 1.42±0.16, over a line end in the same paragraph 1.08±0.19
+  2 edge word(s) dropped, 5-8 apart: inside 2.16±0.47, over a line end in the same paragraph 0.79±0.20
+
+VOYNICH 1 ZL
+  luck 250    lag1-8:  1.59±0.29  2.21±0.30  2.06±0.34  2.05±0.45  1.66±0.44  2.31±0.55  0.56±0.46  1.50±0.66
+  luck 100    lag1-8:  1.05±0.25  1.69±0.26  1.56±0.29  1.56±0.41  1.18±0.38  1.85±0.53  0.09±0.46  0.98±0.65
+  luck 50     lag1-8:  0.78±0.21  1.42±0.21  1.28±0.27  1.25±0.35  0.84±0.35  1.48±0.49 -0.30±0.46  0.52±0.60
+  luck exact  lag1-8:  1.33±0.29  2.05±0.29  1.90±0.35  1.95±0.44  1.64±0.44  2.33±0.53  0.74±0.46  1.73±0.69
+  luck line   lag1-8: -0.11±0.23  0.41±0.27  0.13±0.34  0.45±0.52 -0.55±0.40  0.26±0.96 -1.06±0.87 -1.29±0.76
+  over a written line end, beyond other lines of the page at the same places: 1 apart 1.23±0.43, 2-4 apart 1.18±0.17
+  2-4 apart, inside a line                           1.97 ± 0.29   pairs 15125
+  2-4 apart, inside, both in first 5                 1.64 ± 0.40   pairs 7018
+  2-4 apart, inside, both in last 5                  1.74 ± 0.41   pairs 5818
+  2-4 apart, inside, middle only                     2.54 ± 0.45   pairs 4616
+  2-4 apart, their 'line end' (all kinds)            1.15 ± 0.24   pairs 14346
+  2-4 apart, drawing/unreadable gap, same line       2.14 ± 0.42   pairs 3261
+  2-4 apart, real line end, same paragraph           1.50 ± 0.28   pairs 10951
+  2-4 apart, real, same par, both lines 7+ words     2.14 ± 0.40   pairs 5265
+  2-4 apart, paragraph end, same page               -1.81 ± 0.86   pairs 954
+  2-4 apart, page end                               -2.70 ± 0.86   pairs 999
+    kept: real line end, same paragraph / inside a line: 0.76 (90% range 0.57 to 1.01)
+    kept: real line end, same paragraph / inside, both in first 5: 0.92 (90% range 0.67 to 1.40)
+    kept: real line end, same paragraph / inside, both in last 5: 0.87 (90% range 0.62 to 1.26)
+    kept: real, same par, both lines 7+ words / inside a line: 1.09 (90% range 0.78 to 1.48)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 1.31 (90% range 0.91 to 2.06)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 1.23 (90% range 0.83 to 1.91)
+  1 edge word(s) dropped, 3-6 apart: inside 2.50±0.38, over a line end in the same paragraph 1.82±0.28
+  2 edge word(s) dropped, 5-8 apart: inside 2.92±0.63, over a line end in the same paragraph 1.50±0.31
+
+VOYNICH 1 IT
+  luck 250    lag1-8:  1.66±0.29  2.12±0.30  1.80±0.35  1.74±0.40  1.61±0.45  1.59±0.53  0.62±0.62  2.02±0.84
+  luck 100    lag1-8:  1.22±0.26  1.69±0.26  1.39±0.32  1.34±0.34  1.23±0.40  1.24±0.51  0.25±0.58  1.57±0.76
+  luck 50     lag1-8:  0.93±0.22  1.44±0.23  1.11±0.29  1.02±0.32  0.91±0.35  0.87±0.46 -0.04±0.54  1.19±0.75
+  luck exact  lag1-8:  1.42±0.28  1.97±0.29  1.74±0.35  1.82±0.41  1.76±0.46  1.81±0.51  0.92±0.59  2.31±0.80
+  luck line   lag1-8: -0.13±0.23  0.41±0.25 -0.21±0.34  0.47±0.45 -0.24±0.38 -1.72±0.57 -0.17±0.96  0.60±1.39
+  over a written line end, beyond other lines of the page at the same places: 1 apart 1.33±0.45, 2-4 apart 1.17±0.18
+  2-4 apart, inside a line                           1.84 ± 0.28   pairs 14653
+  2-4 apart, inside, both in first 5                 1.36 ± 0.39   pairs 7028
+  2-4 apart, inside, both in last 5                  1.37 ± 0.43   pairs 5860
+  2-4 apart, inside, middle only                     2.59 ± 0.45   pairs 4156
+  2-4 apart, their 'line end' (all kinds)            1.25 ± 0.23   pairs 14498
+  2-4 apart, drawing/unreadable gap, same line       2.60 ± 0.40   pairs 3340
+  2-4 apart, real line end, same paragraph           1.62 ± 0.29   pairs 10829
+  2-4 apart, real, same par, both lines 7+ words     2.13 ± 0.43   pairs 5094
+  2-4 apart, paragraph end, same page               -2.58 ± 0.72   pairs 1077
+  2-4 apart, page end                               -2.91 ± 0.81   pairs 999
+    kept: real line end, same paragraph / inside a line: 0.88 (90% range 0.67 to 1.14)
+    kept: real line end, same paragraph / inside, both in first 5: 1.19 (90% range 0.84 to 2.05)
+    kept: real line end, same paragraph / inside, both in last 5: 1.19 (90% range 0.82 to 2.02)
+    kept: real, same par, both lines 7+ words / inside a line: 1.16 (90% range 0.84 to 1.59)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 1.56 (90% range 1.04 to 2.76)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 1.56 (90% range 1.00 to 2.94)
+  1 edge word(s) dropped, 3-6 apart: inside 2.27±0.42, over a line end in the same paragraph 1.71±0.27
+  2 edge word(s) dropped, 5-8 apart: inside 4.15±1.19, over a line end in the same paragraph 1.42±0.26
+
+f_ZL_process_1
+  luck 250    lag1-8:  2.01±0.22  1.67±0.20  1.27±0.17  1.02±0.18  1.05±0.25  0.51±0.22  0.63±0.26  0.40±0.26
+  luck 100    lag1-8:  1.81±0.21  1.47±0.18  1.06±0.17  0.81±0.18  0.85±0.25  0.30±0.22  0.43±0.24  0.20±0.26
+  luck 50     lag1-8:  1.66±0.20  1.33±0.18  0.93±0.16  0.70±0.18  0.75±0.24  0.20±0.22  0.34±0.25  0.14±0.27
+  luck exact  lag1-8:  1.94±0.21  1.72±0.19  1.29±0.17  1.02±0.18  1.06±0.25  0.52±0.22  0.65±0.26  0.44±0.25
+  luck line   lag1-8:  0.61±0.19  0.44±0.15 -0.16±0.17  0.03±0.24 -0.56±0.24 -0.59±0.26 -0.84±0.41 -1.07±0.45
+  over a written line end, beyond other lines of the page at the same places: 1 apart 2.37±0.64, 2-4 apart 1.20±0.19
+  2-4 apart, inside a line                           1.35 ± 0.12   pairs 42692
+  2-4 apart, inside, both in first 5                 1.10 ± 0.20   pairs 12967
+  2-4 apart, inside, both in last 5                  1.02 ± 0.26   pairs 12823
+  2-4 apart, inside, middle only                     1.50 ± 0.19   pairs 18460
+  2-4 apart, their 'line end' (all kinds)            1.28 ± 0.14   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line       1.08 ± 0.50   pairs 1616
+  2-4 apart, real line end, same paragraph           1.20 ± 0.16   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words     1.21 ± 0.17   pairs 13320
+  2-4 apart, paragraph end, same page                2.08 ± 0.49   pairs 3356
+  2-4 apart, page end                                0.59 ± 0.97   pairs 666
+    kept: real line end, same paragraph / inside a line: 0.89 (90% range 0.65 to 1.16)
+    kept: real line end, same paragraph / inside, both in first 5: 1.09 (90% range 0.71 to 1.66)
+    kept: real line end, same paragraph / inside, both in last 5: 1.17 (90% range 0.75 to 2.07)
+    kept: real, same par, both lines 7+ words / inside a line: 0.90 (90% range 0.67 to 1.18)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 1.10 (90% range 0.73 to 1.68)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 1.18 (90% range 0.73 to 2.10)
+  1 edge word(s) dropped, 3-6 apart: inside 0.98±0.15, over a line end in the same paragraph 0.80±0.19
+  2 edge word(s) dropped, 5-8 apart: inside -0.17±0.47, over a line end in the same paragraph 0.34±0.19
+
+f_ZL_process_2
+  luck 250    lag1-8:  1.91±0.19  1.78±0.15  1.39±0.21  0.83±0.20  0.70±0.19  0.62±0.24  0.42±0.28  0.39±0.26
+  luck 100    lag1-8:  1.67±0.19  1.54±0.15  1.17±0.20  0.61±0.19  0.49±0.18  0.42±0.24  0.25±0.29  0.21±0.24
+  luck 50     lag1-8:  1.47±0.18  1.35±0.14  0.99±0.20  0.45±0.18  0.33±0.18  0.27±0.24  0.13±0.28  0.08±0.24
+  luck exact  lag1-8:  1.87±0.19  1.79±0.15  1.40±0.21  0.84±0.21  0.69±0.18  0.59±0.25  0.38±0.28  0.33±0.25
+  luck line   lag1-8:  0.46±0.19  0.45±0.14  0.07±0.18 -0.50±0.17 -0.69±0.25 -0.59±0.33 -0.50±0.36 -0.40±0.43
+  over a written line end, beyond other lines of the page at the same places: 1 apart 1.80±0.53, 2-4 apart 1.52±0.18
+  2-4 apart, inside a line                           1.34 ± 0.14   pairs 42692
+  2-4 apart, inside, both in first 5                 1.75 ± 0.21   pairs 12967
+  2-4 apart, inside, both in last 5                  1.29 ± 0.22   pairs 12823
+  2-4 apart, inside, middle only                     1.18 ± 0.20   pairs 18460
+  2-4 apart, their 'line end' (all kinds)            1.49 ± 0.17   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line       1.03 ± 0.58   pairs 1616
+  2-4 apart, real line end, same paragraph           1.69 ± 0.19   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words     1.61 ± 0.23   pairs 13320
+  2-4 apart, paragraph end, same page                0.81 ± 0.39   pairs 3356
+  2-4 apart, page end                                0.87 ± 0.92   pairs 666
+    kept: real line end, same paragraph / inside a line: 1.26 (90% range 1.01 to 1.53)
+    kept: real line end, same paragraph / inside, both in first 5: 0.96 (90% range 0.76 to 1.22)
+    kept: real line end, same paragraph / inside, both in last 5: 1.31 (90% range 0.95 to 1.85)
+    kept: real, same par, both lines 7+ words / inside a line: 1.20 (90% range 0.84 to 1.52)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 0.92 (90% range 0.66 to 1.18)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 1.24 (90% range 0.83 to 1.87)
+  1 edge word(s) dropped, 3-6 apart: inside 0.76±0.15, over a line end in the same paragraph 1.31±0.18
+  2 edge word(s) dropped, 5-8 apart: inside 0.27±0.39, over a line end in the same paragraph 1.04±0.20
+
+f_ZL_memory_1
+  luck 250    lag1-8:  2.04±0.16  1.78±0.15  1.15±0.18  1.07±0.22  0.72±0.23  0.35±0.23  0.60±0.27  0.18±0.34
+  luck 100    lag1-8:  1.89±0.16  1.61±0.15  0.99±0.17  0.91±0.21  0.57±0.22  0.21±0.22  0.46±0.27  0.04±0.35
+  luck 50     lag1-8:  1.75±0.15  1.48±0.15  0.85±0.17  0.77±0.21  0.43±0.22  0.08±0.22  0.30±0.27 -0.11±0.34
+  luck exact  lag1-8:  1.99±0.15  1.74±0.16  1.11±0.18  1.03±0.22  0.69±0.24  0.32±0.23  0.58±0.28  0.19±0.33
+  luck line   lag1-8:  0.67±0.16  0.40±0.15 -0.10±0.18 -0.32±0.17 -0.42±0.25 -0.89±0.33 -0.40±0.44 -1.59±0.47
+  over a written line end, beyond other lines of the page at the same places: 1 apart 2.16±0.56, 2-4 apart 1.04±0.22
+  2-4 apart, inside a line                           1.29 ± 0.13   pairs 42692
+  2-4 apart, inside, both in first 5                 1.46 ± 0.22   pairs 12967
+  2-4 apart, inside, both in last 5                  1.37 ± 0.30   pairs 12823
+  2-4 apart, inside, middle only                     1.13 ± 0.22   pairs 18460
+  2-4 apart, their 'line end' (all kinds)            1.07 ± 0.14   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line       1.16 ± 0.65   pairs 1616
+  2-4 apart, real line end, same paragraph           1.18 ± 0.17   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words     1.16 ± 0.18   pairs 13320
+  2-4 apart, paragraph end, same page                0.75 ± 0.40   pairs 3356
+  2-4 apart, page end                                0.60 ± 1.03   pairs 666
+    kept: real line end, same paragraph / inside a line: 0.91 (90% range 0.70 to 1.14)
+    kept: real line end, same paragraph / inside, both in first 5: 0.81 (90% range 0.59 to 1.12)
+    kept: real line end, same paragraph / inside, both in last 5: 0.86 (90% range 0.62 to 1.34)
+    kept: real, same par, both lines 7+ words / inside a line: 0.89 (90% range 0.67 to 1.15)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 0.79 (90% range 0.58 to 1.09)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 0.84 (90% range 0.59 to 1.33)
+  1 edge word(s) dropped, 3-6 apart: inside 0.83±0.16, over a line end in the same paragraph 0.81±0.22
+  2 edge word(s) dropped, 5-8 apart: inside 0.93±0.39, over a line end in the same paragraph 0.38±0.20
+
+f_ZL_memory_2
+  luck 250    lag1-8:  2.15±0.20  1.62±0.19  1.21±0.19  1.05±0.18  1.26±0.20  0.70±0.26  0.55±0.30  0.25±0.31
+  luck 100    lag1-8:  1.95±0.18  1.43±0.17  1.01±0.17  0.85±0.17  1.07±0.20  0.54±0.25  0.41±0.31  0.12±0.32
+  luck 50     lag1-8:  1.81±0.16  1.28±0.15  0.87±0.16  0.71±0.15  0.93±0.19  0.40±0.26  0.25±0.30 -0.04±0.32
+  luck exact  lag1-8:  2.10±0.19  1.61±0.19  1.21±0.19  1.05±0.18  1.26±0.20  0.71±0.26  0.58±0.30  0.30±0.29
+  luck line   lag1-8:  0.79±0.16  0.36±0.15 -0.18±0.19 -0.21±0.18 -0.46±0.21 -0.98±0.30 -0.61±0.36 -1.27±0.59
+  over a written line end, beyond other lines of the page at the same places: 1 apart 2.73±0.58, 2-4 apart 1.19±0.19
+  2-4 apart, inside a line                           1.29 ± 0.14   pairs 42692
+  2-4 apart, inside, both in first 5                 1.03 ± 0.28   pairs 12967
+  2-4 apart, inside, both in last 5                  1.18 ± 0.28   pairs 12823
+  2-4 apart, inside, middle only                     1.46 ± 0.19   pairs 18460
+  2-4 apart, their 'line end' (all kinds)            1.26 ± 0.16   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line       1.76 ± 0.55   pairs 1616
+  2-4 apart, real line end, same paragraph           1.27 ± 0.19   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words     1.09 ± 0.21   pairs 13320
+  2-4 apart, paragraph end, same page                0.70 ± 0.42   pairs 3356
+  2-4 apart, page end                                2.46 ± 1.09   pairs 666
+    kept: real line end, same paragraph / inside a line: 0.98 (90% range 0.76 to 1.22)
+    kept: real line end, same paragraph / inside, both in first 5: 1.23 (90% range 0.84 to 2.06)
+    kept: real line end, same paragraph / inside, both in last 5: 1.07 (90% range 0.75 to 1.62)
+    kept: real, same par, both lines 7+ words / inside a line: 0.85 (90% range 0.60 to 1.12)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 1.06 (90% range 0.63 to 1.97)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 0.93 (90% range 0.59 to 1.38)
+  1 edge word(s) dropped, 3-6 apart: inside 0.95±0.19, over a line end in the same paragraph 0.59±0.19
+  2 edge word(s) dropped, 5-8 apart: inside 0.37±0.46, over a line end in the same paragraph 0.51±0.21
+
+f_ZL_line_word_1
+  luck 250    lag1-8:  1.65±0.19  1.80±0.14  1.91±0.16  1.91±0.21  1.80±0.25  1.59±0.22  1.61±0.24  1.91±0.34
+  luck 100    lag1-8:  1.50±0.20  1.64±0.14  1.72±0.16  1.71±0.19  1.60±0.25  1.39±0.22  1.40±0.25  1.70±0.32
+  luck 50     lag1-8:  1.33±0.19  1.48±0.14  1.57±0.16  1.57±0.19  1.45±0.25  1.24±0.22  1.27±0.25  1.59±0.32
+  luck exact  lag1-8:  1.61±0.19  1.83±0.14  1.90±0.16  1.90±0.21  1.77±0.25  1.56±0.23  1.54±0.23  1.80±0.32
+  luck line   lag1-8: -0.14±0.17  0.17±0.18  0.19±0.18  0.21±0.23 -0.12±0.27 -0.65±0.30 -0.28±0.34 -0.16±0.51
+  over a written line end, beyond other lines of the page at the same places: 1 apart -0.21±0.57, 2-4 apart 0.59±0.18
+  2-4 apart, inside a line                           1.88 ± 0.12   pairs 42692
+  2-4 apart, inside, both in first 5                 2.36 ± 0.24   pairs 12967
+  2-4 apart, inside, both in last 5                  1.44 ± 0.26   pairs 12823
+  2-4 apart, inside, middle only                     1.81 ± 0.15   pairs 18460
+  2-4 apart, their 'line end' (all kinds)            0.25 ± 0.17   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line       0.01 ± 0.59   pairs 1616
+  2-4 apart, real line end, same paragraph           0.37 ± 0.18   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words     0.42 ± 0.20   pairs 13320
+  2-4 apart, paragraph end, same page               -0.10 ± 0.46   pairs 3356
+  2-4 apart, page end                               -0.33 ± 1.19   pairs 666
+    kept: real line end, same paragraph / inside a line: 0.20 (90% range 0.04 to 0.37)
+    kept: real line end, same paragraph / inside, both in first 5: 0.16 (90% range 0.03 to 0.32)
+    kept: real line end, same paragraph / inside, both in last 5: 0.26 (90% range 0.06 to 0.54)
+    kept: real, same par, both lines 7+ words / inside a line: 0.23 (90% range 0.05 to 0.41)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 0.18 (90% range 0.04 to 0.34)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 0.29 (90% range 0.07 to 0.57)
+  1 edge word(s) dropped, 3-6 apart: inside 1.54±0.16, over a line end in the same paragraph 0.14±0.20
+  2 edge word(s) dropped, 5-8 apart: inside 0.91±0.43, over a line end in the same paragraph -0.24±0.21
+
+f_ZL_line_word_2
+  luck 250    lag1-8:  1.61±0.22  1.72±0.17  1.57±0.19  1.85±0.18  1.49±0.20  1.86±0.24  1.67±0.29  1.68±0.35
+  luck 100    lag1-8:  1.47±0.22  1.58±0.17  1.43±0.19  1.71±0.17  1.35±0.20  1.74±0.23  1.56±0.29  1.55±0.35
+  luck 50     lag1-8:  1.34±0.21  1.45±0.16  1.31±0.19  1.57±0.16  1.22±0.20  1.60±0.22  1.41±0.27  1.40±0.35
+  luck exact  lag1-8:  1.62±0.22  1.71±0.17  1.59±0.20  1.86±0.17  1.49±0.20  1.85±0.24  1.67±0.29  1.67±0.34
+  luck line   lag1-8:  0.06±0.18  0.07±0.16 -0.15±0.20  0.14±0.20 -0.03±0.24 -0.09±0.31 -0.17±0.31 -0.18±0.61
+  over a written line end, beyond other lines of the page at the same places: 1 apart 0.02±0.50, 2-4 apart 0.02±0.23
+  2-4 apart, inside a line                           1.72 ± 0.12   pairs 42692
+  2-4 apart, inside, both in first 5                 2.04 ± 0.20   pairs 12967
+  2-4 apart, inside, both in last 5                  1.55 ± 0.17   pairs 12823
+  2-4 apart, inside, middle only                     1.53 ± 0.20   pairs 18460
+  2-4 apart, their 'line end' (all kinds)           -0.12 ± 0.16   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line       0.16 ± 0.57   pairs 1616
+  2-4 apart, real line end, same paragraph          -0.11 ± 0.21   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words    -0.11 ± 0.24   pairs 13320
+  2-4 apart, paragraph end, same page               -0.34 ± 0.44   pairs 3356
+  2-4 apart, page end                                1.02 ± 1.08   pairs 666
+    kept: real line end, same paragraph / inside a line: -0.06 (90% range -0.25 to 0.13)
+    kept: real line end, same paragraph / inside, both in first 5: -0.05 (90% range -0.22 to 0.12)
+    kept: real line end, same paragraph / inside, both in last 5: -0.07 (90% range -0.29 to 0.15)
+    kept: real, same par, both lines 7+ words / inside a line: -0.07 (90% range -0.31 to 0.14)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: -0.06 (90% range -0.26 to 0.12)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: -0.07 (90% range -0.34 to 0.16)
+  1 edge word(s) dropped, 3-6 apart: inside 1.63±0.18, over a line end in the same paragraph 0.05±0.18
+  2 edge word(s) dropped, 5-8 apart: inside 1.93±0.51, over a line end in the same paragraph -0.04±0.20
+
+f_ZL_line_apart_1
+  luck 250    lag1-8:  1.80±0.20  1.87±0.18  1.53±0.17  1.76±0.20  1.73±0.21  1.71±0.22  1.45±0.24  1.98±0.34
+  luck 100    lag1-8:  1.61±0.20  1.68±0.17  1.34±0.17  1.55±0.21  1.52±0.22  1.49±0.22  1.22±0.25  1.74±0.35
+  luck 50     lag1-8:  1.48±0.20  1.55±0.17  1.22±0.17  1.44±0.21  1.41±0.21  1.39±0.21  1.11±0.24  1.59±0.35
+  luck exact  lag1-8:  1.76±0.20  1.89±0.18  1.61±0.16  1.81±0.20  1.77±0.21  1.73±0.22  1.45±0.23  1.95±0.34
+  luck line   lag1-8:  0.03±0.20  0.20±0.15  0.02±0.17 -0.07±0.18 -0.08±0.27  0.18±0.28 -0.31±0.42 -0.61±0.49
+  over a written line end, beyond other lines of the page at the same places: 1 apart -0.10±0.71, 2-4 apart -0.12±0.18
+  2-4 apart, inside a line                           1.77 ± 0.11   pairs 42692
+  2-4 apart, inside, both in first 5                 1.95 ± 0.20   pairs 12967
+  2-4 apart, inside, both in last 5                  1.95 ± 0.20   pairs 12823
+  2-4 apart, inside, middle only                     1.40 ± 0.17   pairs 18460
+  2-4 apart, their 'line end' (all kinds)           -0.03 ± 0.13   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line      -0.77 ± 0.66   pairs 1616
+  2-4 apart, real line end, same paragraph           0.00 ± 0.17   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words    -0.12 ± 0.21   pairs 13320
+  2-4 apart, paragraph end, same page                0.36 ± 0.51   pairs 3356
+  2-4 apart, page end                               -0.06 ± 1.02   pairs 666
+    kept: real line end, same paragraph / inside a line: 0.00 (90% range -0.16 to 0.14)
+    kept: real line end, same paragraph / inside, both in first 5: 0.00 (90% range -0.15 to 0.13)
+    kept: real line end, same paragraph / inside, both in last 5: 0.00 (90% range -0.15 to 0.13)
+    kept: real, same par, both lines 7+ words / inside a line: -0.07 (90% range -0.29 to 0.10)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: -0.06 (90% range -0.26 to 0.10)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: -0.06 (90% range -0.25 to 0.11)
+  1 edge word(s) dropped, 3-6 apart: inside 1.72±0.15, over a line end in the same paragraph 0.10±0.17
+  2 edge word(s) dropped, 5-8 apart: inside 1.13±0.36, over a line end in the same paragraph 0.18±0.22
+
+f4_ZL_line_state_15_1
+  luck 250    lag1-8:  1.38±0.23  1.91±0.21  1.96±0.20  1.48±0.19  2.04±0.23  2.09±0.28  2.39±0.26  1.87±0.41
+  luck 100    lag1-8:  1.15±0.22  1.68±0.19  1.72±0.18  1.24±0.18  1.80±0.22  1.85±0.27  2.15±0.25  1.64±0.41
+  luck 50     lag1-8:  0.96±0.21  1.49±0.16  1.54±0.17  1.05±0.18  1.61±0.21  1.66±0.27  1.95±0.25  1.45±0.39
+  luck exact  lag1-8:  1.37±0.23  1.87±0.20  1.92±0.20  1.44±0.19  2.01±0.23  2.04±0.28  2.35±0.26  1.91±0.43
+  luck line   lag1-8: -0.45±0.15  0.22±0.15 -0.01±0.16  0.02±0.20  0.02±0.26  0.27±0.31  0.81±0.35  0.64±0.60
+  over a written line end, beyond other lines of the page at the same places: 1 apart 0.29±0.63, 2-4 apart 0.02±0.20
+  2-4 apart, inside a line                           1.74 ± 0.15   pairs 42692
+  2-4 apart, inside, both in first 5                 1.67 ± 0.24   pairs 12967
+  2-4 apart, inside, both in last 5                  1.39 ± 0.29   pairs 12823
+  2-4 apart, inside, middle only                     1.76 ± 0.17   pairs 18460
+  2-4 apart, their 'line end' (all kinds)            0.02 ± 0.15   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line      -1.10 ± 0.66   pairs 1616
+  2-4 apart, real line end, same paragraph           0.16 ± 0.17   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words     0.40 ± 0.18   pairs 13320
+  2-4 apart, paragraph end, same page               -0.05 ± 0.45   pairs 3356
+  2-4 apart, page end                               -0.92 ± 1.17   pairs 666
+    kept: real line end, same paragraph / inside a line: 0.09 (90% range -0.08 to 0.26)
+    kept: real line end, same paragraph / inside, both in first 5: 0.10 (90% range -0.07 to 0.28)
+    kept: real line end, same paragraph / inside, both in last 5: 0.12 (90% range -0.11 to 0.39)
+    kept: real, same par, both lines 7+ words / inside a line: 0.23 (90% range 0.07 to 0.41)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 0.24 (90% range 0.07 to 0.45)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 0.29 (90% range 0.10 to 0.56)
+  1 edge word(s) dropped, 3-6 apart: inside 1.84±0.16, over a line end in the same paragraph 0.35±0.17
+  2 edge word(s) dropped, 5-8 apart: inside 2.34±0.41, over a line end in the same paragraph 0.36±0.20
+
+f4_ZL_records_1.5_1
+  luck 250    lag1-8:  2.29±0.18  1.83±0.18  1.54±0.17  1.35±0.22  1.10±0.19  0.65±0.21  0.77±0.24  0.49±0.30
+  luck 100    lag1-8:  2.03±0.18  1.57±0.18  1.29±0.16  1.10±0.21  0.85±0.18  0.40±0.19  0.51±0.24  0.21±0.32
+  luck 50     lag1-8:  1.82±0.18  1.37±0.17  1.09±0.16  0.91±0.21  0.68±0.18  0.24±0.19  0.35±0.22  0.07±0.31
+  luck exact  lag1-8:  2.23±0.17  1.81±0.18  1.51±0.18  1.33±0.22  1.11±0.19  0.70±0.21  0.83±0.24  0.55±0.30
+  luck line   lag1-8:  0.52±0.16  0.48±0.15 -0.09±0.18 -0.44±0.22 -0.44±0.21 -0.57±0.25 -0.63±0.32 -1.10±0.55
+  over a written line end, beyond other lines of the page at the same places: 1 apart 1.93±0.56, 2-4 apart 1.40±0.27
+  2-4 apart, inside a line                           1.55 ± 0.14   pairs 42692
+  2-4 apart, inside, both in first 5                 1.48 ± 0.26   pairs 12967
+  2-4 apart, inside, both in last 5                  1.64 ± 0.24   pairs 12823
+  2-4 apart, inside, middle only                     1.63 ± 0.16   pairs 18460
+  2-4 apart, their 'line end' (all kinds)            1.56 ± 0.16   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line       1.32 ± 0.53   pairs 1616
+  2-4 apart, real line end, same paragraph           1.49 ± 0.17   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words     1.49 ± 0.21   pairs 13320
+  2-4 apart, paragraph end, same page                2.19 ± 0.46   pairs 3356
+  2-4 apart, page end                                0.99 ± 1.15   pairs 666
+    kept: real line end, same paragraph / inside a line: 0.96 (90% range 0.75 to 1.15)
+    kept: real line end, same paragraph / inside, both in first 5: 1.00 (90% range 0.73 to 1.46)
+    kept: real line end, same paragraph / inside, both in last 5: 0.91 (90% range 0.67 to 1.21)
+    kept: real, same par, both lines 7+ words / inside a line: 0.96 (90% range 0.72 to 1.19)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: 1.01 (90% range 0.70 to 1.49)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: 0.91 (90% range 0.66 to 1.27)
+  1 edge word(s) dropped, 3-6 apart: inside 1.24±0.13, over a line end in the same paragraph 1.14±0.19
+  2 edge word(s) dropped, 5-8 apart: inside 0.78±0.41, over a line end in the same paragraph 0.69±0.23
+
+f4_ZL_join__1
+  luck 250    lag1-8: -0.44±0.17  0.16±0.16  0.23±0.19  0.38±0.17 -0.00±0.21  0.31±0.24  0.27±0.25  0.13±0.35
+  luck 100    lag1-8: -0.51±0.17  0.09±0.16  0.16±0.19  0.31±0.17 -0.08±0.19  0.22±0.24  0.17±0.25  0.03±0.34
+  luck 50     lag1-8: -0.51±0.16  0.09±0.16  0.15±0.18  0.30±0.17 -0.09±0.19  0.23±0.23  0.17±0.24  0.05±0.34
+  luck exact  lag1-8: -0.41±0.17  0.12±0.17  0.26±0.19  0.41±0.16  0.01±0.20  0.30±0.24  0.25±0.24  0.11±0.35
+  luck line   lag1-8: -0.40±0.15  0.15±0.16  0.17±0.18  0.29±0.21  0.02±0.21 -0.10±0.33 -0.06±0.40  0.44±0.49
+  over a written line end, beyond other lines of the page at the same places: 1 apart 0.28±0.58, 2-4 apart -0.26±0.19
+  2-4 apart, inside a line                           0.26 ± 0.11   pairs 42692
+  2-4 apart, inside, both in first 5                 0.13 ± 0.20   pairs 12967
+  2-4 apart, inside, both in last 5                  0.16 ± 0.22   pairs 12823
+  2-4 apart, inside, middle only                     0.36 ± 0.20   pairs 18460
+  2-4 apart, their 'line end' (all kinds)           -0.20 ± 0.14   pairs 21787
+  2-4 apart, drawing/unreadable gap, same line       0.92 ± 0.41   pairs 1616
+  2-4 apart, real line end, same paragraph          -0.16 ± 0.16   pairs 16664
+  2-4 apart, real, same par, both lines 7+ words    -0.05 ± 0.18   pairs 13320
+  2-4 apart, paragraph end, same page               -0.72 ± 0.46   pairs 3356
+  2-4 apart, page end                                0.83 ± 0.94   pairs 666
+    kept: real line end, same paragraph / inside a line: -0.62 (90% range -2.65 to 0.40)
+    kept: real line end, same paragraph / inside, both in first 5: -1.21 (90% range -6.11 to 5.71)
+    kept: real line end, same paragraph / inside, both in last 5: -0.99 (90% range -4.46 to 4.99)
+    kept: real, same par, both lines 7+ words / inside a line: -0.20 (90% range -1.94 to 1.08)
+    kept: real, same par, both lines 7+ words / inside, both in first 5: -0.38 (90% range -3.11 to 3.87)
+    kept: real, same par, both lines 7+ words / inside, both in last 5: -0.31 (90% range -3.66 to 4.79)
+  1 edge word(s) dropped, 3-6 apart: inside 0.20±0.14, over a line end in the same paragraph -0.09±0.19
+  2 edge word(s) dropped, 5-8 apart: inside 0.40±0.45, over a line end in the same paragraph -0.01±0.22
+

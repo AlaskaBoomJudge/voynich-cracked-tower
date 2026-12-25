@@ -1,0 +1,4 @@
+tie = thousandths of a bit a word saved by the word before, inside lines, unseen half; V = Voynich scribes 2 and 3 at the same length
+Salamanca 2709, Castilian            A strict   23130 words | 1 x 21700 | tie   326.2 (low  326.2) =   6.5 V (V  50.0) | shuffled  -1.1 | run together   309.0 | kinds of word 4820
+at 10,300 words: Voynich scribes 2+3 25.1, scribe 1 18.5
+Salamanca 2709, Castilian              270.8 (low  209.9)

@@ -1,0 +1,21 @@
+planted 0 noise 0 true cap 12096   2400 K5 [6, 8, 6, 6, 7]                cover 1.00 capacity       10,625 fill 0.2259 even 0.99 depend 0.11 | bits slots 13.4 chain 16.4 gain +2.97
+planted 1 noise 0 true cap 800      560 K7 [5, 3, 2, 8, 1, 1, 5]          cover 1.00 capacity        1,146 fill 0.4888 even 0.96 depend 0.27 | bits slots 10.0 chain 11.2 gain +1.21
+planted 2 noise 0 true cap 7200    2399 K5 [5, 5, 6, 6, 8]                cover 1.00 capacity        6,738 fill 0.3560 even 0.99 depend 0.04 | bits slots 12.8 chain 14.4 gain +1.63
+planted 3 noise 0 true cap 3600    2400 K7 [5, 5, 6, 1, 1, 6, 4]          cover 1.00 capacity        3,600 fill 0.6667 even 1.00 depend -0.04 | bits slots 11.9 chain 14.2 gain +2.37
+planted 4 noise 0 true cap 4200    2400 K5 [7, 5, 6, 4, 5]                cover 1.00 capacity        4,025 fill 0.5963 even 1.00 depend 0.01 | bits slots 12.0 chain 14.1 gain +2.12
+planted 5 noise 0 true cap 4900    2399 K5 [7, 5, 7, 5, 4]                cover 1.00 capacity        4,862 fill 0.4934 even 1.00 depend -0.03 | bits slots 12.3 chain 14.6 gain +2.33
+planted 6 noise 0 true cap 900      630 K4 [6, 6, 5, 5]                   cover 1.00 capacity          845 fill 0.7457 even 0.99 depend -0.05 | bits slots 9.9 chain 12.2 gain +2.35
+planted 7 noise 0 true cap 5760    2400 K5 [8, 4, 6, 6, 5]                cover 1.00 capacity        5,366 fill 0.4472 even 0.99 depend 0.03 | bits slots 12.4 chain 13.6 gain +1.18
+planted 8 noise 0 true cap 5400    2400 K5 [6, 5, 6, 6, 5]                cover 1.00 capacity        5,055 fill 0.4748 even 1.00 depend 0.03 | bits slots 12.3 chain 15.4 gain +3.06
+planted 9 noise 0 true cap 1050     735 K4 [5, 6, 7, 5]                   cover 1.00 capacity        1,013 fill 0.7259 even 1.00 depend -0.05 | bits slots 10.1 chain 11.6 gain +1.56
+planted 0 noise 0.1 true cap 12096 2396 K7 [8, 2, 9, 6, 1, 6, 7]          cover 0.91 capacity       30,280 fill 0.0721 even 0.85 depend 0.12 | bits slots 15.8 chain 17.8 gain +2.07
+planted 1 noise 0.1 true cap 800    559 K4 [5, 4, 8, 5]                   cover 0.89 capacity          758 fill 0.6584 even 0.99 depend -0.05 | bits slots 12.7 chain 13.2 gain +0.49
+planted 2 noise 0.1 true cap 7200  2397 K5 [5, 5, 6, 6, 8]                cover 0.89 capacity        6,708 fill 0.3203 even 1.00 depend 0.06 | bits slots 15.7 chain 16.1 gain +0.43
+planted 3 noise 0.1 true cap 3600  2397 K6 [5, 5, 6, 6, 1, 4]             cover 0.91 capacity        3,600 fill 0.6050 even 1.00 depend -0.03 | bits slots 14.6 chain 15.7 gain +1.13
+planted 4 noise 0.1 true cap 4200  2397 K6 [7, 5, 2, 6, 4, 5]             cover 0.90 capacity        7,319 fill 0.2969 even 0.92 depend 0.02 | bits slots 15.1 chain 16.1 gain +1.03
+planted 5 noise 0.1 true cap 4900  2398 K7 [7, 2, 5, 1, 7, 5, 4]          cover 0.90 capacity        9,738 fill 0.2245 even 0.92 depend -0.03 | bits slots 15.3 chain 16.7 gain +1.32
+planted 6 noise 0.1 true cap 900    629 K4 [6, 6, 5, 5]                   cover 0.90 capacity          847 fill 0.6669 even 0.99 depend -0.04 | bits slots 12.5 chain 13.9 gain +1.42
+planted 7 noise 0.1 true cap 5760  2397 K6 [8, 5, 7, 2, 7, 5]             cover 0.90 capacity       14,690 fill 0.1482 even 0.84 depend 0.07 | bits slots 15.1 chain 15.4 gain +0.31
+planted 8 noise 0.1 true cap 5400  2393 K7 [6, 5, 1, 3, 7, 6, 6]          cover 0.92 capacity       18,729 fill 0.1184 even 0.84 depend 0.05 | bits slots 14.5 chain 16.8 gain +2.34
+planted 9 noise 0.1 true cap 1050   731 K6 [5, 1, 6, 7, 2, 5]             cover 0.93 capacity        1,866 fill 0.3563 even 0.90 depend -0.07 | bits slots 12.3 chain 13.3 gain +0.96
+passed clean 10 damaged 9

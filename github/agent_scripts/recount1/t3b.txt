@@ -1,0 +1,19 @@
+ZL all self: q 18/77 (z-8.2) o 10/59 (z-8.1) d 45/83 (z-5.4) y 51/79 (z-3.9) s 56/54 (z+0.4) C 0/7 (z-3.1) S 6/11 (z-1.6) t 8/15 (z-2.1) l 1/3 (z-1.4)
+   above->below most over: q>C 53/18(+10.1) o>q 115/59(+9.1) d>q 121/68(+8.0) q>S 49/23(+6.5) y>d 105/78(+3.7) s>q 68/48(+3.6) | most under: q>t 7/19(-3.1) s>C 1/10(-3.2) y>q 33/51(-3.2) s>o 16/33(-3.5)
+   one-way preference 402 vs 162+/-23
+ZL B self: q 15/54 (z-7.0) o 8/23 (z-3.7) d 32/52 (z-3.5) y 34/49 (z-2.9) s 48/49 (z-0.2) C 0/2 (z-1.6) S 2/3 (z-0.6) t 7/9 (z-1.0) l 1/3 (z-1.1)
+   above->below most over: q>C 29/9(+8.4) d>q 78/41(+7.1) q>S 29/10(+6.8) o>q 45/23(+5.1) C>t 6/2(+3.3) y>d 61/45(+2.9) | most under: s>S 4/10(-2.2) q>t 6/13(-2.3) s>C 1/6(-2.5) s>o 12/22(-2.6)
+   one-way preference 246 vs 126+/-18
+IT all self: q 19/79 (z-8.6) o 12/59 (z-7.7) d 45/81 (z-5.3) y 50/77 (z-4.1) s 54/52 (z+0.4) C 0/6 (z-3.0) S 6/11 (z-1.9) t 6/15 (z-2.7) l 1/3 (z-1.3)
+   above->below most over: q>C 51/18(+10.0) o>q 116/59(+8.8) d>q 120/67(+7.8) q>S 50/23(+6.2) y>d 102/75(+3.8) d>t 47/31(+3.4) | most under: q>t 7/19(-3.1) s>C 1/10(-3.1) s>o 18/34(-3.3) y>q 31/51(-3.5)
+   one-way preference 408 vs 162+/-25
+IT B self: q 16/55 (z-6.9) o 10/24 (z-3.5) d 32/51 (z-3.4) y 35/49 (z-2.7) s 48/48 (z+0.1) C 0/2 (z-1.4) S 2/3 (z-0.6) t 5/9 (z-1.7) l 1/2 (z-1.0)
+   above->below most over: q>C 26/8(+7.4) q>S 30/10(+6.8) d>q 77/42(+6.2) o>q 48/24(+5.7) C>t 7/2(+3.4) y>d 59/44(+2.6) | most under: d>C 2/7(-2.1) q>t 6/13(-2.2) s>C 1/6(-2.4) s>o 12/22(-2.6)
+   one-way preference 249 vs 125+/-17
+-- the rest of the comparisons
+Linnaeus                  lag 1:  244 of 3218, exp  241.3 (x1.01, z  +0.2) | lag 2:  254 of 3071, exp  232.2 (x1.09, z  +1.5) | lag 3:  212 of 2943, exp  221.5 (x0.96, z  -0.7)
+Notoria                   lag 1:  254 of 3028, exp  219.8 (x1.16, z  +2.6) | lag 2:  219 of 2894, exp  208.2 (x1.05, z  +0.7) | lag 3:  213 of 2788, exp  202.2 (x1.05, z  +0.8)
+selfcite1                 lag 1:  325 of 2597, exp  334.7 (x0.97, z  -0.6) | lag 2:  333 of 2486, exp  319.4 (x1.04, z  +0.9) | lag 3:  313 of 2397, exp  308.8 (x1.01, z  +0.3)
+selfcite2                 lag 1:  365 of 2597, exp  368.7 (x0.99, z  -0.2) | lag 2:  370 of 2486, exp  354.0 (x1.05, z  +1.0) | lag 3:  359 of 2397, exp  340.3 (x1.05, z  +1.2)
+selfcite3                 lag 1:  335 of 2597, exp  334.1 (x1.00, z  +0.1) | lag 2:  309 of 2486, exp  320.4 (x0.96, z  -0.7) | lag 3:  346 of 2397, exp  308.9 (x1.12, z  +2.3)
+naibbe                    lag 1:  337 of 2650, exp  339.7 (x0.99, z  -0.2) | lag 2:  359 of 2538, exp  325.5 (x1.10, z  +2.1) | lag 3:  309 of 2441, exp  314.0 (x0.98, z  -0.3)

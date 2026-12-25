@@ -1,0 +1,36 @@
+qo 729 choice 1 total 424
+metadata accuracy 0.620 log loss 0.9221 gain 0.0000 by fold 0.0000 0.0000
+metadata + above accuracy 0.750 log loss 0.7069 gain 0.2152 by fold 0.2267 0.2052
+metadata + base accuracy 0.687 log loss 0.8181 gain 0.1040 by fold 0.1321 0.0792
+metadata + above + base accuracy 0.791 log loss 0.6361 gain 0.2860 by fold 0.3102 0.2646
+metadata + above + base + upper end accuracy 0.786 log loss 0.6329 gain 0.0033 by fold 0.0074 -0.0004
+metadata + above + base + word two accuracy 0.782 log loss 0.6386 gain -0.0024 by fold 0.0031 -0.0073
+metadata + above + base + position accuracy 0.781 log loss 0.6519 gain -0.0158 by fold -0.0149 -0.0165
+metadata + above + base + body accuracy 0.802 log loss 0.6268 gain 0.0093 by fold 0.0046 0.0135
+bench 584 choice 1 total 320
+metadata accuracy 0.543 log loss 0.9836 gain 0.0000 by fold 0.0000 0.0000
+metadata + above accuracy 0.584 log loss 0.9450 gain 0.0387 by fold 0.0262 0.0497
+metadata + base accuracy 0.692 log loss 0.8723 gain 0.1114 by fold 0.1657 0.0637
+metadata + above + base accuracy 0.690 log loss 0.8486 gain 0.1350 by fold 0.1625 0.1109
+metadata + above + base + upper end accuracy 0.685 log loss 0.8601 gain -0.0115 by fold -0.0100 -0.0128
+metadata + above + base + word two accuracy 0.692 log loss 0.8575 gain -0.0088 by fold -0.0204 0.0013
+metadata + above + base + position accuracy 0.668 log loss 0.8803 gain -0.0317 by fold -0.0169 -0.0447
+metadata + above + base + body accuracy 0.690 log loss 0.8435 gain 0.0051 by fold 0.0149 -0.0035
+d/y 286 choice 1 total 143
+metadata accuracy 0.500 log loss 1.0521 gain 0.0000 by fold 0.0000 0.0000
+metadata + above accuracy 0.542 log loss 1.0615 gain -0.0094 by fold -0.0156 -0.0044
+metadata + base accuracy 0.545 log loss 1.0339 gain 0.0182 by fold 0.0185 0.0179
+metadata + above + base accuracy 0.559 log loss 1.0384 gain 0.0137 by fold -0.0008 0.0255
+metadata + above + base + upper end accuracy 0.563 log loss 1.0386 gain -0.0002 by fold -0.0009 0.0003
+metadata + above + base + word two accuracy 0.545 log loss 1.0488 gain -0.0104 by fold -0.0169 -0.0051
+metadata + above + base + position accuracy 0.584 log loss 1.0342 gain 0.0041 by fold 0.0110 -0.0015
+metadata + above + base + body accuracy 0.587 log loss 1.0347 gain 0.0037 by fold -0.0067 0.0120
+da/sa 317 choice 1 total 196
+metadata accuracy 0.637 log loss 0.8899 gain 0.0000 by fold 0.0000 0.0000
+metadata + above accuracy 0.644 log loss 0.8782 gain 0.0117 by fold 0.0143 0.0097
+metadata + base accuracy 0.647 log loss 0.8981 gain -0.0082 by fold -0.0059 -0.0101
+metadata + above + base accuracy 0.644 log loss 0.8881 gain 0.0018 by fold 0.0104 -0.0053
+metadata + above + base + upper end accuracy 0.631 log loss 0.9060 gain -0.0179 by fold -0.0198 -0.0163
+metadata + above + base + word two accuracy 0.675 log loss 0.8622 gain 0.0259 by fold 0.0273 0.0247
+metadata + above + base + position accuracy 0.688 log loss 0.8609 gain 0.0272 by fold 0.0425 0.0147
+metadata + above + base + body accuracy 0.640 log loss 1.0032 gain -0.1150 by fold -0.0894 -0.1361

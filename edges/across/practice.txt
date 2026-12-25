@@ -1,0 +1,28 @@
+row pairs on plant pages (scribe 5 pooled with 23 for size) Counter({'1': 316, '23': 109}) pages 73
+unbroken stretches {'1': 137, '23': 403}
+1 real lines cut, scribes all                S +0.152 (5-95% +0.072 +0.225) above 0: 1.00 | gap +0.12 turn +0.11 left -0.00 right -0.07
+2 real paragraphs as blocks, all             S -0.128 (5-95% -0.218 -0.046) above 0: 0.01 | gap -0.01 turn -0.06 left +0.15 right +0.04
+1 real lines cut, scribes 1                  S +0.173 (5-95% +0.087 +0.244) above 0: 1.00 | gap +0.10 turn +0.12 left -0.02 right -0.11
+2 real paragraphs as blocks, 1               S -0.131 (5-95% -0.230 -0.036) above 0: 0.01 | gap +0.02 turn -0.05 left +0.19 right +0.03
+1 real lines cut, scribes 23                 S +0.105 (5-95% -0.064 +0.277) above 0: 0.81 | gap +0.18 turn +0.11 left +0.04 right +0.04
+2 real paragraphs as blocks, 23              S -0.112 (5-95% -0.287 +0.043) above 0: 0.14 | gap -0.06 turn -0.08 left +0.03 right +0.05
+likeness by distance {'1': {20: (np.float64(0.069), 622), 60: (np.float64(-0.024), 3582), 100: (np.float64(-0.028), 5402), 140: (np.float64(-0.054), 6206), 180: (np.float64(-0.047), 6557), 220: (np.float64(-0.045), 6544), 260: (np.float64(-0.052), 5563), 300: (np.float64(-0.016), 4084), 340: (np.float64(-0.038), 3149)}, '23': {20: (np.float64(0.202), 6886), 60: (np.float64(0.12), 25618), 100: (np.float64(0.061), 44652), 140: (np.float64(0.022), 59657), 180: (np.float64(-0.005), 69584), 220: (np.float64(-0.013), 63416), 260: (np.float64(-0.029), 50813), 300: (np.float64(-0.015), 43725), 340: (np.float64(-0.024), 38867)}}
+light field strength and reach {'1': (np.float64(0.08), 40), '23': (np.float64(0.28), 60)}
+3 poured across, all, extra light 0          S +0.195 (5-95% +0.108 +0.275) above 0: 1.00 | gap +0.21 turn +0.20 left +0.03 right -0.00
+3 poured as blocks, all, extra 0             S -0.205 (5-95% -0.298 -0.110) above 0: 0.00 | gap +0.00 turn -0.01 left +0.20 right +0.20
+   midpoint -0.005 right 1.0
+3 poured across, all, extra light 0.15       S +0.163 (5-95% +0.073 +0.237) above 0: 1.00 | gap +0.19 turn +0.17 left +0.03 right +0.00
+3 poured as blocks, all, extra 0.15          S -0.176 (5-95% -0.252 -0.089) above 0: 0.00 | gap +0.00 turn -0.01 left +0.17 right +0.17
+   midpoint -0.007 right 1.0
+3 poured across, 1, extra light 0            S +0.180 (5-95% +0.079 +0.285) above 0: 0.99 | gap +0.19 turn +0.19 left +0.01 right -0.00
+3 poured as blocks, 1, extra 0               S -0.211 (5-95% -0.306 -0.111) above 0: 0.00 | gap -0.02 turn -0.02 left +0.18 right +0.19
+   midpoint -0.015 right 0.998
+3 poured across, 1, extra light 0.15         S +0.147 (5-95% +0.046 +0.230) above 0: 0.98 | gap +0.17 turn +0.14 left +0.02 right -0.00
+3 poured as blocks, 1, extra 0.15            S -0.171 (5-95% -0.276 -0.069) above 0: 0.00 | gap -0.01 turn -0.02 left +0.16 right +0.15
+   midpoint -0.012 right 0.998
+3 poured across, 23, extra light 0           S +0.223 (5-95% +0.059 +0.390) above 0: 0.98 | gap +0.29 turn +0.24 left +0.05 right +0.04
+3 poured as blocks, 23, extra 0              S -0.219 (5-95% -0.389 -0.041) above 0: 0.01 | gap +0.05 turn +0.03 left +0.26 right +0.26
+   midpoint 0.002 right 0.982
+3 poured across, 23, extra light 0.15        S +0.183 (5-95% +0.032 +0.346) above 0: 0.96 | gap +0.25 turn +0.19 left +0.04 right +0.04
+3 poured as blocks, 23, extra 0.15           S -0.164 (5-95% -0.313 +0.002) above 0: 0.06 | gap +0.06 turn +0.03 left +0.22 right +0.20
+   midpoint 0.009 right 0.962

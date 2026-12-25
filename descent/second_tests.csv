@@ -1,0 +1,109 @@
+kind,sample,target,measure,match,n,used,groups,sheets,points,lo,hi,drop_min,drop_max
+q,clear,ch,mark,page kind,169,68,13,9,9.849,-11.157,35.935,4.419,19.739
+q,clear,ch,auto,page kind,169,93,18,10,20.043,7.974,29.374,17.623,25.038
+q,clear,ch,mark,page kind slot,169,20,6,5,6.173,-52.381,55.556,-12.315,27.094
+q,clear,ch,auto,page kind slot,169,56,13,7,32.647,24.812,44.876,29.59,37.5
+q,clear,ch,mark,page kind role,169,44,11,7,12.369,-13.297,37.531,5.852,25.333
+q,clear,ch,auto,page kind role,169,68,16,9,26.895,10.28,41.946,22.449,32.857
+q,clear,marked,mark,page kind,72,8,3,3,-27.273,-100.0,100.0,-75.0,14.286
+q,clear,marked,auto,page kind,72,26,9,8,-30.882,-52.833,-9.674,-35.593,-24.074
+q,clear,marked,mark,page kind slot,72,5,2,2,-14.286,-100.0,100.0,-100.0,100.0
+q,clear,marked,auto,page kind slot,72,16,5,5,-42.5,-83.784,-6.977,-54.839,-28.125
+q,clear,marked,mark,page kind role,72,6,2,2,-75.0,-100.0,-50.0,-100.0,-50.0
+q,clear,marked,auto,page kind role,72,16,6,5,-34.884,-50.943,-9.091,-40.541,-24.138
+q,clear,sh,mark,page kind,169,68,13,9,-12.817,-38.519,2.171,-18.161,-5.551
+q,clear,sh,auto,page kind,169,93,18,10,-10.715,-35.965,3.634,-18.446,-4.892
+q,clear,sh,mark,page kind slot,169,20,6,5,-8.23,-50.42,25.21,-19.704,9.852
+q,clear,sh,auto,page kind slot,169,56,13,7,-15.055,-44.444,1.473,-22.837,-9.306
+q,clear,sh,mark,page kind role,169,44,11,7,-16.771,-45.73,3.054,-25.627,-7.459
+q,clear,sh,auto,page kind role,169,68,16,9,-11.247,-34.63,3.086,-21.521,-6.197
+q,clear,tall,mark,page kind,169,68,13,9,3.205,0.0,9.056,0.0,4.102
+q,clear,tall,auto,page kind,169,93,18,10,1.802,0.0,6.652,0.0,2.622
+q,clear,tall,mark,page kind slot,169,20,6,5,0.0,0.0,0.0,0.0,0.0
+q,clear,tall,auto,page kind slot,169,56,13,7,0.0,0.0,0.0,0.0,0.0
+q,clear,tall,mark,page kind role,169,44,11,7,5.031,0.0,13.9,0.0,6.685
+q,clear,tall,auto,page kind role,169,68,16,9,1.467,0.0,5.496,0.0,2.226
+q,all,ch,auto,page kind,210,139,25,13,20.368,9.209,33.369,17.931,23.964
+q,all,ch,auto,page kind slot,210,87,22,9,31.048,22.972,38.583,28.347,33.753
+q,all,ch,auto,page kind role,210,103,23,12,19.0,3.567,36.436,16.062,24.044
+q,all,marked,auto,page kind,87,35,11,9,-20.788,-40.0,-5.747,-24.869,-15.222
+q,all,marked,auto,page kind slot,87,20,7,6,-44.231,-76.0,-16.32,-53.488,-34.091
+q,all,marked,auto,page kind role,87,26,8,7,-10.938,-33.784,20.591,-23.636,-2.041
+q,all,sh,auto,page kind,210,139,25,13,-3.638,-14.294,2.94,-6.655,-1.716
+q,all,sh,auto,page kind slot,210,87,22,9,-7.719,-22.665,3.566,-11.633,-4.174
+q,all,sh,auto,page kind role,210,103,23,12,-2.156,-14.929,4.718,-5.568,0.192
+q,all,tall,auto,page kind,210,139,25,13,0.506,-7.284,5.123,-0.806,2.938
+q,all,tall,auto,page kind slot,210,87,22,9,0.0,0.0,0.0,0.0,0.0
+q,all,tall,auto,page kind role,210,103,23,12,3.422,0.0,6.537,2.252,4.738
+y,clear,ch,mark,page kind,325,251,36,16,8.283,-4.253,20.708,2.828,12.338
+y,clear,ch,auto,page kind,325,248,37,16,9.59,-0.025,17.808,6.91,12.462
+y,clear,ch,mark,page kind slot,325,177,44,15,5.938,-7.376,19.966,-0.594,9.688
+y,clear,ch,auto,page kind slot,325,173,42,14,4.257,-4.698,12.498,2.389,6.567
+y,clear,ch,mark,page kind role,325,201,38,15,13.637,1.688,23.752,9.227,16.884
+y,clear,ch,auto,page kind role,325,193,38,15,11.986,1.061,21.197,9.349,15.003
+y,clear,marked,mark,page kind,106,33,11,8,2.746,-18.31,30.866,-4.592,14.596
+y,clear,marked,auto,page kind,106,50,17,11,1.729,-19.879,21.637,-5.068,6.625
+y,clear,marked,mark,page kind slot,106,17,6,5,-4.545,-23.81,23.529,-16.667,3.448
+y,clear,marked,auto,page kind slot,106,28,11,7,-17.722,-42.857,-2.083,-23.729,-10.959
+y,clear,marked,mark,page kind role,106,24,8,5,-9.524,-36.364,28.571,-22.222,7.143
+y,clear,marked,auto,page kind role,106,28,9,8,-7.557,-38.468,27.108,-17.045,0.0
+y,clear,sh,mark,page kind,325,251,36,16,0.19,-5.189,6.438,-1.36,1.903
+y,clear,sh,auto,page kind,325,248,37,16,1.77,-5.559,8.891,-0.326,3.468
+y,clear,sh,mark,page kind slot,325,177,44,15,-0.673,-12.308,9.057,-3.214,2.703
+y,clear,sh,auto,page kind slot,325,173,42,14,-0.102,-13.074,9.808,-2.914,3.716
+y,clear,sh,mark,page kind role,325,201,38,15,-1.286,-8.557,7.659,-3.131,1.281
+y,clear,sh,auto,page kind role,325,193,38,15,1.009,-7.09,8.846,-1.142,3.426
+y,clear,tall,mark,page kind,325,251,36,16,-3.618,-9.1,0.0,-4.276,-1.519
+y,clear,tall,auto,page kind,325,248,37,16,-2.542,-7.12,0.0,-3.038,-0.323
+y,clear,tall,mark,page kind slot,325,177,44,15,-1.183,-3.972,0.0,-1.414,0.0
+y,clear,tall,auto,page kind slot,325,173,42,14,-0.239,-0.794,0.0,-0.3,0.0
+y,clear,tall,mark,page kind role,325,201,38,15,-3.242,-8.268,0.0,-3.875,-1.48
+y,clear,tall,auto,page kind role,325,193,38,15,-2.431,-6.06,0.0,-2.981,-1.105
+y,all,ch,auto,page kind,400,302,40,16,6.303,-4.326,14.035,4.037,8.285
+y,all,ch,auto,page kind slot,400,225,51,16,2.788,-8.235,12.342,-0.484,5.366
+y,all,ch,auto,page kind role,400,231,41,15,9.209,-1.012,16.594,7.186,11.444
+y,all,marked,auto,page kind,126,62,20,11,-3.07,-20.742,17.404,-9.128,1.361
+y,all,marked,auto,page kind slot,126,38,14,8,-22.913,-36.534,-11.765,-24.33,-18.144
+y,all,marked,auto,page kind role,126,37,11,8,-18.127,-40.838,15.613,-26.477,-12.924
+y,all,sh,auto,page kind,400,302,40,16,-0.475,-6.504,5.595,-2.207,0.839
+y,all,sh,auto,page kind slot,400,225,51,16,-2.611,-13.444,6.376,-4.79,1.392
+y,all,sh,auto,page kind role,400,231,41,15,-1.608,-8.679,5.681,-3.573,0.013
+y,all,tall,auto,page kind,400,302,40,16,1.198,-3.612,5.375,-0.053,3.081
+y,all,tall,auto,page kind slot,400,225,51,16,2.871,-0.692,6.427,1.449,3.464
+y,all,tall,auto,page kind role,400,231,41,15,-0.023,-3.061,2.54,-1.46,1.148
+both,clear,ch,mark,page kind,494,319,49,17,8.539,-2.166,18.026,5.538,12.535
+both,clear,ch,auto,page kind,494,341,55,16,12.412,3.348,20.049,10.7,15.704
+both,clear,ch,mark,page kind slot,494,197,50,16,5.962,-3.581,14.839,2.257,8.095
+both,clear,ch,auto,page kind slot,494,229,55,14,10.839,2.782,17.223,9.195,12.701
+both,clear,ch,mark,page kind role,494,245,49,16,13.44,4.19,21.146,11.602,16.431
+both,clear,ch,auto,page kind role,494,261,54,15,15.696,4.387,25.463,13.022,19.329
+both,clear,marked,mark,page kind,178,41,14,10,-3.291,-27.586,27.799,-9.562,4.612
+both,clear,marked,auto,page kind,178,76,26,12,-8.994,-28.431,10.449,-14.967,-2.544
+both,clear,marked,mark,page kind slot,178,22,8,7,-6.897,-43.396,34.694,-19.231,8.0
+both,clear,marked,auto,page kind slot,178,44,16,8,-26.05,-49.565,-5.714,-29.808,-16.19
+both,clear,marked,mark,page kind role,178,30,10,6,-22.785,-48.387,10.294,-34.286,-15.385
+both,clear,marked,auto,page kind role,178,44,15,9,-17.157,-41.772,13.889,-24.457,-7.261
+both,clear,sh,mark,page kind,494,319,49,17,-1.942,-7.667,4.375,-3.339,-0.223
+both,clear,sh,auto,page kind,494,341,55,16,-1.6,-8.527,6.011,-4.199,0.287
+both,clear,sh,mark,page kind slot,494,197,50,16,-1.452,-12.591,8.125,-4.272,1.503
+both,clear,sh,auto,page kind slot,494,229,55,14,-3.569,-14.968,6.04,-6.291,0.309
+both,clear,sh,mark,page kind role,494,245,49,16,-3.694,-9.782,4.095,-5.367,-2.15
+both,clear,sh,auto,page kind role,494,261,54,15,-2.042,-9.609,5.835,-3.809,0.03
+both,clear,tall,mark,page kind,494,319,49,17,-2.5,-7.884,0.963,-3.591,-0.663
+both,clear,tall,auto,page kind,494,341,55,16,-1.369,-5.265,1.071,-2.173,0.308
+both,clear,tall,mark,page kind slot,494,197,50,16,-1.061,-3.707,0.0,-1.285,0.0
+both,clear,tall,auto,page kind slot,494,229,55,14,-0.184,-0.66,0.0,-0.221,0.0
+both,clear,tall,mark,page kind role,494,245,49,16,-1.956,-7.077,1.58,-3.304,-0.412
+both,clear,tall,auto,page kind role,494,261,54,15,-1.46,-4.568,0.692,-2.18,-0.408
+both,all,ch,auto,page kind,610,441,65,18,10.718,1.838,18.593,8.43,12.693
+both,all,ch,auto,page kind slot,610,312,73,16,10.299,0.721,17.549,8.159,12.618
+both,all,ch,auto,page kind role,610,334,64,16,12.179,3.325,20.74,10.126,14.681
+both,all,marked,auto,page kind,213,97,31,13,-9.279,-24.729,6.363,-14.028,-5.218
+both,all,marked,auto,page kind slot,213,58,21,10,-30.065,-48.741,-12.918,-33.05,-23.121
+both,all,marked,auto,page kind role,213,63,19,9,-15.328,-32.204,7.377,-20.472,-9.607
+both,all,sh,auto,page kind,610,441,65,18,-1.468,-6.859,4.211,-3.469,0.002
+both,all,sh,auto,page kind slot,610,312,73,16,-3.969,-13.589,4.363,-6.503,-0.374
+both,all,sh,auto,page kind role,610,334,64,16,-1.774,-7.884,4.271,-3.28,-0.063
+both,all,tall,auto,page kind,610,441,65,18,0.981,-3.516,4.381,-0.037,2.247
+both,all,tall,auto,page kind slot,610,312,73,16,2.108,-0.515,4.656,1.1,2.533
+both,all,tall,auto,page kind role,610,334,64,16,1.022,-1.732,3.206,-0.057,1.959

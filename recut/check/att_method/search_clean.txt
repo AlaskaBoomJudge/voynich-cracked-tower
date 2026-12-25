@@ -1,0 +1,6 @@
+latin_clean                         21700 words  12.74 bits a word | order, whole text  0.686 | unseen pages: before  0.843 after  1.296 gain +0.452 | 905s
+     half 1: chosen on seen pages 0.528 > respace: before r 0.892 | unseen 0.849 > 1.280
+     half 2: chosen on seen pages 0.524 > cut after i 0.919 > cut after r 0.969 | unseen 0.838 > 1.311
+spanish_clean                       21700 words   9.85 bits a word | order, whole text  0.996 | unseen pages: before  1.139 after  1.432 gain +0.293 | 1104s
+     half 1: chosen on seen pages 0.850 > cut after i 1.098 > cut before c 1.133 > cut before u 1.159 > join words <=1 to previous 1.214 > cut before t 1.227 | unseen 1.132 > 1.442
+     half 2: chosen on seen pages 0.827 > cut after i 1.095 > cut after s 1.128 | unseen 1.145 > 1.421

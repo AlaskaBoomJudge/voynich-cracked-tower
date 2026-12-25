@@ -1,0 +1,69 @@
+ZL False
+1 k page 38 198 196 511 informative 11 39 bare l 4 vs 6.31 pairs 5 13 tails 0.1377 0.9585
+1 k role 38 198 196 511 informative 7 25 bare l 3 vs 4.11 pairs 3 8 tails 0.326 0.8968
+1 t page 18 100 104 328 informative 7 18 bare l 3 vs 3.42 pairs 4 6 tails 0.5278 0.7622
+1 t role 18 100 104 328 informative 6 13 bare l 3 vs 2.83 pairs 4 3 tails 0.7083 0.6042
+2 k page 98 219 121 1331 informative 51 407 bare l 54 vs 21.96 pairs 393 14 tails 1 6.42e-20
+2 k role 98 219 121 1331 informative 42 285 bare l 45 vs 18.12 pairs 264 9 tails 1 4.768e-17
+2 t page 38 115 93 594 informative 22 122 bare l 19 vs 10.96 pairs 65 18 tails 0.9998 0.0008912
+2 t role 38 115 93 594 informative 19 100 bare l 16 vs 9.57 pairs 51 16 tails 0.9989 0.004334
+3 k page 131 311 110 1224 informative 78 570 bare l 75 vs 35.77 pairs 494 40 tails 1 5.551e-18
+3 k role 131 311 110 1224 informative 70 474 bare l 65 vs 31.60 pairs 372 35 tails 1 2.867e-15
+3 t page 40 149 97 719 informative 22 95 bare l 17 vs 12.15 pairs 44 15 tails 0.9887 0.03184
+3 t role 40 149 97 719 informative 17 74 bare l 14 vs 8.57 pairs 40 8 tails 0.998 0.008386
+4 k page 2 8 4 27 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+4 k role 2 8 4 27 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+4 t page 0 2 4 16 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+4 t role 0 2 4 16 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+5 k page 9 24 23 104 informative 5 24 bare l 4 vs 3.33 pairs 6 5 tails 0.8545 0.4319
+5 k role 9 24 23 104 informative 5 19 bare l 3 vs 2.43 pairs 5 3 tails 0.8333 0.475
+5 t page 1 11 14 50 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+5 t role 1 11 14 50 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+section 1 H A 27/106 169/330
+section 1 P A 10/90 21/173
+section 1 T A 1/2 6/8
+section 2 B B 53/132 47/939
+section 2 C B 2/2 1/10
+section 2 H B 19/43 60/239
+section 2 T B 24/42 13/143
+section 3 H B 5/13 12/57
+section 3 H None 0/0 0/4
+section 3 S A 3/30 7/61
+section 3 S B 123/268 91/1102
+section 4 A None 0/3 3/19
+section 4 C None 2/5 1/8
+section 5 H B 5/11 16/67
+section 5 T B 4/13 7/37
+IT False
+1 k page 42 204 197 525 informative 18 60 bare l 9 vs 10.37 pairs 17 16 tails 0.3411 0.8134
+1 t page 17 99 112 348 informative 8 19 bare l 2 vs 4.08 pairs 2 8 tails 0.125 0.9727
+2 k page 103 232 127 1371 informative 54 425 bare l 60 vs 26.75 pairs 423 24 tails 1 8.542e-19
+2 t page 39 117 97 603 informative 24 133 bare l 19 vs 11.45 pairs 68 27 tails 0.9992 0.002912
+3 k page 143 335 116 1270 informative 79 610 bare l 85 vs 41.60 pairs 553 35 tails 1 4.829e-21
+3 t page 41 155 103 747 informative 27 117 bare l 18 vs 13.07 pairs 47 21 tails 0.9828 0.04198
+4 k page 2 8 4 29 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+4 t page 0 2 4 15 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+5 k page 10 26 23 99 informative 5 23 bare l 4 vs 3.50 pairs 6 5 tails 0.8145 0.495
+5 t page 1 11 15 52 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+RF False
+1 k page 33 191 188 509 informative 13 46 bare l 6 vs 8.02 pairs 6 15 tails 0.1972 0.925
+1 t page 17 101 106 348 informative 6 14 bare l 2 vs 3.25 pairs 2 6 tails 0.2656 0.9297
+2 k page 90 221 117 1353 informative 48 371 bare l 53 vs 23.03 pairs 374 18 tails 1 1.938e-17
+2 t page 42 121 90 602 informative 26 134 bare l 22 vs 13.33 pairs 69 21 tails 0.9997 0.001077
+3 k page 128 309 100 1237 informative 73 540 bare l 73 vs 33.83 pairs 460 26 tails 1 4.58e-20
+3 t page 41 157 100 750 informative 25 121 bare l 18 vs 13.48 pairs 50 22 tails 0.9782 0.05264
+4 k page 2 8 3 25 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+4 t page 0 2 4 17 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+5 k page 9 26 20 99 informative 5 25 bare l 4 vs 3.00 pairs 8 5 tails 0.9048 0.3287
+5 t page 1 11 15 52 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+ZL True
+1 k page 30 190 175 494 informative 6 25 bare l 1 vs 2.43 pairs 2 9 tails 0.226 0.9563
+1 t page 17 97 92 320 informative 6 14 bare l 2 vs 3.25 pairs 2 6 tails 0.2656 0.9297
+2 k page 52 170 105 1308 informative 31 196 bare l 23 vs 12.25 pairs 117 12 tails 1 3.101e-05
+2 t page 33 107 71 572 informative 15 84 bare l 15 vs 7.66 pairs 57 11 tails 0.9999 0.0003901
+3 k page 82 264 84 1192 informative 56 408 bare l 47 vs 23.59 pairs 269 25 tails 1 1.512e-10
+3 t page 33 144 90 711 informative 16 65 bare l 10 vs 7.06 pairs 26 9 tails 0.9663 0.09578
+4 k page 1 7 5 28 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+4 t page 0 2 4 16 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1
+5 k page 9 23 21 101 informative 4 21 bare l 4 vs 3.00 pairs 6 4 tails 0.9345 0.3056
+5 t page 1 12 12 48 informative 0 0 bare l 0 vs 0.00 pairs 0 0 tails 1 1

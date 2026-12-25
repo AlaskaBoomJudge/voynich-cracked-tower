@@ -1,0 +1,5 @@
+rejoined source rows 34163
+ABAB by half Counter({'1': 112, '0': 102})
+f43r.11 [('ty', ('-', 't', 'y')), ('shol', ('-', 'sh', 'ol')), ('toldy', ('-', 't', 'oldy')), ('shody', ('-', 'sh', 'ody')), ('oteedy', ('o', 't', 'eedy')), ('shdy', ('-', 'sh', 'dy')), ('otolol', ('o', 't', 'olol')), ('shd', ('-', 'sh', 'd'))]
+forecasts verified 16384
+trails checked 19772

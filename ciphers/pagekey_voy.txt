@@ -1,0 +1,8 @@
+VOYNICH ZL 23 stretch 250: 366 repeats, luck 345.5, z 1.6 | stretch 1000: 993 repeats, luck 942.4, z 1.7
+VOYNICH ZL 23 stretch 250: 366 repeats, luck 345.0, z 1.7 | stretch 1000: 993 repeats, luck 941.4, z 1.7
+VOYNICH ZL 1 stretch 250: 123 repeats, luck 118.3, z 1.0 | stretch 1000: 316 repeats, luck 301.1, z 1.3
+VOYNICH ZL 1 stretch 250: 123 repeats, luck 118.4, z 0.9 | stretch 1000: 316 repeats, luck 299.6, z 1.4
+VOYNICH IT 23 stretch 250: 303 repeats, luck 304.8, z -0.1 | stretch 1000: 904 repeats, luck 875.7, z 0.9
+VOYNICH IT 23 stretch 250: 303 repeats, luck 305.6, z -0.2 | stretch 1000: 904 repeats, luck 872.0, z 1.1
+VOYNICH IT 1 stretch 250: 100 repeats, luck 102.4, z -0.4 | stretch 1000: 286 repeats, luck 273.6, z 0.9
+VOYNICH IT 1 stretch 250: 100 repeats, luck 102.2, z -0.4 | stretch 1000: 286 repeats, luck 273.4, z 1.0

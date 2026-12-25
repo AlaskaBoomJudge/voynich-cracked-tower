@@ -1,0 +1,44 @@
+                        words  length | MAIN: extra likeness of neighbours, points out of 100 | look-alikes (ratio) | same first letter | same last two letters
+REAL MAGIC WORDS          655     7.3 | +4.56 [+3.15, +6.71] on a base of 18.3     | 4.97 [2.78, 7.90] | 1.72 [1.40, 2.23] | 1.66 [1.23, 2.09]
+Voynich ZL              29706     5.1 | +0.17 [-0.15, +0.49] on a base of 23.4     | 1.10 [1.04, 1.16] | 1.01 [0.99, 1.04] | 1.07 [1.04, 1.10]
+Voynich IT              29804     5.2 | +0.08 [-0.21, +0.37] on a base of 23.5     | 1.09 [1.02, 1.15] | 1.02 [0.99, 1.04] | 1.07 [1.04, 1.10]
+Voynich dialect A        7662     5.0 | +0.71 [+0.25, +1.15] on a base of 23.6     | 1.20 [1.08, 1.32] | 1.05 [1.00, 1.09] | 1.09 [1.03, 1.15]
+Voynich dialect B       21858     5.2 | -0.05 [-0.42, +0.33] on a base of 23.4     | 1.06 [0.99, 1.13] | 0.99 [0.96, 1.02] | 1.07 [1.03, 1.10]
+38 people inventing      9420     5.2 | -0.92 [-1.29, -0.54] on a base of 13.4     | 0.93 [0.77, 1.13] | 0.87 [0.79, 0.95] | 0.96 [0.84, 1.09]
+Latin                   27371     6.0 | -0.68 [-0.82, -0.54] on a base of 14.4     | 0.29 [0.22, 0.36] | 0.72 [0.69, 0.76] | 0.93 [0.87, 0.99]
+German                  27523     5.1 | -0.63 [-0.80, -0.47] on a base of 14.0     | 0.45 [0.39, 0.52] | 0.81 [0.77, 0.85] | 1.03 [0.98, 1.07]
+Italian                 18366     5.6 | -0.68 [-0.88, -0.48] on a base of 13.8     | 0.26 [0.21, 0.32] | 0.84 [0.79, 0.88] | 0.80 [0.72, 0.89]
+Naibbe cipher           27422     5.2 | -0.11 [-0.34, +0.11] on a base of 20.1     | 0.81 [0.73, 0.88] | 0.98 [0.95, 1.00] | 1.02 [0.99, 1.05]
+fake text 1             27486     5.5 | +0.69 [+0.45, +0.94] on a base of 23.6     | 1.06 [0.99, 1.13] | 0.97 [0.94, 0.99] | 1.15 [1.12, 1.18]
+fake text 2             27400     5.2 | -0.19 [-0.41, +0.02] on a base of 26.0     | 0.88 [0.83, 0.92] | 0.91 [0.89, 0.93] | 1.21 [1.18, 1.24]
+fake text 3             27430     5.4 | +1.12 [+0.85, +1.40] on a base of 24.3     | 1.09 [1.03, 1.16] | 0.96 [0.93, 0.98] | 1.24 [1.21, 1.27]
+
+Extra likeness of words 1, 2, 3, 5 apart (points)
+  REAL MAGIC WORDS      +4.56  +0.99  +0.95  +1.06
+  Voynich ZL            +0.17  +1.13  +0.40  +0.14
+  Voynich IT            +0.08  +1.03  +0.26  +0.08
+  Voynich dialect A     +0.71  +0.66  +0.56  +0.51
+  Voynich dialect B     -0.05  +1.30  +0.24  +0.02
+  38 people inventing   -0.92  -0.26  +0.19  +0.28
+  Latin                 -0.68  -0.02  -0.06  +0.17
+  fake text 1           +0.69  -0.39  +0.07  +0.36
+
+Each magic passage: extra likeness, first words
+    23   +9.06   commentator supra in glossa azzailemat gesego lothamasim
+    15   +7.44   dominus incomprehensibilis ancor anacor anylos zohorna theodonos
+    21   +2.66   lamed rogum ragia ragium ragiomal agalad eradioch
+    23   -2.44   hanazay sazhaon hubi sene hay ginbar ronail
+    12   -0.87   azelechias uelozeos inoanzama saruclo hotens sagnath adonay
+    23   +3.63   incomprehensibilem uirtutem tuam theon haltanagon haramalon zamoyma
+    29   +5.18   ezomomos hazalat ezityne hezemechel czemomechel zamay zaton
+    19   +5.32   orationes meas gezomelion samach semath cemon gezagam
+    29  +16.95   lemogethom hegemochom hazachay hazatha azamachar azacham cohathay
+    34  +10.68   gezomothon oromathian hayatha aygyay lethasihel lechizliel gegohay
+    34   +5.90   theos megale patyr ymas heth heldya hebeath
+   238   +3.53   thezay lemach ossanlomach azabath azach azare gessemon
+    21   +1.70   lemach sabrice elchyan gezagan tomaspin hegety gemial
+    21   -3.60   raphael fortitudo dei gabriel ardens holy per
+    16   +7.00   dichal dehel depymon exluse exmegon pharconas pharconas
+    41   +4.28   hely schemat azatan honiel sichut tam imel
+    24   +1.32   iusta bona magol achelmetor samalsace yana eman
+    32   +5.23   confiteor theos hazamagiel gezuzan sazaman sathaman getormantas

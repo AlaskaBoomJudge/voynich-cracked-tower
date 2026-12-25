@@ -1,0 +1,49 @@
+text class | ends in, starts in | share of tie explained by the preset split, chance p over relabelings, mean relabeling | in-in seen/expected (line-order expected), out-out
+ZL1      curve           | yosd , CodScysae | 0.26 p 0.000 (0.01) best possible 0.37 | 0.88 (0.92) 0.55 (0.56)
+ZL1      curve no q      | yosd , CodScysae | 0.31 p 0.000 (0.01) best possible 0.42 | 0.91 (0.92) 0.32 (0.35)
+ZL1      vowel aoye      | yo , oyae | 0.07 p 0.030 (0.01) best possible 0.37 | 0.73 (0.74) 0.95 (0.99)
+ZL1      vowel aoye no q | yo , oyae | 0.06 p 0.041 (0.01) best possible 0.42 | 0.76 (0.74) 0.95 (1.04)
+ZL1      vowel aoe       | o , oae | 0.02 p 0.166 (0.01) best possible 0.37 | 0.50 (0.63) 0.99 (1.00)
+ZL1      vowel aoe no q  | o , oae | 0.03 p 0.142 (0.01) best possible 0.42 | 0.50 (0.63) 0.99 (1.01)
+ZL2      curve           | ysdo , oCSdaysc | 0.39 p 0.002 (0.04) best possible 0.52 | 0.78 (0.82) 0.39 (0.42)
+ZL2      curve no q      | ysdo , oCSdaysc | 0.17 p 0.013 (0.03) best possible 0.45 | 0.91 (0.82) 0.47 (0.55)
+ZL2      vowel aoye      | yo , oay | 0.14 p 0.045 (0.03) best possible 0.52 | 0.69 (0.78) 0.84 (0.87)
+ZL2      vowel aoye no q | yo , oay | 0.06 p 0.132 (0.02) best possible 0.45 | 0.82 (0.78) 0.90 (1.05)
+ZL2      vowel aoe       | o , oa | 0.00 p 0.491 (0.02) best possible 0.52 | 0.50 (0.52) 1.00 (0.98)
+ZL2      vowel aoe no q  | o , oa | 0.01 p 0.355 (0.02) best possible 0.45 | 0.44 (0.52) 1.00 (0.97)
+ZL3      curve           | yosd , oCaSdysc | 0.31 p 0.004 (0.04) best possible 0.51 | 0.76 (0.80) 0.56 (0.59)
+ZL3      curve no q      | yosd , oCaSdysc | 0.16 p 0.011 (0.03) best possible 0.47 | 0.88 (0.80) 0.60 (0.65)
+ZL3      vowel aoye      | yo , oay | 0.14 p 0.039 (0.03) best possible 0.51 | 0.68 (0.74) 0.86 (0.86)
+ZL3      vowel aoye no q | yo , oay | 0.07 p 0.113 (0.02) best possible 0.47 | 0.79 (0.74) 0.90 (0.97)
+ZL3      vowel aoe       | o , oa | 0.02 p 0.241 (0.02) best possible 0.51 | 0.45 (0.56) 0.99 (0.96)
+ZL3      vowel aoe no q  | o , oa | 0.03 p 0.163 (0.02) best possible 0.47 | 0.40 (0.56) 0.98 (0.92)
+IT1      curve           | yosd , CodScysa | 0.27 p 0.001 (0.02) best possible 0.37 | 0.89 (0.93) 0.58 (0.57)
+IT1      curve no q      | yosd , CodScysa | 0.30 p 0.000 (0.02) best possible 0.40 | 0.92 (0.93) 0.37 (0.38)
+IT1      vowel aoye      | yo , oya | 0.06 p 0.050 (0.02) best possible 0.37 | 0.76 (0.77) 0.96 (1.00)
+IT1      vowel aoye no q | yo , oya | 0.05 p 0.078 (0.02) best possible 0.40 | 0.80 (0.77) 0.96 (1.04)
+IT1      vowel aoe       | o , oa | 0.02 p 0.202 (0.01) best possible 0.37 | 0.53 (0.66) 0.99 (1.00)
+IT1      vowel aoe no q  | o , oa | 0.02 p 0.178 (0.01) best possible 0.40 | 0.53 (0.66) 0.99 (1.01)
+IT2      curve           | ysdo , oCSdaysc | 0.42 p 0.001 (0.05) best possible 0.55 | 0.77 (0.82) 0.40 (0.41)
+IT2      curve no q      | ysdo , oCSdaysc | 0.18 p 0.008 (0.03) best possible 0.46 | 0.90 (0.82) 0.48 (0.51)
+IT2      vowel aoye      | yo , oay | 0.13 p 0.056 (0.03) best possible 0.55 | 0.70 (0.80) 0.85 (0.86)
+IT2      vowel aoye no q | yo , oay | 0.05 p 0.148 (0.02) best possible 0.46 | 0.83 (0.80) 0.91 (1.04)
+IT2      vowel aoe       | o , oa | 0.00 p 0.584 (0.02) best possible 0.55 | 0.63 (0.65) 1.00 (0.97)
+IT2      vowel aoe no q  | o , oa | 0.00 p 0.462 (0.02) best possible 0.46 | 0.57 (0.65) 1.00 (0.95)
+IT3      curve           | yosd , oCaSdysc | 0.33 p 0.004 (0.04) best possible 0.52 | 0.77 (0.81) 0.55 (0.58)
+IT3      curve no q      | yosd , oCaSdysc | 0.17 p 0.011 (0.03) best possible 0.48 | 0.88 (0.81) 0.60 (0.64)
+IT3      vowel aoye      | yo , oay | 0.14 p 0.041 (0.03) best possible 0.52 | 0.69 (0.75) 0.86 (0.87)
+IT3      vowel aoye no q | yo , oay | 0.07 p 0.117 (0.03) best possible 0.48 | 0.81 (0.75) 0.91 (0.97)
+IT3      vowel aoe       | o , oa | 0.01 p 0.305 (0.02) best possible 0.52 | 0.55 (0.67) 0.99 (0.97)
+IT3      vowel aoe no q  | o , oa | 0.02 p 0.202 (0.02) best possible 0.48 | 0.49 (0.67) 0.99 (0.93)
+Vergil   true vowel      | eaiou , aieuo | 0.32 p 0.000 (0.01) best possible 0.55 | 0.63 (0.69) 0.86 (0.88)
+Macer    true vowel      | eaiou , eaiou | 0.40 p 0.000 (0.01) best possible 0.76 | 0.07 (0.07) 0.88 (0.92)
+Ovid     true vowel      | eaiou , aieou | 0.42 p 0.000 (0.01) best possible 0.68 | 0.40 (0.44) 0.82 (0.84)
+Aegidius true vowel      | eaiou , euaio | 0.35 p 0.000 (0.01) best possible 0.77 | 0.47 (0.54) 0.87 (0.87)
+pairs furthest from expected (page/line-order expected; |z| top 14): seen/expected, V=both vowels aoye, c=both curve, x=curve+line, i=both line
+ZL1 o>r:4.93x s>a:4.00c o>l:4.38x r>C:1.49x o>k:2.48x l>d:1.48x y>k:1.59x r>S:1.58x n>c:1.60x l>C:1.34x y>q:1.35x r>a:2.06x n>k:0.24i y>y:0.60Vc
+   rows, vowel starts: y: C0.94 o0.86 d1.07 S0.69 q1.35 c1.16 y0.60 k1.59 s1.11 t1.24 a0.22 r0.58 l0.68 e0.56 | l: C1.34 o0.99 d1.48 S1.25 q0.74 c0.97 y0.67 k0.67 s1.14 t0.45 a0.44 r0.52 l0.54 e1.16 | r: C1.49 o1.22 d0.70 S1.58 q0.63 c1.15 y1.03 k0.27 s0.69 t0.14 a2.06 r0.23 l0.30 e1.90 | n: C1.01 o1.02 d0.99 S1.06 q0.87 c1.60 y0.89 k0.24 s0.77 t0.21 a0.51 r0.23 l0.26 e0.65 | o: C0.76 o0.52 d0.85 S0.69 q0.96 c1.28 y0.80 k2.48 s1.17 t1.79 a1.22 r4.93 l4.38 e1.07 | s: C1.22 o1.33 d0.46 S1.34 q0.25 c0.89 y1.20 k0.06 s0.44 t0.10 a4.00 r0.40 l0.30 e0.76 | d: C0.94 o0.74 d0.65 S1.17 q0.72 c0.27 y1.37 k0.14 s0.89 t0.15 a2.70 r1.08 l0.00 e4.53 | m: C0.69 o0.72 d0.35 S0.81 q0.42 c0.57 y0.43 k0.34 s0.91 t0.15 a0.41 r0.00 l0.00 e1.61
+ZL2 r>a:2.69x y>q:1.53x s>a:4.16c l>k:2.73i n>q:0.32i y>a:0.20Vc n>C:1.72x n>o:1.55x l>q:0.41i r>q:0.31i n>S:1.78x y>S:0.60c r>S:1.70x y>l:1.53x
+   rows, vowel starts: y: o0.92 q1.53 C0.75 S0.60 d1.11 a0.20 l1.53 y0.62 k1.10 s0.80 t0.86 r1.46 c1.04 | n: o1.55 q0.32 C1.72 S1.78 d0.79 a0.47 l0.07 y1.14 k0.11 s0.34 t0.11 r0.20 c1.62 | l: o1.03 q0.41 C1.49 S1.58 d1.04 a0.70 l0.67 y0.77 k2.73 s0.72 t1.05 r0.93 c0.68 | r: o1.28 q0.31 C1.38 S1.70 d0.35 a2.69 l0.17 y0.89 k0.30 s0.27 t0.20 r0.07 c0.85 | s: o1.02 q0.22 C0.73 S0.88 d0.25 a4.16 l0.27 y0.69 k0.00 s0.37 t0.31 r0.00 c0.40 | d: o1.09 q1.30 C0.56 S0.58 d0.18 a1.82 l1.43 y1.84 k0.28 s0.90 t0.00 r0.00 c1.47 | o: o0.51 q0.56 C0.49 S0.10 d1.09 a0.58 l3.56 y1.40 k2.24 s0.64 t2.04 r5.41 c5.20 | m: o0.35 q0.16 C0.46 S0.19 d0.18 a0.20 l0.22 y0.15 k0.14 s0.23 t0.00 r0.00 c0.00
+ZL3 r>a:2.76x y>q:1.71x s>a:3.54c l>k:2.76i y>a:0.21Vc o>l:3.35x n>C:1.65x r>q:0.41i n>o:1.40x n>l:0.26i o>r:3.75x n>S:1.61x n>q:0.58i n>k:0.13i
+   rows, vowel starts: y: o0.97 q1.71 C0.87 a0.21 S0.68 l1.37 d0.93 k0.88 y0.48 r1.53 t0.88 s0.59 p0.50 c1.05 | n: o1.40 q0.58 C1.65 a1.09 S1.61 l0.26 d0.51 k0.13 y1.01 r0.06 t0.29 s0.20 p0.16 c1.50 | r: o1.19 q0.41 C1.15 a2.76 S1.31 l0.44 d0.27 k0.50 y0.74 r0.48 t0.32 s0.31 p0.18 c0.75 | l: o0.87 q0.64 C1.28 a0.63 S1.44 l1.30 d1.00 k2.76 y0.43 r1.36 t1.16 s0.55 p0.27 c0.64 | o: o0.39 q0.55 C0.35 a0.92 S0.42 l3.35 d1.64 k1.94 y0.42 r3.75 t0.64 s1.58 p0.71 c1.76 | s: o1.16 q0.39 C0.50 a3.54 S0.84 l0.74 d0.00 k0.25 y0.73 r0.00 t0.00 s0.22 p0.00 c0.65 | d: o0.86 q1.38 C0.85 a1.30 S1.04 l1.41 d0.69 k0.47 y0.90 r1.12 t0.18 s0.41 p0.28 c0.00 | m: o0.30 q0.17 C0.49 a0.04 S0.44 l0.05 d0.34 k0.00 y0.15 r0.00 t0.00 s0.17 p0.00 c0.00
+same table in real verse, true vowels, in-in seen/expected by end vowel

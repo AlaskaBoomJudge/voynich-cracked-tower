@@ -1,0 +1,60 @@
+ZL scribe 1                        | 517 on 27 sheets | MAIN 0.46 (0.16 to 1.64) | off 0.44 (-0.16 to 1.64) bits 0.026 of 0.059 | raw 0.46 (0.11 to 0.85) bits 0.069 of 0.151 | line ends off 0.24 (-0.35 to 1.11) raw 0.12 (-0.05 to 0.30)
+ZL scribe 2                        | 160 on 10 sheets | MAIN 0.11 (-0.15 to 0.65) | off -0.17 (-0.62 to 0.65) bits -0.033 of 0.200 | raw 0.11 (-0.16 to 0.49) bits 0.038 of 0.340 | line ends off 0.28 (0.06 to 0.80) raw 0.12 (-0.08 to 0.32)
+ZL scribe 3                        | 23 on 2 sheets | MAIN 0.83 (0.15 to 1.63) | off 0.83 (0.15 to 1.63) bits 0.175 of 0.210 | raw -9.88 (-9.88 to 0.15) bits -0.054 of 0.005 | line ends off 0.03 (-0.13 to 0.16) raw 2.50 (-1.92 to 2.50)
+ZL scribe 23                       | 183 on 12 sheets | MAIN 0.03 (-0.15 to 0.81) | off -0.01 (-0.39 to 0.81) bits -0.001 of 0.177 | raw 0.03 (-0.24 to 0.33) bits 0.008 of 0.276 | line ends off 0.32 (0.04 to 0.73) raw 0.23 (0.08 to 0.38)
+ZL scribe 123                      | 700 on 39 sheets | MAIN 0.22 (0.04 to 0.50) | off 0.04 (-0.38 to 0.49) bits 0.003 of 0.080 | raw 0.22 (0.04 to 0.42) bits 0.043 of 0.197 | line ends off 0.37 (0.05 to 0.82) raw 0.13 (-0.00 to 0.26)
+  checks, scribe 1
+  place matched only (first rule)  | 517 on 27 sheets | MAIN 0.25 (0.09 to 0.54) | off 0.23 (-0.06 to 0.54) bits 0.026 of 0.113 | raw 0.25 (0.06 to 0.42) bits 0.069 of 0.280 | line ends off 0.13 (-0.16 to 0.43) raw 0.06 (-0.03 to 0.15)
+  without paragraph top lines      | 424 on 27 sheets | MAIN 0.65 (0.12 to 3.71) | off 0.65 (-0.47 to 3.71) bits 0.028 of 0.043 | raw 0.46 (0.10 to 0.96) bits 0.072 of 0.157 | line ends off 0.20 (-1.00 to 1.60) raw 0.03 (-0.23 to 0.26)
+  certain spaces only              | 517 on 27 sheets | MAIN 0.57 (0.22 to 2.37) | off 0.54 (-0.03 to 2.37) bits 0.024 of 0.045 | raw 0.57 (0.08 to 1.16) bits 0.062 of 0.109 | line ends off 0.43 (-0.39 to 1.71) raw 0.16 (-0.09 to 0.42)
+  all front signs taken off        | 517 on 27 sheets | MAIN 0.46 (0.15 to 1.29) | off 0.33 (-0.22 to 1.29) bits 0.021 of 0.064 | raw 0.46 (0.10 to 0.85) bits 0.069 of 0.151 | line ends off 0.15 (-0.47 to 1.01) raw 0.12 (-0.05 to 0.31)
+  words of 3+ signs                | 336 on 27 sheets | MAIN 0.17 (-0.14 to 14.26) | off -0.54 (-7.97 to 14.26) bits -0.010 of 0.019 | raw 0.17 (-0.36 to 0.53) bits 0.017 of 0.100 | line ends off 1.72 (-22.49 to 13.13) raw 0.37 (0.04 to 0.92)
+   any tie at drawings, off: 0.241 bits, shuffled within page 0.247 +- 0.019, share of shuffles as high 0.612
+   any tie at drawings, raw: 0.209 bits, shuffled within page 0.192 +- 0.017, share of shuffles as high 0.148
+   by width (median word widths), mean tie bits off / raw, n
+     space      -9 to  0.1: 0.137 +- 0.016 / 0.329 +- 0.022, 1439
+     space     0.1 to  0.2: 0.108 +- 0.011 / 0.216 +- 0.015, 1693
+     space     0.2 to  0.3: 0.049 +- 0.020 / 0.126 +- 0.026, 591
+     space     0.3 to    9: -0.004 +- 0.046 / 0.228 +- 0.051, 81
+     drawing    -9 to  0.5: 0.158 +- 0.060 / 0.281 +- 0.105, 60
+     drawing   0.5 to    1: -0.047 +- 0.040 / 0.028 +- 0.039, 169
+     drawing     1 to    2: 0.031 +- 0.047 / 0.070 +- 0.044, 121
+     drawing     2 to   99: 0.124 +- 0.061 / 0.034 +- 0.072, 55
+  checks, scribe 23
+  place matched only (first rule)  | 183 on 12 sheets | MAIN 0.02 (-0.12 to 0.56) | off -0.01 (-0.36 to 0.56) bits -0.001 of 0.215 | raw 0.02 (-0.14 to 0.16) bits 0.008 of 0.481 | line ends off 0.26 (0.02 to 0.53) raw 0.13 (0.05 to 0.22)
+  without paragraph top lines      | 152 on 11 sheets | MAIN -0.09 (-0.45 to 0.34) | off -0.09 (-0.55 to 0.34) bits -0.019 of 0.200 | raw -0.13 (-0.60 to 0.15) bits -0.036 of 0.264 | line ends off 0.28 (0.04 to 0.72) raw 0.29 (0.10 to 0.59)
+  certain spaces only              | 183 on 12 sheets | MAIN 0.10 (-0.20 to 0.67) | off -0.01 (-0.41 to 0.67) bits -0.001 of 0.172 | raw 0.10 (-0.24 to 0.51) bits 0.021 of 0.222 | line ends off 0.32 (0.03 to 0.78) raw 0.29 (0.11 to 0.52)
+  all front signs taken off        | 183 on 12 sheets | MAIN 0.03 (-0.16 to 0.78) | off 0.02 (-0.31 to 0.78) bits 0.005 of 0.204 | raw 0.03 (-0.26 to 0.33) bits 0.008 of 0.276 | line ends off 0.26 (0.01 to 0.61) raw 0.23 (0.09 to 0.39)
+  words of 3+ signs                | 126 on 12 sheets | MAIN -0.08 (-0.33 to 0.25) | off -0.34 (-0.71 to 0.25) bits -0.067 of 0.196 | raw -0.08 (-0.46 to 0.12) bits -0.016 of 0.203 | line ends off 0.17 (-0.22 to 0.42) raw 0.09 (-0.29 to 0.36)
+   any tie at drawings, off: 0.478 bits, shuffled within page 0.441 +- 0.041, share of shuffles as high 0.180
+   any tie at drawings, raw: 0.488 bits, shuffled within page 0.371 +- 0.040, share of shuffles as high 0.000
+   by width (median word widths), mean tie bits off / raw, n
+     space      -9 to  0.1: 0.257 +- 0.019 / 0.612 +- 0.026, 940
+     space     0.1 to  0.2: 0.175 +- 0.017 / 0.472 +- 0.023, 866
+     space     0.2 to  0.3: 0.174 +- 0.023 / 0.314 +- 0.032, 452
+     space     0.3 to    9: 0.061 +- 0.058 / 0.231 +- 0.080, 75
+     drawing    -9 to  0.5: 0.220 +- 0.185 / 0.229 +- 0.239, 16
+     drawing   0.5 to    1: -0.110 +- 0.106 / -0.216 +- 0.151, 33
+     drawing     1 to    2: -0.040 +- 0.088 / 0.022 +- 0.103, 33
+     drawing     2 to   99: -0.005 +- 0.079 / 0.060 +- 0.086, 54
+IT scribe 1                        | 544 on 27 sheets | MAIN 0.58 (0.20 to 6.65) | off 0.00 (-6.13 to 6.65) bits 0.000 of 0.021 | raw 0.58 (0.18 to 1.06) bits 0.075 of 0.128 | line ends off 0.95 (-10.66 to 8.45) raw 0.33 (0.08 to 0.62)
+IT scribe 2                        | 158 on 10 sheets | MAIN 0.23 (0.01 to 1.13) | off 0.02 (-0.26 to 1.13) bits 0.003 of 0.184 | raw 0.23 (-0.04 to 0.60) bits 0.073 of 0.320 | line ends off 0.34 (0.02 to 0.88) raw 0.04 (-0.18 to 0.24)
+IT scribe 3                        | 25 on 3 sheets | MAIN 0.60 (-5.39 to 0.60) | off 0.60 (-23.55 to 0.60) bits 0.048 of 0.080 | raw -0.75 (-5.39 to 0.16) bits -0.130 of 0.172 | line ends off -1.13 (-4.80 to 0.11) raw -0.23 (-0.92 to 1.53)
+IT scribe 23                       | 183 on 13 sheets | MAIN 0.10 (-0.09 to 0.70) | off 0.02 (-0.20 to 0.70) bits 0.004 of 0.194 | raw 0.10 (-0.13 to 0.44) bits 0.029 of 0.284 | line ends off 0.19 (-0.23 to 0.59) raw 0.18 (0.01 to 0.34)
+IT scribe 123                      | 727 on 40 sheets | MAIN 0.30 (0.09 to 0.94) | off -0.36 (-1.93 to 0.94) bits -0.015 of 0.042 | raw 0.30 (0.09 to 0.55) bits 0.056 of 0.185 | line ends off 0.60 (-0.23 to 3.40) raw 0.21 (0.06 to 0.39)
+  checks, scribe 1
+  place matched only (first rule)  | 544 on 27 sheets | MAIN 0.33 (0.10 to 0.58) | off 0.00 (-0.45 to 0.43) bits 0.000 of 0.088 | raw 0.33 (0.10 to 0.57) bits 0.075 of 0.227 | line ends off 0.23 (-0.17 to 0.61) raw 0.18 (0.04 to 0.34)
+  without paragraph top lines      | 446 on 27 sheets | MAIN 0.56 (0.08 to 1.91) | off 0.05 (-1.57 to 1.91) bits 0.002 of 0.040 | raw 0.56 (0.07 to 1.07) bits 0.071 of 0.128 | line ends off 0.64 (-0.78 to 3.00) raw 0.28 (-0.06 to 0.64)
+  certain spaces only              | 544 on 27 sheets | MAIN 0.58 (0.17 to 6.45) | off 0.00 (-5.49 to 6.45) bits 0.000 of 0.021 | raw 0.58 (0.17 to 1.04) bits 0.075 of 0.128 | line ends off 0.95 (-12.11 to 5.13) raw 0.33 (0.07 to 0.63)
+  all front signs taken off        | 544 on 27 sheets | MAIN 0.58 (0.17 to 4.14) | off -0.07 (-7.79 to 4.14) bits -0.002 of 0.022 | raw 0.58 (0.17 to 1.04) bits 0.075 of 0.128 | line ends off 0.81 (-10.08 to 4.01) raw 0.33 (0.07 to 0.63)
+  words of 3+ signs                | 350 on 26 sheets | MAIN 0.12 (-0.20 to 20.89) | off -4.46 (-18.03 to 20.89) bits -0.024 of 0.005 | raw 0.12 (-0.45 to 0.73) bits 0.010 of 0.081 | line ends off 7.05 (-34.09 to 21.64) raw 0.65 (0.14 to 1.55)
+   any tie at drawings, off: 0.226 bits, shuffled within page 0.232 +- 0.018, share of shuffles as high 0.576
+   any tie at drawings, raw: 0.197 bits, shuffled within page 0.174 +- 0.017, share of shuffles as high 0.078
+  checks, scribe 23
+  place matched only (first rule)  | 183 on 13 sheets | MAIN 0.06 (-0.07 to 0.61) | off 0.02 (-0.28 to 0.61) bits 0.004 of 0.180 | raw 0.06 (-0.10 to 0.26) bits 0.029 of 0.457 | line ends off 0.20 (-0.26 to 0.53) raw 0.11 (0.02 to 0.21)
+  without paragraph top lines      | 150 on 10 sheets | MAIN -0.03 (-0.38 to 0.34) | off -0.10 (-0.54 to 0.31) bits -0.019 of 0.200 | raw -0.03 (-0.39 to 0.30) bits -0.009 of 0.278 | line ends off 0.42 (0.10 to 0.92) raw 0.29 (0.11 to 0.53)
+  certain spaces only              | 183 on 13 sheets | MAIN 0.10 (-0.10 to 0.89) | off 0.02 (-0.23 to 0.89) bits 0.004 of 0.194 | raw 0.10 (-0.15 to 0.46) bits 0.029 of 0.284 | line ends off 0.19 (-0.21 to 0.53) raw 0.18 (0.02 to 0.35)
+  all front signs taken off        | 183 on 13 sheets | MAIN 0.10 (-0.10 to 0.73) | off 0.03 (-0.18 to 0.73) bits 0.006 of 0.207 | raw 0.10 (-0.15 to 0.46) bits 0.029 of 0.284 | line ends off 0.13 (-0.26 to 0.46) raw 0.18 (0.02 to 0.35)
+  words of 3+ signs                | 128 on 13 sheets | MAIN -0.04 (-0.34 to 1.42) | off -0.12 (-0.79 to 1.42) bits -0.023 of 0.184 | raw -0.04 (-0.35 to 0.29) bits -0.009 of 0.214 | line ends off 0.07 (-0.53 to 0.40) raw 0.08 (-0.22 to 0.40)
+   any tie at drawings, off: 0.504 bits, shuffled within page 0.491 +- 0.044, share of shuffles as high 0.366
+   any tie at drawings, raw: 0.518 bits, shuffled within page 0.406 +- 0.040, share of shuffles as high 0.002

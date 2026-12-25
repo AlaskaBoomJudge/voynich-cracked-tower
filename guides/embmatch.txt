@@ -1,0 +1,41 @@
+tuning on Pliny 21-25, guide other authors
+  cosine          d 10 w 0.35: 1 of 61
+  cosine          d 10 w 1.0: 1 of 61
+  cosine          d 25 w 0.35: 2 of 61
+  cosine          d 25 w 1.0: 1 of 61
+  cosine          d 60 w 0.35: 1 of 61
+  cosine          d 60 w 1.0: 1 of 61
+  dot product     d 10 w 0.35: 1 of 61
+  dot product     d 10 w 1.0: 1 of 61
+  dot product     d 25 w 0.35: 1 of 61
+  dot product     d 25 w 1.0: 0 of 61
+  dot product     d 60 w 0.35: 0 of 61
+  dot product     d 60 w 1.0: 0 of 61
+  L2 (Euclid)     d 10 w 0.35: 2 of 61
+  L2 (Euclid)     d 10 w 1.0: 3 of 61
+  L2 (Euclid)     d 25 w 0.35: 3 of 61
+  L2 (Euclid)     d 25 w 1.0: 2 of 61
+  L2 (Euclid)     d 60 w 0.35: 4 of 61
+  L2 (Euclid)     d 60 w 1.0: 2 of 61
+  L1 (Manhattan)  d 10 w 0.35: 1 of 61
+  L1 (Manhattan)  d 10 w 1.0: 1 of 61
+  L1 (Manhattan)  d 25 w 0.35: 2 of 61
+  L1 (Manhattan)  d 25 w 1.0: 2 of 61
+  L1 (Manhattan)  d 60 w 0.35: 1 of 61
+  L1 (Manhattan)  d 60 w 1.0: 1 of 61
+Columella from nature books  cosine          right 4 of 76
+Columella from nature books  dot product     right 1 of 76
+Columella from nature books  L2 (Euclid)     right 5 of 76
+Columella from nature books  L1 (Manhattan)  right 2 of 76
+Livy from nature books       cosine          right 3 of 64
+Livy from nature books       dot product     right 0 of 64
+Livy from nature books       L2 (Euclid)     right 0 of 64
+Livy from nature books       L1 (Manhattan)  right 1 of 64
+Italian from Latin           cosine          right 2 of 76 | right group (16, 7, 13) (got, luck, 99th)
+Italian from Latin           dot product     right 2 of 76 | right group (12, 8, 16) (got, luck, 99th)
+Italian from Latin           L2 (Euclid)     right 3 of 76 | right group (12, 9, 16) (got, luck, 99th)
+Italian from Latin           L1 (Manhattan)  right 0 of 76 | right group (7, 8, 14) (got, luck, 99th)
+German from Latin            cosine          right 3 of 78 | right group (10, 7, 13) (got, luck, 99th)
+German from Latin            dot product     right 4 of 78 | right group (22, 9, 17) (got, luck, 99th)
+German from Latin            L2 (Euclid)     right 3 of 78 | right group (8, 7, 14) (got, luck, 99th)
+German from Latin            L1 (Manhattan)  right 1 of 78 | right group (5, 7, 14) (got, luck, 99th)

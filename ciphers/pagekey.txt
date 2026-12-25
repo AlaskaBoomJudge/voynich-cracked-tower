@@ -1,0 +1,35 @@
+key changes every 250           latin    join 1  stretch 250:    59 repeats, luck    51.0, z   1.8 | stretch 1000:   195 repeats, luck   195.1, z  -0.0
+key changes every 250           latin    join 2  stretch 250:    75 repeats, luck    54.4, z   4.0 | stretch 1000:   232 repeats, luck   211.6, z   1.7
+same, letters shuffled, 250     latin    join 1  stretch 250:    42 repeats, luck    41.7, z   0.1 | stretch 1000:   183 repeats, luck   182.4, z   0.1
+key changes every 1000          latin    join 1  stretch 250:    83 repeats, luck    70.2, z   2.8 | stretch 1000:   328 repeats, luck   240.9, z   7.5
+key changes every 1000          latin    join 2  stretch 250:   137 repeats, luck    94.5, z   6.9 | stretch 1000:   393 repeats, luck   270.5, z   9.2
+same, letters shuffled, 1000    latin    join 1  stretch 250:    38 repeats, luck    44.8, z  -1.5 | stretch 1000:   185 repeats, luck   183.0, z   0.2
+fixed key                       latin    join 1  stretch 250:   101 repeats, luck    79.4, z   4.4 | stretch 1000:   385 repeats, luck   261.4, z  10.3
+key changes every 250           italian  join 1  stretch 250:    81 repeats, luck    67.6, z   3.1 | stretch 1000:   249 repeats, luck   195.8, z   4.7
+key changes every 250           italian  join 2  stretch 250:    80 repeats, luck    73.1, z   1.4 | stretch 1000:   253 repeats, luck   234.5, z   1.4
+same, letters shuffled, 250     italian  join 1  stretch 250:    30 repeats, luck    33.9, z  -0.9 | stretch 1000:   150 repeats, luck   155.8, z  -0.6
+key changes every 1000          italian  join 1  stretch 250:    96 repeats, luck    65.0, z   6.7 | stretch 1000:   325 repeats, luck   218.8, z   8.9
+key changes every 1000          italian  join 2  stretch 250:   108 repeats, luck    80.6, z   5.0 | stretch 1000:   419 repeats, luck   296.8, z   9.7
+same, letters shuffled, 1000    italian  join 1  stretch 250:    40 repeats, luck    51.1, z  -2.6 | stretch 1000:   166 repeats, luck   187.1, z  -1.9
+fixed key                       italian  join 1  stretch 250:    96 repeats, luck    69.8, z   5.1 | stretch 1000:   368 repeats, luck   252.3, z   9.3
+key changes every 250           german   join 1  stretch 250:    82 repeats, luck    70.8, z   2.3 | stretch 1000:   246 repeats, luck   196.3, z   4.1
+key changes every 250           german   join 2  stretch 250:    94 repeats, luck    77.5, z   3.0 | stretch 1000:   256 repeats, luck   239.6, z   1.3
+same, letters shuffled, 250     german   join 1  stretch 250:    34 repeats, luck    41.7, z  -1.8 | stretch 1000:   160 repeats, luck   170.7, z  -1.0
+key changes every 1000          german   join 1  stretch 250:   112 repeats, luck    84.2, z   5.7 | stretch 1000:   344 repeats, luck   231.3, z  10.0
+key changes every 1000          german   join 2  stretch 250:   151 repeats, luck   100.6, z   9.1 | stretch 1000:   560 repeats, luck   326.9, z  17.3
+same, letters shuffled, 1000    german   join 1  stretch 250:    42 repeats, luck    45.2, z  -0.7 | stretch 1000:   193 repeats, luck   184.5, z   0.8
+fixed key                       german   join 1  stretch 250:   188 repeats, luck   126.6, z   9.8 | stretch 1000:   614 repeats, luck   373.3, z  17.2
+look-alike, page kept           ZL       0       stretch 250:   278 repeats, luck   269.0, z   0.8 | stretch 1000:   745 repeats, luck   722.6, z   1.0
+look-alike, page kept           ZL       1       stretch 250:   236 repeats, luck   236.5, z  -0.1 | stretch 1000:   718 repeats, luck   730.5, z  -0.6
+look-alike, page kept           ZL       2       stretch 250:   259 repeats, luck   256.3, z   0.2 | stretch 1000:   781 repeats, luck   771.2, z   0.4
+recalls recent word             ZL       1       stretch 250:   331 repeats, luck   330.3, z   0.0 | stretch 1000:   934 repeats, luck   902.0, z   1.1
+recalls recent word             ZL       2       stretch 250:   297 repeats, luck   284.7, z   1.1 | stretch 1000:   780 repeats, luck   759.1, z   0.9
+recalls recent word             ZL       3       stretch 250:   324 repeats, luck   318.3, z   0.5 | stretch 1000:   857 repeats, luck   825.6, z   1.3
+look-alike, page kept           IT       0       stretch 250:   292 repeats, luck   272.6, z   1.7 | stretch 1000:   732 repeats, luck   713.2, z   0.8
+look-alike, page kept           IT       1       stretch 250:   268 repeats, luck   250.7, z   1.6 | stretch 1000:   741 repeats, luck   699.7, z   2.1
+look-alike, page kept           IT       2       stretch 250:   274 repeats, luck   256.1, z   1.6 | stretch 1000:   791 repeats, luck   736.7, z   2.5
+recalls recent word             IT       1       stretch 250:   268 repeats, luck   262.5, z   0.5 | stretch 1000:   780 repeats, luck   753.4, z   1.0
+recalls recent word             IT       2       stretch 250:   282 repeats, luck   281.4, z   0.1 | stretch 1000:   839 repeats, luck   763.8, z   3.1
+recalls recent word             IT       3       stretch 250:   244 repeats, luck   248.1, z  -0.4 | stretch 1000:   734 repeats, luck   707.7, z   1.1
+self-copying                    1                stretch 250:   326 repeats, luck   253.6, z   7.6 | stretch 1000:   588 repeats, luck   430.9, z   9.3
+self-copying                    2                stretch 250:   266 repeats, luck   225.5, z   4.1 | stretch 1000:   791 repeats, luck   702.6, z   4.1

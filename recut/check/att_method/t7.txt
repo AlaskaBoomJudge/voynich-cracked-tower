@@ -1,0 +1,32 @@
+V4135                        2: 0.288 (single swaps 0.160 to 0.414, n 16, 1.6% changed)
+V4135 true page order        2: 0.195 (single swaps 0.090 to 0.317, n 16, 1.8% changed)
+Brussels                     2: 0.372 (single swaps 0.283 to 0.440, n 8, 3.1% changed)
+Voynich ZL 1                 2: 0.052 (single swaps 0.015 to 0.074, n 8, 16.8% changed) | far1: 0.163 (single swaps 0.153 to 0.185, n 4, 22.8% changed) | far2: 0.120 (single swaps 0.079 to 0.155, n 4, 3.4% changed)
+Voynich IT 1                 2: 0.054 (single swaps 0.018 to 0.071, n 8, 17.5% changed) | far1: 0.128 (single swaps 0.118 to 0.150, n 4, 22.5% changed) | far2: 0.136 (single swaps 0.113 to 0.183, n 4, 3.6% changed)
+seam of V4135, 21            2: 0.036 (single swaps -0.144 to 0.189, n 8, 1.3% changed)
+seam of V4135, 22            2: 0.019 (single swaps -0.051 to 0.164, n 8, 1.3% changed)
+seam of V4135, 23            2: -0.019 (single swaps -0.099 to 0.045, n 8, 1.4% changed)
+messy Egerton, damage 2      2: 0.537 (single swaps 0.515 to 0.575, n 4, 3.8% changed)
+messy Egerton, damage 3      2: 0.463 (single swaps 0.430 to 0.506, n 4, 3.4% changed)
+messy Scot, damage 2         2: 0.160 (single swaps 0.080 to 0.189, n 4, 3.4% changed)
+messy Scot, damage 3         2: 0.325 (single swaps 0.289 to 0.346, n 4, 3.0% changed)
+messy Torrella, damage 2     2: 0.377 (single swaps 0.359 to 0.400, n 4, 3.8% changed)
+messy Torrella, damage 3     2: 0.303 (single swaps 0.248 to 0.330, n 4, 3.8% changed)
+messy Bacon, damage 2        2: 0.259 (single swaps 0.204 to 0.298, n 4, 3.8% changed)
+messy Bacon, damage 3        2: 0.213 (single swaps 0.198 to 0.229, n 4, 3.8% changed)
+seam of Voynich ZL 23, 31    2: 0.014 (single swaps 0.001 to 0.018, n 4, 28.3% changed) | far1: 0.155 (single swaps 0.148 to 0.161, n 4, 27.2% changed) | far2: 0.089 (single swaps 0.081 to 0.099, n 4, 5.1% changed)
+seam of Voynich ZL 23, 32    2: -0.017 (single swaps -0.024 to -0.013, n 4, 28.1% changed) | far1: 0.174 (single swaps 0.169 to 0.182, n 4, 27.0% changed) | far2: 0.001 (single swaps -0.017 to 0.017, n 4, 5.4% changed)
+seam of Voynich ZL 1, 31     2: 0.004 (single swaps -0.018 to 0.014, n 4, 16.8% changed) | far1: 0.193 (single swaps 0.189 to 0.198, n 4, 24.5% changed) | far2: 0.020 (single swaps -0.004 to 0.033, n 4, 3.8% changed)
+seam of Voynich ZL 1, 32     2: 0.009 (single swaps -0.005 to 0.027, n 4, 16.9% changed) | far1: 0.190 (single swaps 0.176 to 0.206, n 4, 25.8% changed) | far2: -0.031 (single swaps -0.086 to 0.001, n 4, 3.6% changed)
+seam of Voynich IT 23, 31    2: 0.017 (single swaps 0.007 to 0.024, n 4, 29.3% changed) | far1: 0.158 (single swaps 0.147 to 0.174, n 4, 26.8% changed) | far2: 0.031 (single swaps -0.036 to 0.102, n 4, 5.0% changed)
+seam of Voynich IT 23, 32    2: 0.004 (single swaps -0.007 to 0.019, n 4, 28.6% changed) | far1: 0.136 (single swaps 0.131 to 0.143, n 4, 27.1% changed) | far2: -0.002 (single swaps -0.038 to 0.026, n 4, 4.7% changed)
+seam of Voynich IT 1, 31     2: -0.005 (single swaps -0.026 to 0.017, n 4, 16.3% changed) | far1: 0.142 (single swaps 0.133 to 0.153, n 4, 25.6% changed) | far2: -0.005 (single swaps -0.092 to 0.049, n 4, 3.9% changed)
+seam of Voynich IT 1, 32     2: 0.031 (single swaps -0.005 to 0.057, n 4, 16.5% changed) | far1: 0.229 (single swaps 0.212 to 0.253, n 4, 24.6% changed) | far2: 0.013 (single swaps -0.022 to 0.082, n 4, 3.3% changed)
+table 2^19 Voynich ZL 23  10.33 bits a word, order 0.258, seam 0.244 = 94%
+table 2^19 V4135          17.40 bits a word, order 0.224, seam 0.319 = 143%
+table 2^19 Egerton        12.74 bits a word, order 0.691, seam 0.193 = 28%
+table 2^19 Torrella       14.34 bits a word, order 0.352, seam 0.135 = 38%
+table 2^21 Voynich ZL 23  10.31 bits a word, order 0.254, seam 0.243 = 96%
+table 2^21 V4135          17.20 bits a word, order 0.262, seam 0.327 = 125%
+table 2^21 Egerton        12.45 bits a word, order 0.798, seam 0.198 = 25%
+table 2^21 Torrella       14.09 bits a word, order 0.417, seam 0.130 = 31%

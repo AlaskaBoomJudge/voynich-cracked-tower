@@ -1,0 +1,28 @@
+
+hidden German, guides ['Latin', 'English', 'Spanish', 'Finnish']
+  misspelled by spelling: 112 true pairs, 21 other, 133 joins: und unsd; hda da; ddie die; deh der; zuu zu; sge sie; eo er; das dcas; nqicht nicht; ifst ist; iar ihr; ager aber; den dgn dem fem; sprnch sprach
+  misspelled by company: 81 true pairs, 92 other, 173 joins: und unsd; hda da wenn fenn; ddie die speine seine ihrte ihre; deh der seiner; zuu zu; sge sie riele; eo er; das dcas; nqicht nicht; ifst ist seit sei; iar ihr; ager aber; den dgn dem fem seinenq seinen eineem ihren seinem mdeinen cseinem; sprnch sprach sprachen sprachenr
+  made-up words by company: 75 true pairs, 91 other
+  clean by company: 68 joins: ihm ihnen; euch dir; uon mit uor bei; dem diesen; ein eine; ihn dich; seine ihre deine; menschen herrn; sage will; hin hinaus; seinen meinen; uater bruder auge; en e; iunger mutter kinder
+  clean                                evened 55% (luck 10, 99th 18), 83 words | plain 51% (luck 12, 99th 20), 83 words
+  misspelled                           evened 28% (luck 7, 99th 12), 83 words | plain 29% (luck 10, 99th 15), 83 words
+  misspelled, combined by spelling     evened 60% (luck 12, 99th 20), 83 words | plain 64% (luck 14, 99th 23), 83 words
+  misspelled, combined by company      evened 58% (luck 13, 99th 24), 83 words | plain 57% (luck 14, 99th 25), 83 words
+  misspelled, random words combined    evened 8% (luck 8, 99th 12), 83 words | plain 13% (luck 11, 99th 16), 83 words
+  made-up second words                 evened 25% (luck 8, 99th 12), 83 words | plain 29% (luck 9, 99th 14), 83 words
+  made-up, combined by company         evened 48% (luck 10, 99th 21), 83 words | plain 51% (luck 12, 99th 23), 83 words
+  clean, combined by company           evened 49% (luck 10, 99th 19), 83 words | plain 51% (luck 12, 99th 22), 83 words
+
+hidden Italian, guides ['Latin', 'English', 'Spanish', 'Finnish']
+  misspelled by spelling: 111 true pairs, 20 other, 131 joins: es e; il hil; dif di; hhe che; g a; la lua; nono non; i qi pi ai dai; fsi si; gli ggi; ing in; per pger; gesn gesu; lore loro
+  misspelled by company: 92 true pairs, 71 other, 163 joins: es e allora; il hil; dif di; hhe che; g a; la lua dellar alqla alla neflla; nono non; i qi pi ai; fsi si; gli ggi; ing in; per pger; gesn gesu bpietro; lore loro
+  made-up words by company: 87 true pairs, 72 other
+  clean by company: 90 joins: i dai; si furono; un quell; del nel dal; perche poiche percio; con tra; le nelle; dei nei; figlio padrone; uomo altra altro; discepoli serui angeli; suoi sommi tuoi; della alla; suo tuo mio uostro
+  clean                                evened 42% (luck 9, 99th 17), 89 words | plain 45% (luck 11, 99th 18), 89 words
+  misspelled                           evened 23% (luck 7, 99th 11), 89 words | plain 29% (luck 9, 99th 14), 89 words
+  misspelled, combined by spelling     evened 42% (luck 14, 99th 23), 89 words | plain 44% (luck 15, 99th 24), 89 words
+  misspelled, combined by company      evened 34% (luck 12, 99th 21), 89 words | plain 37% (luck 13, 99th 22), 89 words
+  misspelled, random words combined    evened 15% (luck 9, 99th 14), 89 words | plain 17% (luck 11, 99th 16), 89 words
+  made-up second words                 evened 16% (luck 6, 99th 10), 89 words | plain 21% (luck 9, 99th 14), 89 words
+  made-up, combined by company         evened 39% (luck 11, 99th 20), 89 words | plain 37% (luck 15, 99th 24), 89 words
+  clean, combined by company           evened 36% (luck 10, 99th 18), 89 words | plain 39% (luck 13, 99th 21), 89 words

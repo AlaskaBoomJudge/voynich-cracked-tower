@@ -1,0 +1,18 @@
+joined False pages with eligible restart 82
+paragraph initial 0 resume 199 Counter({'o': 99, 'y': 79, 'qo': 21}) hands Counter({'1': 107, '2': 55, '5': 22, '3': 12, '4': 3})
+exceptions []
+paragraph initial 0 line 365 Counter({'qo': 130, 'bare': 99, 'o': 75, 'y': 61}) hands Counter({'1': 231, '2': 105, '5': 20, '3': 6, '4': 3})
+paragraph initial 0 interior 1740 Counter({'qo': 603, 'o': 587, 'bare': 415, 'y': 135}) hands Counter({'1': 871, '2': 678, '5': 126, '3': 50, '4': 15})
+paragraph initial 1 resume 44 Counter({'o': 32, 'y': 9, 'bare': 2, 'qo': 1}) hands Counter({'1': 27, '2': 10, '5': 4, '3': 3})
+exceptions [['f28v', '7', '1', 1, 2, 1, 'resume', 'tco', 'bare'], ['f40r', '8', '2', 1, 2, 1, 'resume', 'kcheo', 'bare']]
+paragraph initial 1 line 144 Counter({'bare': 134, 'qo': 6, 'o': 4}) hands Counter({'1': 97, '2': 31, '5': 9, '3': 5, '4': 2})
+paragraph initial 1 interior 364 Counter({'o': 141, 'qo': 99, 'bare': 85, 'y': 39}) hands Counter({'1': 209, '2': 97, '5': 29, '3': 21, '4': 8})
+joined True pages with eligible restart 83
+paragraph initial 0 resume 200 Counter({'o': 99, 'y': 80, 'qo': 21}) hands Counter({'1': 109, '2': 54, '5': 22, '3': 12, '4': 3})
+exceptions []
+paragraph initial 0 line 370 Counter({'qo': 132, 'bare': 99, 'o': 78, 'y': 61}) hands Counter({'1': 236, '2': 105, '5': 20, '3': 6, '4': 3})
+paragraph initial 0 interior 1668 Counter({'qo': 606, 'o': 593, 'bare': 327, 'y': 142}) hands Counter({'1': 831, '2': 652, '5': 123, '3': 47, '4': 15})
+paragraph initial 1 resume 44 Counter({'o': 32, 'y': 9, 'bare': 2, 'qo': 1}) hands Counter({'1': 27, '2': 10, '5': 4, '3': 3})
+exceptions [['f28v', '7', '1', 1, 2, 1, 'resume', 'tco', 'bare'], ['f40r', '8', '2', 1, 2, 1, 'resume', 'kcheo', 'bare']]
+paragraph initial 1 line 146 Counter({'bare': 136, 'qo': 6, 'o': 4}) hands Counter({'1': 99, '2': 31, '5': 9, '3': 5, '4': 2})
+paragraph initial 1 interior 347 Counter({'o': 142, 'qo': 98, 'bare': 67, 'y': 40}) hands Counter({'1': 200, '2': 91, '5': 28, '3': 20, '4': 8})

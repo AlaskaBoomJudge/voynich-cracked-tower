@@ -1,0 +1,18 @@
+Columella          as is                            ruler +1.38 (gain +135, own 98 per 1000 pairs) | searches agree 0.61, halves agree 0.34
+Columella          2 spellings, 300 words           ruler -0.66 (gain -31, own 46 per 1000 pairs) | searches agree 0.35, halves agree 0.03
+Columella          3 spellings, 300 words           ruler -2.30 (gain -57, own 25 per 1000 pairs) | searches agree 0.31, halves agree 0.05
+Columella          5 spellings, 300 words           ruler -9.90 (gain -84, own 8 per 1000 pairs) | searches agree 0.27, halves agree 0.00
+Columella          a third of words out of order    ruler -8.38 (gain -69, own 8 per 1000 pairs) | searches agree 0.30, halves agree 0.04
+Columella          two thirds out of order          ruler +5.84 (gain -85, own -14 per 1000 pairs) | searches agree 0.27, halves agree 0.01
+German gospels     as is                            ruler +0.40 (gain +107, own 266 per 1000 pairs) | searches agree 0.39, halves agree 0.11
+German gospels     2 spellings, 300 words           ruler +0.18 (gain +28, own 151 per 1000 pairs) | searches agree 0.29, halves agree 0.03
+German gospels     3 spellings, 300 words           ruler -0.25 (gain -23, own 93 per 1000 pairs) | searches agree 0.26, halves agree 0.02
+German gospels     5 spellings, 300 words           ruler -0.78 (gain -41, own 53 per 1000 pairs) | searches agree 0.31, halves agree 0.03
+German gospels     a third of words out of order    ruler -0.77 (gain -29, own 38 per 1000 pairs) | searches agree 0.30, halves agree 0.03
+German gospels     two thirds out of order          ruler +2.05 (gain -54, own -26 per 1000 pairs) | searches agree 0.27, halves agree 0.01
+Hungarian gospels  as is                            ruler +0.60 (gain +194, own 324 per 1000 pairs) | searches agree 0.43, halves agree 0.13
+Hungarian gospels  2 spellings, 300 words           ruler +0.56 (gain +116, own 208 per 1000 pairs) | searches agree 0.36, halves agree 0.02
+Hungarian gospels  3 spellings, 300 words           ruler +0.50 (gain +75, own 150 per 1000 pairs) | searches agree 0.44, halves agree 0.11
+Hungarian gospels  5 spellings, 300 words           ruler +0.54 (gain +56, own 104 per 1000 pairs) | searches agree 0.33, halves agree 0.07
+Hungarian gospels  a third of words out of order    ruler -0.16 (gain -8, own 51 per 1000 pairs) | searches agree 0.29, halves agree 0.01
+Hungarian gospels  two thirds out of order          ruler +2.09 (gain -53, own -25 per 1000 pairs) | searches agree 0.26, halves agree 0.00

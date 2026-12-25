@@ -1,0 +1,20 @@
+
+## scribe1 plants v jars | trained on all, on Voynich-like only, on real books only: shift [0.93, 0.95, 1.0] subject [0.28, 0.21, 0.06]
+  star list base, truth NEITHER : 'shift present' at .8 in 0.08, 'subject present' at .8 in 0.04 (n 166)
+  star list base, truth SUBJECT : 'shift present' at .8 in 0.08, 'subject present' at .8 in 0.52 (n 166)
+  star list base, truth SHIFT   : 'shift present' at .8 in 0.42, 'subject present' at .8 in 0.03 (n 166)
+  star list base, truth BOTH    : 'shift present' at .8 in 0.42, 'subject present' at .8 in 0.24 (n 166)
+  real sheets of this row shuffled, nothing planted: n 300, 'shift present' at .8 in 0.00, 'subject present' at .8 in 0.02; spelling middle 0.40, 95% 0.63 (Voynich 0.77); movement -0.04
+  real sheets of this row shuffled, topic words planted: n 300, 'shift present' at .8 in 0.00, 'subject present' at .8 in 0.87; spelling middle 0.21, 95% 0.39 (Voynich 0.77); movement 0.43
+  real sheets of this row shuffled, topic words planted, size like the Voynich's: n 300, 'shift present' at .8 in 0.00, 'subject present' at .8 in 0.96; spelling middle 0.22, 95% 0.43 (Voynich 0.77); movement 0.52
+  real sheets of this row shuffled, shift planted: n 300, 'shift present' at .8 in 0.08, 'subject present' at .8 in 0.02; spelling middle 0.59, 95% 0.75 (Voynich 0.77); movement 0.23
+
+## scribe2 plants v bathing | trained on all, on Voynich-like only, on real books only: shift [0.66, 0.62, 0.99] subject [0.7, 0.54, 0.51]
+  star list base, truth NEITHER : 'shift present' at .8 in 0.01, 'subject present' at .8 in 0.00 (n 166)
+  star list base, truth SUBJECT : 'shift present' at .8 in 0.10, 'subject present' at .8 in 0.40 (n 166)
+  star list base, truth SHIFT   : 'shift present' at .8 in 0.45, 'subject present' at .8 in 0.01 (n 166)
+  star list base, truth BOTH    : 'shift present' at .8 in 0.57, 'subject present' at .8 in 0.25 (n 166)
+  real sheets of this row shuffled, nothing planted: n 300, 'shift present' at .8 in 0.03, 'subject present' at .8 in 0.04; spelling middle 0.47, 95% 0.68 (Voynich 0.71); movement -0.08
+  real sheets of this row shuffled, topic words planted: n 300, 'shift present' at .8 in 0.02, 'subject present' at .8 in 0.99; spelling middle 0.23, 95% 0.46 (Voynich 0.71); movement 0.58
+  real sheets of this row shuffled, topic words planted, size like the Voynich's: n 300, 'shift present' at .8 in 0.04, 'subject present' at .8 in 1.00; spelling middle 0.23, 95% 0.44 (Voynich 0.71); movement 0.64
+  real sheets of this row shuffled, shift planted: n 300, 'shift present' at .8 in 0.44, 'subject present' at .8 in 0.04; spelling middle 0.64, 95% 0.79 (Voynich 0.71); movement 0.27

@@ -1,0 +1,772 @@
+[
+ {
+  "page": "f1v",
+  "leaf": 3,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f2r",
+  "leaf": 4,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f2v",
+  "leaf": 5,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f3r",
+  "leaf": 6,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f3v",
+  "leaf": 7,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f4r",
+  "leaf": 8,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f4v",
+  "leaf": 9,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f5r",
+  "leaf": 10,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f5v",
+  "leaf": 11,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f6r",
+  "leaf": 12,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f6v",
+  "leaf": 13,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f7r",
+  "leaf": 14,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f7v",
+  "leaf": 15,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f8r",
+  "leaf": 16,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f8v",
+  "leaf": 17,
+  "language": "A",
+  "hand": "1",
+  "quire": "A"
+ },
+ {
+  "page": "f9r",
+  "leaf": 18,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f9v",
+  "leaf": 19,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f10r",
+  "leaf": 20,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f10v",
+  "leaf": 21,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f11r",
+  "leaf": 22,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f11v",
+  "leaf": 23,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f13r",
+  "leaf": 24,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f13v",
+  "leaf": 25,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f14r",
+  "leaf": 26,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f14v",
+  "leaf": 27,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f15r",
+  "leaf": 28,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f15v",
+  "leaf": 29,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f16r",
+  "leaf": 30,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f16v",
+  "leaf": 31,
+  "language": "A",
+  "hand": "1",
+  "quire": "B"
+ },
+ {
+  "page": "f17r",
+  "leaf": 32,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f17v",
+  "leaf": 33,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f18r",
+  "leaf": 34,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f18v",
+  "leaf": 35,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f19r",
+  "leaf": 36,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f19v",
+  "leaf": 37,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f20r",
+  "leaf": 38,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f20v",
+  "leaf": 39,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f21r",
+  "leaf": 40,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f21v",
+  "leaf": 41,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f22r",
+  "leaf": 42,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f22v",
+  "leaf": 43,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f23r",
+  "leaf": 44,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f23v",
+  "leaf": 45,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f24r",
+  "leaf": 46,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f24v",
+  "leaf": 47,
+  "language": "A",
+  "hand": "1",
+  "quire": "C"
+ },
+ {
+  "page": "f25r",
+  "leaf": 48,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f25v",
+  "leaf": 49,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f26r",
+  "leaf": 50,
+  "language": "B",
+  "hand": "2",
+  "quire": "D"
+ },
+ {
+  "page": "f26v",
+  "leaf": 51,
+  "language": "B",
+  "hand": "2",
+  "quire": "D"
+ },
+ {
+  "page": "f27r",
+  "leaf": 52,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f27v",
+  "leaf": 53,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f28r",
+  "leaf": 54,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f28v",
+  "leaf": 55,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f29r",
+  "leaf": 56,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f29v",
+  "leaf": 57,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f30r",
+  "leaf": 58,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f30v",
+  "leaf": 59,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f31r",
+  "leaf": 60,
+  "language": "B",
+  "hand": "2",
+  "quire": "D"
+ },
+ {
+  "page": "f31v",
+  "leaf": 61,
+  "language": "B",
+  "hand": "2",
+  "quire": "D"
+ },
+ {
+  "page": "f32r",
+  "leaf": 62,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f32v",
+  "leaf": 63,
+  "language": "A",
+  "hand": "1",
+  "quire": "D"
+ },
+ {
+  "page": "f33r",
+  "leaf": 64,
+  "language": "B",
+  "hand": "2",
+  "quire": "E"
+ },
+ {
+  "page": "f33v",
+  "leaf": 65,
+  "language": "B",
+  "hand": "2",
+  "quire": "E"
+ },
+ {
+  "page": "f34r",
+  "leaf": 66,
+  "language": "B",
+  "hand": "2",
+  "quire": "E"
+ },
+ {
+  "page": "f34v",
+  "leaf": 67,
+  "language": "B",
+  "hand": "2",
+  "quire": "E"
+ },
+ {
+  "page": "f35r",
+  "leaf": 68,
+  "language": "A",
+  "hand": "1",
+  "quire": "E"
+ },
+ {
+  "page": "f35v",
+  "leaf": 69,
+  "language": "A",
+  "hand": "1",
+  "quire": "E"
+ },
+ {
+  "page": "f36r",
+  "leaf": 70,
+  "language": "A",
+  "hand": "1",
+  "quire": "E"
+ },
+ {
+  "page": "f36v",
+  "leaf": 71,
+  "language": "A",
+  "hand": "1",
+  "quire": "E"
+ },
+ {
+  "page": "f37r",
+  "leaf": 72,
+  "language": "A",
+  "hand": "1",
+  "quire": "E"
+ },
+ {
+  "page": "f37v",
+  "leaf": 73,
+  "language": "A",
+  "hand": "1",
+  "quire": "E"
+ },
+ {
+  "page": "f38r",
+  "leaf": 74,
+  "language": "A",
+  "hand": "1",
+  "quire": "E"
+ },
+ {
+  "page": "f38v",
+  "leaf": 75,
+  "language": "A",
+  "hand": "1",
+  "quire": "E"
+ },
+ {
+  "page": "f39r",
+  "leaf": 76,
+  "language": "B",
+  "hand": "2",
+  "quire": "E"
+ },
+ {
+  "page": "f39v",
+  "leaf": 77,
+  "language": "B",
+  "hand": "2",
+  "quire": "E"
+ },
+ {
+  "page": "f40r",
+  "leaf": 78,
+  "language": "B",
+  "hand": "2",
+  "quire": "E"
+ },
+ {
+  "page": "f40v",
+  "leaf": 79,
+  "language": "B",
+  "hand": "2",
+  "quire": "E"
+ },
+ {
+  "page": "f41r",
+  "leaf": 80,
+  "language": "B",
+  "hand": "5",
+  "quire": "F"
+ },
+ {
+  "page": "f41v",
+  "leaf": 81,
+  "language": "B",
+  "hand": "5",
+  "quire": "F"
+ },
+ {
+  "page": "f42r",
+  "leaf": 82,
+  "language": "A",
+  "hand": "1",
+  "quire": "F"
+ },
+ {
+  "page": "f42v",
+  "leaf": 83,
+  "language": "A",
+  "hand": "1",
+  "quire": "F"
+ },
+ {
+  "page": "f43r",
+  "leaf": 84,
+  "language": "B",
+  "hand": "2",
+  "quire": "F"
+ },
+ {
+  "page": "f43v",
+  "leaf": 85,
+  "language": "B",
+  "hand": "2",
+  "quire": "F"
+ },
+ {
+  "page": "f44r",
+  "leaf": 86,
+  "language": "A",
+  "hand": "1",
+  "quire": "F"
+ },
+ {
+  "page": "f44v",
+  "leaf": 87,
+  "language": "A",
+  "hand": "1",
+  "quire": "F"
+ },
+ {
+  "page": "f45r",
+  "leaf": 88,
+  "language": "A",
+  "hand": "1",
+  "quire": "F"
+ },
+ {
+  "page": "f45v",
+  "leaf": 89,
+  "language": "A",
+  "hand": "1",
+  "quire": "F"
+ },
+ {
+  "page": "f46r",
+  "leaf": 90,
+  "language": "B",
+  "hand": "2",
+  "quire": "F"
+ },
+ {
+  "page": "f46v",
+  "leaf": 91,
+  "language": "B",
+  "hand": "2",
+  "quire": "F"
+ },
+ {
+  "page": "f47r",
+  "leaf": 92,
+  "language": "A",
+  "hand": "1",
+  "quire": "F"
+ },
+ {
+  "page": "f47v",
+  "leaf": 93,
+  "language": "A",
+  "hand": "1",
+  "quire": "F"
+ },
+ {
+  "page": "f48r",
+  "leaf": 94,
+  "language": "B",
+  "hand": "5",
+  "quire": "F"
+ },
+ {
+  "page": "f48v",
+  "leaf": 95,
+  "language": "B",
+  "hand": "5",
+  "quire": "F"
+ },
+ {
+  "page": "f49r",
+  "leaf": 96,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f49v",
+  "leaf": 97,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f50r",
+  "leaf": 98,
+  "language": "B",
+  "hand": "2",
+  "quire": "G"
+ },
+ {
+  "page": "f50v",
+  "leaf": 99,
+  "language": "B",
+  "hand": "2",
+  "quire": "G"
+ },
+ {
+  "page": "f51r",
+  "leaf": 100,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f51v",
+  "leaf": 101,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f52r",
+  "leaf": 102,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f52v",
+  "leaf": 103,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f53r",
+  "leaf": 104,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f53v",
+  "leaf": 105,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f54r",
+  "leaf": 106,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f54v",
+  "leaf": 107,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f55r",
+  "leaf": 108,
+  "language": "B",
+  "hand": "2",
+  "quire": "G"
+ },
+ {
+  "page": "f55v",
+  "leaf": 109,
+  "language": "B",
+  "hand": "2",
+  "quire": "G"
+ },
+ {
+  "page": "f56r",
+  "leaf": 110,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f56v",
+  "leaf": 111,
+  "language": "A",
+  "hand": "1",
+  "quire": "G"
+ },
+ {
+  "page": "f57r",
+  "leaf": 112,
+  "language": "B",
+  "hand": "5",
+  "quire": "H"
+ }
+]

@@ -1,0 +1,28 @@
+Voynich ZL 23                    saves   48.9 thousandths of a bit a word | shuffled  -0.4
+Voynich ZL 1                     saves   18.3 thousandths of a bit a word | shuffled   0.5
+Voynich IT 23                    saves   41.8 thousandths of a bit a word | shuffled   0.2
+Voynich IT 1                     saves    9.6 thousandths of a bit a word | shuffled  -1.5
+seam book 1                      saves   20.8 thousandths of a bit a word | shuffled  -0.3
+seam book 2                      saves   12.9 thousandths of a bit a word | shuffled  -1.4
+self-copying 1                   saves    6.3 thousandths of a bit a word | shuffled  -1.7
+self-copying 2                   saves   17.2 thousandths of a bit a word | shuffled  -0.0
+Naibbe                           saves    9.9 thousandths of a bit a word | shuffled  -1.4
+Spanish                          saves  620.6 thousandths of a bit a word | shuffled  -2.7
+English                          saves  696.4 thousandths of a bit a word | shuffled  -3.0
+German                           saves  424.0 thousandths of a bit a word | shuffled  -0.5
+Hungarian                        saves  437.0 thousandths of a bit a word | shuffled  -1.1
+Turkish                          saves  189.9 thousandths of a bit a word | shuffled   0.4
+Hebrew                           saves  282.0 thousandths of a bit a word | shuffled  -0.9
+Korean                           saves  206.3 thousandths of a bit a word | shuffled  -0.2
+latin_herbarium_egerton747       saves  336.6 thousandths of a bit a word | shuffled  -2.1
+latin_michael_scot_liber_intro   saves  205.8 thousandths of a bit a word | shuffled  -2.1
+latin_platearius_practica        saves  258.4 thousandths of a bit a word | shuffled  -0.9
+latin_torrella_imaginibus_astr   saves  111.1 thousandths of a bit a word | shuffled  -0.3
+latin_bacon_secretum_secretoru   saves  188.0 thousandths of a bit a word | shuffled  -1.2
+castilian_chirino_espejo_menor   saves  509.3 thousandths of a bit a word | shuffled  -1.1
+castilian_lapidario_alfonso_x    saves  948.8 thousandths of a bit a word | shuffled  -2.3
+castilian_lilio_medicina_gordo   saves  606.6 thousandths of a bit a word | shuffled   0.8
+castilian_sevillana_medicina     saves  552.8 thousandths of a bit a word | shuffled  -0.8
+castilian_picatrix               saves 1201.1 thousandths of a bit a word | shuffled  14.4
+italianmed_crescenzi_libro_ses   saves  495.7 thousandths of a bit a word | shuffled  -2.1
+italianmed_libro_dei_colori_se   saves  714.0 thousandths of a bit a word | shuffled  -2.4

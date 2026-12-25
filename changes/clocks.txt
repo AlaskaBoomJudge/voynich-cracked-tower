@@ -1,0 +1,25 @@
+local first 1145
+local last 1691
+tests
+14
+best
+['last', np.int64(3), 3137.4181, 1898.0198, 0.6375, np.float64(0.189), np.float64(0.8235)]
+['first', np.int64(5), 1211.6628, 1311.4806, -0.076, np.float64(0.402), np.float64(0.985)]
+['first', np.int64(3), 1024.2845, 1120.6621, -0.0855, np.float64(0.4), np.float64(0.985)]
+gap segments 413 joins 1021
+wrap segments 2422 joins 16863
+tests
+252
+best
+['wrap_words_growth', np.int64(7), 32465.67, 6215.88, 4.3552, np.float64(0.004), np.float64(0.649)]
+['gap_tail_switches_size', np.int64(6), 5933.4052, 1611.2362, 2.6278, np.float64(0.024), np.float64(0.992)]
+['gap_tail_switches_size', np.int64(7), 4769.9262, 1371.0177, 2.4723, np.float64(0.03), np.float64(0.998)]
+artificial signals
+gap segments 413 joins 1021
+wrap segments 2422 joins 16863
+tests
+252
+best
+['wrap_words_head', np.int64(2), 8036132.3722, 15832.8548, 31.5771, np.float64(0.001), np.float64(0.001)]
+['wrap_words_tail', np.int64(3), 2187129.3487, 6641.8671, 31.548, np.float64(0.001), np.float64(0.001)]
+['gap_words_head', np.int64(2), 29099.2693, 307.3118, 29.1193, np.float64(0.001), np.float64(0.001)]

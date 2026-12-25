@@ -1,0 +1,9 @@
+task,sample,n,tied,wins,losses,sheets,accuracy,lo,hi
+insert_none,all,73,5,43,25,22,63.24,54.64,74.42
+insert_none,large,22,0,19,3,11,86.36,70.59,100.0
+insert_l,all,71,3,42,26,18,61.76,48.98,71.58
+insert_l,large,17,0,16,1,9,94.12,82.35,100.0
+insert_d,all,52,2,21,29,17,42.0,29.73,54.0
+insert_d,large,20,0,8,12,12,40.0,22.73,62.5
+insert_ch,all,10,0,9,1,7,90.0,72.73,100.0
+insert_ch,large,3,0,3,0,2,100.0,100.0,100.0

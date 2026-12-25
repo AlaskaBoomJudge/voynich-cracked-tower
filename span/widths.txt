@@ -1,0 +1,119 @@
+ZL pair
+slr width none 7588 7588 543 0.98663 0.90055 0.08607  
+slr width size 7588 2722 494 0.96912 0.90233 0.01206 0.00115 0.02146
+slr width word 7588 664 191 0.85606 0.79019 0.00972 -0.00212 0.02191
+slr width word_role 7588 392 137 0.85339 0.80481 0.00579 -0.00801 0.02077
+slr hand base base width all 7588 543 2792.402 2747.611 44.79 12.579 80.013 50 29
+slr hand base base count all 7588 543 2792.402 2715.815 76.587 41.684 116.782 50 38
+slr hand base width base count width all 7588 543 2747.611 2725.728 21.883 6.796 38.18 50 34
+slr hand base count base count width all 7588 543 2715.815 2725.728 -9.914 -15.163 -4.985 50 16
+slr hand base count base count first all 7588 543 2715.815 2646.292 69.522 31.248 110.673 50 32
+slr hand base count width base count first width all 7588 543 2725.728 2640.252 85.477 48.751 125.064 50 35
+slr hand base count first base count first width all 7588 543 2646.292 2640.252 6.041 -0.827 13.309 50 33
+slr hand base count word base count word width all 7588 543 2713.064 2714.556 -1.492 -7.585 4.194 50 27
+start hand base base width all 5970 1410 4360.52 4356.187 4.333 -6.786 15.433 50 27
+start hand base base first all 5970 1410 4360.52 4249.638 110.882 70.906 157.658 50 39
+start hand base width base first width all 5970 1410 4356.187 4239.741 116.445 75.18 164.332 50 40
+start hand base first base first width all 5970 1410 4249.638 4239.741 9.897 -0.358 20.389 50 29
+slr sheet base base width all 7588 543 2790.933 2728.434 62.499 33.513 95.987 50 38
+slr sheet base base count all 7588 543 2790.933 2714.648 76.285 44.67 111.955 50 39
+slr sheet base width base count width all 7588 543 2728.434 2714.959 13.475 3.129 24.213 50 31
+slr sheet base count base count width all 7588 543 2714.648 2714.959 -0.311 -4.716 3.973 50 22
+slr sheet base count base count first all 7588 543 2714.648 2641.339 73.309 36.445 114.034 50 31
+slr sheet base count width base count first width all 7588 543 2714.959 2639.856 75.103 39.214 115.607 50 33
+slr sheet base count first base count first width all 7588 543 2641.339 2639.856 1.483 -2.415 5.604 50 29
+slr sheet base count word base count word width all 7588 543 2674.698 2674.266 0.433 -3.135 4.061 50 21
+start sheet base base width all 5970 1410 4161.58 4156.452 5.127 -4.659 15.701 50 26
+start sheet base base first all 5970 1410 4161.58 4082.915 78.665 47.742 113.758 50 37
+start sheet base width base first width all 5970 1410 4156.452 4080.116 76.336 45.655 110.03 50 37
+start sheet base first base first width all 5970 1410 4082.915 4080.116 2.798 -4.857 10.511 50 27
+ZL strict
+slr width none 7313 7313 518 0.98313 0.89925 0.08388  
+slr width size 7313 2583 472 0.96411 0.9014 0.00965 -0.00083 0.01857
+slr width word 7313 643 185 0.85072 0.78894 0.00702 -0.00499 0.0193
+slr width word_role 7313 379 132 0.84655 0.80397 0.00245 -0.00972 0.0154
+slr hand base base width all 7313 518 2666.409 2626.179 40.23 8.963 74.184 50 28
+slr hand base base count all 7313 518 2666.409 2597.822 68.587 34.269 107.736 50 38
+slr hand base width base count width all 7313 518 2626.179 2608.831 17.348 2.895 32.735 50 35
+slr hand base count base count width all 7313 518 2597.822 2608.831 -11.008 -16.359 -6.183 50 13
+slr hand base count base count first all 7313 518 2597.822 2530.438 67.384 29.195 108.333 50 32
+slr hand base count width base count first width all 7313 518 2608.831 2523.419 85.411 48.662 124.765 50 36
+slr hand base count first base count first width all 7313 518 2530.438 2523.419 7.019 0.201 14.331 50 31
+slr hand base count word base count word width all 7313 518 2595.02 2596.79 -1.769 -7.932 4.191 50 25
+start hand base base width all 5761 1379 4235.912 4235.39 0.521 -7.891 8.8 50 28
+start hand base base first all 5761 1379 4235.912 4127.656 108.256 68.784 154.596 50 39
+start hand base width base first width all 5761 1379 4235.39 4121.632 113.759 73.201 160.511 50 41
+start hand base first base first width all 5761 1379 4127.656 4121.632 6.024 -1.742 14.325 50 28
+ZL left
+slr width none 4905 4905 338 0.96204 0.88079 0.08124  
+slr width size 4905 1467 292 0.93814 0.89161 0.0044 -0.00897 0.01474
+slr width word 4905 349 113 0.84778 0.79958 -0.00045 -0.01349 0.01171
+slr width word_role 4905 286 100 0.85648 0.8157 -0.00406 -0.01916 0.01014
+slr hand base base width all 4905 338 1739.518 1705.323 34.195 13.992 56.722 50 30
+slr hand base base count all 4905 338 1739.518 1688.337 51.181 23.404 82.452 50 36
+slr hand base width base count width all 4905 338 1705.323 1689.923 15.4 -1.013 33.118 50 34
+slr hand base count base count width all 4905 338 1688.337 1689.923 -1.587 -7.512 3.928 50 24
+slr hand base count base count first all 4905 338 1688.337 1641.746 46.59 11.077 85.874 50 29
+slr hand base count width base count first width all 4905 338 1689.923 1631.115 58.809 23.346 98.451 50 32
+slr hand base count first base count first width all 4905 338 1641.746 1631.115 10.632 2.625 18.682 50 33
+slr hand base count word base count word width all 4905 338 1701.428 1695.797 5.631 0.135 11.335 50 32
+start hand base base width all 4121 974 3001.059 2992.658 8.401 -2.111 18.424 50 30
+start hand base base first all 4121 974 3001.059 2937.331 63.728 33.211 99.748 50 36
+start hand base width base first width all 4121 974 2992.658 2923.352 69.306 37.784 106.417 50 35
+start hand base first base first width all 4121 974 2937.331 2923.352 13.979 4.016 24.129 50 36
+ZL_join pair
+slr width none 6645 6645 516 1.00471 0.93118 0.07353  
+slr width size 6645 2301 462 0.98689 0.9317 0.00957 -0.00125 0.01937
+slr width word 6645 524 161 0.87529 0.82616 0.00575 -0.00611 0.01892
+slr width word_role 6645 309 114 0.87558 0.84334 0.00093 -0.0146 0.01678
+slr hand base base width all 6645 516 2594.321 2555.304 39.017 13.17 67.032 50 30
+slr hand base base count all 6645 516 2594.321 2526.678 67.643 40.622 99.168 50 37
+slr hand base width base count width all 6645 516 2555.304 2535.032 20.272 5.855 35.768 50 33
+slr hand base count base count width all 6645 516 2526.678 2535.032 -8.354 -13.359 -3.777 50 15
+slr hand base count base count first all 6645 516 2526.678 2461.001 65.677 30.617 103.886 50 32
+slr hand base count width base count first width all 6645 516 2535.032 2455.741 79.291 45.658 116.552 50 34
+slr hand base count first base count first width all 6645 516 2461.001 2455.741 5.259 -2.302 12.546 50 35
+slr hand base count word base count word width all 6645 516 2520.175 2519.747 0.428 -5.578 6.033 50 29
+start hand base base width all 5371 1292 3984.376 3982.806 1.57 -8.325 11.986 50 20
+start hand base base first all 5371 1292 3984.376 3894.392 89.984 53.09 131.943 50 37
+start hand base width base first width all 5371 1292 3982.806 3888.614 94.192 56.543 137.337 50 41
+start hand base first base first width all 5371 1292 3894.392 3888.614 5.778 -4.076 16.255 50 24
+IT pair
+slr width none 9716 9716 644 0.99817 0.90699 0.09119  
+slr width size 9716 3791 599 0.98455 0.90807 0.01424 0.00617 0.02295
+slr width word 9716 888 236 0.85677 0.78092 0.00703 -0.0037 0.01809
+slr width word_role 9716 515 170 0.85159 0.79835 -5e-05 -0.01121 0.01262
+slr hand base base width all 9716 644 3374.166 3310.305 63.861 26.004 103.942 50 29
+slr hand base base count all 9716 644 3374.166 3275.27 98.896 59.635 143.912 50 35
+slr hand base width base count width all 9716 644 3310.305 3280.564 29.741 14.232 46.582 50 38
+slr hand base count base count width all 9716 644 3275.27 3280.564 -5.294 -11.73 0.73 50 21
+slr hand base count base count first all 9716 644 3275.27 3186.666 88.604 47.308 133.386 50 35
+slr hand base count width base count first width all 9716 644 3280.564 3178.674 101.89 62.172 144.96 50 37
+slr hand base count first base count first width all 9716 644 3186.666 3178.674 7.992 0.045 16.812 50 32
+slr hand base count word base count word width all 9716 644 3268.713 3266.781 1.932 -4.324 7.935 50 33
+start hand base base width all 7288 1616 5188.142 5190.628 -2.486 -14.203 8.788 50 24
+start hand base base first all 7288 1616 5188.142 5070.295 117.847 73.932 167.999 50 43
+start hand base width base first width all 7288 1616 5190.628 5066.075 124.552 79.032 176.157 50 44
+start hand base first base first width all 7288 1616 5070.295 5066.075 4.22 -6.788 15.307 50 27
+RF pair
+slr width none 7600 7600 526 0.98079 0.90193 0.07886  
+slr width size 7600 2714 476 0.96427 0.90317 0.01175 0.00016 0.0239
+slr width word 7600 673 189 0.85213 0.78017 0.01186 0.00077 0.02274
+slr width word_role 7600 400 135 0.85251 0.79792 0.00675 -0.00776 0.02185
+slr hand base base width all 7600 526 2725.669 2683.88 41.789 13.632 71.623 50 31
+slr hand base base count all 7600 526 2725.669 2657.818 67.851 36.948 103.418 50 35
+slr hand base width base count width all 7600 526 2683.88 2663.032 20.847 6.342 36.389 50 34
+slr hand base count base count width all 7600 526 2657.818 2663.032 -5.214 -10.85 0.251 50 19
+slr hand base count base count first all 7600 526 2657.818 2584.57 73.248 32.715 116.991 50 32
+slr hand base count width base count first width all 7600 526 2663.032 2574.723 88.309 50.126 129.851 50 32
+slr hand base count first base count first width all 7600 526 2584.57 2574.723 9.847 1.122 19.151 50 35
+slr hand base count word base count word width all 7600 526 2660.041 2656.979 3.062 -3.587 9.433 50 31
+start hand base base width all 5953 1401 4366.796 4370.638 -3.842 -14.838 7.44 50 20
+start hand base base first all 5953 1401 4366.796 4261.36 105.436 67.355 148.584 50 41
+start hand base width base first width all 5953 1401 4370.638 4258.537 112.101 73.28 156.66 50 42
+start hand base first base first width all 5953 1401 4261.36 4258.537 2.823 -8.353 13.962 50 23
+ZL_join image
+slr width none 386 386 36 1.06665 0.84346 0.22319  
+slr width size 386 98 32 1.05055 0.9566 0.03138 -0.00842 0.06145
+slr width word 386 21 10 0.93436 0.92525 0.00232 -0.07176 0.04091
+slr width word_role 386 19 9 0.93007 0.91912 0.00402 -0.07176 0.05112

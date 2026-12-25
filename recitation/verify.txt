@@ -1,0 +1,10 @@
+Offline generator contains the checked engine, profiles and controls
+1486 shared pairs and 4595 example locations checked
+Cross-hand agreement verified
+Hand 1 confirmed by explicit count 228 383
+Hand 2 confirmed by explicit count 253 410
+Hand 3 confirmed by explicit count 308 499
+Pliny 3243 3805
+Caesar 2133 2434
+288 generated samples plus four reference rows. Sound-table inversion invariants checked.
+Local report links checked

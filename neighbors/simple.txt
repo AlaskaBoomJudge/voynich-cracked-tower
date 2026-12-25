@@ -1,0 +1,112 @@
+ZL interval pp [13.34098703 24.5556131 ]
+gap Counter({'other': 665, 'tail': 55, 'mg': 21})
+wrap Counter({'other': 1011, 'mg': 203, 'tail': 90})
+plain Counter({'other': 9255, 'mg': 113, 'tail': 80})
+IT interval pp [12.59377951 24.5062262 ]
+gap Counter({'other': 687, 'tail': 56, 'mg': 22})
+wrap Counter({'other': 938, 'mg': 205, 'tail': 81})
+plain Counter({'other': 8781, 'mg': 118, 'tail': 86})
+RF interval pp [13.4665452  24.91048131]
+gap Counter({'other': 672, 'tail': 57, 'mg': 21})
+wrap Counter({'other': 1018, 'mg': 204, 'tail': 93})
+plain Counter({'other': 9065, 'mg': 114, 'tail': 82})
+width sample
+other 1384 34.0
+tail 7 37.0
+mg 1 40.0
+ZL False C model 73 hit 14.00 baseline 3.30
+ZL False C model-no-both 53 hit 6.00 baseline 2.48
+ZL False C model-no-tail 61 hit 8.00 baseline 2.90
+ZL False C none 73 hit 3.30 baseline 3.30
+ZL False C tail 73 hit 8.86 baseline 3.30
+ZL False C tail+mg 73 hit 13.19 baseline 3.30
+ZL False Cclean model 50 hit 11.00 baseline 2.49
+ZL False Cclean model-no-both 35 hit 5.00 baseline 1.77
+ZL False Cclean model-no-tail 41 hit 7.00 baseline 2.14
+ZL False Cclean none 50 hit 2.49 baseline 2.49
+ZL False Cclean tail 50 hit 6.59 baseline 2.49
+ZL False Cclean tail+mg 50 hit 9.18 baseline 2.49
+ZL False L model 132 hit 93.00 baseline 60.70
+ZL False L model-no-both 94 hit 62.00 baseline 43.75
+ZL False L model-no-tail 110 hit 74.00 baseline 50.37
+ZL False L none 132 hit 60.70 baseline 60.70
+ZL False L tail 132 hit 70.37 baseline 60.70
+ZL False L tail+mg 132 hit 78.25 baseline 60.70
+ZL False R model 98 hit 65.00 baseline 36.95
+ZL False R model-no-both 75 hit 44.00 baseline 28.28
+ZL False R model-no-tail 86 hit 55.00 baseline 32.12
+ZL False R none 98 hit 36.95 baseline 36.95
+ZL False R tail 98 hit 43.28 baseline 36.95
+ZL False R tail+mg 98 hit 49.50 baseline 36.95
+IT False C model 66 hit 13.00 baseline 3.02
+IT False C model-no-both 47 hit 8.00 baseline 2.23
+IT False C model-no-tail 55 hit 10.00 baseline 2.71
+IT False C none 66 hit 3.02 baseline 3.02
+IT False C tail 66 hit 8.41 baseline 3.02
+IT False C tail+mg 66 hit 12.37 baseline 3.02
+IT False Cclean model 49 hit 7.00 baseline 2.50
+IT False Cclean model-no-both 35 hit 5.00 baseline 1.85
+IT False Cclean model-no-tail 42 hit 7.00 baseline 2.30
+IT False Cclean none 49 hit 2.50 baseline 2.50
+IT False Cclean tail 49 hit 6.02 baseline 2.50
+IT False Cclean tail+mg 49 hit 9.36 baseline 2.50
+IT False L model 127 hit 92.00 baseline 58.33
+IT False L model-no-both 92 hit 64.00 baseline 43.17
+IT False L model-no-tail 109 hit 78.00 baseline 50.58
+IT False L none 127 hit 58.33 baseline 58.33
+IT False L tail 127 hit 66.08 baseline 58.33
+IT False L tail+mg 127 hit 74.17 baseline 58.33
+IT False R model 100 hit 70.00 baseline 37.02
+IT False R model-no-both 79 hit 52.00 baseline 29.69
+IT False R model-no-tail 90 hit 63.00 baseline 33.23
+IT False R none 100 hit 37.02 baseline 37.02
+IT False R tail 100 hit 42.15 baseline 37.02
+IT False R tail+mg 100 hit 48.16 baseline 37.02
+RF False C model 77 hit 16.00 baseline 3.81
+RF False C model-no-both 57 hit 9.00 baseline 2.95
+RF False C model-no-tail 65 hit 12.00 baseline 3.42
+RF False C none 77 hit 3.81 baseline 3.81
+RF False C tail 77 hit 9.21 baseline 3.81
+RF False C tail+mg 77 hit 13.05 baseline 3.81
+RF False Cclean model 67 hit 13.00 baseline 3.52
+RF False Cclean model-no-both 50 hit 9.00 baseline 2.73
+RF False Cclean model-no-tail 57 hit 11.00 baseline 3.17
+RF False Cclean none 67 hit 3.52 baseline 3.52
+RF False Cclean tail 67 hit 8.09 baseline 3.52
+RF False Cclean tail+mg 67 hit 11.16 baseline 3.52
+RF False L model 124 hit 90.00 baseline 58.42
+RF False L model-no-both 89 hit 61.00 baseline 42.25
+RF False L model-no-tail 103 hit 72.00 baseline 48.25
+RF False L none 124 hit 58.42 baseline 58.42
+RF False L tail 124 hit 67.25 baseline 58.42
+RF False L tail+mg 124 hit 73.75 baseline 58.42
+RF False R model 98 hit 72.00 baseline 36.40
+RF False R model-no-both 75 hit 51.00 baseline 27.82
+RF False R model-no-tail 86 hit 62.00 baseline 31.82
+RF False R none 98 hit 36.40 baseline 36.40
+RF False R tail 98 hit 42.48 baseline 36.40
+RF False R tail+mg 98 hit 48.53 baseline 36.40
+ZL True C model 73 hit 15.00 baseline 3.69
+ZL True C model-no-both 53 hit 8.00 baseline 2.73
+ZL True C model-no-tail 61 hit 12.00 baseline 3.28
+ZL True C none 73 hit 3.69 baseline 3.69
+ZL True C tail 73 hit 9.01 baseline 3.69
+ZL True C tail+mg 73 hit 13.24 baseline 3.69
+ZL True Cclean model 50 hit 12.00 baseline 2.81
+ZL True Cclean model-no-both 35 hit 7.00 baseline 1.94
+ZL True Cclean model-no-tail 41 hit 11.00 baseline 2.44
+ZL True Cclean none 50 hit 2.81 baseline 2.81
+ZL True Cclean tail 50 hit 6.68 baseline 2.81
+ZL True Cclean tail+mg 50 hit 9.22 baseline 2.81
+ZL True L model 98 hit 67.00 baseline 46.00
+ZL True L model-no-both 69 hit 42.00 baseline 32.42
+ZL True L model-no-tail 80 hit 51.00 baseline 37.33
+ZL True L none 98 hit 46.00 baseline 46.00
+ZL True L tail 98 hit 54.33 baseline 46.00
+ZL True L tail+mg 98 hit 59.08 baseline 46.00
+ZL True R model 89 hit 60.00 baseline 33.36
+ZL True R model-no-both 67 hit 40.00 baseline 25.02
+ZL True R model-no-tail 78 hit 51.00 baseline 29.02
+ZL True R none 89 hit 33.36 baseline 33.36
+ZL True R tail 89 hit 39.19 baseline 33.36
+ZL True R tail+mg 89 hit 45.24 baseline 33.36

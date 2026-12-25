@@ -1,0 +1,95 @@
+ZL ZL3b-n.txt bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+join False lines 3957 paragraphs 707 words 34163
+tall restarts later then opening Counter({'o': 99, 'y': 79, 'qo': 21}) Counter({'o': 32, 'y': 9, 'bare': 2, 'qo': 1})
+bare ZL f28v 7 1 1 sho tco bare
+bare ZL f40r 8 1 1 aig kcheo bare
+consecutive o/qo Counter({'oq': 127, 'qo': 74, 'qq': 17, 'oo': 12}) 0.8739
+d after r/s or long y Counter({(0, 0): 1112, (1, 1): 797, (0, 1): 166, (1, 0): 106}) 0.8753 paired Counter({1: 289, 0: 149})
+join True lines 3957 paragraphs 707 words 31744
+tall restarts later then opening Counter({'o': 99, 'y': 80, 'qo': 21}) Counter({'o': 32, 'y': 9, 'bare': 2, 'qo': 1})
+bare ZL f28v 7 1 1 sho tco bare
+bare ZL f40r 8 1 1 aig kcheo bare
+consecutive o/qo Counter({'oq': 126, 'qo': 74, 'qq': 17, 'oo': 12}) 0.8734
+d after r/s or long y Counter({(1, 1): 792, (0, 0): 782, (0, 1): 155, (1, 0): 102}) 0.8596 paired Counter({1: 174, 0: 106})
+Z labels L/C/paired cuts and p (7.0, 1.56303, 0.0025253) (6.0, 0.25382, 0.6244012) (8.0, 1.65028, 0.0040404)
+Z labels early/late N,a,e [146, 124, 31] [147, 53, 95]
+pharma [6, 9]
+all     joined    obs 5.062 null 4.646 excess 0.417 positive 12 of 15 p>=0.00064
+all     unique    obs 4.081 null 3.709 excess 0.372 positive 13 of 15 p>=0.00062
+actual and simulated counts of literal windows, overlapping. Lengths 4 to 9
+observed [214  28   7   2   1   0]
+within line mean [1.41034e+02 2.62890e+01 5.09800e+00 9.82000e-01 2.67000e-01 4.60000e-02] fraction at least as many [0.002 0.398 0.252 0.242 0.202 1.   ]
+all adjacent transitions mean [1.61707e+02 3.15710e+01 5.61300e+00 1.04600e+00 1.46000e-01 2.00000e-02] fraction at least as many [0.002 0.74  0.342 0.288 0.122 1.   ]
+pair slots mean [1.8184e+02 3.4828e+01 7.1460e+00 1.4590e+00 1.9600e-01 8.0000e-03] fraction at least as many [0.008 0.884 0.572 0.432 0.184 1.   ]
+pair slots and pair transitions mean [2.06543e+02 4.49840e+01 1.26830e+01 3.34300e+00 8.76000e-01 6.00000e-03] fraction at least as many [0.288 1.    0.988 0.84  0.674 1.   ]
+8 f43r.11#2 t sh t sh t sh t sh ty shol toldy shody oteedy shdy otolol shd
+7 f43r.11#3 sh t sh t sh t sh shol toldy shody oteedy shdy otolol shd
+7 f43r.11#2 t sh t sh t sh t ty shol toldy shody oteedy shdy otolol
+6 f43r.11#4 t sh t sh t sh toldy shody oteedy shdy otolol shd
+6 f43r.11#3 sh t sh t sh t shol toldy shody oteedy shdy otolol
+6 f43r.11#2 t sh t sh t sh ty shol toldy shody oteedy shdy
+6 f114v.2#2 t ch t ch t ch qoteody choddy otol chedal otain chedol
+6 f107r.25#2 ch k ch k ch k chal kal chedy qokaiin chody qokchdy
+6 f103r.49#6 sh k sh k sh k sheed qokeey sheol qokeedy shedy qoky
+6 f103r.43#6 sh k sh k sh k sheal qokal sheedy okeshedy shokey qokaiin
+IT IT2a-n.txt 7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+join False lines 3956 paragraphs 714 words 33771
+tall restarts later then opening Counter({'o': 99, 'y': 83, 'qo': 22}) Counter({'o': 32, 'y': 9, 'bare': 2, 'qo': 2})
+bare IT f28v 7 1 1 sho tco bare
+bare IT f40r 8 1 1 aim kcheo bare
+consecutive o/qo Counter({'oq': 129, 'qo': 75, 'qq': 18, 'oo': 15}) 0.8608
+d after r/s or long y Counter({(0, 0): 1013, (1, 1): 799, (0, 1): 168, (1, 0): 95}) 0.8733 paired Counter({1: 264, 0: 134})
+Z labels L/C/paired cuts and p (7.0, 1.58012, 0.0025253) (6.0, 0.21311, 0.7118365) (8.0, 1.55564, 0.0040404)
+Z labels early/late N,a,e [149, 123, 32] [146, 46, 94]
+pharma [6, 9]
+all     joined    obs 5.346 null 4.844 excess 0.502 positive 11 of 15 p>=0.00008
+all     unique    obs 4.028 null 3.638 excess 0.390 positive 11 of 15 p>=0.00018
+actual and simulated counts of literal windows, overlapping. Lengths 4 to 9
+observed [219  31   7   2   1   0]
+within line mean [1.44864e+02 2.78600e+01 5.67300e+00 1.20200e+00 2.97000e-01 6.40000e-02] fraction at least as many [0.002 0.306 0.358 0.308 0.208 1.   ]
+all adjacent transitions mean [1.63138e+02 3.15930e+01 5.48100e+00 9.20000e-01 1.52000e-01 3.20000e-02] fraction at least as many [0.002 0.54  0.316 0.236 0.118 1.   ]
+pair slots mean [1.8821e+02 3.5902e+01 7.0800e+00 1.4150e+00 1.7400e-01 2.0000e-03] fraction at least as many [0.008 0.81  0.56  0.402 0.166 1.   ]
+pair slots and pair transitions mean [2.10507e+02 4.60900e+01 1.26890e+01 3.37700e+00 8.94000e-01 2.00000e-02] fraction at least as many [0.252 0.992 0.976 0.85  0.686 1.   ]
+8 f43r.11#2 t sh t sh t sh t sh ty shol toldy shody otchdy shdy otolol shd
+7 f43r.11#3 sh t sh t sh t sh shol toldy shody otchdy shdy otolol shd
+7 f43r.11#2 t sh t sh t sh t ty shol toldy shody otchdy shdy otolol
+6 f43r.11#4 t sh t sh t sh toldy shody otchdy shdy otolol shd
+6 f43r.11#3 sh t sh t sh t shol toldy shody otchdy shdy otolol
+6 f43r.11#2 t sh t sh t sh ty shol toldy shody otchdy shdy
+6 f114v.2#2 t ch t ch t ch qoteody choddy otol chedal otain chedol
+6 f107r.25#2 ch k ch k ch k chal kal chedy qokaiin chody qokchdy
+6 f103r.49#6 sh k sh k sh k sheed qokeey sheol qokeedy shedy qoky
+6 f103r.43#6 sh k sh k sh k sheal qokal sheedy okeshedy shokey qokaiin
+RF RF1b-er.txt eb857a1f353b18983fbc25b954e1bbce227a26d99cefabfda9206ff9b57644d2
+join False lines 3957 paragraphs 707 words 33927
+tall restarts later then opening Counter({'o': 99, 'y': 83, 'qo': 21}) Counter({'o': 32, 'y': 9, 'bare': 2, 'qo': 1})
+bare RF f28v 7 1 1 sho tco bare
+bare RF f40r 8 1 1 aim kcheo bare
+consecutive o/qo Counter({'oq': 127, 'qo': 72, 'qq': 17, 'oo': 11}) 0.8767
+d after r/s or long y Counter({(0, 0): 1225, (1, 1): 810, (0, 1): 167, (1, 0): 156}) 0.863 paired Counter({1: 325, 0: 152})
+join True lines 3957 paragraphs 707 words 33345
+tall restarts later then opening Counter({'o': 99, 'y': 83, 'qo': 21}) Counter({'o': 32, 'y': 9, 'bare': 2, 'qo': 1})
+bare RF f28v 7 1 1 sho tco bare
+bare RF f40r 8 1 1 aim kcheo bare
+consecutive o/qo Counter({'oq': 127, 'qo': 72, 'qq': 17, 'oo': 11}) 0.8767
+d after r/s or long y Counter({(0, 0): 1131, (1, 1): 805, (0, 1): 166, (1, 0): 156}) 0.8574 paired Counter({1: 282, 0: 145})
+Z labels L/C/paired cuts and p (7.0, 1.57445, 0.0025253) (6.0, 0.25872, 0.5454834) (8.0, 1.54852, 0.0040404)
+Z labels early/late N,a,e [147, 125, 31] [150, 52, 96]
+pharma [6, 9]
+all     joined    obs 4.985 null 4.560 excess 0.425 positive 12 of 15 p>=0.00010
+all     unique    obs 4.149 null 3.743 excess 0.406 positive 14 of 15 p>=0.00024
+actual and simulated counts of literal windows, overlapping. Lengths 4 to 9
+observed [208  29   6   2   1   0]
+within line mean [1.39902e+02 2.63910e+01 5.27900e+00 1.06600e+00 2.91000e-01 3.80000e-02] fraction at least as many [0.002 0.372 0.452 0.324 0.236 1.   ]
+all adjacent transitions mean [1.59048e+02 3.00180e+01 4.96800e+00 8.32000e-01 1.24000e-01 2.20000e-02] fraction at least as many [0.002 0.562 0.37  0.194 0.094 1.   ]
+pair slots mean [1.86253e+02 3.57960e+01 6.75200e+00 1.30300e+00 1.62000e-01 6.00000e-03] fraction at least as many [0.054 0.908 0.632 0.37  0.15  1.   ]
+pair slots and pair transitions mean [2.08924e+02 4.57540e+01 1.17880e+01 3.09800e+00 8.58000e-01 1.00000e-02] fraction at least as many [0.55  1.    0.988 0.838 0.664 1.   ]
+8 f43r.11#2 t sh t sh t sh t sh ty shol toldy shody otchdy shdy otolol shd
+7 f43r.11#3 sh t sh t sh t sh shol toldy shody otchdy shdy otolol shd
+7 f43r.11#2 t sh t sh t sh t ty shol toldy shody otchdy shdy otolol
+6 f43r.11#4 t sh t sh t sh toldy shody otchdy shdy otolol shd
+6 f43r.11#3 sh t sh t sh t shol toldy shody otchdy shdy otolol
+6 f43r.11#2 t sh t sh t sh ty shol toldy shody otchdy shdy
+6 f114v.2#2 t ch t ch t ch qoteody choddy otol chedal otain chedol
+6 f107r.25#2 ch k ch k ch k chal kal chedy qokaiin chody qokchdy
+6 f103r.43#6 sh k sh k sh k sheal qokal sheedy okeshedy shokey qokaiin

@@ -1,0 +1,50 @@
+merge False
+('k', 't') model, subset, n, baseline and new accuracy, bit gain vs baseline [95% paired interval], half gains
+last base same-line 7409 62.69 64.39 0.02449 [0.0185  0.03182] 0.0251 0.02385
+last base next 3454 62.07 64.74 0.0332 [0.02494 0.04295] 0.03242 0.034
+last base gap 3955 63.24 64.1 0.01689 [0.0094  0.02517] 0.01877 0.0149
+other base same-line 7409 62.69 62.65 -0.00041 [-0.00144  0.00064] 1e-05 -0.00085
+both last same-line 7409 64.39 64.38 -0.00031 [-0.0011   0.00049] -0.0 -0.00063
+earlier last 2+ same-line 4557 63.53 63.57 0.00366 [0.00117 0.00646] 0.00333 0.00401
+above base line 2867 68.4 69.38 0.00953 [0.00439 0.01534] 0.00743 0.01154
+detail last same-line 7409 64.39 64.52 0.00095 [-7.00e-05  1.99e-03] 0.00063 0.00129
+last two disagree: follows latest / total 969 1754 by fold 0.555 0.549
+older ending in k [('k', 1389, 2002), ('t', 546, 892)]
+older ending in t [('k', 423, 862), ('t', 469, 801)]
+('ch', 'sh') model, subset, n, baseline and new accuracy, bit gain vs baseline [95% paired interval], half gains
+last base same-line 5090 68.37 69.17 0.03072 [0.0212  0.04049] 0.03597 0.02554
+last base next 1825 67.67 68.82 0.03876 [0.02249 0.05414] 0.04459 0.03274
+last base gap 3265 68.76 69.37 0.02623 [0.01662 0.03616] 0.03098 0.02166
+other base same-line 5090 68.37 68.21 0.00022 [-0.00123  0.00176] 0.00044 -1e-05
+both last same-line 5090 69.17 69.23 0.00031 [-0.00102  0.0017 ] 0.00047 0.00014
+earlier last 2+ same-line 2591 70.32 71.52 0.01405 [0.00436 0.02256] 0.0128 0.0153
+above base line 2770 63.47 63.68 0.0014 [-0.0012   0.00395] 0.00197 0.00085
+detail last same-line 5090 69.17 69.16 0.00056 [-0.00049  0.00153] 0.00063 0.00049
+last two disagree: follows latest / total 556 987 by fold 0.593 0.534
+older ending in ch [('ch', 935, 1145), ('sh', 399, 569)]
+older ending in sh [('ch', 157, 418), ('sh', 221, 459)]
+merge True
+('k', 't') model, subset, n, baseline and new accuracy, bit gain vs baseline [95% paired interval], half gains
+last base same-line 6989 61.73 63.53 0.0238 [0.01747 0.03158] 0.02378 0.02382
+last base next 3390 61.83 64.31 0.03195 [0.02323 0.04228] 0.03215 0.03174
+last base gap 3599 61.63 62.8 0.01613 [0.00919 0.02406] 0.01603 0.01624
+other base same-line 6989 61.73 61.75 -0.00079 [-0.00247  0.0008 ] 4e-05 -0.00165
+both last same-line 6989 63.53 63.46 -0.00065 [-0.00205  0.00065] 3e-05 -0.00135
+earlier last 2+ same-line 4202 62.73 63.21 0.00521 [0.00211 0.00861] 0.00455 0.0059
+above base line 2845 69.03 68.96 0.00794 [0.0028  0.01366] 0.00545 0.01032
+detail last same-line 6989 63.53 63.69 0.0012 [0.00022 0.00224] 0.00089 0.00151
+last two disagree: follows latest / total 900 1644 by fold 0.549 0.546
+older ending in k [('k', 1237, 1801), ('t', 511, 842)]
+older ending in t [('k', 389, 802), ('t', 457, 757)]
+('ch', 'sh') model, subset, n, baseline and new accuracy, bit gain vs baseline [95% paired interval], half gains
+last base same-line 4672 68.73 69.46 0.02752 [0.01861 0.03675] 0.03245 0.0227
+last base next 1780 67.98 68.93 0.03594 [0.02053 0.05064] 0.04312 0.02875
+last base gap 2892 69.19 69.78 0.02233 [0.01194 0.03227] 0.02574 0.01905
+other base same-line 4672 68.73 68.86 0.00057 [-0.00077  0.00194] 0.00074 0.00039
+both last same-line 4672 69.46 69.65 0.00058 [-0.00063  0.00183] 0.00071 0.00046
+earlier last 2+ same-line 2294 70.44 71.71 0.01689 [0.00434 0.02816] 0.01723 0.01656
+above base line 2690 64.16 64.16 0.00081 [-0.00139  0.00328] 0.00134 0.0003
+detail last same-line 4672 69.46 69.65 0.00045 [-0.00082  0.00157] 0.00053 0.00037
+last two disagree: follows latest / total 487 884 by fold 0.572 0.531
+older ending in ch [('ch', 838, 1021), ('sh', 351, 506)]
+older ending in sh [('ch', 136, 378), ('sh', 191, 389)]

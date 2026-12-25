@@ -1,0 +1,20 @@
+main d n 1129 pairs 258 forward 189 reverse 0
+level 2 mean forward/reverse [53.14 53.21] 5-95% ranges [[39, 40], [69, 67]] fraction zero reversals 0.0
+level 3 mean forward/reverse [196.25   1.  ] 5-95% ranges [[183, 0], [209, 3]] fraction zero reversals 0.3576
+level 5 mean forward/reverse [192.58   1.17] 5-95% ranges [[180, 0], [205, 3]] fraction zero reversals 0.2898
+level 6 mean forward/reverse [195.64   1.43] 5-95% ranges [[188, 0], [203, 3]] fraction zero reversals 0.1526
+all d n 2181 pairs 438 forward 289 reverse 0
+level 2 mean forward/reverse [88.29 88.47] 5-95% ranges [[69, 72], [109, 106]] fraction zero reversals 0.0
+level 3 mean forward/reverse [306.11   2.8 ] 5-95% ranges [[288, 0], [323, 6]] fraction zero reversals 0.0616
+level 5 mean forward/reverse [296.46   3.16] 5-95% ranges [[280, 1], [313, 6]] fraction zero reversals 0.0388
+level 6 mean forward/reverse [292.41   1.95] 5-95% ranges [[282, 0], [302, 4]] fraction zero reversals 0.09
+main q n 4228 pairs 498 forward 223 reverse 24
+level 2 mean forward/reverse [97.81 97.9 ] 5-95% ranges [[73, 78], [125, 118]] fraction zero reversals 0.0
+level 3 mean forward/reverse [236.82  25.08] 5-95% ranges [[214, 17], [259, 34]] fraction zero reversals 0.0
+level 5 mean forward/reverse [227.3   25.18] 5-95% ranges [[207, 18], [248, 33]] fraction zero reversals 0.0
+level 6 mean forward/reverse [221.04  26.91] 5-95% ranges [[212, 23], [230, 30]] fraction zero reversals 0.0
+all q n 7317 pairs 711 forward 326 reverse 33
+level 2 mean forward/reverse [139.8  140.04] 5-95% ranges [[110, 116], [172, 165]] fraction zero reversals 0.0
+level 3 mean forward/reverse [347.24  34.16] 5-95% ranges [[320, 24], [375, 45]] fraction zero reversals 0.0
+level 5 mean forward/reverse [335.25  34.47] 5-95% ranges [[310, 25], [361, 45]] fraction zero reversals 0.0
+level 6 mean forward/reverse [333.12  32.9 ] 5-95% ranges [[317, 28], [350, 38]] fraction zero reversals 0.0

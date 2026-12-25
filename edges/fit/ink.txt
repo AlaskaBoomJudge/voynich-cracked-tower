@@ -1,0 +1,25 @@
+f58r fit [  1.707 120.35    1.722  28.059] score 113.6 ink minus rectangle: median -17.1 sd 11.1
+f58v fit [  1.702 369.572   1.687 -87.412] score 94.7 ink minus rectangle: median -5.8 sd 10.1
+f103r fit [ 1.844 95.703  1.797 81.061] score 165.3 ink minus rectangle: median -3.4 sd 7.6
+f103v fit [  1.697 187.067   1.685  85.042] score 210.3 ink minus rectangle: median 11.1 sd 10.2
+f104r fit [  1.932 109.414   1.926  64.623] score 172.9 ink minus rectangle: median -1.6 sd 8.5
+f104v fit [  1.684 155.542   1.733  73.604] score 236.9 ink minus rectangle: median 14.5 sd 9.5
+f105r fit [  1.911 100.245   1.899 113.765] score 139.4 ink minus rectangle: median -1.6 sd 6.9
+f105v fit [ 1.825 98.748  1.817 72.042] score 178.8 ink minus rectangle: median 10.9 sd 9.3
+f106r fit [ 1.915 97.912  1.885 82.913] score 163.2 ink minus rectangle: median -1.8 sd 6.2
+f106v fit [  1.803 145.613   1.852  79.196] score 244.5 ink minus rectangle: median 13.7 sd 9.4
+f107r fit [ 1.897 95.805  1.882 67.927] score 169.0 ink minus rectangle: median -0.9 sd 7.8
+f107v fit [  1.8   121.372   1.824  61.63 ] score 228.0 ink minus rectangle: median 6.6 sd 9.0
+f108r fit [ 1.861 74.302  1.821 86.727] score 216.7 ink minus rectangle: median -6.9 sd 7.0
+f108v fit [  1.77  161.112   1.814  89.586] score 206.3 ink minus rectangle: median 15.6 sd 7.5
+f111r fit [ 1.823 84.878  1.836 64.815] score 257.6 ink minus rectangle: median -3.1 sd 4.1
+f111v fit [  1.805 200.922   1.809 -27.262] score 139.2 ink minus rectangle: median -6.2 sd 12.0
+f112r fit [ 1.779 81.69   1.804 65.603] score 272.7 ink minus rectangle: median -3.0 sd 4.5
+f112v fit [  1.798 172.983   1.777  98.32 ] score 181.2 ink minus rectangle: median -1.8 sd 5.8
+f113r fit [ 1.933 63.226  1.94  78.721] score 278.0 ink minus rectangle: median -2.3 sd 2.4
+f113v fit [  1.8   136.764   1.813  90.063] score 276.6 ink minus rectangle: median 3.6 sd 4.1
+f114r fit [ 1.863 57.977  1.861 53.761] score 267.8 ink minus rectangle: median -3.2 sd 3.3
+f114v fit [  1.818 165.667   1.795  96.058] score 240.1 ink minus rectangle: median -3.1 sd 4.5
+f115v fit [  1.88  128.524   1.834 101.763] score 158.6 ink minus rectangle: median -5.6 sd 6.4
+f116r fit [  1.867 -37.563   1.864  92.762] score 139.9 ink minus rectangle: median 10.9 sd 8.7
+space left, rectangles against ink: n 767 r 0.76 rank r 0.73 sd rectangles 8.9 ink 10.4 difference 6.8

@@ -1,0 +1,7 @@
+oror 5 times in running text; 5 pages
+sheey 144 times in running text; 76 pages
+words written only with the letters o r s h e y: 7.3% of tokens
+if o, r, sh, ee, y were all known, share of letters known: 36.3%
+pattern of oror: ABAB
+  data\raw\rt2026\data__controls__naibbe__naibbe_caesar_ciphertext_lines.txt: 80877 words; pattern ABAB: [('odod', 15), ('alal', 7), ('chch', 6), ('oror', 5), ('arar', 5), ('olol', 3)]
+  data\raw\rt2026\lm_german.txt: 88028 words; pattern ABAB: [('hoho', 2)]

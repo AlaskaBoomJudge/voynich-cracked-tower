@@ -1,0 +1,13 @@
+MANUSCRIPT            ends ly/ry/sy, among r/l/s +- y      beside 20.2%   whole-line excess  +9.6         elsewhere  -1.6
+MANUSCRIPT            starts d/s/y+ch/sh, among ch/sh      beside 27.0%   whole-line excess  +8.7         elsewhere  -0.7
+
+chooser, shift <= 1   ends ly/ry/sy, among r/l/s +- y      beside  9.5%   whole-line excess  -0.3 ± 2.9   elsewhere  -3.4 ± 2.6
+chooser, shift <= 1   starts d/s/y+ch/sh, among ch/sh      beside 14.3%   whole-line excess  -0.4 ± 3.7   elsewhere  -3.8 ± 3.4
+chooser, shift <= 2   ends ly/ry/sy, among r/l/s +- y      beside 12.8%   whole-line excess  -0.3 ± 2.9   elsewhere  -5.7 ± 2.2
+chooser, shift <= 2   starts d/s/y+ch/sh, among ch/sh      beside 19.7%   whole-line excess  -0.4 ± 3.7   elsewhere  -6.2 ± 3.1
+chooser, shift <= 3   ends ly/ry/sy, among r/l/s +- y      beside 15.1%   whole-line excess  -0.3 ± 2.9   elsewhere  -7.3 ± 2.0
+chooser, shift <= 3   starts d/s/y+ch/sh, among ch/sh      beside 23.4%   whole-line excess  -0.4 ± 3.7   elsewhere  -8.1 ± 2.6
+chooser, shift <= 99  ends ly/ry/sy, among r/l/s +- y      beside 17.1%   whole-line excess  -0.3 ± 2.9   elsewhere  -9.0 ± 1.8
+chooser, shift <= 99  starts d/s/y+ch/sh, among ch/sh      beside 27.7%   whole-line excess  -0.4 ± 3.7   elsewhere -10.8 ± 2.1
+changer               ends ly/ry/sy, among r/l/s +- y      beside 20.0%   whole-line excess  +8.9 ± 3.5   elsewhere  -0.0 ± 2.8
+changer               starts d/s/y+ch/sh, among ch/sh      beside 26.8%   whole-line excess  +7.9 ± 3.9   elsewhere  -0.5 ± 3.8

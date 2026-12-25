@@ -1,0 +1,649 @@
+code,part,hand,x,match,yes1,n1,yes0,n0,groups,n,sheets,vary,informative,points,lo,hi,or_mh,orlo,orhi,positive_sheets,negative_sheets,or_valid
+ZL,all,all,side,page pre role,112,153,133,179,31,86,14,14,42,5.888008,-22.727785,28.837976,1.384615,0.319955,10.413125,6,4,0.991167
+ZL,all,all,side,page pre rest,112,153,133,179,5,12,5,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,all,all,side,sheet hand pre rest,112,153,133,179,9,24,6,3,9,-11.764706,-41.025641,12.903226,0.333333,,,1,2,0.909333
+ZL,all,all,ref,page pre role,105,156,84,132,18,49,12,8,26,-7.301721,-31.834631,12.951705,0.633684,0.0,2.319,3,4,0.998833
+ZL,all,all,ref,page pre rest,105,156,84,132,4,8,4,1,2,-25.0,-75.0,0.0,0.0,,,0,1,0.679333
+ZL,all,all,ref,sheet hand pre rest,105,156,84,132,12,28,9,3,8,-7.317073,-30.0,0.0,0.5,,,0,1,0.891833
+ZL,all,all,hit,page pre role,165,344,850,2620,171,1124,36,83,737,9.15336,4.192933,14.37083,1.946671,1.382288,2.995068,17,8,1.0
+ZL,all,all,hit,page pre rest,165,344,850,2620,101,311,30,8,21,2.515259,-1.892428,7.291469,2.65,,,6,1,0.635
+ZL,all,all,hit,sheet hand pre rest,165,344,850,2620,135,626,35,24,111,4.705867,0.427433,9.15739,3.146161,1.128255,14.576667,11,3,0.994833
+ZL,all,all,blocked,page pre role,71,132,94,212,31,96,18,12,43,4.55953,-8.609776,19.953753,1.455224,0.489362,6.608125,6,3,0.984667
+ZL,all,all,blocked,page pre rest,71,132,94,212,8,19,6,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,all,all,blocked,sheet hand pre rest,71,132,94,212,17,46,11,2,5,-10.606061,-26.470588,0.0,0.0,,,0,2,0.8925
+ZL,all,1,side,page pre role,25,33,30,38,1,2,1,0,0,0.0,,,,,,0,0,
+ZL,all,1,side,page pre rest,25,33,30,38,0,0,0,0,0,,,,,,,,,
+ZL,all,1,side,sheet hand pre rest,25,33,30,38,0,0,0,0,0,,,,,,,,,
+ZL,all,1,ref,page pre role,22,33,23,45,4,9,4,1,3,-15.384615,-40.0,0.0,0.0,,,0,1,0.6835
+ZL,all,1,ref,page pre rest,22,33,23,45,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+ZL,all,1,ref,sheet hand pre rest,22,33,23,45,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+ZL,all,1,hit,page pre role,35,69,243,788,32,110,17,11,48,5.7682,-5.859292,17.037842,1.731973,0.533333,6.6,5,3,0.961667
+ZL,all,1,hit,page pre rest,35,69,243,788,20,54,13,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,all,1,hit,sheet hand pre rest,35,69,243,788,26,118,16,3,17,1.700195,-2.111493,6.914852,2.533333,,,2,1,0.635167
+ZL,all,1,blocked,page pre role,16,24,19,45,5,10,5,2,4,40.0,0.0,80.0,,,,2,0,0.0
+ZL,all,1,blocked,page pre rest,16,24,19,45,2,5,2,0,0,0.0,,,,,,0,0,
+ZL,all,1,blocked,sheet hand pre rest,16,24,19,45,4,10,4,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,all,2,side,page pre role,27,44,37,50,7,22,5,6,20,-63.194444,-93.333333,-29.807692,0.0,0.0,0.0,0,4,0.999667
+ZL,all,2,side,page pre rest,27,44,37,50,3,6,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,all,2,side,sheet hand pre rest,27,44,37,50,6,15,4,3,9,-19.047619,-54.545455,20.0,0.333333,,,1,2,0.936
+ZL,all,2,ref,page pre role,34,55,22,38,7,21,3,3,11,-8.490566,-100.0,3.225806,0.538462,0.0,1.166667,1,1,0.962
+ZL,all,2,ref,page pre rest,34,55,22,38,2,4,2,0,0,0.0,,,,,,0,0,
+ZL,all,2,ref,sheet hand pre rest,34,55,22,38,7,18,5,2,6,0.0,0.0,0.0,1.0,,,0,0,0.6735
+ZL,all,2,hit,page pre role,63,113,237,711,58,384,9,27,259,12.489407,2.884622,22.375191,2.674052,1.277332,6.166104,6,2,1.0
+ZL,all,2,hit,page pre rest,63,113,237,711,40,115,9,3,8,4.977719,0.0,9.288234,,,,3,0,0.0
+ZL,all,2,hit,sheet hand pre rest,63,113,237,711,53,221,9,11,49,10.271658,6.27683,13.959163,10.6,,,5,0,0.6585
+ZL,all,2,blocked,page pre role,28,45,35,68,10,36,6,5,17,14.465409,-2.970297,39.622642,3.3,,,3,1,0.669
+ZL,all,2,blocked,page pre rest,28,45,35,68,1,2,1,0,0,0.0,,,,,,0,0,
+ZL,all,2,blocked,sheet hand pre rest,28,45,35,68,6,15,3,1,3,-19.047619,-100.0,0.0,0.0,,,0,1,0.702667
+ZL,all,3,side,page pre role,51,62,54,72,19,54,6,6,18,25.570776,9.032258,46.91689,,,,4,0,0.0
+ZL,all,3,side,page pre rest,51,62,54,72,2,6,2,0,0,0.0,,,,,,0,0,
+ZL,all,3,side,sheet hand pre rest,51,62,54,72,3,9,2,0,0,0.0,,,,,,0,0,
+ZL,all,3,ref,page pre role,47,63,37,46,7,19,5,4,12,-1.612903,-46.153846,47.457627,0.933333,,,2,2,0.919833
+ZL,all,3,ref,page pre rest,47,63,37,46,1,2,1,0,0,0.0,,,,,,0,0,
+ZL,all,3,ref,sheet hand pre rest,47,63,37,46,4,8,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,all,3,hit,page pre role,65,140,348,1002,70,579,8,41,402,8.216438,1.478727,14.830657,1.686945,1.120298,2.889833,5,2,1.0
+ZL,all,3,hit,page pre rest,65,140,348,1002,40,139,7,5,13,1.442081,-5.603444,15.690377,1.4,,,3,1,0.668167
+ZL,all,3,hit,sheet hand pre rest,65,140,348,1002,52,268,8,10,45,1.422575,-4.408603,12.845406,1.367292,0.195533,10.895143,4,2,0.981667
+ZL,all,3,blocked,page pre role,27,54,38,86,16,50,7,5,22,-9.565916,-35.33123,2.591793,0.346154,0.0,1.5,1,2,0.982167
+ZL,all,3,blocked,page pre rest,27,54,38,86,5,12,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,all,3,blocked,sheet hand pre rest,27,54,38,86,7,21,4,1,2,-9.677419,-16.666667,0.0,0.0,,,0,1,0.683167
+ZL,all,4,side,page pre role,1,1,2,3,0,0,0,0,0,,,,,,,,,
+ZL,all,4,side,page pre rest,1,1,2,3,0,0,0,0,0,,,,,,,,,
+ZL,all,4,side,sheet hand pre rest,1,1,2,3,0,0,0,0,0,,,,,,,,,
+ZL,all,4,ref,page pre role,0,0,1,1,0,0,0,0,0,,,,,,,,,
+ZL,all,4,ref,page pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+ZL,all,4,ref,sheet hand pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+ZL,all,4,hit,page pre role,0,3,2,25,0,0,0,0,0,,,,,,,,,
+ZL,all,4,hit,page pre rest,0,3,2,25,0,0,0,0,0,,,,,,,,,
+ZL,all,4,hit,sheet hand pre rest,0,3,2,25,0,0,0,0,0,,,,,,,,,
+ZL,all,4,blocked,page pre role,0,1,0,2,0,0,0,0,0,,,,,,,,,
+ZL,all,4,blocked,page pre rest,0,1,0,2,0,0,0,0,0,,,,,,,,,
+ZL,all,4,blocked,sheet hand pre rest,0,1,0,2,0,0,0,0,0,,,,,,,,,
+ZL,all,5,side,page pre role,8,13,10,16,4,8,2,2,4,50.0,,,,,,2,0,
+ZL,all,5,side,page pre rest,8,13,10,16,0,0,0,0,0,,,,,,,,,
+ZL,all,5,side,sheet hand pre rest,8,13,10,16,0,0,0,0,0,,,,,,,,,
+ZL,all,5,ref,page pre role,2,5,1,2,0,0,0,0,0,,,,,,,,,
+ZL,all,5,ref,page pre rest,2,5,1,2,0,0,0,0,0,,,,,,,,,
+ZL,all,5,ref,sheet hand pre rest,2,5,1,2,0,0,0,0,0,,,,,,,,,
+ZL,all,5,hit,page pre role,2,19,20,94,11,51,2,4,28,2.041913,,,1.22093,,,1,1,
+ZL,all,5,hit,page pre rest,2,19,20,94,1,3,1,0,0,0.0,,,,,,0,0,
+ZL,all,5,hit,sheet hand pre rest,2,19,20,94,4,19,2,0,0,0.0,,,,,,0,0,
+ZL,all,5,blocked,page pre role,0,8,2,11,0,0,0,0,0,,,,,,,,,
+ZL,all,5,blocked,page pre rest,0,8,2,11,0,0,0,0,0,,,,,,,,,
+ZL,all,5,blocked,sheet hand pre rest,0,8,2,11,0,0,0,0,0,,,,,,,,,
+ZL,initial,all,side,page pre role,45,64,56,79,15,43,11,10,32,-12.367491,-55.115512,29.307802,0.615385,0.0,4.733333,3,4,0.994333
+ZL,initial,all,side,page pre rest,45,64,56,79,2,4,2,0,0,0.0,,,,,,0,0,
+ZL,initial,all,side,sheet hand pre rest,45,64,56,79,3,9,3,3,9,-33.333333,-100.0,50.0,0.333333,0.0,2.0,1,2,0.964833
+ZL,initial,all,ref,page pre role,41,66,33,53,13,34,11,6,17,-11.790393,-41.666667,19.450137,0.509091,0.0,3.066667,2,4,0.992667
+ZL,initial,all,ref,page pre rest,41,66,33,53,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+ZL,initial,all,ref,sheet hand pre rest,41,66,33,53,6,13,6,2,4,-31.578947,-66.666667,0.0,0.0,,,0,2,0.908833
+ZL,initial,all,hit,page pre role,88,166,383,1103,82,709,28,56,616,10.34416,1.330966,17.095268,1.797676,1.077983,2.801256,11,9,1.0
+ZL,initial,all,hit,page pre rest,88,166,383,1103,50,148,16,7,19,3.559584,-4.502795,13.003254,2.15,,,5,1,0.643833
+ZL,initial,all,hit,sheet hand pre rest,88,166,383,1103,68,295,20,20,90,6.244464,-1.433284,13.406582,2.431095,0.768189,11.315307,8,3,0.997667
+ZL,initial,all,blocked,page pre role,39,65,49,101,22,73,13,10,39,6.130653,-8.929582,22.736881,1.586538,0.519816,6.3,5,3,0.990333
+ZL,initial,all,blocked,page pre rest,39,65,49,101,4,10,2,0,0,0.0,,,,,,0,0,
+ZL,initial,all,blocked,sheet hand pre rest,39,65,49,101,8,24,5,2,5,-20.588235,-54.545455,0.0,0.0,,,0,2,0.927833
+ZL,initial,1,side,page pre role,12,15,15,18,0,0,0,0,0,,,,,,,,,
+ZL,initial,1,side,page pre rest,12,15,15,18,0,0,0,0,0,,,,,,,,,
+ZL,initial,1,side,sheet hand pre rest,12,15,15,18,0,0,0,0,0,,,,,,,,,
+ZL,initial,1,ref,page pre role,14,18,12,19,4,9,4,1,3,-15.384615,-40.0,0.0,0.0,,,0,1,0.6835
+ZL,initial,1,ref,page pre rest,14,18,12,19,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+ZL,initial,1,ref,sheet hand pre rest,14,18,12,19,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+ZL,initial,1,hit,page pre role,1,20,24,273,12,43,10,4,16,-9.208103,-29.631463,15.84507,0.444444,0.0,2.666667,1,3,0.972333
+ZL,initial,1,hit,page pre rest,1,20,24,273,2,4,2,0,0,0.0,,,,,,0,0,
+ZL,initial,1,hit,sheet hand pre rest,1,20,24,273,5,14,4,1,4,-8.333333,-27.272727,0.0,0.0,,,0,1,0.679833
+ZL,initial,1,blocked,page pre role,1,7,0,13,2,4,2,1,2,50.0,,,,,,1,0,
+ZL,initial,1,blocked,page pre rest,1,7,0,13,0,0,0,0,0,,,,,,,,,
+ZL,initial,1,blocked,sheet hand pre rest,1,7,0,13,0,0,0,0,0,,,,,,,,,
+ZL,initial,2,side,page pre role,12,23,22,31,7,22,5,6,20,-63.194444,-93.333333,-29.807692,0.0,0.0,0.0,0,4,0.999667
+ZL,initial,2,side,page pre rest,12,23,22,31,2,4,2,0,0,0.0,,,,,,0,0,
+ZL,initial,2,side,sheet hand pre rest,12,23,22,31,3,9,3,3,9,-33.333333,-100.0,50.0,0.333333,0.0,2.0,1,2,0.964833
+ZL,initial,2,ref,page pre role,9,22,8,15,3,8,2,1,2,-27.272727,,,0.0,,,0,1,
+ZL,initial,2,ref,page pre rest,9,22,8,15,0,0,0,0,0,,,,,,,,,
+ZL,initial,2,ref,sheet hand pre rest,9,22,8,15,3,7,3,1,2,-30.0,-100.0,0.0,0.0,,,0,1,0.702667
+ZL,initial,2,hit,page pre role,46,76,138,342,38,297,9,25,253,13.644126,0.917798,25.303915,2.412683,1.064027,5.440954,6,2,1.0
+ZL,initial,2,hit,page pre rest,46,76,138,342,28,80,8,3,8,7.064047,0.0,11.91114,,,,3,0,0.0
+ZL,initial,2,hit,sheet hand pre rest,46,76,138,342,36,152,9,11,49,14.412022,9.052304,17.777438,10.6,,,5,0,0.6585
+ZL,initial,2,blocked,page pre role,21,30,25,46,9,34,6,5,17,15.436242,-3.157895,41.232227,3.3,,,3,1,0.669
+ZL,initial,2,blocked,page pre rest,21,30,25,46,1,2,1,0,0,0.0,,,,,,0,0,
+ZL,initial,2,blocked,sheet hand pre rest,21,30,25,46,4,11,3,1,3,-26.666667,-100.0,0.0,0.0,,,0,1,0.702667
+ZL,initial,3,side,page pre role,17,21,16,25,6,17,4,3,10,37.614679,0.0,80.0,,,,2,0,0.0
+ZL,initial,3,side,page pre rest,17,21,16,25,0,0,0,0,0,,,,,,,,,
+ZL,initial,3,side,sheet hand pre rest,17,21,16,25,0,0,0,0,0,,,,,,,,,
+ZL,initial,3,ref,page pre role,16,24,12,17,6,17,5,4,12,-1.834862,-52.173913,54.368932,0.933333,,,2,2,0.919833
+ZL,initial,3,ref,page pre rest,16,24,12,17,0,0,0,0,0,,,,,,,,,
+ZL,initial,3,ref,sheet hand pre rest,16,24,12,17,2,4,2,0,0,0.0,,,,,,0,0,
+ZL,initial,3,hit,page pre role,40,63,207,440,28,340,7,24,321,12.343305,-4.673054,19.897596,1.8071,0.80722,3.443612,4,2,1.0
+ZL,initial,3,hit,page pre rest,40,63,207,440,20,64,6,4,11,-0.734651,-10.832259,29.508197,0.9,,,2,1,0.656167
+ZL,initial,3,hit,sheet hand pre rest,40,63,207,440,26,127,6,8,37,-2.045155,-8.076947,11.536581,0.729223,0.076923,4.46,3,2,0.983833
+ZL,initial,3,blocked,page pre role,17,23,23,40,11,35,5,4,20,-7.786885,-58.823529,3.217158,0.486486,0.0,1.5,1,2,0.9925
+ZL,initial,3,blocked,page pre rest,17,23,23,40,3,8,1,0,0,0.0,,,,,,0,0,
+ZL,initial,3,blocked,sheet hand pre rest,17,23,23,40,4,13,2,1,2,-15.789474,,,0.0,,,0,1,
+ZL,initial,4,side,page pre role,0,0,1,1,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,side,page pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,side,sheet hand pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,ref,page pre role,0,0,1,1,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,ref,page pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,ref,sheet hand pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,hit,page pre role,0,0,0,7,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,hit,page pre rest,0,0,0,7,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,hit,sheet hand pre rest,0,0,0,7,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,blocked,page pre role,0,0,0,0,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,blocked,page pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+ZL,initial,4,blocked,sheet hand pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+ZL,initial,5,side,page pre role,4,5,2,4,2,4,2,1,2,50.0,,,,,,1,0,
+ZL,initial,5,side,page pre rest,4,5,2,4,0,0,0,0,0,,,,,,,,,
+ZL,initial,5,side,sheet hand pre rest,4,5,2,4,0,0,0,0,0,,,,,,,,,
+ZL,initial,5,ref,page pre role,2,2,0,1,0,0,0,0,0,,,,,,,,,
+ZL,initial,5,ref,page pre rest,2,2,0,1,0,0,0,0,0,,,,,,,,,
+ZL,initial,5,ref,sheet hand pre rest,2,2,0,1,0,0,0,0,0,,,,,,,,,
+ZL,initial,5,hit,page pre role,1,7,14,41,4,29,2,3,26,-8.443604,,,0.610465,,,0,2,
+ZL,initial,5,hit,page pre rest,1,7,14,41,0,0,0,0,0,,,,,,,,,
+ZL,initial,5,hit,sheet hand pre rest,1,7,14,41,1,2,1,0,0,0.0,,,,,,0,0,
+ZL,initial,5,blocked,page pre role,0,5,1,2,0,0,0,0,0,,,,,,,,,
+ZL,initial,5,blocked,page pre rest,0,5,1,2,0,0,0,0,0,,,,,,,,,
+ZL,initial,5,blocked,sheet hand pre rest,0,5,1,2,0,0,0,0,0,,,,,,,,,
+ZL,inside,all,side,page pre role,67,89,77,100,16,43,8,4,10,22.477064,5.772603,45.454545,,,,4,0,0.0
+ZL,inside,all,side,page pre rest,67,89,77,100,3,8,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,all,side,sheet hand pre rest,67,89,77,100,6,15,5,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,all,ref,page pre role,64,90,51,79,5,15,3,2,9,1.923077,0.0,3.225806,1.166667,,,1,0,0.704833
+ZL,inside,all,ref,page pre rest,64,90,51,79,3,6,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,all,ref,sheet hand pre rest,64,90,51,79,6,15,5,1,4,13.636364,0.0,25.0,,,,1,0,0.0
+ZL,inside,all,hit,page pre role,77,178,467,1517,89,415,31,27,121,7.405723,2.554397,12.775312,2.534071,1.347415,9.143516,12,2,0.993833
+ZL,inside,all,hit,page pre rest,77,178,467,1517,51,163,25,1,2,1.501842,0.0,5.019594,,,,1,0,0.0
+ZL,inside,all,hit,sheet hand pre rest,77,178,467,1517,67,331,31,4,21,3.151701,0.0,7.935367,,,,3,0,0.0
+ZL,inside,all,blocked,page pre role,32,67,45,111,9,23,8,2,4,0.0,-22.340426,28.767123,1.0,,,1,1,0.643167
+ZL,inside,all,blocked,page pre rest,32,67,45,111,4,9,4,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,all,blocked,sheet hand pre rest,32,67,45,111,9,22,8,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,1,side,page pre role,13,18,15,20,1,2,1,0,0,0.0,,,,,,0,0,
+ZL,inside,1,side,page pre rest,13,18,15,20,0,0,0,0,0,,,,,,,,,
+ZL,inside,1,side,sheet hand pre rest,13,18,15,20,0,0,0,0,0,,,,,,,,,
+ZL,inside,1,ref,page pre role,8,15,11,26,0,0,0,0,0,,,,,,,,,
+ZL,inside,1,ref,page pre rest,8,15,11,26,0,0,0,0,0,,,,,,,,,
+ZL,inside,1,ref,sheet hand pre rest,8,15,11,26,0,0,0,0,0,,,,,,,,,
+ZL,inside,1,hit,page pre role,34,49,219,515,20,67,13,7,32,16.06949,6.80572,22.736767,9.457143,,,5,0,0.645833
+ZL,inside,1,hit,page pre rest,34,49,219,515,18,50,12,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,1,hit,sheet hand pre rest,34,49,219,515,21,104,16,2,13,3.240149,0.0,8.215055,,,,2,0,0.0
+ZL,inside,1,blocked,page pre role,15,17,19,32,3,6,3,1,2,33.333333,0.0,100.0,,,,1,0,0.0
+ZL,inside,1,blocked,page pre rest,15,17,19,32,2,5,2,0,0,0.0,,,,,,0,0,
+ZL,inside,1,blocked,sheet hand pre rest,15,17,19,32,4,10,4,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,2,side,page pre role,15,21,15,19,0,0,0,0,0,,,,,,,,,
+ZL,inside,2,side,page pre rest,15,21,15,19,1,2,1,0,0,0.0,,,,,,0,0,
+ZL,inside,2,side,sheet hand pre rest,15,21,15,19,3,6,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,2,ref,page pre role,25,33,14,23,4,13,2,2,9,2.222222,,,1.166667,,,1,0,
+ZL,inside,2,ref,page pre rest,25,33,14,23,2,4,2,0,0,0.0,,,,,,0,0,
+ZL,inside,2,ref,sheet hand pre rest,25,33,14,23,4,11,3,1,4,18.75,0.0,30.0,,,,1,0,0.0
+ZL,inside,2,hit,page pre role,17,37,99,369,20,87,8,2,6,8.569491,0.0,15.124941,,,,2,0,0.0
+ZL,inside,2,hit,page pre rest,17,37,99,369,12,35,6,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,2,hit,sheet hand pre rest,17,37,99,369,17,69,6,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,2,blocked,page pre role,7,15,10,22,1,2,1,0,0,0.0,,,,,,0,0,
+ZL,inside,2,blocked,page pre rest,7,15,10,22,0,0,0,0,0,,,,,,,,,
+ZL,inside,2,blocked,sheet hand pre rest,7,15,10,22,2,4,1,0,0,0.0,,,,,,0,0,
+ZL,inside,3,side,page pre role,34,41,38,47,13,37,6,3,8,20.643432,4.87239,46.428571,,,,3,0,0.0
+ZL,inside,3,side,page pre rest,34,41,38,47,2,6,2,0,0,0.0,,,,,,0,0,
+ZL,inside,3,side,sheet hand pre rest,34,41,38,47,3,9,2,0,0,0.0,,,,,,0,0,
+ZL,inside,3,ref,page pre role,31,39,25,29,1,2,1,0,0,0.0,,,,,,0,0,
+ZL,inside,3,ref,page pre rest,31,39,25,29,1,2,1,0,0,0.0,,,,,,0,0,
+ZL,inside,3,ref,sheet hand pre rest,31,39,25,29,2,4,2,0,0,0.0,,,,,,0,0,
+ZL,inside,3,hit,page pre role,25,77,141,562,42,239,8,17,81,3.679821,-2.904854,11.786579,1.443491,0.748415,4.571429,4,2,0.996333
+ZL,inside,3,hit,page pre rest,25,77,141,562,20,75,6,1,2,3.539624,0.0,12.181367,,,,1,0,0.0
+ZL,inside,3,hit,sheet hand pre rest,25,77,141,562,26,141,7,2,8,5.072548,0.0,17.701748,,,,1,0,0.0
+ZL,inside,3,blocked,page pre role,10,31,15,46,5,15,4,1,2,-13.461538,-42.857143,0.0,0.0,,,0,1,0.683167
+ZL,inside,3,blocked,page pre rest,10,31,15,46,2,4,2,0,0,0.0,,,,,,0,0,
+ZL,inside,3,blocked,sheet hand pre rest,10,31,15,46,3,8,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+ZL,inside,4,side,page pre role,1,1,1,2,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,side,page pre rest,1,1,1,2,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,side,sheet hand pre rest,1,1,1,2,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,ref,page pre role,0,0,0,0,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,ref,page pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,ref,sheet hand pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,hit,page pre role,0,3,2,18,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,hit,page pre rest,0,3,2,18,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,hit,sheet hand pre rest,0,3,2,18,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,blocked,page pre role,0,1,0,2,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,blocked,page pre rest,0,1,0,2,0,0,0,0,0,,,,,,,,,
+ZL,inside,4,blocked,sheet hand pre rest,0,1,0,2,0,0,0,0,0,,,,,,,,,
+ZL,inside,5,side,page pre role,4,8,8,12,2,4,1,1,2,50.0,,,,,,1,0,
+ZL,inside,5,side,page pre rest,4,8,8,12,0,0,0,0,0,,,,,,,,,
+ZL,inside,5,side,sheet hand pre rest,4,8,8,12,0,0,0,0,0,,,,,,,,,
+ZL,inside,5,ref,page pre role,0,3,1,1,0,0,0,0,0,,,,,,,,,
+ZL,inside,5,ref,page pre rest,0,3,1,1,0,0,0,0,0,,,,,,,,,
+ZL,inside,5,ref,sheet hand pre rest,0,3,1,1,0,0,0,0,0,,,,,,,,,
+ZL,inside,5,hit,page pre role,1,12,6,53,7,22,2,1,2,9.836066,,,,,,1,0,
+ZL,inside,5,hit,page pre rest,1,12,6,53,1,3,1,0,0,0.0,,,,,,0,0,
+ZL,inside,5,hit,sheet hand pre rest,1,12,6,53,3,17,2,0,0,0.0,,,,,,0,0,
+ZL,inside,5,blocked,page pre role,0,3,1,9,0,0,0,0,0,,,,,,,,,
+ZL,inside,5,blocked,page pre rest,0,3,1,9,0,0,0,0,0,,,,,,,,,
+ZL,inside,5,blocked,sheet hand pre rest,0,3,1,9,0,0,0,0,0,,,,,,,,,
+IT,all,all,side,page pre role,173,229,193,260,48,144,19,25,79,2.535497,-12.466502,16.623064,1.152905,0.526401,2.793803,8,7,1.0
+IT,all,all,side,page pre rest,173,229,193,260,12,28,8,2,4,0.0,-24.324324,24.324324,1.0,,,1,1,0.6525
+IT,all,all,side,sheet hand pre rest,173,229,193,260,21,62,11,8,29,-4.606061,-35.087964,17.98112,0.743243,0.08834,5.0,4,3,0.9655
+IT,all,all,ref,page pre role,164,238,144,215,37,103,18,17,55,4.707527,-11.839171,18.94768,1.310769,0.5,3.266818,8,6,1.0
+IT,all,all,ref,page pre rest,164,238,144,215,6,13,5,1,2,-15.789474,-56.25,0.0,0.0,,,0,1,0.6645
+IT,all,all,ref,sheet hand pre rest,164,238,144,215,23,58,14,10,24,-17.073171,-33.156386,2.131676,0.363636,0.0,1.150192,2,6,0.999833
+IT,all,all,hit,page pre role,229,488,1236,3994,250,1870,44,130,1268,7.986384,3.039912,12.659787,1.761932,1.250664,2.564871,20,10,1.0
+IT,all,all,hit,page pre rest,229,488,1236,3994,155,527,39,13,45,3.414152,-0.069115,6.854832,4.7,,,9,1,0.633167
+IT,all,all,hit,sheet hand pre rest,229,488,1236,3994,212,1117,42,38,225,6.090775,2.114637,10.052357,4.986951,1.843419,23.617143,18,1,0.997833
+IT,all,all,blocked,page pre role,100,189,129,299,50,165,21,21,80,-3.509829,-14.638549,8.653846,0.780488,0.294075,1.82327,5,8,1.0
+IT,all,all,blocked,page pre rest,100,189,129,299,12,31,10,1,2,6.78733,0.0,25.714286,,,,1,0,0.0
+IT,all,all,blocked,sheet hand pre rest,100,189,129,299,26,76,14,3,7,-3.807711,-13.024146,7.550971,0.428571,,,1,2,0.886167
+IT,all,1,side,page pre role,45,62,45,58,4,8,3,1,2,-25.0,-50.0,0.0,0.0,,,0,1,0.702667
+IT,all,1,side,page pre rest,45,62,45,58,0,0,0,0,0,,,,,,,,,
+IT,all,1,side,sheet hand pre rest,45,62,45,58,0,0,0,0,0,,,,,,,,,
+IT,all,1,ref,page pre role,42,58,36,60,7,17,6,5,13,17.021277,-37.5,62.5,1.8,,,3,2,0.908833
+IT,all,1,ref,page pre rest,42,58,36,60,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+IT,all,1,ref,sheet hand pre rest,42,58,36,60,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+IT,all,1,hit,page pre role,51,104,383,1259,60,225,23,24,108,11.669337,1.929836,21.452904,2.513621,1.2,5.645688,9,2,1.0
+IT,all,1,hit,page pre rest,51,104,383,1259,40,125,21,2,13,3.986507,0.0,10.095557,,,,2,0,0.0
+IT,all,1,hit,sheet hand pre rest,51,104,383,1259,49,264,22,7,68,4.162862,1.182575,7.626757,8.433333,,,6,0,0.6345
+IT,all,1,blocked,page pre role,21,35,30,69,9,20,7,4,9,3.448276,-36.363636,57.142857,1.2,,,2,1,0.668167
+IT,all,1,blocked,page pre rest,21,35,30,69,4,10,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,all,1,blocked,sheet hand pre rest,21,35,30,69,6,19,6,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,all,2,side,page pre role,40,59,55,74,10,34,6,9,32,-28.318584,-59.722222,-2.822581,0.315508,0.058824,0.888889,1,4,1.0
+IT,all,2,side,page pre rest,40,59,55,74,4,9,4,2,4,0.0,-69.230769,69.230769,1.0,,,1,1,0.679333
+IT,all,2,side,sheet hand pre rest,40,59,55,74,10,30,5,6,22,-26.865672,-76.646707,13.333333,0.27027,0.0,2.5,2,3,0.986333
+IT,all,2,ref,page pre role,48,78,41,65,9,28,4,5,17,8.368201,-38.297872,43.529412,1.588235,,,2,1,0.939833
+IT,all,2,ref,page pre rest,48,78,41,65,3,7,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,all,2,ref,sheet hand pre rest,48,78,41,65,11,30,6,4,11,-16.203704,-27.272727,0.0,0.3,,,0,2,0.909167
+IT,all,2,hit,page pre role,89,158,343,1065,76,608,10,43,438,9.951838,0.422434,16.927705,2.087738,1.035949,3.569676,6,4,1.0
+IT,all,2,hit,page pre rest,89,158,343,1065,56,187,10,6,18,5.93435,1.889339,8.812901,,,,4,0,0.0
+IT,all,2,hit,sheet hand pre rest,89,158,343,1065,70,350,10,16,83,12.866047,7.636767,15.776223,18.971429,,,5,0,0.652167
+IT,all,2,blocked,page pre role,41,66,48,92,20,64,7,9,30,10.419162,-3.061945,31.818182,2.208333,0.733333,10.833333,3,2,0.980167
+IT,all,2,blocked,page pre rest,41,66,48,92,4,8,4,1,2,25.0,0.0,75.0,,,,1,0,0.0
+IT,all,2,blocked,sheet hand pre rest,41,66,48,92,11,30,4,2,5,-2.45098,-22.304833,37.815126,0.75,,,1,1,0.683167
+IT,all,3,side,page pre role,77,91,79,107,30,94,8,13,41,11.5625,-1.201923,31.098094,2.345455,0.916997,12.5,5,2,0.977333
+IT,all,3,side,page pre rest,77,91,79,107,8,19,4,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,all,3,side,sheet hand pre rest,77,91,79,107,11,32,6,2,7,16.548463,0.0,32.727273,,,,2,0,0.0
+IT,all,3,ref,page pre role,70,93,63,84,21,58,8,7,25,-0.752823,-22.391942,15.104167,0.945455,0.114286,3.8,3,3,0.996
+IT,all,3,ref,page pre rest,70,93,63,84,2,4,1,0,0,0.0,,,,,,0,0,
+IT,all,3,ref,sheet hand pre rest,70,93,63,84,10,24,6,4,9,-3.04878,-28.169014,43.478261,0.833333,,,2,2,0.915167
+IT,all,3,hit,page pre role,85,199,484,1510,101,965,8,59,689,5.738467,-2.479156,13.725811,1.451964,0.84444,2.715714,4,3,1.0
+IT,all,3,hit,page pre rest,85,199,484,1510,57,209,7,5,14,0.805395,-4.126753,8.652658,1.333333,,,3,1,0.6565
+IT,all,3,hit,sheet hand pre rest,85,199,484,1510,88,482,8,14,71,1.698227,-2.796676,8.400297,1.610127,0.393604,14.3,6,1,0.997
+IT,all,3,blocked,page pre role,37,77,48,122,21,81,7,8,41,-15.611146,-33.945387,-5.657492,0.26087,0.0,0.632727,0,5,1.0
+IT,all,3,blocked,page pre rest,37,77,48,122,4,13,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,all,3,blocked,sheet hand pre rest,37,77,48,122,9,27,4,1,2,-7.643312,-17.391304,0.0,0.0,,,0,1,0.683167
+IT,all,4,side,page pre role,2,2,2,2,0,0,0,0,0,,,,,,,,,
+IT,all,4,side,page pre rest,2,2,2,2,0,0,0,0,0,,,,,,,,,
+IT,all,4,side,sheet hand pre rest,2,2,2,2,0,0,0,0,0,,,,,,,,,
+IT,all,4,ref,page pre role,0,0,1,1,0,0,0,0,0,,,,,,,,,
+IT,all,4,ref,page pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+IT,all,4,ref,sheet hand pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+IT,all,4,hit,page pre role,1,4,1,26,1,2,1,0,0,0.0,,,,,,0,0,
+IT,all,4,hit,page pre rest,1,4,1,26,0,0,0,0,0,,,,,,,,,
+IT,all,4,hit,sheet hand pre rest,1,4,1,26,0,0,0,0,0,,,,,,,,,
+IT,all,4,blocked,page pre role,0,1,1,3,0,0,0,0,0,,,,,,,,,
+IT,all,4,blocked,page pre rest,0,1,1,3,0,0,0,0,0,,,,,,,,,
+IT,all,4,blocked,sheet hand pre rest,0,1,1,3,0,0,0,0,0,,,,,,,,,
+IT,all,5,side,page pre role,9,15,12,19,4,8,2,2,4,50.0,,,,,,2,0,
+IT,all,5,side,page pre rest,9,15,12,19,0,0,0,0,0,,,,,,,,,
+IT,all,5,side,sheet hand pre rest,9,15,12,19,0,0,0,0,0,,,,,,,,,
+IT,all,5,ref,page pre role,4,9,3,5,0,0,0,0,0,,,,,,,,,
+IT,all,5,ref,page pre rest,4,9,3,5,0,0,0,0,0,,,,,,,,,
+IT,all,5,ref,sheet hand pre rest,4,9,3,5,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+IT,all,5,hit,page pre role,3,23,25,134,12,70,2,4,33,2.761238,,,1.365517,,,1,1,
+IT,all,5,hit,page pre rest,3,23,25,134,2,6,1,0,0,0.0,,,,,,0,0,
+IT,all,5,hit,sheet hand pre rest,3,23,25,134,5,21,2,1,3,9.411765,,,,,,1,0,
+IT,all,5,blocked,page pre role,1,10,2,13,0,0,0,0,0,,,,,,,,,
+IT,all,5,blocked,page pre rest,1,10,2,13,0,0,0,0,0,,,,,,,,,
+IT,all,5,blocked,sheet hand pre rest,1,10,2,13,0,0,0,0,0,,,,,,,,,
+IT,initial,all,side,page pre role,64,92,78,110,20,62,14,15,50,-15.841584,-44.706487,12.426389,0.516981,0.12,1.826667,3,6,1.0
+IT,initial,all,side,page pre rest,64,92,78,110,4,9,4,1,2,23.076923,0.0,75.0,,,,1,0,0.0
+IT,initial,all,side,sheet hand pre rest,64,92,78,110,8,29,7,6,25,5.99455,-42.44186,51.515152,1.25,,,4,2,0.904333
+IT,initial,all,ref,page pre role,69,105,58,86,21,61,13,8,28,-3.163017,-24.925912,12.634146,0.8,0.0,2.728788,3,4,0.9985
+IT,initial,all,ref,page pre rest,69,105,58,86,2,4,2,1,2,-50.0,,,0.0,,,0,1,
+IT,initial,all,ref,sheet hand pre rest,69,105,58,86,10,23,10,4,10,-24.242424,-60.606061,6.451613,0.2,0.0,1.333333,1,3,0.967667
+IT,initial,all,hit,page pre role,121,229,531,1698,106,1110,33,78,989,9.152087,0.112654,15.851477,1.655232,1.006626,2.558222,13,12,1.0
+IT,initial,all,hit,page pre rest,121,229,531,1698,71,220,20,10,30,4.377226,-2.359863,10.410076,3.116667,,,6,1,0.637833
+IT,initial,all,hit,sheet hand pre rest,121,229,531,1698,98,471,27,30,153,9.538539,1.194397,16.314432,3.864835,1.210197,17.000222,11,2,0.998333
+IT,initial,all,blocked,page pre role,53,90,68,139,30,115,14,17,71,-1.909006,-16.795396,14.122171,0.896253,0.349344,2.164222,4,7,1.0
+IT,initial,all,blocked,page pre rest,53,90,68,139,5,14,4,1,2,14.851485,0.0,75.0,,,,1,0,0.0
+IT,initial,all,blocked,sheet hand pre rest,53,90,68,139,11,35,7,3,7,-8.324662,-24.174053,20.134228,0.428571,,,1,2,0.901333
+IT,initial,1,side,page pre role,19,27,21,26,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+IT,initial,1,side,page pre rest,19,27,21,26,0,0,0,0,0,,,,,,,,,
+IT,initial,1,side,sheet hand pre rest,19,27,21,26,0,0,0,0,0,,,,,,,,,
+IT,initial,1,ref,page pre role,25,30,17,25,3,7,3,1,3,-20.0,-50.0,0.0,0.0,,,0,1,0.7035
+IT,initial,1,ref,page pre rest,25,30,17,25,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+IT,initial,1,ref,sheet hand pre rest,25,30,17,25,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+IT,initial,1,hit,page pre role,2,28,36,442,20,75,14,8,29,-8.581937,-23.545013,5.835544,0.5,0.0,1.5,2,5,0.9995
+IT,initial,1,hit,page pre rest,2,28,36,442,5,10,5,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,initial,1,hit,sheet hand pre rest,2,28,36,442,11,29,9,1,4,-3.75,-12.5,0.0,0.0,,,0,1,0.648
+IT,initial,1,blocked,page pre role,2,9,0,19,1,2,1,1,2,100.0,,,,,,1,0,
+IT,initial,1,blocked,page pre rest,2,9,0,19,0,0,0,0,0,,,,,,,,,
+IT,initial,1,blocked,sheet hand pre rest,2,9,0,19,0,0,0,0,0,,,,,,,,,
+IT,initial,2,side,page pre role,18,30,28,40,8,27,5,7,25,-31.428571,-68.965517,-3.030303,0.241379,0.0,0.846154,0,3,0.999667
+IT,initial,2,side,page pre rest,18,30,28,40,3,7,3,1,2,30.0,0.0,100.0,,,,1,0,0.0
+IT,initial,2,side,sheet hand pre rest,18,30,28,40,5,20,4,4,18,-19.047619,-78.571429,28.571429,0.454545,,,2,2,0.939833
+IT,initial,2,ref,page pre role,14,34,17,25,3,9,2,1,2,-26.086957,,,0.0,,,0,1,
+IT,initial,2,ref,page pre rest,14,34,17,25,1,2,1,0,0,0.0,,,,,,0,0,
+IT,initial,2,ref,sheet hand pre rest,14,34,17,25,5,12,5,1,3,-23.529412,-66.666667,0.0,0.0,,,0,1,0.6735
+IT,initial,2,hit,page pre role,65,103,204,530,46,461,9,36,416,12.062918,1.573772,20.050496,2.14858,1.11647,3.715799,6,3,1.0
+IT,initial,2,hit,page pre rest,65,103,204,530,39,126,8,6,18,8.404662,2.920684,11.334855,,,,4,0,0.0
+IT,initial,2,hit,sheet hand pre rest,65,103,204,530,48,242,9,16,83,18.033742,12.074561,20.690616,18.971429,,,5,0,0.6585
+IT,initial,2,blocked,page pre role,31,44,34,59,16,56,7,9,30,12.167832,-3.647416,36.133122,2.208333,0.733333,10.833333,3,2,0.980167
+IT,initial,2,blocked,page pre rest,31,44,34,59,3,6,3,1,2,33.333333,0.0,100.0,,,,1,0,0.0
+IT,initial,2,blocked,sheet hand pre rest,31,44,34,59,6,19,4,2,5,-4.032258,-31.746032,53.571429,0.75,,,1,1,0.683167
+IT,initial,3,side,page pre role,22,28,25,38,9,29,6,6,21,-4.891304,-56.756757,33.027523,0.8,,,2,2,0.917333
+IT,initial,3,side,page pre rest,22,28,25,38,1,2,1,0,0,0.0,,,,,,0,0,
+IT,initial,3,side,sheet hand pre rest,22,28,25,38,3,9,3,2,7,60.869565,0.0,100.0,,,,2,0,0.0
+IT,initial,3,ref,page pre role,27,38,23,33,15,45,8,6,23,3.953871,-20.838106,21.753014,1.3,0.16,5.35,3,2,0.976167
+IT,initial,3,ref,page pre rest,27,38,23,33,0,0,0,0,0,,,,,,,,,
+IT,initial,3,ref,sheet hand pre rest,27,38,23,33,4,9,4,2,5,-7.692308,-75.0,40.0,0.666667,,,1,1,0.679833
+IT,initial,3,hit,page pre role,52,89,274,659,34,530,8,30,511,10.256708,-9.574321,23.023617,1.602685,0.611576,4.082897,4,3,1.0
+IT,initial,3,hit,page pre rest,52,89,274,659,26,81,6,4,12,-0.924784,-9.141696,18.644068,0.833333,,,2,1,0.669
+IT,initial,3,hit,sheet hand pre rest,52,89,274,659,36,191,7,12,63,0.606509,-7.067437,11.729916,1.093671,0.27541,8.307692,5,1,0.997833
+IT,initial,3,blocked,page pre role,19,31,33,58,13,57,6,7,39,-18.778696,-62.857143,-5.983412,0.298456,0.0,0.654956,0,5,1.0
+IT,initial,3,blocked,page pre rest,19,31,33,58,2,8,1,0,0,0.0,,,,,,0,0,
+IT,initial,3,blocked,sheet hand pre rest,19,31,33,58,5,16,3,1,2,-12.903226,-21.052632,0.0,0.0,,,0,1,0.702667
+IT,initial,4,side,page pre role,0,0,1,1,0,0,0,0,0,,,,,,,,,
+IT,initial,4,side,page pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+IT,initial,4,side,sheet hand pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+IT,initial,4,ref,page pre role,0,0,1,1,0,0,0,0,0,,,,,,,,,
+IT,initial,4,ref,page pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+IT,initial,4,ref,sheet hand pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+IT,initial,4,hit,page pre role,0,0,0,6,0,0,0,0,0,,,,,,,,,
+IT,initial,4,hit,page pre rest,0,0,0,6,0,0,0,0,0,,,,,,,,,
+IT,initial,4,hit,sheet hand pre rest,0,0,0,6,0,0,0,0,0,,,,,,,,,
+IT,initial,4,blocked,page pre role,0,0,0,0,0,0,0,0,0,,,,,,,,,
+IT,initial,4,blocked,page pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+IT,initial,4,blocked,sheet hand pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+IT,initial,5,side,page pre role,5,7,3,5,2,4,2,1,2,50.0,,,,,,1,0,
+IT,initial,5,side,page pre rest,5,7,3,5,0,0,0,0,0,,,,,,,,,
+IT,initial,5,side,sheet hand pre rest,5,7,3,5,0,0,0,0,0,,,,,,,,,
+IT,initial,5,ref,page pre role,3,3,0,2,0,0,0,0,0,,,,,,,,,
+IT,initial,5,ref,page pre rest,3,3,0,2,0,0,0,0,0,,,,,,,,,
+IT,initial,5,ref,sheet hand pre rest,3,3,0,2,0,0,0,0,0,,,,,,,,,
+IT,initial,5,hit,page pre role,2,9,17,61,6,44,2,4,33,5.502002,,,1.365517,,,1,1,
+IT,initial,5,hit,page pre rest,2,9,17,61,1,3,1,0,0,0.0,,,,,,0,0,
+IT,initial,5,hit,sheet hand pre rest,2,9,17,61,3,9,2,1,3,17.391304,,,,,,1,0,
+IT,initial,5,blocked,page pre role,1,6,1,3,0,0,0,0,0,,,,,,,,,
+IT,initial,5,blocked,page pre rest,1,6,1,3,0,0,0,0,0,,,,,,,,,
+IT,initial,5,blocked,sheet hand pre rest,1,6,1,3,0,0,0,0,0,,,,,,,,,
+IT,inside,all,side,page pre role,109,137,115,150,28,82,13,10,29,15.292096,3.125,29.368206,3.870968,1.266333,20.333333,7,1,0.966667
+IT,inside,all,side,page pre rest,109,137,115,150,8,19,5,1,2,-10.714286,-56.25,0.0,0.0,,,0,1,0.6645
+IT,inside,all,side,sheet hand pre rest,109,137,115,150,13,33,10,2,4,-13.100437,-38.709677,0.0,0.0,,,0,2,0.89
+IT,inside,all,ref,page pre role,95,133,86,129,16,42,10,9,27,15.342466,-11.111111,44.3769,2.076923,0.580645,7.875,5,2,0.9705
+IT,inside,all,ref,page pre rest,95,133,86,129,4,9,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,all,ref,sheet hand pre rest,95,133,86,129,13,35,8,6,14,-12.244898,-35.496343,13.333333,0.5,0.0,2.0,1,3,0.997
+IT,inside,all,hit,page pre role,108,259,705,2296,144,760,40,52,279,6.535405,2.338562,12.504348,2.063931,1.32907,3.864272,15,5,1.0
+IT,inside,all,hit,page pre rest,108,259,705,2296,84,307,35,3,15,2.638182,0.0,5.919239,,,,3,0,0.0
+IT,inside,all,hit,sheet hand pre rest,108,259,705,2296,114,646,41,8,72,3.167624,0.85615,6.316718,,,,7,0,0.0
+IT,inside,all,blocked,page pre role,47,99,61,160,20,50,14,4,9,-6.849315,-24.001266,10.0,0.375,,,1,2,0.887
+IT,inside,all,blocked,page pre rest,47,99,61,160,7,17,6,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,all,blocked,sheet hand pre rest,47,99,61,160,15,41,12,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,1,side,page pre role,26,35,24,32,3,6,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,1,side,page pre rest,26,35,24,32,0,0,0,0,0,,,,,,,,,
+IT,inside,1,side,sheet hand pre rest,26,35,24,32,0,0,0,0,0,,,,,,,,,
+IT,inside,1,ref,page pre role,17,28,19,35,4,10,4,4,10,44.444444,-50.0,100.0,3.0,,,3,1,0.6835
+IT,inside,1,ref,page pre rest,17,28,19,35,0,0,0,0,0,,,,,,,,,
+IT,inside,1,ref,sheet hand pre rest,17,28,19,35,0,0,0,0,0,,,,,,,,,
+IT,inside,1,hit,page pre role,49,76,347,817,40,150,20,16,79,21.583663,9.218687,34.444862,8.005313,3.659317,25.327879,9,0,0.964833
+IT,inside,1,hit,page pre rest,49,76,347,817,35,115,20,2,13,4.390409,0.0,10.735849,,,,2,0,0.0
+IT,inside,1,hit,sheet hand pre rest,49,76,347,817,38,235,22,6,64,5.55203,1.689781,9.488957,,,,6,0,0.0
+IT,inside,1,blocked,page pre role,19,26,30,50,8,18,6,3,7,-7.692308,-44.117647,40.909091,0.6,,,1,1,0.666
+IT,inside,1,blocked,page pre rest,19,26,30,50,4,10,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,1,blocked,sheet hand pre rest,19,26,30,50,6,19,6,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,2,side,page pre role,22,29,27,34,2,7,2,2,7,-17.647059,,,0.571429,,,1,1,
+IT,inside,2,side,page pre rest,22,29,27,34,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+IT,inside,2,side,sheet hand pre rest,22,29,27,34,5,10,5,2,4,-40.0,-80.0,0.0,0.0,,,0,2,0.917333
+IT,inside,2,ref,page pre role,34,44,24,40,6,19,3,4,15,22.352941,0.0,100.0,3.375,,,2,0,0.702667
+IT,inside,2,ref,page pre rest,34,44,24,40,2,5,2,0,0,0.0,,,,,,0,0,
+IT,inside,2,ref,sheet hand pre rest,34,44,24,40,6,18,3,3,8,-11.450382,-42.857143,0.0,0.5,0.0,1.0,0,1,0.964833
+IT,inside,2,hit,page pre role,24,55,139,535,30,147,9,7,22,3.593264,-9.173701,12.007741,1.708333,0.083333,10.875,3,2,0.973
+IT,inside,2,hit,page pre rest,24,55,139,535,17,61,8,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,2,hit,sheet hand pre rest,24,55,139,535,22,108,9,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,2,blocked,page pre role,10,22,14,33,4,8,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,2,blocked,page pre rest,10,22,14,33,1,2,1,0,0,0.0,,,,,,0,0,
+IT,inside,2,blocked,sheet hand pre rest,10,22,14,33,5,11,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,3,side,page pre role,55,63,54,69,21,65,7,7,20,18.201754,7.827789,37.42515,9.3,,,5,0,0.663833
+IT,inside,3,side,page pre rest,55,63,54,69,7,17,4,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,3,side,sheet hand pre rest,55,63,54,69,8,23,5,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,3,ref,page pre role,43,55,40,51,6,13,3,1,2,-15.789474,-50.0,0.0,0.0,,,0,1,0.704833
+IT,inside,3,ref,page pre rest,43,55,40,51,2,4,1,0,0,0.0,,,,,,0,0,
+IT,inside,3,ref,sheet hand pre rest,43,55,40,51,6,15,4,2,4,0.0,-25.423729,75.0,1.0,,,1,1,0.679833
+IT,inside,3,hit,page pre role,33,110,210,851,67,435,8,29,178,1.32311,-1.157171,4.318479,1.156147,0.867107,1.614348,3,3,1.0
+IT,inside,3,hit,page pre rest,33,110,210,851,31,128,6,1,2,2.139923,0.0,6.983705,,,,1,0,0.0
+IT,inside,3,hit,sheet hand pre rest,33,110,210,851,52,291,8,2,8,2.521387,0.0,9.122207,,,,1,0,0.0
+IT,inside,3,blocked,page pre role,18,46,15,64,8,24,5,1,2,-8.571429,-27.272727,0.0,0.0,,,0,1,0.678
+IT,inside,3,blocked,page pre rest,18,46,15,64,2,5,2,0,0,0.0,,,,,,0,0,
+IT,inside,3,blocked,sheet hand pre rest,18,46,15,64,4,11,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+IT,inside,4,side,page pre role,2,2,1,1,0,0,0,0,0,,,,,,,,,
+IT,inside,4,side,page pre rest,2,2,1,1,0,0,0,0,0,,,,,,,,,
+IT,inside,4,side,sheet hand pre rest,2,2,1,1,0,0,0,0,0,,,,,,,,,
+IT,inside,4,ref,page pre role,0,0,0,0,0,0,0,0,0,,,,,,,,,
+IT,inside,4,ref,page pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+IT,inside,4,ref,sheet hand pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+IT,inside,4,hit,page pre role,1,4,1,20,1,2,1,0,0,0.0,,,,,,0,0,
+IT,inside,4,hit,page pre rest,1,4,1,20,0,0,0,0,0,,,,,,,,,
+IT,inside,4,hit,sheet hand pre rest,1,4,1,20,0,0,0,0,0,,,,,,,,,
+IT,inside,4,blocked,page pre role,0,1,1,3,0,0,0,0,0,,,,,,,,,
+IT,inside,4,blocked,page pre rest,0,1,1,3,0,0,0,0,0,,,,,,,,,
+IT,inside,4,blocked,sheet hand pre rest,0,1,1,3,0,0,0,0,0,,,,,,,,,
+IT,inside,5,side,page pre role,4,8,9,14,2,4,1,1,2,50.0,,,,,,1,0,
+IT,inside,5,side,page pre rest,4,8,9,14,0,0,0,0,0,,,,,,,,,
+IT,inside,5,side,sheet hand pre rest,4,8,9,14,0,0,0,0,0,,,,,,,,,
+IT,inside,5,ref,page pre role,1,6,3,3,0,0,0,0,0,,,,,,,,,
+IT,inside,5,ref,page pre rest,1,6,3,3,0,0,0,0,0,,,,,,,,,
+IT,inside,5,ref,sheet hand pre rest,1,6,3,3,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+IT,inside,5,hit,page pre role,1,14,8,73,6,26,2,0,0,0.0,,,,,,0,0,
+IT,inside,5,hit,page pre rest,1,14,8,73,1,3,1,0,0,0.0,,,,,,0,0,
+IT,inside,5,hit,sheet hand pre rest,1,14,8,73,2,12,2,0,0,0.0,,,,,,0,0,
+IT,inside,5,blocked,page pre role,0,4,1,10,0,0,0,0,0,,,,,,,,,
+IT,inside,5,blocked,page pre rest,0,4,1,10,0,0,0,0,0,,,,,,,,,
+IT,inside,5,blocked,sheet hand pre rest,0,4,1,10,0,0,0,0,0,,,,,,,,,
+RF,all,all,side,page pre role,121,160,127,176,34,90,13,16,44,9.944312,-14.259234,29.231132,1.735294,0.515899,9.166667,7,3,0.992667
+RF,all,all,side,page pre rest,121,160,127,176,6,14,4,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,all,all,side,sheet hand pre rest,121,160,127,176,11,27,7,2,6,0.0,-23.076923,22.222222,1.0,,,1,1,0.657333
+RF,all,all,ref,page pre role,115,172,87,130,17,46,11,8,25,-8.599779,-33.607515,11.04034,0.589474,0.0,2.1875,3,4,0.998667
+RF,all,all,ref,page pre rest,115,172,87,130,4,8,4,1,2,-25.0,-75.0,0.0,0.0,,,0,1,0.679333
+RF,all,all,ref,sheet hand pre rest,115,172,87,130,14,34,10,5,12,-6.0,-24.0,18.181818,0.666667,,,1,2,0.891833
+RF,all,all,hit,page pre role,158,329,865,2697,175,1076,41,85,687,7.408431,1.586277,12.001291,1.709081,1.124854,2.423171,14,12,1.0
+RF,all,all,hit,page pre rest,158,329,865,2697,90,285,31,8,25,3.863412,-0.322862,8.923438,5.571429,,,6,1,0.639167
+RF,all,all,hit,sheet hand pre rest,158,329,865,2697,135,614,37,23,135,5.170883,1.243236,9.259033,4.266694,1.480634,18.930225,13,1,0.956833
+RF,all,all,blocked,page pre role,73,133,85,196,32,90,19,12,39,9.084482,-5.882353,23.00891,2.04898,0.62449,9.542857,7,3,0.9875
+RF,all,all,blocked,page pre rest,73,133,85,196,7,15,6,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,all,all,blocked,sheet hand pre rest,73,133,85,196,15,38,11,1,2,-5.504587,-20.224719,0.0,0.0,,,0,1,0.639833
+RF,all,1,side,page pre role,30,42,32,39,2,4,2,0,0,0.0,,,,,,0,0,
+RF,all,1,side,page pre rest,30,42,32,39,0,0,0,0,0,,,,,,,,,
+RF,all,1,side,sheet hand pre rest,30,42,32,39,0,0,0,0,0,,,,,,,,,
+RF,all,1,ref,page pre role,22,33,23,39,2,7,2,2,7,11.764706,,,1.5,,,1,1,
+RF,all,1,ref,page pre rest,22,33,23,39,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+RF,all,1,ref,sheet hand pre rest,22,33,23,39,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+RF,all,1,hit,page pre role,36,72,256,815,38,125,20,14,55,2.118156,-13.091347,18.343833,1.177606,0.263158,4.239286,4,5,0.9995
+RF,all,1,hit,page pre rest,36,72,256,815,23,70,15,1,7,1.822323,0.0,4.973063,,,,1,0,0.0
+RF,all,1,hit,sheet hand pre rest,36,72,256,815,28,138,17,4,44,4.540407,0.71604,8.27229,,,,4,0,0.0
+RF,all,1,blocked,page pre role,17,25,19,47,6,13,5,2,4,31.578947,0.0,80.0,,,,2,0,0.0
+RF,all,1,blocked,page pre rest,17,25,19,47,4,9,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,all,1,blocked,sheet hand pre rest,17,25,19,47,5,15,5,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,all,2,side,page pre role,31,43,34,48,6,17,4,6,17,-52.380952,-100.0,29.411765,0.214286,0.0,2.25,1,3,0.996
+RF,all,2,side,page pre rest,31,43,34,48,1,3,1,0,0,0.0,,,,,,0,0,
+RF,all,2,side,sheet hand pre rest,31,43,34,48,5,12,3,2,6,0.0,-50.0,50.0,1.0,,,1,1,0.702667
+RF,all,2,ref,page pre role,37,62,25,40,6,19,3,3,11,-9.424084,-100.0,3.225806,0.538462,0.0,1.166667,1,1,0.962
+RF,all,2,ref,page pre rest,37,62,25,40,2,4,2,0,0,0.0,,,,,,0,0,
+RF,all,2,ref,sheet hand pre rest,37,62,25,40,8,22,5,3,8,-9.375,-14.754098,0.0,0.5,,,0,1,0.6735
+RF,all,2,hit,page pre role,61,104,245,746,52,348,10,26,226,6.227857,-4.128909,13.145803,1.54944,0.749845,2.841956,5,4,1.0
+RF,all,2,hit,page pre rest,61,104,245,746,33,104,8,3,8,5.931533,0.0,14.262066,,,,2,0,0.0
+RF,all,2,hit,sheet hand pre rest,61,104,245,746,47,210,9,10,45,10.111536,4.814136,13.870134,9.611111,,,5,0,0.6585
+RF,all,2,blocked,page pre role,27,46,34,58,11,34,7,5,17,8.724832,-13.043478,31.081081,1.866667,,,3,1,0.900833
+RF,all,2,blocked,page pre rest,27,46,34,58,1,2,1,0,0,0.0,,,,,,0,0,
+RF,all,2,blocked,sheet hand pre rest,27,46,34,58,7,14,3,1,2,-14.285714,-100.0,0.0,0.0,,,0,1,0.702667
+RF,all,3,side,page pre role,51,62,50,71,22,61,5,8,23,20.184544,8.341511,37.062937,6.833333,,,4,0,0.6735
+RF,all,3,side,page pre rest,51,62,50,71,5,11,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,all,3,side,sheet hand pre rest,51,62,50,71,5,13,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,all,3,ref,page pre role,53,71,38,49,9,20,6,3,7,-13.793103,-48.0,14.814815,0.333333,,,1,2,0.915167
+RF,all,3,ref,page pre rest,53,71,38,49,1,2,1,0,0,0.0,,,,,,0,0,
+RF,all,3,ref,sheet hand pre rest,53,71,38,49,5,10,4,1,2,20.0,0.0,75.0,,,,1,0,0.0
+RF,all,3,hit,page pre role,58,131,341,1015,74,551,8,42,384,11.229672,3.249971,17.244764,2.179781,1.270319,3.78881,5,2,1.0
+RF,all,3,hit,page pre rest,58,131,341,1015,33,108,7,4,10,3.44922,-3.088803,18.502611,2.5,,,3,1,0.668167
+RF,all,3,hit,sheet hand pre rest,58,131,341,1015,56,248,8,9,46,1.667507,-3.336644,11.326354,1.564239,,,4,1,0.9055
+RF,all,3,blocked,page pre role,29,53,29,78,15,43,7,5,18,1.936445,-27.777778,18.799547,1.185714,,,2,2,0.902667
+RF,all,3,blocked,page pre rest,29,53,29,78,2,4,2,0,0,0.0,,,,,,0,0,
+RF,all,3,blocked,sheet hand pre rest,29,53,29,78,3,9,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,all,4,side,page pre role,1,2,2,3,0,0,0,0,0,,,,,,,,,
+RF,all,4,side,page pre rest,1,2,2,3,0,0,0,0,0,,,,,,,,,
+RF,all,4,side,sheet hand pre rest,1,2,2,3,0,0,0,0,0,,,,,,,,,
+RF,all,4,ref,page pre role,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,all,4,ref,page pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,all,4,ref,sheet hand pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,all,4,hit,page pre role,1,5,4,28,1,2,1,0,0,0.0,,,,,,0,0,
+RF,all,4,hit,page pre rest,1,5,4,28,0,0,0,0,0,,,,,,,,,
+RF,all,4,hit,sheet hand pre rest,1,5,4,28,1,2,1,0,0,0.0,,,,,,0,0,
+RF,all,4,blocked,page pre role,0,1,1,4,0,0,0,0,0,,,,,,,,,
+RF,all,4,blocked,page pre rest,0,1,1,4,0,0,0,0,0,,,,,,,,,
+RF,all,4,blocked,sheet hand pre rest,0,1,1,4,0,0,0,0,0,,,,,,,,,
+RF,all,5,side,page pre role,8,11,9,15,4,8,2,2,4,50.0,,,,,,2,0,
+RF,all,5,side,page pre rest,8,11,9,15,0,0,0,0,0,,,,,,,,,
+RF,all,5,side,sheet hand pre rest,8,11,9,15,1,2,1,0,0,0.0,,,,,,0,0,
+RF,all,5,ref,page pre role,3,6,1,2,0,0,0,0,0,,,,,,,,,
+RF,all,5,ref,page pre rest,3,6,1,2,0,0,0,0,0,,,,,,,,,
+RF,all,5,ref,sheet hand pre rest,3,6,1,2,0,0,0,0,0,,,,,,,,,
+RF,all,5,hit,page pre role,2,17,19,93,10,50,2,3,22,-3.768506,,,0.6,,,0,1,
+RF,all,5,hit,page pre rest,2,17,19,93,1,3,1,0,0,0.0,,,,,,0,0,
+RF,all,5,hit,sheet hand pre rest,2,17,19,93,3,16,2,0,0,0.0,,,,,,0,0,
+RF,all,5,blocked,page pre role,0,8,2,9,0,0,0,0,0,,,,,,,,,
+RF,all,5,blocked,page pre rest,0,8,2,9,0,0,0,0,0,,,,,,,,,
+RF,all,5,blocked,sheet hand pre rest,0,8,2,9,0,0,0,0,0,,,,,,,,,
+RF,initial,all,side,page pre role,41,59,53,76,14,38,9,10,29,-12.871287,-55.770349,28.105086,0.617647,0.0,3.5,3,4,0.994333
+RF,initial,all,side,page pre rest,41,59,53,76,1,3,1,0,0,0.0,,,,,,0,0,
+RF,initial,all,side,sheet hand pre rest,41,59,53,76,3,8,3,2,6,0.0,-100.0,50.0,1.0,,,1,1,0.702667
+RF,initial,all,ref,page pre role,44,73,33,47,11,27,9,5,12,-23.684211,-52.941176,2.857143,0.181818,0.0,1.2,1,4,0.994333
+RF,initial,all,ref,page pre rest,44,73,33,47,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+RF,initial,all,ref,sheet hand pre rest,44,73,33,47,6,13,6,2,4,-31.578947,-66.666667,0.0,0.0,,,0,2,0.908833
+RF,initial,all,hit,page pre role,80,152,377,1109,77,644,29,51,542,7.170379,-2.241665,13.440467,1.518027,0.868667,2.196298,9,11,1.0
+RF,initial,all,hit,page pre rest,80,152,377,1109,42,119,16,6,16,5.870841,-2.364937,16.981774,4.0,,,4,1,0.643833
+RF,initial,all,hit,sheet hand pre rest,80,152,377,1109,66,270,21,17,77,7.503484,0.193792,14.986731,3.342836,1.017427,13.68,8,1,0.957833
+RF,initial,all,blocked,page pre role,36,60,44,92,21,63,12,10,35,13.425039,-5.980066,31.709855,2.468571,0.669451,14.15,6,2,0.963333
+RF,initial,all,blocked,page pre rest,36,60,44,92,2,4,2,0,0,0.0,,,,,,0,0,
+RF,initial,all,blocked,sheet hand pre rest,36,60,44,92,5,11,4,1,2,-18.75,-69.230769,0.0,0.0,,,0,1,0.683167
+RF,initial,1,side,page pre role,13,18,17,19,0,0,0,0,0,,,,,,,,,
+RF,initial,1,side,page pre rest,13,18,17,19,0,0,0,0,0,,,,,,,,,
+RF,initial,1,side,sheet hand pre rest,13,18,17,19,0,0,0,0,0,,,,,,,,,
+RF,initial,1,ref,page pre role,14,17,11,15,1,3,1,1,3,-50.0,,,0.0,,,0,1,
+RF,initial,1,ref,page pre rest,14,17,11,15,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+RF,initial,1,ref,sheet hand pre rest,14,17,11,15,1,2,1,1,2,-100.0,,,0.0,,,0,1,
+RF,initial,1,hit,page pre role,1,22,24,275,12,42,10,5,19,-14.590651,-42.857143,11.27601,0.357143,0.0,2.142857,1,4,0.993167
+RF,initial,1,hit,page pre rest,1,22,24,275,2,4,2,0,0,0.0,,,,,,0,0,
+RF,initial,1,hit,sheet hand pre rest,1,22,24,275,5,13,5,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,initial,1,blocked,page pre role,1,6,0,16,2,4,2,1,2,50.0,,,,,,1,0,
+RF,initial,1,blocked,page pre rest,1,6,0,16,0,0,0,0,0,,,,,,,,,
+RF,initial,1,blocked,sheet hand pre rest,1,6,0,16,0,0,0,0,0,,,,,,,,,
+RF,initial,2,side,page pre role,10,18,18,28,5,15,3,5,15,-77.777778,-100.0,-50.0,0.0,0.0,0.0,0,3,1.0
+RF,initial,2,side,page pre rest,10,18,18,28,1,3,1,0,0,0.0,,,,,,0,0,
+RF,initial,2,side,sheet hand pre rest,10,18,18,28,3,8,3,2,6,0.0,-100.0,50.0,1.0,,,1,1,0.702667
+RF,initial,2,ref,page pre role,10,26,12,18,3,8,2,1,2,-27.272727,,,0.0,,,0,1,
+RF,initial,2,ref,page pre rest,10,26,12,18,0,0,0,0,0,,,,,,,,,
+RF,initial,2,ref,sheet hand pre rest,10,26,12,18,3,7,3,1,2,-30.0,-100.0,0.0,0.0,,,0,1,0.702667
+RF,initial,2,hit,page pre role,44,66,144,358,33,264,9,22,216,7.646549,-1.974213,14.847974,1.604053,0.877462,2.716141,4,4,1.0
+RF,initial,2,hit,page pre rest,44,66,144,358,23,70,8,3,8,8.640553,0.0,22.38806,,,,2,0,0.0
+RF,initial,2,hit,sheet hand pre rest,44,66,144,358,33,145,9,10,45,14.275189,6.487951,20.806508,9.611111,,,5,0,0.6585
+RF,initial,2,blocked,page pre role,20,29,24,37,9,30,6,5,17,10.077519,-15.384615,40.116279,1.866667,,,3,1,0.917333
+RF,initial,2,blocked,page pre rest,20,29,24,37,1,2,1,0,0,0.0,,,,,,0,0,
+RF,initial,2,blocked,sheet hand pre rest,20,29,24,37,4,8,3,1,2,-25.0,-100.0,0.0,0.0,,,0,1,0.702667
+RF,initial,3,side,page pre role,14,18,16,24,7,19,4,4,12,16.981132,-33.333333,42.857143,2.5,,,2,1,0.683167
+RF,initial,3,side,page pre rest,14,18,16,24,0,0,0,0,0,,,,,,,,,
+RF,initial,3,side,sheet hand pre rest,14,18,16,24,0,0,0,0,0,,,,,,,,,
+RF,initial,3,ref,page pre role,18,28,10,13,7,16,6,3,7,-17.391304,-53.571429,19.047619,0.333333,,,1,2,0.915167
+RF,initial,3,ref,page pre rest,18,28,10,13,0,0,0,0,0,,,,,,,,,
+RF,initial,3,ref,sheet hand pre rest,18,28,10,13,2,4,2,0,0,0.0,,,,,,0,0,
+RF,initial,3,hit,page pre role,34,57,196,431,28,313,8,21,285,13.11784,-3.330901,21.662754,2.065494,0.80394,4.269775,4,2,0.999333
+RF,initial,3,hit,page pre rest,34,57,196,431,17,45,6,3,8,2.479339,-8.474576,26.086957,1.5,,,2,1,0.656167
+RF,initial,3,hit,sheet hand pre rest,34,57,196,431,27,110,6,7,32,0.136704,-7.031904,12.909911,1.023638,,,3,1,0.913833
+RF,initial,3,blocked,page pre role,15,20,19,37,10,29,4,4,16,11.017598,-40.0,33.333333,2.371429,,,2,1,0.6835
+RF,initial,3,blocked,page pre rest,15,20,19,37,1,2,1,0,0,0.0,,,,,,0,0,
+RF,initial,3,blocked,sheet hand pre rest,15,20,19,37,1,3,1,0,0,0.0,,,,,,0,0,
+RF,initial,4,side,page pre role,0,0,1,1,0,0,0,0,0,,,,,,,,,
+RF,initial,4,side,page pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+RF,initial,4,side,sheet hand pre rest,0,0,1,1,0,0,0,0,0,,,,,,,,,
+RF,initial,4,ref,page pre role,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,initial,4,ref,page pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,initial,4,ref,sheet hand pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,initial,4,hit,page pre role,0,0,0,7,0,0,0,0,0,,,,,,,,,
+RF,initial,4,hit,page pre rest,0,0,0,7,0,0,0,0,0,,,,,,,,,
+RF,initial,4,hit,sheet hand pre rest,0,0,0,7,0,0,0,0,0,,,,,,,,,
+RF,initial,4,blocked,page pre role,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,initial,4,blocked,page pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,initial,4,blocked,sheet hand pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,initial,5,side,page pre role,4,5,1,4,2,4,2,1,2,50.0,,,,,,1,0,
+RF,initial,5,side,page pre rest,4,5,1,4,0,0,0,0,0,,,,,,,,,
+RF,initial,5,side,sheet hand pre rest,4,5,1,4,0,0,0,0,0,,,,,,,,,
+RF,initial,5,ref,page pre role,2,2,0,1,0,0,0,0,0,,,,,,,,,
+RF,initial,5,ref,page pre rest,2,2,0,1,0,0,0,0,0,,,,,,,,,
+RF,initial,5,ref,sheet hand pre rest,2,2,0,1,0,0,0,0,0,,,,,,,,,
+RF,initial,5,hit,page pre role,1,7,13,38,4,25,2,3,22,-9.090909,,,0.6,,,0,1,
+RF,initial,5,hit,page pre rest,1,7,13,38,0,0,0,0,0,,,,,,,,,
+RF,initial,5,hit,sheet hand pre rest,1,7,13,38,1,2,1,0,0,0.0,,,,,,0,0,
+RF,initial,5,blocked,page pre role,0,5,1,2,0,0,0,0,0,,,,,,,,,
+RF,initial,5,blocked,page pre rest,0,5,1,2,0,0,0,0,0,,,,,,,,,
+RF,initial,5,blocked,sheet hand pre rest,0,5,1,2,0,0,0,0,0,,,,,,,,,
+RF,inside,all,side,page pre role,80,101,74,100,20,52,9,6,15,25.265957,12.058366,42.857143,,,,5,0,0.0
+RF,inside,all,side,page pre rest,80,101,74,100,5,11,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,all,side,sheet hand pre rest,80,101,74,100,8,19,6,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,all,ref,page pre role,71,99,54,83,6,19,5,3,13,12.8,0.0,46.153846,2.333333,,,2,0,0.678
+RF,inside,all,ref,page pre rest,71,99,54,83,3,6,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,all,ref,sheet hand pre rest,71,99,54,83,8,21,6,3,8,9.677419,0.0,47.368421,2.0,,,1,0,0.661
+RF,inside,all,hit,page pre role,78,177,488,1588,98,432,34,34,145,7.696725,0.984914,14.134854,2.214401,1.106842,4.996875,12,6,1.0
+RF,inside,all,hit,page pre rest,78,177,488,1588,48,166,26,2,9,2.337524,0.0,6.269152,,,,2,0,0.0
+RF,inside,all,hit,sheet hand pre rest,78,177,488,1588,69,344,31,6,58,3.168632,0.305331,7.084759,17.461364,,,5,1,0.639167
+RF,inside,all,blocked,page pre role,37,73,41,104,11,27,9,2,4,0.0,-19.067797,25.568182,1.0,,,1,1,0.6585
+RF,inside,all,blocked,page pre rest,37,73,41,104,5,11,4,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,all,blocked,sheet hand pre rest,37,73,41,104,10,27,9,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,1,side,page pre role,17,24,15,20,2,4,2,0,0,0.0,,,,,,0,0,
+RF,inside,1,side,page pre rest,17,24,15,20,0,0,0,0,0,,,,,,,,,
+RF,inside,1,side,sheet hand pre rest,17,24,15,20,0,0,0,0,0,,,,,,,,,
+RF,inside,1,ref,page pre role,8,16,12,24,1,4,1,1,4,66.666667,,,,,,1,0,
+RF,inside,1,ref,page pre rest,8,16,12,24,0,0,0,0,0,,,,,,,,,
+RF,inside,1,ref,sheet hand pre rest,8,16,12,24,0,0,0,0,0,,,,,,,,,
+RF,inside,1,hit,page pre role,35,50,232,540,26,83,16,9,36,10.757946,-5.577999,31.703274,2.692308,0.461538,13.75,4,3,0.965333
+RF,inside,1,hit,page pre rest,35,50,232,540,21,66,15,1,7,1.946472,0.0,5.194056,,,,1,0,0.0
+RF,inside,1,hit,sheet hand pre rest,35,50,232,540,23,125,16,4,44,5.195602,0.898351,9.171679,,,,4,0,0.0
+RF,inside,1,blocked,page pre role,16,19,19,31,4,9,3,1,2,23.076923,0.0,100.0,,,,1,0,0.0
+RF,inside,1,blocked,page pre rest,16,19,19,31,4,9,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,1,blocked,sheet hand pre rest,16,19,19,31,5,15,5,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,2,side,page pre role,21,25,16,20,1,2,1,1,2,100.0,,,,,,1,0,
+RF,inside,2,side,page pre rest,21,25,16,20,0,0,0,0,0,,,,,,,,,
+RF,inside,2,side,sheet hand pre rest,21,25,16,20,2,4,2,0,0,0.0,,,,,,0,0,
+RF,inside,2,ref,page pre role,27,36,13,22,3,11,2,2,9,2.631579,,,1.166667,,,1,0,
+RF,inside,2,ref,page pre rest,27,36,13,22,2,4,2,0,0,0.0,,,,,,0,0,
+RF,inside,2,ref,sheet hand pre rest,27,36,13,22,5,15,3,2,6,0.0,0.0,0.0,1.0,,,0,0,0.702667
+RF,inside,2,hit,page pre role,17,38,101,388,19,84,7,4,10,1.801029,-20.942982,13.744131,1.25,,,2,2,0.900333
+RF,inside,2,hit,page pre rest,17,38,101,388,10,34,4,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,2,hit,sheet hand pre rest,17,38,101,388,14,65,4,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,2,blocked,page pre role,7,17,10,21,2,4,2,0,0,0.0,,,,,,0,0,
+RF,inside,2,blocked,page pre rest,7,17,10,21,0,0,0,0,0,,,,,,,,,
+RF,inside,2,blocked,sheet hand pre rest,7,17,10,21,3,6,2,0,0,0.0,,,,,,0,0,
+RF,inside,3,side,page pre role,37,44,34,47,15,42,5,4,11,21.594684,8.403361,38.095238,,,,3,0,0.0
+RF,inside,3,side,page pre rest,37,44,34,47,5,11,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,3,side,sheet hand pre rest,37,44,34,47,5,13,3,0,0,0.0,0.0,0.0,,,,0,0,0.0
+RF,inside,3,ref,page pre role,35,43,28,36,2,4,2,0,0,0.0,,,,,,0,0,
+RF,inside,3,ref,page pre rest,35,43,28,36,1,2,1,0,0,0.0,,,,,,0,0,
+RF,inside,3,ref,sheet hand pre rest,35,43,28,36,3,6,3,1,2,33.333333,0.0,100.0,,,,1,0,0.0
+RF,inside,3,hit,page pre role,24,74,145,584,46,238,8,21,99,9.464605,1.231964,18.203076,2.3702,1.1,7.125692,6,1,0.999333
+RF,inside,3,hit,page pre rest,24,74,145,584,16,63,6,1,2,4.287902,0.0,18.529412,,,,1,0,0.0
+RF,inside,3,hit,sheet hand pre rest,24,74,145,584,29,138,8,2,14,3.004946,-1.04358,13.837688,7.2,,,1,1,0.659333
+RF,inside,3,blocked,page pre role,14,33,10,41,5,14,4,1,2,-14.851485,-37.5,0.0,0.0,,,0,1,0.683167
+RF,inside,3,blocked,page pre rest,14,33,10,41,1,2,1,0,0,0.0,,,,,,0,0,
+RF,inside,3,blocked,sheet hand pre rest,14,33,10,41,2,6,2,0,0,0.0,,,,,,0,0,
+RF,inside,4,side,page pre role,1,2,1,2,0,0,0,0,0,,,,,,,,,
+RF,inside,4,side,page pre rest,1,2,1,2,0,0,0,0,0,,,,,,,,,
+RF,inside,4,side,sheet hand pre rest,1,2,1,2,0,0,0,0,0,,,,,,,,,
+RF,inside,4,ref,page pre role,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,inside,4,ref,page pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,inside,4,ref,sheet hand pre rest,0,0,0,0,0,0,0,0,0,,,,,,,,,
+RF,inside,4,hit,page pre role,1,5,4,21,1,2,1,0,0,0.0,,,,,,0,0,
+RF,inside,4,hit,page pre rest,1,5,4,21,0,0,0,0,0,,,,,,,,,
+RF,inside,4,hit,sheet hand pre rest,1,5,4,21,1,2,1,0,0,0.0,,,,,,0,0,
+RF,inside,4,blocked,page pre role,0,1,1,4,0,0,0,0,0,,,,,,,,,
+RF,inside,4,blocked,page pre rest,0,1,1,4,0,0,0,0,0,,,,,,,,,
+RF,inside,4,blocked,sheet hand pre rest,0,1,1,4,0,0,0,0,0,,,,,,,,,
+RF,inside,5,side,page pre role,4,6,8,11,2,4,1,1,2,50.0,,,,,,1,0,
+RF,inside,5,side,page pre rest,4,6,8,11,0,0,0,0,0,,,,,,,,,
+RF,inside,5,side,sheet hand pre rest,4,6,8,11,1,2,1,0,0,0.0,,,,,,0,0,
+RF,inside,5,ref,page pre role,1,4,1,1,0,0,0,0,0,,,,,,,,,
+RF,inside,5,ref,page pre rest,1,4,1,1,0,0,0,0,0,,,,,,,,,
+RF,inside,5,ref,sheet hand pre rest,1,4,1,1,0,0,0,0,0,,,,,,,,,
+RF,inside,5,hit,page pre role,1,10,6,55,6,25,2,0,0,0.0,,,,,,0,0,
+RF,inside,5,hit,page pre rest,1,10,6,55,1,3,1,0,0,0.0,,,,,,0,0,
+RF,inside,5,hit,sheet hand pre rest,1,10,6,55,2,14,2,0,0,0.0,,,,,,0,0,
+RF,inside,5,blocked,page pre role,0,3,1,7,0,0,0,0,0,,,,,,,,,
+RF,inside,5,blocked,page pre rest,0,3,1,7,0,0,0,0,0,,,,,,,,,
+RF,inside,5,blocked,sheet hand pre rest,0,3,1,7,0,0,0,0,0,,,,,,,,,

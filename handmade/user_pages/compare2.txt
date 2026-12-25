@@ -1,0 +1,27 @@
+USER page 1, symbols         (  1) n 114  signs 8  distinct 0.754  length 2.59  h2 0.851  place 0.129  near -0.023  doubled 0  doubled_exp 0.68  len_change -0.509
+USER page 2, Latin           (  1) n 104  signs 20  distinct 0.865  length 3.55  h2 0.7  place 0.479  near 0.0115  doubled 0  doubled_exp 0.327  len_change -0.173
+38 study volunteers, cut     ( 24) n 112.00 [108.00,115.00]  signs 23.50 [21.00,26.00]  distinct 0.79 [0.62,0.95]  length 5.10 [3.69,5.75]  h2 0.69 [0.63,0.75]  place 0.32 [0.16,0.56]  near -0.01 [-0.02,0.01]  doubled 0.00 [0.00,2.00]  doubled_exp 0.76 [0.20,2.26]  len_change 0.14 [-0.39,0.67]
+Voynich scribe 1             ( 31) n 110.00 [109.00,116.00]  signs 22.00 [20.00,23.00]  distinct 0.77 [0.70,0.85]  length 4.01 [3.75,4.54]  h2 0.52 [0.49,0.55]  place 0.84 [0.77,0.97]  near 0.02 [0.00,0.03]  doubled 1.00 [0.00,3.00]  doubled_exp 0.81 [0.44,1.47]  len_change 0.05 [-0.28,0.55]
+Voynich scribe 2             ( 32) n 111.00 [109.00,116.00]  signs 21.00 [18.00,22.00]  distinct 0.74 [0.65,0.84]  length 4.47 [4.07,4.91]  h2 0.47 [0.43,0.52]  place 0.86 [0.77,0.92]  near 0.01 [-0.01,0.02]  doubled 1.00 [0.00,3.00]  doubled_exp 0.91 [0.50,1.65]  len_change -0.11 [-0.54,0.39]
+Voynich scribe 3             ( 33) n 112.00 [109.00,118.00]  signs 20.00 [19.00,22.00]  distinct 0.81 [0.73,0.89]  length 4.76 [4.47,5.02]  h2 0.50 [0.46,0.53]  place 0.83 [0.73,0.92]  near 0.01 [-0.00,0.02]  doubled 1.00 [0.00,1.00]  doubled_exp 0.58 [0.30,1.14]  len_change 0.04 [-0.56,0.59]
+Pliny                        ( 28) n 108.00 [108.00,108.00]  signs 22.00 [21.00,22.00]  distinct 0.87 [0.76,0.94]  length 5.93 [5.46,6.32]  h2 0.76 [0.74,0.78]  place 0.23 [0.19,0.28]  near -0.00 [-0.01,0.01]  doubled 0.00 [0.00,0.00]  doubled_exp 0.43 [0.13,1.04]  len_change 0.17 [-0.37,0.74]
+German                       ( 28) n 108.00 [108.00,108.00]  signs 26.00 [26.00,27.00]  distinct 0.80 [0.71,0.84]  length 5.01 [4.56,5.35]  h2 0.68 [0.65,0.69]  place 0.33 [0.27,0.37]  near -0.01 [-0.01,0.01]  doubled 0.00 [0.00,1.00]  doubled_exp 0.74 [0.39,1.39]  len_change -0.15 [-0.70,0.74]
+
+--- added pages
+OTHER page, capitals         (  1) n 128  signs 25  distinct 0.727  length 4.65  h2 0.703  place 0.36  near -0.0205  doubled 0  doubled_exp 0.9  len_change -0.266
+OTHER page, capitals         (  1) top5 0.16  short 1.95  pairs 2.00  pairs_exp 0.39
+user page 1                  (  1) top5 0.17  short 1.13  pairs 2.00  pairs_exp 0.30
+user page 2                  (  1) top5 0.12  short 1.26  pairs 0.00  pairs_exp 0.04
+anonymous_02_handwritten     (  1) top5 0.11  short 2.04  pairs 0.00  pairs_exp 0.04
+anonymous_04_handwritten     (  1) top5 0.12  short 2.25  pairs 1.00  pairs_exp 0.05
+anonymous_05_handwritten     (  1) top5 0.16  short 1.95  pairs 2.00  pairs_exp 0.39
+mimrix_01_handwritten        (  1) top5 0.09  short 0.00  pairs 0.00  pairs_exp 0.00
+remotefox_01_latin           (  1) top5 0.11  short 3.86  pairs 0.00  pairs_exp 0.15
+study volunteers             ( 24) top5 0.18 [0.10,0.29]  short 1.79 [0.52,4.11]  pairs 1.00 [0.00,7.00]  pairs_exp 0.29 [0.00,2.22]
+Voynich scribe 1             ( 31) top5 0.18 [0.14,0.24]  short 0.96 [0.38,1.36]  pairs 1.00 [0.00,2.00]  pairs_exp 0.32 [0.11,0.89]
+Voynich scribe 2             ( 32) top5 0.19 [0.14,0.24]  short 0.52 [0.04,1.14]  pairs 1.00 [0.00,3.00]  pairs_exp 0.36 [0.11,1.07]
+Voynich scribe 3             ( 33) top5 0.15 [0.12,0.21]  short 0.51 [-0.01,1.17]  pairs 0.00 [0.00,1.00]  pairs_exp 0.15 [0.04,0.49]
+Pliny                        ( 28) top5 0.14 [0.10,0.19]  short 2.50 [1.38,3.45]  pairs 0.00 [0.00,2.00]  pairs_exp 0.09 [0.01,0.46]
+Italian                      ( 28) top5 0.18 [0.16,0.22]  short 2.66 [1.04,3.32]  pairs 1.00 [0.00,7.00]  pairs_exp 0.31 [0.15,0.73]
+German                       ( 28) top5 0.18 [0.14,0.23]  short 2.39 [1.05,2.98]  pairs 1.00 [0.00,5.00]  pairs_exp 0.24 [0.08,0.90]
+reading differs from his file: []

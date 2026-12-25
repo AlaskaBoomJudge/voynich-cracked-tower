@@ -1,0 +1,44 @@
+ZL A                       n 10000 returning places    1 vs    1.3+/- 0.9 (x 0.83) | 4-runs/1000   0.0 vs  0.1 | longest  3 | repeated pairs x1.25
+ZL A loose                 n 10000 returning places    3 vs    2.6+/- 1.6 (x 1.11) | 4-runs/1000   0.2 vs  0.1 | longest  4 | repeated pairs x1.24
+ZL B hand2                 n 10000 returning places    9 vs    1.0+/- 1.0 (x 6.33) | 4-runs/1000   0.2 vs  0.0 | longest  4 | repeated pairs x1.24
+ZL B hand2 loose           n 10000 returning places   24 vs    5.3+/- 1.9 (x 4.22) | 4-runs/1000   1.6 vs  0.1 | longest  5 | repeated pairs x1.16
+ZL B baths                 n  7958 returning places    8 vs    1.1+/- 1.2 (x 5.15) | 4-runs/1000   0.3 vs  0.0 | longest  4 | repeated pairs x1.26
+ZL B baths loose           n  7958 returning places   22 vs    4.1+/- 1.7 (x 4.89) | 4-runs/1000   2.0 vs  0.1 | longest  5 | repeated pairs x1.16
+ZL B hand3 recipes         n 10000 returning places    1 vs    0.2+/- 0.4 (x 2.14) | 4-runs/1000   0.0 vs  0.0 | longest  3 | repeated pairs x1.47
+ZL B hand3 recipes loose   n 10000 returning places    7 vs    0.7+/- 0.7 (x 6.52) | 4-runs/1000   0.4 vs  0.0 | longest  4 | repeated pairs x1.31
+IT A                       n 10000 returning places    1 vs    1.1+/- 0.8 (x 0.97) | 4-runs/1000   0.0 vs  0.0 | longest  3 | repeated pairs x1.17
+IT A loose                 n 10000 returning places    2 vs    3.0+/- 1.5 (x 0.72) | 4-runs/1000   0.2 vs  0.1 | longest  4 | repeated pairs x1.16
+IT B hand2                 n 10000 returning places   11 vs    1.4+/- 1.2 (x 6.22) | 4-runs/1000   0.4 vs  0.0 | longest  4 | repeated pairs x1.23
+IT B hand2 loose           n 10000 returning places   27 vs    5.4+/- 2.0 (x 4.66) | 4-runs/1000   2.0 vs  0.1 | longest  5 | repeated pairs x1.17
+IT B baths                 n  7890 returning places   10 vs    0.8+/- 0.8 (x 8.08) | 4-runs/1000   0.5 vs  0.0 | longest  4 | repeated pairs x1.25
+IT B baths loose           n  7890 returning places   26 vs    5.8+/- 2.3 (x 4.24) | 4-runs/1000   2.5 vs  0.1 | longest  5 | repeated pairs x1.18
+IT B hand3 recipes         n 10000 returning places    0 vs    0.1+/- 0.2 (x 0.91) | 4-runs/1000   0.0 vs  0.0 | longest  3 | repeated pairs x1.46
+IT B hand3 recipes loose   n 10000 returning places    8 vs    0.6+/- 0.7 (x 8.10) | 4-runs/1000   0.2 vs  0.0 | longest  4 | repeated pairs x1.31
+-- cookbooks
+b4                         n 10000 returning places  380 vs   24.8+/- 6.6 (x15.04) | 4-runs/1000  50.3 vs  0.5 | longest  8 | repeated pairs x1.65
+b4 as written              n 10000 returning places  361 vs   23.9+/- 4.3 (x14.82) | 4-runs/1000  45.6 vs  0.5 | longest  7 | repeated pairs x1.65
+gr1                        n 10000 returning places  541 vs   43.2+/- 7.1 (x12.38) | 4-runs/1000  81.9 vs  1.0 | longest 12 | repeated pairs x1.56
+gr1 as written             n 10000 returning places  507 vs   36.2+/- 5.5 (x13.81) | 4-runs/1000  69.4 vs  1.1 | longest 12 | repeated pairs x1.58
+h3                         n  5646 returning places  311 vs   25.2+/- 3.4 (x12.10) | 4-runs/1000  71.4 vs  1.4 | longest 10 | repeated pairs x1.73
+ka1                        n  6245 returning places  267 vs   24.1+/- 6.1 (x10.85) | 4-runs/1000  64.1 vs  0.8 | longest 15 | repeated pairs x1.72
+m11                        n  8259 returning places  388 vs   22.8+/- 5.6 (x16.67) | 4-runs/1000  90.6 vs  0.7 | longest 16 | repeated pairs x1.86
+w1                         n 10000 returning places  395 vs   22.5+/- 5.1 (x17.20) | 4-runs/1000  52.7 vs  0.6 | longest  9 | repeated pairs x1.67
+w1 as written              n 10000 returning places  365 vs   21.7+/- 5.0 (x16.46) | 4-runs/1000  45.3 vs  0.6 | longest  8 | repeated pairs x1.68
+w4                         n  8164 returning places  550 vs   43.8+/- 7.7 (x12.43) | 4-runs/1000 106.0 vs  1.3 | longest  9 | repeated pairs x1.54
+wo4                        n  9463 returning places  465 vs   35.9+/- 5.9 (x12.81) | 4-runs/1000  78.1 vs  1.0 | longest  8 | repeated pairs x1.60
+wo4 as written             n  9463 returning places  390 vs   20.4+/- 4.4 (x18.68) | 4-runs/1000  59.2 vs  0.4 | longest  8 | repeated pairs x1.64
+-- print
+Pliny                      n 10000 returning places   10 vs    0.1+/- 0.3 (x17.50) | 4-runs/1000   1.3 vs  0.0 | longest  5 | repeated pairs x2.20
+Italian                    n 10000 returning places   67 vs    1.1+/- 1.1 (x40.91) | 4-runs/1000  23.5 vs  0.0 | longest 32 | repeated pairs x1.88
+Caesar                     n  8172 returning places   17 vs    0.1+/- 0.2 (x31.82) | 4-runs/1000   3.2 vs  0.0 | longest  5 | repeated pairs x3.19
+Simplic.                   n 10000 returning places   31 vs    0.2+/- 0.4 (x42.00) | 4-runs/1000   9.4 vs  0.0 | longest 17 | repeated pairs x1.81
+Apicius                    n 10000 returning places  246 vs    2.4+/- 1.6 (x85.00) | 4-runs/1000  62.1 vs  0.0 | longest 17 | repeated pairs x2.36
+Linnaeus                   n 10000 returning places  568 vs    1.2+/- 0.9 (x324.86) | 4-runs/1000 150.8 vs  0.0 | longest 18 | repeated pairs x3.14
+Notoria                    n 10000 returning places  231 vs    2.1+/- 1.7 (x87.36) | 4-runs/1000  58.0 vs  0.0 | longest 18 | repeated pairs x2.81
+-- generators
+selfcite1                  n 10000 returning places    3 vs    0.1+/- 0.3 (x 5.83) | 4-runs/1000   0.0 vs  0.0 | longest  3 | repeated pairs x1.31
+selfcite2                  n 10000 returning places    2 vs    0.6+/- 0.7 (x 2.27) | 4-runs/1000   0.0 vs  0.0 | longest  3 | repeated pairs x1.22
+selfcite3                  n 10000 returning places    1 vs    0.1+/- 0.3 (x 2.50) | 4-runs/1000   0.0 vs  0.0 | longest  3 | repeated pairs x1.27
+naibbe                     n 10000 returning places    1 vs    0.0+/- 0.0 (x 3.00) | 4-runs/1000   0.0 vs  0.0 | longest  3 | repeated pairs x1.23
+planted 20 copies of 8 words with 2 changed -> extra places [20, 20, 19, 20, 20]
+planted 60 copies of 8 words with 2 changed -> extra places [53, 51, 56, 55, 57]

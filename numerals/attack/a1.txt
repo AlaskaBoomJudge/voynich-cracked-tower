@@ -1,0 +1,50 @@
+VOYNICH 1 {'kinds': 0.291, 'top100': 0.471, 'top1': 0.046, 'once': 0.691, 'wo': 0.079, 'dbl': 1.108}
+VOYNICH 23 {'kinds': 0.212, 'top100': 0.489, 'top1': 0.021, 'once': 0.684, 'wo': 0.165, 'dbl': 1.169}
+('latin', 'reuse', 0.3) {'kinds': 0.453, 'top100': 0.103, 'top1': 0.005, 'once': 0.543, 'wo': 0.063, 'dbl': 2.39} kinds/top100/order met: [False, False, np.True_] 
+('latin', 'reuse', 0.5) {'kinds': 0.386, 'top100': 0.125, 'top1': 0.005, 'once': 0.507, 'wo': 0.079, 'dbl': 2.174} kinds/top100/order met: [True, False, np.True_] 
+('latin', 'reuse', 0.7) {'kinds': 0.302, 'top100': 0.185, 'top1': 0.009, 'once': 0.472, 'wo': 0.133, 'dbl': 1.5} kinds/top100/order met: [True, False, np.True_] 
+('latin', 'reuse', 0.8) {'kinds': 0.252, 'top100': 0.241, 'top1': 0.016, 'once': 0.443, 'wo': 0.202, 'dbl': 1.166} kinds/top100/order met: [True, False, np.True_] 
+('latin', 'reuse', 0.9) {'kinds': 0.197, 'top100': 0.335, 'top1': 0.038, 'once': 0.405, 'wo': 0.341, 'dbl': 0.654} kinds/top100/order met: [True, True, np.False_] 
+('latin', 'reuse', 0.95) {'kinds': 0.168, 'top100': 0.389, 'top1': 0.023, 'once': 0.379, 'wo': 0.458, 'dbl': 0.628} kinds/top100/order met: [True, True, np.False_] 
+('latin', 'hom', 4, 1) {'kinds': 0.229, 'top100': 0.315, 'top1': 0.038, 'once': 0.512, 'wo': 0.225, 'dbl': 0.457} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'hom', 4, 2) {'kinds': 0.229, 'top100': 0.354, 'top1': 0.054, 'once': 0.52, 'wo': 0.314, 'dbl': 0.314} kinds/top100/order met: [True, True, np.False_] 
+('latin', 'hom', 8, 1) {'kinds': 0.235, 'top100': 0.265, 'top1': 0.029, 'once': 0.498, 'wo': 0.177, 'dbl': 0.632} kinds/top100/order met: [True, False, np.True_] 
+('latin', 'hom', 8, 2) {'kinds': 0.234, 'top100': 0.335, 'top1': 0.05, 'once': 0.513, 'wo': 0.287, 'dbl': 0.338} kinds/top100/order met: [True, True, np.False_] 
+('latin', 'hom', 20, 1) {'kinds': 0.243, 'top100': 0.222, 'top1': 0.022, 'once': 0.484, 'wo': 0.155, 'dbl': 0.852} kinds/top100/order met: [True, False, np.True_] 
+('latin', 'hom', 20, 2) {'kinds': 0.239, 'top100': 0.325, 'top1': 0.048, 'once': 0.513, 'wo': 0.279, 'dbl': 0.368} kinds/top100/order met: [True, True, np.False_] 
+('latin', 'list+nulls', 0.25, 100) {'kinds': 0.184, 'top100': 0.491, 'top1': 0.058, 'once': 0.564, 'wo': 0.205, 'dbl': 0.404} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'list+nulls', 0.25, 1000) {'kinds': 0.214, 'top100': 0.431, 'top1': 0.058, 'once': 0.534, 'wo': 0.21, 'dbl': 0.346} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'list+nulls', 0.4, 100) {'kinds': 0.159, 'top100': 0.566, 'top1': 0.076, 'once': 0.575, 'wo': 0.108, 'dbl': 0.73} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'list+nulls', 0.4, 1000) {'kinds': 0.195, 'top100': 0.457, 'top1': 0.053, 'once': 0.515, 'wo': 0.104, 'dbl': 0.595} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'list+nulls', 0.5, 100) {'kinds': 0.145, 'top100': 0.621, 'top1': 0.095, 'once': 0.584, 'wo': 0.054, 'dbl': 0.755} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'list+nulls', 0.5, 1000) {'kinds': 0.182, 'top100': 0.481, 'top1': 0.066, 'once': 0.503, 'wo': 0.054, 'dbl': 0.634} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'reuse+nulls', 0.7, 0.25, 300) {'kinds': 0.258, 'top100': 0.287, 'top1': 0.039, 'once': 0.47, 'wo': 0.057, 'dbl': 1.11} kinds/top100/order met: [True, False, np.True_] 
+('latin', 'reuse+nulls', 0.7, 0.4, 300) {'kinds': 0.222, 'top100': 0.378, 'top1': 0.063, 'once': 0.477, 'wo': 0.026, 'dbl': 0.94} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'reuse+nulls', 0.85, 0.25, 300) {'kinds': 0.202, 'top100': 0.347, 'top1': 0.039, 'once': 0.425, 'wo': 0.105, 'dbl': 0.943} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'reuse+nulls', 0.85, 0.4, 300) {'kinds': 0.175, 'top100': 0.421, 'top1': 0.063, 'once': 0.426, 'wo': 0.053, 'dbl': 0.915} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'hom+nulls', 8, 1, 0.25, 300) {'kinds': 0.217, 'top100': 0.332, 'top1': 0.038, 'once': 0.483, 'wo': 0.061, 'dbl': 0.848} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('latin', 'hom+nulls', 8, 1, 0.4, 300) {'kinds': 0.193, 'top100': 0.41, 'top1': 0.062, 'once': 0.482, 'wo': 0.026, 'dbl': 0.834} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('castilian', 'reuse', 0.3) {'kinds': 0.504, 'top100': 0.135, 'top1': 0.012, 'once': 0.632, 'wo': 0.022, 'dbl': 0.158} kinds/top100/order met: [False, False, np.True_] 
+('castilian', 'reuse', 0.5) {'kinds': 0.398, 'top100': 0.158, 'top1': 0.012, 'once': 0.565, 'wo': 0.036, 'dbl': 0.136} kinds/top100/order met: [True, False, np.True_] 
+('castilian', 'reuse', 0.7) {'kinds': 0.286, 'top100': 0.236, 'top1': 0.012, 'once': 0.514, 'wo': 0.08, 'dbl': 0.124} kinds/top100/order met: [True, False, np.True_] 
+('castilian', 'reuse', 0.8) {'kinds': 0.224, 'top100': 0.318, 'top1': 0.019, 'once': 0.493, 'wo': 0.162, 'dbl': 0.074} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('castilian', 'reuse', 0.9) {'kinds': 0.159, 'top100': 0.435, 'top1': 0.04, 'once': 0.455, 'wo': 0.341, 'dbl': 0.053} kinds/top100/order met: [True, True, np.False_] 
+('castilian', 'reuse', 0.95) {'kinds': 0.124, 'top100': 0.518, 'top1': 0.046, 'once': 0.43, 'wo': 0.486, 'dbl': 0.038} kinds/top100/order met: [False, True, np.False_] 
+('castilian', 'hom', 4, 1) {'kinds': 0.157, 'top100': 0.417, 'top1': 0.029, 'once': 0.482, 'wo': 0.257, 'dbl': 0.036} kinds/top100/order met: [True, True, np.False_] 
+('castilian', 'hom', 4, 2) {'kinds': 0.156, 'top100': 0.469, 'top1': 0.042, 'once': 0.492, 'wo': 0.369, 'dbl': 0.023} kinds/top100/order met: [True, True, np.False_] 
+('castilian', 'hom', 8, 1) {'kinds': 0.166, 'top100': 0.339, 'top1': 0.021, 'once': 0.456, 'wo': 0.172, 'dbl': 0.055} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('castilian', 'hom', 8, 2) {'kinds': 0.164, 'top100': 0.439, 'top1': 0.039, 'once': 0.48, 'wo': 0.328, 'dbl': 0.025} kinds/top100/order met: [True, True, np.False_] 
+('castilian', 'hom', 20, 1) {'kinds': 0.177, 'top100': 0.271, 'top1': 0.016, 'once': 0.43, 'wo': 0.118, 'dbl': 0.079} kinds/top100/order met: [True, False, np.True_] 
+('castilian', 'hom', 20, 2) {'kinds': 0.171, 'top100': 0.425, 'top1': 0.038, 'once': 0.479, 'wo': 0.31, 'dbl': 0.027} kinds/top100/order met: [True, True, np.False_] 
+('castilian', 'list+nulls', 0.25, 100) {'kinds': 0.118, 'top100': 0.598, 'top1': 0.046, 'once': 0.547, 'wo': 0.297, 'dbl': 0.273} kinds/top100/order met: [False, True, np.False_] 
+('castilian', 'list+nulls', 0.25, 1000) {'kinds': 0.149, 'top100': 0.542, 'top1': 0.046, 'once': 0.507, 'wo': 0.297, 'dbl': 0.189} kinds/top100/order met: [True, True, np.False_] 
+('castilian', 'list+nulls', 0.4, 100) {'kinds': 0.1, 'top100': 0.647, 'top1': 0.076, 'once': 0.542, 'wo': 0.175, 'dbl': 0.65} kinds/top100/order met: [False, True, np.True_] 
+('castilian', 'list+nulls', 0.4, 1000) {'kinds': 0.136, 'top100': 0.543, 'top1': 0.053, 'once': 0.463, 'wo': 0.176, 'dbl': 0.481} kinds/top100/order met: [False, True, np.True_] 
+('castilian', 'list+nulls', 0.5, 100) {'kinds': 0.088, 'top100': 0.685, 'top1': 0.095, 'once': 0.541, 'wo': 0.117, 'dbl': 0.732} kinds/top100/order met: [False, True, np.True_] 
+('castilian', 'list+nulls', 0.5, 1000) {'kinds': 0.125, 'top100': 0.553, 'top1': 0.066, 'once': 0.437, 'wo': 0.108, 'dbl': 0.593} kinds/top100/order met: [False, True, np.True_] 
+('castilian', 'reuse+nulls', 0.7, 0.25, 300) {'kinds': 0.24, 'top100': 0.321, 'top1': 0.039, 'once': 0.502, 'wo': 0.037, 'dbl': 0.745} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('castilian', 'reuse+nulls', 0.7, 0.4, 300) {'kinds': 0.199, 'top100': 0.403, 'top1': 0.063, 'once': 0.502, 'wo': 0.026, 'dbl': 0.873} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('castilian', 'reuse+nulls', 0.85, 0.25, 300) {'kinds': 0.171, 'top100': 0.406, 'top1': 0.039, 'once': 0.45, 'wo': 0.098, 'dbl': 0.632} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('castilian', 'reuse+nulls', 0.85, 0.4, 300) {'kinds': 0.143, 'top100': 0.467, 'top1': 0.063, 'once': 0.437, 'wo': 0.069, 'dbl': 0.828} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('castilian', 'hom+nulls', 8, 1, 0.25, 300) {'kinds': 0.157, 'top100': 0.381, 'top1': 0.038, 'once': 0.422, 'wo': 0.076, 'dbl': 0.648} kinds/top100/order met: [True, True, np.True_] <<< ALL
+('castilian', 'hom+nulls', 8, 1, 0.4, 300) {'kinds': 0.139, 'top100': 0.443, 'top1': 0.062, 'once': 0.408, 'wo': 0.044, 'dbl': 0.77} kinds/top100/order met: [False, True, np.True_] 

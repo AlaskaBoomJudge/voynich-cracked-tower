@@ -1,0 +1,6 @@
+  2 line(s) above [3.3 1.7 0.5 0.5 0.7] +- [0.8 0.7 0.5 0.5 0.5]
+  3 line(s) above [3.  1.9 1.4 0.1 0.5] +- [1.  0.6 0.5 0.5 0.5]
+  4 line(s) above [ 2.9  0.8  0.7 -0.5 -0.2] +- [0.8 0.6 0.6 0.5 0.4]
+  overhead minus 1-2 words aside: 0.5 [-1.1, 1.9]  | line above, overhead & same count 5.1, overhead & other count -0.1, aside & same count 2.8, aside & other 2.8
+
+[exited with code 0]

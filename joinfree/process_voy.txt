@@ -1,0 +1,17 @@
+VOYNICH scribes 23 ZL              mean1-3  1.73 | far 2-3  1.32 (z   7.3) | bundle   5.60 | within  1.96 across  0.28 | above  1.34 back8-12  0.86 | steps e   1.9   0.4   0.7  i  -1.1   0.6  -0.5
+    all: m1 1.25(9) v1 13.65(9) far1 -0.30(-1) step_e1 1.89(6) step_i1 -1.10(-3) m2 2.48(17) v2 7.38(5) far2 1.75(7) step_e2 0.39(1) step_i2 0.56(1) m3 1.46(9) v3 8.03(5) far3 0.89(4) step_e3 0.70(2) step_i3 -0.46(-1) within 1.96(17) across 0.28(1) above 1.34(8) back8_12 0.86(11) bundle 5.60(0) far23 1.32(7) mean13 1.73(0)
+VOYNICH scribes 23 IT              mean1-3  1.66 | far 2-3  1.24 (z   7.4) | bundle   6.18 | within  1.83 across  0.25 | above  1.17 back8-12  0.81 | steps e   2.0   0.8   0.9  i  -1.2   0.7  -0.8
+    all: m1 1.15(10) v1 15.17(9) far1 -0.55(-2) step_e1 2.00(6) step_i1 -1.18(-4) m2 2.43(17) v2 7.35(5) far2 1.75(8) step_e2 0.81(3) step_i2 0.67(2) m3 1.41(8) v3 8.30(4) far3 0.74(3) step_e3 0.94(2) step_i3 -0.85(-2) within 1.83(18) across 0.25(1) above 1.17(8) back8_12 0.81(11) bundle 6.18(0) far23 1.24(7) mean13 1.66(0)
+VOYNICH scribes 1 ZL               mean1-3  1.91 | far 2-3  1.11 (z   3.5) | bundle   4.42 | within  2.33 across  0.55 | above  0.99 back8-12  1.01 | steps e   1.4   0.9   0.4  i  -1.1  -0.8   0.4
+    all: m1 1.55(9) v1 11.66(5) far1 -0.20(-1) step_e1 1.35(3) step_i1 -1.08(-3) m2 2.17(10) v2 5.39(3) far2 1.22(3) step_e2 0.86(1) step_i2 -0.76(-2) m3 2.03(9) v3 8.35(3) far3 0.99(2) step_e3 0.45(1) step_i3 0.41(1) within 2.33(12) across 0.55(2) above 0.99(5) back8_12 1.01(10) bundle 4.42(0) far23 1.11(3) mean13 1.91(0)
+VOYNICH scribes 1 IT               mean1-3  1.88 | far 2-3  1.08 (z   3.8) | bundle   4.67 | within  2.35 across  0.37 | above  1.18 back8-12  0.99 | steps e   1.6   1.5   0.1  i  -1.1  -0.8   0.5
+    all: m1 1.64(9) v1 12.24(7) far1 -0.01(-0) step_e1 1.56(3) step_i1 -1.08(-3) m2 2.14(11) v2 6.51(4) far2 1.33(4) step_e2 1.49(2) step_i2 -0.84(-1) m3 1.84(8) v3 7.53(3) far3 0.84(2) step_e3 0.12(0) step_i3 0.51(1) within 2.35(11) across 0.37(1) above 1.18(6) back8_12 0.99(9) bundle 4.67(0) far23 1.08(4) mean13 1.88(0)
+cycles: strongest beat in words, height over reshuffled (share of reshuffles at least as high)
+23 ZL first half         tall 1376w x1.2 (0.013) | ch/sh 963w x1.4 (0.010) | e 803w x1.2 (0.007) | i 209w x1.1 (0.293) | d 1070w x2.0 (0.000) | end 803w x1.5 (0.000)
+23 ZL second half        tall 1207w x1.1 (0.170) | ch/sh 1509w x1.0 (0.347) | e 1341w x1.1 (0.027) | i 1207w x1.2 (0.030) | d 1341w x1.3 (0.003) | end 1341w x1.2 (0.007)
+23 IT first half         tall 1361w x1.4 (0.003) | ch/sh 953w x1.4 (0.000) | e 1906w x1.3 (0.000) | i 1191w x1.2 (0.040) | d 1059w x1.6 (0.000) | end 794w x1.4 (0.007)
+23 IT second half        tall 1999w x1.2 (0.010) | ch/sh 1999w x1.1 (0.053) | e 1333w x1.3 (0.000) | i 1200w x1.2 (0.007) | d 1999w x1.0 (0.270) | end 1333w x1.1 (0.103)
+1 ZL first half          tall 1213w x1.0 (0.483) | ch/sh 1617w x1.1 (0.200) | e 693w x1.3 (0.003) | i 441w x1.4 (0.030) | d 970w x1.1 (0.233) | end 1213w x1.4 (0.000)
+1 ZL second half         tall 1877w x1.0 (0.437) | ch/sh 804w x1.6 (0.000) | e 938w x1.2 (0.000) | i 1408w x1.2 (0.080) | d 1126w x1.3 (0.020) | end 1408w x1.0 (0.557)
+1 IT first half          tall 804w x1.3 (0.023) | ch/sh 1608w x1.1 (0.057) | e 1608w x1.0 (0.367) | i 438w x1.2 (0.037) | d 536w x1.5 (0.013) | end 1206w x1.1 (0.050)
+1 IT second half         tall 1842w x1.2 (0.003) | ch/sh 789w x2.3 (0.000) | e 921w x1.2 (0.103) | i 1382w x1.1 (0.173) | d 1105w x1.0 (0.433) | end 1382w x1.2 (0.017)

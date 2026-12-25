@@ -1,0 +1,36 @@
+ZL False 424 rule, size [((-1, -1), 2), ((-1, 0), 2), ((-1, 1), 12), ((0, -1), 39), ((0, 0), 24), ((0, 1), 173), ((1, -1), 29), ((1, 0), 20), ((1, 1), 123)]
+correct, incorrect, tie, incl half-ties. rule then rule+longer
+all [172.  16. 236. 290. 345.  55.  24. 357.]
+same hand same word count
+rows 401 true [161.   15.  225.  273.5 325.   53.   23.  336.5] expected [142.77  35.5  222.73 254.13 309.21  71.92  19.87 319.15]
+rule, hybrid randomized scores incl half-ties 95% and p>= ([248.0, 260.0], np.float64(0.0002)) ([309.5, 329.0], np.float64(0.0006))
+same page same word count
+rows 142 true [ 58.   6.  78.  97. 108.  28.   6. 111.] expected [ 57.04  11.25  73.71  93.9  104.21  30.46   7.33 107.88]
+rule, hybrid randomized scores incl half-ties 95% and p>= ([90.5, 97.0], np.float64(0.0466)) ([103.0, 113.0], np.float64(0.1358))
+IT False 425 rule, size [((-1, -1), 3), ((-1, 0), 1), ((-1, 1), 13), ((0, -1), 45), ((0, 0), 20), ((0, 1), 177), ((1, -1), 28), ((1, 0), 18), ((1, 1), 120)]
+correct, incorrect, tie, incl half-ties. rule then rule+longer
+all [166.  17. 242. 287. 343.  62.  20. 353.]
+same hand same word count
+rows 397 true [153.   15.  229.  267.5 322.   57.   18.  331. ] expected [138.87  33.15 224.98 251.36 308.78  70.31  17.91 317.73]
+rule, hybrid randomized scores incl half-ties 95% and p>= ([245.5, 257.5], np.float64(0.0002)) ([308.5, 327.5], np.float64(0.0032))
+same page same word count
+rows 129 true [50.   6.  73.  86.5 93.  29.   7.  96.5] expected [50.88 11.1  67.02 84.39 90.43 30.83  7.73 94.3 ]
+rule, hybrid randomized scores incl half-ties 95% and p>= ([81.5, 87.0], np.float64(0.1)) ([90.0, 99.0], np.float64(0.1914))
+RF False 425 rule, size [((-1, -1), 2), ((-1, 0), 1), ((-1, 1), 13), ((0, -1), 39), ((0, 0), 23), ((0, 1), 177), ((1, -1), 29), ((1, 0), 19), ((1, 1), 122)]
+correct, incorrect, tie, incl half-ties. rule then rule+longer
+all [170.   16.  239.  289.5 347.   55.   23.  358.5]
+same hand same word count
+rows 402 true [156.   15.  231.  271.5 329.   51.   22.  340. ] expected [136.92  35.52 229.56 251.7  310.76  70.49  20.75 321.14]
+rule, hybrid randomized scores incl half-ties 95% and p>= ([245.5, 257.5], np.float64(0.0002)) ([311.5, 331.0], np.float64(0.0002))
+same page same word count
+rows 153 true [ 52.   7.  94.  99. 115.  26.  12. 121.] expected [ 51.39  15.18  86.42  94.6  109.56  32.61  10.83 114.97]
+rule, hybrid randomized scores incl half-ties 95% and p>= ([91.975, 97.5], np.float64(0.0026)) ([111.0, 119.0], np.float64(0.0028))
+ZL True 422 rule, size [((-1, -1), 2), ((-1, 0), 1), ((-1, 1), 13), ((0, -1), 42), ((0, 0), 17), ((0, 1), 176), ((1, -1), 31), ((1, 0), 20), ((1, 1), 120)]
+correct, incorrect, tie, incl half-ties. rule then rule+longer
+all [171.   16.  235.  288.5 347.   58.   17.  355.5]
+same hand same word count
+rows 399 true [157.   15.  227.  270.5 327.   56.   16.  335. ] expected [138.83  32.17 228.   252.83 311.05  70.67  17.28 319.69]
+rule, hybrid randomized scores incl half-ties 95% and p>= ([247.0, 259.0], np.float64(0.0002)) ([310.0, 330.0], np.float64(0.0016))
+same page same word count
+rows 138 true [ 54.    5.   79.   93.5 105.   26.    7.  108.5] expected [ 53.37  10.23  74.4   90.57 100.45  29.98   7.57 104.24]
+rule, hybrid randomized scores incl half-ties 95% and p>= ([88.0, 93.5], np.float64(0.0258)) ([99.5, 109.0], np.float64(0.048))

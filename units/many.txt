@@ -1,0 +1,14 @@
+__pliny_the_elder.naturalis_historia.part.5.books_21-25.tess  20000 [('l', 0.14, 3993), ('f', 0.08, 1158), ('s', 0.05, 8240)]
+data__voynich-units__italian__26166.txt                       18910 [('b', 0.34, 624), ('l', 0.22, 5847), ('f', 0.18, 869)]
+a__voynich-units__latin__caesar.de_bello_gallico.part.1.tess   8172 [('l', 0.22, 1191), ('s', 0.13, 3475), ('f', 0.03, 403)]
+a__voynich-units__latin__caesar.de_bello_gallico.part.2.tess   4157 [('l', 0.18, 596), ('s', 0.1, 1905), ('p', 0.06, 701)]
+a__voynich-units__latin__caesar.de_bello_gallico.part.3.tess   3587 [('l', 0.22, 546), ('s', 0.09, 1646), ('p', 0.04, 599)]
+lm_german.txt                                                 20000 [('l', 0.16, 3647), ('f', 0.08, 1391), ('t', 0.07, 5535)]
+texts 6 letters 133 above 1: [] above .35: 0
+scribe 1 uncertainty of the next sign, bits: {'split': 2.33, 'ii joined': 2.36, 'iin,in joined': 2.43, 'aiin,ain joined': 2.51, 'plus ee': 2.54}
+scribe 2 uncertainty of the next sign, bits: {'split': 2.04, 'ii joined': 2.06, 'iin,in joined': 2.12, 'aiin,ain joined': 2.18, 'plus ee': 2.21}
+scribe 3 uncertainty of the next sign, bits: {'split': 2.11, 'ii joined': 2.15, 'iin,in joined': 2.22, 'aiin,ain joined': 2.3, 'plus ee': 2.36}
+Pliny 3.36
+Italian 3.16
+German 3.22
+Caesar 3.29

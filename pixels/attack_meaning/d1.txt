@@ -1,0 +1,16 @@
+fixed table, no preference                 S    -0 | cliff -1.07 [-3.16, 0.66] fade -0.82 [-2.63, 0.25] | top10 on page 0.98 uneven  1.1 share 0.14 | join 0.344 pages 1.00
+      company of common words, own page / other pages (x1000): next   6.4/  5.8 prev   6.2/  5.4 place   1.3/ -2.5
+(a) new table every page                   S    -1 | cliff  0.22 [ 0.06, 0.90] fade -0.11 [-1.45, 0.08] | top10 on page 0.99 uneven  0.8 share 0.14 | join 0.350 pages 1.00
+      company of common words, own page / other pages (x1000): next   4.8/  0.0 prev   4.9/ -0.1 place   2.1/ -0.5
+(b) signs swapped by page, Latin           S    27 | cliff  1.11 [ 1.00, 1.13] fade  0.19 [ 0.12, 0.31] | top10 on page 0.04 uneven 24.0 share 0.03 | join -0.005 pages 0.47
+      company of common words, own page / other pages (x1000): next  -0.0/ -0.0 prev  -0.2/ -0.0 place  -0.9/ 22.3
+(b) signs swapped by page, Voynich words   S    98 | cliff  1.04 [ 1.02, 1.09] fade  0.14 [ 0.09, 0.15] | top10 on page 0.11 uneven  6.7 share 0.01 | join 0.024 pages 0.57
+      company of common words, own page / other pages (x1000): next  10.8/ -0.0 prev  -0.8/ -0.0 place  39.4/ -2.7
+nonsense, copies inside page only, 0.2     S     1 | cliff  1.87 [ 1.21, 7.16] fade  1.33 [ 1.21, 1.45] | top10 on page 0.96 uneven  1.6 share 0.15 | join -0.001 pages 0.49
+      company of common words, own page / other pages (x1000): next   0.6/  0.0 prev   1.0/  0.0 place  -2.0/ -1.9
+nonsense, copies across the turn, 0.2      S     0 | cliff  0.85 [-1.56, 2.02] fade  1.26 [ 1.06, 1.46] | top10 on page 0.97 uneven  1.4 share 0.15 | join 0.001 pages 0.58
+      company of common words, own page / other pages (x1000): next   0.0/  0.2 prev   0.4/  0.1 place   0.9/ -0.3
+nonsense, copies inside page only, 0.35    S     2 | cliff  1.38 [ 1.01, 1.69] fade  1.19 [ 1.15, 1.24] | top10 on page 0.95 uneven  2.4 share 0.15 | join -0.000 pages 0.51
+      company of common words, own page / other pages (x1000): next   1.8/  0.3 prev   1.8/  0.4 place  -5.8/ -2.5
+nonsense, copies across the turn, 0.35     S     2 | cliff  0.60 [ 0.23, 0.84] fade  1.13 [ 0.99, 1.26] | top10 on page 0.95 uneven  2.2 share 0.15 | join 0.000 pages 0.55
+      company of common words, own page / other pages (x1000): next   0.7/  0.2 prev   0.8/  0.2 place   1.3/ -0.1

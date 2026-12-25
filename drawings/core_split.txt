@@ -1,0 +1,50 @@
+
+ZL
+  AFTER a drawing, first sign, as written        n= 538  difference 0.330, shuffled 0.065 ± 0.014   z +19.2
+  AFTER a drawing, first sign, prefixes undone   n= 538  difference 0.133, shuffled 0.063 ± 0.014   z  +5.1
+  AFTER a drawing, two signs, prefixes undone    n= 538  difference 0.264, shuffled 0.163 ± 0.014   z  +7.2
+  AFTER a drawing, word END                      n= 538  difference 0.146, shuffled 0.122 ± 0.013   z  +1.8
+  LINE START, first sign, as written             n=1247  difference 0.342, shuffled 0.045 ± 0.009   z +32.9
+  LINE START, first sign, prefixes undone        n=1247  difference 0.199, shuffled 0.043 ± 0.009   z +17.0
+  LINE START, two signs, prefixes undone         n=1247  difference 0.294, shuffled 0.113 ± 0.009   z +19.1
+  BEFORE a drawing, last sign, as written        n= 609  difference 0.187, shuffled 0.047 ± 0.012   z +11.2
+  BEFORE a drawing, last sign, y undone          n= 609  difference 0.141, shuffled 0.048 ± 0.013   z  +7.4
+  BEFORE a drawing, last two signs, y undone     n= 609  difference 0.331, shuffled 0.114 ± 0.013   z +16.8
+  BEFORE a drawing, word START, prefixes undone  n= 609  difference 0.210, shuffled 0.060 ± 0.013   z +11.1
+  LINE END, last sign, y undone                  n=1024  difference 0.233, shuffled 0.038 ± 0.010   z +19.7
+    before drawing (y undone) | y 38%/40%  l 17%/18%  r 9%/15%  n 13%/15%  s 10%/4%  o 2%/4%  d 7%/1%  m 2%/1%  k 1%/0%  t 0%/0%  e 0%/0%
+    line end (y undone) | y 31%/40%  l 12%/18%  n 19%/15%  r 10%/15%  o 1%/4%  s 5%/4%  m 12%/1%  d 4%/1%  g 4%/0%  t 0%/0%  k 0%/0%
+    after drawing (prefixes undone) | C 20%/22%  k 18%/21%  t 15%/10%  a 12%/10%  o 7%/10%  S 9%/10%  d 3%/3%  s 9%/3%  T 2%/3%  l 1%/2%  K 0%/1%
+    line start (prefixes undone) | C 16%/22%  k 18%/21%  t 18%/10%  o 12%/10%  S 11%/10%  a 7%/10%  s 8%/3%  d 3%/3%  T 0%/3%  l 1%/2%  y 2%/1%
+
+IT
+  AFTER a drawing, first sign, as written        n= 552  difference 0.317, shuffled 0.065 ± 0.013   z +19.0
+  AFTER a drawing, first sign, prefixes undone   n= 552  difference 0.121, shuffled 0.062 ± 0.014   z  +4.2
+  AFTER a drawing, two signs, prefixes undone    n= 552  difference 0.254, shuffled 0.160 ± 0.013   z  +7.0
+  AFTER a drawing, word END                      n= 552  difference 0.142, shuffled 0.120 ± 0.013   z  +1.7
+  LINE START, first sign, as written             n=1147  difference 0.347, shuffled 0.046 ± 0.009   z +32.7
+  LINE START, first sign, prefixes undone        n=1147  difference 0.207, shuffled 0.044 ± 0.009   z +17.1
+  LINE START, two signs, prefixes undone         n=1147  difference 0.303, shuffled 0.116 ± 0.010   z +19.3
+  BEFORE a drawing, last sign, as written        n= 622  difference 0.188, shuffled 0.046 ± 0.012   z +11.8
+  BEFORE a drawing, last sign, y undone          n= 622  difference 0.143, shuffled 0.046 ± 0.012   z  +8.0
+  BEFORE a drawing, last two signs, y undone     n= 622  difference 0.334, shuffled 0.112 ± 0.013   z +17.4
+  BEFORE a drawing, word START, prefixes undone  n= 622  difference 0.226, shuffled 0.060 ± 0.013   z +13.1
+  LINE END, last sign, y undone                  n= 932  difference 0.253, shuffled 0.038 ± 0.010   z +21.2
+
+RF
+  AFTER a drawing, first sign, as written        n= 593  difference 0.308, shuffled 0.064 ± 0.013   z +19.5
+  AFTER a drawing, first sign, prefixes undone   n= 593  difference 0.133, shuffled 0.062 ± 0.013   z  +5.6
+  AFTER a drawing, two signs, prefixes undone    n= 593  difference 0.259, shuffled 0.162 ± 0.013   z  +7.5
+  AFTER a drawing, word END                      n= 593  difference 0.136, shuffled 0.120 ± 0.013   z  +1.2
+  LINE START, first sign, as written             n=1432  difference 0.342, shuffled 0.042 ± 0.009   z +34.9
+  LINE START, first sign, prefixes undone        n=1432  difference 0.210, shuffled 0.041 ± 0.008   z +20.3
+  LINE START, two signs, prefixes undone         n=1432  difference 0.316, shuffled 0.109 ± 0.009   z +24.0
+  BEFORE a drawing, last sign, as written        n= 685  difference 0.188, shuffled 0.046 ± 0.012   z +12.3
+  BEFORE a drawing, last sign, y undone          n= 685  difference 0.147, shuffled 0.046 ± 0.011   z  +8.8
+  BEFORE a drawing, last two signs, y undone     n= 685  difference 0.346, shuffled 0.112 ± 0.012   z +19.4
+  BEFORE a drawing, word START, prefixes undone  n= 685  difference 0.209, shuffled 0.058 ± 0.012   z +12.3
+  LINE END, last sign, y undone                  n=1422  difference 0.211, shuffled 0.032 ± 0.009   z +20.7
+ZL: glued across drawing makes a word seen 3+ times: 25/746 = 3.4%; partners shuffled within page 2.0%; ordinary spaces 5.0%; share of shuffles as high 0.002
+IT: glued across drawing makes a word seen 3+ times: 24/767 = 3.1%; partners shuffled within page 1.7%; ordinary spaces 3.4%; share of shuffles as high 0.000
+
+[exited with code 0]

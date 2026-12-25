@@ -1,0 +1,6 @@
+Voynich                next total own/other 6.7/3.4, beyond joins [2.2 0.2]; prev total own/other 5.7/3.2, beyond joins [1.2 0.7];
+fixed table latin      next total own/other 3.1/3.5, beyond joins [3.  2.7]; prev total own/other 3.0/3.3, beyond joins [2.6 2.6];
+page table latin       next total own/other 4.6/0.0, beyond joins [ 3.4 -0.1]; prev total own/other 5.2/0.2, beyond joins [ 3.6 -0. ];
+fixed table italian    next total own/other 2.9/2.4, beyond joins [1.5 1.4]; prev total own/other 2.6/2.4, beyond joins [1.  1.4];
+page table italian     next total own/other 5.2/0.2, beyond joins [ 3.3 -0.1]; prev total own/other 5.6/-0.0, beyond joins [ 4.  -0.1];
+Latin itself           next total own/other 8.5/5.8, beyond joins [0.1 0.2]; prev total own/other 7.5/4.8, beyond joins [0.  0.1];

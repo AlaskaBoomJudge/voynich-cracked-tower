@@ -1,0 +1,60 @@
+('latin', 'reuse .8', 1) counting order facts met 10 missed {'len': 8.783, 'top100': 0.25, 'tie': 0.003, 'ls': -0.0, 'le': -0.0, 'pgdiff': 1.466, 'fade': 0.243} | kinds 0.25 top100 0.25 order 0.206
+('latin', 'reuse .8', 1) short for common facts met 13 missed {'top100': 0.25, 'tie': 0.005, 'ls': -0.0, 'le': -0.0} | kinds 0.25 top100 0.25 order 0.206
+     strongest slot [0.01, 0.0, 0.0, 0.0]
+('latin', 'reuse .85 + 25% nulls', 1) counting order facts met 11 missed {'len': 8.86, 'tie': 0.001, 'ls': 0.0, 'le': -0.0, 'pgdiff': 1.11, 'fade': 0.074} | kinds 0.20 top100 0.36 order 0.109
+('latin', 'reuse .85 + 25% nulls', 1) short for common facts met 14 missed {'tie': 0.004, 'ls': -0.0, 'le': 0.0} | kinds 0.20 top100 0.36 order 0.109
+     strongest slot [0.0, 0.0, 0.01, 0.0]
+('latin', 'uneven spellings (8)', 1) counting order facts met 10 missed {'len': 7.853, 'top100': 0.266, 'tie': 0.003, 'ls': 0.0, 'le': -0.0, 'dbl': 0.734, 'fade': 0.32} | kinds 0.24 top100 0.27 order 0.178
+('latin', 'uneven spellings (8)', 1) short for common facts met 12 missed {'top100': 0.266, 'tie': 0.006, 'ls': -0.0, 'le': 0.0, 'dbl': 0.734} | kinds 0.24 top100 0.27 order 0.178
+     strongest slot [0.02, 0.02, 0.0, 0.0]
+('latin', 'uneven spellings (8) + 25% nulls', 1) counting order facts met 11 missed {'len': 7.699, 'tie': 0.001, 'ls': -0.0, 'le': 0.0, 'pgdiff': 1.272, 'fade': 0.127} | kinds 0.22 top100 0.33 order 0.068
+('latin', 'uneven spellings (8) + 25% nulls', 1) short for common facts met 14 missed {'tie': 0.001, 'ls': -0.0, 'le': -0.0} | kinds 0.22 top100 0.33 order 0.068
+     strongest slot [0.01, 0.01, 0.01, 0.01]
+('latin', 'list + 40% nulls', 1) counting order facts met 10 missed {'lensd': 2.747, 'tie': 0.001, 'ls': 0.0, 'le': -0.0, 'look': 0.707, 'dbl': 0.743, 'fade': 2.577} | kinds 0.19 top100 0.46 order 0.120
+('latin', 'list + 40% nulls', 1) short for common facts met 13 missed {'tie': 0.005, 'ls': -0.0, 'le': 0.0, 'dbl': 0.743} | kinds 0.19 top100 0.46 order 0.120
+     strongest slot [0.03, 0.03, 0.02, 0.0]
+('castilian', 'reuse .8', 1) counting order facts met 9 missed {'len': 8.871, 'lensd': 2.482, 'tie': 0.001, 'ls': -0.0, 'le': 0.0, 'dbl': 0.068, 'pgdiff': 1.38, 'fade': 0.139} | kinds 0.22 top100 0.32 order 0.166
+('castilian', 'reuse .8', 1) short for common facts met 13 missed {'tie': 0.003, 'ls': -0.0, 'le': -0.0, 'dbl': 0.068} | kinds 0.22 top100 0.32 order 0.166
+     strongest slot [0.01, -0.0, 0.0, -0.01]
+('castilian', 'reuse .85 + 25% nulls', 1) counting order facts met 9 missed {'len': 8.897, 'tie': 0.0, 'ls': -0.0, 'le': 0.0, 'look': 0.511, 'dbl': 0.612, 'pgdiff': 1.272, 'fade': 0.097} | kinds 0.17 top100 0.42 order 0.119
+('castilian', 'reuse .85 + 25% nulls', 1) short for common facts met 11 missed {'len': 2.716, 'tie': 0.002, 'ls': -0.0, 'le': 0.0, 'dbl': 0.612, 'pgdiff': 1.803} | kinds 0.17 top100 0.42 order 0.119
+     strongest slot [0.01, 0.01, 0.01, -0.0]
+('castilian', 'uneven spellings (8)', 1) counting order facts met 9 missed {'len': 7.674, 'tie': 0.002, 'ls': -0.0, 'le': -0.0, 'look': 0.613, 'dbl': 0.033, 'pgdiff': 1.052, 'fade': 0.053} | kinds 0.17 top100 0.34 order 0.169
+('castilian', 'uneven spellings (8)', 1) short for common facts met 12 missed {'tie': 0.007, 'ls': 0.0, 'le': -0.0, 'look': 0.716, 'dbl': 0.033} | kinds 0.17 top100 0.34 order 0.169
+     strongest slot [0.0, -0.01, -0.0, -0.01]
+('castilian', 'uneven spellings (8) + 25% nulls', 1) counting order facts met 10 missed {'len': 7.86, 'tie': 0.001, 'ls': -0.0, 'le': -0.0, 'dbl': 0.692, 'pgdiff': 1.33, 'fade': 0.076} | kinds 0.16 top100 0.38 order 0.071
+('castilian', 'uneven spellings (8) + 25% nulls', 1) short for common facts met 13 missed {'tie': 0.001, 'ls': -0.0, 'le': -0.0, 'dbl': 0.692} | kinds 0.16 top100 0.38 order 0.071
+     strongest slot [0.01, -0.0, 0.01, 0.02]
+('castilian', 'list + 40% nulls', 1) counting order facts met 10 missed {'lensd': 3.05, 'kinds': 0.135, 'tie': 0.003, 'ls': -0.0, 'le': 0.0, 'look': 0.729, 'dbl': 0.648} | kinds 0.14 top100 0.55 order 0.182
+('castilian', 'list + 40% nulls', 1) short for common facts met 12 missed {'kinds': 0.135, 'tie': 0.006, 'ls': -0.0, 'le': -0.0, 'dbl': 0.648} | kinds 0.14 top100 0.55 order 0.182
+     strongest slot [0.01, 0.01, 0.01, 0.01]
+('latin', 'reuse .8', 2) counting order facts met 9 missed {'len': 8.711, 'top100': 0.237, 'top1': 0.014, 'tie': 0.002, 'ls': -0.0, 'le': 0.0, 'pgdiff': 1.493, 'fade': 0.213} | kinds 0.25 top100 0.24 order 0.182
+('latin', 'reuse .8', 2) short for common facts met 12 missed {'top100': 0.237, 'top1': 0.014, 'tie': 0.004, 'ls': -0.0, 'le': 0.001} | kinds 0.25 top100 0.24 order 0.182
+     strongest slot [0.01, 0.0, 0.0, 0.0]
+('latin', 'reuse .85 + 25% nulls', 2) counting order facts met 10 missed {'len': 8.731, 'tie': 0.0, 'ls': -0.0, 'le': 0.0, 'look': 0.623, 'pgdiff': 1.247, 'fade': 0.199} | kinds 0.20 top100 0.35 order 0.098
+('latin', 'reuse .85 + 25% nulls', 2) short for common facts met 14 missed {'tie': 0.002, 'ls': 0.0, 'le': 0.0} | kinds 0.20 top100 0.35 order 0.098
+     strongest slot [0.0, 0.01, 0.0, -0.0]
+('latin', 'uneven spellings (8)', 2) counting order facts met 8 missed {'len': 7.838, 'top100': 0.266, 'tie': 0.003, 'ls': 0.0, 'le': 0.0, 'look': 0.775, 'dbl': 0.683, 'pgdiff': 1.641, 'fade': 0.189} | kinds 0.24 top100 0.27 order 0.182
+('latin', 'uneven spellings (8)', 2) short for common facts met 11 missed {'top100': 0.266, 'tie': 0.003, 'ls': -0.0, 'le': -0.0, 'look': 0.803, 'dbl': 0.683} | kinds 0.24 top100 0.27 order 0.182
+     strongest slot [0.03, 0.01, 0.0, 0.0]
+('latin', 'uneven spellings (8) + 25% nulls', 2) counting order facts met 11 missed {'len': 7.681, 'tie': 0.001, 'ls': 0.0, 'le': 0.0, 'pgdiff': 1.226, 'fade': 0.145} | kinds 0.22 top100 0.33 order 0.058
+('latin', 'uneven spellings (8) + 25% nulls', 2) short for common facts met 14 missed {'tie': 0.001, 'ls': -0.0, 'le': -0.0} | kinds 0.22 top100 0.33 order 0.058
+     strongest slot [0.01, 0.02, 0.01, 0.01]
+('latin', 'list + 40% nulls', 2) counting order facts met 10 missed {'len': 6.944, 'lensd': 2.907, 'tie': 0.002, 'ls': 0.0, 'le': -0.0, 'look': 0.613, 'dbl': 0.544} | kinds 0.19 top100 0.46 order 0.108
+('latin', 'list + 40% nulls', 2) short for common facts met 13 missed {'tie': 0.005, 'ls': -0.0, 'le': 0.0, 'dbl': 0.544} | kinds 0.19 top100 0.46 order 0.108
+     strongest slot [0.03, 0.04, 0.05, 0.03]
+('castilian', 'reuse .8', 2) counting order facts met 9 missed {'len': 8.741, 'tie': 0.003, 'ls': -0.0, 'le': 0.0, 'look': 0.421, 'dbl': 0.052, 'pgdiff': 1.169, 'fade': 0.16} | kinds 0.22 top100 0.32 order 0.168
+('castilian', 'reuse .8', 2) short for common facts met 13 missed {'tie': 0.0, 'ls': 0.0, 'le': -0.0, 'dbl': 0.052} | kinds 0.22 top100 0.32 order 0.168
+     strongest slot [0.0, 0.01, -0.01, 0.01]
+('castilian', 'reuse .85 + 25% nulls', 2) counting order facts met 10 missed {'len': 8.858, 'tie': 0.001, 'ls': 0.0, 'le': 0.0, 'dbl': 0.55, 'pgdiff': 1.3, 'fade': 0.155} | kinds 0.17 top100 0.41 order 0.112
+('castilian', 'reuse .85 + 25% nulls', 2) short for common facts met 10 missed {'len': 2.729, 'tie': 0.004, 'ls': 0.0, 'le': 0.0, 'dbl': 0.55, 'pgdiff': 1.774, 'fade': 0.53} | kinds 0.17 top100 0.41 order 0.112
+     strongest slot [0.0, 0.01, -0.0, -0.01]
+('castilian', 'uneven spellings (8)', 2) counting order facts met 9 missed {'len': 7.667, 'tie': 0.003, 'ls': -0.0, 'le': -0.0, 'look': 0.742, 'dbl': 0.053, 'pgdiff': 1.203, 'fade': 0.08} | kinds 0.17 top100 0.34 order 0.175
+('castilian', 'uneven spellings (8)', 2) short for common facts met 11 missed {'tie': 0.007, 'ls': -0.0, 'le': 0.0, 'look': 0.757, 'dbl': 0.053, 'pgdiff': 1.669} | kinds 0.17 top100 0.34 order 0.175
+     strongest slot [-0.0, 0.0, 0.0, 0.0]
+('castilian', 'uneven spellings (8) + 25% nulls', 2) counting order facts met 9 missed {'len': 7.755, 'tie': 0.001, 'ls': 0.0, 'le': 0.0, 'look': 0.599, 'dbl': 0.691, 'pgdiff': 1.172, 'fade': 0.129} | kinds 0.16 top100 0.38 order 0.073
+('castilian', 'uneven spellings (8) + 25% nulls', 2) short for common facts met 13 missed {'tie': 0.002, 'ls': 0.0, 'le': 0.0, 'dbl': 0.691} | kinds 0.16 top100 0.38 order 0.073
+     strongest slot [0.01, -0.0, 0.0, -0.0]
+('castilian', 'list + 40% nulls', 2) counting order facts met 10 missed {'lensd': 2.673, 'kinds': 0.135, 'tie': 0.001, 'ls': -0.0, 'le': 0.0, 'look': 0.685, 'dbl': 0.478} | kinds 0.14 top100 0.55 order 0.180
+('castilian', 'list + 40% nulls', 2) short for common facts met 12 missed {'kinds': 0.135, 'tie': 0.009, 'ls': -0.0, 'le': 0.0, 'dbl': 0.478} | kinds 0.14 top100 0.55 order 0.180
+     strongest slot [0.01, 0.02, 0.02, 0.0]

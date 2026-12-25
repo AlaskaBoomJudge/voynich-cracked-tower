@@ -1,0 +1,9 @@
+egerton_stock_5f_s2_SHUFFLED_1      21700 w kinds  3445 cover 50% bits 10.55 | tie   26.2 | deep1  0.103 | deep2  0.014 (0.003 to 0.024; 28%) | D  0.276 seam share  112%
+egerton_stock_5f_s2_SHUFFLED_2      21700 w kinds  3418 cover 50% bits 10.54 | tie   22.9 | deep1  0.101 | deep2  0.022 (0.018 to 0.026; 28%) | D  0.273 seam share  106%
+egerton_stock_5f_s2_amb4.3_seed2    21700 w kinds  3439 cover 50% bits 10.52 | tie   82.9 | deep1  0.122 | deep2  0.032 (0.023 to 0.046; 28%) | D  0.288 seam share  103%
+dutch_stock_5f_s2_SHUFFLED_1        21700 w kinds  3444 cover 50% bits 10.52 | tie   26.2 | deep1  0.109 | deep2  0.012 (0.003 to 0.017; 28%) | D  0.278 seam share  113%
+dutch_stock_5f_s2_SHUFFLED_2        21700 w kinds  3431 cover 50% bits 10.55 | tie   26.9 | deep1  0.092 | deep2 -0.001 (-0.017 to 0.014; 28%) | D  0.252 seam share  117%
+dutch_stock_5f_s2_amb3.5_seed2      21700 w kinds  3442 cover 50% bits 10.51 | tie   69.1 | deep1  0.118 | deep2  0.035 (0.027 to 0.044; 28%) | D  0.291 seam share  103%
+german137_stock_5f_s2_SHUFFLED_1    21600 w kinds  3376 cover 50% bits 10.55 | tie   29.3 | deep1  0.104 | deep2  0.017 (0.001 to 0.034; 28%) | D  0.273 seam share  111%
+german137_stock_5f_s2_SHUFFLED_2    21600 w kinds  3402 cover 50% bits 10.54 | tie   26.2 | deep1  0.098 | deep2  0.005 (-0.004 to 0.013; 28%) | D  0.257 seam share  109%
+german137_stock_5f_s2_amb2.8_seed2  21600 w kinds  3396 cover 50% bits 10.50 | tie   94.0 | deep1  0.124 | deep2  0.039 (0.026 to 0.048; 28%) | D  0.285 seam share  108%

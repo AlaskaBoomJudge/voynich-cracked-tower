@@ -1,0 +1,35 @@
+                                   signs  locked to place  next-sign surprise
+Latin, plain                          23         0.18 bits           3.34 bits
+Latin, shorthand                      30         0.32 bits           3.41 bits
+Latin, heavier shorthand              30         0.29 bits           3.48 bits
+Voynich, joined signs                 31         0.73 bits           2.21 bits
+
+Voynich signs
+   o   20858   first   29%  middle   68%  last    3%
+   y   15041   first   10%  middle    3%  last   88%
+   e   13350   first    1%  middle   99%  last    0%
+   a   12178   first   10%  middle   90%  last    0%
+   d   11482   first   26%  middle   70%  last    4%
+   C    9820   first   54%  middle   46%  last    0%
+   k    9122   first   13%  middle   87%  last    1%
+   l    8432   first   14%  middle   33%  last   53%
+   i    6618   first    0%  middle  100%  last    0%
+   n    5785   first    0%  middle    1%  last   99%
+   r    5655   first    6%  middle   18%  last   76%
+   q    5282   first   99%  middle    1%  last    0%
+   t    5080   first   18%  middle   81%  last    1%
+   S    3963   first   70%  middle   30%  last    0%
+   s    1818   first   46%  middle   14%  last   40%
+   p    1283   first   41%  middle   57%  last    2%
+   m     830   first    0%  middle    3%  last   96%
+   K     821   first   17%  middle   83%  last    0%
+   T     753   first   45%  middle   55%  last    0%
+   f     347   first   31%  middle   65%  last    5%
+
+The '9' in the crude shorthand Latin (con-, -us, -bus) and other marks
+   9    2219   first   23%  middle    0%  last   77%
+   4     501   first    0%  middle    0%  last  100%
+   ~    3027   first    0%  middle    0%  last  100%
+   8    2624   first    0%  middle    0%  last  100%
+   7     121   first    0%  middle    0%  last  100%
+   2     859   first    0%  middle    0%  last  100%

@@ -1,0 +1,23 @@
+== A. place in the book, scribe 1 style A
+all plants v jars                                    sheets 24v3 words 4557v1488 | top10 0.37 r50 0.95 r200 0.90 ALL 0.76 spelling 0.77 inside 0.23 | shift 0.93 subject 0.28
+early plants v jars                                  sheets 22v3 words 4047v1488 | top10 0.45 r50 1.12 r200 1.06 ALL 0.90 spelling 0.78 inside 0.15 | shift 0.98 subject 0.37
+LATE plants (among jars) v jars                      sheets 2v3 words 510v1488 | top10 0.71 r50 0.40 r200 -0.18 ALL 0.26 spelling 0.47 inside 0.35 | shift 0.73 subject 0.63
+early plants v LATE plants                           sheets 22v2 words 4047v510 | top10 1.11 r50 0.88 r200 0.38 ALL 0.74 spelling 0.68 inside 0.19 | shift 0.95 subject 0.62
+plants quires A-C v D-G                              sheets 12v10 words 2152v1895 | top10 0.00 r50 -0.04 r200 0.14 ALL 0.04 spelling 0.24 inside 0.19 | shift 0.20 subject 0.18
+position 0=other early plants, 1=jars. early sheets left out: {'A1': 0.08, 'A2': 0.09, 'A3': 0.31, 'A4': 0.04, 'B1': -0.22, 'B2': -0.11, 'B3': -0.21, 'B4': -0.17, 'C1': 0.43, 'C2': 0.23, 'C3': -0.18, 'C4': 0.03, 'D1': 0.03, 'D3': 0.12, 'D4': -0.13, 'E3': 0.09, 'E4': -0.18, 'F2': 0.05, 'F4': -0.04, 'G1': 0.13, 'G3': 0.64, 'G4': 0.29}
+ late plants: {'O1': 0.76, 'Q1': 0.53}  each jar sheet left out: {'O2': 0.61, 'S1': 0.87, 'S2': 0.75}
+== B. drop one jar sheet
+without O2                                           sheets 24v2 words 4557v892 | top10 0.59 r50 0.92 r200 0.97 ALL 0.85 spelling 0.76 inside 0.25 | shift 0.93 subject 0.38
+without S1                                           sheets 24v2 words 4557v961 | top10 0.31 r50 0.70 r200 0.86 ALL 0.64 spelling 0.72 inside 0.26 | shift 0.83 subject 0.26
+without S2                                           sheets 24v2 words 4557v1123 | top10 0.31 r50 1.00 r200 0.74 ALL 0.71 spelling 0.76 inside 0.25 | shift 0.88 subject 0.24
+== C. scribe 2: drop one sheet
+without plants D2                                    sheets 4v5 words 1269v4208 | top10 1.19 r50 0.72 r200 1.12 ALL 0.99 spelling 0.73 inside 0.42 | shift 0.68 subject 0.72
+without plants E1                                    sheets 4v5 words 1258v4208 | top10 1.05 r50 0.64 r200 0.94 ALL 0.86 spelling 0.70 inside 0.45 | shift 0.53 subject 0.71
+without plants E2                                    sheets 4v5 words 1129v4208 | top10 1.09 r50 0.68 r200 0.94 ALL 0.88 spelling 0.62 inside 0.44 | shift 0.43 subject 0.91
+without plants F3                                    sheets 4v5 words 1161v4208 | top10 1.16 r50 0.87 r200 0.83 ALL 0.94 spelling 0.72 inside 0.40 | shift 0.86 subject 0.60
+without plants G2                                    sheets 4v5 words 1223v4208 | top10 0.94 r50 0.74 r200 0.92 ALL 0.86 spelling 0.64 inside 0.42 | shift 0.45 subject 0.89
+== D. how many common words really move (sheet bootstrap of rate difference, |z|>2)
+scribe1 plants v jars top10 with |z|>2: 6 of 10; top50: 26 of 50; |z|>3: 13 | plain median relative change top10 0.71 top50 0.93
+    [('daiin', -0.1), ('Col', -1.6), ('s', 0.2), ('Cor', -2.2), ('ol', 3.0), ('Ceol', 3.1), ('or', 2.4), ('Cey', 0.6), ('aiin', 3.5), ('Cy', -4.3)]
+scribe2 plants v bathing top10 with |z|>2: 7 of 10; top50: 22 of 50; |z|>3: 10 | plain median relative change top10 1.15 top50 0.75
+    [('Cedy', 1.5), ('Sedy', 5.2), ('ol', 2.8), ('qokedy', 1.8), ('aiin', -5.8), ('or', -1.9), ('daiin', -2.3), ('qokain', 4.2), ('qokeedy', 3.3), ('ar', -4.9)]

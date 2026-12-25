@@ -1,0 +1,24 @@
+Hands 123
+real rare 659.0 y_a 93.0 solo_q 0.0 solo 472.0 solo_o 85.0 removable 0.0 lk 267.0 l 728.0 yk 427.0 y 3066.0 rates 36.7 13.9
+plain rare 878.3 y_a 120.0 solo_q 29.3 solo 359.7 solo_o 79.7 removable 28.1 lk 236.4 l 693.8 yk 459.7 y 2812.1 rates 34.1 16.3
+parts rare 858.6 y_a 116.0 solo_q 26.7 solo 321.0 solo_o 68.6 removable 25.6 lk 256.1 l 746.5 yk 484.6 y 3035.0 rates 34.3 16.0
+ranges ('rare', 794, 934) ('solo_q', 18, 38) ('y_a', 91, 140)
+combined rare 861.5 y_a 117.4 solo_q 27.3 solo 319.5 solo_o 70.8 removable 26.3 lk 255.8 l 748.9 yk 485.6 y 3033.2 rates 34.1 16.0
+Hands 1
+real rare 369.0 y_a 7.0 solo_q 0.0 solo 190.0 solo_o 46.0 removable 0.0 lk 38.0 l 198.0 yk 196.0 y 511.0 rates 19.2 38.4
+plain rare 442.7 y_a 11.2 solo_q 8.7 solo 139.7 solo_o 26.7 removable 8.1 lk 39.3 l 184.5 yk 170.8 y 486.7 rates 21.2 35.1
+parts rare 436.3 y_a 11.0 solo_q 7.6 solo 126.4 solo_o 23.5 removable 6.9 lk 43.9 l 203.9 yk 179.8 y 505.5 rates 21.6 35.6
+ranges ('rare', 399, 480) ('solo_q', 4, 11) ('y_a', 4, 18)
+combined rare 437.0 y_a 11.6 solo_q 8.0 solo 127.4 solo_o 24.4 removable 7.4 lk 42.8 l 201.9 yk 178.2 y 503.4 rates 21.2 35.4
+Hands 2
+real rare 75.0 y_a 30.0 solo_q 0.0 solo 118.0 solo_o 18.0 removable 0.0 lk 98.0 l 219.0 yk 121.0 y 1331.0 rates 44.7 9.1
+plain rare 144.8 y_a 42.4 solo_q 9.1 solo 97.0 solo_o 24.0 removable 8.9 lk 79.0 l 206.9 yk 151.8 y 1224.7 rates 38.2 12.4
+parts rare 141.7 y_a 42.3 solo_q 8.6 solo 84.4 solo_o 20.6 removable 8.4 lk 86.3 l 224.1 yk 162.9 y 1341.6 rates 38.5 12.1
+ranges ('rare', 121, 163) ('solo_q', 3, 14) ('y_a', 32, 56)
+combined rare 145.7 y_a 42.0 solo_q 8.3 solo 85.0 solo_o 21.7 removable 8.1 lk 86.1 l 225.8 yk 163.3 y 1339.1 rates 38.1 12.2
+Hands 3
+real rare 215.0 y_a 56.0 solo_q 0.0 solo 164.0 solo_o 21.0 removable 0.0 lk 131.0 l 311.0 yk 110.0 y 1224.0 rates 42.1 9.0
+plain rare 290.8 y_a 66.4 solo_q 11.5 solo 123.1 solo_o 29.0 removable 11.2 lk 118.1 l 302.4 yk 137.1 y 1100.7 rates 39.0 12.5
+parts rare 280.6 y_a 62.7 solo_q 10.5 solo 110.2 solo_o 24.6 removable 10.3 lk 126.0 l 318.5 yk 141.9 y 1187.9 rates 39.5 11.9
+ranges ('rare', 241, 316) ('solo_q', 6, 16) ('y_a', 48, 81)
+combined rare 278.8 y_a 63.7 solo_q 11.1 solo 107.1 solo_o 24.8 removable 10.8 lk 126.9 l 321.2 yk 144.1 y 1190.7 rates 39.5 12.1

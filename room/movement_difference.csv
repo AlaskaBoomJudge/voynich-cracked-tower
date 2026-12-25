@@ -1,0 +1,127 @@
+hand,match,condition,metric,sheets,added,lo,hi
+all,page text,tight,location,15,-0.910893,-3.944534,1.549055
+all,page text,tight,gap,15,-0.366378,-2.874431,2.174526
+all,page text,tight,span,15,-0.3928,-2.045705,1.837143
+all,page pre letter role,tight,location,29,-0.149418,-2.838972,3.003183
+all,page pre letter role,tight,gap,29,1.187492,-1.490896,4.007837
+all,page pre letter role,tight,span,29,-0.661221,-1.797593,0.53297
+all,page text,packed,location,13,-1.097796,-7.00429,7.336065
+all,page text,packed,gap,13,0.617387,-3.69328,7.218763
+all,page text,packed,span,13,-1.246706,-3.510297,1.312269
+all,page pre letter role,packed,location,18,-0.215229,-4.572818,4.064676
+all,page pre letter role,packed,gap,18,-1.340637,-4.270964,1.673469
+all,page pre letter role,packed,span,18,-0.023497,-1.291171,1.162293
+all,page text,short_above,location,17,2.407339,-0.765241,6.485963
+all,page text,short_above,gap,17,4.086106,-0.0688,8.508442
+all,page text,short_above,span,17,-0.275724,-1.700385,1.42346
+all,page pre letter role,short_above,location,29,2.629882,-0.402792,6.062127
+all,page pre letter role,short_above,gap,29,1.891556,-0.264379,4.227509
+all,page pre letter role,short_above,span,29,0.349213,-0.525294,1.598068
+all,page text,h10,location,15,2.122498,-0.767168,7.41853
+all,page text,h10,gap,15,0.715662,-1.63195,3.323071
+all,page text,h10,span,15,-0.698372,-1.965723,1.504617
+all,page pre letter role,h10,location,29,2.729216,-1.955,8.048864
+all,page pre letter role,h10,gap,29,2.006553,-1.0089,4.969585
+all,page pre letter role,h10,span,29,-0.696556,-1.417989,0.465083
+all,page text,h15,location,15,0.620726,-4.594782,4.963559
+all,page text,h15,gap,15,1.029395,-2.182422,4.253209
+all,page text,h15,span,15,-0.67567,-2.641636,1.718031
+all,page pre letter role,h15,location,29,0.863394,-2.565458,4.94498
+all,page pre letter role,h15,gap,29,1.24782,-0.676428,3.488675
+all,page pre letter role,h15,span,29,-0.466473,-1.453451,0.71474
+all,page text,h25,location,14,0.467465,-3.782308,4.514251
+all,page text,h25,gap,14,-0.19716,-3.429734,4.538122
+all,page text,h25,span,14,-0.155444,-1.714027,1.575833
+all,page pre letter role,h25,location,28,0.058104,-2.223073,2.48714
+all,page pre letter role,h25,gap,28,0.491334,-1.947275,3.512783
+all,page pre letter role,h25,span,28,-0.406478,-1.369491,0.580901
+all,page text,h30,location,13,-1.096688,-4.256932,2.999761
+all,page text,h30,gap,13,-1.102997,-4.161994,2.852973
+all,page text,h30,span,13,-1.020481,-2.913674,1.013304
+all,page pre letter role,h30,location,26,0.984958,-0.968334,3.322371
+all,page pre letter role,h30,gap,26,0.723413,-1.674641,3.295389
+all,page pre letter role,h30,span,26,0.259594,-0.537474,1.148372
+2,page text,tight,location,5,-3.428517,-6.43516,0.662555
+2,page text,tight,gap,5,-3.238283,-5.231847,0.157027
+2,page text,tight,span,5,0.647021,-3.064166,3.654014
+2,page pre letter role,tight,location,9,-3.318775,-5.882772,0.905132
+2,page pre letter role,tight,gap,9,-2.620489,-4.243651,0.152908
+2,page pre letter role,tight,span,9,0.12263,-1.566482,2.150154
+2,page text,packed,location,5,-2.975509,,
+2,page text,packed,gap,5,2.620379,,
+2,page text,packed,span,5,-2.027128,,
+2,page pre letter role,packed,location,5,-1.737431,-7.663794,4.059591
+2,page pre letter role,packed,gap,5,-1.298899,-6.121265,2.900957
+2,page pre letter role,packed,span,5,-1.175424,-3.05673,0.213586
+2,page text,short_above,location,6,9.536749,,
+2,page text,short_above,gap,6,15.370161,,
+2,page text,short_above,span,6,-1.512499,,
+2,page pre letter role,short_above,location,8,6.275514,-0.394582,10.24445
+2,page pre letter role,short_above,gap,8,4.543455,0.935398,8.83729
+2,page pre letter role,short_above,span,8,0.459814,-1.352358,2.089442
+2,page text,h10,location,5,6.817583,,
+2,page text,h10,gap,5,2.706066,,
+2,page text,h10,span,5,1.164386,,
+2,page pre letter role,h10,location,9,-1.720835,,
+2,page pre letter role,h10,gap,9,-1.219339,,
+2,page pre letter role,h10,span,9,0.530179,,
+2,page text,h15,location,5,-2.714151,-7.659349,1.789893
+2,page text,h15,gap,5,-1.944196,-3.77366,2.427866
+2,page text,h15,span,5,0.055685,-4.70697,3.386643
+2,page pre letter role,h15,location,9,-3.084054,-8.103563,2.576543
+2,page pre letter role,h15,gap,9,-1.601858,-3.317069,1.212029
+2,page pre letter role,h15,span,9,0.201253,-1.869879,2.307234
+2,page text,h25,location,5,-3.990706,-11.60861,2.511398
+2,page text,h25,gap,5,-2.798958,-4.90964,3.13997
+2,page text,h25,span,5,0.178731,-3.246024,3.020551
+2,page pre letter role,h25,location,8,-2.17311,-6.42728,2.894284
+2,page pre letter role,h25,gap,8,-3.214082,-5.588989,-0.49861
+2,page pre letter role,h25,span,8,0.125282,-1.141237,1.843882
+2,page text,h30,location,5,-3.67717,-8.338304,1.505375
+2,page text,h30,gap,5,-3.165441,-7.125522,1.524776
+2,page text,h30,span,5,-0.34649,-5.444982,2.820692
+2,page pre letter role,h30,location,8,-0.639634,-4.354901,2.874143
+2,page pre letter role,h30,gap,8,-2.732454,-6.477187,0.320915
+2,page pre letter role,h30,span,8,1.026322,-0.324891,2.531707
+3,page text,tight,location,7,-0.506778,-9.5994,2.752483
+3,page text,tight,gap,7,1.310178,-2.108127,6.067095
+3,page text,tight,span,7,-1.606286,-4.155422,-0.178624
+3,page pre letter role,tight,location,7,1.49796,-2.49023,4.266633
+3,page pre letter role,tight,gap,7,3.611583,0.281344,7.015631
+3,page pre letter role,tight,span,7,-1.38973,-3.527919,-0.091152
+3,page text,packed,location,7,1.624449,-6.898107,25.041809
+3,page text,packed,gap,7,0.943826,-4.742981,17.707419
+3,page text,packed,span,7,-0.727181,-5.024656,5.695004
+3,page pre letter role,packed,location,7,1.030485,-4.684267,6.793869
+3,page pre letter role,packed,gap,7,-0.978965,-4.393449,2.390379
+3,page pre letter role,packed,span,7,0.608415,-0.952235,2.350149
+3,page text,short_above,location,7,-0.073388,-1.591706,5.897325
+3,page text,short_above,gap,7,2.069231,-3.197676,7.592438
+3,page text,short_above,span,7,0.119003,-1.037197,2.509313
+3,page pre letter role,short_above,location,7,1.072228,-2.809685,5.533045
+3,page pre letter role,short_above,gap,7,0.430866,-2.109618,3.628043
+3,page pre letter role,short_above,span,7,0.261042,-0.449056,1.676892
+3,page text,h10,location,7,0.669614,,
+3,page text,h10,gap,7,-1.045705,,
+3,page text,h10,span,7,-1.028617,,
+3,page pre letter role,h10,location,7,3.638854,-1.054856,8.140319
+3,page pre letter role,h10,gap,7,3.126901,1.248952,6.380431
+3,page pre letter role,h10,span,7,-1.542743,-2.20349,-0.797618
+3,page text,h15,location,7,2.475947,,
+3,page text,h15,gap,7,2.774723,,
+3,page text,h15,span,7,-1.57858,,
+3,page pre letter role,h15,location,7,3.892367,0.76476,8.245844
+3,page pre letter role,h15,gap,7,3.270025,1.723597,5.536854
+3,page pre letter role,h15,span,7,-1.096238,-2.001292,-0.050853
+3,page text,h25,location,6,1.818602,-5.045442,8.119838
+3,page text,h25,gap,6,1.426892,-4.023228,11.352127
+3,page text,h25,span,6,-1.019551,-2.087477,1.05827
+3,page pre letter role,h25,location,7,0.753757,-1.178983,2.723587
+3,page pre letter role,h25,gap,7,2.496785,-0.452598,6.874721
+3,page pre letter role,h25,span,7,-0.990602,-2.417937,0.129666
+3,page text,h30,location,6,-1.232192,-6.099211,7.997615
+3,page text,h30,gap,6,-0.200556,-3.888515,5.156793
+3,page text,h30,span,6,-1.997033,-3.391804,0.362655
+3,page pre letter role,h30,location,7,1.221154,-1.132315,4.355578
+3,page pre letter role,h30,gap,7,2.286692,-0.497578,5.487551
+3,page pre letter role,h30,span,7,-0.380777,-1.275634,0.343695

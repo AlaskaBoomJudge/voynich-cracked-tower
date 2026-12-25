@@ -1,0 +1,163 @@
+hand,task,sample,match,x,groups,n,sheets,change,lo,hi
+all,l,all,page pre role,loss,332,4044,42,17.721426,11.359705,24.5203
+all,l,hit,page pre role,loss,91,434,16,2.082279,-34.558284,37.530492
+all,l,all,page pre role,coverage,246,3701,38,15.661865,10.275296,21.425163
+all,l,hit,page pre role,coverage,87,422,16,-7.236221,-38.198917,22.082615
+all,l,all,page pre role,coverage12,265,3785,39,16.913831,11.199706,23.427855
+all,l,hit,page pre role,coverage12,88,427,16,0.302176,-30.584134,30.966775
+all,l,all,page pre rest,loss,573,2454,34,3.513179,0.863835,7.051044
+all,l,hit,page pre rest,loss,63,147,13,10.822037,-8.790427,41.817093
+all,l,all,page pre rest,coverage,385,1802,30,3.087108,0.710797,6.2124
+all,l,hit,page pre rest,coverage,57,134,13,2.749419,-7.423154,11.442579
+all,l,all,page pre rest,coverage12,446,2009,32,3.149953,0.585914,6.647909
+all,l,hit,page pre rest,coverage12,58,136,13,2.893661,-8.460085,20.079587
+all,k,all,page pre role,loss,287,3271,42,10.384056,4.087921,18.304109
+all,k,hit,page pre role,loss,62,280,15,10.302514,-42.965111,49.209661
+all,k,all,page pre role,coverage,209,2958,38,9.4031,4.565041,15.466003
+all,k,hit,page pre role,coverage,59,274,15,23.291317,-19.172629,57.540079
+all,k,all,page pre role,coverage12,227,3046,39,10.482542,4.808496,17.491133
+all,k,hit,page pre role,coverage12,60,276,15,16.886873,-21.682958,45.289979
+all,k,all,page pre rest,loss,466,2030,33,10.100815,1.218807,20.980946
+all,k,hit,page pre rest,loss,46,105,13,65.452947,9.91021,127.950987
+all,k,all,page pre rest,coverage,302,1452,29,9.026474,1.947817,17.431676
+all,k,hit,page pre rest,coverage,44,101,13,52.45708,-5.493752,94.298155
+all,k,all,page pre rest,coverage12,353,1631,31,10.452944,2.393816,19.673142
+all,k,hit,page pre rest,coverage12,45,103,13,68.960751,19.579608,108.385206
+all,no_other_tall,all,page pre role,loss,301,3471,42,9.824928,4.824618,15.355638
+all,no_other_tall,hit,page pre role,loss,81,345,16,-15.846263,-59.654357,23.862049
+all,no_other_tall,all,page pre role,coverage,222,3140,38,8.864775,4.358734,13.943616
+all,no_other_tall,hit,page pre role,coverage,75,331,16,-12.358926,-42.829546,14.851677
+all,no_other_tall,all,page pre role,coverage12,238,3218,39,9.353535,4.721295,14.666462
+all,no_other_tall,hit,page pre role,coverage12,78,338,16,-7.956931,-35.21389,18.301943
+all,no_other_tall,all,page pre rest,loss,496,2134,33,3.338712,0.456365,7.085941
+all,no_other_tall,hit,page pre rest,loss,51,117,13,14.131915,-11.75225,57.361064
+all,no_other_tall,all,page pre rest,coverage,323,1525,29,2.916326,0.502631,6.140144
+all,no_other_tall,hit,page pre rest,coverage,48,111,13,3.458181,-9.512387,15.062451
+all,no_other_tall,all,page pre rest,coverage12,374,1707,31,2.950688,0.23862,6.694026
+all,no_other_tall,hit,page pre rest,coverage12,49,113,13,3.58137,-10.034505,25.850501
+all,before,all,page pre role,loss,303,3481,42,4.010733,1.032907,7.545285
+all,before,hit,page pre role,loss,68,313,15,-14.677157,-46.439681,11.140447
+all,before,all,page pre role,coverage,221,3161,38,3.621652,0.914595,6.843414
+all,before,hit,page pre role,coverage,67,311,15,-12.900022,-40.31388,11.189547
+all,before,all,page pre role,coverage12,240,3249,39,3.744717,0.945535,7.027231
+all,before,hit,page pre role,coverage12,67,311,15,-15.879312,-41.838981,7.278941
+all,before,all,page base,loss,488,1812,30,2.869356,-0.166126,6.109761
+all,before,hit,page base,loss,40,89,13,-8.756129,-23.477154,1.88236
+all,before,all,page base,coverage,310,1267,28,2.575961,-0.341206,5.364997
+all,before,hit,page base,coverage,37,83,13,-1.581833,-11.810995,4.998989
+all,before,all,page base,coverage12,361,1425,29,2.700932,-0.287081,5.808609
+all,before,hit,page base,coverage12,38,85,13,-4.720704,-15.335551,0.0
+all,ends,all,page pre role,loss,307,3587,42,11.245398,6.32339,17.494038
+all,ends,hit,page pre role,loss,73,337,15,20.150843,-17.128437,52.632547
+all,ends,all,page pre role,coverage,226,3267,38,9.708839,5.517846,15.184115
+all,ends,hit,page pre role,coverage,68,326,15,7.82138,-21.159449,31.707342
+all,ends,all,page pre role,coverage12,245,3359,39,10.733921,6.179901,16.687778
+all,ends,hit,page pre role,coverage12,71,333,15,14.341182,-17.47804,44.460903
+2,l,all,page pre role,loss,135,1737,10,27.714754,19.700994,37.945454
+2,l,hit,page pre role,loss,44,215,7,8.355685,-29.900626,50.489725
+2,l,all,page pre role,coverage,98,1568,10,24.361957,17.035499,33.825598
+2,l,hit,page pre role,coverage,41,205,7,2.597695,-25.729832,44.140053
+2,l,all,page pre role,coverage12,107,1622,10,26.500097,18.919488,36.365219
+2,l,hit,page pre role,coverage12,42,210,7,12.186825,-9.060091,48.378662
+2,l,all,page pre rest,loss,266,1153,10,5.619666,0.870562,12.488118
+2,l,hit,page pre rest,loss,36,86,5,25.869266,-5.057119,88.314911
+2,l,all,page pre rest,coverage,181,865,9,4.917954,0.77859,10.935655
+2,l,hit,page pre rest,coverage,32,77,5,2.036402,-21.396135,19.189107
+2,l,all,page pre rest,coverage12,212,962,10,5.332393,0.798919,12.164495
+2,l,hit,page pre rest,coverage12,33,79,5,9.839357,-12.151024,42.764528
+2,k,all,page pre role,loss,110,1240,10,16.76096,3.011126,29.160615
+2,k,hit,page pre role,loss,22,105,6,14.260054,-36.622094,60.051522
+2,k,all,page pre role,coverage,76,1074,10,14.127676,2.796355,24.180923
+2,k,hit,page pre role,coverage,22,105,6,8.837865,-26.56898,31.159831
+2,k,all,page pre role,coverage12,85,1139,10,15.892782,3.188196,27.419562
+2,k,hit,page pre role,coverage12,22,105,6,17.537621,-7.343382,37.582812
+2,k,all,page pre rest,loss,195,856,10,18.848247,-0.480764,32.558364
+2,k,hit,page pre rest,loss,22,52,5,3.819765,-78.345378,74.392403
+2,k,all,page pre rest,coverage,122,603,9,15.692635,0.072679,27.176438
+2,k,hit,page pre rest,coverage,21,50,5,-18.146028,-87.698824,32.054381
+2,k,all,page pre rest,coverage12,146,684,10,18.509434,0.219923,31.571413
+2,k,hit,page pre rest,coverage12,22,52,5,26.973582,-58.674117,85.081507
+2,no_other_tall,all,page pre role,loss,123,1389,10,19.70043,14.625062,27.526016
+2,no_other_tall,hit,page pre role,loss,37,156,7,-7.083288,-87.216585,77.333188
+2,no_other_tall,all,page pre role,coverage,85,1204,10,17.871829,12.473893,25.975095
+2,no_other_tall,hit,page pre role,coverage,34,148,7,-2.037743,-52.442465,47.086636
+2,no_other_tall,all,page pre role,coverage12,93,1259,10,18.825073,13.779943,26.611836
+2,no_other_tall,hit,page pre role,coverage12,36,153,7,0.104442,-50.515701,57.067969
+2,no_other_tall,all,page pre rest,loss,217,923,10,6.349383,1.428071,13.782457
+2,no_other_tall,hit,page pre rest,loss,26,61,5,40.981424,-6.534691,132.602117
+2,no_other_tall,all,page pre rest,coverage,140,657,9,5.429387,1.156671,11.603553
+2,no_other_tall,hit,page pre rest,coverage,25,59,5,3.374194,-31.607572,31.247028
+2,no_other_tall,all,page pre rest,coverage12,165,740,10,5.952977,1.284866,13.142164
+2,no_other_tall,hit,page pre rest,coverage12,26,61,5,14.72915,-16.705095,60.000883
+2,before,all,page pre role,loss,118,1367,10,6.483514,1.717108,12.410732
+2,before,hit,page pre role,loss,26,125,6,0.167027,-61.946469,35.359157
+2,before,all,page pre role,coverage,84,1208,10,5.654807,1.132569,11.284569
+2,before,hit,page pre role,coverage,26,125,6,-4.165399,-56.911819,38.040963
+2,before,all,page pre role,coverage12,94,1273,10,6.014705,1.462945,11.698736
+2,before,hit,page pre role,coverage12,26,125,6,-2.055403,-54.531455,28.956178
+2,before,all,page base,loss,210,797,10,3.296443,-2.795312,10.266688
+2,before,hit,page base,loss,19,44,5,-2.302385,-8.042593,0.0
+2,before,all,page base,coverage,132,555,9,2.653066,-3.849585,8.58591
+2,before,hit,page base,coverage,18,42,5,-2.732956,-6.628531,0.0
+2,before,all,page base,coverage12,156,626,10,3.357234,-2.624613,9.676438
+2,before,hit,page base,coverage12,19,44,5,8.6e-05,0.0,0.000201
+2,ends,all,page pre role,loss,121,1459,10,17.134543,5.980361,29.701332
+2,ends,hit,page pre role,loss,31,145,6,7.600635,-45.216966,48.939089
+2,ends,all,page pre role,coverage,87,1296,10,14.904222,4.897713,26.434785
+2,ends,hit,page pre role,coverage,29,140,6,6.73695,-46.549298,50.899971
+2,ends,all,page pre role,coverage12,96,1361,10,16.4935,5.862728,28.394129
+2,ends,hit,page pre role,coverage12,30,143,6,13.195331,-37.565482,58.406048
+3,l,all,page pre role,loss,108,1962,7,9.557207,4.628363,15.09894
+3,l,hit,page pre role,loss,44,209,7,-2.356444,-68.114486,56.04858
+3,l,all,page pre role,coverage,90,1893,7,8.530246,4.523944,13.236286
+3,l,hit,page pre role,coverage,43,207,7,-14.579206,-67.813651,30.224432
+3,l,all,page pre role,coverage12,92,1900,7,9.019097,4.56861,13.848063
+3,l,hit,page pre role,coverage12,43,207,7,-9.247386,-61.612465,45.963161
+3,l,all,page pre rest,loss,268,1199,7,1.212736,-0.769264,3.699429
+3,l,hit,page pre rest,loss,26,59,7,-3.106754,-24.203381,3.820203
+3,l,all,page pre rest,coverage,179,870,7,1.057974,-0.958383,3.484713
+3,l,hit,page pre rest,coverage,24,55,7,3.372324,0.0,7.542655
+3,l,all,page pre rest,coverage12,205,970,7,0.808536,-1.162579,3.07757
+3,l,hit,page pre rest,coverage12,24,55,7,-3.924493,-10.519518,0.0
+3,k,all,page pre role,loss,96,1727,7,4.874689,-0.615485,12.881283
+3,k,hit,page pre role,loss,38,167,7,19.160095,-75.257615,75.832886
+3,k,all,page pre role,coverage,81,1673,7,5.007339,0.46271,10.768122
+3,k,hit,page pre role,coverage,35,161,7,40.34737,-24.99436,90.284999
+3,k,all,page pre role,coverage12,82,1675,7,5.672154,0.47838,13.033191
+3,k,hit,page pre role,coverage12,36,163,7,25.984882,-40.336645,68.417992
+3,k,all,page pre rest,loss,237,1088,7,0.640305,-4.076738,5.180262
+3,k,hit,page pre rest,loss,23,51,7,103.94855,49.220358,238.335655
+3,k,all,page pre rest,coverage,158,790,7,1.457643,-3.027181,5.168832
+3,k,hit,page pre rest,coverage,22,49,7,86.165398,42.100525,146.301777
+3,k,all,page pre rest,coverage12,182,882,7,2.010025,-2.722883,6.339176
+3,k,hit,page pre rest,coverage12,22,49,7,98.274779,56.56423,157.224197
+3,no_other_tall,all,page pre role,loss,98,1777,7,3.041035,-0.675204,6.90338
+3,no_other_tall,hit,page pre role,loss,42,181,7,-23.918402,-85.748779,4.423065
+3,no_other_tall,all,page pre role,coverage,84,1724,7,2.635362,-0.658129,6.167576
+3,no_other_tall,hit,page pre role,coverage,39,175,7,-20.522948,-65.348999,1.818547
+3,no_other_tall,all,page pre role,coverage12,85,1728,7,2.835138,-0.681209,6.553565
+3,no_other_tall,hit,page pre role,coverage12,40,177,7,-15.065113,-51.400446,4.403936
+3,no_other_tall,all,page pre rest,loss,245,1125,7,0.936718,-1.550315,3.616469
+3,no_other_tall,hit,page pre rest,loss,24,54,7,-3.500063,-31.508535,4.285158
+3,no_other_tall,all,page pre rest,coverage,161,809,7,0.944159,-1.429686,3.575121
+3,no_other_tall,hit,page pre rest,coverage,22,50,7,3.542046,0.0,7.749237
+3,no_other_tall,all,page pre rest,coverage12,184,902,7,0.564706,-1.85635,3.065365
+3,no_other_tall,hit,page pre rest,coverage12,22,50,7,-4.174196,-11.028858,0.0
+3,before,all,page pre role,loss,102,1804,7,2.232816,-0.627308,6.170407
+3,before,hit,page pre role,loss,40,180,7,-27.017854,-64.599698,6.298458
+3,before,all,page pre role,coverage,83,1736,7,2.213171,-0.583402,5.914225
+3,before,hit,page pre role,coverage,39,178,7,-19.358409,-52.103735,8.238503
+3,before,all,page pre role,coverage12,84,1738,7,2.091373,-0.566614,5.778792
+3,before,hit,page pre role,coverage12,39,178,7,-27.482666,-54.017807,1.630567
+3,before,all,page base,loss,250,948,7,2.714874,0.091087,5.796116
+3,before,hit,page base,loss,20,43,7,-13.738442,-47.653202,6.390088
+3,before,all,page base,coverage,158,662,7,2.712023,1.039927,5.388383
+3,before,hit,page base,coverage,18,39,7,-0.764621,-32.145397,8.411375
+3,before,all,page base,coverage12,183,745,7,2.366401,-0.245668,5.21911
+3,before,hit,page base,coverage12,18,39,7,-8.918104,-38.376352,-0.866163
+3,ends,all,page pre role,loss,101,1804,7,7.055557,4.600098,10.164211
+3,ends,hit,page pre role,loss,39,182,7,33.346692,-16.698633,86.524676
+3,ends,all,page pre role,coverage,84,1746,7,5.99908,4.235404,8.288076
+3,ends,hit,page pre role,coverage,36,176,7,11.689773,-22.106407,37.645763
+3,ends,all,page pre role,coverage12,86,1750,7,6.665371,4.510938,9.369527
+3,ends,hit,page pre role,coverage12,38,180,7,18.465363,-23.803133,62.52153

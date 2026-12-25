@@ -1,0 +1,14 @@
+salamanca word/column 0.14 words/line 5.9 fit r 0.81 marked splits 0.0% judged split 17.8% | cut 0.15: n 3812 r +0.035 unsplit +0.035 | cut 0.25: n 3813 r +0.035 unsplit +0.035 | cut 0.35: n 3813 r +0.035 unsplit +0.035
+     simulated whole-word copyist here: ['noise x0.5 (sd 0.07 words): 0.430', 'noise x1.0 (sd 0.13 words): 0.409']
+paris412 word/column 0.12 words/line 6.4 fit r 0.79 marked splits 0.0% judged split 10.2% | cut 0.15: n 5850 r +0.035 unsplit +0.026 | cut 0.25: n 5857 r +0.029 unsplit +0.020 | cut 0.35: n 5857 r +0.029 unsplit +0.020
+     simulated whole-word copyist here: ['noise x0.5 (sd 0.06 words): 0.408', 'noise x1.0 (sd 0.12 words): 0.399']
+vienna4135 word/column 0.12 words/line 6.2 fit r 0.87 marked splits 9.8% judged split 12.0% | cut 0.15: n 4662 r +0.036 unsplit +0.039 | cut 0.25: n 4674 r +0.044 unsplit +0.047 | cut 0.35: n 4674 r +0.044 unsplit +0.047
+     simulated whole-word copyist here: ['noise x0.5 (sd 0.10 words): 0.452', 'noise x1.0 (sd 0.21 words): 0.393']
+kloster48 word/column 0.14 words/line 5.6 fit r 0.74 marked splits 11.7% judged split 13.7% | cut 0.15: n 4255 r +0.084 unsplit +0.066 | cut 0.25: n 4255 r +0.084 unsplit +0.066 | cut 0.35: n 4255 r +0.084 unsplit +0.066
+     simulated whole-word copyist here: ['noise x0.5 (sd 0.07 words): 0.442', 'noise x1.0 (sd 0.14 words): 0.425']
+vienna2875 word/column 0.19 words/line 4.1 fit r 0.77 marked splits 22.9% judged split 25.8% | cut 0.15: n 5023 r +0.064 unsplit +0.014 | cut 0.25: n 5033 r +0.063 unsplit +0.013 | cut 0.35: n 5037 r +0.068 unsplit +0.019
+     simulated whole-word copyist here: ['noise x0.5 (sd 0.07 words): 0.442', 'noise x1.0 (sd 0.14 words): 0.429']
+herne3093 word/column 0.12 words/line 6.7 fit r 0.85 marked splits 17.2% judged split 25.8% | cut 0.15: n 5529 r +0.112 unsplit +0.092 | cut 0.25: n 5532 r +0.112 unsplit +0.092 | cut 0.35: n 5532 r +0.112 unsplit +0.092
+     simulated whole-word copyist here: ['noise x0.5 (sd 0.08 words): 0.419', 'noise x1.0 (sd 0.17 words): 0.403']
+frederick word/column 0.09 words/line 8.8 fit r 0.76 marked splits 3.6% judged split 5.9% | cut 0.15: n 1977 r +0.043 unsplit +0.043 | cut 0.25: n 1983 r +0.034 unsplit +0.034 | cut 0.35: n 1983 r +0.034 unsplit +0.034
+     simulated whole-word copyist here: ['noise x0.5 (sd 0.08 words): 0.418', 'noise x1.0 (sd 0.17 words): 0.382']

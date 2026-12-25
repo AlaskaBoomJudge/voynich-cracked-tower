@@ -1,0 +1,64 @@
+
+ZL scribe 1, word before the drawing (later lines, 424): best mixture 61% line-edge; misfit/chance 8.74
+   kind: at drawing % / mid-line same place % / line end %
+   y 34/31/27; n 16/16/23; l 12/20/10; s 10/5/5; r 7/15/8; d 7/2/5; +y 7/0/5; m/g 2/2/15; o 2/7/1
+
+ZL scribe 1, word after the drawing (later lines, 424): best mixture 39% line-edge; misfit/chance 6.67
+   kind: at drawing % / mid-line same place % / line start %
+   |bench 29/34/16; o|tall 12/8/10; d|a 12/13/6; y|tall 11/2/6; |s 10/4/5; d|bench 6/1/7; o|o 4/4/6; |d 4/8/3; qo|tall 1/6/13; y|bench 1/0/7; |tall 0/8/7
+
+ZL scribe 2, word before the drawing (later lines, 134): best mixture 55% line-edge; misfit/chance 4.04
+   kind: at drawing % / mid-line same place % / line end %
+   y 43/51/39; l 15/13/10; +y 10/1/8; r 10/14/6; d 6/1/2; n 4/15/14; other 4/1/1; m/g 4/1/17
+
+ZL scribe 2, word after the drawing (later lines, 134): best mixture 30% line-edge; misfit/chance 2.67
+   kind: at drawing % / mid-line same place % / line start %
+   |bench 19/23/6; o|tall 19/14/3; y|tall 13/2/8; qo|tall 10/17/15; d|a 9/5/6; |s 7/2/17; o|o 6/10/3; |a 4/5/0; y|bench 2/0/4; |l 1/5/4; d|bench 1/0/7; |tall 0/6/13
+
+ZL scribe 3, word before the drawing (later lines, 18): best mixture 0% line-edge; misfit/chance 1.30
+   kind: at drawing % / mid-line same place % / line end %
+   y 44/46/30; n 22/17/10; l 17/10/0; s 11/3/5; d 6/0/0; o 0/2/5; +y 0/0/10; other 0/0/5; m/g 0/0/25; r 0/21/10
+
+ZL scribe 3, word after the drawing (later lines, 18): best mixture 37% line-edge; misfit/chance 2.08
+   kind: at drawing % / mid-line same place % / line start %
+   y|tall 33/1/11; o|tall 33/19/4; |bench 17/23/4; |s 6/2/7; |o 6/0/0; o|o 6/12/7; d|a 0/5/19; |tall 0/7/19; |a 0/7/4; |y 0/3/0; |q 0/1/4; |d 0/2/4; y|bench 0/0/7; qo|tall 0/15/4; d|bench 0/0/7
+
+ZL scribe 23, word before the drawing (later lines, 152): best mixture 51% line-edge; misfit/chance 3.90
+   kind: at drawing % / mid-line same place % / line end %
+   y 43/51/39; l 15/13/10; +y 9/1/8; r 9/14/6; n 7/15/13; d 6/1/2; other 4/1/1; m/g 3/0/17
+
+ZL scribe 23, word after the drawing (later lines, 152): best mixture 32% line-edge; misfit/chance 3.35
+   kind: at drawing % / mid-line same place % / line start %
+   o|tall 20/14/3; |bench 18/23/5; y|tall 15/2/8; qo|tall 9/17/14; d|a 8/5/7; |s 7/2/16; o|o 6/10/4; |a 3/5/1; y|bench 2/0/4; |l 1/5/4; d|bench 1/0/7; |tall 0/6/14
+
+IT scribe 1, word before the drawing (later lines, 446): best mixture 63% line-edge; misfit/chance 8.93
+   kind: at drawing % / mid-line same place % / line end %
+   y 33/31/28; n 17/16/22; l 12/21/10; s 11/5/5; r 7/16/8; +y 7/1/5; d 6/1/5; o 2/6/1; m/g 2/2/15
+
+IT scribe 1, word after the drawing (later lines, 446): best mixture 33% line-edge; misfit/chance 6.65
+   kind: at drawing % / mid-line same place % / line start %
+   |bench 30/34/16; o|tall 13/9/10; d|a 12/14/7; y|tall 11/3/6; |s 9/5/5; d|bench 6/2/7; o|o 5/4/7; |d 3/7/4; qo|tall 1/6/13; y|bench 1/0/7; |tall 0/7/7
+
+IT scribe 2, word before the drawing (later lines, 132): best mixture 50% line-edge; misfit/chance 4.25
+   kind: at drawing % / mid-line same place % / line end %
+   y 44/50/37; l 13/13/7; +y 11/1/8; r 8/16/6; d 6/1/2; n 5/15/13; m/g 5/1/24; other 4/1/0
+
+IT scribe 2, word after the drawing (later lines, 132): best mixture 33% line-edge; misfit/chance 2.38
+   kind: at drawing % / mid-line same place % / line start %
+   o|tall 17/13/3; |bench 16/24/5; y|tall 14/3/11; qo|tall 11/18/14; d|a 10/5/8; o|o 8/10/3; |s 5/2/13; |a 4/5/0; |d 3/3/1; y|bench 3/0/4; d|bench 2/0/7; |l 1/4/2; |tall 0/6/17
+
+IT scribe 3, word before the drawing (later lines, 18): best mixture 0% line-edge; misfit/chance 1.15
+   kind: at drawing % / mid-line same place % / line end %
+   y 44/41/32; n 22/20/11; l 17/13/0; s 11/4/5; d 6/1/0; o 0/0/5; +y 0/0/11; other 0/0/5; m/g 0/1/21; r 0/20/11
+
+IT scribe 3, word after the drawing (later lines, 18): best mixture 24% line-edge; misfit/chance 2.38
+   kind: at drawing % / mid-line same place % / line start %
+   y|tall 33/1/12; o|tall 33/20/0; o|o 11/12/8; |bench 11/20/4; |e 11/1/0; |s 0/3/8; d|a 0/5/19; |tall 0/6/19; |a 0/9/4; |q 0/1/4; |d 0/3/4; y|bench 0/0/8; qo|tall 0/15/4; d|bench 0/0/8
+
+IT scribe 23, word before the drawing (later lines, 150): best mixture 47% line-edge; misfit/chance 4.66
+   kind: at drawing % / mid-line same place % / line end %
+   y 44/49/36; l 13/13/7; +y 10/1/8; n 7/16/13; r 7/16/6; d 6/1/2; m/g 4/1/23; s 3/1/1; other 3/1/1
+
+IT scribe 23, word after the drawing (later lines, 150): best mixture 32% line-edge; misfit/chance 3.02
+   kind: at drawing % / mid-line same place % / line start %
+   o|tall 19/14/3; y|tall 16/3/11; |bench 15/24/5; qo|tall 9/17/13; d|a 9/5/9; o|o 9/11/3; |s 5/2/13; |a 3/6/1; y|bench 3/0/4; d|bench 1/0/7; |l 1/4/2; |tall 0/6/17

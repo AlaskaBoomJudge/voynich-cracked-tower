@@ -1,0 +1,37 @@
+tie = thousandths of a bit a word saved by the word before, inside lines, unseen half; V = Voynich scribes 2 and 3 at the same length
+Salamanca 2709, Castilian too short or missing 0
+Paris fr. 412, French                A strict   45895 words | 2 x 21700 | tie   378.1 (low  353.1) =   7.6 V (V  50.0) | shuffled  -1.8 | run together   358.8 | kinds of word 5061
+Brussels 3093-95, Dutch              A signs    35610 words | 1 x 21700 | tie   244.4 (low  244.4) =   4.9 V (V  50.0) | shuffled  -1.5 | run together   235.3 | kinds of word 5088
+Vienna 4135, Latin                   A signs    28796 words | 1 x 21700 | tie    43.0 (low   43.0) =   0.9 V (V  50.0) | shuffled   0.9 | run together    42.4 | kinds of word 9752
+Vienna 2875, German                  A signs    20282 words | 1 x 20282 | tie   206.8 (low  206.8) =   4.3 V (V  47.9) | shuffled  -0.8 | run together   215.1 | kinds of word 4139
+Klosterneuburg 48, German            A signs    25917 words | 1 x 21700 | tie   312.6 (low  312.6) =   6.3 V (V  50.0) | shuffled  -0.4 | run together   321.7 | kinds of word 3471
+Formulary 463, German                apart      18193 words | 1 x 18193 | tie   319.9 (low  319.9) =   7.0 V (V  45.7) | shuffled  -0.8 | run together   303.4 | kinds of word 4018
+F116 astrological medicine, German   A strict   23519 words | 1 x 21700 | tie   482.8 (low  482.8) =   9.7 V (V  50.0) | shuffled  -1.4 | run together   471.4 | kinds of word 3425
+F120 surgery, German                 A strict   20890 words | 1 x 20890 | tie   484.5 (low  484.5) =  10.1 V (V  48.1) | shuffled  -1.4 | run together   467.9 | kinds of word 3912
+F167 herbal, recipes, German         apart      21727 words | 1 x 21700 | tie   471.8 (low  471.8) =   9.4 V (V  50.0) | shuffled  -1.3 | run together   455.8 | kinds of word 4495
+F001 natural history, German         apart      17433 words | 1 x 17433 | tie   279.5 (low  279.5) =   6.2 V (V  44.9) | shuffled  -2.4 | run together   265.1 | kinds of word 4260
+F137 magic, German                   A strict   21600 words | 1 x 21600 | tie   340.6 (low  340.6) =   6.9 V (V  49.7) | shuffled  -2.0 | run together   336.0 | kinds of word 3481
+F015 household recipes, German       apart      18815 words | 1 x 18815 | tie   382.3 (low  382.3) =   7.9 V (V  48.5) | shuffled  -0.3 | run together   370.9 | kinds of word 4294
+F112 lives of the Fathers, German    A strict   21425 words | 1 x 21425 | tie   307.1 (low  307.1) =   6.3 V (V  49.1) | shuffled  -1.6 | run together   306.6 | kinds of word 3544
+F065 book of wisdom, German          A strict   16480 words | 1 x 16480 | tie   249.7 (low  249.7) =   5.8 V (V  43.1) | shuffled  -2.2 | run together   241.7 | kinds of word 3878
+F089 Passion tract, German           apart      20430 words | 1 x 20430 | tie   343.8 (low  343.8) =   7.1 V (V  48.6) | shuffled  -0.1 | run together   338.9 | kinds of word 3678
+F241 chronicle, German               A strict   18663 words | 1 x 18663 | tie   425.2 (low  425.2) =   8.7 V (V  49.0) | shuffled  -1.2 | run together   426.5 | kinds of word 3762
+F218 Lancelot in prose, German       A strict   21853 words | 1 x 21700 | tie   350.4 (low  350.4) =   7.0 V (V  50.0) | shuffled  -1.4 | run together   347.2 | kinds of word 2844
+at 10,300 words: Voynich scribes 2+3 25.1, scribe 1 18.5
+Paris fr. 412, French                  336.3 (low  297.5)
+Brussels 3093-95, Dutch                184.3 (low  141.8)
+Vienna 4135, Latin                      43.4 (low   37.9)
+Vienna 2875, German                    163.5 (low  163.5)
+Klosterneuburg 48, German              216.7 (low  201.0)
+Formulary 463, German                  271.8 (low  271.8)
+F116 astrological medicine, German     446.0 (low  423.7)
+F120 surgery, German                   439.9 (low  338.4)
+F167 herbal, recipes, German           404.5 (low  362.1)
+F001 natural history, German           273.8 (low  273.8)
+F137 magic, German                     280.6 (low  252.1)
+F015 household recipes, German         289.5 (low  289.5)
+F112 lives of the Fathers, German      256.3 (low  243.1)
+F065 book of wisdom, German            199.2 (low  199.2)
+F089 Passion tract, German             272.2 (low  272.2)
+F241 chronicle, German                 247.0 (low  247.0)
+F218 Lancelot in prose, German         292.6 (low  290.0)

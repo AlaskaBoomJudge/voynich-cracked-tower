@@ -1,0 +1,80 @@
+
+scribe 3: wobble as share of the height of small letters (error); smallest first
+  c1 c2    n  432  sideways 0.083 (0.009)  up-down 0.196 (0.011)  gap +0.08 the two halves of ch
+  a i      n  307  sideways 0.099 (0.020)  up-down 0.156 (0.009)  gap +0.10 
+  e y      n  176  sideways 0.123 (0.022)  up-down 0.164 (0.016)  gap +0.07 
+  p c1     n   60  sideways 0.129 (0.126)  up-down 0.315 (0.049)  gap +0.09 
+  s1 s2    n  152  sideways 0.139 (0.013)  up-down 0.148 (0.013)  gap +0.11 the two halves of sh
+  e e      n  258  sideways 0.146 (0.012)  up-down 0.138 (0.010)  gap +0.00 
+  q o      n  274  sideways 0.185 (0.025)  up-down 0.129 (0.010)  gap +0.35 
+  t e      n   61  sideways 0.193 (0.046)  up-down 0.242 (0.042)  gap +0.10 
+  i i      n  201  sideways 0.220 (0.044)  up-down 0.147 (0.013)  gap +0.10 
+  a l      n  118  sideways 0.222 (0.042)  up-down 0.202 (0.018)  gap +0.19 
+  s2 e     n   96  sideways 0.227 (0.047)  up-down 0.191 (0.019)  gap +0.10 
+  i r      n   57  sideways 0.230 (0.054)  up-down 0.210 (0.023)  gap +0.27 
+  c2 e     n  269  sideways 0.262 (0.027)  up-down 0.156 (0.013)  gap +0.11 
+  c2 d     n   49  sideways 0.265 (0.041)  up-down 0.142 (0.030)  gap +0.49 
+  e o      n  113  sideways 0.268 (0.032)  up-down 0.136 (0.017)  gap +0.20 
+  c2 o     n   45  sideways 0.284 (0.062)  up-down 0.188 (0.042)  gap +0.47 
+  e d      n  257  sideways 0.301 (0.036)  up-down 0.174 (0.013)  gap +0.29 
+  k e      n  140  sideways 0.309 (0.048)  up-down 0.180 (0.022)  gap +0.10 
+  i n      n  249  sideways 0.314 (0.045)  up-down 0.192 (0.020)  gap +0.25 
+  l k      n   70  sideways 0.332 (0.064)  up-down 0.093 (0.018)  gap +1.12 
+  a r      n  135  sideways 0.358 (0.037)  up-down 0.156 (0.018)  gap +0.30 
+  d y      n  299  sideways 0.366 (0.036)  up-down 0.171 (0.013)  gap +0.22 
+  c2 y     n   26  sideways 0.369 (0.168)  up-down 0.175 (0.051)  gap +0.10 
+  o p      n   42  sideways 0.378 (0.094)  up-down 0.208 (0.036)  gap +0.20 
+  k c1     n   46  sideways 0.387 (0.066)  up-down 0.208 (0.039)  gap +0.10 
+  r a      n   32  sideways 0.405 (0.118)  up-down 0.264 (0.066)  gap +0.85 
+  t a      n   89  sideways 0.408 (0.113)  up-down 0.220 (0.026)  gap +0.11 
+  o t      n  186  sideways 0.418 (0.036)  up-down 0.175 (0.022)  gap +0.11 
+  t c1     n   36  sideways 0.429 (0.104)  up-down 0.209 (0.037)  gap +0.10 
+  o d      n   84  sideways 0.443 (0.099)  up-down 0.161 (0.016)  gap +0.87 
+  l c1     n   41  sideways 0.452 (0.124)  up-down 0.204 (0.042)  gap +0.64 
+  o r      n   60  sideways 0.476 (0.121)  up-down 0.156 (0.030)  gap +0.76 
+  k a      n  169  sideways 0.487 (0.072)  up-down 0.174 (0.019)  gap +0.19 
+  o l      n  137  sideways 0.493 (0.062)  up-down 0.217 (0.016)  gap +0.75 
+  o k      n  252  sideways 0.500 (0.049)  up-down 0.198 (0.019)  gap +0.78 
+  d a      n  124  sideways 0.557 (0.148)  up-down 0.206 (0.023)  gap +0.42 
+  middle 0.312 0.178
+
+scribe 2: wobble as share of the height of small letters (error); smallest first
+  c1 c2    n  161  sideways 0.107 (0.023)  up-down 0.136 (0.018)  gap +0.10 the two halves of ch
+  a i      n   61  sideways 0.112 (0.065)  up-down 0.135 (0.024)  gap +0.10 
+  s1 s2    n  106  sideways 0.122 (0.028)  up-down 0.131 (0.016)  gap +0.09 the two halves of sh
+  e e      n   85  sideways 0.123 (0.026)  up-down 0.151 (0.023)  gap +0.00 
+  e y      n   75  sideways 0.132 (0.036)  up-down 0.158 (0.025)  gap +0.10 
+  a l      n   40  sideways 0.171 (0.058)  up-down 0.160 (0.040)  gap +0.22 
+  q o      n  122  sideways 0.180 (0.032)  up-down 0.184 (0.016)  gap +0.35 
+  k a      n   46  sideways 0.245 (0.096)  up-down 0.169 (0.030)  gap +0.13 
+  k e      n   78  sideways 0.259 (0.079)  up-down 0.223 (0.040)  gap +0.10 
+  o t      n   44  sideways 0.272 (0.082)  up-down 0.115 (0.036)  gap +0.10 
+  i i      n   28  sideways 0.282 (0.117)  up-down 0.141 (0.030)  gap +0.23 
+  c2 e     n  104  sideways 0.288 (0.062)  up-down 0.157 (0.020)  gap +0.12 
+  i n      n   60  sideways 0.295 (0.059)  up-down 0.178 (0.027)  gap +0.30 
+  s2 e     n   85  sideways 0.319 (0.076)  up-down 0.169 (0.025)  gap +0.11 
+  e d      n  178  sideways 0.335 (0.033)  up-down 0.200 (0.016)  gap +0.26 
+  d a      n   36  sideways 0.376 (0.174)  up-down 0.173 (0.027)  gap +0.19 
+  d y      n  181  sideways 0.421 (0.037)  up-down 0.174 (0.018)  gap +0.22 
+  l c1     n   37  sideways 0.435 (0.106)  up-down 0.190 (0.055)  gap +0.61 
+  o l      n   84  sideways 0.486 (0.143)  up-down 0.163 (0.022)  gap +0.15 
+  a r      n   34  sideways 0.597 (0.134)  up-down 0.188 (0.037)  gap +0.17 
+  o k      n  114  sideways 0.606 (0.070)  up-down 0.201 (0.024)  gap +0.63 
+  middle 0.282 0.169
+
+scribe 1: wobble as share of the height of small letters (error); smallest first
+  c1 c2    n   40  sideways 0.086 (0.073)  up-down 0.161 (0.033)  gap +0.09 the two halves of ch
+  a i      n   31  sideways 0.109 (0.056)  up-down 0.091 (0.043)  gap +0.10 
+  i i      n   36  sideways 0.117 (0.026)  up-down 0.123 (0.023)  gap +0.05 
+  s1 s2    n   25  sideways 0.119 (0.035)  up-down 0.050 (0.036)  gap +0.20 the two halves of sh
+  k o      n   27  sideways 0.146 (0.106)  up-down 0.093 (0.029)  gap +0.00 
+  k e      n   62  sideways 0.154 (0.049)  up-down 0.155 (0.024)  gap +0.05 
+  q o      n   42  sideways 0.170 (0.038)  up-down 0.139 (0.021)  gap +0.30 
+  i n      n   32  sideways 0.265 (0.071)  up-down 0.184 (0.030)  gap +0.11 
+  e o      n   65  sideways 0.289 (0.036)  up-down 0.166 (0.023)  gap +0.22 
+  o k      n   84  sideways 0.332 (0.069)  up-down 0.139 (0.027)  gap +1.04 
+  e e      n   43  sideways 0.366 (0.086)  up-down 0.177 (0.032)  gap +0.11 
+  e y      n   40  sideways 0.393 (0.085)  up-down 0.132 (0.027)  gap +0.18 
+  o l      n  106  sideways 0.406 (0.052)  up-down 0.149 (0.019)  gap +0.82 
+  o r      n   28  sideways 0.479 (0.127)  up-down 0.168 (0.037)  gap +1.03 
+  middle 0.217 0.144

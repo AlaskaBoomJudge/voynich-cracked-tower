@@ -1,0 +1,56 @@
+1. Practice texts with a total gain near the Voynich's: whole-word gain x1000 (10%, middle, 90%) and share at or below the Voynich's
+   s1 S 85 [15. 41. 74.] share <= Voynich 0.00
+   s1 G 37 [-48. -22.  -7.] share <= Voynich 0.78
+   s1 B 43 [-11.  10.  38.] share <= Voynich 0.05
+   s1 D 10 [69. 80. 86.] share <= Voynich 0.00
+   s2 S 56 [ 46.  66. 106.] share <= Voynich 0.00
+   s2 G 45 [-32.  -8.  21.] share <= Voynich 0.69
+   s2 B 46 [-17.  12.  35.] share <= Voynich 0.30
+   s2 D 20 [ 80. 108. 132.] share <= Voynich 0.00
+2. Subject words planted on top of the real Voynich sections (k words up, k down; strength 1 = about 7 times, 1.8 = 37 times commoner in one section)
+   V1 scribe 1: plants v jars 3 up 3 down strength 1.0 {'some difference': 5, 'RECIPE': 15} whole-word gain x1000 -21
+   V1 scribe 1: plants v jars 6 up 6 down strength 1.0 {'RECIPE': 16, 'some difference': 4} whole-word gain x1000 -15
+   V1 scribe 1: plants v jars 12 up 12 down strength 1.0 {'RECIPE': 17, 'some difference': 3} whole-word gain x1000 -6
+   V1 scribe 1: plants v jars 6 up 6 down strength 1.8 {'RECIPE': 13, 'some difference': 6, 'WORDS': 1} whole-word gain x1000 4
+   V1 scribe 1: plants v jars 12 up 12 down strength 1.8 {'WORDS': 7, 'RECIPE': 7, 'both': 4, 'some difference': 2} whole-word gain x1000 35
+   V2 scribe 2: plants v bathing 3 up 3 down strength 1.0 {'RECIPE': 20} whole-word gain x1000 1
+   V2 scribe 2: plants v bathing 6 up 6 down strength 1.0 {'RECIPE': 20} whole-word gain x1000 2
+   V2 scribe 2: plants v bathing 12 up 12 down strength 1.0 {'RECIPE': 20} whole-word gain x1000 11
+   V2 scribe 2: plants v bathing 6 up 6 down strength 1.8 {'RECIPE': 15, 'both': 5} whole-word gain x1000 25
+   V2 scribe 2: plants v bathing 12 up 12 down strength 1.8 {'both': 12, 'RECIPE': 8} whole-word gain x1000 48
+3. Other settings
+   V1 scribe 1: plants v jars 1 0.3 [ 90. -14.  27.  41.] [0.01  0.498 0.01  0.01 ] RECIPE
+   V1 scribe 1: plants v jars 0.6 0.15 [99. -4. 36. 43.] [0.01  0.114 0.01  0.015] RECIPE
+   V1 scribe 1: plants v jars 2 0.15 [ 65. -38.  13.  43.] [0.01  0.587 0.015 0.015] RECIPE
+   V1 scribe 1: plants v jars 1 0.08 [ 81. -12.  18.  43.] [0.01  0.02  0.015 0.015] RECIPE
+   without ('H', 'A') [ 84. -13.  23.  43.] [0.01  0.267 0.03  0.02 ] RECIPE
+   without ('H', 'B') [ 73. -16.  22.  56.] [0.01  0.287 0.01  0.01 ] RECIPE
+   without ('H', 'C') [ 85. -15.  24.  53.] [0.01  0.287 0.02  0.01 ] RECIPE
+   without ('H', 'D') [ 79. -14.  24.  41.] [0.02  0.198 0.02  0.01 ] RECIPE
+   without ('H', 'E') [ 79. -15.  23.  38.] [0.01  0.307 0.04  0.02 ] RECIPE
+   without ('H', 'F') [ 78. -15.  22.  43.] [0.01  0.366 0.03  0.02 ] RECIPE
+   without ('H', 'G') [ 90. -13.  26.  47.] [0.01  0.257 0.02  0.03 ] RECIPE
+   without ('H', 'O') [122. -11.  37.  57.] [0.01  0.139 0.01  0.01 ] RECIPE
+   without ('H', 'Q') [ 98. -13.  27.  44.] [0.01  0.158 0.01  0.02 ] RECIPE
+   without ('P', 'O') [ 91. -29.  33.  55.] [0.018 0.655 0.018 0.018] RECIPE
+   without ('P', 'S1') [ 45. -22.  15. -17.] [0.018 0.309 0.109 0.291] nothing
+   without ('P', 'S2') [ 60. -20.  21.  13.] [0.018 0.273 0.036 0.127] nothing
+   V2 scribe 2: plants v bathing 1 0.3 [145.  -4.  39. 116.] [0.008 0.103 0.008 0.008] RECIPE
+   V2 scribe 2: plants v bathing 0.6 0.15 [138.   7.  44. 101.] [0.008 0.008 0.008 0.008] RECIPE
+   V2 scribe 2: plants v bathing 2 0.15 [119. -11.  11. 101.] [0.008 0.008 0.008 0.008] RECIPE
+   V2 scribe 2: plants v bathing 1 0.08 [121.  20.  15.  76.] [0.008 0.008 0.008 0.008] RECIPE
+   without ('H', 'D2') [143.  -1.  30. 122.] [0.01 0.01 0.01 0.01] RECIPE
+   without ('H', 'E1') [109.  -7.  26.  83.] [0.01 0.05 0.01 0.01] RECIPE
+   without ('H', 'E2') [120.   3.  25.  84.] [0.01 0.01 0.01 0.01] RECIPE
+   without ('H', 'F3') [138.  -3.  32. 127.] [0.01 0.04 0.01 0.01] RECIPE
+   without ('H', 'G2') [113.  -3.  25.  96.] [0.01 0.01 0.01 0.01] RECIPE
+   without ('B', 'M1') [132.   3.  27. 107.] [0.01 0.01 0.01 0.01] RECIPE
+   without ('B', 'M2') [124.   2.  23.  99.] [0.01 0.03 0.01 0.01] RECIPE
+   without ('B', 'M3') [120.   4.  22. 102.] [0.01 0.01 0.01 0.01] RECIPE
+   without ('B', 'M4') [136.   1.  28. 118.] [0.01 0.02 0.01 0.01] RECIPE
+   without ('B', 'M5') [116.  -8.  26. 103.] [0.01 0.03 0.01 0.01] RECIPE
+4. Traits that differ most (per 1000 words, section 0 then 1) and common words
+   V1 scribe 1: plants v jars ~tC 48 v 4; $$Cy 70 v 8; ~Cy 73 v 9; ~kC 61 v 11; ~ke 40 v 182; ~eo 80 v 263; ~t 142 v 44; ~T 71 v 24; ~ot 79 v 28; ^T 56 v 20; ^^ok 42 v 107; ^a 13 v 36; ^^Ce 50 v 125; ^^ol 15 v 40; ~ee 60 v 143; ~e 195 v 458
+   words: daiin 47 v 46; Col 43 v 28; s 23 v 24; Cor 26 v 12; Cy 19 v 3; ol 9 v 22; Sol 14 v 5; Cey 11 v 13; or 8 v 17; Ty 13 v 1; So 11 v 5; dy 12 v 3; dain 11 v 4; Ceol 5 v 22; y 11 v 1; aiin 5 v 18; dol 7 v 9; Co 9 v 3
+   V2 scribe 2: plants v bathing ~od 60 v 3; ^a 94 v 22; ^l 11 v 49; ~Cd 52 v 13; ~yk 34 v 8; ^^ai 46 v 12; ^y 56 v 16; ~lC 10 v 36; ~lk 11 v 38; ~Se 47 v 139; $s 46 v 14; ~q 98 v 262; ^q 98 v 261; ~qo 97 v 257; ^^qo 97 v 256; ^^Se 42 v 112
+   words: Cedy 28 v 37; ol 11 v 43; Sedy 12 v 43; qokedy 14 v 28; qokain 2 v 30; qokeedy 4 v 27; or 26 v 12; daiin 22 v 12; qol 1 v 19; qokal 3 v 18; aiin 32 v 7; Cey 8 v 15; Sey 1 v 17; qokaiin 7 v 14; dar 19 v 9; qokeey 2 v 14; CKy 15 v 8; ar 27 v 3

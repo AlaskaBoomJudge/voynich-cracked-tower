@@ -1,0 +1,23 @@
+ZL False left by_hand 460 460 153 141.947 4.39
+ZL False right by_hand 460 451 289 260.28 4.9141
+ZL False left by_page 460 211 153 144.938 3.5365
+ZL False right by_page 460 236 289 267.884 3.9124
+ZL False left role 460 191 153 146.181 3.3766
+ZL False right role 460 200 289 270.659 3.644
+ZL False left other_edge 460 40 153 152.7 1.9204
+ZL False right other_edge 460 102 289 278.217 2.8305
+ZL False left edge 460 53 153 150.683 2.2721
+ZL False right edge 460 35 289 289.917 1.6687
+ZL False I change then L add. Assigned complete 0 23424 incl unassigned and partial 1 24793 unassigned n 368 [('f115r', '20', '', 'chockhy', 'chedy', 'qokchedy')]
+ZL True left by_page 193 49 47 42.717 1.97
+ZL True right by_page 193 46 118 112.8 1.9967
+ZL True I change then L add. Assigned complete 0 21185 incl unassigned and partial 1 22416 unassigned n 339 [('f115r', '20', '', 'chockhy', 'chedy', 'qokchedy')]
+IT False left by_page 225 57 62 59.533 2.0934
+IT False right by_page 225 70 142 133.371 2.1246
+IT False I change then L add. Assigned complete 0 23692 incl unassigned and partial 1 24453 unassigned n 354 [('f115r', '20', '', 'chockhy', 'chedy', 'qokchedy')]
+RF False left by_page 403 139 102 96.605 2.5169
+RF False right by_page 403 180 249 237.9 3.3102
+RF False I change then L add. Assigned complete 0 23930 incl unassigned and partial 1 24669 unassigned n 373 [('f115r', '20', '', 'chockhy', 'chedy', 'qokchedy')]
+RF True left by_page 322 92 78 72.673 2.2458
+RF True right by_page 322 104 196 188.405 2.6976
+RF True I change then L add. Assigned complete 0 23398 incl unassigned and partial 1 24095 unassigned n 362 [('f115r', '20', '', 'chockhy', 'chedy', 'qokchedy')]

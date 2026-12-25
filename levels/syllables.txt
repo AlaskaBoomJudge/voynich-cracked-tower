@@ -1,0 +1,20 @@
+Pliny, letters                     kinds used 3+    23  info 4.03  left after previous 0.84  per word 5.90  20 commonest cover 99%  doubled 0.25x  across spaces +0.02 bits
+Pliny, syllables                   kinds used 3+   687  info 8.44  left after previous 0.78  per word 2.33  20 commonest cover 25%  doubled 0.56x  across spaces +0.17 bits
+Italian, letters                   kinds used 3+    23  info 3.96  left after previous 0.81  per word 5.20  20 commonest cover 99%  doubled 0.59x  across spaces +0.07 bits
+Italian, syllables                 kinds used 3+   475  info 7.58  left after previous 0.73  per word 2.25  20 commonest cover 38%  doubled 0.65x  across spaces +0.44 bits
+German, letters                    kinds used 3+    30  info 4.16  left after previous 0.79  per word 5.08  20 commonest cover 97%  doubled 0.36x  across spaces +0.05 bits
+German, syllables                  kinds used 3+   706  info 9.02  left after previous 0.86  per word 1.67  20 commonest cover 24%  doubled 0.50x  across spaces +0.33 bits
+Naibbe cipher, chunks              kinds used 3+   150  info 6.62  left after previous 0.89  per word 1.82  20 commonest cover 43%  doubled 0.51x  across spaces +0.07 bits
+self-copying program, chunks       kinds used 3+    70  info 4.94  left after previous 0.88  per word 2.40  20 commonest cover 78%  doubled 0.47x  across spaces +0.04 bits
+Voynich scribe 1, ZL               kinds used 3+   111  info 6.02  left after previous 0.90  per word 1.88  20 commonest cover 58%  doubled 1.21x  across spaces +0.17 bits
+Voynich scribe 1, ZL, no loops     kinds used 3+    96  info 5.67  left after previous 0.90  per word 1.79  20 commonest cover 68%  doubled 1.08x  across spaces +0.18 bits
+Voynich scribe 2, ZL               kinds used 3+   144  info 6.32  left after previous 0.91  per word 1.66  20 commonest cover 51%  doubled 0.51x  across spaces +0.29 bits
+Voynich scribe 2, ZL, no loops     kinds used 3+   112  info 6.00  left after previous 0.92  per word 1.57  20 commonest cover 56%  doubled 0.47x  across spaces +0.31 bits
+Voynich scribe 3, ZL               kinds used 3+   156  info 6.53  left after previous 0.90  per word 1.80  20 commonest cover 48%  doubled 1.05x  across spaces +0.24 bits
+Voynich scribe 3, ZL, no loops     kinds used 3+   138  info 6.37  left after previous 0.91  per word 1.65  20 commonest cover 50%  doubled 0.65x  across spaces +0.26 bits
+Voynich scribe 1, IT               kinds used 3+   107  info 6.00  left after previous 0.90  per word 1.92  20 commonest cover 58%  doubled 1.32x  across spaces +0.13 bits
+Voynich scribe 1, IT, no loops     kinds used 3+    96  info 5.68  left after previous 0.90  per word 1.81  20 commonest cover 68%  doubled 1.22x  across spaces +0.13 bits
+Voynich scribe 2, IT               kinds used 3+   141  info 6.27  left after previous 0.91  per word 1.70  20 commonest cover 52%  doubled 0.65x  across spaces +0.23 bits
+Voynich scribe 2, IT, no loops     kinds used 3+   119  info 6.05  left after previous 0.92  per word 1.57  20 commonest cover 55%  doubled 0.56x  across spaces +0.25 bits
+Voynich scribe 3, IT               kinds used 3+   149  info 6.52  left after previous 0.89  per word 1.83  20 commonest cover 47%  doubled 0.99x  across spaces +0.26 bits
+Voynich scribe 3, IT, no loops     kinds used 3+   132  info 6.36  left after previous 0.90  per word 1.68  20 commonest cover 50%  doubled 0.73x  across spaces +0.25 bits

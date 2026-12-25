@@ -1,0 +1,52 @@
+ZL False words 32127 ordinary joins 27683 wrap and gap Counter({'plain': 27683, 'wrap': 2964, 'break': 772, 'gap': 708})
+literal types once cover50 cover90
+target words [5461, 3675, 115, 2693] pairs [23213, 21132, 9372, 20445] named edits [21773, 19552, 7932, 19005]
+deletion size + inserted units, X uses target [8109, 5620, 322, 5341]
+kinds Counter({'X': 16909, 'L': 6478, 'R': 2907, 'I': 1129, '=': 260}) single edit 1131
+other sheets Counter({'portable': 2524, 'samepair': 1694, 'newpair': 1505})
+frequent edits [('L[sh>q.o.k]', 45, 7), ('L[q>-]', 45, 17), ('R[r>l]', 44, 13), ('L[->q]', 42, 20), ('R[l>r]', 34, 14), ('L[ch>q.o.k]', 33, 10), ('R[ii.n>l]', 28, 6), ('L[q.o.k>o.t]', 27, 8), ('R[r>ii.n]', 26, 6), ('L[ch>-]', 25, 8), ('L[q.o.k>ch]', 24, 11), ('L[o>-]', 23, 18), ('R[o.l>y]', 22, 11), ('I1[k>t]', 21, 8), ('I3[e>ee]', 21, 4)]
+reduced types once cover50 cover90
+target words [4426, 2970, 59, 1658] pairs [20510, 17887, 6669, 17742] named edits [18889, 16256, 5048, 16121]
+deletion size + inserted units, X uses target [6379, 4334, 162, 3611]
+kinds Counter({'X': 16991, 'L': 6201, 'R': 3007, 'I': 1034, '=': 450}) single edit 1817
+other sheets Counter({'portable': 3642, 'samepair': 2803, 'newpair': 1643})
+frequent edits [('L[t>k]', 79, 16), ('L[k>t]', 73, 16), ('R[r>l]', 64, 14), ('L[sh>k]', 61, 10), ('L[ch>k]', 61, 15), ('L[k>-]', 58, 11), ('R[l>r]', 57, 13), ('R[ii.n>l]', 50, 5), ('I2[d>-]', 47, 11), ('L[->k]', 46, 12), ('I1[e>ee]', 45, 11), ('L[t>-]', 44, 16), ('L[k>ch]', 42, 12), ('R[r>ii.n]', 42, 6), ('I1[ee>e]', 40, 9)]
+IT False words 32697 ordinary joins 28100 wrap and gap Counter({'plain': 28100, 'wrap': 3123, 'gap': 748, 'break': 726})
+literal types once cover50 cover90
+target words [5621, 3794, 122, 2811] pairs [23771, 21713, 9721, 20961] named edits [22289, 20066, 8239, 19479]
+deletion size + inserted units, X uses target [8340, 5814, 342, 5530]
+kinds Counter({'X': 16955, 'L': 6691, 'R': 3022, 'I': 1158, '=': 274}) single edit 1161
+other sheets Counter({'portable': 2573, 'samepair': 1748, 'newpair': 1532})
+frequent edits [('R[r>l]', 53, 12), ('L[sh>q.o.k]', 46, 8), ('L[q>-]', 44, 17), ('L[->q]', 42, 18), ('R[ii.n>l]', 34, 7), ('L[ch>q.o.k]', 33, 10), ('R[l>r]', 31, 14), ('R[r>ii.n]', 25, 6), ('L[q.o.k>o.t]', 25, 8), ('L[q.o.k>ch]', 25, 11), ('L[o>-]', 23, 18), ('L[sh.e>q.o.k.ee]', 22, 2), ('R[o.l>y]', 21, 11), ('L[sh>ch]', 21, 9), ('L[o.t>q.o.k]', 20, 8)]
+reduced types once cover50 cover90
+target words [4551, 3073, 62, 1741] pairs [21012, 18372, 6962, 18202] named edits [19349, 16710, 5299, 16539]
+deletion size + inserted units, X uses target [6544, 4486, 170, 3734]
+kinds Counter({'X': 17082, 'L': 6376, 'R': 3096, 'I': 1080, '=': 466}) single edit 1874
+other sheets Counter({'portable': 3709, 'samepair': 2874, 'newpair': 1650})
+frequent edits [('L[t>k]', 82, 16), ('R[r>l]', 74, 15), ('L[k>t]', 70, 17), ('L[sh>k]', 64, 10), ('L[ch>k]', 62, 14), ('R[ii.n>l]', 57, 5), ('L[k>-]', 53, 12), ('R[l>r]', 52, 15), ('L[t>-]', 51, 16), ('I2[d>-]', 48, 11), ('L[k>ch]', 47, 15), ('L[->k]', 44, 13), ('R[r>ii.n]', 42, 8), ('I1[ee>e]', 42, 10), ('I1[e>ee]', 42, 10)]
+RF False words 32963 ordinary joins 28345 wrap and gap Counter({'plain': 28345, 'wrap': 3166, 'gap': 745, 'break': 707})
+literal types once cover50 cover90
+target words [5842, 3992, 121, 3008] pairs [23832, 21751, 9660, 20998] named edits [22429, 20208, 8257, 19595]
+deletion size + inserted units, X uses target [8570, 6036, 341, 5736]
+kinds Counter({'X': 17315, 'L': 6665, 'R': 2966, 'I': 1137, '=': 262}) single edit 1128
+other sheets Counter({'portable': 2491, 'samepair': 1755, 'newpair': 1439})
+frequent edits [('R[r>l]', 55, 13), ('L[q>-]', 45, 17), ('L[sh>q.o.k]', 43, 6), ('L[->q]', 40, 19), ('R[l>r]', 35, 13), ('R[r>ii.n]', 33, 5), ('L[ch>q.o.k]', 32, 10), ('R[ii.n>l]', 28, 6), ('L[q.o.k>o.t]', 26, 8), ('L[q.o.k>ch]', 23, 10), ('L[o>-]', 22, 17), ('R[o.l>y]', 21, 11), ('R[ii.n>r]', 21, 7), ('I1[k>t]', 21, 9), ('I3[e>ee]', 21, 4)]
+reduced types once cover50 cover90
+target words [4764, 3236, 62, 1930] pairs [21181, 18599, 7009, 18347] named edits [19607, 17021, 5435, 16773]
+deletion size + inserted units, X uses target [6801, 4689, 174, 3967]
+kinds Counter({'X': 17393, 'L': 6348, 'R': 3086, 'I': 1069, '=': 449}) single edit 1829
+other sheets Counter({'portable': 3603, 'samepair': 2824, 'newpair': 1576})
+frequent edits [('R[r>l]', 79, 14), ('L[k>t]', 73, 17), ('L[t>k]', 72, 16), ('R[l>r]', 61, 13), ('L[sh>k]', 61, 8), ('L[ch>k]', 60, 15), ('L[k>-]', 58, 10), ('R[ii.n>l]', 52, 5), ('R[r>ii.n]', 49, 5), ('L[t>-]', 47, 14), ('I2[d>-]', 45, 10), ('L[->k]', 43, 12), ('I1[ee>e]', 43, 9), ('I1[e>ee]', 43, 9), ('L[k>ch]', 42, 14)]
+ZL True words 29860 ordinary joins 25416 wrap and gap Counter({'plain': 25416, 'wrap': 2964, 'break': 772, 'gap': 708})
+literal types once cover50 cover90
+target words [6181, 4401, 150, 3640] pairs [22299, 20740, 9591, 19758] named edits [21074, 19352, 8366, 18533]
+deletion size + inserted units, X uses target [8915, 6491, 458, 6374]
+kinds Counter({'X': 14939, 'L': 6280, 'R': 2803, 'I': 1164, '=': 230}) single edit 955
+other sheets Counter({'portable': 2022, 'samepair': 1329, 'newpair': 1263})
+frequent edits [('L[->q]', 40, 19), ('L[q>-]', 39, 15), ('R[r>l]', 38, 12), ('L[sh>q.o.k]', 36, 7), ('L[ch>q.o.k]', 27, 10), ('L[q.o.k>o.t]', 26, 8), ('R[l>r]', 24, 14), ('R[ii.n>l]', 22, 5), ('L[q.o.k>ch]', 22, 9), ('L[o>-]', 21, 18), ('I3[e>ee]', 21, 4), ('I1[k>t]', 20, 8), ('R[o.l>y]', 19, 10), ('L[ch.e.d>q.o.k.ee]', 19, 1), ('R[a.ii.n>y]', 17, 10)]
+reduced types once cover50 cover90
+target words [5131, 3659, 78, 2590] pairs [20161, 18046, 7453, 17620] named edits [18736, 16579, 6028, 16195]
+deletion size + inserted units, X uses target [7193, 5161, 229, 4652]
+kinds Counter({'X': 15106, 'L': 6006, 'R': 2860, 'I': 1049, '=': 395}) single edit 1527
+other sheets Counter({'portable': 3001, 'samepair': 2235, 'newpair': 1449})
+frequent edits [('L[t>k]', 70, 16), ('L[k>t]', 68, 15), ('R[r>l]', 54, 13), ('L[ch>k]', 53, 14), ('L[sh>k]', 52, 10), ('L[k>-]', 49, 10), ('R[l>r]', 41, 11), ('R[ii.n>l]', 41, 4), ('I1[e>ee]', 41, 10), ('L[k>ch]', 40, 12), ('I2[d>-]', 40, 9), ('I1[ee>e]', 39, 9), ('L[t>-]', 37, 15), ('L[->k]', 31, 10), ('L[ch.e>k.ee]', 31, 3)]

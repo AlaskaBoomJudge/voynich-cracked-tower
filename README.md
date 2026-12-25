@@ -1,0 +1,45 @@
+# Cracked Tower: an open notebook on the Voynich Manuscript
+
+A hobby project that asks how the text of the Voynich Manuscript was made, and whether there is a language or code in it. **Nothing here is a translation, and no code has been found.** Most ideas failed, and the failures are kept.
+
+The name comes from our main question: is a basic, very early assumption about the manuscript wrong, with everything since built on top of the crack?
+
+![How one word is wired to the next](parts/wiring.png)
+
+*Each word is cut into a start, a middle and an end. Thicker lines mean one piece tells you more about a piece of the next word. In the real languages tried, every piece is tied to every piece. In the Voynich, most of the tie runs to the next word's start, much as in a meaningless letter chain.* ([notes](parts/FINDINGS.md); nobody has tried to break this one yet)
+
+## How it was done
+
+The owner of the project is a hobbyist who asked the questions, chose the directions and came up with many of the ideas. The code, tests and write-ups were made by AI models: Claude (Anthropic) and Astra. Please read everything here as unreviewed work. No Voynich scholar has checked it.
+
+The house rules: practise a test on texts with a known answer before trying it on the Voynich, write down the pass mark first, compare with real languages and with meaningless fakes, and have a second agent try to break the result. Not every result went through all of that. Each `FINDINGS.md` says what did not.
+
+## What seems to hold so far
+
+| Finding | Status |
+|---|---|
+| Within one scribe's pages, the bathing quire differs from the rest by a broad shift in spelling habits, not by subject words alone | attacked, holds with limits ([subject](subject/FINDINGS.md)) |
+| Simple codes where each word is a Roman-style number looked up in a list or book fit poorly; messier ones stay open | attacked, holds with limits ([numerals](numerals/FINDINGS.md)) |
+| Voynich words fill most of the possible start and end combinations (87 to 94%), real books 43 to 62% | not attacked ([cube](cube/FINDINGS.md)) |
+| The Voynich has two to seven times more one-off words that look perfectly valid than the real books tried | not attacked ([benford](benford/FINDINGS.md)) |
+| Styles A and B pair up by wiring alone about as well as two books in one language | not attacked ([parts](parts/FINDINGS.md)) |
+
+None of these shows that the text has meaning, or that it has none.
+
+## Where to look
+
+- [THEORIES.md](THEORIES.md): 13 theories with running odds. The odds are judgement, not calculation.
+- [ASSUMPTIONS.md](ASSUMPTIONS.md): early assumptions about the manuscript that might be wrong, and tests of them.
+- [HANDOFF.md](HANDOFF.md): the working log, newest entry first.
+- [pixels/gallery](pixels/gallery): the text drawn as colours.
+- `voynich_word_cube.html` and `pixels/voynich_3d.html`: download and open in a browser to turn them.
+
+## What is missing
+
+Transcriptions, scans, books and other people's projects are not re-uploaded, so many scripts will not run until you fetch them, and some links point to files that are not here. Unfinished studies and very large tables are left out too. See [SOURCES.md](SOURCES.md).
+
+Corrections are very welcome. If you can break a result, please open an issue.
+
+## Licence
+
+Our own code, notes and pictures are under the [MIT licence](LICENSE). It does not cover material that belongs to others, such as quoted passages and pictures made from Yale's scans. Their owners' terms apply.

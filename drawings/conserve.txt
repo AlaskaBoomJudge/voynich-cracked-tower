@@ -1,0 +1,48 @@
+
+ZL: 99 pages, 468 lines with a drawing, 744 without
+                                          beside    elsewhere   plain lines   whole-line excess [95%]  p     elsewhere [95%]   if text fixed
+ends ly/ry/sy, among r/l/s +- y        40/198       11/924        23/1193       +9.6 [+2.3, +17.5]  0.0015    -1.6 [-5.5, +2.2]  -13.3
+starts d/s/y+ch/sh, among ch/sh        38/141       28/787        40/1065       +8.7 [+1.8, +16.3]  0.0220    -0.7 [-6.0, +4.2]  -10.7
+starts y+tall, among tall              59/156       57/741        97/1065       +3.7 [-5.2, +12.3]  0.4608    -3.9 [-11.5, +3.1]  -8.0
+starts bare tall, among tall            0/156      217/741       222/1065       -5.1 [-17.0, +8.8]  0.4378    +4.4 [-7.6, +18.5]  +10.4
+starts qo, among o/qo                  20/132      281/707       520/1098      -11.8 [-28.2, +1.6]  0.1409    -1.5 [-15.5, +10.1]  +10.1
+
+ZL joined: 99 pages, 468 lines with a drawing, 744 without
+                                          beside    elsewhere   plain lines   whole-line excess [95%]  p     elsewhere [95%]   if text fixed
+ends ly/ry/sy, among r/l/s +- y        40/198       12/820        24/1036       +8.5 [+1.5, +15.8]  0.0085    -1.9 [-5.7, +1.9]  -12.5
+starts d/s/y+ch/sh, among ch/sh        42/140       28/733        41/965        +8.2 [+1.2, +15.5]  0.0275    -1.2 [-6.4, +3.7]  -10.8
+starts y+tall, among tall              59/153       58/691        98/997        +4.0 [-4.8, +12.8]  0.4308    -3.2 [-10.7, +3.7]  -7.7
+starts bare tall, among tall            0/153      164/691       169/997        -3.3 [-14.2, +8.2]  0.5802    +4.6 [-6.5, +16.2]  +9.0
+starts qo, among o/qo                  19/126      279/686       506/1043      -13.5 [-29.9, -0.2]  0.0840    -2.6 [-16.1, +8.9]  +11.3
+
+IT: 95 pages, 456 lines with a drawing, 633 without
+                                          beside    elsewhere   plain lines   whole-line excess [95%]  p     elsewhere [95%]   if text fixed
+ends ly/ry/sy, among r/l/s +- y        40/192       16/952        20/1024      +12.2 [+3.8, +21.9]  0.0005    +0.7 [-4.3, +5.9]  -13.2
+starts d/s/y+ch/sh, among ch/sh        39/138       28/771        42/909        +7.1 [-0.1, +14.6]  0.0575    -1.8 [-7.3, +3.4]  -10.1
+starts y+tall, among tall              63/160       65/733        86/845        +7.6 [-1.7, +16.8]  0.1484    -1.1 [-9.3, +7.1]  -9.3
+starts bare tall, among tall            0/160      202/733       171/845        -1.9 [-14.6, +13.2]  0.7756    +7.9 [-4.7, +23.8]  +10.7
+starts qo, among o/qo                  21/130      285/690       388/841        +3.5 [-6.7, +14.8]  0.6617   +12.8 [+2.6, +24.1]  +8.3
+
+RF: 103 pages, 523 lines with a drawing, 866 without
+                                          beside    elsewhere   plain lines   whole-line excess [95%]  p     elsewhere [95%]   if text fixed
+ends ly/ry/sy, among r/l/s +- y        46/221       17/1028       30/1481      +12.3 [+4.4, +21.1]  0.0010    -0.4 [-4.4, +3.8]  -14.9
+starts d/s/y+ch/sh, among ch/sh        42/167       34/874        41/1297       +9.4 [+1.9, +17.6]  0.0175    +0.7 [-4.9, +6.4]  -10.4
+starts y+tall, among tall              66/174       68/794       118/1265       +5.4 [-3.4, +14.7]  0.3068    -3.0 [-10.8, +4.8]  -9.1
+starts bare tall, among tall            2/174      205/794       231/1265       -4.1 [-15.8, +8.1]  0.5282    +5.2 [-5.8, +17.2]  +10.3
+starts qo, among o/qo                  20/138      319/775       659/1346      -13.1 [-29.4, +1.0]  0.1234    -1.4 [-15.1, +11.1]  +11.5
+
+ZL: 73 pages, 338 lines with a drawing, 471 without
+                                          beside    elsewhere   plain lines   whole-line excess [95%]  p     elsewhere [95%]   if text fixed
+ends ly/ry/sy, among r/l/s +- y        28/147        9/681        12/714        +6.2 [+1.8, +10.9]  0.0235    -0.2 [-2.9, +2.8]  -8.0
+starts d/s/y+ch/sh, among ch/sh        29/115       22/586        30/634        +6.8 [+0.4, +13.6]  0.0255    +0.3 [-4.4, +5.2]  -7.6
+starts y+tall, among tall              34/84        33/450        50/427        -1.7 [-8.9, +5.3]  0.6562    -4.5 [-10.7, +1.7]  -2.3
+starts bare tall, among tall            0/84       160/450       129/427        -9.3 [-17.1, -0.9]  0.0655    -4.1 [-11.2, +3.8]  +5.8
+starts qo, among o/qo                   6/74       150/384       171/385        -2.0 [-9.9, +5.7]  0.6907    +3.8 [-3.7, +10.9]  +5.2
+
+ZL: 22 pages, 126 lines with a drawing, 259 without
+                                          beside    elsewhere   plain lines   whole-line excess [95%]  p     elsewhere [95%]   if text fixed
+ends ly/ry/sy, among r/l/s +- y        12/50         2/232        10/458        +3.4 [-2.0, +9.9]  0.0605    -1.4 [-4.0, +1.0]  -5.2
+starts d/s/y+ch/sh, among ch/sh         9/26         6/192         7/402        +2.3 [-0.1, +5.4]  0.2099    -0.5 [-1.6, +0.4]  -3.1
+starts y+tall, among tall              24/69        23/288        45/621        +4.3 [-0.7, +8.5]  0.1439    -0.2 [-4.1, +3.5]  -4.9
+starts bare tall, among tall            0/69        56/288        91/621        +4.3 [-3.6, +14.8]  0.2874    +8.2 [+0.1, +18.6]  +4.1
+starts qo, among o/qo                  14/56       130/321       340/695        -8.8 [-23.5, +0.9]  0.1689    -5.1 [-17.2, +3.4]  +4.0

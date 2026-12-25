@@ -1,0 +1,2 @@
+four-word stem Same opening 37.6% Same remainder 10.6% Actual form “keedy” 6.4% vs Same opening 32.4% Same remainder 4.2% Actual form “keedy” 2.6%
+Verified 12 lines and 6 modes at both widths, continuation, seed, spelling, gap and probability controls.

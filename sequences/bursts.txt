@@ -1,0 +1,57 @@
+joined False
+actual and simulated counts of literal windows, overlapping. Lengths 4 to 9
+observed [214  28   7   2   1   0]
+within line mean [1.40664e+02 2.63890e+01 5.33800e+00 1.07700e+00 2.62000e-01 4.90000e-02] fraction at least as many [0.001 0.41  0.283 0.288 0.197 1.   ]
+all adjacent transitions mean [1.6208e+02 3.2222e+01 5.8720e+00 1.1590e+00 2.1000e-01 4.9000e-02] fraction at least as many [0.001 0.756 0.384 0.314 0.153 1.   ]
+pair slots mean [1.81709e+02 3.46600e+01 7.11500e+00 1.42200e+00 2.03000e-01 4.00000e-03] fraction at least as many [0.003 0.875 0.555 0.408 0.193 1.   ]
+pair slots and pair transitions mean [2.06532e+02 4.50830e+01 1.24960e+01 3.22100e+00 8.65000e-01 1.00000e-02] fraction at least as many [0.279 1.    0.979 0.838 0.673 1.   ]
+8 f43r.11#2 t sh t sh t sh t sh ty shol toldy shody oteedy shdy otolol shd
+7 f43r.11#3 sh t sh t sh t sh shol toldy shody oteedy shdy otolol shd
+7 f43r.11#2 t sh t sh t sh t ty shol toldy shody oteedy shdy otolol
+6 f43r.11#4 t sh t sh t sh toldy shody oteedy shdy otolol shd
+6 f43r.11#3 sh t sh t sh t shol toldy shody oteedy shdy otolol
+6 f43r.11#2 t sh t sh t sh ty shol toldy shody oteedy shdy
+6 f114v.2#2 t ch t ch t ch qoteody choddy otol chedal otain chedol
+6 f107r.25#2 ch k ch k ch k chal kal chedy qokaiin chody qokchdy
+6 f103r.49#6 sh k sh k sh k sheed qokeey sheol qokeedy shedy qoky
+6 f103r.43#6 sh k sh k sh k sheal qokal sheedy okeshedy shokey qokaiin
+joined True
+actual and simulated counts of literal windows, overlapping. Lengths 4 to 9
+observed [193  26   6   2   1   0]
+within line mean [1.34805e+02 2.57260e+01 4.80600e+00 8.97000e-01 1.88000e-01 4.30000e-02] fraction at least as many [0.001 0.492 0.335 0.227 0.136 1.   ]
+all adjacent transitions mean [1.48027e+02 2.74870e+01 4.65700e+00 8.02000e-01 1.07000e-01 1.60000e-02] fraction at least as many [0.001 0.617 0.32  0.201 0.088 1.   ]
+pair slots mean [1.66963e+02 3.03390e+01 5.68600e+00 9.70000e-01 3.70000e-02 1.00000e-03] fraction at least as many [0.015 0.816 0.505 0.238 0.037 1.   ]
+pair slots and pair transitions mean [1.85971e+02 3.95450e+01 1.06200e+01 2.85900e+00 7.38000e-01 1.70000e-02] fraction at least as many [0.282 0.993 0.96  0.772 0.608 1.   ]
+8 f43r.11#2 t sh t sh t sh t sh ty shol toldy shody oteedy shdy otolol shd
+7 f43r.11#3 sh t sh t sh t sh shol toldy shody oteedy shdy otolol shd
+7 f43r.11#2 t sh t sh t sh t ty shol toldy shody oteedy shdy otolol
+6 f43r.11#4 t sh t sh t sh toldy shody oteedy shdy otolol shd
+6 f43r.11#3 sh t sh t sh t shol toldy shody oteedy shdy otolol
+6 f43r.11#2 t sh t sh t sh ty shol toldy shody oteedy shdy
+6 f114v.2#2 t ch t ch t ch qoteody choddy otol chedal otain chedol
+6 f107r.25#2 ch k ch k ch k chal kal chedy qokaiin chody qokchdy
+6 f103r.43#6 sh k sh k sh k sheal qokal sheedy okeshedy shokey qokaiin
+half 0
+actual and simulated counts of literal windows, overlapping. Lengths 4 to 9
+observed [102  12   3   0   0   0]
+within line mean [7.2216e+01 1.3920e+01 3.2210e+00 5.3800e-01 1.4600e-01 1.5000e-02] fraction at least as many [0.005 0.695 0.58  1.    1.    1.   ]
+all adjacent transitions mean [8.7156e+01 1.8377e+01 3.5530e+00 6.7300e-01 1.7600e-01 6.0000e-02] fraction at least as many [0.08  0.925 0.715 1.    1.    1.   ]
+pair slots mean [95.899 18.688  4.256  0.889  0.161  0.   ] fraction at least as many [0.265 0.98  0.795 1.    1.    1.   ]
+pair slots and pair transitions mean [107.709  23.573   7.186   1.854   0.533   0.   ] fraction at least as many [0.765 1.    0.995 1.    1.    1.   ]
+6 f107r.25#2 ch k ch k ch k chal kal chedy qokaiin chody qokchdy
+6 f103r.49#6 sh k sh k sh k sheed qokeey sheol qokeedy shedy qoky
+6 f103r.43#6 sh k sh k sh k sheal qokal sheedy okeshedy shokey qokaiin
+half 1
+actual and simulated counts of literal windows, overlapping. Lengths 4 to 9
+observed [112  16   4   2   1   0]
+within line mean [6.8965e+01 1.2508e+01 2.2560e+00 4.7700e-01 1.5100e-01 3.5000e-02] fraction at least as many [0.005 0.235 0.205 0.135 0.115 1.   ]
+all adjacent transitions mean [7.5693e+01 1.3668e+01 2.0450e+00 3.1700e-01 4.5000e-02 0.0000e+00] fraction at least as many [0.005 0.325 0.175 0.06  0.045 1.   ]
+pair slots mean [8.7000e+01 1.6357e+01 2.9950e+00 5.8300e-01 7.5000e-02 1.5000e-02] fraction at least as many [0.005 0.585 0.355 0.08  0.065 1.   ]
+pair slots and pair transitions mean [9.8186e+01 2.1467e+01 5.2660e+00 1.2910e+00 2.6600e-01 5.0000e-03] fraction at least as many [0.045 0.92  0.75  0.375 0.255 1.   ]
+8 f43r.11#2 t sh t sh t sh t sh ty shol toldy shody oteedy shdy otolol shd
+7 f43r.11#3 sh t sh t sh t sh shol toldy shody oteedy shdy otolol shd
+7 f43r.11#2 t sh t sh t sh t ty shol toldy shody oteedy shdy otolol
+6 f43r.11#4 t sh t sh t sh toldy shody oteedy shdy otolol shd
+6 f43r.11#3 sh t sh t sh t shol toldy shody oteedy shdy otolol
+6 f43r.11#2 t sh t sh t sh ty shol toldy shody oteedy shdy
+6 f114v.2#2 t ch t ch t ch qoteody choddy otol chedal otain chedol

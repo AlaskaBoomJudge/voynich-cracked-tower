@@ -1,0 +1,16 @@
+tie ruler: seam books beside their own text (4 seeds, project recipe)
+Voynich ZL 23    true   53.0 | seam books   16.5 (13 to 20) =   31% | pairs of two common words: 28% of pairs, tie per such pair 198
+Voynich IT 23    true   42.9 | seam books    6.2 (4 to 11) =   14% | pairs of two common words: 26% of pairs, tie per such pair 172
+Voynich ZL 1     true   18.5 | seam books    8.0 (6 to 9) =   43% | pairs of two common words: 23% of pairs, tie per such pair 91
+Voynich IT 1     true   13.5 | seam books    1.6 (1 to 2) =   12% | pairs of two common words: 22% of pairs, tie per such pair 61
+V4135            true   44.5 | seam books   30.8 (25 to 34) =   69% | pairs of two common words: 7% of pairs, tie per such pair 291
+Paris            true  351.2 | seam books   55.8 (51 to 63) =   16% | pairs of two common words: 22% of pairs, tie per such pair 1180
+Brussels         true  245.5 | seam books   49.4 (44 to 56) =   20% | pairs of two common words: 24% of pairs, tie per such pair 647
+Vienna 2875      true  215.3 | seam books   26.5 (25 to 27) =   12% | pairs of two common words: 24% of pairs, tie per such pair 587
+F137             true  334.6 | seam books   53.2 (47 to 64) =   16% | pairs of two common words: 28% of pairs, tie per such pair 882
+Egerton          true  327.6 | seam books   31.8 (29 to 34) =   10% | pairs of two common words: 16% of pairs, tie per such pair 1423
+Torrella         true  104.9 | seam books   10.4 (8 to 14) =   10% | pairs of two common words: 10% of pairs, tie per such pair 759
+self-copying 1 7.1 first two words [(0, 'poporchdy'), (0, 'chol')]
+self-copying 2 16.6 first two words [(0, 'pchal'), (0, 'cheedy')]
+Vienna 4135: test each 250 words with learning words of the same copyist (other pages) or of other copyists, equal amount
+same copyist 48.9, other copyists 32.2

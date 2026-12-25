@@ -1,0 +1,18 @@
+look-alike neighbours x2.7 c2 nearest share 0.05 voynote: strongest slot, words apart (1, 5, 20, 100): 0.033 0.009 -0.001 0.002 | median slot 0.009 | largest page share 0.006 | best feature 0.034 has q
+look-alike neighbours x3.6 c2 nearest share 0.10 voynote: strongest slot, words apart (1, 5, 20, 100): 0.059 0.008 0.002 0.001 | median slot 0.024 | largest page share 0.003 | best feature 0.055 first
+look-alike neighbours x7.1 c2 nearest share 0.20 voynote: strongest slot, words apart (1, 5, 20, 100): 0.111 0.009 0.003 -0.000 | median slot 0.035 | largest page share 0.007 | best feature 0.105 first
+look-alike neighbours x13.7 c2 nearest share 0.40 voynote: strongest slot, words apart (1, 5, 20, 100): 0.197 0.011 0.006 0.003 | median slot 0.081 | largest page share 0.013 | best feature 0.212 first
+look-alike neighbours x21.3 c2 nearest share 0.70 voynote: strongest slot, words apart (1, 5, 20, 100): 0.392 0.031 0.004 0.007 | median slot 0.129 | largest page share 0.011 | best feature 0.371 first
+look-alike neighbours x27.3 c2 nearest share 1.00 voynote: strongest slot, words apart (1, 5, 20, 100): 0.559 0.092 0.015 0.007 | median slot 0.171 | largest page share 0.025 | best feature 0.531 first
+look-alike neighbours x0.8 c3 nearest share 0.05 voynote: strongest slot, words apart (1, 5, 20, 100): 0.007 0.003 -0.002 -0.000 | median slot 0.004 | largest page share 0.003 | best feature 0.016 has q
+look-alike neighbours x0.6 c3 nearest share 0.10 voynote: strongest slot, words apart (1, 5, 20, 100): 0.009 0.005 -0.004 -0.000 | median slot 0.003 | largest page share 0.006 | best feature 0.014 has q
+look-alike neighbours x0.9 c3 nearest share 0.20 voynote: strongest slot, words apart (1, 5, 20, 100): 0.016 0.024 0.013 0.013 | median slot 0.009 | largest page share 0.017 | best feature 0.018 has K
+look-alike neighbours x1.2 c3 nearest share 0.40 voynote: strongest slot, words apart (1, 5, 20, 100): 0.042 0.045 0.038 0.039 | median slot 0.009 | largest page share 0.062 | best feature 0.047 first
+look-alike neighbours x1.0 c3 nearest share 0.70 voynote: strongest slot, words apart (1, 5, 20, 100): 0.129 0.134 0.126 0.123 | median slot 0.017 | largest page share 0.158 | best feature 0.144 first
+look-alike neighbours x0.9 c3 nearest share 1.00 voynote: strongest slot, words apart (1, 5, 20, 100): 0.301 0.315 0.308 0.300 | median slot 0.034 | largest page share 0.314 | best feature 0.283 first
+look-alike neighbours x17.7 c2 nearest share 0.10 roman: strongest slot, words apart (1, 5, 20, 100): 0.060 0.006 0.006 0.003 | median slot 0.030 | largest page share 0.005 | best feature 0.066 first
+look-alike neighbours x26.2 c2 nearest share 0.20 roman: strongest slot, words apart (1, 5, 20, 100): 0.110 0.007 0.005 0.004 | median slot 0.036 | largest page share 0.007 | best feature 0.116 first
+look-alike neighbours x36.7 c2 nearest share 0.40 roman: strongest slot, words apart (1, 5, 20, 100): 0.244 0.009 0.002 0.004 | median slot 0.093 | largest page share 0.007 | best feature 0.228 first
+look-alike neighbours x5.9 c3 nearest share 0.10 roman: strongest slot, words apart (1, 5, 20, 100): 0.012 -0.005 0.004 0.002 | median slot 0.008 | largest page share 0.006 | best feature 0.012 first
+look-alike neighbours x5.0 c3 nearest share 0.20 roman: strongest slot, words apart (1, 5, 20, 100): 0.014 0.017 0.013 0.003 | median slot 0.011 | largest page share 0.014 | best feature 0.013 first two
+look-alike neighbours x3.9 c3 nearest share 0.40 roman: strongest slot, words apart (1, 5, 20, 100): 0.061 0.064 0.058 0.058 | median slot 0.013 | largest page share 0.053 | best feature 0.047 first two

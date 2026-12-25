@@ -1,0 +1,4 @@
+# The word cube (user's idea, 2026-12-24; not attacked). Files: ../voynich_word_cube.html, cube_flat.png, result.txt
+- Fullness (added after seeing the picture): of the commonest 18 beginnings x 14 endings, pairs that occur at least once within the 25x40x20 cube: Voynich A 94%, B 87%; seven real books 43 to 62%; both fakes 84%.
+- Commonest 10x10x10 words that exist: Voynich 21% and 19%; real books 4 to 10%; fakes 14 and 16%. The Voynich has more of its words inside the cube (81 to 83% against 37 to 62%), which helps it here.
+- Preset Latin question: by the three ties, Voynich A is nearest to self-copying, then the letter chain, then Italian; B is nearest to the letter chain, then self-copying, then Old Turkish. Latin is not nearest for either. No support for a Latin link in how the pieces combine. A cipher or respelling of Latin is not tested by this.

@@ -1,0 +1,6 @@
+shapes: scribe 2 None runs per kind 16 | r with luck p<.01 found; p10 = lowest tenth
+kind 1 n 825 M mean 0.315 p10 0.242 p90 0.387 found 100% (and sheet range above 0: 100%) | P 0.340 N 0.256 | added sign off 0.324 | sd P 24.4 N 31.4 | by text {'selfcopy': 0.264, 'seam': 0.262, 'latin': 0.335, 'italian': 0.399}
+kind 2 n 829 M mean 0.311 p10 0.248 p90 0.404 found 100% (and sheet range above 0: 100%) | P 0.283 N 0.286 | added sign off 0.318 | sd P 14.0 N 32.7 | by text {'selfcopy': 0.291, 'seam': 0.249, 'latin': 0.314, 'italian': 0.389}
+kind 3 n 827 M mean 0.346 p10 0.293 p90 0.405 found 100% (and sheet range above 0: 100%) | P 0.305 N 0.324 | added sign off 0.352 | sd P 14.0 N 33.1 | by text {'selfcopy': 0.321, 'seam': 0.292, 'latin': 0.37, 'italian': 0.402}
+kind 4 n 828 M mean -0.000 p10 -0.022 p90 0.026 found 0% (and sheet range above 0: 0%) | P 0.013 N -0.006 | added sign off -0.000 | sd P 11.3 N 26.7 | by text {'selfcopy': 0.0, 'seam': -0.006, 'latin': -0.015, 'italian': 0.021}
+kind 5 n 827 M mean -0.015 p10 -0.070 p90 0.050 found 6% (and sheet range above 0: 6%) | P -0.005 N -0.016 | added sign off -0.012 | sd P 11.4 N 30.0 | by text {'selfcopy': -0.02, 'seam': -0.046, 'latin': -0.021, 'italian': 0.028}

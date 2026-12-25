@@ -1,0 +1,13 @@
+guide words 336745
+hidden Turkish gospels     86 words | same word 36% (luck 4, 99th 9) | same group 42% (luck 11, 99th 19) | right word, each half 59% and 46%
+hidden Hungarian gospels   93 words | same word 1% (luck 1, 99th 2) | same group 25% (luck 15, 99th 24)
+hidden Spanish gospels     95 words | same word 4% (luck 1, 99th 3) | same group 27% (luck 13, 99th 20)
+Turkish, words shuffled    95 words | same word 0% (luck 1, 99th 3) | same group 7% (luck 13, 99th 20) | right word, each half 0% and 0%
+Voynich ZL 23              100 words | same word 1% (luck 1, 99th 3) | same group 15% (luck 12, 99th 19)
+Voynich IT 23              98 words | same word 0% (luck 1, 99th 3) | same group 12% (luck 13, 99th 20)
+Voynich ZL scribe 1        90 words | same word 1% (luck 1, 99th 3) | same group 16% (luck 12, 99th 20)
+seam book 1                102 words | same word 0% (luck 0, 99th 2) | same group 16% (luck 13, 99th 20)
+seam book 2                103 words | same word 0% (luck 1, 99th 3) | same group 16% (luck 13, 99th 20)
+seam book 1 (IT)           101 words | same word 1% (luck 0, 99th 2) | same group 22% (luck 15, 99th 22)
+self-copying 1             86 words | same word 1% (luck 0, 99th 2) | same group 14% (luck 11, 99th 17)
+self-copying 2             100 words | same word 0% (luck 0, 99th 2) | same group 14% (luck 13, 99th 21)

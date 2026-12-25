@@ -1,0 +1,48 @@
+LAST SIGNS of a word and FIRST SIGNS of the next: how much one tells about the other
+Voynich ZL 2+3   1 sign(s): 0.258 bits = 8% of the next start, 12% of the ending | 2 sign(s): 0.336 bits = 7% of the next start, 9% of the ending | guessing the next first sign: 24% -> 31% right
+Voynich IT 2+3   1 sign(s): 0.241 bits = 8% of the next start, 11% of the ending | 2 sign(s): 0.304 bits = 6% of the next start, 8% of the ending | guessing the next first sign: 25% -> 31% right
+Voynich ZL 1     1 sign(s): 0.151 bits = 4% of the next start, 6% of the ending | 2 sign(s): 0.233 bits = 4% of the next start, 5% of the ending | guessing the next first sign: 22% -> 21% right
+Voynich IT 1     1 sign(s): 0.123 bits = 4% of the next start, 5% of the ending | 2 sign(s): 0.191 bits = 4% of the next start, 4% of the ending | guessing the next first sign: 22% -> 20% right
+Latin herbal     1 sign(s): 0.046 bits = 1% of the next start, 1% of the ending | 2 sign(s): 0.328 bits = 5% of the next start, 6% of the ending | guessing the next first sign: 15% -> 16% right
+Italian          1 sign(s): 0.103 bits = 3% of the next start, 4% of the ending | 2 sign(s): 0.589 bits = 10% of the next start, 10% of the ending | guessing the next first sign: 13% -> 16% right
+Spanish          1 sign(s): 0.068 bits = 2% of the next start, 2% of the ending | 2 sign(s): 0.451 bits = 8% of the next start, 8% of the ending | guessing the next first sign: 11% -> 13% right
+German           1 sign(s): 0.070 bits = 2% of the next start, 2% of the ending | 2 sign(s): 0.395 bits = 6% of the next start, 7% of the ending | guessing the next first sign: 15% -> 17% right
+Paris French     1 sign(s): 0.078 bits = 2% of the next start, 2% of the ending | 2 sign(s): 0.420 bits = 7% of the next start, 8% of the ending | guessing the next first sign: 9% -> 12% right
+
+Voynich, join left after dropping things (1 sign / 2 signs, bits)
+Voynich ZL 2+3   nothing dropped              0.258 / 0.336 | word kinds 4504
+Voynich ZL 2+3   q dropped at the start       0.198 / 0.287 | word kinds 4197
+Voynich ZL 2+3   qo/o dropped at the start    0.155 / 0.230 | word kinds 3764
+Voynich ZL 2+3   first sign dropped           0.167 / 0.228 | word kinds 2867
+Voynich ZL 2+3   first two dropped            0.076 / 0.125 | word kinds 1691
+Voynich ZL 2+3   y dropped at the end         0.261 / 0.332 | word kinds 4224
+Voynich ZL 2+3   last sign dropped            0.176 / 0.258 | word kinds 3488
+Voynich ZL 2+3   last two dropped             0.124 / 0.179 | word kinds 2310
+Voynich IT 2+3   nothing dropped              0.241 / 0.304 | word kinds 4532
+Voynich IT 2+3   q dropped at the start       0.180 / 0.255 | word kinds 4226
+Voynich IT 2+3   qo/o dropped at the start    0.145 / 0.215 | word kinds 3794
+Voynich IT 2+3   first sign dropped           0.170 / 0.233 | word kinds 2841
+Voynich IT 2+3   first two dropped            0.078 / 0.125 | word kinds 1649
+Voynich IT 2+3   y dropped at the end         0.246 / 0.302 | word kinds 4242
+Voynich IT 2+3   last sign dropped            0.186 / 0.264 | word kinds 3499
+Voynich IT 2+3   last two dropped             0.129 / 0.190 | word kinds 2308
+Voynich ZL 1     nothing dropped              0.151 / 0.233 | word kinds 2910
+Voynich ZL 1     q dropped at the start       0.133 / 0.217 | word kinds 2750
+Voynich ZL 1     qo/o dropped at the start    0.099 / 0.167 | word kinds 2481
+Voynich ZL 1     first sign dropped           0.049 / 0.124 | word kinds 1753
+Voynich ZL 1     first two dropped            0.033 / 0.079 | word kinds 1065
+Voynich ZL 1     y dropped at the end         0.146 / 0.202 | word kinds 2706
+Voynich ZL 1     last sign dropped            0.076 / 0.159 | word kinds 2152
+Voynich ZL 1     last two dropped             0.035 / 0.091 | word kinds 1424
+Voynich IT 1     nothing dropped              0.123 / 0.191 | word kinds 2926
+Voynich IT 1     q dropped at the start       0.107 / 0.180 | word kinds 2771
+Voynich IT 1     qo/o dropped at the start    0.085 / 0.152 | word kinds 2491
+Voynich IT 1     first sign dropped           0.051 / 0.121 | word kinds 1745
+Voynich IT 1     first two dropped            0.033 / 0.078 | word kinds 1080
+Voynich IT 1     y dropped at the end         0.127 / 0.168 | word kinds 2723
+Voynich IT 1     last sign dropped            0.078 / 0.153 | word kinds 2153
+Voynich IT 1     last two dropped             0.037 / 0.086 | word kinds 1433
+
+strongest joins, Voynich ZL 2+3: seen / expected
+Voynich ZL 2+3 y|q 2841/1638, y|a 87/627, r|a 698/204, y|C 951/1384, n|q 242/658, r|q 147/533, n|C 929/556, y|S 472/810, n|o 1174/839, y|o 1759/2089, l|q 246/526, y|l 756/542, l|k 277/91, n|l 37/218, s|a 200/31, n|S 491/325, r|o 839/679, y|d 607/464
+Voynich ZL 1 y|q 400/247, y|C 445/575, l|d 374/256, y|k 232/122, r|C 428/333, r|d 142/228, y|S 164/245, y|o 337/408, r|o 303/236, y|t 126/60, r|q 77/143, r|S 202/142, l|C 431/374, r|k 14/71, o|o 34/88, o|C 71/124, o|r 56/5, o|k 75/26

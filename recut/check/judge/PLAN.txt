@@ -1,0 +1,13 @@
+JUDGE. Written before any of my scores (attackers' and project scores seen).
+J1 Calibration of attacker 2's transfer share (claim 3): give it seam books as the 'true' text (true answer 100%). ZL/IT, scribes 2+3 and 1, 3 seam books each, 3 inner seeds; Voynich rows rerun beside them; Egerton, Torrella, Vienna 4135 rerun. Reading: corrected share = Voynich / mean seam-book row.
+J2 Deep order two signs (8 swaps) and one sign (2 swaps): Voynich x4; Vienna 4135; 3 seam books of Vienna; Vienna in new strict one-to-one Voynich clothes (my own code, 4 seeds); 2 seam books of dressed Vienna.
+J3 Near-twin spellings, my own build, NOTHING merged: every real word owns 3 forms used 60/30/10 or evenly, or 2 forms evenly, twins share first and last sign and differ by one inner change. 5 books, 2 seeds. Full profile: order bits D, seam share, deep1, deep2, tie, kinds, cover.
+J4 Real letters, wrong spaces: half joined; random new spaces; 30% cut + 30% joined. 3 books. Same profile at 21,700 visible words.
+J5 Real words with 5 or 10 unrelated forms, writer picks by the Voynich joining habit with strength 1, 2, 4. 3 books. Question: does any reach D .26, seam share 90%, deep2 .04-.08, tie ~50 together?
+J6 Merge-only search (recut_m): scribe 1 ZL, IT + 4 seam books each; IT 2+3 seam 3,4; ZL 2+3 seam 4-8; planted loose spelling in two more books; J3 text with twins.
+J7 Mechanism of the +0.25 'respace' gain: same cut (before e) with whole words shuffled then cut, against pieces shuffled.
+J8 tie by length and page order for Vienna 4135 and Voynich (many windows), and tie for all texts above.
+ADDED after seeing J5 (so chosen after the fact): J5b, 7 forms, strength 3, four books, 2 seeds; look-alikes and self-copying texts in the same profile for comparison.
+ADDED J9: control for J5b: same 7-form writer, but the real words shuffled first (no language left). J10: transfer share (J1 way) for J5b texts. J11: Vienna two-sign, 16 swaps, page order and project order.
+ADDED J12: same writer with the Voynich's own word counts forced (real Voynich forms only; so different real words must share forms), strength 2 and 4, 5 or 10 forms, 3 books, plus the same with real words shuffled. Question: can word stock AND order numbers fit together?
+ADDED J13: J12 strength 2 with real words shuffled (meaningless writer, same joining habit): does it reach the Voynich's numbers without any language? Second seed of the unshuffled rows beside it.

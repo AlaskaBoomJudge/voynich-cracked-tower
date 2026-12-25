@@ -1,0 +1,11 @@
+recipe books used [('b4', 8000), ('gr1', 8000), ('m11', 8000), ('w1', 8000)]
+Pliny, two halves                  8000,8000 words | 1 back: odd +13.9 (447 v 0) likely +33.8 | 2 back: odd +12.4 (400 v 0) likely +34.9 | 3 back: odd +12.2 (395 v 3) likely +34.0 | 4 back: odd +12.5 (412 v 11) likely +32.7
+Italian                            8000,8000 words | 1 back: odd +22.0 (466 v 0) likely +38.0 | 2 back: odd +20.7 (440 v 0) likely +39.0 | 3 back: odd +19.3 (411 v 1) likely +39.7 | 4 back: odd +19.8 (428 v 9) likely +37.5
+German                             8000,8000 words | 1 back: odd +11.6 (275 v 0) likely +30.3 | 2 back: odd +10.7 (253 v 0) likely +30.6 | 3 back: odd +10.4 (247 v 2) likely +29.4 | 4 back: odd  +9.9 (241 v 8) likely +28.3
+recipe books b4, gr1               8000,8000 words | 1 back: odd  +4.2 (47 v 0) likely +26.9 | 2 back: odd  +3.4 (38 v 0) likely +26.6 | 3 back: odd  +3.1 (35 v 1) likely +25.6 | 4 back: odd  +3.4 (40 v 2) likely +24.1
+recipe books m11, w1               8000,8000 words | 1 back: odd  +1.0 (12 v 0) likely +10.2 | 2 back: odd  +0.5 (6 v 0) likely  +9.3 | 3 back: odd  +0.3 (4 v 0) likely  +9.0 | 4 back: odd  +0.2 (3 v 0) likely  +8.7
+Naibbe cipher, Pliny Latin         8000,8000 words | 1 back: odd +32.2 (793 v 53) likely +40.9 | 2 back: odd +25.3 (732 v 152) likely +32.4 | 3 back: odd +26.6 (796 v 186) likely +28.9 | 4 back: odd +28.5 (861 v 206) likely +27.9
+Naibbe cipher, Caesar              8000,8000 words | 1 back: odd +30.6 (732 v 40) likely +44.6 | 2 back: odd +26.1 (728 v 139) likely +32.0 | 3 back: odd +24.8 (746 v 185) likely +30.6 | 4 back: odd +26.3 (806 v 212) likely +31.0
+self-copying, seeds 1 and 2        8000,8000 words | 1 back: odd  +5.1 (120 v 11) likely +28.9 | 2 back: odd  +2.0 (71 v 27) likely +13.9 | 3 back: odd  +2.7 (83 v 25) likely +13.0 | 4 back: odd  +3.8 (111 v 29) likely +14.1
+self-copying, seeds 2 and 3        8000,8000 words | 1 back: odd  +3.6 (83 v 5) likely +25.1 | 2 back: odd  +2.3 (64 v 14) likely +10.4 | 3 back: odd  +3.1 (86 v 19) likely +11.7 | 4 back: odd  +3.2 (91 v 20) likely +13.3
+self-copying, one book's halves    8000,8000 words | 1 back: odd  +9.3 (234 v 18) likely +34.2 | 2 back: odd  +5.4 (173 v 48) likely +17.6 | 3 back: odd  +6.0 (186 v 45) likely +17.1 | 4 back: odd  +7.4 (221 v 49) likely +19.7

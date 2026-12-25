@@ -1,0 +1,7 @@
+scribe 23, 200 runs | taken off: gap, ordinary bits, share median (5%-95%), runs over 0.5 | raw: share, runs over 0.5 | line-end share
+straight on, real words        | 0.200 0.202 | 1.00 (0.56 to 1.39) 98% | 0.97 (0.72 to 1.24) 100% | 0.02
+straight on, handy stops       | 0.112 0.202 | 0.55 (0.13 to 0.96) 57% | 0.56 (0.35 to 0.75) 63% | 0.01
+table carries on               | 0.233 0.229 | 1.02 (0.68 to 1.41) 99% | 0.97 (0.76 to 1.21) 100% | 0.01
+table carries on, repainted    | 0.235 0.227 | 1.01 (0.63 to 1.48) 99% | 0.13 (-0.05 to 0.34) 0% | -0.02
+half forgets, repainted        | 0.118 0.229 | 0.51 (0.19 to 0.85) 52% | 0.08 (-0.09 to 0.25) 0% | 0.03
+pen habit, repainted           | 0.000 0.229 | -0.02 (-0.29 to 0.36) 0% | -0.01 (-0.19 to 0.17) 0% | -0.01

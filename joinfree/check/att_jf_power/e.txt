@@ -1,0 +1,58 @@
+VOY                  ZL             tie 0.340 | held none rep 41.4 grp 43.9
+VOY                  IT             tie 0.304 | held none rep 38.6 grp 29.5
+grammar in ends      torrella       tie 0.088 | held none rep 116.0 grp 9.2 | held 2-2 rep 115.4 grp 9.5 | var 0.233 | no twins rep 121.6 grp 5.2
+grammar in ends      vienna4135     tie 0.096 | held none rep 57.8 grp 21.3 | held 2-2 rep 23.0 grp 3.0 | var 0.158 | no twins rep 27.6 grp 2.8
+grammar in ends      german137      tie 0.339 | held none rep 160.2 grp 44.2 | held 2-2 rep 87.6 grp 16.6 | var 0.434 | no twins rep 92.3 grp 12.6
+grammar in ends      german120      tie 0.238 | held none rep 136.2 grp 59.4 | held 2-2 rep 91.5 grp 20.8 | var 0.390 | no twins rep 76.9 grp 21.0
+grammar in ends      german167      tie 0.150 | held none rep 224.1 grp 73.8 | held 2-2 rep 113.3 grp 23.3 | var 0.355 | no twins rep 141.7 grp 20.1
+grammar in ends      paris412       tie 0.189 | held none rep 191.9 grp 32.8 | held 2-2 rep 101.6 grp 45.8 | var 0.338 | no twins rep 115.4 grp 39.3
+grammar in ends      salamanca      tie 0.174 | held none rep 131.3 grp 46.9 | held 2-2 rep 95.5 grp 29.4 | var 0.353 | no twins rep 111.8 grp 24.3
+grammar in ends      vienna2875     tie 0.228 | held none rep 138.5 grp 48.9 | held 2-2 rep 73.6 grp 28.2 | var 0.384 | no twins rep 76.3 grp 33.6
+grammar in ends      F116_astrologi tie 0.374 | held none rep 165.5 grp 58.7 | held 2-2 rep 81.2 grp 20.2 | var 0.411 | no twins rep 74.1 grp 10.7
+grammar in ends      F112_lives_of_ tie 0.364 | held none rep 171.4 grp 55.6 | held 2-2 rep 93.4 grp 22.1 | var 0.446 | no twins rep 69.7 grp 14.2
+grammar in ends      latin_plateari tie 0.035 | held none rep 205.8 grp 10.3 | held 2-2 rep 126.0 grp 5.9 | var 0.272 | no twins rep 142.7 grp 4.1
+grammar in ends      F218_Lancelot_ tie 0.260 | held none rep 199.6 grp 51.6 | held 2-2 rep 92.7 grp 31.9 | var 0.510 | no twins rep 80.2 grp 25.8
+grammar random ends  torrella       tie 0.004 | held none rep 116.0 grp 9.2 | held 2-2 rep 119.3 grp 10.7 | var 0.230 | no twins rep 89.1 grp 7.4
+grammar random ends  vienna4135     tie 0.002 | held none rep 57.8 grp 21.3 | held 2-2 rep 51.0 grp 16.7 | var 0.166 | no twins rep 43.4 grp 15.5
+grammar random ends  german137      tie 0.004 | held none rep 160.2 grp 44.2 | held 2-2 rep 129.9 grp 48.6 | var 0.438 | no twins rep 116.2 grp 37.1
+grammar random ends  german120      tie 0.004 | held none rep 136.2 grp 59.4 | held 2-2 rep 142.6 grp 46.5 | var 0.402 | no twins rep 143.3 grp 49.9
+grammar random ends  german167      tie 0.006 | held none rep 224.1 grp 73.8 | held 2-2 rep 151.2 grp 48.1 | var 0.355 | no twins rep 146.7 grp 50.0
+grammar random ends  paris412       tie 0.000 | held none rep 191.9 grp 32.8 | held 2-2 rep 151.5 grp 26.2 | var 0.340 | no twins rep 147.3 grp 25.4
+grammar random ends  salamanca      tie 0.002 | held none rep 131.3 grp 46.9 | held 2-2 rep 141.8 grp 30.8 | var 0.359 | no twins rep 134.2 grp 29.5
+grammar random ends  vienna2875     tie 0.003 | held none rep 138.5 grp 48.9 | held 2-2 rep 99.6 grp 39.0 | var 0.392 | no twins rep 106.0 grp 42.0
+grammar random ends  F116_astrologi tie 0.013 | held none rep 165.5 grp 58.7 | held 2-2 rep 109.4 grp 41.3 | var 0.408 | no twins rep 124.6 grp 35.5
+grammar random ends  F112_lives_of_ tie 0.008 | held none rep 171.4 grp 55.6 | held 2-2 rep 99.0 grp 60.1 | var 0.444 | no twins rep 106.1 grp 51.1
+grammar random ends  latin_plateari tie 0.001 | held none rep 205.8 grp 10.3 | held 2-2 rep 176.2 grp 7.5 | var 0.283 | no twins rep 150.2 grp 7.8
+grammar random ends  F218_Lancelot_ tie 0.003 | held none rep 199.6 grp 51.6 | held 2-2 rep 127.5 grp 48.1 | var 0.511 | no twins rep 130.6 grp 31.7
+plain                torrella       held none rep 116.0 grp 9.2 | held none var 0.244 | held 1-1 rep 35.6 grp 4.9 | held 1-1 var 0.115 | held 2-2 rep 8.0 grp 3.1 | held 2-2 var 0.013 | dealt 1-1 rep 42.0 grp 6.7 var 11.8 | dealt 2-2 rep 7.1 grp 1.3 var 1.3
+plain                vienna4135     held none rep 57.8 grp 21.3 | held none var 0.184 | held 1-1 rep 10.2 grp 2.4 | held 1-1 var 0.053 | held 2-2 rep 0.7 grp -1.6 | held 2-2 var 0.001 | dealt 1-1 rep 13.5 grp 3.0 var 5.1 | dealt 2-2 rep 1.6 grp -1.1 var 0.1
+plain                german137      held none rep 160.2 grp 44.2 | held none var 0.514 | held 1-1 rep 44.5 grp 23.7 | held 1-1 var 0.219 | held 2-2 rep 9.2 grp 5.6 | held 2-2 var 0.033 | dealt 1-1 rep 52.4 grp 22.3 var 21.3 | dealt 2-2 rep 12.9 grp 5.3 var 3.4
+plain                german120      held none rep 136.2 grp 59.4 | held none var 0.491 | held 1-1 rep 35.5 grp 14.5 | held 1-1 var 0.143 | held 2-2 rep 3.5 grp 0.4 | held 2-2 var 0.014 | dealt 1-1 rep 44.9 grp 20.0 var 14.7 | dealt 2-2 rep 5.2 grp 2.4 var 1.0
+plain                german167      held none rep 224.1 grp 73.8 | held none var 0.441 | held 1-1 rep 40.4 grp 19.1 | held 1-1 var 0.165 | held 2-2 rep 8.6 grp 3.9 | held 2-2 var 0.023 | dealt 1-1 rep 44.0 grp 21.2 var 17.4 | dealt 2-2 rep 9.6 grp 2.9 var 1.9
+plain                paris412       held none rep 191.9 grp 32.8 | held none var 0.372 | held 1-1 rep 43.6 grp 13.5 | held 1-1 var 0.156 | held 2-2 rep 6.8 grp 2.6 | held 2-2 var 0.018 | dealt 1-1 rep 49.5 grp 19.3 var 17.2 | dealt 2-2 rep 9.9 grp 3.0 var 1.9
+plain                salamanca      held none rep 131.3 grp 46.9 | held none var 0.412 | held 1-1 rep 52.3 grp 17.1 | held 1-1 var 0.192 | held 2-2 rep 9.2 grp 4.8 | held 2-2 var 0.020 | dealt 1-1 rep 57.3 grp 21.6 var 19.9 | dealt 2-2 rep 11.2 grp 3.9 var 2.2
+plain                vienna2875     held none rep 138.5 grp 48.9 | held none var 0.431 | held 1-1 rep 36.6 grp 11.8 | held 1-1 var 0.202 | held 2-2 rep 6.8 grp 1.6 | held 2-2 var 0.035 | dealt 1-1 rep 44.6 grp 13.0 var 20.8 | dealt 2-2 rep 11.6 grp 2.6 var 3.6
+plain                F116_astrologi held none rep 165.5 grp 58.7 | held none var 0.526 | held 1-1 rep 53.9 grp 23.0 | held 1-1 var 0.191 | held 2-2 rep 10.0 grp 4.6 | held 2-2 var 0.021 | dealt 1-1 rep 54.4 grp 18.8 var 19.7 | dealt 2-2 rep 10.7 grp 5.0 var 2.2
+plain                F112_lives_of_ held none rep 171.4 grp 55.6 | held none var 0.534 | held 1-1 rep 46.7 grp 12.5 | held 1-1 var 0.222 | held 2-2 rep 12.1 grp 2.7 | held 2-2 var 0.029 | dealt 1-1 rep 59.2 grp 28.3 var 24.1 | dealt 2-2 rep 13.2 grp 5.1 var 2.9
+plain                latin_plateari held none rep 205.8 grp 10.3 | held none var 0.305 | held 1-1 rep 52.7 grp 13.3 | held 1-1 var 0.126 | held 2-2 rep 6.8 grp 2.7 | held 2-2 var 0.012 | dealt 1-1 rep 49.6 grp 7.3 var 12.7 | dealt 2-2 rep 6.9 grp 1.9 var 1.3
+plain                F218_Lancelot_ held none rep 199.6 grp 51.6 | held none var 0.587 | held 1-1 rep 48.4 grp 18.1 | held 1-1 var 0.231 | held 2-2 rep 7.1 grp 2.3 | held 2-2 var 0.031 | dealt 1-1 rep 55.8 grp 21.2 var 24.1 | dealt 2-2 rep 16.4 grp 4.9 var 3.2
+combined             torrella       held 2-2 rep 0.2 grp 0.2
+combined             vienna4135     held 2-2 rep -0.1 grp -1.1
+combined             german137      held 2-2 rep 7.2 grp 1.3
+combined             german120      held 2-2 rep 7.8 grp 1.3
+combined             german167      held 2-2 rep 9.5 grp 2.1
+combined             paris412       held 2-2 rep 2.8 grp 0.8
+combined             salamanca      held 2-2 rep 7.7 grp 0.5
+combined             vienna2875     held 2-2 rep 0.8 grp -0.5
+combined             F116_astrologi held 2-2 rep 6.0 grp 1.7
+combined             F112_lives_of_ held 2-2 rep 4.4 grp -1.4
+combined             latin_plateari held 2-2 rep 2.1 grp -0.9
+combined             F218_Lancelot_ held 2-2 rep 3.0 grp 0.2
+combined shuffled    torrella       held 2-2 rep -2.1 grp 0.1
+combined shuffled    vienna4135     held 2-2 rep 0.3 grp -0.5
+combined shuffled    german137      held 2-2 rep -0.3 grp 0.5
+combined shuffled    german120      held 2-2 rep 1.8 grp -0.9
+combined shuffled    german167      held 2-2 rep 1.6 grp 0.9
+combined shuffled    paris412       held 2-2 rep 1.7 grp 0.9
+combined shuffled    salamanca      held 2-2 rep 0.2 grp 1.3
+combined shuffled    vienna2875     held 2-2 rep 0.8 grp 0.9

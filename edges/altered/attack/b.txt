@@ -1,0 +1,5 @@
+Voynich o-bodies: cases 9104 commonest share 0.060 effective bodies 51 (fondness spread in ZL-like fakes 0.15-0.16, q effect 0.39)
+as published: effective bodies median 20 commonest share 0.15 | spread 0.16 q effect 0.34 | L median -0.05 5-95% -1.14 +1.13 wrong 0.198 | per redraw [1, 1, 2, 3, 3, 4, 5, 5, 5, 6, 6, 9] pass 0.25
+   per book wrong [0.17, 0.33, 0.0, 0.33, 0.42, 0.33, 0.25, 0.33, 0.25, 0.58, 0.17, 0.0, 0.0, 0.25, 0.0, 0.17, 0.08, 0.08, 0.17, 0.17, 0.08]
+common words left out: effective bodies median 79 commonest share 0.05 | spread 0.15 q effect 0.32 | L median -0.01 5-95% -0.93 +0.98 wrong 0.206 | per redraw [1, 2, 2, 3, 4, 4, 4, 5, 5, 6, 8, 8] pass 0.25
+   per book wrong [0.17, 0.0, 0.5, 0.67, 0.0, 0.33, 0.33, 0.5, 0.25, 0.33, 0.33, 0.08, 0.17, 0.33, 0.0, 0.08, 0.0, 0.0, 0.08, 0.08, 0.08]

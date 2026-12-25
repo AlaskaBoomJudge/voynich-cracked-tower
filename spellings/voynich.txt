@@ -1,0 +1,6 @@
+Voynich scribe 1, ZL   search half +0.074 -> +0.225 | unseen half +0.070 -> +0.144 | ['drop e', 'y=o', 'n=r', 'drop i', 'drop first C', 'drop last d', 'drop last m', 's=r']
+Voynich scribe 2, ZL   search half +0.116 -> +0.318 | unseen half +0.153 -> +0.242 | ['drop e', 't=k', 'a=o', 'S=C', 'drop i', 'q=k', 'p=y']
+Voynich scribe 3, ZL   search half +0.061 -> +0.286 | unseen half +0.145 -> +0.212 | ['drop d', 'runs of i', 'drop e', 'a=o', 't=k', 'm=l', 'q=o', 'drop i']
+Voynich scribe 1, IT   search half +0.054 -> +0.209 | unseen half +0.063 -> +0.081 | ['drop e', 'C=o', 'K=k', 'drop i', 'r=l', 'm=n', 't=k', 'drop q']
+Voynich scribe 2, IT   search half +0.111 -> +0.295 | unseen half +0.092 -> +0.207 | ['drop e', 'drop i', 't=k', 'drop o', 'n=l', 'K=d', 's=q', 'm=l']
+Voynich scribe 3, IT   search half +0.077 -> +0.251 | unseen half +0.067 -> +0.166 | ['a=o', 'drop e', 'drop o', 'l=C', 'runs of i', 'r=C', 'q=y', 'runs of C']

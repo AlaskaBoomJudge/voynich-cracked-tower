@@ -1,0 +1,177 @@
+word 1 mask 696 positive 383   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+meta 0.684 0.8601 +0.0000
+ref 0.736 0.7596 +0.0000
+up 0.800 0.6218 +0.1378
+left 0.730 0.7876 -0.0280
+upLeft 0.789 0.6519 +0.1077 +0.1358 +0.1145 +0.1537
+word 2 mask 725 positive 331   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+meta 0.556 0.9887 +0.0000
+ref 0.662 0.8917 +0.0000
+up 0.668 0.8649 +0.0268
+left 0.772 0.7198 +0.1718
+upLeft 0.767 0.7348 +0.1569 -0.0150 -0.0032 -0.0261
+word 2 q 2283 positive 337   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.852 0.5809 +0.0000
+up 0.852 0.5811 -0.0001
+left 0.863 0.4716 +0.1093
+upLeft 0.861 0.4750 +0.1059 -0.0034 -0.0010 -0.0055
+word 2 ch/sh 2283 positive 894   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.601 0.9819 +0.0000
+up 0.571 1.0063 -0.0244
+left 0.643 0.9176 +0.0643
+upLeft 0.642 0.9361 +0.0458 -0.0185 -0.0113 -0.0249
+simple 0.608 0.9660
+simple 0.609 0.9029
+simple 0.595 0.9139
+word 3 mask 859 positive 427   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+meta 0.548 1.0107 +0.0000
+ref 0.646 0.9292 +0.0000
+up 0.633 0.9598 -0.0306
+left 0.701 0.8286 +0.1006
+upLeft 0.692 0.8516 +0.0776 -0.0230 -0.0265 -0.0197
+open 0.702 0.8409 +0.0883 -0.0123 -0.0084 -0.0158
+word 3 q 2283 positive 439   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.808 0.6783 +0.0000
+up 0.806 0.6917 -0.0134
+left 0.817 0.5922 +0.0860
+upLeft 0.808 0.5988 +0.0795 -0.0066 -0.0049 -0.0081
+open 0.810 0.6140 +0.0643 -0.0217 -0.0250 -0.0188
+word 3 ch/sh 2283 positive 712   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.688 0.9084 +0.0000
+up 0.666 0.9370 -0.0286
+left 0.646 0.9059 +0.0025
+upLeft 0.647 0.9292 -0.0208 -0.0233 -0.0194 -0.0268
+open 0.636 0.9539 -0.0455 -0.0479 -0.0503 -0.0458
+word 4 mask 880 positive 420   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+meta 0.485 1.0245 +0.0000
+ref 0.622 0.9365 +0.0000
+up 0.627 0.9491 -0.0126
+left 0.698 0.8786 +0.0579
+upLeft 0.690 0.8990 +0.0375 -0.0204 -0.0234 -0.0178
+open 0.597 1.0358 -0.0992 -0.1571 -0.2059 -0.1148
+local+open 0.673 0.9471 -0.0106 -0.0685 -0.0703 -0.0669
+word 4 q 2283 positive 431   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.811 0.6939 +0.0000
+up 0.810 0.7126 -0.0187
+left 0.811 0.6246 +0.0693
+upLeft 0.806 0.6472 +0.0467 -0.0227 -0.0215 -0.0237
+open 0.792 0.7528 -0.0589 -0.1282 -0.1415 -0.1164
+local+open 0.804 0.6679 +0.0260 -0.0433 -0.0459 -0.0410
+word 4 ch/sh 2283 positive 680   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.702 0.8929 +0.0000
+up 0.687 0.9243 -0.0314
+left 0.686 0.8613 +0.0317
+upLeft 0.678 0.8989 -0.0059 -0.0376 -0.0370 -0.0380
+open 0.673 0.9488 -0.0559 -0.0875 -0.0924 -0.0832
+local+open 0.678 0.9205 -0.0275 -0.0592 -0.0461 -0.0707
+word 5 mask 880 positive 402   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+meta 0.553 1.0028 +0.0000
+ref 0.644 0.9221 +0.0000
+up 0.655 0.9370 -0.0150
+left 0.683 0.8664 +0.0556
+upLeft 0.676 0.8792 +0.0429 -0.0127 -0.0138 -0.0118
+open 0.632 0.9929 -0.0708 -0.1265 -0.1031 -0.1488
+local+open 0.669 0.9249 -0.0028 -0.0584 -0.0364 -0.0794
+word 5 q 2283 positive 411   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.820 0.6593 +0.0000
+up 0.820 0.6599 -0.0006
+left 0.820 0.5971 +0.0622
+upLeft 0.819 0.5994 +0.0599 -0.0023 -0.0033 -0.0014
+open 0.815 0.6975 -0.0382 -0.1004 -0.0980 -0.1025
+local+open 0.810 0.6281 +0.0312 -0.0309 -0.0287 -0.0329
+word 5 ch/sh 2283 positive 626   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.720 0.8685 +0.0000
+up 0.710 0.8940 -0.0255
+left 0.697 0.8455 +0.0230
+upLeft 0.688 0.8733 -0.0047 -0.0278 -0.0290 -0.0267
+open 0.686 0.9199 -0.0514 -0.0745 -0.0943 -0.0568
+local+open 0.670 0.9074 -0.0389 -0.0619 -0.0666 -0.0577
+joined
+word 1 mask 661 positive 365   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+meta 0.687 0.8490 +0.0000
+ref 0.747 0.7330 +0.0000
+up 0.814 0.6005 +0.1325
+left 0.743 0.7498 -0.0168
+upLeft 0.811 0.6199 +0.1131 +0.1300 +0.1237 +0.1352
+word 2 mask 752 positive 363   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+meta 0.561 1.0040 +0.0000
+ref 0.650 0.9161 +0.0000
+up 0.652 0.9293 -0.0132
+left 0.773 0.7426 +0.1735
+upLeft 0.754 0.7711 +0.1450 -0.0285 -0.0119 -0.0439
+word 2 q 2180 positive 369   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.831 0.6313 +0.0000
+up 0.830 0.6330 -0.0017
+left 0.842 0.5179 +0.1134
+upLeft 0.839 0.5205 +0.1108 -0.0026 +0.0028 -0.0073
+word 2 ch/sh 2180 positive 847   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.602 0.9778 +0.0000
+up 0.577 1.0027 -0.0249
+left 0.641 0.9135 +0.0643
+upLeft 0.646 0.9338 +0.0440 -0.0203 -0.0157 -0.0244
+simple 0.611 0.9641
+simple 0.608 0.9001
+simple 0.600 0.9184
+word 3 mask 875 positive 436   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+meta 0.543 1.0169 +0.0000
+ref 0.619 0.9492 +0.0000
+up 0.630 0.9730 -0.0238
+left 0.715 0.8353 +0.1139
+upLeft 0.705 0.8613 +0.0879 -0.0260 -0.0285 -0.0236
+open 0.721 0.8417 +0.1075 -0.0063 -0.0089 -0.0040
+word 3 q 2180 positive 449   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.794 0.7075 +0.0000
+up 0.790 0.7299 -0.0224
+left 0.797 0.6374 +0.0702
+upLeft 0.795 0.6509 +0.0566 -0.0136 -0.0120 -0.0150
+open 0.794 0.6616 +0.0459 -0.0243 -0.0350 -0.0147
+word 3 ch/sh 2180 positive 673   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.691 0.9089 +0.0000
+up 0.664 0.9292 -0.0203
+left 0.636 0.9283 -0.0194
+upLeft 0.643 0.9421 -0.0332 -0.0138 -0.0122 -0.0152
+open 0.628 0.9748 -0.0659 -0.0465 -0.0488 -0.0445
+word 4 mask 890 positive 432   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+meta 0.485 1.0208 +0.0000
+ref 0.628 0.9363 +0.0000
+up 0.625 0.9313 +0.0050
+left 0.682 0.8686 +0.0678
+upLeft 0.662 0.8796 +0.0567 -0.0111 -0.0069 -0.0147
+open 0.594 1.0476 -0.1113 -0.1791 -0.1987 -0.1620
+local+open 0.653 0.9600 -0.0236 -0.0914 -0.0904 -0.0923
+word 4 q 2180 positive 444   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.796 0.7196 +0.0000
+up 0.794 0.7374 -0.0178
+left 0.794 0.6571 +0.0625
+upLeft 0.791 0.6772 +0.0424 -0.0201 -0.0195 -0.0207
+open 0.773 0.8001 -0.0805 -0.1431 -0.1530 -0.1342
+local+open 0.789 0.7217 -0.0021 -0.0646 -0.0600 -0.0687
+word 4 ch/sh 2180 positive 640   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.706 0.8825 +0.0000
+up 0.691 0.9074 -0.0249
+left 0.689 0.8537 +0.0288
+upLeft 0.679 0.8787 +0.0038 -0.0250 -0.0279 -0.0224
+open 0.661 0.9735 -0.0911 -0.1198 -0.1244 -0.1157
+local+open 0.665 0.9461 -0.0636 -0.0924 -0.0813 -0.1022
+word 5 mask 869 positive 393   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+meta 0.537 1.0083 +0.0000
+ref 0.643 0.9148 +0.0000
+up 0.634 0.9370 -0.0222
+left 0.690 0.8363 +0.0785
+upLeft 0.700 0.8493 +0.0655 -0.0131 -0.0022 -0.0233
+open 0.649 0.9715 -0.0567 -0.1352 -0.1148 -0.1544
+local+open 0.682 0.9101 +0.0047 -0.0738 -0.0708 -0.0766
+word 5 q 2180 positive 401   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.816 0.6747 +0.0000
+up 0.815 0.6867 -0.0120
+left 0.810 0.6163 +0.0584
+upLeft 0.808 0.6249 +0.0498 -0.0086 -0.0079 -0.0092
+open 0.810 0.7031 -0.0284 -0.0868 -0.0840 -0.0893
+local+open 0.805 0.6420 +0.0326 -0.0258 -0.0284 -0.0235
+word 5 ch/sh 2180 positive 610   accuracy / bits lost / gain vs reference / gain vs left, pooled and each half
+ref 0.720 0.8893 +0.0000
+up 0.694 0.9216 -0.0324
+left 0.691 0.8675 +0.0217
+upLeft 0.681 0.9053 -0.0160 -0.0377 -0.0380 -0.0375
+open 0.679 0.9437 -0.0544 -0.0761 -0.0829 -0.0701
+local+open 0.684 0.9212 -0.0319 -0.0537 -0.0509 -0.0561

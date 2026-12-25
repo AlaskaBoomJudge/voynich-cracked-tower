@@ -1,0 +1,24 @@
+voynich_ZL_23                       21753 words  10.34 bits a word | order, whole text  0.259 | unseen pages: before  0.273 after  0.270 gain -0.003 | 211s
+     half 1: chosen on seen pages 0.255 | unseen 0.261 > 0.261
+     half 2: chosen on seen pages 0.226 > e=d 0.238 | unseen 0.285 > 0.279
+seam_ZL_23_1                        21753 words  10.37 bits a word | order, whole text  0.246 | unseen pages: before  0.265 after  0.262 gain -0.003 | 125s
+     half 1: chosen on seen pages 0.217 > e=a 0.228 | unseen 0.263 > 0.258
+     half 2: chosen on seen pages 0.215 | unseen 0.266 > 0.266
+seam_ZL_23_2                        21753 words  10.45 bits a word | order, whole text  0.241 | unseen pages: before  0.270 after  0.270 gain +0.000 | 116s
+     half 1: chosen on seen pages 0.220 > e=y 0.232 | unseen 0.262 > 0.262
+     half 2: chosen on seen pages 0.207 | unseen 0.278 > 0.278
+seam_ZL_23_3                        21753 words  10.44 bits a word | order, whole text  0.234 | unseen pages: before  0.252 after  0.252 gain +0.000 | 106s
+     half 1: chosen on seen pages 0.222 | unseen 0.253 > 0.253
+     half 2: chosen on seen pages 0.211 | unseen 0.252 > 0.252
+latin_spelling                      21700 words  25.00 bits a word | order, whole text  0.176 | unseen pages: before  0.213 after  0.545 gain +0.332 | 537s
+     half 1: chosen on seen pages 0.146 > delete N 0.228 > collapse runs 0.314 > drop first 1 0.368 | unseen 0.207 > 0.572
+     half 2: chosen on seen pages 0.119 > delete N 0.219 > collapse runs 0.301 > drop last 1 0.348 | unseen 0.218 > 0.518
+voynich_IT_23                       21523 words  10.43 bits a word | order, whole text  0.233 | unseen pages: before  0.249 after  0.254 gain +0.005 | 209s
+     half 1: chosen on seen pages 0.231 > e=a 0.247 | unseen 0.248 > 0.253
+     half 2: chosen on seen pages 0.231 > e=a 0.243 | unseen 0.250 > 0.256
+seam_IT_23_1                        21523 words  10.47 bits a word | order, whole text  0.218 | unseen pages: before  0.233 after  0.232 gain -0.001 | 148s
+     half 1: chosen on seen pages 0.196 > e=l 0.207 | unseen 0.238 > 0.235
+     half 2: chosen on seen pages 0.205 | unseen 0.229 > 0.229
+seam_IT_23_2                        21523 words  10.52 bits a word | order, whole text  0.221 | unseen pages: before  0.241 after  0.241 gain +0.000 | 103s
+     half 1: chosen on seen pages 0.191 | unseen 0.244 > 0.244
+     half 2: chosen on seen pages 0.201 | unseen 0.238 > 0.238

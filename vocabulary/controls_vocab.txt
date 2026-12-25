@@ -1,0 +1,35 @@
+types, singletons, n50, shared%, held-out top75%
+raw [6888.    4678.     137.      82.537   39.748]
+prefix [5893.    4039.      75.      84.873   49.393]
+suffix [6198.    4213.      92.      84.138   46.708]
+anywhere 5/50/95 [[6347.95  4297.9    104.      83.681   42.736]
+ [6373.    4324.     109.      83.813   43.474]
+ [6397.    4354.     113.      83.927   44.288]]
+avoid first when possible 5/50/95 [[6393.    4318.     108.      83.62    42.267]
+ [6418.    4344.     113.      83.734   43.026]
+ [6437.1   4368.1    117.      83.831   43.913]]
+novel exact spellings, rescued, rescued via bare on opposite half, new spelling recovered by family with >=2 known variants
+3119 423 207 133
+2847 375 184 133
+repeated support guard, group only when 2+ variants seen on both halves
+[6358.    4590.      75.      83.216   49.393]
+bare guard, group only when bare occurs on each half
+[6370.    4567.      75.      83.23    49.393]
+joined
+types, singletons, n50, shared%, held-out top75%
+raw [7842.    5600.     183.      77.986   36.067]
+prefix [6832.    4910.     103.      80.696   44.638]
+suffix [7129.    5094.     126.      79.82    42.575]
+anywhere 5/50/95 [[7292.7   5202.9    142.      79.309   38.627]
+ [7325.5   5228.     146.      79.462   39.359]
+ [7347.65  5255.55   151.      79.606   39.874]]
+avoid first when possible 5/50/95 [[7336.9   5216.9    144.45    79.255   38.6  ]
+ [7358.    5245.     150.      79.363   39.346]
+ [7383.55  5263.55   154.55    79.479   40.144]]
+novel exact spellings, rescued, rescued via bare on opposite half, new spelling recovered by family with >=2 known variants
+3622 451 189 156
+3366 409 189 161
+repeated support guard, group only when 2+ variants seen on both halves
+[7314.    5500.     103.      78.872   44.635]
+bare guard, group only when bare occurs on each half
+[7391.    5501.     103.      78.626   44.619]

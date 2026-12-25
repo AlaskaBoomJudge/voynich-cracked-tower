@@ -1,0 +1,18 @@
+Voynich ('zl/ZL3b-n.txt', '1') z 0.5 best at 39 letters, setting 3
+Voynich ('zl/ZL3b-n.txt', '1') z 0.3 best at 39 letters, setting 3
+Voynich ('zl/ZL3b-n.txt', '23') z 0.3 best at 28 letters, setting 3
+Voynich ('zl/ZL3b-n.txt', '23') z 0.2 best at 18 letters, setting 0
+Voynich ('zl/ZL3b-n.txt', '2') z 0.6 best at 28 letters, setting 0
+Voynich ('zl/ZL3b-n.txt', '2') z 0.9 best at 28 letters, setting 0
+Voynich ('zl/ZL3b-n.txt', '3') z -0.0 best at 18 letters, setting 0
+Voynich ('zl/ZL3b-n.txt', '3') z -0.2 best at 18 letters, setting 0
+Voynich ('../../replication/IT2a-n.txt', '1') z 1.1 best at 39 letters, setting 4
+Voynich ('../../replication/IT2a-n.txt', '1') z 1.0 best at 39 letters, setting 3
+Voynich ('../../replication/IT2a-n.txt', '23') z -0.9 best at 55 letters, setting 5
+Voynich ('../../replication/IT2a-n.txt', '23') z -0.5 best at 55 letters, setting 5
+Voynich ('../../replication/IT2a-n.txt', '2') z -0.7 best at 58 letters, setting 2
+Voynich ('../../replication/IT2a-n.txt', '2') z -0.2 best at 58 letters, setting 2
+Voynich ('../../replication/IT2a-n.txt', '3') z 0.0 best at 27 letters, setting 4
+Voynich ('../../replication/IT2a-n.txt', '3') z -0.5 best at 27 letters, setting 4
+false alarms, shuffled Voynich scribe 1 share>3.5 0.027 >4.5 0.013 max 5.3
+false alarms, shuffled Voynich scribe 23 share>3.5 0.013 >4.5 0.000 max 4.1

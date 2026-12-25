@@ -1,0 +1,41 @@
+{
+ "sequence": {
+  "stars": 138,
+  "red": 70,
+  "same_pairs": 7,
+  "pairs": 128,
+  "random_mean": 59.9656,
+  "random_sd": 5.556452136752138,
+  "page_starts_red": 9,
+  "carry_over": 5,
+  "bits_next": 0.298080065384596
+ },
+ "words per paragraph, red minus plain": {
+  "observed": -3.186062717770035,
+  "null_mean": -0.0696390243902439,
+  "null_sd": 3.0964708876929437,
+  "p": 0.298
+ },
+ "lines per paragraph, red minus plain": {
+  "observed": -0.22578397212543555,
+  "null_mean": -0.00411289198606275,
+  "null_sd": 0.2815211432446315,
+  "p": 0.4535
+ },
+ "opening glyph tied to star type (bits)": {
+  "observed": 0.10685195094168345,
+  "null_mean": 0.10010536582228534,
+  "null_sd": 0.028545128017165737,
+  "p": 0.3695
+ },
+ "difference in glyph make-up": {
+  "observed": 0.003435895562897917,
+  "null_mean": 0.002840618413562609,
+  "null_sd": 0.0018190927295913034,
+  "p": 0.255
+ },
+ "neighbours": {
+  "one_apart": 0.12227495169467331,
+  "two_apart": 0.10044929009021923
+ }
+}

@@ -1,0 +1,17 @@
+Pliny 10500 as is : words 53, own half found 44% (page-shuffled 3%, guessing 1.9%), closeness self 0.29 other 0.02; one-sign pairs 12 score +0.01 (shuffled -0.24)
+    
+Pliny 10500 free u: words 50, own half found 41% (page-shuffled 3%, guessing 2.0%), closeness self 0.26 other 0.02; one-sign pairs 18 score +0.21 (shuffled -0.03)
+    planted swap: 5 pairs, score 0.63 | other swaps 0.02
+Pliny 10500 page u: words 52, own half found 39% (page-shuffled 3%, guessing 1.9%), closeness self 0.26 other 0.02; one-sign pairs 21 score +0.17 (shuffled +0.13)
+    planted swap: 7 pairs, score 0.46 | other swaps 0.01
+Italian 10500 as is : words 71, own half found 58% (page-shuffled 1%, guessing 1.4%), closeness self 0.42 other 0.04; one-sign pairs 59 score +0.13 (shuffled +0.38)
+    a/e +0.28 (n 7, sh -0.37), a/o +0.37 (n 5, sh -0.66), e/i +0.03 (n 4, sh +2.27), d/n +0.44 (n 4, sh +0.37), a/i +0.32 (n 3, sh +2.66), e/o +0.30 (n 3, sh -1.65), i/l -0.04 (n 3, sh +4.28), i/o -0.06 (n 3, sh +1.86)
+Italian 10500 free o: words 64, own half found 54% (page-shuffled 1%, guessing 1.6%), closeness self 0.39 other 0.04; one-sign pairs 58 score +0.15 (shuffled -0.08)
+    planted swap: 4 pairs, score 0.84 | other swaps 0.1
+Italian 10500 page o: words 64, own half found 55% (page-shuffled 2%, guessing 1.6%), closeness self 0.39 other 0.04; one-sign pairs 59 score +0.14 (shuffled +0.07)
+    planted swap: 4 pairs, score 0.6 | other swaps 0.11
+German 10500 as is : words 69, own half found 40% (page-shuffled 1%, guessing 1.4%), closeness self 0.30 other 0.04; one-sign pairs 37 score +0.24 (shuffled -0.11)
+    m/s +0.29 (n 4, sh +0.26), d/w +0.13 (n 3, sh -0.34), m/n +0.60 (n 3, sh -0.37), r/s +0.24 (n 3, sh +0.10), d/s -0.07 (n 3, sh -1.20)
+German 10500 free r: words 67, own half found 31% (page-shuffled 2%, guessing 1.5%), closeness self 0.26 other 0.04; one-sign pairs 45 score +0.35 (shuffled +0.07)
+    planted swap: 5 pairs, score 0.73 | other swaps 0.3
+German 10500 page r: words 69, own half found 31% (page-shuffled 1%, guessing 1.4%), closeness self 0.27 other 0.04; one-sign pairs 50 score +0.31 (shuffled -0.18)

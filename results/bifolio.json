@@ -1,0 +1,76 @@
+{
+ "herbal A, hand 1": {
+  "same leaf (front/back)": {
+   "n": 45,
+   "cosine": 0.9235720322920619,
+   "cosine_se": 0.0063077329651473205,
+   "overlap": 0.10325842978127667,
+   "overlap_se": 0.0055571644104662555
+  },
+  "same sheet, other leaf": {
+   "n": 86,
+   "cosine": 0.9259066327948031,
+   "cosine_se": 0.0035901210188567906,
+   "overlap": 0.0957557906584121,
+   "overlap_se": 0.0032519457617050415
+  },
+  "facing pages, different sheets": {
+   "n": 24,
+   "cosine": 0.910481591368957,
+   "cosine_se": 0.00656002015440885,
+   "overlap": 0.09730463931690504,
+   "overlap_se": 0.00467436098838288
+  },
+  "same quire, otherwise": {
+   "n": 356,
+   "cosine": 0.8867186687809987,
+   "cosine_se": 0.0025115545780444192,
+   "overlap": 0.08906767194559548,
+   "overlap_se": 0.0013811242842065288
+  },
+  "different quire": {
+   "n": 3584,
+   "cosine": 0.8797909597649837,
+   "cosine_se": 0.0008773605264497795,
+   "overlap": 0.08254771112107483,
+   "overlap_se": 0.0004706044299145855
+  }
+ },
+ "all groups pooled": {
+  "same leaf (front/back)": {
+   "n": 82,
+   "cosine": 0.9417270108116339,
+   "cosine_se": 0.004362672939048207,
+   "overlap": 0.12756467890060755,
+   "overlap_se": 0.005382991094656908
+  },
+  "same sheet, other leaf": {
+   "n": 153,
+   "cosine": 0.9392030122808648,
+   "cosine_se": 0.0027963591374929823,
+   "overlap": 0.12002736362642379,
+   "overlap_se": 0.0037459645703399776
+  },
+  "facing pages, different sheets": {
+   "n": 43,
+   "cosine": 0.9270142566176641,
+   "cosine_se": 0.005355744565157024,
+   "overlap": 0.12345921651274731,
+   "overlap_se": 0.006200056640667188
+  },
+  "same quire, otherwise": {
+   "n": 706,
+   "cosine": 0.9172139713678185,
+   "cosine_se": 0.0018455484156199714,
+   "overlap": 0.12585313374207002,
+   "overlap_se": 0.0017943125388063265
+  },
+  "different quire": {
+   "n": 3748,
+   "cosine": 0.8806167467135498,
+   "cosine_se": 0.0008625763888835833,
+   "overlap": 0.08346092510056355,
+   "overlap_se": 0.0004641691188721919
+  }
+ }
+}

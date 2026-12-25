@@ -1,0 +1,128 @@
+ZL False 111 gap pages. plain/gap/wrap/para-final
+r 12/1549 13/64 33/140 9/26
+l 57/1714 25/125 44/178 5/27
+s 11/339 17/71 13/69 0/6
+d 1417/1548 142/187 206/256 35/37
+n 2/1395 1/93 1/221 1/60
+k 183/213 32/37 40/40 4/4
+t 136/166 18/20 36/36 3/3
+o 28/496 4/25 3/18 0/3
+all rls 80/3602 55/260 90/387 14/59 manuscript 282/10669 55/260 248/1015 48/184
+hand 1 54/2363 36/185 44/242 11/40
+hand 2 18/1003 17/60 39/125 2/17
+hand 3 2/71 0/7 2/7 0/0
+hand 4 2/51 0/1 1/4 0/0
+hand 5 4/114 2/7 4/9 1/2
+fold 0 41/1791 22/123 48/201 3/32
+fold 1 39/1811 33/137 42/186 11/27
+multi r 10/1498 13/62 30/134 9/26
+multi l 57/1679 23/123 42/176 5/27
+multi s 11/226 3/26 4/43 0/5
+multi pooled 78/3403 39/211 76/353 14/58
+exact base and hand
+  matched gap targets 179 pages 69 weighted 1.76 22.34 pp +20.58 pairs 2510 68
+exact base and page
+  matched gap targets 88 pages 47 weighted 0.28 25.42 pp +25.14 pairs 63 1
+  matched wrap targets 127 pages 55 weighted 0.62 36.69 pp +36.08 pairs 186 2
+exact base and line
+  matched gap targets 12 pages 10 weighted 0.00 16.22 pp +16.22 pairs 2 0
+s 0/113 14/45 9/26 0/1
+ol 3/150 8/16 10/25 1/2
+qokal 2/44 3/5 1/5 0/0
+chor 1/121 2/4 4/5 1/2
+l 0/35 2/2 2/2 0/0
+dorchor 0/0 1/1 0/0 0/0
+cheor 0/36 1/1 0/0 0/1
+sar 1/17 1/3 2/5 1/2
+dar 0/84 1/11 4/22 0/3
+ykol 0/5 1/2 0/0 0/0
+qokchor 0/7 1/1 0/0 0/0
+tchal 0/1 1/1 0/0 0/0
+chschs 0/0 1/1 0/0 0/0
+chdal 0/1 1/2 0/0 0/0
+same line [('f75r', '12', 'ol', 'oly'), ('f101v', '19', 's', 'sy')]
+pages with positive examples 34
+IT False 110 gap pages. plain/gap/wrap/para-final
+r 15/1565 14/65 32/134 8/24
+l 57/1709 25/126 38/153 6/30
+s 14/319 17/78 11/67 0/7
+d 1153/1269 141/184 175/228 31/33
+n 2/1365 1/104 2/210 0/62
+k 173/191 33/37 36/36 6/6
+t 128/145 17/19 36/36 3/3
+o 32/456 6/25 5/17 0/2
+all rls 86/3593 56/269 81/354 14/61 manuscript 300/10526 56/269 263/1034 46/187
+hand 1 60/2569 36/198 44/244 11/43
+hand 2 17/782 18/56 30/90 2/16
+hand 3 3/77 0/7 2/7 0/0
+hand 4 2/47 0/1 1/4 0/0
+hand 5 4/118 2/7 4/9 1/2
+fold 0 52/2014 22/131 48/202 3/36
+fold 1 34/1579 34/138 33/152 11/25
+multi r 14/1537 13/62 29/131 8/24
+multi l 57/1699 23/124 35/150 6/30
+multi s 13/230 4/32 3/40 0/6
+multi pooled 84/3466 40/218 67/321 14/60
+exact base and hand
+  matched gap targets 192 pages 73 weighted 2.43 22.05 pp +19.63 pairs 2097 102
+exact base and page
+  matched gap targets 89 pages 46 weighted 0.90 28.32 pp +27.42 pairs 76 2
+  matched wrap targets 104 pages 53 weighted 1.19 35.53 pp +34.33 pairs 140 2
+exact base and line
+  matched gap targets 10 pages 9 weighted 0.00 12.50 pp +12.50 pairs 2 0
+RF False 111 gap pages. plain/gap/wrap/para-final
+r 13/1550 12/65 36/143 9/26
+l 57/1682 25/126 45/183 5/27
+s 12/347 20/74 12/70 1/7
+d 1407/1536 142/187 206/257 35/37
+n 2/1396 1/92 2/222 1/60
+k 176/202 33/38 40/40 4/4
+t 131/153 18/20 34/34 3/3
+o 24/414 4/22 3/18 0/2
+all rls 82/3579 57/265 93/396 15/60 manuscript 296/10673 57/265 264/1041 50/188
+hand 1 54/2340 37/188 45/247 12/41
+hand 2 19/1004 18/62 41/128 2/17
+hand 3 2/73 0/7 2/7 0/0
+hand 4 2/48 0/1 1/4 0/0
+hand 5 5/114 2/7 4/10 1/2
+fold 0 42/1790 23/124 49/206 4/33
+fold 1 40/1789 34/141 44/190 11/27
+multi r 11/1502 12/62 33/140 9/26
+multi l 57/1668 23/124 43/181 5/27
+multi s 11/236 5/30 3/45 0/5
+multi pooled 79/3406 40/216 79/366 14/58
+exact base and hand
+  matched gap targets 181 pages 69 weighted 2.40 23.29 pp +20.89 pairs 2481 96
+exact base and page
+  matched gap targets 88 pages 46 weighted 0.29 26.71 pp +26.42 pairs 68 1
+  matched wrap targets 118 pages 51 weighted 0.66 37.10 pp +36.45 pairs 174 2
+exact base and line
+  matched gap targets 12 pages 11 weighted 0.00 10.53 pp +10.53 pairs 2 0
+ZL True 111 gap pages. plain/gap/wrap/para-final
+r 12/1422 13/64 35/142 9/26
+l 55/1514 25/125 45/179 5/27
+s 12/281 17/71 13/69 1/7
+d 1389/1495 142/187 205/255 35/37
+n 2/1365 2/94 4/224 1/60
+k 175/193 32/37 40/40 4/4
+t 123/138 18/20 36/36 3/3
+o 26/342 4/25 3/18 0/3
+all rls 79/3217 55/260 93/390 15/60 manuscript 289/9362 55/260 261/1027 49/185
+hand 1 52/2150 36/185 45/243 12/41
+hand 2 18/853 17/60 41/127 2/17
+hand 3 2/61 0/7 2/7 0/0
+hand 4 2/48 0/1 1/4 0/0
+hand 5 5/105 2/7 4/9 1/2
+fold 0 39/1601 22/123 49/202 4/33
+fold 1 40/1616 33/137 44/188 11/27
+multi r 12/1397 13/62 32/139 9/26
+multi l 55/1509 23/123 44/178 5/27
+multi s 11/221 3/30 6/47 0/5
+multi pooled 78/3127 39/215 82/364 14/58
+exact base and hand
+  matched gap targets 167 pages 67 weighted 2.74 23.38 pp +20.64 pairs 1691 86
+exact base and page
+  matched gap targets 65 pages 40 weighted 1.96 28.22 pp +26.27 pairs 51 3
+  matched wrap targets 100 pages 46 weighted 1.21 37.61 pp +36.40 pairs 133 2
+exact base and line
+  matched gap targets 8 pages 7 weighted 0.00 12.00 pp +12.00 pairs 1 0

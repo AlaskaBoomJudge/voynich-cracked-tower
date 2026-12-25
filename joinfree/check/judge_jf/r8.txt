@@ -1,0 +1,10 @@
+23 ZL first         tall 1376w p=0.0113 | ch/sh 963w p=0.0127 | e 803w p=0.0093 | i 209w p=0.2796 | d 1070w p=0.0003 | end 803w p=0.0013
+23 ZL second        tall 1207w p=0.1729 | ch/sh 1509w p=0.3709 | e 1341w p=0.0423 | i 1207w p=0.0427 | d 1341w p=0.0023 | end 1341w p=0.0197
+23 IT first         tall 1361w p=0.0007 | ch/sh 953w p=0.0003 | e 1906w p=0.0003 | i 1191w p=0.0407 | d 1059w p=0.0007 | end 794w p=0.0130
+23 IT second        tall 1999w p=0.0037 | ch/sh 1999w p=0.0400 | e 1333w p=0.0007 | i 1200w p=0.0030 | d 1999w p=0.2706 | end 1333w p=0.0873
+1 ZL first          tall 1213w p=0.4725 | ch/sh 1617w p=0.2349 | e 693w p=0.0013 | i 441w p=0.0417 | d 970w p=0.2509 | end 1213w p=0.0007
+1 ZL second         tall 1877w p=0.3855 | ch/sh 804w p=0.0003 | e 938w p=0.0007 | i 1408w p=0.0706 | d 1126w p=0.0187 | end 1408w p=0.5545
+1 IT first          tall 804w p=0.0150 | ch/sh 1608w p=0.0806 | e 1608w p=0.3122 | i 438w p=0.0417 | d 536w p=0.0093 | end 1206w p=0.0740
+1 IT second         tall 1842w p=0.0007 | ch/sh 789w p=0.0003 | e 921w p=0.1030 | i 1382w p=0.1573 | d 1105w p=0.4222 | end 1382w p=0.0300
+memory fake first   tall 1376w p=0.7391 | ch/sh 1070w p=0.1486 | e 1376w p=0.0413 | i 1926w p=0.0716 | d 1070w p=0.0013 | end 1376w p=0.0063
+no memory first     tall 1376w p=0.1863 | ch/sh 1204w p=0.0150 | e 1926w p=0.8234 | i 4w p=0.6771 | d 12w p=0.9877 | end 1376w p=0.3515

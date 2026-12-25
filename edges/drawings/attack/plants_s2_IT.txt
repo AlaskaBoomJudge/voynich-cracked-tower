@@ -1,0 +1,4 @@
+IT observed {'raw': 0.25, 'off': 0.0, 'gaponly': 0.05} | per plant: median (5-95%), runs at or below observed; 100 runs
+straight, real words           raw  1.00 ( 0.70 to  1.45) low   0 | off  1.00 ( 0.55 to  1.67) low   0 | gaponly  0.25 ( 0.05 to  0.50) low   6 | raw,off both<=obs 0 | all three<=obs 0
+straight, handy after          raw  0.90 ( 0.45 to  1.46) low   0 | off  0.67 ( 0.16 to  1.39) low   2 | gaponly  0.10 (-0.10 to  0.30) low  41 | raw,off both<=obs 0 | all three<=obs 0
+straight, handy both sides     raw  0.90 ( 0.55 to  1.30) low   0 | off  0.78 ( 0.27 to  1.39) low   0 | gaponly  0.08 (-0.10 to  0.30) low  49 | raw,off both<=obs 0 | all three<=obs 0

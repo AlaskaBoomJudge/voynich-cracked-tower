@@ -1,0 +1,46 @@
+labels used: 706 by section {'H': 3, 'A': 72, 'C': 5, 'Z': 293, 'B': 109, 'P': 224}
+
+                          LABEL    after drawing       line start  paragraph start     running text
+n                           706              751             3363              712            29998
+bare tall                  2.1%             0.3%             8.7%            85.4%             6.3%
+o+tall                    50.7%            17.4%             6.3%             3.2%            13.0%
+y+tall                     6.7%            12.0%             6.9%             0.8%             2.5%
+qo+tall                    0.7%             2.9%            12.2%             2.5%            13.1%
+ch/sh                      7.8%            24.5%             9.5%             0.7%            27.2%
+d/s/y+ch/sh                1.1%             6.4%            15.5%             1.0%             0.6%
+other o                   15.2%             7.1%             9.1%             0.8%             8.4%
+other q                    0.1%             0.3%             2.7%             1.1%             2.8%
+d                          6.7%            12.9%            11.5%             1.4%             8.0%
+s                          4.5%             8.4%            10.9%             1.5%             2.2%
+a                          1.8%             2.3%             0.3%             0.0%             5.9%
+y                          0.4%             1.9%             3.6%             0.4%             0.8%
+l/r                        1.3%             0.8%             2.3%             0.4%             6.0%
+rest                       0.8%             2.9%             0.4%             0.6%             3.2%
+distance from labels: after drawing 0.437, line start 0.524, paragraph start 0.861, running text 0.515
+shift away from running text of the same section; do two places shift the same way?  (1 same, 0 unrelated, -1 opposite)
+   LABEL            ~ after drawing    +0.62  [+0.51, +0.68]
+   LABEL            ~ line start       +0.21  [+0.16, +0.28]
+   LABEL            ~ paragraph start  +0.15  [+0.08, +0.23]
+   after drawing    ~ line start       +0.46  [+0.37, +0.53]
+   after drawing    ~ paragraph start  -0.30  [-0.38, -0.21]
+   line start       ~ paragraph start  +0.39  [+0.35, +0.44]
+
+                          LABEL   before drawing         line end    paragraph end     running text
+n                           706              747             3350              729            29998
+ly/ry/sy                  14.9%             7.5%             7.7%             7.0%             1.0%
+r/l/s                     31.2%            27.6%            23.6%            20.3%            35.2%
+dy                        16.9%            19.0%            15.3%            19.6%            18.3%
+other y                   14.9%            19.0%            14.9%            19.2%            21.6%
+n                          6.8%            12.3%            14.1%            21.3%            16.7%
+m/g                        8.1%             2.8%            19.2%            10.4%             0.9%
+o                          2.3%             2.8%             1.3%             0.8%             3.6%
+d                          3.3%             6.0%             3.0%             0.8%             1.4%
+rest                       1.8%             2.9%             0.9%             0.5%             1.3%
+distance from labels: before drawing 0.162, line end 0.185, paragraph end 0.239, running text 0.235
+shift away from running text of the same section; do two places shift the same way?  (1 same, 0 unrelated, -1 opposite)
+   LABEL            ~ before drawing   +0.84  [+0.72, +0.89]
+   LABEL            ~ line end         +0.85  [+0.77, +0.89]
+   LABEL            ~ paragraph end    +0.73  [+0.61, +0.80]
+   before drawing   ~ line end         +0.65  [+0.52, +0.73]
+   before drawing   ~ paragraph end    +0.65  [+0.49, +0.75]
+   line end         ~ paragraph end    +0.90  [+0.83, +0.94]

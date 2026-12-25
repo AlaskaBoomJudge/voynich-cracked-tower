@@ -1,0 +1,10 @@
+                                    kinds  letters/word   order  doubled  look-alike
+Voynich                              6025           4.9    1.26     1.20        1.26
+Latin, plain                         8414           6.0    2.32     0.02        0.30
+Latin, medieval style shorthand      8103           5.1    2.22     0.02        0.24
+  same, vowels dropped too           5700           3.2    1.82     0.09        0.66
+Latin, consonants only               5264           3.2    1.48     0.54        0.76
+Latin, first two + last letter       1293           2.9    1.49     0.19        0.66
+Latin, first + last letter            245           2.0    1.04     0.61        0.94
+Latin, first three letters           1128           2.9    1.40     0.14        0.70
+Latin, first letter only               22           1.0    1.02     0.73        0.74

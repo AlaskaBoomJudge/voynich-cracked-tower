@@ -1,0 +1,42 @@
+
+=== signs: known texts put in the right class 60/65; wrong: [('code book', 'Caesar', 'table-written'), ('code book', 'German 1', 'table-written'), ('self-copying program', 'seed 3', 'Naibbe cipher'), ('rule-written', 'like scribe 1', 'table-written'), ('table-written', 'like scribe 1', 'code book')]
+                                 log2 kinds             h1          h2/h1  log2 per word          place   log2 doubled
+    language                           4.86           4.18           0.79           2.32           0.07          -1.24   widest own distance 3.2
+    2-3 signs a letter                 3.85           3.55           0.66           3.67           0.03          -0.70   widest own distance 2.1
+    same, 4 spellings                  3.91           3.83           0.87           3.69           0.01          -0.08   widest own distance 0.8
+    syllable cipher                    3.91           3.88           0.94           2.58           0.01          -0.00   widest own distance 1.4
+    abbreviated                        4.61           3.99           0.84           1.49           0.10          -1.16   widest own distance 1.7
+    letters sorted                     4.63           4.06           0.65           2.46           0.13           1.32   widest own distance 1.2
+    code book                          4.77           3.92           0.69           2.18           0.16          -0.42   widest own distance 0.8
+    Naibbe cipher                      4.46           3.85           0.61           2.26           0.18           0.18   widest own distance 0.1
+    self-copying program               4.56           3.76           0.64           2.25           0.15          -0.36   widest own distance 1.0
+    rule-written                       4.70           3.86           0.62           2.15           0.20          -0.12   widest own distance 1.4
+    table-written                      4.72           3.85           0.68           2.14           0.18          -0.08   widest own distance 1.3
+
+=== chunks: known texts put in the right class 49/65; wrong: [('language', 'Pliny 1', '2-3 signs a letter'), ('language', 'Pliny 2', '2-3 signs a letter'), ('language', 'German 2', '2-3 signs a letter'), ('language', 'recipes b4', 'letters sorted'), ('2-3 signs a letter', 'Italian 2', 'language'), ('syllable cipher', 'Italian 1', 'letters sorted'), ('syllable cipher', 'Italian 2', 'letters sorted'), ('abbreviated', 'German 1', 'rule-written'), ('code book', 'Pliny 1', 'self-copying program'), ('code book', 'Italian 1', 'rule-written'), ('code book', 'Italian 2', 'rule-written'), ('self-copying program', 'seed 1', 'abbreviated'), ('self-copying program', 'seed 2', 'abbreviated'), ('self-copying program', 'seed 3', 'rule-written'), ('rule-written', 'like scribe 3', 'code book'), ('table-written', 'like scribe 3', 'abbreviated')]
+                                 log2 kinds             h1          h2/h1  log2 per word          place   log2 doubled
+    language                           7.82           6.89           0.81           1.22           0.12           0.19   widest own distance 2.2
+    2-3 signs a letter                 6.95           5.60           0.79           1.91           0.09           0.84   widest own distance 2.0
+    same, 4 spellings                  7.17           6.31           0.86           2.53           0.03           1.81   widest own distance 1.0
+    syllable cipher                    5.41           4.96           0.90           2.14           0.05           0.71   widest own distance 4.0
+    abbreviated                        5.99           4.90           0.87           1.08           0.14          -0.70   widest own distance 1.8
+    letters sorted                     7.71           6.82           0.76           1.40           0.16           2.01   widest own distance 0.6
+    code book                          7.14           6.22           0.87           1.07           0.14          -0.39   widest own distance 0.8
+    Naibbe cipher                      7.29           6.68           0.89           0.83           0.18          -0.84   widest own distance 0.2
+    self-copying program               6.24           5.20           0.87           1.20           0.12          -0.20   widest own distance 1.3
+    rule-written                       6.96           6.18           0.89           0.90           0.14          -0.26   widest own distance 0.4
+    table-written                      6.35           5.41           0.89           1.24           0.15          -1.75   widest own distance 1.2
+
+=== words: known texts put in the right class 32/65; wrong: [('language', 'Pliny 1', '2-3 signs a letter'), ('language', 'Pliny 2', '2-3 signs a letter'), ('language', 'Caesar', '2-3 signs a letter'), ('language', 'German 1', 'letters sorted'), ('language', 'German 2', 'letters sorted'), ('2-3 signs a letter', 'Pliny 1', 'code book'), ('2-3 signs a letter', 'Pliny 2', 'code book'), ('2-3 signs a letter', 'Caesar', 'code book'), ('2-3 signs a letter', 'Italian 1', 'language'), ('2-3 signs a letter', 'Italian 2', 'language'), ('2-3 signs a letter', 'German 1', 'letters sorted'), ('2-3 signs a letter', 'German 2', 'language'), ('syllable cipher', 'Pliny 1', '2-3 signs a letter'), ('syllable cipher', 'Pliny 2', '2-3 signs a letter'), ('syllable cipher', 'Caesar', '2-3 signs a letter'), ('syllable cipher', 'Italian 1', 'language'), ('syllable cipher', 'Italian 2', 'language'), ('syllable cipher', 'German 1', 'letters sorted'), ('syllable cipher', 'German 2', 'language'), ('letters sorted', 'Pliny 1', '2-3 signs a letter'), ('letters sorted', 'Pliny 2', '2-3 signs a letter'), ('letters sorted', 'Caesar', '2-3 signs a letter'), ('letters sorted', 'Italian 1', 'language'), ('letters sorted', 'Italian 2', 'language'), ('letters sorted', 'German 1', '2-3 signs a letter'), ('letters sorted', 'German 2', 'language'), ('code book', 'Pliny 1', '2-3 signs a letter'), ('code book', 'Pliny 2', '2-3 signs a letter'), ('code book', 'Caesar', '2-3 signs a letter'), ('code book', 'Italian 1', 'language'), ('code book', 'Italian 2', 'language'), ('code book', 'German 1', 'letters sorted'), ('code book', 'German 2', 'language')]
+                                 log2 kinds      used once              h     log2 order   log2 doubled
+    language                          11.18           0.66           9.38          -0.72          -3.81   widest own distance 2.4
+    2-3 signs a letter                11.49           0.69           9.92          -1.03          -4.03   widest own distance 1.5
+    same, 4 spellings                 12.68           0.93          12.34          -7.97          -2.42   widest own distance 1.1
+    syllable cipher                   11.49           0.69           9.92          -1.03          -4.03   widest own distance 1.5
+    abbreviated                        9.80           0.28           8.50          -1.14          -1.10   widest own distance 2.0
+    letters sorted                    11.46           0.69           9.88          -1.05          -3.96   widest own distance 1.5
+    code book                         11.49           0.69           9.92          -1.03          -4.03   widest own distance 1.5
+    Naibbe cipher                     11.33           0.61           9.69          -3.52          -1.36   widest own distance 0.4
+    self-copying program              11.31           0.64           9.74          -3.99           0.28   widest own distance 0.7
+    rule-written                      11.10           0.67           9.36          -7.97          -0.08   widest own distance 0.9
+    table-written                     11.51           0.71          10.19          -7.22          -0.00   widest own distance 1.4

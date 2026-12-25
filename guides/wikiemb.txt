@@ -1,0 +1,27 @@
+
+hidden Columella: 160 guide words with a Wikipedia vector
+   closeness agrees over true pairs (r): counts25 to Wikipedia 0.09 | counts25 to my big map 0.17 | fastText to Wikipedia 0.10 | fastText to my big map 0.08
+   counts 25        onto Wikipedia   ceiling: 79 pairs, first 0%, in ten 14% | no words given: w 0.35: 0 of 79 ; w 1.0: 1 of 79
+   counts 60        onto Wikipedia   ceiling: 79 pairs, first 0%, in ten 11% | no words given: w 0.35: 1 of 79 ; w 1.0: 0 of 79
+   fastText recipe  onto Wikipedia   ceiling: 79 pairs, first 0%, in ten 9% | no words given: w 0.35: 0 of 79 ; w 1.0: 1 of 79
+   counts 25        onto my big map  ceiling: 79 pairs, first 2%, in ten 30% | no words given: w 0.35: 2 of 79 ; w 1.0: 0 of 79
+   counts 60        onto my big map  ceiling: 79 pairs, first 3%, in ten 23% | no words given: w 0.35: 1 of 79 ; w 1.0: 2 of 79
+   fastText recipe  onto my big map  ceiling: 79 pairs, first 2%, in ten 10% | no words given: w 0.35: 0 of 79 ; w 1.0: 0 of 79
+
+hidden Livy: 160 guide words with a Wikipedia vector
+   closeness agrees over true pairs (r): counts25 to Wikipedia 0.04 | counts25 to my big map 0.14 | fastText to Wikipedia 0.09 | fastText to my big map 0.04
+   counts 25        onto Wikipedia   ceiling: 69 pairs, first 0%, in ten 11% | no words given: w 0.35: 0 of 69 ; w 1.0: 1 of 69
+   counts 60        onto Wikipedia   ceiling: 69 pairs, first 0%, in ten 6% | no words given: w 0.35: 2 of 69 ; w 1.0: 0 of 69
+   fastText recipe  onto Wikipedia   ceiling: 69 pairs, first 0%, in ten 8% | no words given: w 0.35: 0 of 69 ; w 1.0: 0 of 69
+   counts 25        onto my big map  ceiling: 69 pairs, first 0%, in ten 17% | no words given: w 0.35: 0 of 69 ; w 1.0: 0 of 69
+   counts 60        onto my big map  ceiling: 69 pairs, first 2%, in ten 18% | no words given: w 0.35: 2 of 69 ; w 1.0: 0 of 69
+   fastText recipe  onto my big map  ceiling: 69 pairs, first 2%, in ten 12% | no words given: w 0.35: 0 of 69 ; w 1.0: 0 of 69
+
+hidden Jerome: 160 guide words with a Wikipedia vector
+   closeness agrees over true pairs (r): counts25 to Wikipedia 0.14 | counts25 to my big map 0.18 | fastText to Wikipedia 0.08 | fastText to my big map 0.06
+   counts 25        onto Wikipedia   ceiling: 60 pairs, first 0%, in ten 19% | no words given: w 0.35: 1 of 60 ; w 1.0: 0 of 60
+   counts 60        onto Wikipedia   ceiling: 60 pairs, first 0%, in ten 13% | no words given: w 0.35: 0 of 60 ; w 1.0: 1 of 60
+   fastText recipe  onto Wikipedia   ceiling: 60 pairs, first 0%, in ten 13% | no words given: w 0.35: 3 of 60 ; w 1.0: 1 of 60
+   counts 25        onto my big map  ceiling: 60 pairs, first 0%, in ten 23% | no words given: w 0.35: 1 of 60 ; w 1.0: 0 of 60
+   counts 60        onto my big map  ceiling: 60 pairs, first 1%, in ten 14% | no words given: w 0.35: 1 of 60 ; w 1.0: 1 of 60
+   fastText recipe  onto my big map  ceiling: 60 pairs, first 0%, in ten 8% | no words given: w 0.35: 1 of 60 ; w 1.0: 0 of 60

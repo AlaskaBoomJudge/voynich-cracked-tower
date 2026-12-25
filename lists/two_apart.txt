@@ -1,0 +1,24 @@
+
+ZL whole book: 138 pages, 22472 inner words
+  real                                                 1 apart +0.84  2 apart +2.50 ± 0.00  3 apart +1.25   join info 0.560
+  shuffled within page                                 1 apart -0.04  2 apart -0.03 ± 0.22  3 apart +0.01   join info 0.270
+  only end-to-start rule                               1 apart -0.13  2 apart +0.17 ± 0.16  3 apart -0.03   join info 0.500
+  rule on both ends of both words                      1 apart +0.65  2 apart +0.31 ± 0.08  3 apart +0.03   join info 0.388
+
+IT whole book: 135 pages, 21917 inner words
+  real                                                 1 apart +0.86  2 apart +2.67 ± 0.00  3 apart +1.26   join info 0.503
+  shuffled within page                                 1 apart -0.13  2 apart +0.04 ± 0.26  3 apart -0.10   join info 0.255
+  only end-to-start rule                               1 apart -0.16  2 apart +0.10 ± 0.13  3 apart -0.10   join info 0.470
+  rule on both ends of both words                      1 apart +0.75  2 apart +0.48 ± 0.18  3 apart -0.01   join info 0.357
+
+ZL A: 62 pages, 5072 inner words
+  real                                                 1 apart +1.45  2 apart +2.06 ± 0.00  3 apart +1.57   join info 0.866
+  shuffled within page                                 1 apart -0.08  2 apart -0.07 ± 0.24  3 apart -0.17   join info 0.656
+  only end-to-start rule                               1 apart +0.37  2 apart +0.10 ± 0.42  3 apart -0.24   join info 0.783
+  rule on both ends of both words                      1 apart +0.73  2 apart +0.20 ± 0.31  3 apart +0.04   join info 0.661
+
+ZL B: 74 pages, 17285 inner words
+  real                                                 1 apart +0.66  2 apart +2.58 ± 0.00  3 apart +1.18   join info 0.574
+  shuffled within page                                 1 apart +0.01  2 apart -0.09 ± 0.16  3 apart +0.09   join info 0.249
+  only end-to-start rule                               1 apart -0.52  2 apart +0.00 ± 0.18  3 apart -0.03   join info 0.492
+  rule on both ends of both words                      1 apart +0.33  2 apart +0.52 ± 0.18  3 apart +0.20   join info 0.379

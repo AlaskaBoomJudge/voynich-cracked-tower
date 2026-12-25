@@ -1,0 +1,117 @@
+ZL joined False edges Counter({'plain': 29355, 'wrap': 3201, 'gap': 740}) gap pages 111
+plain N 9391
+  d Y RS LN 306/318 81/286 298/341
+  q Y RS LN 865/1410 79/516 234/837
+  tall Y RS LN 1462/2137 287/1021 629/1736
+gap N 740
+  d Y RS LN 38/41 10/16 15/18
+  q Y RS LN 13/87 4/31 4/53
+  tall Y RS LN 103/178 31/62 58/107
+wrap N 1300
+  d Y RS LN 33/35 16/17 20/20
+  q Y RS LN 86/157 25/58 68/126
+  tall Y RS LN 175/233 52/71 129/176
+page gap 719 score excess +0.0430, CI +0.0083 +0.0776, p>=0.0100, same 66 vs 68.3
+page plain 9391 score excess +0.3179, CI +0.2839 +0.3475, p>=0.0010, same 156 vs 286.1
+page wrap 1300 score excess +0.0210, CI -0.0079 +0.0504, p>=0.1050, same 80 vs 87.6
+most common contacts and learned weights by test half
+y q 3399 0.78 0.87
+y o 2206 -0.19 -0.22
+y ch 1529 -0.45 -0.53
+n o 1422 0.4 0.47
+n ch 1245 0.55 0.45
+r o 1214 0.31 0.27
+y d 1128 0.13 0.2
+l ch 1064 0.25 0.34
+r ch 965 0.27 0.14
+l o 899 -0.18 -0.17
+r a 839 1.63 1.58
+y l 792 0.5 0.59
+y sh 700 -0.7 -0.65
+n sh 640 0.53 0.42
+r sh 597 0.42 0.45
+l sh 596 0.46 0.33
+l d 590 0.6 0.48
+y k 518 0.31 0.13
+l q 401 -0.85 -0.92
+n q 379 -0.9 -1.06
+hand gap 740 score excess +0.0560, CI +0.0275 +0.0802, p>=0.0030, same 69 vs 71.1
+hand plain 9391 score excess +0.3305, CI +0.2450 +0.4646, p>=0.0010, same 156 vs 280.6
+hand wrap 1300 score excess +0.0279, CI +0.0019 +0.0527, p>=0.0550, same 80 vs 90.5
+offset -2 549 score excess +0.1950, CI +0.1343 +0.2527, p>=0.0010, same 8 vs 15.1
+offset -1 595 score excess +0.2373, CI +0.1716 +0.2988, p>=0.0010, same 12 vs 16.6
+offset 0 719 score excess +0.0415, CI +0.0074 +0.0751, p>=0.0110, same 66 vs 68.0
+offset 1 534 score excess +0.2855, CI +0.2068 +0.3616, p>=0.0010, same 5 vs 14.6
+offset 2 320 score excess +0.2827, CI +0.1821 +0.3806, p>=0.0010, same 12 vs 14.3
+IT joined False edges Counter({'plain': 29006, 'wrap': 3227, 'gap': 764}) gap pages 110
+plain N 8960
+  d Y RS LN 308/318 88/283 320/361
+  q Y RS LN 740/1219 82/499 238/809
+  tall Y RS LN 1330/1981 299/1027 633/1720
+gap N 764
+  d Y RS LN 43/46 11/17 16/19
+  q Y RS LN 14/89 4/31 5/60
+  tall Y RS LN 104/178 30/65 63/114
+wrap N 1221
+  d Y RS LN 30/32 18/19 21/21
+  q Y RS LN 80/147 24/54 60/117
+  tall Y RS LN 169/223 51/70 121/164
+page gap 746 score excess +0.0419, CI +0.0094 +0.0741, p>=0.0130, same 64 vs 70.1
+page plain 8960 score excess +0.2815, CI +0.2493 +0.3131, p>=0.0010, same 149 vs 261.2
+page wrap 1221 score excess +0.0303, CI +0.0011 +0.0600, p>=0.0340, same 73 vs 83.8
+hand gap 764 score excess +0.0504, CI +0.0325 +0.0624, p>=0.0030, same 67 vs 73.1
+hand plain 8960 score excess +0.2916, CI +0.2181 +0.4442, p>=0.0010, same 149 vs 256.8
+hand wrap 1221 score excess +0.0351, CI +0.0019 +0.0655, p>=0.0230, same 73 vs 86.6
+offset -2 567 score excess +0.1959, CI +0.1326 +0.2560, p>=0.0010, same 10 vs 18.1
+offset -1 618 score excess +0.2194, CI +0.1510 +0.2822, p>=0.0010, same 12 vs 16.6
+offset 0 746 score excess +0.0409, CI +0.0088 +0.0730, p>=0.0080, same 64 vs 69.8
+offset 1 561 score excess +0.2539, CI +0.1756 +0.3300, p>=0.0010, same 5 vs 15.4
+offset 2 331 score excess +0.2863, CI +0.1898 +0.3857, p>=0.0010, same 12 vs 13.5
+RF joined False edges Counter({'plain': 29192, 'wrap': 3239, 'gap': 750}) gap pages 111
+plain N 9248
+  d Y RS LN 314/339 81/306 293/355
+  q Y RS LN 869/1409 83/509 235/824
+  tall Y RS LN 1433/2110 296/1032 621/1737
+gap N 750
+  d Y RS LN 39/43 10/18 16/19
+  q Y RS LN 13/89 4/29 4/53
+  tall Y RS LN 106/182 32/63 59/107
+wrap N 1315
+  d Y RS LN 34/40 17/19 20/20
+  q Y RS LN 87/153 25/57 68/128
+  tall Y RS LN 177/234 51/71 131/178
+page gap 729 score excess +0.0452, CI +0.0111 +0.0808, p>=0.0130, same 68 vs 70.7
+page plain 9248 score excess +0.2964, CI +0.2604 +0.3273, p>=0.0010, same 151 vs 260.6
+page wrap 1315 score excess +0.0187, CI -0.0101 +0.0491, p>=0.1070, same 80 vs 88.1
+hand gap 750 score excess +0.0578, CI +0.0382 +0.0824, p>=0.0020, same 70 vs 73.7
+hand plain 9248 score excess +0.3074, CI +0.2199 +0.4445, p>=0.0010, same 151 vs 257.8
+hand wrap 1315 score excess +0.0258, CI -0.0036 +0.0511, p>=0.0800, same 80 vs 91.2
+offset -2 550 score excess +0.2006, CI +0.1342 +0.2665, p>=0.0010, same 8 vs 15.9
+offset -1 602 score excess +0.2133, CI +0.1518 +0.2689, p>=0.0010, same 11 vs 16.2
+offset 0 729 score excess +0.0440, CI +0.0104 +0.0790, p>=0.0050, same 68 vs 70.9
+offset 1 536 score excess +0.2437, CI +0.1660 +0.3176, p>=0.0010, same 5 vs 14.0
+offset 2 312 score excess +0.2454, CI +0.1426 +0.3498, p>=0.0010, same 13 vs 14.5
+ZL joined True edges Counter({'plain': 26943, 'wrap': 3197, 'gap': 738}) gap pages 111
+plain N 8585
+  d Y RS LN 302/313 78/210 276/310
+  q Y RS LN 860/1402 78/488 231/802
+  tall Y RS LN 1415/2085 292/970 607/1641
+gap N 738
+  d Y RS LN 38/41 10/16 15/18
+  q Y RS LN 13/87 4/31 4/52
+  tall Y RS LN 104/179 31/62 57/106
+wrap N 1299
+  d Y RS LN 33/35 16/17 20/20
+  q Y RS LN 88/159 25/58 68/126
+  tall Y RS LN 180/240 52/71 129/176
+page gap 717 score excess +0.0398, CI +0.0072 +0.0721, p>=0.0110, same 66 vs 68.1
+page plain 8585 score excess +0.2552, CI +0.2205 +0.2847, p>=0.0010, same 149 vs 229.1
+page wrap 1299 score excess +0.0201, CI -0.0070 +0.0477, p>=0.0940, same 79 vs 87.8
+hand gap 738 score excess +0.0518, CI +0.0270 +0.0720, p>=0.0010, same 69 vs 71.3
+hand plain 8585 score excess +0.2662, CI +0.1830 +0.3967, p>=0.0010, same 149 vs 227.2
+hand wrap 1299 score excess +0.0264, CI -0.0011 +0.0502, p>=0.0590, same 79 vs 90.4
+offset -2 537 score excess +0.1795, CI +0.1204 +0.2365, p>=0.0010, same 7 vs 14.2
+offset -1 589 score excess +0.2094, CI +0.1459 +0.2670, p>=0.0010, same 12 vs 16.5
+offset 0 717 score excess +0.0392, CI +0.0065 +0.0714, p>=0.0150, same 66 vs 67.8
+offset 1 507 score excess +0.2158, CI +0.1505 +0.2746, p>=0.0010, same 5 vs 12.0
+offset 2 280 score excess +0.2209, CI +0.1213 +0.3267, p>=0.0010, same 12 vs 12.8

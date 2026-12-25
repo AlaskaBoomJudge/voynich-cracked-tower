@@ -1,0 +1,152 @@
+{
+ "control density": {
+  "recto_minus_verso_sd": 0.13423800537753497,
+  "explained_by_vellum_and_side": 0.1393117770889183
+ },
+ "control red": {
+  "recto_minus_verso_sd": 0.20001418548910646,
+  "explained_by_vellum_and_side": 0.20552254081217103
+ },
+ "control blue": {
+  "recto_minus_verso_sd": -0.1939700241306253,
+  "explained_by_vellum_and_side": 0.2721589863580466
+ },
+ "vellum": {
+  "two sides of one leaf": {
+   "n": 80,
+   "mean": 1.2164579040508674,
+   "se": 0.09219971797726015
+  },
+  "same sheet, same face": {
+   "n": 75,
+   "mean": 1.404437128089337,
+   "se": 0.11332561817036528
+  },
+  "same sheet, opposite face": {
+   "n": 74,
+   "mean": 1.3569979672120156,
+   "se": 0.10355084089127463
+  },
+  "facing pages, different sheets": {
+   "n": 43,
+   "mean": 1.1803548728429318,
+   "se": 0.10204437411921924
+  },
+  "same quire, otherwise": {
+   "n": 700,
+   "mean": 1.5685929068021849,
+   "se": 0.044431819406580336
+  },
+  "different quire": {
+   "n": 3741,
+   "mean": 1.7397628972530774,
+   "se": 0.018449063641140708
+  }
+ },
+ "ink_raw": {
+  "two sides of one leaf": {
+   "n": 80,
+   "mean": 1.386081151635432,
+   "se": 0.08568857484373946
+  },
+  "same sheet, same face": {
+   "n": 75,
+   "mean": 1.2762816938077242,
+   "se": 0.08762488514658416
+  },
+  "same sheet, opposite face": {
+   "n": 74,
+   "mean": 1.3770102923581975,
+   "se": 0.09422160475644603
+  },
+  "facing pages, different sheets": {
+   "n": 43,
+   "mean": 1.5588693334882782,
+   "se": 0.1305319154753984
+  },
+  "same quire, otherwise": {
+   "n": 700,
+   "mean": 1.6201485310031585,
+   "se": 0.03157371549530209
+  },
+  "different quire": {
+   "n": 3741,
+   "mean": 1.6172412218449763,
+   "se": 0.01376604617562174
+  }
+ },
+ "ink_resid": {
+  "two sides of one leaf": {
+   "n": 80,
+   "mean": 1.5646038030937743,
+   "se": 0.09531227092502377
+  },
+  "same sheet, same face": {
+   "n": 75,
+   "mean": 1.5497790262502589,
+   "se": 0.1090175497475254
+  },
+  "same sheet, opposite face": {
+   "n": 74,
+   "mean": 1.5622931485266172,
+   "se": 0.1052271520640268
+  },
+  "facing pages, different sheets": {
+   "n": 43,
+   "mean": 1.647366314762465,
+   "se": 0.16106427294698225
+  },
+  "same quire, otherwise": {
+   "n": 700,
+   "mean": 1.8297042822869862,
+   "se": 0.036821817860917
+  },
+  "different quire": {
+   "n": 3741,
+   "mean": 1.895875085643773,
+   "se": 0.01607368218057611
+  }
+ },
+ "sheet effect vellum": {
+  "gap": 0.1652474789646834,
+  "z": 1.3745192124619505
+ },
+ "sheet effect ink as measured": {
+  "gap": 0.290294112580189,
+  "z": 3.3399010852506312
+ },
+ "sheet effect ink, vellum taken out": {
+  "gap": 0.2631576548107135,
+  "z": 2.759155668023634
+ },
+ "ink vs text / ink as measured / different sheets": {
+  "r": 0.02121968414663669,
+  "z": 0.3676740178568952,
+  "pairs": 4482
+ },
+ "ink vs text / ink as measured / different quires": {
+  "r": 0.03151144971589581,
+  "z": 0.34553029254343454,
+  "pairs": 3739
+ },
+ "ink vs text / ink, vellum taken out / different sheets": {
+  "r": 0.04083631892676854,
+  "z": 0.7306640311121622,
+  "pairs": 4482
+ },
+ "ink vs text / ink, vellum taken out / different quires": {
+  "r": 0.03241178711301856,
+  "z": 0.5751705108607836,
+  "pairs": 3739
+ },
+ "ink vs text / vellum colour / different sheets": {
+  "r": 0.030858186564896754,
+  "z": 0.5491149698038389,
+  "pairs": 4482
+ },
+ "ink vs text / vellum colour / different quires": {
+  "r": 0.027166619417903406,
+  "z": 0.4316987208106325,
+  "pairs": 3739
+ }
+}

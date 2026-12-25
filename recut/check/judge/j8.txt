@@ -1,0 +1,7 @@
+Vienna 4135 project order   5000:  45.3 (5 to 83, 48 windows) | 10300:  37.1 (20 to 55, 37 windows) | 15000:  35.6 (25 to 52, 28 windows) | 21500:  40.1 (36 to 46, 15 windows)
+Vienna 4135 page order      5000:  51.6 (17 to 106, 48 windows) | 10300:  53.1 (28 to 88, 37 windows) | 15000:  52.1 (29 to 73, 28 windows) | 21500:  49.8 (39 to 57, 15 windows)
+Voynich ZL 2+3              5000:  11.4 (3 to 23, 34 windows) | 10300:  29.3 (18 to 47, 23 windows) | 15000:  44.2 (34 to 52, 14 windows) | 21500:  55.0 (55 to 55, 1 windows)
+Voynich IT 2+3              5000:  10.4 (3 to 22, 34 windows) | 10300:  25.4 (17 to 39, 23 windows) | 15000:  35.9 (28 to 42, 14 windows) | 21500:  44.1 (44 to 44, 1 windows)
+Voynich ZL 1                5000:   8.8 (6 to 12, 11 windows) | 10300:  23.6 (24 to 24, 1 windows)
+Voynich IT 1                5000:   5.4 (-0 to 12, 11 windows) | 10300:  13.4 (13 to 13, 1 windows)
+Torrella                    5000:  88.7 (30 to 181, 51 windows) | 10300:  91.8 (60 to 122, 40 windows) | 15000:  89.4 (80 to 103, 31 windows) | 21500:  95.4 (86 to 108, 18 windows)

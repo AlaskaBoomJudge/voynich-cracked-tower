@@ -1,0 +1,6 @@
+scribe 3 S rectangle right edges against ink: pages 10 words 787 sd 16.5 robust 8.1 | last words n 57 sd 18.6 robust 9.4 | word widths r 0.927
+   lines 787 P sd 8.9 robust 6.9 | N sd 22.6 robust 22.3 | r(P,N) 0.48 | first words mean 46.1 sd 14.3, other words mean 44.4 sd 13.9 | words a line 11.0
+scribe 2 None rectangle right edges against ink: pages 4 words 280 sd 20.5 robust 8.9 | last words n 20 sd 39.2 robust 27.7 | word widths r 0.892
+   lines 831 P sd 14.7 robust 10.4 | N sd 25.6 robust 24.1 | r(P,N) 0.64 | first words mean 48.4 sd 14.7, other words mean 44.1 sd 14.1 | words a line 9.2
+scribe 1 None rectangle right edges against ink: pages 0 words 0 sd nan robust nan | last words n 0 sd nan robust nan | word widths r None
+   lines 540 P sd 21.5 robust 16.4 | N sd 28.3 robust 26.4 | r(P,N) 0.77 | first words mean 52.9 sd 17.4, other words mean 47.6 sd 16.7 | words a line 7.4

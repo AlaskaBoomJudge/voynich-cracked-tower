@@ -1,0 +1,25 @@
+all plant pages observed S 0.181 gap 0.215
+  chance a stretch is blocks 0 S mean 0.165 share of draws with S at least as high as observed 0.372 as low 0.628
+  chance a stretch is blocks 0.2 S mean 0.134 share of draws with S at least as high as observed 0.182 as low 0.818
+  chance a stretch is blocks 0.3 S mean 0.115 share of draws with S at least as high as observed 0.115 as low 0.885
+  chance a stretch is blocks 0.4 S mean 0.096 share of draws with S at least as high as observed 0.065 as low 0.935
+  chance a stretch is blocks 0.5 S mean 0.071 share of draws with S at least as high as observed 0.02 as low 0.98
+  chance a stretch is blocks 0.7 S mean 0.029 share of draws with S at least as high as observed 0.0 as low 1.0
+  chance a stretch is blocks 1 S mean -0.077 share of draws with S at least as high as observed 0.0 as low 1.0
+scribe 1 observed S 0.216 gap 0.23
+  chance a stretch is blocks 0 S mean 0.204 share of draws with S at least as high as observed 0.458 as low 0.542
+  chance a stretch is blocks 0.2 S mean 0.17 share of draws with S at least as high as observed 0.222 as low 0.778
+  chance a stretch is blocks 0.3 S mean 0.154 share of draws with S at least as high as observed 0.152 as low 0.848
+  chance a stretch is blocks 0.4 S mean 0.141 share of draws with S at least as high as observed 0.1 as low 0.9
+  chance a stretch is blocks 0.5 S mean 0.119 share of draws with S at least as high as observed 0.045 as low 0.955
+  chance a stretch is blocks 0.7 S mean 0.067 share of draws with S at least as high as observed 0.01 as low 0.99
+  chance a stretch is blocks 1 S mean -0.041 share of draws with S at least as high as observed 0.0 as low 1.0
+scribe 2 observed S 0.011 gap 0.196
+  chance a stretch is blocks 0 S mean 0.091 share of draws with S at least as high as observed 0.725 as low 0.275
+  chance a stretch is blocks 0.2 S mean 0.051 share of draws with S at least as high as observed 0.588 as low 0.412
+  chance a stretch is blocks 0.3 S mean 0.034 share of draws with S at least as high as observed 0.568 as low 0.432
+  chance a stretch is blocks 0.4 S mean 0.016 share of draws with S at least as high as observed 0.53 as low 0.47
+  chance a stretch is blocks 0.5 S mean -0.005 share of draws with S at least as high as observed 0.458 as low 0.542
+  chance a stretch is blocks 0.7 S mean -0.054 share of draws with S at least as high as observed 0.332 as low 0.668
+  chance a stretch is blocks 1 S mean -0.149 share of draws with S at least as high as observed 0.082 as low 0.918
+pages 56 spread of page scores in expected units (1 = no real differences) 0.95 lowest [('f45v', np.float64(-1.9), 19), ('f1v', np.float64(-1.6), 32), ('f41r', np.float64(-1.5), 28), ('f39v', np.float64(-1.5), 24), ('f33v', np.float64(-1.4), 48), ('f8r', np.float64(-1.1), 52)] f34r -0.6966123096296628

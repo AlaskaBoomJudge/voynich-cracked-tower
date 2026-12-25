@@ -1,0 +1,65 @@
+G offset from gap, successes, total, percent. Only interrupted lines.
+-2 124 153 81.05
+-1 97 128 75.78
+0 211 213 99.06
+1 71 103 68.93
+2 59 76 77.63
+9 268 357 75.07
+matched on same line
+strata 167 n 524 rates & delta pp [83.09 99.08 15.98] CI [12.09 20.12]
+bare exceptions [('f28v', '7', 7, 'sho', 'tco'), ('f40r', '8', 5, 'aig', 'kcheo')]
+Counter({'o': 113, 'y': 77, 'qo': 21, '': 2})
+q offset from gap, successes, total, percent. Only interrupted lines.
+-2 62 163 38.04
+-1 60 140 42.86
+0 22 178 12.36
+1 37 94 39.36
+2 25 66 37.88
+9 147 375 39.2
+matched on same line
+strata 146 n 485 rates & delta pp [ 43.37  13.67 -29.7 ] CI [-40.64 -19.66]
+d offset from gap, successes, total, percent. Only interrupted lines.
+-2 35 40 87.5
+-1 51 70 72.86
+0 59 73 80.82
+1 19 35 54.29
+2 14 18 77.78
+9 68 105 64.76
+matched on same line
+strata 20 n 49 rates & delta pp [76.47 74.26 -2.21] CI [-20.6   15.25]
+ZL main
+edges 16912
+d prefixed/total after r or s, then y [(68, 659), (423, 470)]
+rule correct / majority / n 1014 638 1129
+q prefixed/total after r or s, then y [(151, 941), (2009, 3287)]
+rule correct / majority / n 2799 2160 4228
+ZL paragraphs
+edges 26205
+d prefixed/total after r or s, then y [(112, 1040), (621, 704)]
+rule correct / majority / n 1549 1011 1744
+q prefixed/total after r or s, then y [(253, 1503), (3081, 5072)]
+rule correct / majority / n 4331 3334 6575
+Greshko Pliny continuous
+edges 34762
+d prefixed/total after r or s, then y [(355, 719), (728, 1418)]
+rule correct / majority / n 1092 1083 2137
+q prefixed/total after r or s, then y [(1227, 2882), (2251, 5586)]
+rule correct / majority / n 3906 4990 8468
+Naibbe Caesar
+edges 60907
+d prefixed/total after r or s, then y [(597, 1151), (1093, 2350)]
+rule correct / majority / n 1647 1811 3501
+q prefixed/total after r or s, then y [(2202, 5118), (3945, 9740)]
+rule correct / majority / n 6861 8711 14858
+self citation 1
+edges 28229
+d prefixed/total after r or s, then y [(439, 1741), (332, 1181)]
+rule correct / majority / n 1634 2151 2922
+q prefixed/total after r or s, then y [(392, 2004), (330, 1669)]
+rule correct / majority / n 1942 2951 3673
+self citation 2
+edges 28229
+d prefixed/total after r or s, then y [(285, 2154), (239, 1631)]
+rule correct / majority / n 2108 3261 3785
+q prefixed/total after r or s, then y [(657, 2278), (530, 1717)]
+rule correct / majority / n 2151 2808 3995

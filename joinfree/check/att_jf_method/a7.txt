@@ -1,0 +1,2 @@
+expected count: largest gap 0.082; spread, slow/formula, cells with expected >0.3: nan; mean of fast reshuffle 0.126
+20 fresh no-language texts: repeat z mean 0.47 sd 0.92 max 2.3 | groups(8) z mean -0.08 sd 1.03 max 2.2

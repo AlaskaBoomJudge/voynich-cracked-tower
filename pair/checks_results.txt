@@ -1,0 +1,40 @@
+distinct pairs 2168 frequency histogram Counter({1: 2079, 2: 70, 3: 15, 4: 2, 6: 1, 5: 1})
+same opening comparisons, same third, same fourth 152 2 0
+f66r 80 daiin shey qoteoly raiin sheedy
+f69r 2 daiin shey okaiin shkechy sheey
+f103v 2 daiin shey qokal shedy qokeedy
+f103v 7 daiin shey chol chey oteey
+f103v 41 daiin shey l shey lshey
+f108v 22 daiin shey sheey dain alsar
+1 2 glyph shorter pair predicts longer line 0.5875
+1 2 eva shorter pair predicts longer line 0.5957
+2 3 glyph shorter pair predicts longer line 0.5916
+2 3 eva shorter pair predicts longer line 0.5946
+3 4 glyph shorter pair predicts longer line 0.5803
+3 4 eva shorter pair predicts longer line 0.5882
+4 5 glyph shorter pair predicts longer line 0.5812
+4 5 eva shorter pair predicts longer line 0.5839
+same width glyph 1000 0.566236535753156
+same width eva 837 0.5316241705065573
+forecasts checked 22304
+f76r 53 saiin qol shedy ['.', '.']
+f80v 18 ychedy qol okaiin ['.', '.']
+f80v 40 qokain ol cheeor ['.', '.']
+f83r 26 otchey qokeey qoky ['.', '.']
+joined
+distinct pairs 2100 frequency histogram Counter({1: 2033, 2: 58, 3: 7, 6: 1, 4: 1})
+same opening comparisons, same third, same fourth 100 0 0
+f66r 80 daiin shey qoteoly raiin sheedy
+f69r 2 daiin shey okaiin shkechy sheey
+f103v 2 daiin shey qokal shedy qokeedy
+f103v 7 daiin shey chol chey oteey
+f103v 41 daiin shey lshey lshey qoar
+f108v 22 daiin shey sheey dainalsar sheeolkain
+1 2 glyph shorter pair predicts longer line 0.5962
+1 2 eva shorter pair predicts longer line 0.6023
+2 3 glyph shorter pair predicts longer line 0.5958
+2 3 eva shorter pair predicts longer line 0.6061
+3 4 glyph shorter pair predicts longer line 0.5882
+3 4 eva shorter pair predicts longer line 0.5981
+4 5 glyph shorter pair predicts longer line 0.5871
+4 5 eva shorter pair predicts longer line 0.5872

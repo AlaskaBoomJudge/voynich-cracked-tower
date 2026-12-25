@@ -1,0 +1,56 @@
+ZL 1 before: n=425 on 27 sheets, best mix topedge 0.67, mid 0.33, edge 0.00, parend 0.00; misfit 75 against chance 9 (max 28)
+    r         drawings 0.073 best mix 0.152  topedge 0.143 mid 0.170 edge 0.076 parend 0.075
+    m/g       drawings 0.024 best mix 0.078  topedge 0.109 mid 0.012 edge 0.149 parend 0.115
+    s         drawings 0.096 best mix 0.052  topedge 0.056 mid 0.044 edge 0.048 parend 0.035
+    d         drawings 0.071 best mix 0.042  topedge 0.056 mid 0.012 edge 0.049 parend 0.015
+    +y        drawings 0.068 best mix 0.044  topedge 0.062 mid 0.007 edge 0.052 parend 0.048
+    l         drawings 0.122 best mix 0.104  topedge 0.062 mid 0.191 edge 0.100 parend 0.068
+ZL 1 after: n=426 on 27 sheets, best mix topedge 0.00, mid 0.56, edge 0.44; misfit 243 against chance 53 (max 87)
+    |tall     drawings 0.000 best mix 0.081  topedge 0.793 mid 0.090 edge 0.070
+    qo|tall   drawings 0.014 best mix 0.089  topedge 0.035 mid 0.055 edge 0.131
+    y|tall    drawings 0.110 best mix 0.038  topedge 0.002 mid 0.021 edge 0.058
+    |s        drawings 0.101 best mix 0.044  topedge 0.015 mid 0.041 edge 0.048
+    o|tall    drawings 0.127 best mix 0.088  topedge 0.028 mid 0.077 edge 0.102
+    d|a       drawings 0.117 best mix 0.082  topedge 0.009 mid 0.098 edge 0.063
+ZL 2 before: n=134 on 9 sheets, best mix topedge 0.21, mid 0.22, edge 0.40, parend 0.18; misfit 42 against chance 10 (max 26)
+    n         drawings 0.045 best mix 0.118  topedge 0.091 mid 0.156 edge 0.133 parend 0.070
+    m/g       drawings 0.037 best mix 0.107  topedge 0.134 mid 0.016 edge 0.167 parend 0.049
+    l         drawings 0.149 best mix 0.092  topedge 0.070 mid 0.092 edge 0.103 parend 0.091
+    d         drawings 0.060 best mix 0.018  topedge 0.028 mid 0.014 edge 0.021 parend 0.006
+    ?         drawings 0.045 best mix 0.010  topedge 0.006 mid 0.012 edge 0.011 parend 0.006
+    +y        drawings 0.104 best mix 0.070  topedge 0.155 mid 0.009 edge 0.086 parend 0.006
+ZL 2 after: n=135 on 9 sheets, best mix topedge 0.00, mid 0.68, edge 0.32; misfit 91 against chance 40 (max 66)
+    o|tall    drawings 0.185 best mix 0.084  topedge 0.042 mid 0.110 edge 0.029
+    y|tall    drawings 0.126 best mix 0.038  topedge 0.006 mid 0.020 edge 0.074
+    |tall     drawings 0.000 best mix 0.080  topedge 0.632 mid 0.057 edge 0.128
+    qo|tall   drawings 0.096 best mix 0.132  topedge 0.024 mid 0.125 edge 0.145
+    d|a       drawings 0.089 best mix 0.058  topedge 0.006 mid 0.055 edge 0.063
+    |l        drawings 0.015 best mix 0.039  topedge 0.006 mid 0.040 edge 0.038
+IT 1 before: n=447 on 27 sheets, best mix topedge 0.21, mid 0.34, edge 0.45, parend 0.00; misfit 91 against chance 9 (max 25)
+    m/g       drawings 0.022 best mix 0.097  topedge 0.128 mid 0.012 edge 0.147 parend 0.114
+    s         drawings 0.105 best mix 0.049  topedge 0.052 mid 0.040 edge 0.053 parend 0.043
+    r         drawings 0.072 best mix 0.124  topedge 0.140 mid 0.176 edge 0.076 parend 0.085
+    y         drawings 0.331 best mix 0.303  topedge 0.342 mid 0.308 edge 0.281 parend 0.268
+    +y        drawings 0.065 best mix 0.037  topedge 0.058 mid 0.007 edge 0.050 parend 0.055
+    d         drawings 0.063 best mix 0.040  topedge 0.058 mid 0.012 edge 0.053 parend 0.014
+IT 1 after: n=446 on 27 sheets, best mix topedge 0.00, mid 0.63, edge 0.37; misfit 249 against chance 52 (max 86)
+    |tall     drawings 0.000 best mix 0.076  topedge 0.712 mid 0.081 edge 0.068
+    y|tall    drawings 0.110 best mix 0.036  topedge 0.013 mid 0.025 edge 0.055
+    qo|tall   drawings 0.013 best mix 0.085  topedge 0.035 mid 0.058 edge 0.131
+    |s        drawings 0.094 best mix 0.044  topedge 0.024 mid 0.043 edge 0.047
+    o|tall    drawings 0.130 best mix 0.091  topedge 0.046 mid 0.084 edge 0.102
+    d|a       drawings 0.117 best mix 0.090  topedge 0.018 mid 0.104 edge 0.064
+IT 2 before: n=132 on 8 sheets, best mix topedge 0.31, mid 0.07, edge 0.03, parend 0.59; misfit 39 against chance 10 (max 25)
+    n         drawings 0.053 best mix 0.106  topedge 0.139 mid 0.155 edge 0.127 parend 0.082
+    l         drawings 0.129 best mix 0.077  topedge 0.061 mid 0.098 edge 0.076 parend 0.082
+    m/g       drawings 0.045 best mix 0.093  topedge 0.166 mid 0.016 edge 0.234 parend 0.057
+    r         drawings 0.076 best mix 0.121  topedge 0.087 mid 0.194 edge 0.062 parend 0.133
+    d         drawings 0.061 best mix 0.017  topedge 0.034 mid 0.013 edge 0.025 parend 0.007
+    +y        drawings 0.114 best mix 0.072  topedge 0.113 mid 0.011 edge 0.080 parend 0.057
+IT 2 after: n=132 on 8 sheets, best mix topedge 0.00, mid 0.66, edge 0.34; misfit 85 against chance 45 (max 74)
+    |tall     drawings 0.000 best mix 0.095  topedge 0.628 mid 0.060 edge 0.162
+    y|tall    drawings 0.136 best mix 0.049  topedge 0.006 mid 0.021 edge 0.101
+    o|tall    drawings 0.167 best mix 0.086  topedge 0.064 mid 0.115 edge 0.032
+    d|a       drawings 0.098 best mix 0.063  topedge 0.006 mid 0.057 edge 0.074
+    |l        drawings 0.008 best mix 0.029  topedge 0.006 mid 0.031 edge 0.024
+    qo|tall   drawings 0.106 best mix 0.124  topedge 0.006 mid 0.118 edge 0.135

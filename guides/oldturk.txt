@@ -1,0 +1,10 @@
+words 32465 17550 5139 [('dedi', 552), ('eydur', 520), ('bir', 361), ('kara', 342), ('kazan', 234), ('ne', 227), ('geldi', 206), ('ogul', 193), ('ag', 187), ('hanum', 171), ('bu', 170), ('oldı', 168), ('ol', 160), ('oglı', 153), ('dahı', 149)]
+== guide: modern Turkish Old Testament
+hidden Dede Korkut                 82 words | same word in both halves 2% (luck 1, 99th 2) | right word 0 of 25 and 0 of 24
+== guide: Dede Korkut and Yunus Emre
+hidden modern Turkish gospels      86 words | same word in both halves 12% (luck 1, 99th 5) | right word 1 of 33 and 1 of 30
+hidden Spanish gospels             95 words | same word in both halves 1% (luck 1, 99th 3)
+Voynich ZL 23                      100 words | same word in both halves 2% (luck 1, 99th 3)
+Voynich IT 23                      98 words | same word in both halves 3% (luck 1, 99th 3)
+seam book 1                        102 words | same word in both halves 0% (luck 1, 99th 3)
+seam book 1 (IT)                   101 words | same word in both halves 2% (luck 1, 99th 5)

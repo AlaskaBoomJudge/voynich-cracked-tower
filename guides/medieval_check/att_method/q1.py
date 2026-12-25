@@ -1,0 +1,6 @@
+add("LM","G:English",[0]); add("LM","V:ZL:1",[1]); add("IT","G:Spanish",[0]); add("LM","G:German",[0])
+for v in("V:ZL:1","V:IT:1","V:ZL:23","V:IT:23"): add("LM",v,[1,2])
+add("LM","G:English",[1,2]); add("LM","G:Korean",[0,1,2]); add("LM","H:latin_michael_scot_liber_introductorius",[1,2],"latin_michael_scot_liber_introductorius")
+add("CA","V:ZL:23",[1,2]); add("CA","V:IT:23",[1]); add("CA","H:castilian_picatrix",[1,2],"castilian_picatrix"); add("LM","G:German",[1]); add("IT","G:Spanish",[1])
+add("LM","HebSplit",[0]); add("IT","HebSplit",[0]); add("CA","SpGlue",[0]); add("LM","G:Hungarian",[1,2]); add("LM","G:Hebrew",[1]); add("LM","G:Turkish",[1])
+add("LM","H:latin_herbarium_egerton747",[1],"latin_herbarium_egerton747"); add("CA","H:castilian_lapidario_alfonso_x",[1],"castilian_lapidario_alfonso_x"); add("IT","V:ZL:23",[1]); add("IT","V:IT:23",[1])

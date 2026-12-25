@@ -1,0 +1,86 @@
+
+=== signs: known texts put in the right class 60/65; wrong: [('code book', 'Caesar', 'table-written'), ('code book', 'German 1', 'table-written'), ('self-copying program', 'seed 3', 'Naibbe cipher'), ('rule-written', 'like scribe 1', 'table-written'), ('table-written', 'like scribe 1', 'code book')]
+                                 log2 kinds             h1          h2/h1  log2 per word          place   log2 doubled
+    language                           4.86           4.18           0.79           2.32           0.07          -1.24   widest own distance 3.2
+    2-3 signs a letter                 3.85           3.55           0.66           3.67           0.03          -0.70   widest own distance 2.1
+    same, 4 spellings                  3.91           3.83           0.87           3.69           0.01          -0.08   widest own distance 0.8
+    syllable cipher                    3.91           3.88           0.94           2.58           0.01          -0.00   widest own distance 1.4
+    abbreviated                        4.61           3.99           0.84           1.49           0.10          -1.16   widest own distance 1.7
+    letters sorted                     4.63           4.06           0.65           2.46           0.13           1.32   widest own distance 1.2
+    code book                          4.77           3.92           0.69           2.18           0.16          -0.42   widest own distance 0.8
+    Naibbe cipher                      4.46           3.85           0.61           2.26           0.18           0.18   widest own distance 0.1
+    self-copying program               4.56           3.76           0.64           2.25           0.15          -0.36   widest own distance 1.0
+    rule-written                       4.70           3.86           0.62           2.15           0.20          -0.12   widest own distance 1.4
+    table-written                      4.72           3.85           0.68           2.14           0.18          -0.08   widest own distance 1.3
+  V scribe 1, ZL                       4.75           3.91           0.66           2.01           0.19          -0.21   nearest: table-written 0.7*, rule-written 0.9*, code book 1.4
+  V scribe 1, ZL, no loops             4.32           3.64           0.64           2.01           0.20          -0.39   nearest: rule-written 1.3*, Naibbe cipher 1.6, table-written 1.7
+  V scribe 2, ZL                       4.70           3.84           0.59           2.15           0.21          -0.40   nearest: rule-written 0.7*, Naibbe cipher 1.3, table-written 1.9
+  V scribe 2, ZL, no loops             4.25           3.61           0.57           2.15           0.22          -0.54   nearest: rule-written 1.8, Naibbe cipher 2.0, table-written 2.8
+  V scribe 3, ZL                       4.75           3.82           0.61           2.25           0.20           0.16   nearest: rule-written 0.5*, Naibbe cipher 0.9, table-written 1.6
+  V scribe 3, ZL, no loops             4.32           3.59           0.59           2.25           0.21           0.00   nearest: Naibbe cipher 1.5, rule-written 1.5, table-written 2.4
+  V scribe 1, IT                       4.64           3.90           0.66           2.04           0.19          -0.22   nearest: table-written 0.7*, rule-written 0.8*, Naibbe cipher 1.3
+  V scribe 1, IT, no loops             4.17           3.63           0.64           2.04           0.21          -0.40   nearest: rule-written 1.6, Naibbe cipher 1.7, table-written 1.9
+  V scribe 2, IT                       4.70           3.84           0.59           2.16           0.21          -0.39   nearest: rule-written 0.7*, Naibbe cipher 1.3, table-written 1.9
+  V scribe 2, IT, no loops             4.25           3.61           0.57           2.16           0.22          -0.54   nearest: rule-written 1.9, Naibbe cipher 2.0, table-written 2.8
+  V scribe 3, IT                       4.70           3.82           0.60           2.27           0.20           0.15   nearest: rule-written 0.6*, Naibbe cipher 0.8, table-written 1.6
+  V scribe 3, IT, no loops             4.25           3.59           0.59           2.27           0.21          -0.00   nearest: Naibbe cipher 1.6, rule-written 1.7, table-written 2.5
+
+=== chunks: known texts put in the right class 49/65; wrong: [('language', 'Pliny 1', '2-3 signs a letter'), ('language', 'Pliny 2', '2-3 signs a letter'), ('language', 'German 2', '2-3 signs a letter'), ('language', 'recipes b4', 'letters sorted'), ('2-3 signs a letter', 'Italian 2', 'language'), ('syllable cipher', 'Italian 1', 'letters sorted'), ('syllable cipher', 'Italian 2', 'letters sorted'), ('abbreviated', 'German 1', 'rule-written'), ('code book', 'Pliny 1', 'self-copying program'), ('code book', 'Italian 1', 'rule-written'), ('code book', 'Italian 2', 'rule-written'), ('self-copying program', 'seed 1', 'abbreviated'), ('self-copying program', 'seed 2', 'abbreviated'), ('self-copying program', 'seed 3', 'rule-written'), ('rule-written', 'like scribe 3', 'code book'), ('table-written', 'like scribe 3', 'abbreviated')]
+                                 log2 kinds             h1          h2/h1  log2 per word          place   log2 doubled
+    language                           7.82           6.89           0.81           1.22           0.12           0.19   widest own distance 2.2
+    2-3 signs a letter                 6.95           5.60           0.79           1.91           0.09           0.84   widest own distance 2.0
+    same, 4 spellings                  7.17           6.31           0.86           2.53           0.03           1.81   widest own distance 1.0
+    syllable cipher                    5.41           4.96           0.90           2.14           0.05           0.71   widest own distance 4.0
+    abbreviated                        5.99           4.90           0.87           1.08           0.14          -0.70   widest own distance 1.8
+    letters sorted                     7.71           6.82           0.76           1.40           0.16           2.01   widest own distance 0.6
+    code book                          7.14           6.22           0.87           1.07           0.14          -0.39   widest own distance 0.8
+    Naibbe cipher                      7.29           6.68           0.89           0.83           0.18          -0.84   widest own distance 0.2
+    self-copying program               6.24           5.20           0.87           1.20           0.12          -0.20   widest own distance 1.3
+    rule-written                       6.96           6.18           0.89           0.90           0.14          -0.26   widest own distance 0.4
+    table-written                      6.35           5.41           0.89           1.24           0.15          -1.75   widest own distance 1.2
+  V scribe 1, ZL                       6.79           6.02           0.90           0.91           0.14           0.27   nearest: rule-written 0.4*, code book 0.7*, self-copying program 1.0*
+  V scribe 1, ZL, no loops             6.58           5.67           0.90           0.84           0.15           0.12   nearest: rule-written 0.5, code book 0.8*, abbreviated 0.9*
+  V scribe 2, ZL                       7.17           6.32           0.91           0.73           0.13          -0.97   nearest: rule-written 0.7, code book 0.9, Naibbe cipher 1.0
+  V scribe 2, ZL, no loops             6.81           6.00           0.92           0.65           0.13          -1.10   nearest: rule-written 0.8, code book 1.0, table-written 1.1*
+  V scribe 3, ZL                       7.29           6.53           0.90           0.85           0.14           0.07   nearest: rule-written 0.4*, code book 0.6*, Naibbe cipher 0.9
+  V scribe 3, ZL, no loops             7.11           6.37           0.91           0.72           0.13          -0.62   nearest: rule-written 0.5, code book 0.8, Naibbe cipher 1.0
+  V scribe 1, IT                       6.74           6.00           0.90           0.94           0.14           0.40   nearest: rule-written 0.4*, code book 0.7*, self-copying program 1.0*
+  V scribe 1, IT, no loops             6.58           5.68           0.90           0.85           0.15           0.28   nearest: rule-written 0.5, code book 0.8, abbreviated 1.0*
+  V scribe 2, IT                       7.14           6.27           0.91           0.76           0.14          -0.63   nearest: rule-written 0.5, code book 0.8, Naibbe cipher 0.8
+  V scribe 2, IT, no loops             6.89           6.05           0.92           0.65           0.13          -0.82   nearest: rule-written 0.7, code book 1.0, Naibbe cipher 1.0
+  V scribe 3, IT                       7.22           6.52           0.89           0.88           0.15          -0.01   nearest: rule-written 0.3*, code book 0.6*, Naibbe cipher 0.7
+  V scribe 3, IT, no loops             7.04           6.36           0.90           0.75           0.14          -0.45   nearest: rule-written 0.3*, code book 0.6*, Naibbe cipher 0.8
+
+=== words: known texts put in the right class 37/37; wrong: []
+                                 log2 kinds      used once              h     log2 order   log2 doubled
+    one word for one word             11.18           0.66           9.38          -0.72          -3.81   widest own distance 2.3
+    same, 4 spellings                 12.68           0.93          12.34          -7.97          -2.42   widest own distance 1.2
+    abbreviated                        9.80           0.28           8.50          -1.14          -1.10   widest own distance 2.0
+    Naibbe cipher                     11.33           0.61           9.69          -3.52          -1.36   widest own distance 0.4
+    self-copying program              11.31           0.64           9.74          -3.99           0.28   widest own distance 0.7
+    rule-written                      11.10           0.67           9.36          -7.97          -0.08   widest own distance 0.8
+    table-written                     11.51           0.71          10.19          -7.22          -0.00   widest own distance 1.5
+  V scribe 1, ZL                      11.21           0.69           9.38          -3.34           0.58   nearest: self-copying program 0.9, Naibbe cipher 1.4, one word for one word 3.3
+  V scribe 1, ZL, no loops            10.82           0.67           8.70          -3.28           0.79   nearest: self-copying program 1.3, Naibbe cipher 1.7, one word for one word 3.4
+  V scribe 2, ZL                      10.91           0.68           8.95          -2.78           0.75   nearest: self-copying program 1.4, Naibbe cipher 1.7, one word for one word 3.1
+  V scribe 2, ZL, no loops            10.55           0.65           8.32          -2.44           0.59   nearest: self-copying program 2.1, Naibbe cipher 2.2, one word for one word 3.1
+  V scribe 3, ZL                      11.24           0.69           9.58          -3.17           1.08   nearest: self-copying program 1.0, Naibbe cipher 1.6, one word for one word 3.4
+  V scribe 3, ZL, no loops            10.90           0.64           8.96          -2.78           0.98   nearest: self-copying program 1.4, Naibbe cipher 1.7, one word for one word 3.2
+  V scribe 1, IT                      11.23           0.69           9.43          -3.99           0.71   nearest: self-copying program 0.6*, Naibbe cipher 1.5, table-written 2.9
+  V scribe 1, IT, no loops            10.86           0.67           8.75          -3.69           0.86   nearest: self-copying program 1.2, Naibbe cipher 1.7, table-written 3.5
+  V scribe 2, IT                      10.93           0.68           8.98          -2.94           0.78   nearest: self-copying program 1.3, Naibbe cipher 1.7, one word for one word 3.2
+  V scribe 2, IT, no loops            10.57           0.65           8.33          -2.40           0.61   nearest: self-copying program 2.1, Naibbe cipher 2.2, one word for one word 3.1
+  V scribe 3, IT                      11.25           0.68           9.62          -3.29           1.09   nearest: self-copying program 0.9, Naibbe cipher 1.6, one word for one word 3.5
+  V scribe 3, IT, no loops            10.91           0.65           8.99          -3.04           0.99   nearest: self-copying program 1.3, Naibbe cipher 1.6, one word for one word 3.3
+chunks scribe 1, ZL ['y', 's', 'ol', 'daiin', 'o', 'e', 'k', 'd', 'Cy', 'Col', 'or', 'aiin', 'ot', 'ok', 'Cor', 't', 'qok', 'Co', 'dy', 'C', 'qot', 'qo', 'So', 'Cey', 'ar', 'S', 'Ty', 'yk', 'al', 'Sol', 'Se', 'eey', 'yt', 'Sy', 'T', 'Ce', 'od', 'r', 'Cok', 'l', 'dain', 'dal', 'Sor', 'dar', 'pC']
+chunks scribe 1, ZL, no loops ['k', 'ok', 'y', 's', 'ol', 'Col', 'daiin', 'e', 'Cy', 'd', 'Cor', 'o', 'qok', 'Co', 'aiin', 'or', 'yk', 'dy', 'Cey', 'C', 'Ky', 'qo', 'Cok', 'al', 'ar', 'Ce', 'od', 'r', 'K', 'l', 'dain', 'Kol', 'Ck', 'qokCy', 'dal', 'eey', 'dar', 'Cody', 'Ceey', 'Ceol', 'Caiin', 'am', 'Ceor', 'Ceo', 'Car']
+chunks scribe 2, ZL ['ol', 'Cedy', 'y', 'l', 's', 'or', 'd', 'Sedy', 'C', 'Ce', 'o', 'ar', 'aiin', 'dy', 't', 'Cey', 'al', 'Se', 'dar', 'r', 'qol', 'p', 'k', 'qokedy', 'daiin', 'S', 'dal', 'qokain', 'Cdy', 'e', 'Sey', 'qokeedy', 'qokal', 'qot', 'qok', 'Cy', 'ody', 'ok', 'qokaiin', 'qo', 'am', 'ot', 'ain', 'kedy', 'ky']
+chunks scribe 2, ZL, no loops ['ol', 'Cedy', 'y', 'l', 'k', 'C', 'or', 's', 'Cey', 'd', 'dy', 'o', 'qokedy', 'ar', 'Ce', 'r', 'dar', 'qokain', 'qokeedy', 'qol', 'ok', 'daiin', 'aiin', 'dal', 'qok', 'al', 'qokal', 'Cy', 'CKy', 'kedy', 'Cdy', 'Ceey', 'e', 'Ceol', 'qokaiin', 'okedy', 'kar', 'ody', 'Ceedy', 'qoky', 'CeKy', 'okal', 'okar', 'kain', 'ky']
+chunks scribe 3, ZL ['y', 'ol', 'C', 'o', 'ar', 'l', 'al', 'aiin', 'or', 's', 'Cedy', 'Ce', 't', 'S', 'e', 'd', 'daiin', 'qok', 'Cey', 'Se', 'qo', 'k', 'am', 'qot', 'dar', 'ain', 'ok', 'air', 'Sedy', 'ot', 'r', 'qokeey', 'dal', 'Cdy', 'qokeedy', 'Cy', 'dain', 'dy', 'Sey', 'p', 'okeey', 'qokaiin', 'olk', 'Ceey', 'lk']
+chunks scribe 3, ZL, no loops ['k', 'ol', 'Cedy', 'al', 'y', 'l', 'C', 's', 'ok', 'Ce', 'ar', 'Cey', 'or', 'aiin', 'o', 'qok', 'd', 'daiin', 'am', 'Cy', 'qokeey', 'okeey', 'Ceey', 'okaiin', 'e', 'Cdy', 'qokeedy', 'oke', 'ain', 'qokaiin', 'okal', 'r', 'okar', 'okain', 'Col', 'qo', 'dar', 'kar', 'kaiin', 'qokain', 'ky', 'Ceol', 'Cee', 'okeedy', 'okedy']
+chunks scribe 1, IT ['y', 's', 'ol', 'daiin', 'e', 'o', 'd', 'k', 'Cy', 'or', 'Col', 'aiin', 'ok', 'ot', 'Cor', 't', 'qok', 'Co', 'dy', 'C', 'qot', 'ar', 'qo', 'So', 'Cey', 'S', 'yk', 'al', 'T', 'yt', 'Se', 'Sol', 'od', 'eey', 'Ty', 'Sy', 'Ce', 'r', 'Cok', 'dal', 'dain', 'dar', 'pC', 'Sor', 'P']
+chunks scribe 1, IT, no loops ['k', 'ok', 'y', 's', 'ol', 'Col', 'e', 'daiin', 'Cy', 'qok', 'd', 'Cor', 'o', 'Co', 'aiin', 'yk', 'or', 'dy', 'Cey', 'Ky', 'C', 'qo', 'Cok', 'ar', 'al', 'Ce', 'eey', 'r', 'od', 'Ck', 'dal', 'dain', 'Kol', 'qokCy', 'dar', 'K', 'l', 'Cody', 'Ceol', 'Ceey', 'Ceor', 'Caiin', 'Car', 'Ceo', 'a']
+chunks scribe 2, IT ['ol', 'y', 'Cedy', 'l', 'or', 's', 'd', 'C', 'Sedy', 't', 'Ce', 'o', 'ar', 'dy', 'Cey', 'Se', 'S', 'aiin', 'e', 'r', 'dar', 'qol', 'p', 'qokedy', 'daiin', 'k', 'dal', 'qokain', 'Sey', 'Cdy', 'al', 'ot', 'qokeedy', 'qot', 'qokal', 'qok', 'Cy', 'ody', 'ok', 'qokaiin', 'qo', 'am', 'kedy', 'ain', 'qokeey']
+chunks scribe 2, IT, no loops ['ol', 'Cedy', 'y', 'l', 'k', 'C', 'or', 'Cey', 's', 'd', 'dy', 'qokedy', 'o', 'ar', 'r', 'dar', 'qol', 'qokain', 'qokeedy', 'qok', 'ok', 'daiin', 'dal', 'aiin', 'al', 'Cy', 'qokal', 'e', 'kedy', 'CKy', 'Cdy', 'Ce', 'Ceey', 'Ceol', 'qokaiin', 'okedy', 'okal', 'qoky', 'CeKy', 'Ceedy', 'kar', 'okar', 'ky', 'kain', 'qokeey']
+chunks scribe 3, IT ['ol', 'ar', 'C', 'al', 'y', 'aiin', 'l', 's', 'or', 'k', 'e', 'o', 'Ce', 'Cedy', 't', 'S', 'qot', 'daiin', 'eedy', 'd', 'Cey', 'ain', 'qok', 'eey', 'qo', 'Se', 'am', 'ot', 'ok', 'dar', 'Sedy', 'air', 'qokeey', 'Cdy', 'dal', 'r', 'olk', 'qokeedy', 'dain', 'dy', 'Cy', 'Sey', 'p', 'okeey', 'qokaiin']
+chunks scribe 3, IT, no loops ['k', 'ol', 'y', 'Cedy', 'ok', 'al', 'ar', 'l', 'or', 'Cey', 's', 'Ce', 'aiin', 'C', 'o', 'qok', 'd', 'daiin', 'am', 'air', 'qokeey', 'Cy', 'okeey', 'e', 'Ceey', 'qokeedy', 'okaiin', 'Cdy', 'ain', 'oke', 'okal', 'r', 'qokaiin', 'okain', 'Col', 'od', 'okar', 'qo', 'qokain', 'Cee', 'ke', 'kar', 'Ceol', 'dar', 'kaiin']

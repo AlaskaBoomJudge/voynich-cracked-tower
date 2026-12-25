@@ -1,0 +1,37 @@
+
+== guide LM: 9 books, 359,206 words | scribe 1 has 10481 words | commonest: et in est de cum ex ad quod uel si non ut per contra sunt eius a que etiam aqua hoc qui quia autem sit
+hidden herbarium_egerton747  94 words | same word in both halves 26% (luck 2, 99th 6) | of 24 agreed, 18 right
+hidden michael_scot_liber_i  91 words | same word in both halves 8% (luck 1, 99th 4) | of 7 agreed, 4 right
+hidden platearius_practica   94 words | same word in both halves 36% (luck 3, 99th 9) | of 34 agreed, 26 right
+hidden torrella_imaginibus_  85 words | same word in both halves 16% (luck 2, 99th 6) | of 14 agreed, 12 right
+hidden bacon_secretum_secre  83 words | same word in both halves 25% (luck 3, 99th 7) | of 21 agreed, 15 right
+same, scribe 1 size          82 words | same word in both halves 22% (luck 2, 99th 6) | of 18 agreed, 13 right
+Voynich ZL 23                100 words | same word in both halves 1% (luck 1, 99th 4)
+Voynich IT 23                98 words | same word in both halves 1% (luck 1, 99th 3)
+Voynich ZL scribe 1          90 words | same word in both halves 4% (luck 1, 99th 4)
+Voynich IT scribe 1          87 words | same word in both halves 2% (luck 1, 99th 3)
+wrong: castilian chirino     97 words | same word in both halves 11% (luck 1, 99th 4)
+wrong: italianmed crescenzi  98 words | same word in both halves 12% (luck 2, 99th 5)
+wrong: German gospels        99 words | same word in both halves 8% (luck 1, 99th 4)
+seam book 1 (ZL)             102 words | same word in both halves 1% (luck 1, 99th 4)
+seam book 2 (ZL)             103 words | same word in both halves 3% (luck 1, 99th 3)
+seam book 1 (IT)             101 words | same word in both halves 0% (luck 1, 99th 4)
+self-copying 1               86 words | same word in both halves 1% (luck 0, 99th 2)
+self-copying 2               100 words | same word in both halves 3% (luck 1, 99th 3)
+
+== guide IT: 17 books, 193,866 words | scribe 1 has 10481 words | commonest: e di et che la de a in per si lo se con le poi il non o del una d bene quando li sia
+hidden crescenzi_libro_sest  98 words | same word in both halves 21% (luck 2, 99th 6) | of 21 agreed, 17 right
+hidden libro_dei_colori_sec  98 words | same word in both halves 42% (luck 4, 99th 9) | of 41 agreed, 25 right
+same, scribe 1 size          89 words | same word in both halves 20% (luck 2, 99th 7) | of 18 agreed, 14 right
+Voynich ZL 23                100 words | same word in both halves 0% (luck 1, 99th 3)
+Voynich IT 23                98 words | same word in both halves 2% (luck 1, 99th 2)
+Voynich ZL scribe 1          90 words | same word in both halves 1% (luck 0, 99th 2)
+Voynich IT scribe 1          87 words | same word in both halves 0% (luck 1, 99th 3)
+wrong: latin herbarium       94 words | same word in both halves 17% (luck 2, 99th 5)
+wrong: castilian chirino     97 words | same word in both halves 24% (luck 3, 99th 6)
+wrong: German gospels        99 words | same word in both halves 9% (luck 1, 99th 4)
+seam book 1 (ZL)             102 words | same word in both halves 0% (luck 1, 99th 4)
+seam book 2 (ZL)             103 words | same word in both halves 5% (luck 1, 99th 4)
+seam book 1 (IT)             101 words | same word in both halves 2% (luck 1, 99th 4)
+self-copying 1               86 words | same word in both halves 0% (luck 1, 99th 2)
+self-copying 2               100 words | same word in both halves 2% (luck 1, 99th 4)

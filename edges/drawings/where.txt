@@ -1,0 +1,5 @@
+straight on, real words    of 200: main <= .46: 0, main >= .46: 200, raw <= .46: 0, raw >= .46: 200, off <= .44: 3
+straight on, handy stops   of 200: main <= .46: 0, main >= .46: 200, raw <= .46: 0, raw >= .46: 200, off <= .44: 7
+carries on, repainted      of 200: main <= .46: 0, main >= .46: 200, raw <= .46: 190, raw >= .46: 10, off <= .44: 0
+half forgets               of 200: main <= .46: 20, main >= .46: 180, raw <= .46: 196, raw >= .46: 4, off <= .44: 19
+pen habit                  of 200: main <= .46: 187, main >= .46: 13, raw <= .46: 200, raw >= .46: 0, off <= .44: 186

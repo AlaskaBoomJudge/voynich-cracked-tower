@@ -1,0 +1,45 @@
+ZL 490 mean spaces 7.39
+ none    top1 0.145 top2 0.289 bits 0.000 halves 0.141 0.147
+ P       top1 0.238 top2 0.497 bits 0.364 halves 0.246 0.231
+ E       top1 0.236 top2 0.435 bits 0.146 halves 0.236 0.236
+ S       top1 0.318 top2 0.523 bits 0.347 halves 0.309 0.324
+ ES      top1 0.391 top2 0.621 bits 0.507 halves 0.377 0.402
+ ESC     top1 0.367 top2 0.595 bits 0.481 halves 0.372 0.363
+ ESCW    top1 0.494 top2 0.696 bits 0.811 halves 0.502 0.488
+ PESCW   top1 0.541 top2 0.743 bits 1.044 halves 0.555 0.530
+IT 508 mean spaces 7.57
+ none    top1 0.143 top2 0.286 bits 0.000 halves 0.136 0.148
+ P       top1 0.293 top2 0.499 bits 0.358 halves 0.298 0.289
+ E       top1 0.252 top2 0.436 bits 0.172 halves 0.231 0.270
+ S       top1 0.320 top2 0.512 bits 0.328 halves 0.302 0.334
+ ES      top1 0.379 top2 0.603 bits 0.525 halves 0.343 0.408
+ ESC     top1 0.351 top2 0.577 bits 0.497 halves 0.326 0.372
+ ESCW    top1 0.468 top2 0.675 bits 0.798 halves 0.455 0.478
+ PESCW   top1 0.531 top2 0.732 bits 1.011 halves 0.537 0.527
+RF 509 mean spaces 7.22
+ none    top1 0.149 top2 0.297 bits 0.000 halves 0.145 0.152
+ P       top1 0.293 top2 0.505 bits 0.352 halves 0.312 0.278
+ E       top1 0.256 top2 0.452 bits 0.159 halves 0.251 0.260
+ S       top1 0.327 top2 0.536 bits 0.338 halves 0.314 0.337
+ ES      top1 0.395 top2 0.626 bits 0.515 halves 0.373 0.411
+ ESC     top1 0.370 top2 0.602 bits 0.490 halves 0.382 0.361
+ ESCW    top1 0.475 top2 0.699 bits 0.763 halves 0.495 0.460
+ PESCW   top1 0.527 top2 0.739 bits 1.001 halves 0.528 0.526
+joined 489 mean spaces 6.86
+ none    top1 0.157 top2 0.313 bits 0.000 halves 0.153 0.159
+ P       top1 0.268 top2 0.544 bits 0.318 halves 0.282 0.257
+ E       top1 0.263 top2 0.449 bits 0.135 halves 0.264 0.263
+ S       top1 0.340 top2 0.547 bits 0.329 halves 0.332 0.346
+ ES      top1 0.410 top2 0.634 bits 0.477 halves 0.394 0.423
+ ESC     top1 0.382 top2 0.616 bits 0.447 halves 0.389 0.377
+ ESCW    top1 0.493 top2 0.714 bits 0.773 halves 0.512 0.479
+ PESCW   top1 0.540 top2 0.748 bits 0.973 halves 0.574 0.514
+interior only 403 mean spaces 5.80
+ none    top1 0.187 top2 0.374 bits 0.000 halves 0.180 0.192
+ P       top1 0.285 top2 0.522 bits 0.196 halves 0.310 0.266
+ E       top1 0.277 top2 0.509 bits 0.115 halves 0.270 0.283
+ S       top1 0.387 top2 0.611 bits 0.335 halves 0.389 0.387
+ ES      top1 0.432 top2 0.677 bits 0.451 halves 0.429 0.435
+ ESC     top1 0.400 top2 0.672 bits 0.415 halves 0.418 0.387
+ ESCW    top1 0.552 top2 0.766 bits 0.756 halves 0.575 0.535
+ PESCW   top1 0.558 top2 0.764 bits 0.842 halves 0.580 0.541

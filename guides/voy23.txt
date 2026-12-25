@@ -1,0 +1,97 @@
+
+== guide Latin nature
+Voynich ZL scribes 23                  ruler -0.84 (gain -30, own 36 per 1000 pairs) | searches agree 0.34, halves agree 0.00
+Voynich IT scribes 23                  ruler -1.08 (gain -37, own 34 per 1000 pairs) | searches agree 0.27, halves agree 0.01
+seam book 1 of scribes 23              ruler -33.55 (gain -49, own 1 per 1000 pairs) | searches agree 0.26, halves agree 0.00
+seam book 2 of scribes 23              ruler +11.00 (gain -46, own -4 per 1000 pairs) | searches agree 0.26, halves agree 0.01
+seam book 3 of scribes 23              ruler +8.70 (gain -43, own -5 per 1000 pairs) | searches agree 0.27, halves agree 0.00
+self-copying 1                         ruler -34.05 (gain -58, own 2 per 1000 pairs) | searches agree 0.28, halves agree 0.01
+self-copying 2                         ruler -3.53 (gain -39, own 11 per 1000 pairs) | searches agree 0.26, halves agree 0.02
+Naibbe cipher                          ruler -176.29 (gain -54, own 0 per 1000 pairs) | searches agree 0.26, halves agree 0.01
+Voynich ZL, words shuffled in pages    ruler +2.61 (gain -54, own -21 per 1000 pairs) | searches agree 0.26, halves agree 0.01
+
+== guide Latin Bible
+Voynich ZL scribes 23                  ruler -1.18 (gain -42, own 36 per 1000 pairs) | searches agree 0.29, halves agree 0.00
+Voynich IT scribes 23                  ruler -1.73 (gain -59, own 34 per 1000 pairs) | searches agree 0.30, halves agree 0.02
+seam book 1 of scribes 23              ruler -36.64 (gain -54, own 1 per 1000 pairs) | searches agree 0.26, halves agree 0.01
+seam book 2 of scribes 23              ruler +15.81 (gain -66, own -4 per 1000 pairs) | searches agree 0.28, halves agree 0.01
+seam book 3 of scribes 23              ruler +11.20 (gain -56, own -5 per 1000 pairs) | searches agree 0.26, halves agree 0.00
+self-copying 1                         ruler -39.08 (gain -67, own 2 per 1000 pairs) | searches agree 0.27, halves agree 0.00
+self-copying 2                         ruler -4.08 (gain -45, own 11 per 1000 pairs) | searches agree 0.25, halves agree 0.02
+Naibbe cipher                          ruler -221.18 (gain -67, own 0 per 1000 pairs) | searches agree 0.27, halves agree 0.01
+Voynich ZL, words shuffled in pages    ruler +3.01 (gain -63, own -21 per 1000 pairs) | searches agree 0.26, halves agree 0.01
+
+== guide Italian Bible
+Voynich ZL scribes 23                  ruler -1.46 (gain -52, own 36 per 1000 pairs) | searches agree 0.27, halves agree 0.03
+Voynich IT scribes 23                  ruler -1.54 (gain -53, own 34 per 1000 pairs) | searches agree 0.27, halves agree 0.00
+seam book 1 of scribes 23              ruler -47.23 (gain -69, own 1 per 1000 pairs) | searches agree 0.26, halves agree 0.00
+seam book 2 of scribes 23              ruler +18.19 (gain -76, own -4 per 1000 pairs) | searches agree 0.26, halves agree 0.00
+seam book 3 of scribes 23              ruler +11.93 (gain -59, own -5 per 1000 pairs) | searches agree 0.27, halves agree 0.01
+self-copying 1                         ruler -61.84 (gain -106, own 2 per 1000 pairs) | searches agree 0.27, halves agree 0.01
+self-copying 2                         ruler -5.27 (gain -58, own 11 per 1000 pairs) | searches agree 0.28, halves agree 0.04
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\connection.py", line 1167, in rebuild_pipe_connection
+    handle = dh.detach()
+             ^^^^^^^^^^^
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\connection.py", line 1167, in rebuild_pipe_connection
+    handle = dh.detach()
+             ^^^^^^^^^^^
+  File "PROJECT\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied

@@ -1,0 +1,14 @@
+shared words, hidden each time, % of hidden words found first try
+Latin herbal / Latin medicine                80 20 {'map': 53, 'frequency': 13, 'map top5': 81}
+Latin stars / Latin medicine                 80 20 {'map': 37, 'frequency': 13, 'map top5': 73}
+Latin herbal / Latin stars                   80 20 {'map': 42, 'frequency': 15, 'map top5': 68}
+Castilian stones / medicine                  80 20 {'map': 50, 'frequency': 18, 'map top5': 83}
+Castilian stars / medicine                   68 17 {'map': 39, 'frequency': 7, 'map top5': 78}
+Latin, words shuffled inside pages           80 20 {'map': 4, 'frequency': 13, 'map top5': 18}
+Voynich A (scribe 1) / B (scribes 2+3)       80 20 {'map': 25, 'frequency': 8, 'map top5': 59}
+  same, shuffled inside pages                80 20 {'map': 7, 'frequency': 6, 'map top5': 32}
+  same, dealt over whole book                80 20 {'map': 4, 'frequency': 9, 'map top5': 21}
+Voynich B scribe 2 / B scribe 3              80 20 {'map': 37, 'frequency': 12, 'map top5': 75}
+  same, shuffled inside pages                80 20 {'map': 7, 'frequency': 13, 'map top5': 28}
+Voynich A even / odd pages                   80 20 {'map': 23, 'frequency': 20, 'map top5': 57}
+  same, shuffled inside pages                80 20 {'map': 4, 'frequency': 19, 'map top5': 28}

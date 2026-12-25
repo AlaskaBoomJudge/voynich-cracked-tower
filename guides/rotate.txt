@@ -1,0 +1,27 @@
+text | fit | blob's fit | fit minus blob, mean over guides (lowest, highest) | by guide
+Columella (Latin farming)    0.653 | 0.620 | +0.033 (+0.019, +0.052) | Lat +0.035 Ita +0.019 Ger +0.020 Eng +0.024 Hun +0.026 Fin +0.052 Tur +0.048 Kor +0.042 | right words 1 of 43
+Livy (Latin history)         0.645 | 0.622 | +0.023 (+0.007, +0.037) | Lat +0.011 Ita +0.007 Ger +0.010 Eng +0.035 Hun +0.026 Fin +0.037 Tur +0.034 Kor +0.026 | right words 1 of 45
+Latin gospels                0.650 | 0.624 | +0.027 (+0.012, +0.042) | Lat +0.012 Ita +0.022 Ger +0.018 Eng +0.034 Hun +0.031 Fin +0.042 Tur +0.025 Kor +0.031 | right words 2 of 64
+Italian gospels              0.667 | 0.622 | +0.044 (+0.035, +0.062) | Lat +0.035 Ger +0.044 Eng +0.042 Hun +0.042 Fin +0.062 Tur +0.044 Kor +0.042
+Spanish gospels              0.667 | 0.624 | +0.043 (+0.032, +0.056) | Lat +0.056 Ita +0.036 Ger +0.042 Eng +0.032 Hun +0.053 Fin +0.044 Tur +0.038 Kor +0.041
+German gospels               0.656 | 0.621 | +0.035 (+0.023, +0.071) | Lat +0.023 Ita +0.026 Eng +0.028 Hun +0.036 Fin +0.071 Tur +0.027 Kor +0.034
+English gospels              0.651 | 0.621 | +0.029 (+0.021, +0.055) | Lat +0.023 Ita +0.055 Ger +0.023 Hun +0.027 Fin +0.034 Tur +0.021 Kor +0.021
+Hungarian gospels            0.663 | 0.625 | +0.038 (+0.027, +0.049) | Lat +0.027 Ita +0.027 Ger +0.035 Eng +0.039 Fin +0.044 Tur +0.047 Kor +0.049
+Turkish gospels              0.650 | 0.623 | +0.027 (+0.010, +0.039) | Lat +0.010 Ita +0.039 Ger +0.032 Eng +0.025 Hun +0.022 Fin +0.035 Kor +0.024
+Korean gospels               0.657 | 0.621 | +0.036 (+0.027, +0.042) | Lat +0.041 Ita +0.028 Ger +0.040 Eng +0.042 Hun +0.035 Fin +0.038 Tur +0.027
+Columella, 2 spellings       0.639 | 0.622 | +0.017 (+0.008, +0.037) | Lat +0.014 Ita +0.008 Ger +0.014 Eng +0.009 Hun +0.014 Fin +0.020 Tur +0.037 Kor +0.019
+Voynich ZL 23                0.641 | 0.622 | +0.018 (+0.010, +0.023) | Lat +0.014 Ita +0.019 Ger +0.021 Eng +0.023 Hun +0.021 Fin +0.023 Tur +0.016 Kor +0.010
+Voynich IT 23                0.633 | 0.622 | +0.010 (+0.002, +0.022) | Lat +0.006 Ita +0.011 Ger +0.015 Eng +0.002 Hun +0.012 Fin +0.022 Tur +0.009 Kor +0.005
+Voynich ZL scribe 1          0.641 | 0.622 | +0.019 (+0.008, +0.027) | Lat +0.013 Ita +0.022 Ger +0.027 Eng +0.008 Hun +0.021 Fin +0.026 Tur +0.021 Kor +0.013
+seam book 1                  0.630 | 0.621 | +0.008 (+0.001, +0.020) | Lat +0.001 Ita +0.007 Ger +0.002 Eng +0.005 Hun +0.019 Fin +0.020 Tur +0.010 Kor +0.003
+seam book 2                  0.641 | 0.622 | +0.018 (+0.009, +0.030) | Lat +0.018 Ita +0.017 Ger +0.009 Eng +0.025 Hun +0.015 Fin +0.018 Tur +0.030 Kor +0.014
+seam book 3                  0.634 | 0.622 | +0.012 (+0.009, +0.020) | Lat +0.011 Ita +0.014 Ger +0.010 Eng +0.012 Hun +0.014 Fin +0.020 Tur +0.009 Kor +0.009
+self-copying 1               0.642 | 0.626 | +0.017 (+0.002, +0.029) | Lat +0.010 Ita +0.014 Ger +0.017 Eng +0.018 Hun +0.029 Fin +0.016 Tur +0.027 Kor +0.002
+self-copying 2               0.650 | 0.625 | +0.026 (+0.013, +0.034) | Lat +0.018 Ita +0.034 Ger +0.013 Eng +0.032 Hun +0.034 Fin +0.026 Tur +0.026 Kor +0.023
+Naibbe cipher                0.638 | 0.622 | +0.015 (-0.001, +0.033) | Lat -0.001 Ita +0.009 Ger +0.003 Eng +0.020 Hun +0.020 Fin +0.024 Tur +0.033 Kor +0.014
+Columella, words shuffled    0.637 | 0.622 | +0.015 (+0.002, +0.028) | Lat +0.007 Ita +0.015 Ger +0.002 Eng +0.017 Hun +0.012 Fin +0.024 Tur +0.028 Kor +0.015
+Voynich, words shuffled      0.627 | 0.621 | +0.006 (-0.001, +0.023) | Lat -0.000 Ita +0.000 Ger -0.000 Eng -0.001 Hun +0.008 Fin +0.008 Tur +0.010 Kor +0.023
+
+real	0m58.318s
+user	0m0.015s
+sys	0m0.015s

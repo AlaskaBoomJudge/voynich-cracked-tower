@@ -1,0 +1,84 @@
+egerton plain                  span       2000 ca K 310 free 0.015 | repeat z    5.1 | groups z 2/4/8:    2.3    2.2    2.9
+egerton plain                  span       2000 pe K 310 free 0.015 | repeat z   13.6 | groups z 2/4/8:    0.7    3.4    4.8
+egerton plain                  span       6000 ca K 310 free 0.025 | repeat z   15.6 | groups z 2/4/8:    6.9   12.0    6.3
+egerton plain                  span       6000 pe K 310 free 0.025 | repeat z   15.8 | groups z 2/4/8:    0.3    4.2    7.1
+egerton plain                  span 1000000000 ca K 310 free 0.043 | repeat z   25.3 | groups z 2/4/8:    9.8    9.8    9.0
+egerton plain                  span 1000000000 pe K 310 free 0.043 | repeat z   36.5 | groups z 2/4/8:    2.2    6.5   11.8
+egerton 1form                  span       2000 ca K 310 free 0.112 | repeat z   43.5 | groups z 2/4/8:   -0.3    4.0    6.8
+egerton 1form                  span       2000 pe K 310 free 0.112 | repeat z   61.7 | groups z 2/4/8:   13.5   17.4   15.2
+egerton 1form                  span       6000 ca K 310 free 0.145 | repeat z   59.4 | groups z 2/4/8:    3.4    8.9   13.4
+egerton 1form                  span       6000 pe K 310 free 0.145 | repeat z   72.5 | groups z 2/4/8:   13.5   21.8   12.4
+egerton 1form                  span 1000000000 ca K 310 free 0.176 | repeat z   65.0 | groups z 2/4/8:    7.3    9.6   20.7
+egerton 1form                  span 1000000000 pe K 310 free 0.176 | repeat z   82.1 | groups z 2/4/8:   18.3   28.8   21.1
+egerton 3twins                 span       2000 ca K 277 free 0.050 | repeat z    9.6 | groups z 2/4/8:    2.0    3.6    5.2
+egerton 3twins                 span       2000 pe K 277 free 0.050 | repeat z    9.3 | groups z 2/4/8:    8.8    6.6    6.0
+egerton 3twins                 span       6000 ca K 277 free 0.069 | repeat z   15.3 | groups z 2/4/8:    4.0    6.1    6.3
+egerton 3twins                 span       6000 pe K 277 free 0.069 | repeat z   13.1 | groups z 2/4/8:   13.7   14.0   10.6
+egerton 3twins                 span 1000000000 ca K 277 free 0.088 | repeat z   24.2 | groups z 2/4/8:   15.2   14.6   15.1
+egerton 3twins                 span 1000000000 pe K 277 free 0.088 | repeat z   20.5 | groups z 2/4/8:   15.8   13.0   14.0
+egerton 7forms                 span       2000 ca K 261 free 0.048 | repeat z   23.4 | groups z 2/4/8:    1.3    2.4    5.5
+egerton 7forms                 span       2000 pe K 261 free 0.048 | repeat z   14.3 | groups z 2/4/8:    7.9    6.6    5.4
+egerton 7forms                 span       6000 ca K 261 free 0.061 | repeat z   29.5 | groups z 2/4/8:   10.4   12.1   10.8
+egerton 7forms                 span       6000 pe K 261 free 0.061 | repeat z   21.4 | groups z 2/4/8:    9.8   11.1    7.9
+egerton 7forms                 span 1000000000 ca K 261 free 0.074 | repeat z   34.7 | groups z 2/4/8:   26.6   22.8   20.1
+egerton 7forms                 span 1000000000 pe K 261 free 0.074 | repeat z   25.6 | groups z 2/4/8:   17.6   13.6    9.5
+egerton plain, near-swapped    span       2000 ca K 310 free 0.015 | repeat z    5.2 | groups z 2/4/8:    2.0    1.0    2.2
+egerton plain, near-swapped    span       2000 pe K 310 free 0.015 | repeat z   10.1 | groups z 2/4/8:    0.1    1.2    2.3
+egerton plain, near-swapped    span       6000 ca K 310 free 0.025 | repeat z   12.1 | groups z 2/4/8:    2.8    5.7    4.2
+egerton plain, near-swapped    span       6000 pe K 310 free 0.025 | repeat z   14.4 | groups z 2/4/8:    2.6    2.6    4.5
+egerton plain, near-swapped    span 1000000000 ca K 310 free 0.044 | repeat z   22.9 | groups z 2/4/8:    3.0    3.8    6.5
+egerton plain, near-swapped    span 1000000000 pe K 310 free 0.044 | repeat z   30.0 | groups z 2/4/8:    4.3    6.7    9.7
+egerton 1form, near-swapped    span       2000 ca K 310 free 0.115 | repeat z   14.5 | groups z 2/4/8:   -0.9   -0.2    0.2
+egerton 1form, near-swapped    span       2000 pe K 310 free 0.115 | repeat z   19.8 | groups z 2/4/8:    5.5    4.9    4.9
+egerton 1form, near-swapped    span       6000 ca K 310 free 0.148 | repeat z   27.2 | groups z 2/4/8:    1.8    1.3    4.2
+egerton 1form, near-swapped    span       6000 pe K 310 free 0.148 | repeat z   35.5 | groups z 2/4/8:    5.9    6.9    6.1
+egerton 1form, near-swapped    span 1000000000 ca K 310 free 0.179 | repeat z   31.1 | groups z 2/4/8:    2.4    6.0   10.4
+egerton 1form, near-swapped    span 1000000000 pe K 310 free 0.179 | repeat z   37.4 | groups z 2/4/8:    9.8   11.5   10.8
+dutch plain                    span       2000 ca K 265 free 0.013 | repeat z    4.1 | groups z 2/4/8:    1.9    4.5    2.8
+dutch plain                    span       2000 pe K 265 free 0.013 | repeat z    7.0 | groups z 2/4/8:    3.1    3.5    2.8
+dutch plain                    span       6000 ca K 265 free 0.025 | repeat z    5.2 | groups z 2/4/8:    2.2    2.0    2.5
+dutch plain                    span       6000 pe K 265 free 0.025 | repeat z   12.0 | groups z 2/4/8:    3.3    4.5    2.6
+dutch plain                    span 1000000000 ca K 265 free 0.046 | repeat z    7.8 | groups z 2/4/8:    5.0    4.8    5.5
+dutch plain                    span 1000000000 pe K 265 free 0.046 | repeat z   16.9 | groups z 2/4/8:    7.2    4.7    5.3
+dutch 1form                    span       2000 ca K 265 free 0.145 | repeat z   23.9 | groups z 2/4/8:    4.6    7.7    9.2
+dutch 1form                    span       2000 pe K 265 free 0.145 | repeat z   24.7 | groups z 2/4/8:   15.0   21.6   15.2
+dutch 1form                    span       6000 ca K 265 free 0.185 | repeat z   29.5 | groups z 2/4/8:   10.2   13.0   21.3
+dutch 1form                    span       6000 pe K 265 free 0.185 | repeat z   41.4 | groups z 2/4/8:   15.7   23.4   18.4
+dutch 1form                    span 1000000000 ca K 265 free 0.227 | repeat z   44.6 | groups z 2/4/8:    7.7   12.1   22.7
+dutch 1form                    span 1000000000 pe K 265 free 0.227 | repeat z   43.1 | groups z 2/4/8:   21.9   38.5   26.4
+dutch 3twins                   span       2000 ca K 314 free 0.081 | repeat z    9.8 | groups z 2/4/8:    5.1    5.2    5.0
+dutch 3twins                   span       2000 pe K 314 free 0.081 | repeat z   12.9 | groups z 2/4/8:    9.9    6.1    9.2
+dutch 3twins                   span       6000 ca K 314 free 0.109 | repeat z   15.3 | groups z 2/4/8:    5.0    9.3    7.8
+dutch 3twins                   span       6000 pe K 314 free 0.109 | repeat z   15.8 | groups z 2/4/8:   10.4   10.5   10.9
+dutch 3twins                   span 1000000000 ca K 314 free 0.140 | repeat z   14.3 | groups z 2/4/8:    5.7    8.1    7.6
+dutch 3twins                   span 1000000000 pe K 314 free 0.140 | repeat z   22.1 | groups z 2/4/8:   14.8   15.3   12.9
+dutch 7forms                   span       2000 ca K 321 free 0.069 | repeat z   10.5 | groups z 2/4/8:    6.7    8.2    3.2
+dutch 7forms                   span       2000 pe K 321 free 0.069 | repeat z   14.4 | groups z 2/4/8:    1.6    4.5    7.2
+dutch 7forms                   span       6000 ca K 321 free 0.089 | repeat z   11.7 | groups z 2/4/8:    5.2    6.0    5.8
+dutch 7forms                   span       6000 pe K 321 free 0.089 | repeat z   19.2 | groups z 2/4/8:    3.7    5.4   10.0
+dutch 7forms                   span 1000000000 ca K 321 free 0.110 | repeat z   15.8 | groups z 2/4/8:    2.7   10.0    7.6
+dutch 7forms                   span 1000000000 pe K 321 free 0.110 | repeat z   18.9 | groups z 2/4/8:    4.1    5.5    7.6
+dutch plain, near-swapped      span       2000 ca K 264 free 0.013 | repeat z    4.7 | groups z 2/4/8:    3.5    3.2    2.5
+dutch plain, near-swapped      span       2000 pe K 264 free 0.013 | repeat z    5.4 | groups z 2/4/8:    1.4    1.3    0.7
+dutch plain, near-swapped      span       6000 ca K 264 free 0.025 | repeat z    4.8 | groups z 2/4/8:    0.6    1.9    4.4
+dutch plain, near-swapped      span       6000 pe K 264 free 0.025 | repeat z   11.3 | groups z 2/4/8:    2.7    4.3    4.5
+dutch plain, near-swapped      span 1000000000 ca K 264 free 0.046 | repeat z    9.0 | groups z 2/4/8:    1.8    1.5    3.4
+dutch plain, near-swapped      span 1000000000 pe K 264 free 0.046 | repeat z   14.7 | groups z 2/4/8:    6.6    7.2    7.1
+dutch 1form, near-swapped      span       2000 ca K 264 free 0.146 | repeat z    8.0 | groups z 2/4/8:   -0.4    0.4    3.8
+dutch 1form, near-swapped      span       2000 pe K 264 free 0.146 | repeat z   10.0 | groups z 2/4/8:    8.2    4.7    2.4
+dutch 1form, near-swapped      span       6000 ca K 264 free 0.187 | repeat z   13.4 | groups z 2/4/8:    1.6    1.9    3.9
+dutch 1form, near-swapped      span       6000 pe K 264 free 0.187 | repeat z   16.2 | groups z 2/4/8:   12.0    8.1    6.1
+dutch 1form, near-swapped      span 1000000000 ca K 264 free 0.228 | repeat z   15.9 | groups z 2/4/8:    1.5    5.4   10.4
+dutch 1form, near-swapped      span 1000000000 pe K 264 free 0.228 | repeat z   19.4 | groups z 2/4/8:   18.5   12.9   11.0
+dutch 7f shuffled              span       2000 ca K 347 free 0.081 | repeat z    1.4 | groups z 2/4/8:   -0.7   -0.2   -1.7
+dutch 7f shuffled              span       2000 pe K 347 free 0.081 | repeat z    1.5 | groups z 2/4/8:    1.2    2.2   -0.2
+dutch 7f shuffled              span       6000 ca K 347 free 0.103 | repeat z    1.6 | groups z 2/4/8:   -1.2   -1.2   -0.9
+dutch 7f shuffled              span       6000 pe K 347 free 0.103 | repeat z    2.2 | groups z 2/4/8:    1.2    1.1    1.5
+dutch 7f shuffled              span 1000000000 ca K 347 free 0.124 | repeat z    1.5 | groups z 2/4/8:    0.3   -0.5   -1.5
+dutch 7f shuffled              span 1000000000 pe K 347 free 0.124 | repeat z    2.9 | groups z 2/4/8:    0.6    0.9    2.0
+seam ZL                        span       2000 ca K 335 free 0.216 | repeat z   -0.0 | groups z 2/4/8:   -1.7   -1.6   -0.6
+seam ZL                        span       2000 pe K 335 free 0.216 | repeat z   -1.0 | groups z 2/4/8:    0.7    0.5    0.1
+seam ZL                        span       6000 ca K 335 free 0.266 | repeat z    0.7 | groups z 2/4/8:   -0.8   -0.7   -0.4
+seam ZL                        span       6000 pe K 335 free 0.266 | repeat z   -1.2 | groups z 2/4/8:    1.2   -0.0    0.5
+seam ZL                        span 1000000000 ca K 335 free 0.311 | repeat z    0.2 | groups z 2/4/8:   -1.2   -0.3    0.3
+seam ZL                        span 1000000000 pe K 335 free 0.311 | repeat z   -1.1 | groups z 2/4/8:    1.6    0.1   -0.4

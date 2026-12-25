@@ -1,0 +1,66 @@
+ZL join False
+alternating families windows 572 guaranteed fixed by counts 79
+uniform ABAB, repeated tall, repeated bench
+actual 214 mean 199.2 95% 180 218 p+ 0.0706
+actual 375 mean 353.7 95% 335 372 p+ 0.0150
+actual 325 mean 326.0 95% 307 345 p+ 0.5532
+position ABAB, repeated tall, repeated bench
+actual 214 mean 200.2 95% 181 219 p+ 0.0802
+actual 375 mean 359.4 95% 341 378 p+ 0.0566
+actual 325 mean 324.7 95% 306 343 p+ 0.5080
+position+repeat ABAB, repeated tall, repeated bench
+actual 214 mean 206.4 95% 187 226 p+ 0.2316
+actual 375 mean 367.4 95% 349 385 p+ 0.2286
+actual 325 mean 326.6 95% 308 346 p+ 0.5842
+IT join False
+alternating families windows 593 guaranteed fixed by counts 78
+uniform ABAB, repeated tall, repeated bench
+actual 219 mean 205.1 95% 186 224 p+ 0.0938
+actual 387 mean 362.3 95% 343 382 p+ 0.0072
+actual 336 mean 337.4 95% 318 357 p+ 0.5718
+position ABAB, repeated tall, repeated bench
+actual 219 mean 207.9 95% 189 227 p+ 0.1420
+actual 387 mean 369.1 95% 350 389 p+ 0.0394
+actual 336 mean 337.4 95% 317 356 p+ 0.5832
+position+repeat ABAB, repeated tall, repeated bench
+actual 219 mean 211.8 95% 193 231 p+ 0.2558
+actual 387 mean 377.6 95% 358 396 p+ 0.1758
+actual 336 mean 335.4 95% 317 354 p+ 0.4960
+RF join False
+alternating families windows 590 guaranteed fixed by counts 76
+uniform ABAB, repeated tall, repeated bench
+actual 208 mean 197.9 95% 179 218 p+ 0.1672
+actual 377 mean 356.0 95% 337 376 p+ 0.0170
+actual 330 mean 334.1 95% 315 353 p+ 0.6774
+position ABAB, repeated tall, repeated bench
+actual 208 mean 200.1 95% 181 219 p+ 0.2216
+actual 377 mean 361.8 95% 343 381 p+ 0.0664
+actual 330 mean 333.4 95% 315 352 p+ 0.6622
+position+repeat ABAB, repeated tall, repeated bench
+actual 208 mean 206.7 95% 188 226 p+ 0.4622
+actual 377 mean 371.1 95% 352 390 p+ 0.2898
+actual 330 mean 334.8 95% 316 354 p+ 0.7032
+ZL join True
+alternating families windows 532 guaranteed fixed by counts 76
+uniform ABAB, repeated tall, repeated bench
+actual 193 mean 183.9 95% 165 202 p+ 0.1724
+actual 341 mean 324.3 95% 307 341 p+ 0.0304
+actual 303 mean 303.4 95% 286 322 p+ 0.5382
+position ABAB, repeated tall, repeated bench
+actual 193 mean 185.2 95% 168 203 p+ 0.2124
+actual 341 mean 329.6 95% 312 347 p+ 0.1098
+actual 303 mean 302.2 95% 285 320 p+ 0.4900
+position+repeat ABAB, repeated tall, repeated bench
+actual 193 mean 187.6 95% 170 205 p+ 0.2906
+actual 341 mean 334.7 95% 317 352 p+ 0.2600
+actual 303 mean 301.5 95% 285 319 p+ 0.4538
+ZL ('k', 't') pooled coefficients and both half estimates
+both [ 0.919 -0.034  0.     0.735 -0.     0.413 -0.211 -0.317  0.222  0.18 ]
+0 [ 0.986 -0.085 -0.109  0.945 -0.213  0.478 -0.238 -0.35   0.227  0.211]
+1 [ 0.762 -0.026  0.142  0.422  0.248  0.243 -0.187 -0.269  0.215  0.139]
+LOSO extra gain per mixed line 0.00979 0.00165 0.01767, positive sheets 30/50
+ZL ('ch', 'sh') pooled coefficients and both half estimates
+both [ 0.835  0.155 -0.052 -0.984 -0.055  0.43  -0.369  0.     0.193  0.079]
+0 [ 0.774  0.345  0.206 -0.928 -0.032  0.064 -0.224  0.     0.398  0.089]
+1 [ 0.82  -0.02  -0.336 -1.003  0.     0.562 -0.515  0.    -0.03   0.072]
+LOSO extra gain per mixed line 0.00021 -0.00591 0.00727, positive sheets 31/50

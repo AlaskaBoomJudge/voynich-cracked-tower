@@ -1,0 +1,865 @@
+reading,sample,panel,fold,reference,extended,hand,n,q_hits,base_loss,extended_loss,gain_bits,lo,hi,sheets,positive_sheets
+ZL,pair,slr,hand,base,base width,all,7588,543,2792.402,2747.611,44.79,12.579,80.013,50,29
+ZL,pair,slr,hand,base,base width,1,2590,160,867.323,870.541,-3.218,-17.982,13.623,27,10
+ZL,pair,slr,hand,base,base width,2,2208,144,763.288,736.762,26.526,13.881,41.588,11,10
+ZL,pair,slr,hand,base,base width,3,2540,223,1079.733,1059.887,19.846,0.745,38.314,8,6
+ZL,pair,slr,hand,base,base width,4,89,5,26.43,26.205,0.225,-0.055,0.506,2,1
+ZL,pair,slr,hand,base,base width,5,161,11,55.628,54.217,1.411,0.66,2.163,2,2
+ZL,pair,slr,hand,base,base count,all,7588,543,2792.402,2715.815,76.587,41.684,116.782,50,38
+ZL,pair,slr,hand,base,base count,1,2590,160,867.323,856.817,10.506,-1.424,23.629,27,16
+ZL,pair,slr,hand,base,base count,2,2208,144,763.288,729.583,33.705,19.57,51.264,11,11
+ZL,pair,slr,hand,base,base count,3,2540,223,1079.733,1050.281,29.452,4.435,53.76,8,7
+ZL,pair,slr,hand,base,base count,4,89,5,26.43,24.845,1.584,0.67,2.498,2,2
+ZL,pair,slr,hand,base,base count,5,161,11,55.628,54.289,1.339,0.867,1.81,2,2
+ZL,pair,slr,hand,base width,base count width,all,7588,543,2747.611,2725.728,21.883,6.796,38.18,50,34
+ZL,pair,slr,hand,base width,base count width,1,2590,160,870.541,861.805,8.737,0.482,16.853,27,17
+ZL,pair,slr,hand,base width,base count width,2,2208,144,736.762,731.621,5.14,-0.463,10.477,11,10
+ZL,pair,slr,hand,base width,base count width,3,2540,223,1059.887,1053.265,6.622,-3.985,18.221,8,4
+ZL,pair,slr,hand,base width,base count width,4,89,5,26.205,24.847,1.358,0.506,2.21,2,2
+ZL,pair,slr,hand,base width,base count width,5,161,11,54.217,54.191,0.026,-0.068,0.12,2,1
+ZL,pair,slr,hand,base count,base count width,all,7588,543,2715.815,2725.728,-9.914,-15.163,-4.985,50,16
+ZL,pair,slr,hand,base count,base count width,1,2590,160,856.817,861.805,-4.988,-8.078,-1.847,27,7
+ZL,pair,slr,hand,base count,base count width,2,2208,144,729.583,731.621,-2.039,-4.976,0.13,11,5
+ZL,pair,slr,hand,base count,base count width,3,2540,223,1050.281,1053.265,-2.984,-5.823,-0.187,8,2
+ZL,pair,slr,hand,base count,base count width,4,89,5,24.845,24.847,-0.001,-0.22,0.217,2,1
+ZL,pair,slr,hand,base count,base count width,5,161,11,54.289,54.191,0.099,-0.088,0.285,2,1
+ZL,pair,slr,hand,base count,base count first,all,7588,543,2715.815,2646.292,69.522,31.248,110.673,50,32
+ZL,pair,slr,hand,base count,base count first,1,2590,160,856.817,843.401,13.416,-7.394,34.813,27,15
+ZL,pair,slr,hand,base count,base count first,2,2208,144,729.583,700.95,28.633,8.885,52.029,11,9
+ZL,pair,slr,hand,base count,base count first,3,2540,223,1050.281,1018.005,32.275,16.172,48.959,8,7
+ZL,pair,slr,hand,base count,base count first,4,89,5,24.845,27.967,-3.122,-3.465,-2.779,2,0
+ZL,pair,slr,hand,base count,base count first,5,161,11,54.289,55.969,-1.68,-3.909,0.55,2,1
+ZL,pair,slr,hand,base count width,base count first width,all,7588,543,2725.728,2640.252,85.477,48.751,125.064,50,35
+ZL,pair,slr,hand,base count width,base count first width,1,2590,160,861.805,838.255,23.55,6.272,41.284,27,17
+ZL,pair,slr,hand,base count width,base count first width,2,2208,144,731.621,701.41,30.211,10.122,53.804,11,9
+ZL,pair,slr,hand,base count width,base count first width,3,2540,223,1053.265,1017.033,36.232,20.882,51.62,8,8
+ZL,pair,slr,hand,base count width,base count first width,4,89,5,24.847,27.949,-3.102,-3.551,-2.653,2,0
+ZL,pair,slr,hand,base count width,base count first width,5,161,11,54.191,55.605,-1.415,-3.723,0.893,2,1
+ZL,pair,slr,hand,base count first,base count first width,all,7588,543,2646.292,2640.252,6.041,-0.827,13.309,50,33
+ZL,pair,slr,hand,base count first,base count first width,1,2590,160,843.401,838.255,5.147,0.677,9.893,27,21
+ZL,pair,slr,hand,base count first,base count first width,2,2208,144,700.95,701.41,-0.46,-3.143,2.044,11,6
+ZL,pair,slr,hand,base count first,base count first width,3,2540,223,1018.005,1017.033,0.973,-3.339,5.748,8,3
+ZL,pair,slr,hand,base count first,base count first width,4,89,5,27.967,27.949,0.018,-0.094,0.131,2,1
+ZL,pair,slr,hand,base count first,base count first width,5,161,11,55.969,55.605,0.363,0.256,0.471,2,2
+ZL,pair,slr,hand,base count word,base count word width,all,7588,543,2713.064,2714.556,-1.492,-7.585,4.194,50,27
+ZL,pair,slr,hand,base count word,base count word width,1,2590,160,870.44,869.496,0.944,-1.991,3.916,27,15
+ZL,pair,slr,hand,base count word,base count word width,2,2208,144,710.98,711.396,-0.416,-2.917,1.635,11,6
+ZL,pair,slr,hand,base count word,base count word width,3,2540,223,1049.549,1051.714,-2.166,-6.496,1.934,8,3
+ZL,pair,slr,hand,base count word,base count word width,4,89,5,28.107,28.16,-0.053,-0.396,0.29,2,1
+ZL,pair,slr,hand,base count word,base count word width,5,161,11,53.989,53.79,0.199,0.114,0.285,2,2
+ZL,pair,start,hand,base,base width,all,5970,1410,4360.52,4356.187,4.333,-6.786,15.433,50,27
+ZL,pair,start,hand,base,base width,1,1896,225,1020.844,1015.336,5.508,-0.373,12.593,27,15
+ZL,pair,start,hand,base,base width,2,1806,599,1577.704,1580.856,-3.151,-10.767,4.338,11,5
+ZL,pair,start,hand,base,base width,3,2028,555,1618.055,1618.301,-0.246,-3.155,2.601,8,4
+ZL,pair,start,hand,base,base width,4,83,8,43.936,42.07,1.866,1.409,2.324,2,2
+ZL,pair,start,hand,base,base width,5,157,23,99.98,99.624,0.356,-0.118,0.831,2,1
+ZL,pair,start,hand,base,base first,all,5970,1410,4360.52,4249.638,110.882,70.906,157.658,50,39
+ZL,pair,start,hand,base,base first,1,1896,225,1020.844,987.907,32.937,21.543,45.691,27,22
+ZL,pair,start,hand,base,base first,2,1806,599,1577.704,1534.105,43.6,15.817,72.748,11,8
+ZL,pair,start,hand,base,base first,3,2028,555,1618.055,1585.462,32.593,8.384,55.829,8,7
+ZL,pair,start,hand,base,base first,4,83,8,43.936,45.126,-1.19,-1.501,-0.878,2,0
+ZL,pair,start,hand,base,base first,5,157,23,99.98,97.038,2.941,2.334,3.548,2,2
+ZL,pair,start,hand,base width,base first width,all,5970,1410,4356.187,4239.741,116.445,75.18,164.332,50,40
+ZL,pair,start,hand,base width,base first width,1,1896,225,1015.336,982.323,33.014,21.346,45.554,27,23
+ZL,pair,start,hand,base width,base first width,2,1806,599,1580.856,1534.501,46.354,17.194,76.332,11,8
+ZL,pair,start,hand,base width,base first width,3,2028,555,1618.301,1583.397,34.904,11.135,58.223,8,7
+ZL,pair,start,hand,base width,base first width,4,83,8,42.07,42.784,-0.714,-0.852,-0.577,2,0
+ZL,pair,start,hand,base width,base first width,5,157,23,99.624,96.736,2.887,2.292,3.482,2,2
+ZL,pair,start,hand,base first,base first width,all,5970,1410,4249.638,4239.741,9.897,-0.358,20.389,50,29
+ZL,pair,start,hand,base first,base first width,1,1896,225,987.907,982.323,5.584,0.238,11.327,27,17
+ZL,pair,start,hand,base first,base first width,2,1806,599,1534.105,1534.501,-0.397,-6.981,6.462,11,5
+ZL,pair,start,hand,base first,base first width,3,2028,555,1585.462,1583.397,2.065,-2.612,6.944,8,4
+ZL,pair,start,hand,base first,base first width,4,83,8,45.126,42.784,2.342,2.058,2.626,2,2
+ZL,pair,start,hand,base first,base first width,5,157,23,97.038,96.736,0.302,-0.161,0.764,2,1
+ZL,pair,slr,sheet,base,base width,all,7588,543,2790.933,2728.434,62.499,33.513,95.987,50,38
+ZL,pair,slr,sheet,base,base width,1,2590,160,856.611,845.265,11.346,2.052,22.781,27,18
+ZL,pair,slr,sheet,base,base width,2,2208,144,777.543,748.541,29.002,13.779,44.806,11,10
+ZL,pair,slr,sheet,base,base width,3,2540,223,1075.444,1055.459,19.985,0.14,39.232,8,6
+ZL,pair,slr,sheet,base,base width,4,89,5,25.655,24.396,1.259,1.255,1.262,2,2
+ZL,pair,slr,sheet,base,base width,5,161,11,55.679,54.773,0.906,0.263,1.549,2,2
+ZL,pair,slr,sheet,base,base count,all,7588,543,2790.933,2714.648,76.285,44.67,111.955,50,39
+ZL,pair,slr,sheet,base,base count,1,2590,160,856.611,841.317,15.294,5.179,26.611,27,17
+ZL,pair,slr,sheet,base,base count,2,2208,144,777.543,742.976,34.568,18.458,51.855,11,11
+ZL,pair,slr,sheet,base,base count,3,2540,223,1075.444,1051.38,24.064,3.059,43.506,8,7
+ZL,pair,slr,sheet,base,base count,4,89,5,25.655,24.49,1.165,0.406,1.925,2,2
+ZL,pair,slr,sheet,base,base count,5,161,11,55.679,54.486,1.194,0.254,2.134,2,2
+ZL,pair,slr,sheet,base width,base count width,all,7588,543,2728.434,2714.959,13.475,3.129,24.213,50,31
+ZL,pair,slr,sheet,base width,base count width,1,2590,160,845.265,840.115,5.15,-1.449,11.681,27,14
+ZL,pair,slr,sheet,base width,base count width,2,2208,144,748.541,743.341,5.2,0.929,9.762,11,9
+ZL,pair,slr,sheet,base width,base count width,3,2540,223,1055.459,1052.674,2.785,-3.928,9.554,8,5
+ZL,pair,slr,sheet,base width,base count width,4,89,5,24.396,24.112,0.284,-0.794,1.363,2,1
+ZL,pair,slr,sheet,base width,base count width,5,161,11,54.773,54.717,0.056,0.051,0.061,2,2
+ZL,pair,slr,sheet,base count,base count width,all,7588,543,2714.648,2714.959,-0.311,-4.716,3.973,50,22
+ZL,pair,slr,sheet,base count,base count width,1,2590,160,841.317,840.115,1.201,-1.275,3.886,27,12
+ZL,pair,slr,sheet,base count,base count width,2,2208,144,742.976,743.341,-0.365,-1.863,1.33,11,4
+ZL,pair,slr,sheet,base count,base count width,3,2540,223,1051.38,1052.674,-1.293,-4.079,1.474,8,3
+ZL,pair,slr,sheet,base count,base count width,4,89,5,24.49,24.112,0.378,0.063,0.693,2,2
+ZL,pair,slr,sheet,base count,base count width,5,161,11,54.486,54.717,-0.232,-0.524,0.06,2,1
+ZL,pair,slr,sheet,base count,base count first,all,7588,543,2714.648,2641.339,73.309,36.445,114.034,50,31
+ZL,pair,slr,sheet,base count,base count first,1,2590,160,841.317,825.564,15.752,-2.499,34.815,27,14
+ZL,pair,slr,sheet,base count,base count first,2,2208,144,742.976,711.475,31.501,8.952,57.989,11,8
+ZL,pair,slr,sheet,base count,base count first,3,2540,223,1051.38,1020.837,30.544,17.365,45.971,8,8
+ZL,pair,slr,sheet,base count,base count first,4,89,5,24.49,27.324,-2.834,-2.979,-2.689,2,0
+ZL,pair,slr,sheet,base count,base count first,5,161,11,54.486,56.14,-1.654,-4.543,1.235,2,1
+ZL,pair,slr,sheet,base count width,base count first width,all,7588,543,2714.959,2639.856,75.103,39.214,115.607,50,33
+ZL,pair,slr,sheet,base count width,base count first width,1,2590,160,840.115,822.787,17.328,-0.295,35.371,27,15
+ZL,pair,slr,sheet,base count width,base count first width,2,2208,144,743.341,711.335,32.006,10.047,57.711,11,9
+ZL,pair,slr,sheet,base count width,base count first width,3,2540,223,1052.674,1022.811,29.863,16.332,45.485,8,8
+ZL,pair,slr,sheet,base count width,base count first width,4,89,5,24.112,27.192,-3.08,-3.333,-2.827,2,0
+ZL,pair,slr,sheet,base count width,base count first width,5,161,11,54.717,55.731,-1.014,-3.446,1.418,2,1
+ZL,pair,slr,sheet,base count first,base count first width,all,7588,543,2641.339,2639.856,1.483,-2.415,5.604,50,29
+ZL,pair,slr,sheet,base count first,base count first width,1,2590,160,825.564,822.787,2.778,0.082,5.766,27,18
+ZL,pair,slr,sheet,base count first,base count first width,2,2208,144,711.475,711.335,0.14,-1.213,1.612,11,6
+ZL,pair,slr,sheet,base count first,base count first width,3,2540,223,1020.837,1022.811,-1.974,-3.68,-0.224,8,2
+ZL,pair,slr,sheet,base count first,base count first width,4,89,5,27.324,27.192,0.132,-0.075,0.338,2,1
+ZL,pair,slr,sheet,base count first,base count first width,5,161,11,56.14,55.731,0.409,0.244,0.574,2,2
+ZL,pair,slr,sheet,base count word,base count word width,all,7588,543,2674.698,2674.266,0.433,-3.135,4.061,50,21
+ZL,pair,slr,sheet,base count word,base count word width,1,2590,160,834.25,833.074,1.176,-0.65,3.262,27,12
+ZL,pair,slr,sheet,base count word,base count word width,2,2208,144,721.18,721.411,-0.231,-1.776,1.426,11,4
+ZL,pair,slr,sheet,base count word,base count word width,3,2540,223,1036.756,1038.002,-1.246,-3.271,1.012,8,2
+ZL,pair,slr,sheet,base count word,base count word width,4,89,5,27.965,27.44,0.525,-0.051,1.101,2,1
+ZL,pair,slr,sheet,base count word,base count word width,5,161,11,54.547,54.338,0.208,0.182,0.235,2,2
+ZL,pair,start,sheet,base,base width,all,5970,1410,4161.58,4156.452,5.127,-4.659,15.701,50,26
+ZL,pair,start,sheet,base,base width,1,1896,225,943.818,942.006,1.812,-2.579,8.241,27,12
+ZL,pair,start,sheet,base,base width,2,1806,599,1491.468,1494.227,-2.759,-7.938,2.03,11,6
+ZL,pair,start,sheet,base,base width,3,2028,555,1590.903,1588.292,2.611,-1.272,6.975,8,5
+ZL,pair,start,sheet,base,base width,4,83,8,39.201,37.934,1.268,-0.441,2.977,2,1
+ZL,pair,start,sheet,base,base width,5,157,23,96.19,93.994,2.196,0.382,4.01,2,2
+ZL,pair,start,sheet,base,base first,all,5970,1410,4161.58,4082.915,78.665,47.742,113.758,50,37
+ZL,pair,start,sheet,base,base first,1,1896,225,943.818,923.924,19.893,7.308,32.887,27,18
+ZL,pair,start,sheet,base,base first,2,1806,599,1491.468,1467.847,23.621,9.417,39.751,11,8
+ZL,pair,start,sheet,base,base first,3,2028,555,1590.903,1560.775,30.128,7.434,50.422,8,7
+ZL,pair,start,sheet,base,base first,4,83,8,39.201,37.721,1.481,0.102,2.859,2,2
+ZL,pair,start,sheet,base,base first,5,157,23,96.19,92.648,3.542,1.799,5.285,2,2
+ZL,pair,start,sheet,base width,base first width,all,5970,1410,4156.452,4080.116,76.336,45.655,110.03,50,37
+ZL,pair,start,sheet,base width,base first width,1,1896,225,942.006,922.38,19.626,6.433,33.017,27,18
+ZL,pair,start,sheet,base width,base first width,2,1806,599,1494.227,1469.747,24.48,10.48,40.272,11,8
+ZL,pair,start,sheet,base width,base first width,3,2028,555,1588.292,1559.858,28.434,6.375,48.505,8,7
+ZL,pair,start,sheet,base width,base first width,4,83,8,37.934,37.022,0.912,0.176,1.647,2,2
+ZL,pair,start,sheet,base width,base first width,5,157,23,93.994,91.109,2.884,1.942,3.826,2,2
+ZL,pair,start,sheet,base first,base first width,all,5970,1410,4082.915,4080.116,2.798,-4.857,10.511,50,27
+ZL,pair,start,sheet,base first,base first width,1,1896,225,923.924,922.38,1.544,-2.498,6.801,27,13
+ZL,pair,start,sheet,base first,base first width,2,1806,599,1467.847,1469.747,-1.9,-6.359,2.155,11,6
+ZL,pair,start,sheet,base first,base first width,3,2028,555,1560.775,1559.858,0.917,-2.158,4.104,8,5
+ZL,pair,start,sheet,base first,base first width,4,83,8,37.721,37.022,0.699,-0.366,1.764,2,1
+ZL,pair,start,sheet,base first,base first width,5,157,23,92.648,91.109,1.538,0.525,2.551,2,2
+ZL,strict,slr,hand,base,base width,all,7313,518,2666.409,2626.179,40.23,8.963,74.184,50,28
+ZL,strict,slr,hand,base,base width,1,2457,147,802.912,807.399,-4.487,-18.572,11.412,27,8
+ZL,strict,slr,hand,base,base width,2,2147,138,731.65,706.305,25.345,13.035,40.508,11,10
+ZL,strict,slr,hand,base,base width,3,2474,217,1051.303,1033.541,17.762,-1.554,36.001,8,6
+ZL,strict,slr,hand,base,base width,4,82,5,25.755,25.308,0.447,0.242,0.651,2,2
+ZL,strict,slr,hand,base,base width,5,153,11,54.79,53.626,1.164,0.535,1.793,2,2
+ZL,strict,slr,hand,base,base count,all,7313,518,2666.409,2597.822,68.587,34.269,107.736,50,38
+ZL,strict,slr,hand,base,base count,1,2457,147,802.912,794.831,8.08,-2.429,19.807,27,16
+ZL,strict,slr,hand,base,base count,2,2147,138,731.65,700.443,31.207,17.29,48.36,11,11
+ZL,strict,slr,hand,base,base count,3,2474,217,1051.303,1024.715,26.588,0.652,51.046,8,7
+ZL,strict,slr,hand,base,base count,4,82,5,25.755,24.261,1.494,0.602,2.386,2,2
+ZL,strict,slr,hand,base,base count,5,153,11,54.79,53.572,1.218,0.659,1.777,2,2
+ZL,strict,slr,hand,base width,base count width,all,7313,518,2626.179,2608.831,17.348,2.895,32.735,50,35
+ZL,strict,slr,hand,base width,base count width,1,2457,147,807.399,800.594,6.805,-1.839,14.91,27,17
+ZL,strict,slr,hand,base width,base count width,2,2147,138,706.305,702.915,3.39,-1.472,8.126,11,9
+ZL,strict,slr,hand,base width,base count width,3,2474,217,1033.541,1027.568,5.973,-4.218,16.831,8,5
+ZL,strict,slr,hand,base width,base count width,4,82,5,25.308,24.306,1.002,0.067,1.937,2,2
+ZL,strict,slr,hand,base width,base count width,5,153,11,53.626,53.448,0.178,0.123,0.234,2,2
+ZL,strict,slr,hand,base count,base count width,all,7313,518,2597.822,2608.831,-11.008,-16.359,-6.183,50,13
+ZL,strict,slr,hand,base count,base count width,1,2457,147,794.831,800.594,-5.762,-8.496,-2.919,27,5
+ZL,strict,slr,hand,base count,base count width,2,2147,138,700.443,702.915,-2.472,-5.707,-0.049,11,3
+ZL,strict,slr,hand,base count,base count width,3,2474,217,1024.715,1027.568,-2.853,-5.713,-0.295,8,3
+ZL,strict,slr,hand,base count,base count width,4,82,5,24.261,24.306,-0.045,-0.293,0.202,2,1
+ZL,strict,slr,hand,base count,base count width,5,153,11,53.572,53.448,0.124,-0.001,0.25,2,1
+ZL,strict,slr,hand,base count,base count first,all,7313,518,2597.822,2530.438,67.384,29.195,108.333,50,32
+ZL,strict,slr,hand,base count,base count first,1,2457,147,794.831,783.422,11.409,-10.189,34.052,27,14
+ZL,strict,slr,hand,base count,base count first,2,2147,138,700.443,672.043,28.4,10.003,49.953,11,9
+ZL,strict,slr,hand,base count,base count first,3,2474,217,1024.715,992.528,32.188,16.134,49.55,8,8
+ZL,strict,slr,hand,base count,base count first,4,82,5,24.261,27.042,-2.781,-3.551,-2.012,2,0
+ZL,strict,slr,hand,base count,base count first,5,153,11,53.572,55.404,-1.832,-4.209,0.546,2,1
+ZL,strict,slr,hand,base count width,base count first width,all,7313,518,2608.831,2523.419,85.411,48.662,124.765,50,36
+ZL,strict,slr,hand,base count width,base count first width,1,2457,147,800.594,777.777,22.817,4.277,42.041,27,18
+ZL,strict,slr,hand,base count width,base count first width,2,2147,138,702.915,672.685,30.23,11.435,51.917,11,9
+ZL,strict,slr,hand,base count width,base count first width,3,2474,217,1027.568,990.612,36.956,21.799,52.629,8,8
+ZL,strict,slr,hand,base count width,base count first width,4,82,5,24.306,27.349,-3.044,-3.786,-2.301,2,0
+ZL,strict,slr,hand,base count width,base count first width,5,153,11,53.448,54.996,-1.548,-4.008,0.911,2,1
+ZL,strict,slr,hand,base count first,base count first width,all,7313,518,2530.438,2523.419,7.019,0.201,14.331,50,31
+ZL,strict,slr,hand,base count first,base count first width,1,2457,147,783.422,777.777,5.645,1.01,10.816,27,20
+ZL,strict,slr,hand,base count first,base count first width,2,2147,138,672.043,672.685,-0.642,-3.678,2.205,11,5
+ZL,strict,slr,hand,base count first,base count first width,3,2474,217,992.528,990.612,1.916,-1.662,5.659,8,4
+ZL,strict,slr,hand,base count first,base count first width,4,82,5,27.042,27.349,-0.307,-0.582,-0.033,2,0
+ZL,strict,slr,hand,base count first,base count first width,5,153,11,55.404,54.996,0.408,0.364,0.451,2,2
+ZL,strict,slr,hand,base count word,base count word width,all,7313,518,2595.02,2596.79,-1.769,-7.932,4.191,50,25
+ZL,strict,slr,hand,base count word,base count word width,1,2457,147,808.466,807.997,0.469,-2.633,3.889,27,14
+ZL,strict,slr,hand,base count word,base count word width,2,2147,138,681.809,682.36,-0.551,-3.513,1.873,11,5
+ZL,strict,slr,hand,base count word,base count word width,3,2474,217,1024.509,1026.13,-1.62,-5.819,2.16,8,3
+ZL,strict,slr,hand,base count word,base count word width,4,82,5,27.162,27.467,-0.305,-0.704,0.095,2,1
+ZL,strict,slr,hand,base count word,base count word width,5,153,11,53.074,52.835,0.239,0.181,0.297,2,2
+ZL,strict,start,hand,base,base width,all,5761,1379,4235.912,4235.39,0.521,-7.891,8.8,50,28
+ZL,strict,start,hand,base,base width,1,1804,211,969.618,966.924,2.694,-1.533,7.323,27,16
+ZL,strict,start,hand,base,base width,2,1762,591,1544.371,1547.294,-2.923,-9.281,3.363,11,5
+ZL,strict,start,hand,base,base width,3,1973,546,1585.91,1586.708,-0.797,-2.711,0.914,8,4
+ZL,strict,start,hand,base,base width,4,74,8,39.884,38.654,1.23,0.326,2.134,2,2
+ZL,strict,start,hand,base,base width,5,148,23,96.129,95.81,0.319,-0.245,0.883,2,1
+ZL,strict,start,hand,base,base first,all,5761,1379,4235.912,4127.656,108.256,68.784,154.596,50,39
+ZL,strict,start,hand,base,base first,1,1804,211,969.618,939.023,30.595,18.722,42.719,27,21
+ZL,strict,start,hand,base,base first,2,1762,591,1544.371,1503.987,40.384,13.639,68.003,11,8
+ZL,strict,start,hand,base,base first,3,1973,546,1585.91,1552.038,33.872,9.543,58.137,8,7
+ZL,strict,start,hand,base,base first,4,74,8,39.884,40.533,-0.649,-1.592,0.294,2,1
+ZL,strict,start,hand,base,base first,5,148,23,96.129,92.075,4.054,3.566,4.543,2,2
+ZL,strict,start,hand,base width,base first width,all,5761,1379,4235.39,4121.632,113.759,73.201,160.511,50,41
+ZL,strict,start,hand,base width,base first width,1,1804,211,966.924,935.395,31.529,19.715,43.435,27,23
+ZL,strict,start,hand,base width,base first width,2,1762,591,1547.294,1504.795,42.499,14.706,71.098,11,8
+ZL,strict,start,hand,base width,base first width,3,1973,546,1586.708,1550.678,36.03,11.821,59.597,8,7
+ZL,strict,start,hand,base width,base first width,4,74,8,38.654,39.07,-0.416,-1.303,0.471,2,1
+ZL,strict,start,hand,base width,base first width,5,148,23,95.81,91.694,4.117,3.526,4.708,2,2
+ZL,strict,start,hand,base first,base first width,all,5761,1379,4127.656,4121.632,6.024,-1.742,14.325,50,28
+ZL,strict,start,hand,base first,base first width,1,1804,211,939.023,935.395,3.628,-0.045,7.566,27,16
+ZL,strict,start,hand,base first,base first width,2,1762,591,1503.987,1504.795,-0.808,-6.489,5.381,11,5
+ZL,strict,start,hand,base first,base first width,3,1973,546,1552.038,1550.678,1.361,-1.924,4.967,8,4
+ZL,strict,start,hand,base first,base first width,4,74,8,40.533,39.07,1.463,0.502,2.423,2,2
+ZL,strict,start,hand,base first,base first width,5,148,23,92.075,91.694,0.381,-0.081,0.843,2,1
+ZL,strict,slr,sheet,base,base width,all,7313,518,2661.639,2606.304,55.335,26.75,87.556,50,36
+ZL,strict,slr,sheet,base,base width,1,2457,147,792.299,783.321,8.979,0.51,19.648,27,16
+ZL,strict,slr,sheet,base,base width,2,2147,138,741.308,713.735,27.573,12.849,43.45,11,10
+ZL,strict,slr,sheet,base,base width,3,2474,217,1048.041,1031.197,16.844,-3.443,35.541,8,6
+ZL,strict,slr,sheet,base,base width,4,82,5,25.261,23.88,1.381,1.37,1.392,2,2
+ZL,strict,slr,sheet,base,base width,5,153,11,54.73,54.172,0.558,0.175,0.941,2,2
+ZL,strict,slr,sheet,base,base count,all,7313,518,2661.639,2594.451,67.188,36.435,101.046,50,38
+ZL,strict,slr,sheet,base,base count,1,2457,147,792.299,779.413,12.886,4.097,22.551,27,17
+ZL,strict,slr,sheet,base,base count,2,2147,138,741.308,709.918,31.39,16.195,48.161,11,11
+ZL,strict,slr,sheet,base,base count,3,2474,217,1048.041,1027.183,20.858,-1.424,40.165,8,7
+ZL,strict,slr,sheet,base,base count,4,82,5,25.261,24.153,1.108,0.438,1.777,2,2
+ZL,strict,slr,sheet,base,base count,5,153,11,54.73,53.784,0.946,-0.094,1.986,2,1
+ZL,strict,slr,sheet,base width,base count width,all,7313,518,2606.304,2596.0,10.304,0.708,20.203,50,29
+ZL,strict,slr,sheet,base width,base count width,1,2457,147,783.321,778.593,4.727,-1.08,10.55,27,13
+ZL,strict,slr,sheet,base width,base count width,2,2147,138,713.735,710.052,3.683,0.9,6.755,11,9
+ZL,strict,slr,sheet,base width,base count width,3,2474,217,1031.197,1029.538,1.659,-5.316,8.627,8,5
+ZL,strict,slr,sheet,base width,base count width,4,82,5,23.88,23.713,0.166,-0.906,1.239,2,1
+ZL,strict,slr,sheet,base width,base count width,5,153,11,54.172,54.103,0.068,-0.103,0.24,2,1
+ZL,strict,slr,sheet,base count,base count width,all,7313,518,2594.451,2596.0,-1.549,-6.475,2.903,50,20
+ZL,strict,slr,sheet,base count,base count width,1,2457,147,779.413,778.593,0.82,-1.747,3.56,27,10
+ZL,strict,slr,sheet,base count,base count width,2,2147,138,709.918,710.052,-0.134,-1.508,1.355,11,5
+ZL,strict,slr,sheet,base count,base count width,3,2474,217,1027.183,1029.538,-2.355,-5.645,0.371,8,2
+ZL,strict,slr,sheet,base count,base count width,4,82,5,24.153,23.713,0.44,0.026,0.853,2,2
+ZL,strict,slr,sheet,base count,base count width,5,153,11,53.784,54.103,-0.319,-0.805,0.166,2,1
+ZL,strict,slr,sheet,base count,base count first,all,7313,518,2594.451,2523.42,71.031,35.592,110.849,50,31
+ZL,strict,slr,sheet,base count,base count first,1,2457,147,779.413,765.052,14.362,-4.125,33.922,27,14
+ZL,strict,slr,sheet,base count,base count first,2,2147,138,709.918,679.177,30.741,10.086,54.516,11,8
+ZL,strict,slr,sheet,base count,base count first,3,2474,217,1027.183,996.88,30.302,17.05,45.799,8,8
+ZL,strict,slr,sheet,base count,base count first,4,82,5,24.153,26.924,-2.771,-3.223,-2.32,2,0
+ZL,strict,slr,sheet,base count,base count first,5,153,11,53.784,55.387,-1.603,-4.639,1.434,2,1
+ZL,strict,slr,sheet,base count width,base count first width,all,7313,518,2596.0,2521.619,74.382,39.175,113.948,50,33
+ZL,strict,slr,sheet,base count width,base count first width,1,2457,147,778.593,762.13,16.464,-1.819,36.264,27,15
+ZL,strict,slr,sheet,base count width,base count first width,2,2147,138,710.052,678.782,31.27,10.97,54.605,11,9
+ZL,strict,slr,sheet,base count width,base count first width,3,2474,217,1029.538,998.866,30.671,16.944,46.364,8,8
+ZL,strict,slr,sheet,base count width,base count first width,4,82,5,23.713,26.805,-3.092,-3.543,-2.64,2,0
+ZL,strict,slr,sheet,base count width,base count first width,5,153,11,54.103,55.036,-0.932,-3.501,1.636,2,1
+ZL,strict,slr,sheet,base count first,base count first width,all,7313,518,2523.42,2521.619,1.801,-2.074,5.854,50,27
+ZL,strict,slr,sheet,base count first,base count first width,1,2457,147,765.052,762.13,2.922,0.274,5.986,27,17
+ZL,strict,slr,sheet,base count first,base count first width,2,2147,138,679.177,678.782,0.395,-1.287,2.101,11,7
+ZL,strict,slr,sheet,base count first,base count first width,3,2474,217,996.88,998.866,-1.986,-2.953,-1.103,8,0
+ZL,strict,slr,sheet,base count first,base count first width,4,82,5,26.924,26.805,0.119,-0.294,0.532,2,1
+ZL,strict,slr,sheet,base count first,base count first width,5,153,11,55.387,55.036,0.351,0.334,0.369,2,2
+ZL,strict,slr,sheet,base count word,base count word width,all,7313,518,2556.952,2556.563,0.389,-3.718,4.277,50,23
+ZL,strict,slr,sheet,base count word,base count word width,1,2457,147,769.979,768.786,1.193,-0.881,3.578,27,12
+ZL,strict,slr,sheet,base count word,base count word width,2,2147,138,688.557,688.079,0.478,-1.238,2.196,11,7
+ZL,strict,slr,sheet,base count word,base count word width,3,2474,217,1017.424,1019.39,-1.965,-4.195,-0.013,8,2
+ZL,strict,slr,sheet,base count word,base count word width,4,82,5,27.277,26.745,0.532,-0.132,1.196,2,1
+ZL,strict,slr,sheet,base count word,base count word width,5,153,11,53.714,53.564,0.15,-0.077,0.376,2,1
+ZL,strict,start,sheet,base,base width,all,5761,1379,4041.711,4036.645,5.067,-2.33,13.478,50,26
+ZL,strict,start,sheet,base,base width,1,1804,211,889.579,888.816,0.763,-2.343,5.297,27,13
+ZL,strict,start,sheet,base,base width,2,1762,591,1461.421,1462.925,-1.504,-4.929,1.896,11,5
+ZL,strict,start,sheet,base,base width,3,1973,546,1560.093,1557.65,2.443,-0.601,6.202,8,5
+ZL,strict,start,sheet,base,base width,4,74,8,38.034,36.569,1.465,-0.628,3.557,2,1
+ZL,strict,start,sheet,base,base width,5,148,23,92.584,90.685,1.899,0.492,3.306,2,2
+ZL,strict,start,sheet,base,base first,all,5761,1379,4041.711,3964.663,77.048,44.77,112.421,50,36
+ZL,strict,start,sheet,base,base first,1,1804,211,889.579,871.094,18.485,5.487,31.874,27,18
+ZL,strict,start,sheet,base,base first,2,1762,591,1461.421,1439.535,21.886,7.859,37.574,11,7
+ZL,strict,start,sheet,base,base first,3,1973,546,1560.093,1528.907,31.186,7.678,51.496,8,7
+ZL,strict,start,sheet,base,base first,4,74,8,38.034,37.01,1.023,0.736,1.311,2,2
+ZL,strict,start,sheet,base,base first,5,148,23,92.584,88.117,4.467,2.37,6.565,2,2
+ZL,strict,start,sheet,base width,base first width,all,5761,1379,4036.645,3962.039,74.606,43.07,109.046,50,36
+ZL,strict,start,sheet,base width,base first width,1,1804,211,888.816,870.305,18.51,5.335,32.008,27,18
+ZL,strict,start,sheet,base width,base first width,2,1762,591,1462.925,1440.634,22.291,8.426,37.543,11,7
+ZL,strict,start,sheet,base width,base first width,3,1973,546,1557.65,1528.129,29.521,6.474,49.236,8,7
+ZL,strict,start,sheet,base width,base first width,4,74,8,36.569,36.146,0.423,0.065,0.781,2,2
+ZL,strict,start,sheet,base width,base first width,5,148,23,90.685,86.824,3.862,2.511,5.212,2,2
+ZL,strict,start,sheet,base first,base first width,all,5761,1379,3964.663,3962.039,2.625,-3.356,8.876,50,24
+ZL,strict,start,sheet,base first,base first width,1,1804,211,871.094,870.305,0.789,-2.018,4.562,27,11
+ZL,strict,start,sheet,base first,base first width,2,1762,591,1439.535,1440.634,-1.099,-4.292,2.042,11,6
+ZL,strict,start,sheet,base first,base first width,3,1973,546,1528.907,1528.129,0.778,-1.635,3.522,8,4
+ZL,strict,start,sheet,base first,base first width,4,74,8,37.01,36.146,0.864,-0.583,2.311,2,1
+ZL,strict,start,sheet,base first,base first width,5,148,23,88.117,86.824,1.293,0.633,1.953,2,2
+ZL,left,slr,hand,base,base width,all,4905,338,1739.518,1705.323,34.195,13.992,56.722,50,30
+ZL,left,slr,hand,base,base width,1,1455,86,465.676,462.061,3.615,-5.329,14.062,27,10
+ZL,left,slr,hand,base,base width,2,1487,91,485.474,467.114,18.36,10.099,27.857,11,11
+ZL,left,slr,hand,base,base width,3,1794,150,731.26,720.243,11.017,-2.668,25.834,8,6
+ZL,left,slr,hand,base,base width,4,62,2,13.975,13.833,0.142,-0.307,0.591,2,1
+ZL,left,slr,hand,base,base width,5,107,9,43.134,42.073,1.061,0.475,1.646,2,2
+ZL,left,slr,hand,base,base count,all,4905,338,1739.518,1688.337,51.181,23.404,82.452,50,36
+ZL,left,slr,hand,base,base count,1,1455,86,465.676,456.077,9.598,0.922,19.073,27,15
+ZL,left,slr,hand,base,base count,2,1487,91,485.474,462.89,22.585,11.875,34.527,11,11
+ZL,left,slr,hand,base,base count,3,1794,150,731.26,713.701,17.559,-3.73,40.135,8,7
+ZL,left,slr,hand,base,base count,4,62,2,13.975,14.013,-0.038,-0.089,0.014,2,1
+ZL,left,slr,hand,base,base count,5,107,9,43.134,41.656,1.477,1.291,1.664,2,2
+ZL,left,slr,hand,base width,base count width,all,4905,338,1705.323,1689.923,15.4,-1.013,33.118,50,34
+ZL,left,slr,hand,base width,base count width,1,1455,86,462.061,454.765,7.295,1.497,13.035,27,20
+ZL,left,slr,hand,base width,base count width,2,1487,91,467.114,464.607,2.507,-3.804,8.44,11,7
+ZL,left,slr,hand,base width,base count width,3,1794,150,720.243,715.025,5.218,-8.718,19.584,8,4
+ZL,left,slr,hand,base width,base count width,4,62,2,13.833,13.879,-0.046,-0.149,0.057,2,1
+ZL,left,slr,hand,base width,base count width,5,107,9,42.073,41.647,0.426,0.342,0.51,2,2
+ZL,left,slr,hand,base count,base count width,all,4905,338,1688.337,1689.923,-1.587,-7.512,3.928,50,24
+ZL,left,slr,hand,base count,base count width,1,1455,86,456.077,454.765,1.312,-1.437,4.018,27,16
+ZL,left,slr,hand,base count,base count width,2,1487,91,462.89,464.607,-1.717,-3.452,-0.209,11,2
+ZL,left,slr,hand,base count,base count width,3,1794,150,713.701,715.025,-1.324,-5.964,3.136,8,4
+ZL,left,slr,hand,base count,base count width,4,62,2,14.013,13.879,0.134,-0.366,0.634,2,1
+ZL,left,slr,hand,base count,base count width,5,107,9,41.656,41.647,0.009,-0.306,0.323,2,1
+ZL,left,slr,hand,base count,base count first,all,4905,338,1688.337,1641.746,46.59,11.077,85.874,50,29
+ZL,left,slr,hand,base count,base count first,1,1455,86,456.077,462.452,-6.374,-24.687,13.121,27,11
+ZL,left,slr,hand,base count,base count first,2,1487,91,462.89,435.557,27.333,12.015,44.653,11,11
+ZL,left,slr,hand,base count,base count first,3,1794,150,713.701,684.658,29.043,12.565,47.453,8,7
+ZL,left,slr,hand,base count,base count first,4,62,2,14.013,15.647,-1.634,-2.507,-0.761,2,0
+ZL,left,slr,hand,base count,base count first,5,107,9,41.656,43.433,-1.777,-3.255,-0.299,2,0
+ZL,left,slr,hand,base count width,base count first width,all,4905,338,1689.923,1631.115,58.809,23.346,98.451,50,32
+ZL,left,slr,hand,base count width,base count first width,1,1455,86,454.765,455.52,-0.755,-17.104,17.288,27,12
+ZL,left,slr,hand,base count width,base count first width,2,1487,91,464.607,435.182,29.425,13.337,47.637,11,11
+ZL,left,slr,hand,base count width,base count first width,3,1794,150,715.025,681.155,33.87,18.505,51.299,8,8
+ZL,left,slr,hand,base count width,base count first width,4,62,2,13.879,16.191,-2.312,-3.438,-1.186,2,0
+ZL,left,slr,hand,base count width,base count first width,5,107,9,41.647,43.067,-1.42,-3.112,0.273,2,1
+ZL,left,slr,hand,base count first,base count first width,all,4905,338,1641.746,1631.115,10.632,2.625,18.682,50,33
+ZL,left,slr,hand,base count first,base count first width,1,1455,86,462.452,455.52,6.931,1.75,12.291,27,19
+ZL,left,slr,hand,base count first,base count first width,2,1487,91,435.557,435.182,0.375,-1.58,2.477,11,5
+ZL,left,slr,hand,base count first,base count first width,3,1794,150,684.658,681.155,3.503,-1.308,8.869,8,6
+ZL,left,slr,hand,base count first,base count first width,4,62,2,15.647,16.191,-0.544,-1.297,0.209,2,1
+ZL,left,slr,hand,base count first,base count first width,5,107,9,43.433,43.067,0.366,0.266,0.467,2,2
+ZL,left,slr,hand,base count word,base count word width,all,4905,338,1701.428,1695.797,5.631,0.135,11.335,50,32
+ZL,left,slr,hand,base count word,base count word width,1,1455,86,466.465,462.098,4.366,1.652,7.217,27,20
+ZL,left,slr,hand,base count word,base count word width,2,1487,91,454.861,453.876,0.985,-0.476,2.533,11,6
+ZL,left,slr,hand,base count word,base count word width,3,1794,150,723.297,722.787,0.51,-3.774,5.189,8,4
+ZL,left,slr,hand,base count word,base count word width,4,62,2,15.567,15.996,-0.429,-0.988,0.131,2,1
+ZL,left,slr,hand,base count word,base count word width,5,107,9,41.239,41.04,0.199,-0.093,0.492,2,1
+ZL,left,start,hand,base,base width,all,4121,974,3001.059,2992.658,8.401,-2.111,18.424,50,30
+ZL,left,start,hand,base,base width,1,1146,133,602.79,596.859,5.931,1.308,10.651,27,18
+ZL,left,start,hand,base,base width,2,1335,426,1145.876,1147.55,-1.674,-9.272,5.731,11,5
+ZL,left,start,hand,base,base width,3,1474,396,1161.062,1157.555,3.507,-0.681,7.619,8,5
+ZL,left,start,hand,base,base width,4,54,7,27.061,27.151,-0.09,-0.154,-0.026,2,0
+ZL,left,start,hand,base,base width,5,112,12,64.269,63.543,0.726,0.543,0.91,2,2
+ZL,left,start,hand,base,base first,all,4121,974,3001.059,2937.331,63.728,33.211,99.748,50,36
+ZL,left,start,hand,base,base first,1,1146,133,602.79,595.54,7.25,-1.704,16.557,27,16
+ZL,left,start,hand,base,base first,2,1335,426,1145.876,1118.538,27.338,7.182,47.617,11,10
+ZL,left,start,hand,base,base first,3,1474,396,1161.062,1134.025,27.037,10.072,45.339,8,7
+ZL,left,start,hand,base,base first,4,54,7,27.061,26.471,0.59,-0.265,1.446,2,1
+ZL,left,start,hand,base,base first,5,112,12,64.269,62.758,1.511,1.3,1.723,2,2
+ZL,left,start,hand,base width,base first width,all,4121,974,2992.658,2923.352,69.306,37.784,106.417,50,35
+ZL,left,start,hand,base width,base first width,1,1146,133,596.859,588.542,8.317,-1.003,18.171,27,16
+ZL,left,start,hand,base width,base first width,2,1335,426,1147.55,1118.179,29.371,8.002,51.028,11,9
+ZL,left,start,hand,base width,base first width,3,1474,396,1157.555,1128.514,29.041,12.852,46.89,8,7
+ZL,left,start,hand,base width,base first width,4,54,7,27.151,26.355,0.796,-0.175,1.767,2,1
+ZL,left,start,hand,base width,base first width,5,112,12,63.543,61.762,1.781,1.619,1.943,2,2
+ZL,left,start,hand,base first,base first width,all,4121,974,2937.331,2923.352,13.979,4.016,24.129,50,36
+ZL,left,start,hand,base first,base first width,1,1146,133,595.54,588.542,6.998,1.741,11.779,27,21
+ZL,left,start,hand,base first,base first width,2,1335,426,1118.538,1118.179,0.358,-6.303,7.11,11,6
+ZL,left,start,hand,base first,base first width,3,1474,396,1134.025,1128.514,5.511,0.775,10.46,8,5
+ZL,left,start,hand,base first,base first width,4,54,7,26.471,26.355,0.116,0.065,0.167,2,2
+ZL,left,start,hand,base first,base first width,5,112,12,62.758,61.762,0.996,0.763,1.229,2,2
+ZL,left,slr,sheet,base,base width,all,4905,338,1720.45,1678.941,41.509,22.303,63.981,50,35
+ZL,left,slr,sheet,base,base width,1,1455,86,459.67,452.909,6.762,-0.404,15.232,27,13
+ZL,left,slr,sheet,base,base width,2,1487,91,483.348,461.563,21.785,11.943,32.203,11,11
+ZL,left,slr,sheet,base,base width,3,1794,150,721.312,709.789,11.523,-0.913,25.275,8,7
+ZL,left,slr,sheet,base,base width,4,62,2,13.469,12.851,0.618,0.569,0.667,2,2
+ZL,left,slr,sheet,base,base width,5,107,9,42.65,41.829,0.821,0.233,1.409,2,2
+ZL,left,slr,sheet,base,base count,all,4905,338,1720.45,1672.5,47.95,24.172,74.153,50,35
+ZL,left,slr,sheet,base,base count,1,1455,86,459.67,447.796,11.874,3.594,21.028,27,16
+ZL,left,slr,sheet,base,base count,2,1487,91,483.348,461.482,21.866,12.311,32.683,11,11
+ZL,left,slr,sheet,base,base count,3,1794,150,721.312,707.649,13.663,-3.534,31.504,8,6
+ZL,left,slr,sheet,base,base count,4,62,2,13.469,13.935,-0.467,-0.661,-0.273,2,0
+ZL,left,slr,sheet,base,base count,5,107,9,42.65,41.637,1.013,0.497,1.53,2,2
+ZL,left,slr,sheet,base width,base count width,all,4905,338,1678.941,1670.919,8.022,-5.623,20.734,50,28
+ZL,left,slr,sheet,base width,base count width,1,1455,86,452.909,446.65,6.259,0.55,12.516,27,15
+ZL,left,slr,sheet,base width,base count width,2,1487,91,461.563,460.625,0.939,-4.552,6.297,11,7
+ZL,left,slr,sheet,base width,base count width,3,1794,150,709.789,708.568,1.221,-9.355,10.684,8,5
+ZL,left,slr,sheet,base width,base count width,4,62,2,12.851,13.271,-0.42,-0.541,-0.3,2,0
+ZL,left,slr,sheet,base width,base count width,5,107,9,41.829,41.805,0.024,-0.008,0.056,2,1
+ZL,left,slr,sheet,base count,base count width,all,4905,338,1672.5,1670.919,1.581,-2.896,5.426,50,28
+ZL,left,slr,sheet,base count,base count width,1,1455,86,447.796,446.65,1.146,-1.156,3.525,27,15
+ZL,left,slr,sheet,base count,base count width,2,1487,91,461.482,460.625,0.858,-0.243,2.198,11,7
+ZL,left,slr,sheet,base count,base count width,3,1794,150,707.649,708.568,-0.919,-4.128,1.63,8,4
+ZL,left,slr,sheet,base count,base count width,4,62,2,13.935,13.271,0.664,0.542,0.787,2,2
+ZL,left,slr,sheet,base count,base count width,5,107,9,41.637,41.805,-0.168,-0.272,-0.065,2,0
+ZL,left,slr,sheet,base count,base count first,all,4905,338,1672.5,1612.831,59.669,26.011,97.576,50,30
+ZL,left,slr,sheet,base count,base count first,1,1455,86,447.796,445.63,2.166,-11.846,17.166,27,12
+ZL,left,slr,sheet,base count,base count first,2,1487,91,461.482,431.515,29.967,10.997,51.065,11,9
+ZL,left,slr,sheet,base count,base count first,3,1794,150,707.649,677.076,30.572,16.255,46.366,8,8
+ZL,left,slr,sheet,base count,base count first,4,62,2,13.935,15.641,-1.706,-2.453,-0.959,2,0
+ZL,left,slr,sheet,base count,base count first,5,107,9,41.637,42.968,-1.331,-3.866,1.205,2,1
+ZL,left,slr,sheet,base count width,base count first width,all,4905,338,1670.919,1608.116,62.803,29.421,100.948,50,32
+ZL,left,slr,sheet,base count width,base count first width,1,1455,86,446.65,442.778,3.872,-9.806,19.048,27,13
+ZL,left,slr,sheet,base count width,base count first width,2,1487,91,460.625,430.549,30.076,11.738,50.575,11,10
+ZL,left,slr,sheet,base count width,base count first width,3,1794,150,708.568,676.26,32.308,18.457,47.784,8,8
+ZL,left,slr,sheet,base count width,base count first width,4,62,2,13.271,15.783,-2.512,-3.557,-1.467,2,0
+ZL,left,slr,sheet,base count width,base count first width,5,107,9,41.805,42.745,-0.94,-3.368,1.488,2,1
+ZL,left,slr,sheet,base count first,base count first width,all,4905,338,1612.831,1608.116,4.715,0.766,8.693,50,32
+ZL,left,slr,sheet,base count first,base count first width,1,1455,86,445.63,442.778,2.852,-0.474,6.16,27,18
+ZL,left,slr,sheet,base count first,base count first width,2,1487,91,431.515,430.549,0.966,-0.54,2.583,11,6
+ZL,left,slr,sheet,base count first,base count first width,3,1794,150,677.076,676.26,0.816,-0.793,2.36,8,5
+ZL,left,slr,sheet,base count first,base count first width,4,62,2,15.641,15.783,-0.142,-0.318,0.033,2,1
+ZL,left,slr,sheet,base count first,base count first width,5,107,9,42.968,42.745,0.223,0.012,0.433,2,2
+ZL,left,slr,sheet,base count word,base count word width,all,4905,338,1652.476,1649.588,2.888,-0.651,6.053,50,31
+ZL,left,slr,sheet,base count word,base count word width,1,1455,86,444.394,442.772,1.622,-0.59,3.795,27,16
+ZL,left,slr,sheet,base count word,base count word width,2,1487,91,447.54,446.592,0.948,-0.001,2.063,11,7
+ZL,left,slr,sheet,base count word,base count word width,3,1794,150,702.267,702.623,-0.357,-2.629,1.361,8,5
+ZL,left,slr,sheet,base count word,base count word width,4,62,2,16.186,15.544,0.642,0.245,1.04,2,2
+ZL,left,slr,sheet,base count word,base count word width,5,107,9,42.089,42.056,0.033,-0.066,0.132,2,1
+ZL,left,start,sheet,base,base width,all,4121,974,2904.215,2902.545,1.669,-7.92,10.871,50,29
+ZL,left,start,sheet,base,base width,1,1146,133,571.475,568.538,2.937,-0.397,6.867,27,18
+ZL,left,start,sheet,base,base width,2,1335,426,1096.087,1098.917,-2.83,-9.849,3.407,11,4
+ZL,left,start,sheet,base,base width,3,1474,396,1142.986,1144.088,-1.102,-3.902,1.119,8,4
+ZL,left,start,sheet,base,base width,4,54,7,27.395,27.357,0.037,-0.713,0.788,2,1
+ZL,left,start,sheet,base,base width,5,112,12,66.271,63.645,2.627,1.006,4.248,2,2
+ZL,left,start,sheet,base,base first,all,4121,974,2904.215,2851.352,52.863,24.562,86.903,50,33
+ZL,left,start,sheet,base,base first,1,1146,133,571.475,566.995,4.481,-5.615,15.563,27,14
+ZL,left,start,sheet,base,base first,2,1335,426,1096.087,1082.56,13.527,1.649,28.176,11,7
+ZL,left,start,sheet,base,base first,3,1474,396,1142.986,1111.313,31.673,15.01,49.86,8,8
+ZL,left,start,sheet,base,base first,4,54,7,27.395,25.576,1.818,1.568,2.069,2,2
+ZL,left,start,sheet,base,base first,5,112,12,66.271,64.908,1.363,0.169,2.558,2,2
+ZL,left,start,sheet,base width,base first width,all,4121,974,2902.545,2848.825,53.72,25.014,87.791,50,34
+ZL,left,start,sheet,base width,base first width,1,1146,133,568.538,563.543,4.995,-5.542,16.682,27,15
+ZL,left,start,sheet,base width,base first width,2,1335,426,1098.917,1084.193,14.724,2.731,29.396,11,7
+ZL,left,start,sheet,base width,base first width,3,1474,396,1144.088,1112.545,31.543,14.703,50.116,8,8
+ZL,left,start,sheet,base width,base first width,4,54,7,27.357,25.833,1.524,1.141,1.907,2,2
+ZL,left,start,sheet,base width,base first width,5,112,12,63.645,62.711,0.934,0.468,1.4,2,2
+ZL,left,start,sheet,base first,base first width,all,4121,974,2851.352,2848.825,2.526,-5.82,10.765,50,31
+ZL,left,start,sheet,base first,base first width,1,1146,133,566.995,563.543,3.452,-0.768,7.362,27,20
+ZL,left,start,sheet,base first,base first width,2,1335,426,1082.56,1084.193,-1.633,-7.462,3.805,11,5
+ZL,left,start,sheet,base first,base first width,3,1474,396,1111.313,1112.545,-1.232,-4.275,1.249,8,3
+ZL,left,start,sheet,base first,base first width,4,54,7,25.576,25.833,-0.257,-0.874,0.361,2,1
+ZL,left,start,sheet,base first,base first width,5,112,12,64.908,62.711,2.197,1.304,3.089,2,2
+ZL_join,pair,slr,hand,base,base width,all,6645,516,2594.321,2555.304,39.017,13.17,67.032,50,30
+ZL_join,pair,slr,hand,base,base width,1,2386,156,837.432,842.056,-4.624,-17.139,9.0,27,11
+ZL_join,pair,slr,hand,base,base width,2,1856,137,698.902,676.955,21.947,12.157,33.392,11,10
+ZL_join,pair,slr,hand,base,base width,3,2190,209,985.82,965.038,20.781,8.342,33.201,8,6
+ZL_join,pair,slr,hand,base,base width,4,83,6,29.857,30.128,-0.271,-0.667,0.125,2,1
+ZL_join,pair,slr,hand,base,base width,5,130,8,42.31,41.126,1.183,1.066,1.3,2,2
+ZL_join,pair,slr,hand,base,base count,all,6645,516,2594.321,2526.678,67.643,40.622,99.168,50,37
+ZL_join,pair,slr,hand,base,base count,1,2386,156,837.432,827.353,10.08,-0.498,21.313,27,15
+ZL_join,pair,slr,hand,base,base count,2,1856,137,698.902,672.011,26.891,14.768,41.722,11,11
+ZL_join,pair,slr,hand,base,base count,3,2190,209,985.82,957.703,28.116,15.021,44.54,8,7
+ZL_join,pair,slr,hand,base,base count,4,83,6,29.857,27.97,1.887,0.778,2.997,2,2
+ZL_join,pair,slr,hand,base,base count,5,130,8,42.31,41.641,0.668,0.218,1.118,2,2
+ZL_join,pair,slr,hand,base width,base count width,all,6645,516,2555.304,2535.032,20.272,5.855,35.768,50,33
+ZL_join,pair,slr,hand,base width,base count width,1,2386,156,842.056,832.773,9.283,1.185,17.277,27,17
+ZL_join,pair,slr,hand,base width,base count width,2,1856,137,676.955,673.051,3.905,-2.201,9.707,11,8
+ZL_join,pair,slr,hand,base width,base count width,3,2190,209,965.038,958.495,6.543,-3.023,16.933,8,5
+ZL_join,pair,slr,hand,base width,base count width,4,83,6,30.128,29.154,0.974,0.348,1.6,2,2
+ZL_join,pair,slr,hand,base width,base count width,5,130,8,41.126,41.56,-0.433,-1.137,0.27,2,1
+ZL_join,pair,slr,hand,base count,base count width,all,6645,516,2526.678,2535.032,-8.354,-13.359,-3.777,50,15
+ZL_join,pair,slr,hand,base count,base count width,1,2386,156,827.353,832.773,-5.42,-8.857,-1.981,27,5
+ZL_join,pair,slr,hand,base count,base count width,2,1856,137,672.011,673.051,-1.04,-3.064,0.854,11,5
+ZL_join,pair,slr,hand,base count,base count width,3,2190,209,957.703,958.495,-0.792,-2.426,0.692,8,4
+ZL_join,pair,slr,hand,base count,base count width,4,83,6,27.97,29.154,-1.184,-2.064,-0.304,2,0
+ZL_join,pair,slr,hand,base count,base count width,5,130,8,41.641,41.56,0.082,-0.289,0.452,2,1
+ZL_join,pair,slr,hand,base count,base count first,all,6645,516,2526.678,2461.001,65.677,30.617,103.886,50,32
+ZL_join,pair,slr,hand,base count,base count first,1,2386,156,827.353,812.848,14.505,-4.063,34.153,27,16
+ZL_join,pair,slr,hand,base count,base count first,2,1856,137,672.011,645.324,26.687,6.912,50.587,11,8
+ZL_join,pair,slr,hand,base count,base count first,3,2190,209,957.703,929.164,28.539,14.589,42.563,8,7
+ZL_join,pair,slr,hand,base count,base count first,4,83,6,27.97,31.186,-3.216,-3.542,-2.89,2,0
+ZL_join,pair,slr,hand,base count,base count first,5,130,8,41.641,42.479,-0.838,-2.634,0.958,2,1
+ZL_join,pair,slr,hand,base count width,base count first width,all,6645,516,2535.032,2455.741,79.291,45.658,116.552,50,34
+ZL_join,pair,slr,hand,base count width,base count first width,1,2386,156,832.773,809.709,23.064,7.68,39.294,27,17
+ZL_join,pair,slr,hand,base count width,base count first width,2,1856,137,673.051,644.83,28.22,7.702,53.009,11,8
+ZL_join,pair,slr,hand,base count width,base count first width,3,2190,209,958.495,926.483,32.012,18.756,44.874,8,8
+ZL_join,pair,slr,hand,base count width,base count first width,4,83,6,29.154,32.343,-3.189,-3.707,-2.671,2,0
+ZL_join,pair,slr,hand,base count width,base count first width,5,130,8,41.56,42.376,-0.816,-2.48,0.848,2,1
+ZL_join,pair,slr,hand,base count first,base count first width,all,6645,516,2461.001,2455.741,5.259,-2.302,12.546,50,35
+ZL_join,pair,slr,hand,base count first,base count first width,1,2386,156,812.848,809.709,3.138,-2.705,8.481,27,20
+ZL_join,pair,slr,hand,base count first,base count first width,2,1856,137,645.324,644.83,0.494,-2.58,3.131,11,8
+ZL_join,pair,slr,hand,base count first,base count first width,3,2190,209,929.164,926.483,2.681,0.18,5.469,8,6
+ZL_join,pair,slr,hand,base count first,base count first width,4,83,6,31.186,32.343,-1.157,-2.228,-0.086,2,0
+ZL_join,pair,slr,hand,base count first,base count first width,5,130,8,42.479,42.376,0.103,-0.4,0.606,2,1
+ZL_join,pair,slr,hand,base count word,base count word width,all,6645,516,2520.175,2519.747,0.428,-5.578,6.033,50,29
+ZL_join,pair,slr,hand,base count word,base count word width,1,2386,156,838.56,838.217,0.343,-4.113,4.364,27,18
+ZL_join,pair,slr,hand,base count word,base count word width,2,1856,137,656.109,655.544,0.565,-1.67,2.579,11,7
+ZL_join,pair,slr,hand,base count word,base count word width,3,2190,209,953.444,952.896,0.548,-1.748,3.011,8,3
+ZL_join,pair,slr,hand,base count word,base count word width,4,83,6,30.724,31.897,-1.173,-2.027,-0.318,2,0
+ZL_join,pair,slr,hand,base count word,base count word width,5,130,8,41.337,41.192,0.145,-0.341,0.631,2,1
+ZL_join,pair,start,hand,base,base width,all,5371,1292,3984.376,3982.806,1.57,-8.325,11.986,50,20
+ZL_join,pair,start,hand,base,base width,1,1718,206,944.803,943.12,1.683,-3.668,8.481,27,9
+ZL_join,pair,start,hand,base,base width,2,1581,532,1391.364,1391.9,-0.536,-6.252,5.539,11,4
+ZL_join,pair,start,hand,base,base width,3,1853,524,1513.573,1514.861,-1.289,-5.778,3.794,8,4
+ZL_join,pair,start,hand,base,base width,4,78,7,39.985,38.355,1.63,1.527,1.733,2,2
+ZL_join,pair,start,hand,base,base width,5,141,23,94.652,94.57,0.082,-0.394,0.558,2,1
+ZL_join,pair,start,hand,base,base first,all,5371,1292,3984.376,3894.392,89.984,53.09,131.943,50,37
+ZL_join,pair,start,hand,base,base first,1,1718,206,944.803,916.397,28.406,17.093,40.334,27,20
+ZL_join,pair,start,hand,base,base first,2,1581,532,1391.364,1354.165,37.199,13.171,62.886,11,8
+ZL_join,pair,start,hand,base,base first,3,1853,524,1513.573,1490.231,23.341,-0.732,45.114,8,7
+ZL_join,pair,start,hand,base,base first,4,78,7,39.985,41.612,-1.627,-3.118,-0.137,2,0
+ZL_join,pair,start,hand,base,base first,5,141,23,94.652,91.987,2.665,2.345,2.986,2,2
+ZL_join,pair,start,hand,base width,base first width,all,5371,1292,3982.806,3888.614,94.192,56.543,137.337,50,41
+ZL_join,pair,start,hand,base width,base first width,1,1718,206,943.12,914.523,28.597,17.667,40.319,27,23
+ZL_join,pair,start,hand,base width,base first width,2,1581,532,1391.9,1352.504,39.396,14.09,65.857,11,8
+ZL_join,pair,start,hand,base width,base first width,3,1853,524,1514.861,1489.951,24.91,0.399,47.254,8,7
+ZL_join,pair,start,hand,base width,base first width,4,78,7,38.355,39.596,-1.242,-2.503,0.019,2,1
+ZL_join,pair,start,hand,base width,base first width,5,141,23,94.57,92.039,2.531,2.21,2.851,2,2
+ZL_join,pair,start,hand,base first,base first width,all,5371,1292,3894.392,3888.614,5.778,-4.076,16.255,50,24
+ZL_join,pair,start,hand,base first,base first width,1,1718,206,916.397,914.523,1.874,-2.431,7.119,27,11
+ZL_join,pair,start,hand,base first,base first width,2,1581,532,1354.165,1352.504,1.661,-3.592,7.571,11,5
+ZL_join,pair,start,hand,base first,base first width,3,1853,524,1490.231,1489.951,0.28,-5.575,7.098,8,5
+ZL_join,pair,start,hand,base first,base first width,4,78,7,41.612,39.596,2.016,1.683,2.348,2,2
+ZL_join,pair,start,hand,base first,base first width,5,141,23,91.987,92.039,-0.052,-0.529,0.424,2,1
+ZL_join,pair,slr,sheet,base,base width,all,6645,516,2584.769,2529.584,55.184,30.457,83.841,50,34
+ZL_join,pair,slr,sheet,base,base width,1,2386,156,826.096,816.136,9.959,0.978,21.275,27,16
+ZL_join,pair,slr,sheet,base,base width,2,1856,137,709.756,685.912,23.844,9.711,39.204,11,9
+ZL_join,pair,slr,sheet,base,base width,3,2190,209,978.689,957.805,20.884,8.444,33.815,8,6
+ZL_join,pair,slr,sheet,base,base width,4,83,6,28.155,28.537,-0.382,-2.183,1.42,2,1
+ZL_join,pair,slr,sheet,base,base width,5,130,8,42.073,41.194,0.879,0.819,0.939,2,2
+ZL_join,pair,slr,sheet,base,base count,all,6645,516,2584.769,2515.583,69.185,43.918,98.885,50,38
+ZL_join,pair,slr,sheet,base,base count,1,2386,156,826.096,811.826,14.27,4.642,24.881,27,17
+ZL_join,pair,slr,sheet,base,base count,2,1856,137,709.756,681.49,28.266,13.378,45.282,11,10
+ZL_join,pair,slr,sheet,base,base count,3,2190,209,978.689,953.822,24.867,14.312,36.308,8,8
+ZL_join,pair,slr,sheet,base,base count,4,83,6,28.155,26.856,1.299,0.515,2.083,2,2
+ZL_join,pair,slr,sheet,base,base count,5,130,8,42.073,41.59,0.483,-0.316,1.282,2,1
+ZL_join,pair,slr,sheet,base width,base count width,all,6645,516,2529.584,2515.378,14.206,2.876,25.476,50,33
+ZL_join,pair,slr,sheet,base width,base count width,1,2386,156,816.136,811.305,4.832,-1.929,11.537,27,15
+ZL_join,pair,slr,sheet,base width,base count width,2,1856,137,685.912,681.106,4.807,0.206,9.272,11,9
+ZL_join,pair,slr,sheet,base width,base count width,3,2190,209,957.805,953.863,3.942,-3.551,10.35,8,7
+ZL_join,pair,slr,sheet,base width,base count width,4,83,6,28.537,27.703,0.834,-0.64,2.307,2,1
+ZL_join,pair,slr,sheet,base width,base count width,5,130,8,41.194,41.402,-0.208,-0.925,0.509,2,1
+ZL_join,pair,slr,sheet,base count,base count width,all,6645,516,2515.583,2515.378,0.205,-3.745,4.043,50,25
+ZL_join,pair,slr,sheet,base count,base count width,1,2386,156,811.826,811.305,0.521,-1.795,3.156,27,9
+ZL_join,pair,slr,sheet,base count,base count width,2,1856,137,681.49,681.106,0.384,-0.811,1.65,11,7
+ZL_join,pair,slr,sheet,base count,base count width,3,2190,209,953.822,953.863,-0.041,-2.181,1.626,8,6
+ZL_join,pair,slr,sheet,base count,base count width,4,83,6,26.856,27.703,-0.847,-1.959,0.265,2,1
+ZL_join,pair,slr,sheet,base count,base count width,5,130,8,41.59,41.402,0.188,0.045,0.331,2,2
+ZL_join,pair,slr,sheet,base count,base count first,all,6645,516,2515.583,2450.355,65.228,31.428,103.46,50,30
+ZL_join,pair,slr,sheet,base count,base count first,1,2386,156,811.826,796.855,14.971,-1.456,32.545,27,14
+ZL_join,pair,slr,sheet,base count,base count first,2,1856,137,681.49,653.157,28.333,5.677,55.519,11,7
+ZL_join,pair,slr,sheet,base count,base count first,3,2190,209,953.822,928.179,25.643,14.906,37.424,8,8
+ZL_join,pair,slr,sheet,base count,base count first,4,83,6,26.856,30.066,-3.21,-3.622,-2.798,2,0
+ZL_join,pair,slr,sheet,base count,base count first,5,130,8,41.59,42.099,-0.509,-2.463,1.444,2,1
+ZL_join,pair,slr,sheet,base count width,base count first width,all,6645,516,2515.378,2447.667,67.711,33.891,105.242,50,31
+ZL_join,pair,slr,sheet,base count width,base count first width,1,2386,156,811.305,794.94,16.365,1.007,32.817,27,15
+ZL_join,pair,slr,sheet,base count width,base count first width,2,1856,137,681.106,652.108,28.997,6.471,56.043,11,7
+ZL_join,pair,slr,sheet,base count width,base count first width,3,2190,209,953.863,928.059,25.805,14.354,38.201,8,8
+ZL_join,pair,slr,sheet,base count width,base count first width,4,83,6,27.703,31.116,-3.413,-3.932,-2.893,2,0
+ZL_join,pair,slr,sheet,base count width,base count first width,5,130,8,41.402,41.444,-0.043,-1.379,1.294,2,1
+ZL_join,pair,slr,sheet,base count first,base count first width,all,6645,516,2450.355,2447.667,2.688,-1.797,7.018,50,30
+ZL_join,pair,slr,sheet,base count first,base count first width,1,2386,156,796.855,794.94,1.915,-1.308,5.345,27,15
+ZL_join,pair,slr,sheet,base count first,base count first width,2,1856,137,653.157,652.108,1.049,0.014,2.157,11,7
+ZL_join,pair,slr,sheet,base count first,base count first width,3,2190,209,928.179,928.059,0.12,-0.997,1.128,8,5
+ZL_join,pair,slr,sheet,base count first,base count first width,4,83,6,30.066,31.116,-1.05,-2.269,0.17,2,1
+ZL_join,pair,slr,sheet,base count first,base count first width,5,130,8,42.099,41.444,0.655,0.18,1.13,2,2
+ZL_join,pair,slr,sheet,base count word,base count word width,all,6645,516,2490.229,2489.264,0.966,-2.353,4.423,50,27
+ZL_join,pair,slr,sheet,base count word,base count word width,1,2386,156,807.044,806.511,0.532,-1.485,2.966,27,13
+ZL_join,pair,slr,sheet,base count word,base count word width,2,1856,137,668.394,667.926,0.468,-0.525,1.66,11,6
+ZL_join,pair,slr,sheet,base count word,base count word width,3,2190,209,942.706,942.699,0.007,-1.38,1.188,8,5
+ZL_join,pair,slr,sheet,base count word,base count word width,4,83,6,29.713,30.378,-0.665,-1.616,0.286,2,1
+ZL_join,pair,slr,sheet,base count word,base count word width,5,130,8,42.373,41.749,0.624,0.372,0.876,2,2
+ZL_join,pair,start,sheet,base,base width,all,5371,1292,3825.754,3822.409,3.346,-4.782,12.107,50,26
+ZL_join,pair,start,sheet,base,base width,1,1718,206,881.86,881.743,0.118,-4.713,7.111,27,10
+ZL_join,pair,start,sheet,base,base width,2,1581,532,1319.358,1320.353,-0.995,-4.898,2.655,11,6
+ZL_join,pair,start,sheet,base,base width,3,1853,524,1497.333,1495.506,1.827,-2.045,5.023,8,6
+ZL_join,pair,start,sheet,base,base width,4,78,7,35.526,34.473,1.053,0.28,1.825,2,2
+ZL_join,pair,start,sheet,base,base width,5,141,23,91.677,90.333,1.343,0.451,2.236,2,2
+ZL_join,pair,start,sheet,base,base first,all,5371,1292,3825.754,3765.453,60.302,30.901,91.813,50,36
+ZL_join,pair,start,sheet,base,base first,1,1718,206,881.86,867.267,14.593,1.63,28.483,27,19
+ZL_join,pair,start,sheet,base,base first,2,1581,532,1319.358,1298.008,21.35,8.88,35.466,11,8
+ZL_join,pair,start,sheet,base,base first,3,1853,524,1497.333,1476.806,20.527,-1.572,40.725,8,6
+ZL_join,pair,start,sheet,base,base first,4,78,7,35.526,34.629,0.897,-1.205,2.998,2,1
+ZL_join,pair,start,sheet,base,base first,5,141,23,91.677,88.741,2.935,1.383,4.487,2,2
+ZL_join,pair,start,sheet,base width,base first width,all,5371,1292,3822.409,3764.409,58.0,28.693,89.174,50,37
+ZL_join,pair,start,sheet,base width,base first width,1,1718,206,881.743,867.504,14.239,0.696,28.373,27,19
+ZL_join,pair,start,sheet,base width,base first width,2,1581,532,1320.353,1297.888,22.465,9.708,36.707,11,8
+ZL_join,pair,start,sheet,base width,base first width,3,1853,524,1495.506,1477.228,18.278,-3.531,37.789,8,7
+ZL_join,pair,start,sheet,base width,base first width,4,78,7,34.473,34.007,0.466,-1.076,2.009,2,1
+ZL_join,pair,start,sheet,base width,base first width,5,141,23,90.333,87.782,2.551,1.485,3.617,2,2
+ZL_join,pair,start,sheet,base first,base first width,all,5371,1292,3765.453,3764.409,1.044,-6.014,8.146,50,26
+ZL_join,pair,start,sheet,base first,base first width,1,1718,206,867.267,867.504,-0.237,-4.265,5.236,27,11
+ZL_join,pair,start,sheet,base first,base first width,2,1581,532,1298.008,1297.888,0.12,-3.005,3.271,11,6
+ZL_join,pair,start,sheet,base first,base first width,3,1853,524,1476.806,1477.228,-0.422,-4.542,3.049,8,5
+ZL_join,pair,start,sheet,base first,base first width,4,78,7,34.629,34.007,0.623,0.409,0.837,2,2
+ZL_join,pair,start,sheet,base first,base first width,5,141,23,88.741,87.782,0.96,0.553,1.366,2,2
+IT,pair,slr,hand,base,base width,all,9716,644,3374.166,3310.305,63.861,26.004,103.942,50,29
+IT,pair,slr,hand,base,base width,1,3324,191,1053.558,1048.376,5.182,-14.886,27.957,27,10
+IT,pair,slr,hand,base,base width,2,2810,176,938.356,907.306,31.05,16.453,47.601,11,10
+IT,pair,slr,hand,base,base width,3,3293,262,1299.773,1273.616,26.157,5.521,46.462,8,6
+IT,pair,slr,hand,base,base width,4,73,4,21.483,21.497,-0.014,-0.369,0.341,2,1
+IT,pair,slr,hand,base,base width,5,216,11,60.997,59.511,1.486,1.144,1.828,2,2
+IT,pair,slr,hand,base,base count,all,9716,644,3374.166,3275.27,98.896,59.635,143.912,50,35
+IT,pair,slr,hand,base,base count,1,3324,191,1053.558,1033.54,20.018,3.737,37.987,27,14
+IT,pair,slr,hand,base,base count,2,2810,176,938.356,898.102,40.254,23.621,59.616,11,11
+IT,pair,slr,hand,base,base count,3,3293,262,1299.773,1263.876,35.897,9.996,61.854,8,7
+IT,pair,slr,hand,base,base count,4,73,4,21.483,19.898,1.584,-0.221,3.39,2,1
+IT,pair,slr,hand,base,base count,5,216,11,60.997,59.854,1.143,0.772,1.514,2,2
+IT,pair,slr,hand,base width,base count width,all,9716,644,3310.305,3280.564,29.741,14.232,46.582,50,38
+IT,pair,slr,hand,base width,base count width,1,3324,191,1048.376,1034.776,13.6,3.561,23.616,27,19
+IT,pair,slr,hand,base width,base count width,2,2810,176,907.306,900.402,6.904,1.848,12.682,11,10
+IT,pair,slr,hand,base width,base count width,3,3293,262,1273.616,1264.966,8.649,-1.901,18.951,8,6
+IT,pair,slr,hand,base width,base count width,4,73,4,21.497,20.554,0.943,0.447,1.44,2,2
+IT,pair,slr,hand,base width,base count width,5,216,11,59.511,59.866,-0.355,-0.788,0.077,2,1
+IT,pair,slr,hand,base count,base count width,all,9716,644,3275.27,3280.564,-5.294,-11.73,0.73,50,21
+IT,pair,slr,hand,base count,base count width,1,3324,191,1033.54,1034.776,-1.235,-4.945,2.722,27,10
+IT,pair,slr,hand,base count,base count width,2,2810,176,898.102,900.402,-2.3,-5.556,0.329,11,4
+IT,pair,slr,hand,base count,base count width,3,3293,262,1263.876,1264.966,-1.091,-4.314,1.654,8,5
+IT,pair,slr,hand,base count,base count width,4,73,4,19.898,20.554,-0.655,-1.61,0.299,2,1
+IT,pair,slr,hand,base count,base count width,5,216,11,59.854,59.866,-0.012,-0.293,0.269,2,1
+IT,pair,slr,hand,base count,base count first,all,9716,644,3275.27,3186.666,88.604,47.308,133.386,50,35
+IT,pair,slr,hand,base count,base count first,1,3324,191,1033.54,1015.956,17.584,-5.562,41.945,27,15
+IT,pair,slr,hand,base count,base count first,2,2810,176,898.102,856.432,41.669,18.351,67.625,11,10
+IT,pair,slr,hand,base count,base count first,3,3293,262,1263.876,1231.276,32.599,19.3,47.54,8,8
+IT,pair,slr,hand,base count,base count first,4,73,4,19.898,21.862,-1.963,-4.252,0.325,2,1
+IT,pair,slr,hand,base count,base count first,5,216,11,59.854,61.14,-1.286,-2.768,0.197,2,1
+IT,pair,slr,hand,base count width,base count first width,all,9716,644,3280.564,3178.674,101.89,62.172,144.96,50,37
+IT,pair,slr,hand,base count width,base count first width,1,3324,191,1034.776,1009.838,24.938,5.701,45.542,27,17
+IT,pair,slr,hand,base count width,base count first width,2,2810,176,900.402,856.922,43.48,20.106,69.56,11,10
+IT,pair,slr,hand,base count width,base count first width,3,3293,262,1264.966,1228.346,36.621,23.814,49.784,8,8
+IT,pair,slr,hand,base count width,base count first width,4,73,4,20.554,22.555,-2.001,-4.527,0.524,2,1
+IT,pair,slr,hand,base count width,base count first width,5,216,11,59.866,61.013,-1.147,-2.578,0.284,2,1
+IT,pair,slr,hand,base count first,base count first width,all,9716,644,3186.666,3178.674,7.992,0.045,16.812,50,32
+IT,pair,slr,hand,base count first,base count first width,1,3324,191,1015.956,1009.838,6.118,-0.267,12.977,27,20
+IT,pair,slr,hand,base count first,base count first width,2,2810,176,856.432,856.922,-0.49,-2.876,1.548,11,6
+IT,pair,slr,hand,base count first,base count first width,3,3293,262,1231.276,1228.346,2.931,-0.672,6.977,8,4
+IT,pair,slr,hand,base count first,base count first width,4,73,4,21.862,22.555,-0.693,-1.884,0.498,2,1
+IT,pair,slr,hand,base count first,base count first width,5,216,11,61.14,61.013,0.126,-0.206,0.459,2,1
+IT,pair,slr,hand,base count word,base count word width,all,9716,644,3268.713,3266.781,1.932,-4.324,7.935,50,33
+IT,pair,slr,hand,base count word,base count word width,1,3324,191,1046.166,1042.192,3.974,1.283,7.113,27,21
+IT,pair,slr,hand,base count word,base count word width,2,2810,176,875.008,876.067,-1.059,-3.568,1.098,11,5
+IT,pair,slr,hand,base count word,base count word width,3,3293,262,1265.285,1265.695,-0.409,-4.651,3.555,8,5
+IT,pair,slr,hand,base count word,base count word width,4,73,4,21.823,22.446,-0.623,-1.695,0.45,2,1
+IT,pair,slr,hand,base count word,base count word width,5,216,11,60.429,60.381,0.049,-0.127,0.225,2,1
+IT,pair,start,hand,base,base width,all,7288,1616,5188.142,5190.628,-2.486,-14.203,8.788,50,24
+IT,pair,start,hand,base,base width,1,2392,257,1239.869,1237.204,2.665,-2.604,8.901,27,12
+IT,pair,start,hand,base,base width,2,2154,693,1874.456,1879.58,-5.124,-13.538,3.185,11,5
+IT,pair,start,hand,base,base width,3,2469,632,1916.719,1917.786,-1.067,-5.66,2.621,8,4
+IT,pair,start,hand,base,base width,4,72,7,36.187,35.026,1.161,0.765,1.557,2,2
+IT,pair,start,hand,base,base width,5,201,27,120.911,121.031,-0.121,-0.828,0.586,2,1
+IT,pair,start,hand,base,base first,all,7288,1616,5188.142,5070.295,117.847,73.932,167.999,50,43
+IT,pair,start,hand,base,base first,1,2392,257,1239.869,1200.413,39.456,26.291,54.151,27,25
+IT,pair,start,hand,base,base first,2,2154,693,1874.456,1823.153,51.303,20.096,84.283,11,10
+IT,pair,start,hand,base,base first,3,2469,632,1916.719,1889.964,26.755,1.348,50.167,8,7
+IT,pair,start,hand,base,base first,4,72,7,36.187,36.469,-0.282,-0.441,-0.123,2,0
+IT,pair,start,hand,base,base first,5,201,27,120.911,120.295,0.615,-2.15,3.381,2,1
+IT,pair,start,hand,base width,base first width,all,7288,1616,5190.628,5066.075,124.552,79.032,176.157,50,44
+IT,pair,start,hand,base width,base first width,1,2392,257,1237.204,1196.535,40.669,27.665,55.543,27,25
+IT,pair,start,hand,base width,base first width,2,2154,693,1879.58,1825.903,53.677,21.761,87.141,11,10
+IT,pair,start,hand,base width,base first width,3,2469,632,1917.786,1888.349,29.438,3.452,54.352,8,7
+IT,pair,start,hand,base width,base first width,4,72,7,35.026,34.873,0.153,-0.064,0.37,2,1
+IT,pair,start,hand,base width,base first width,5,201,27,121.031,120.416,0.616,-2.092,3.323,2,1
+IT,pair,start,hand,base first,base first width,all,7288,1616,5070.295,5066.075,4.22,-6.788,15.307,50,27
+IT,pair,start,hand,base first,base first width,1,2392,257,1200.413,1196.535,3.878,-0.467,9.058,27,14
+IT,pair,start,hand,base first,base first width,2,2154,693,1823.153,1825.903,-2.75,-10.126,4.798,11,5
+IT,pair,start,hand,base first,base first width,3,2469,632,1889.964,1888.349,1.616,-4.763,7.213,8,5
+IT,pair,start,hand,base first,base first width,4,72,7,36.469,34.873,1.596,1.142,2.05,2,2
+IT,pair,start,hand,base first,base first width,5,201,27,120.295,120.416,-0.12,-0.769,0.529,2,1
+IT,pair,slr,sheet,base,base width,all,9716,644,3371.867,3308.925,62.942,30.201,99.685,50,35
+IT,pair,slr,sheet,base,base width,1,3324,191,1046.146,1031.097,15.049,2.013,31.242,27,17
+IT,pair,slr,sheet,base,base width,2,2810,176,945.59,913.848,31.742,14.816,48.404,11,10
+IT,pair,slr,sheet,base,base width,3,3293,262,1299.975,1282.549,17.426,-3.71,39.707,8,6
+IT,pair,slr,sheet,base,base width,4,73,4,20.155,22.187,-2.032,-4.034,-0.03,2,0
+IT,pair,slr,sheet,base,base width,5,216,11,60.001,59.244,0.757,0.459,1.055,2,2
+IT,pair,slr,sheet,base,base count,all,9716,644,3371.867,3288.786,83.081,46.855,122.591,50,37
+IT,pair,slr,sheet,base,base count,1,3324,191,1046.146,1024.759,21.387,6.494,38.764,27,18
+IT,pair,slr,sheet,base,base count,2,2810,176,945.59,907.113,38.477,19.784,57.993,11,10
+IT,pair,slr,sheet,base,base count,3,3293,262,1299.975,1279.347,20.629,-3.224,43.293,8,6
+IT,pair,slr,sheet,base,base count,4,73,4,20.155,18.761,1.394,-0.122,2.91,2,1
+IT,pair,slr,sheet,base,base count,5,216,11,60.001,58.806,1.195,0.987,1.402,2,2
+IT,pair,slr,sheet,base width,base count width,all,9716,644,3308.925,3296.764,12.161,-1.032,25.225,50,35
+IT,pair,slr,sheet,base width,base count width,1,3324,191,1031.097,1024.283,6.814,-0.529,14.115,27,18
+IT,pair,slr,sheet,base width,base count width,2,2810,176,913.848,909.013,4.835,-1.019,10.416,11,9
+IT,pair,slr,sheet,base width,base count width,3,3293,262,1282.549,1283.598,-1.049,-9.513,6.951,8,5
+IT,pair,slr,sheet,base width,base count width,4,73,4,22.187,20.775,1.412,0.027,2.796,2,2
+IT,pair,slr,sheet,base width,base count width,5,216,11,59.244,59.096,0.149,-0.006,0.303,2,1
+IT,pair,slr,sheet,base count,base count width,all,9716,644,3288.786,3296.764,-7.978,-16.41,-0.647,50,20
+IT,pair,slr,sheet,base count,base count width,1,3324,191,1024.759,1024.283,0.476,-3.089,4.318,27,12
+IT,pair,slr,sheet,base count,base count width,2,2810,176,907.113,909.013,-1.9,-4.352,0.429,11,4
+IT,pair,slr,sheet,base count,base count width,3,3293,262,1279.347,1283.598,-4.251,-9.023,-0.187,8,3
+IT,pair,slr,sheet,base count,base count width,4,73,4,18.761,20.775,-2.014,-4.148,0.119,2,1
+IT,pair,slr,sheet,base count,base count width,5,216,11,58.806,59.096,-0.289,-0.353,-0.225,2,0
+IT,pair,slr,sheet,base count,base count first,all,9716,644,3288.786,3199.331,89.455,50.312,133.781,50,35
+IT,pair,slr,sheet,base count,base count first,1,3324,191,1024.759,1002.638,22.121,2.634,43.243,27,17
+IT,pair,slr,sheet,base count,base count first,2,2810,176,907.113,864.643,42.47,16.748,70.953,11,9
+IT,pair,slr,sheet,base count,base count first,3,3293,262,1279.347,1250.967,28.38,16.231,42.059,8,8
+IT,pair,slr,sheet,base count,base count first,4,73,4,18.761,20.741,-1.979,-4.298,0.339,2,1
+IT,pair,slr,sheet,base count,base count first,5,216,11,58.806,60.342,-1.536,-2.84,-0.232,2,0
+IT,pair,slr,sheet,base count width,base count first width,all,9716,644,3296.764,3204.986,91.779,53.246,135.186,50,36
+IT,pair,slr,sheet,base count width,base count first width,1,3324,191,1024.283,1002.113,22.17,3.987,41.608,27,17
+IT,pair,slr,sheet,base count width,base count first width,2,2810,176,909.013,865.576,43.437,18.426,71.192,11,9
+IT,pair,slr,sheet,base count width,base count first width,3,3293,262,1283.598,1254.581,29.017,15.546,43.498,8,8
+IT,pair,slr,sheet,base count width,base count first width,4,73,4,20.775,22.827,-2.051,-4.452,0.349,2,1
+IT,pair,slr,sheet,base count width,base count first width,5,216,11,59.096,59.89,-0.794,-1.798,0.21,2,1
+IT,pair,slr,sheet,base count first,base count first width,all,9716,644,3199.331,3204.986,-5.655,-12.683,0.503,50,26
+IT,pair,slr,sheet,base count first,base count first width,1,3324,191,1002.638,1002.113,0.526,-3.145,4.132,27,17
+IT,pair,slr,sheet,base count first,base count first width,2,2810,176,864.643,865.576,-0.933,-2.733,0.661,11,5
+IT,pair,slr,sheet,base count first,base count first width,3,3293,262,1250.967,1254.581,-3.614,-5.878,-1.223,8,1
+IT,pair,slr,sheet,base count first,base count first width,4,73,4,20.741,22.827,-2.086,-4.302,0.13,2,1
+IT,pair,slr,sheet,base count first,base count first width,5,216,11,60.342,59.89,0.453,0.217,0.688,2,2
+IT,pair,slr,sheet,base count word,base count word width,all,9716,644,3237.566,3243.988,-6.422,-12.905,-0.664,50,21
+IT,pair,slr,sheet,base count word,base count word width,1,3324,191,1012.263,1012.015,0.248,-2.547,2.971,27,15
+IT,pair,slr,sheet,base count word,base count word width,2,2810,176,880.518,882.13,-1.613,-3.405,0.197,11,2
+IT,pair,slr,sheet,base count word,base count word width,3,3293,262,1264.754,1268.584,-3.831,-7.261,-0.676,8,2
+IT,pair,slr,sheet,base count word,base count word width,4,73,4,21.137,22.692,-1.555,-3.23,0.12,2,1
+IT,pair,slr,sheet,base count word,base count word width,5,216,11,58.895,58.567,0.328,-0.004,0.66,2,1
+IT,pair,start,sheet,base,base width,all,7288,1616,4928.994,4926.385,2.61,-6.987,12.323,50,25
+IT,pair,start,sheet,base,base width,1,2392,257,1129.262,1127.931,1.331,-2.425,7.27,27,10
+IT,pair,start,sheet,base,base width,2,2154,693,1761.916,1763.856,-1.94,-6.969,2.022,11,6
+IT,pair,start,sheet,base,base width,3,2469,632,1888.688,1888.81,-0.121,-5.352,5.071,8,5
+IT,pair,start,sheet,base,base width,4,72,7,33.979,32.319,1.661,0.265,3.056,2,2
+IT,pair,start,sheet,base,base width,5,201,27,115.148,113.469,1.679,0.371,2.987,2,2
+IT,pair,start,sheet,base,base first,all,7288,1616,4928.994,4845.089,83.905,52.805,117.084,50,39
+IT,pair,start,sheet,base,base first,1,2392,257,1129.262,1104.543,24.719,11.277,38.856,27,18
+IT,pair,start,sheet,base,base first,2,2154,693,1761.916,1732.527,29.389,13.85,46.136,11,10
+IT,pair,start,sheet,base,base first,3,2469,632,1888.688,1862.184,26.504,4.657,44.993,8,7
+IT,pair,start,sheet,base,base first,4,72,7,33.979,31.407,2.572,0.578,4.567,2,2
+IT,pair,start,sheet,base,base first,5,201,27,115.148,114.427,0.721,0.337,1.105,2,2
+IT,pair,start,sheet,base width,base first width,all,7288,1616,4926.385,4845.429,80.956,49.632,113.66,50,38
+IT,pair,start,sheet,base width,base first width,1,2392,257,1127.931,1103.142,24.789,10.942,39.058,27,18
+IT,pair,start,sheet,base width,base first width,2,2154,693,1763.856,1733.837,30.019,14.682,46.243,11,10
+IT,pair,start,sheet,base width,base first width,3,2469,632,1888.81,1864.761,24.049,2.12,42.648,8,7
+IT,pair,start,sheet,base width,base first width,4,72,7,32.319,30.441,1.877,0.598,3.157,2,2
+IT,pair,start,sheet,base width,base first width,5,201,27,113.469,113.248,0.221,-0.08,0.522,2,1
+IT,pair,start,sheet,base first,base first width,all,7288,1616,4845.089,4845.429,-0.34,-8.515,7.0,50,26
+IT,pair,start,sheet,base first,base first width,1,2392,257,1104.543,1103.142,1.401,-1.717,6.039,27,14
+IT,pair,start,sheet,base first,base first width,2,2154,693,1732.527,1733.837,-1.31,-5.146,1.953,11,5
+IT,pair,start,sheet,base first,base first width,3,2469,632,1862.184,1864.761,-2.576,-7.792,1.576,8,3
+IT,pair,start,sheet,base first,base first width,4,72,7,31.407,30.441,0.966,0.285,1.646,2,2
+IT,pair,start,sheet,base first,base first width,5,201,27,114.427,113.248,1.179,0.556,1.802,2,2
+RF,pair,slr,hand,base,base width,all,7600,526,2725.669,2683.88,41.789,13.632,71.623,50,31
+RF,pair,slr,hand,base,base width,1,2608,159,861.802,863.982,-2.18,-17.455,14.298,27,11
+RF,pair,slr,hand,base,base width,2,2217,144,763.616,739.834,23.781,13.704,35.576,11,10
+RF,pair,slr,hand,base,base width,3,2539,207,1019.379,1000.653,18.726,3.375,33.01,8,7
+RF,pair,slr,hand,base,base width,4,82,5,25.755,25.648,0.107,-0.403,0.617,2,1
+RF,pair,slr,hand,base,base width,5,154,11,55.118,53.762,1.356,0.877,1.834,2,2
+RF,pair,slr,hand,base,base count,all,7600,526,2725.669,2657.818,67.851,36.948,103.418,50,35
+RF,pair,slr,hand,base,base count,1,2608,159,861.802,853.636,8.166,-2.82,20.268,27,13
+RF,pair,slr,hand,base,base count,2,2217,144,763.616,734.171,29.444,17.89,43.966,11,11
+RF,pair,slr,hand,base,base count,3,2539,207,1019.379,992.025,27.354,5.498,46.659,8,7
+RF,pair,slr,hand,base,base count,4,82,5,25.755,24.415,1.34,0.349,2.331,2,2
+RF,pair,slr,hand,base,base count,5,154,11,55.118,53.571,1.547,1.241,1.853,2,2
+RF,pair,slr,hand,base width,base count width,all,7600,526,2683.88,2663.032,20.847,6.342,36.389,50,34
+RF,pair,slr,hand,base width,base count width,1,2608,159,863.982,854.481,9.501,1.873,17.318,27,17
+RF,pair,slr,hand,base width,base count width,2,2217,144,739.834,736.585,3.25,-2.717,9.236,11,8
+RF,pair,slr,hand,base width,base count width,3,2539,207,1000.653,993.867,6.786,-3.39,17.288,8,6
+RF,pair,slr,hand,base width,base count width,4,82,5,25.648,24.475,1.173,0.582,1.764,2,2
+RF,pair,slr,hand,base width,base count width,5,154,11,53.762,53.624,0.138,-0.122,0.399,2,1
+RF,pair,slr,hand,base count,base count width,all,7600,526,2657.818,2663.032,-5.214,-10.85,0.251,50,19
+RF,pair,slr,hand,base count,base count width,1,2608,159,853.636,854.481,-0.846,-3.577,2.029,27,10
+RF,pair,slr,hand,base count,base count width,2,2217,144,734.171,736.585,-2.414,-5.299,0.25,11,4
+RF,pair,slr,hand,base count,base count width,3,2539,207,992.025,993.867,-1.842,-5.551,1.778,8,3
+RF,pair,slr,hand,base count,base count width,4,82,5,24.415,24.475,-0.06,-0.171,0.05,2,1
+RF,pair,slr,hand,base count,base count width,5,154,11,53.571,53.624,-0.053,-0.486,0.38,2,1
+RF,pair,slr,hand,base count,base count first,all,7600,526,2657.818,2584.57,73.248,32.715,116.991,50,32
+RF,pair,slr,hand,base count,base count first,1,2608,159,853.636,840.12,13.516,-10.426,37.98,27,15
+RF,pair,slr,hand,base count,base count first,2,2217,144,734.171,697.908,36.264,13.218,64.043,11,9
+RF,pair,slr,hand,base count,base count first,3,2539,207,992.025,963.144,28.881,18.697,39.928,8,8
+RF,pair,slr,hand,base count,base count first,4,82,5,24.415,27.419,-3.004,-3.307,-2.701,2,0
+RF,pair,slr,hand,base count,base count first,5,154,11,53.571,55.98,-2.409,-4.368,-0.45,2,0
+RF,pair,slr,hand,base count width,base count first width,all,7600,526,2663.032,2574.723,88.309,50.126,129.851,50,32
+RF,pair,slr,hand,base count width,base count first width,1,2608,159,854.481,832.321,22.161,2.486,41.757,27,15
+RF,pair,slr,hand,base count width,base count first width,2,2217,144,736.585,698.594,37.991,14.399,65.821,11,9
+RF,pair,slr,hand,base count width,base count first width,3,2539,207,993.867,960.698,33.168,22.892,43.595,8,8
+RF,pair,slr,hand,base count width,base count first width,4,82,5,24.475,27.288,-2.813,-3.3,-2.325,2,0
+RF,pair,slr,hand,base count width,base count first width,5,154,11,53.624,55.822,-2.198,-4.118,-0.279,2,0
+RF,pair,slr,hand,base count first,base count first width,all,7600,526,2584.57,2574.723,9.847,1.122,19.151,50,35
+RF,pair,slr,hand,base count first,base count first width,1,2608,159,840.12,832.321,7.8,1.453,14.617,27,19
+RF,pair,slr,hand,base count first,base count first width,2,2217,144,697.908,698.594,-0.687,-5.287,2.894,11,8
+RF,pair,slr,hand,base count first,base count first width,3,2539,207,963.144,960.698,2.445,-1.461,6.624,8,5
+RF,pair,slr,hand,base count first,base count first width,4,82,5,27.419,27.288,0.131,0.056,0.206,2,2
+RF,pair,slr,hand,base count first,base count first width,5,154,11,55.98,55.822,0.158,-0.315,0.63,2,1
+RF,pair,slr,hand,base count word,base count word width,all,7600,526,2660.041,2656.979,3.062,-3.587,9.433,50,31
+RF,pair,slr,hand,base count word,base count word width,1,2608,159,867.068,862.341,4.726,2.082,8.025,27,21
+RF,pair,slr,hand,base count word,base count word width,2,2217,144,711.764,712.431,-0.667,-3.418,1.88,11,5
+RF,pair,slr,hand,base count word,base count word width,3,2539,207,1001.029,1002.07,-1.042,-5.777,3.723,8,3
+RF,pair,slr,hand,base count word,base count word width,4,82,5,27.354,27.403,-0.049,-0.179,0.081,2,1
+RF,pair,slr,hand,base count word,base count word width,5,154,11,52.827,52.734,0.093,-0.347,0.533,2,1
+RF,pair,start,hand,base,base width,all,5953,1401,4366.796,4370.638,-3.842,-14.838,7.44,50,20
+RF,pair,start,hand,base,base width,1,1902,213,1005.929,1005.441,0.489,-5.507,8.009,27,10
+RF,pair,start,hand,base,base width,2,1807,614,1616.186,1618.416,-2.229,-8.62,4.099,11,4
+RF,pair,start,hand,base,base width,3,2025,544,1611.506,1614.755,-3.249,-8.139,2.067,8,3
+RF,pair,start,hand,base,base width,4,79,8,42.029,40.325,1.704,1.698,1.71,2,2
+RF,pair,start,hand,base,base width,5,140,22,91.145,91.701,-0.556,-1.955,0.843,2,1
+RF,pair,start,hand,base,base first,all,5953,1401,4366.796,4261.36,105.436,67.355,148.584,50,41
+RF,pair,start,hand,base,base first,1,1902,213,1005.929,971.958,33.972,21.998,47.685,27,23
+RF,pair,start,hand,base,base first,2,1807,614,1616.186,1570.587,45.6,17.216,74.912,11,9
+RF,pair,start,hand,base,base first,3,2025,544,1611.506,1587.111,24.395,4.495,41.119,8,7
+RF,pair,start,hand,base,base first,4,79,8,42.029,43.261,-1.231,-1.296,-1.167,2,0
+RF,pair,start,hand,base,base first,5,140,22,91.145,88.444,2.701,2.32,3.082,2,2
+RF,pair,start,hand,base width,base first width,all,5953,1401,4370.638,4258.537,112.101,73.28,156.66,50,42
+RF,pair,start,hand,base width,base first width,1,1902,213,1005.441,970.048,35.393,23.522,48.648,27,24
+RF,pair,start,hand,base width,base first width,2,1807,614,1618.416,1570.299,48.117,18.934,78.337,11,9
+RF,pair,start,hand,base width,base first width,3,2025,544,1614.755,1588.222,26.533,6.226,42.915,8,7
+RF,pair,start,hand,base width,base first width,4,79,8,40.325,41.091,-0.765,-0.941,-0.589,2,0
+RF,pair,start,hand,base width,base first width,5,140,22,91.701,88.877,2.824,2.368,3.28,2,2
+RF,pair,start,hand,base first,base first width,all,5953,1401,4261.36,4258.537,2.823,-8.353,13.962,50,23
+RF,pair,start,hand,base first,base first width,1,1902,213,971.958,970.048,1.91,-2.974,7.709,27,12
+RF,pair,start,hand,base first,base first width,2,1807,614,1570.587,1570.299,0.288,-5.589,6.343,11,4
+RF,pair,start,hand,base first,base first width,3,2025,544,1587.111,1588.222,-1.111,-8.365,5.89,8,4
+RF,pair,start,hand,base first,base first width,4,79,8,43.261,41.091,2.17,2.053,2.287,2,2
+RF,pair,start,hand,base first,base first width,5,140,22,88.444,88.877,-0.433,-1.757,0.891,2,1
+RF,pair,slr,sheet,base,base width,all,7600,526,2722.627,2667.752,54.874,29.619,83.371,50,40
+RF,pair,slr,sheet,base,base width,1,2608,159,851.028,840.53,10.498,1.639,21.105,27,19
+RF,pair,slr,sheet,base,base width,2,2217,144,768.788,743.253,25.535,11.297,40.888,11,10
+RF,pair,slr,sheet,base,base width,3,2539,207,1022.511,1005.116,17.395,0.755,33.287,8,7
+RF,pair,slr,sheet,base,base width,4,82,5,24.905,24.141,0.764,0.298,1.23,2,2
+RF,pair,slr,sheet,base,base width,5,154,11,55.395,54.712,0.683,0.675,0.692,2,2
+RF,pair,slr,sheet,base,base count,all,7600,526,2722.627,2653.817,68.81,41.491,100.082,50,40
+RF,pair,slr,sheet,base,base count,1,2608,159,851.028,837.01,14.017,5.513,23.248,27,18
+RF,pair,slr,sheet,base,base count,2,2217,144,768.788,739.734,29.054,14.469,45.619,11,11
+RF,pair,slr,sheet,base,base count,3,2539,207,1022.511,999.502,23.009,4.233,38.032,8,7
+RF,pair,slr,sheet,base,base count,4,82,5,24.905,23.719,1.186,0.408,1.965,2,2
+RF,pair,slr,sheet,base,base count,5,154,11,55.395,53.852,1.543,0.9,2.187,2,2
+RF,pair,slr,sheet,base width,base count width,all,7600,526,2667.752,2655.324,12.429,2.908,22.523,50,32
+RF,pair,slr,sheet,base width,base count width,1,2608,159,840.53,834.882,5.649,-0.658,11.948,27,16
+RF,pair,slr,sheet,base width,base count width,2,2217,144,743.253,740.377,2.877,-1.452,6.865,11,7
+RF,pair,slr,sheet,base width,base count width,3,2539,207,1005.116,1001.967,3.149,-1.979,9.374,8,6
+RF,pair,slr,sheet,base width,base count width,4,82,5,24.141,23.663,0.478,-0.525,1.481,2,1
+RF,pair,slr,sheet,base width,base count width,5,154,11,54.712,54.435,0.277,0.01,0.544,2,2
+RF,pair,slr,sheet,base count,base count width,all,7600,526,2653.817,2655.324,-1.506,-6.727,3.52,50,20
+RF,pair,slr,sheet,base count,base count width,1,2608,159,837.01,834.882,2.129,-0.645,5.143,27,12
+RF,pair,slr,sheet,base count,base count width,2,2217,144,739.734,740.377,-0.643,-2.649,1.23,11,5
+RF,pair,slr,sheet,base count,base count width,3,2539,207,999.502,1001.967,-2.465,-5.586,0.375,8,2
+RF,pair,slr,sheet,base count,base count width,4,82,5,23.719,23.663,0.056,-0.186,0.297,2,1
+RF,pair,slr,sheet,base count,base count width,5,154,11,53.852,54.435,-0.583,-0.951,-0.215,2,0
+RF,pair,slr,sheet,base count,base count first,all,7600,526,2653.817,2571.212,82.605,43.597,127.394,50,34
+RF,pair,slr,sheet,base count,base count first,1,2608,159,837.01,816.555,20.455,0.334,41.817,27,16
+RF,pair,slr,sheet,base count,base count first,2,2217,144,739.734,700.829,38.905,12.611,70.185,11,9
+RF,pair,slr,sheet,base count,base count first,3,2539,207,999.502,970.89,28.611,19.408,39.148,8,8
+RF,pair,slr,sheet,base count,base count first,4,82,5,23.719,26.699,-2.98,-3.492,-2.468,2,0
+RF,pair,slr,sheet,base count,base count first,5,154,11,53.852,56.239,-2.387,-4.817,0.043,2,1
+RF,pair,slr,sheet,base count width,base count first width,all,7600,526,2655.324,2569.537,85.787,47.275,129.147,50,34
+RF,pair,slr,sheet,base count width,base count first width,1,2608,159,834.882,813.689,21.193,1.918,41.375,27,16
+RF,pair,slr,sheet,base count width,base count first width,2,2217,144,740.377,701.175,39.201,13.204,69.563,11,9
+RF,pair,slr,sheet,base count width,base count first width,3,2539,207,1001.967,972.108,29.859,20.034,40.479,8,8
+RF,pair,slr,sheet,base count width,base count first width,4,82,5,23.663,26.6,-2.936,-3.28,-2.592,2,0
+RF,pair,slr,sheet,base count width,base count first width,5,154,11,54.435,55.965,-1.531,-3.35,0.289,2,1
+RF,pair,slr,sheet,base count first,base count first width,all,7600,526,2571.212,2569.537,1.675,-3.185,6.454,50,32
+RF,pair,slr,sheet,base count first,base count first width,1,2608,159,816.555,813.689,2.866,-1.164,7.059,27,20
+RF,pair,slr,sheet,base count first,base count first width,2,2217,144,700.829,701.175,-0.346,-1.37,0.712,11,5
+RF,pair,slr,sheet,base count first,base count first width,3,2539,207,970.89,972.108,-1.218,-3.247,0.352,8,3
+RF,pair,slr,sheet,base count first,base count first width,4,82,5,26.699,26.6,0.099,0.026,0.173,2,2
+RF,pair,slr,sheet,base count first,base count first width,5,154,11,56.239,55.965,0.273,0.03,0.516,2,2
+RF,pair,slr,sheet,base count word,base count word width,all,7600,526,2609.071,2609.156,-0.085,-4.2,3.904,50,25
+RF,pair,slr,sheet,base count word,base count word width,1,2608,159,830.63,828.223,2.408,0.038,4.997,27,15
+RF,pair,slr,sheet,base count word,base count word width,2,2217,144,709.766,710.69,-0.924,-2.249,0.232,11,5
+RF,pair,slr,sheet,base count word,base count word width,3,2539,207,989.842,991.535,-1.693,-4.088,0.685,8,3
+RF,pair,slr,sheet,base count word,base count word width,4,82,5,25.949,25.8,0.149,0.063,0.234,2,2
+RF,pair,slr,sheet,base count word,base count word width,5,154,11,52.883,52.907,-0.024,-0.025,-0.022,2,0
+RF,pair,start,sheet,base,base width,all,5953,1401,4118.312,4113.869,4.444,-3.373,13.0,50,26
+RF,pair,start,sheet,base,base width,1,1902,213,905.731,904.318,1.413,-2.681,7.953,27,11
+RF,pair,start,sheet,base,base width,2,1807,614,1509.128,1509.841,-0.713,-4.715,3.228,11,6
+RF,pair,start,sheet,base,base width,3,2025,544,1578.441,1577.184,1.257,-1.734,3.846,8,5
+RF,pair,start,sheet,base,base width,4,79,8,38.264,36.874,1.39,0.26,2.52,2,2
+RF,pair,start,sheet,base,base width,5,140,22,86.748,85.652,1.097,0.201,1.993,2,2
+RF,pair,start,sheet,base,base first,all,5953,1401,4118.312,4045.775,72.538,46.145,100.49,50,39
+RF,pair,start,sheet,base,base first,1,1902,213,905.731,885.014,20.718,9.114,32.726,27,19
+RF,pair,start,sheet,base,base first,2,1807,614,1509.128,1485.877,23.251,10.944,35.465,11,9
+RF,pair,start,sheet,base,base first,3,2025,544,1578.441,1554.755,23.687,3.992,40.679,8,7
+RF,pair,start,sheet,base,base first,4,79,8,38.264,37.002,1.262,0.348,2.177,2,2
+RF,pair,start,sheet,base,base first,5,140,22,86.748,83.128,3.62,1.187,6.053,2,2
+RF,pair,start,sheet,base width,base first width,all,5953,1401,4113.869,4043.302,70.566,44.215,97.325,50,40
+RF,pair,start,sheet,base width,base first width,1,1902,213,904.318,883.887,20.431,8.598,32.645,27,20
+RF,pair,start,sheet,base width,base first width,2,1807,614,1509.841,1485.542,24.299,11.731,36.571,11,9
+RF,pair,start,sheet,base width,base first width,3,2025,544,1577.184,1555.426,21.758,2.722,37.51,8,7
+RF,pair,start,sheet,base width,base first width,4,79,8,36.874,36.045,0.829,0.391,1.267,2,2
+RF,pair,start,sheet,base width,base first width,5,140,22,85.652,82.402,3.25,1.352,5.148,2,2
+RF,pair,start,sheet,base first,base first width,all,5953,1401,4045.775,4043.302,2.473,-3.773,8.859,50,28
+RF,pair,start,sheet,base first,base first width,1,1902,213,885.014,883.887,1.126,-2.401,6.17,27,13
+RF,pair,start,sheet,base first,base first width,2,1807,614,1485.877,1485.542,0.334,-2.882,3.729,11,6
+RF,pair,start,sheet,base first,base first width,3,2025,544,1554.755,1555.426,-0.671,-3.42,1.495,8,5
+RF,pair,start,sheet,base first,base first width,4,79,8,37.002,36.045,0.957,0.303,1.611,2,2
+RF,pair,start,sheet,base first,base first width,5,140,22,83.128,82.402,0.726,0.366,1.087,2,2

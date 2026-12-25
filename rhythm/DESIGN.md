@@ -1,0 +1,8 @@
+# Do nearby final y strokes share a shape?
+
+This is a physical handwriting question prompted by three tails on f116r. It cannot measure tempo. I will exclude the two pages that suggested the question (f116r, f103r) in the main tests and add them back separately.
+
+1. Use all five assigned hands in the registered running text, including pages with only the standardized 1,400-pixel-wide photographs. Use the earlier head detector. Measure the early leftward travel of the center of each final y, between a narrow band near depth two and one near depth eight. Use only reliable heads and continuous traces. Check the full-size photographs where available, stricter screening, a shorter depth, and a measure of change in slope. Examine a sample visually.
+2. Compare **different spellings** on a single face. Primary pairs are immediately adjacent word positions within an uninterrupted line, and adjacent numbered lines in a paragraph. Separate the line wrap in reading order from physical proximity on the page. Compare alongside the same tests removing even pairs with the same sign before y.
+3. Center within page and check spelling, role and position. Compare with more distant pairs, assess evidence across sheets, and distinguish any sustained patch of similar strokes from an effect of immediate adjacency. For example, keep the row fixed and rearrange the strokes within it. Include differences between hands where there are enough independent examples. Avoid turning a sparse hand or one distinctive page into a general rule.
+4. A pair of similar curves can arise from layout, local pen angle, the hand, or measurement error. Associations alone cannot establish a motor process, pen order or writing speed.

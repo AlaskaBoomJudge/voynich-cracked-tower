@@ -1,0 +1,45 @@
+58 pages; Final 5033 words; Done 23764
+Vienna 4135 as written                                21700 | tie   43.0 | shuffled   0.9 | 100 commonest cover 28.8% | kinds 9752 | used once 77% of kinds
+  marks over letters dropped                          21700 | tie   53.4 | shuffled  -0.0 | 100 commonest cover 33.2% | kinds 8243 | used once 74% of kinds
+  only plain letters kept                             21700 | tie   43.8 | shuffled   0.0 | 100 commonest cover 35.0% | kinds 7214 | used once 70% of kinds
+page  words  creator
+4135/Done/page/0023_DTL_3262558-0023.xml 456 Transkribus ['<TranskribusMetadata docId="5059195" pageId="82698303" pageNr="23" tsid="213487051" status="DONE" userId="295670" imgUrl="https://files.transkribus.eu/Get?id=CTYIVUBHROKFFVFDNGGDUGEJ&amp;fileType=view" xmlUrl="https://files.transkribus.eu/Get?id=YVPMESSDWUBKUDQKGIQHPRLJ" imageId="68046512"/>']
+4135/Done/page/0032_DTL_3262558-0032.xml 459 Transkribus ['<TranskribusMetadata docId="5059195" pageId="82698268" pageNr="32" tsid="213108976" status="DONE" userId="197496" imgUrl="https://files.transkribus.eu/Get?id=OLOZNMPZZOHXHVTLEVNWOHOM&amp;fileType=view" xmlUrl="https://files.transkribus.eu/Get?id=RJKBQRBAMFPIOGECCSEYUFME" imageId="68046609"/>']
+4135/Done/page/0033_DTL_3262558-0033.xml 435 Transkribus ['<TranskribusMetadata docId="5059195" pageId="82698308" pageNr="33" tsid="211646871" status="DONE" userId="138229" imgUrl="https://files.transkribus.eu/Get?id=BDKIRGIPBDSFZFMYZWUOLPPV&amp;fileType=view" xmlUrl="https://files.transkribus.eu/Get?id=DIIIKSIORWQFQXREVPRPLDKX" imageId="68046517"/>']
+checked pages only                                     5033 | tie   38.6 | shuffled  -1.2 | 100 commonest cover 34.7% | kinds 2467 | used once 75% of kinds
+unchecked pages                                        5500 | tie   57.5 | shuffled   1.9 | 100 commonest cover 33.8% | kinds 2897 | used once 79% of kinds
+Voynich ZL 2+3                                         5500 | tie   19.7 | shuffled   0.3 | 100 commonest cover 56.6% | kinds 1536 | used once 68% of kinds
+Voynich ZL 1                                           5500 | tie   11.4 | shuffled   0.6 | 100 commonest cover 52.0% | kinds 1764 | used once 70% of kinds
+Egerton herbal, Latin, abbreviations expanded          5500 | tie  198.9 | shuffled   0.6 | 100 commonest cover 43.9% | kinds 1934 | used once 63% of kinds
+other Latin, abbreviations written out by the editors
+  herbarium_egerton747                                21700 | tie  323.3 | shuffled  -2.1 | 100 commonest cover 43.9% | kinds 4762 | used once 57% of kinds
+  michael_scot_liber_introductorius                   21700 | tie  203.4 | shuffled  -1.6 | 100 commonest cover 42.4% | kinds 5384 | used once 62% of kinds
+  platearius_practica                                 21700 | tie  253.4 | shuffled  -0.7 | 100 commonest cover 40.4% | kinds 4955 | used once 55% of kinds
+  torrella_imaginibus_astrologicis                    21700 | tie  106.3 | shuffled  -0.3 | 100 commonest cover 34.1% | kinds 6048 | used once 61% of kinds
+  bacon_secretum_secretorum                           21700 | tie  189.6 | shuffled   0.1 | 100 commonest cover 38.8% | kinds 6115 | used once 61% of kinds
+Voynich ZL 2+3                                        21700 | tie   55.2 | shuffled  -1.5 | 100 commonest cover 49.7% | kinds 4512 | used once 68% of kinds
+Voynich ZL 1                                          10481 | tie   24.4 | shuffled  -0.7 | 100 commonest cover 47.5% | kinds 2985 | used once 68% of kinds
+['et 734', '⁊ 579', 'ĩ 461', 'nõ 387', 'ꝙ 329', 'ad 324', 'ut 265', 'in 239', 'ꝑ 231', 'de 222', 'ẽ 181', 'ex 153', 'est 144', 'q̃ 133', 'cũ 121', 's 119', 'qr 113', 'si 106', 'a 104', '∕ 98', 'qui 90', '÷ 83', 'se 79', 'dei 73', 'hoc 71', 'sic 69', 'sub 68', 'quo 64', 'ꝓ 59', 'sũt 58', 'go 57', 'suꝑ 56', 'qͥ 55', 'enĩ 55', 'sit 55', 'qd 54', 'p 54', 'q 51', 'hc 50', 'eis 49', 'tñ 49', 'aut̃ 48', 'ͦ 48', 'nisi 47', 'ab 46', 'eccĩe 46', 'eiꝰ 45', 'hᶜ 45', '2ᵐ 44', 'spẽ 44', 'ꝙ̃ 43', 'fuit 41', 'illa 41', 'ͣ 40', 'eos 40', 'uł 40', 'eciã 39', 'ne 37', 'uñ 36', 'quã 36']
+   et {'et': 734}
+   i {'ĩ': 461, 'i': 30, 'i᷑': 23, 'ī': 21, 'i͂': 20, 'ĩ': 18, 'ī': 7}
+   ⁊ {'⁊': 579}
+   no {'nõ': 387, 'nõ': 35, 'nō': 14, 'no͂': 12, 'no᷉': 9, 'no': 4, 'no᷑': 4}
+   ꝙ {'ꝙ': 329, 'ꝙ̃': 43, 'ꝙͣ': 20, 'ꝙ͂': 5, 'ꝙ᷉': 2, 'ꝙ̾': 2, 'ꝙͥ': 1}
+   ad {'ad': 324}
+   q {'q̃': 133, 'qͥ': 55, 'q': 51, 'qͣ': 18, 'qͦ': 13, 'q̄': 10, 'q᷉': 7}
+   ut {'ut': 265, 'ut̾': 4, 'u͂t': 1, 'ũt': 1, 'utͣ': 1}
+    {'ͦ': 48, 'ͣ': 40, '᷑': 29, 'ͭ': 25, 'ͤ': 21, 'ͫ': 20, 'ͨ': 18}
+   in {'in': 239, 'ĩn': 1}
+   ꝑ {'ꝑ': 231}
+   e {'ẽ': 181, 'ẽ': 14, 'e͂': 9, 'e': 8, 'e᷉': 8, 'e᷑': 2, 'ē': 2}
+   de {'de': 222, 'dẽ': 2, 'de̾': 1, 'de᷒': 1}
+   ex {'ex': 153, 'exͣ': 7, 'ex̃': 1}
+   est {'est': 144, 'ẽst': 1}
+   cu {'cũ': 121, 'cū': 7, 'cu͂': 5, 'cu᷉': 3, 'cu᷑': 3, 'cû': 1}
+   a {'a': 104, 'ã': 12, 'a̾': 5, 'aͭ': 1, 'aͧ': 1, 'â': 1}
+   s {'s': 119, 'sͧ': 1, 'sͥ': 1, 's̾': 1, 'sͣ': 1}
+   qr {'qr': 113, 'q̃r': 1, 'qrͣ': 1}
+   sic {'sic': 69, 'sic̃': 21, 'sĩc': 15, 'sĩc': 1, 'siĉ': 1, 'sīc': 1, 'sîc': 1}
+   si {'si': 106, 'sĩ': 1, 'siͥ': 1}
+   aut {'aut̃': 48, 'aut': 22, 'aũt': 20, 'aut͂': 4, 'aũt̃': 3, 'aũt': 2, 'aut᷉': 2}
+copyists (words each): [4718, 2575, 2058, 1890, 1889, 1838, 1805, 1618, 1579, 1548, 1306, 1033, 1018, 1000, 994, 912, 560, 456]

@@ -1,0 +1,11 @@
+# Numbers in windows.csv. Reviewed against the manuscript sampling grid.
+# Non-y or head localization unreliable
+head 10 16 17 19 27 31 40 53 60 67 74 89 111 112 114 132 133 170 174 177 183 191 192 193 209 215 233 263 294
+# Other strokes or artwork directly underneath or close enough to be uncertain
+below 23 26 33 66 82 90 93 110 128 135 164 167 171 172 194 196 199 200 231 232 241 243 251 252 264 270 271 274 279 281 285 295
+# Other stroke near the head or uncertain separation from marginal ink
+edge 39 41 73 87 95 107 121 147 157 159 173 213 220 242 257 259 268
+# Separate match by spelling and page. Only inspect the free stretch above the next row.
+repeat_bad 480 483 487 488 489
+# Head misplaced or line tracker started on another part of loop, or picked up another sign
+tracking 9 37 62 77 102 140 179 190 221

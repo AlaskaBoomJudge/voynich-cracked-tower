@@ -1,0 +1,12 @@
+Voynich scribe 1, ZL, signs                  chunks  10279 mean length  4.1 | crossing: last sign +0.209, four signs +0.365 | space guessed: precision 0.89 recall 0.87
+Voynich scribe 2, ZL, signs                  chunks  10756 mean length  4.5 | crossing: last sign +0.330, four signs +0.547 | space guessed: precision 0.91 recall 0.92
+Voynich scribe 3, ZL, signs                  chunks  10937 mean length  4.8 | crossing: last sign +0.319, four signs +0.556 | space guessed: precision 0.90 recall 0.90
+Voynich scribe 1, ZL, joined                 chunks  10279 mean length  3.5 | crossing: last sign +0.225, four signs +0.384 | space guessed: precision 0.88 recall 0.87
+Voynich scribe 2, ZL, joined                 chunks  10756 mean length  3.7 | crossing: last sign +0.321, four signs +0.526 | space guessed: precision 0.90 recall 0.91
+Voynich scribe 3, ZL, joined                 chunks  10937 mean length  3.8 | crossing: last sign +0.333, four signs +0.505 | space guessed: precision 0.90 recall 0.89
+Voynich scribe 1, IT, signs                  chunks  10168 mean length  4.2 | crossing: last sign +0.175, four signs +0.286 | space guessed: precision 0.89 recall 0.88
+Voynich scribe 2, IT, signs                  chunks  10662 mean length  4.5 | crossing: last sign +0.301, four signs +0.522 | space guessed: precision 0.91 recall 0.92
+Voynich scribe 3, IT, signs                  chunks  10809 mean length  4.8 | crossing: last sign +0.292, four signs +0.512 | space guessed: precision 0.91 recall 0.91
+Voynich scribe 1, IT, joined                 chunks  10168 mean length  3.6 | crossing: last sign +0.175, four signs +0.272 | space guessed: precision 0.89 recall 0.88
+Voynich scribe 2, IT, joined                 chunks  10662 mean length  3.8 | crossing: last sign +0.316, four signs +0.469 | space guessed: precision 0.91 recall 0.91
+Voynich scribe 3, IT, joined                 chunks  10809 mean length  3.9 | crossing: last sign +0.293, four signs +0.496 | space guessed: precision 0.90 recall 0.90

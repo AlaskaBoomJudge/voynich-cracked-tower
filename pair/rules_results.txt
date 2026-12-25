@@ -1,0 +1,282 @@
+main
+n 2283 hands Counter({'2': 864, '1': 752, '3': 557, '5': 65, '4': 27, '': 18})
+all LNR 1236 ch sh q qo o 338 293 64 61 251
+all Y 726 ch sh q qo o 104 56 249 247 89
+all single-y 44 ch sh q qo o 22 10 0 0 6
+all rest 277 ch sh q qo o 44 27 24 23 48
+1 LNR 405 ch sh q qo o 140 66 17 16 70
+1 Y 198 ch sh q qo o 53 20 28 28 13
+1 single-y 7 ch sh q qo o 3 1 0 0 2
+1 rest 142 ch sh q qo o 31 13 12 11 21
+2 LNR 450 ch sh q qo o 99 131 26 24 107
+2 Y 348 ch sh q qo o 33 21 160 158 43
+2 single-y 18 ch sh q qo o 6 6 0 0 3
+2 rest 48 ch sh q qo o 5 3 6 6 14
+3 LNR 334 ch sh q qo o 85 80 20 20 69
+3 Y 145 ch sh q qo o 13 11 54 54 29
+3 single-y 16 ch sh q qo o 10 3 0 0 1
+3 rest 62 ch sh q qo o 5 6 5 5 10
+predecessor 1 (3 includes all later nonfinal targets)
+LNR all 1236 ch sh q qo o 338 293 64 61 251 q% 5.2 qo/(qo+o)% 19.6
+Y all 726 ch sh q qo o 104 56 249 247 89 q% 34.3 qo/(qo+o)% 73.5
+same base ol [('LNR', 2, 44), ('Y', 15, 29)]
+same base okeey [('LNR', 2, 7), ('Y', 18, 26)]
+same base okain [('LNR', 5, 12), ('Y', 9, 11)]
+same base okedy [('LNR', 0, 2), ('Y', 16, 18)]
+ch to q 16 89
+sh to q 23 133
+shedy to q 5 7
+chedy to q 2 6
+shey to q 0 3
+chey to q 0 5
+ending 648 right 498 baseline 340 accuracy 0.769 by fold 0.791 0.747
+ending_or_sh 648 right 491 baseline 340 accuracy 0.758 by fold 0.781 0.735
+predecessor 2 (3 includes all later nonfinal targets)
+LNR all 1058 ch sh q qo o 281 171 83 81 215 q% 7.8 qo/(qo+o)% 27.4
+LNR ch 209 ch sh q qo o 71 25 13 13 32 q% 6.2 qo/(qo+o)% 28.9
+LNR sh 118 ch sh q qo o 17 22 31 30 18 q% 26.3 qo/(qo+o)% 62.5
+Y all 974 ch sh q qo o 130 63 337 328 174 q% 34.6 qo/(qo+o)% 65.3
+Y ch 239 ch sh q qo o 36 14 65 63 44 q% 27.2 qo/(qo+o)% 58.9
+Y sh 219 ch sh q qo o 17 13 107 106 31 q% 48.9 qo/(qo+o)% 77.4
+same base ol [('LNR', 1, 21), ('Y', 16, 33)]
+same base okeey [('LNR', 4, 7), ('Y', 22, 27)]
+same base okain [('LNR', 6, 15), ('Y', 20, 24)]
+same base okedy [('LNR', 2, 7), ('Y', 28, 34)]
+ch to q 83 508
+sh to q 143 386
+shedy to q 34 52
+chedy to q 17 39
+shey to q 22 46
+chey to q 13 40
+ending 798 right 543 baseline 409 accuracy 0.680 by fold 0.673 0.688
+ending_or_sh 798 right 555 baseline 409 accuracy 0.695 by fold 0.68 0.71
+predecessor 3 (3 includes all later nonfinal targets)
+LNR all 5893 ch sh q qo o 1427 649 438 428 1503 q% 7.4 qo/(qo+o)% 22.2
+LNR ch 833 ch sh q qo o 223 59 73 71 192 q% 8.8 qo/(qo+o)% 27.0
+LNR sh 251 ch sh q qo o 32 38 62 61 38 q% 24.7 qo/(qo+o)% 61.6
+Y all 5168 ch sh q qo o 692 253 1460 1434 1015 q% 28.3 qo/(qo+o)% 58.6
+Y ch 1257 ch sh q qo o 168 45 323 321 225 q% 25.7 qo/(qo+o)% 58.8
+Y sh 710 ch sh q qo o 68 50 310 303 112 q% 43.7 qo/(qo+o)% 73.0
+same base ol [('LNR', 12, 185), ('Y', 47, 95)]
+same base okeey [('LNR', 21, 51), ('Y', 101, 133)]
+same base okain [('LNR', 20, 54), ('Y', 124, 149)]
+same base okedy [('LNR', 12, 38), ('Y', 112, 144)]
+ch to q 419 2326
+sh to q 394 1092
+shedy to q 100 196
+chedy to q 105 234
+shey to q 51 105
+chey to q 45 165
+ending 4380 right 2937 baseline 2518 accuracy 0.671 by fold 0.682 0.66
+ending_or_sh 4380 right 2960 baseline 2518 accuracy 0.676 by fold 0.688 0.664
+word 1 to next, LNR vs Y > qo given o/qo. Matching hand and next base
+strata 52 n 323 rates & delta pp [28.26 68.35 40.09] CI [25.53 49.53]
+word 2 to next, LNR vs Y > qo given o/qo. Matching hand and next base
+strata 68 n 507 rates & delta pp [28.92 63.57 34.65] CI [26.44 44.05]
+ch vs sh > q, matching hand and predecessor minus ch/sh any
+strata 69 n 625 rates & delta pp [23.76 37.93 14.17] CI [ 6.13 24.02]
+ch vs sh > q, matching hand and predecessor minus ch/sh o or qo
+strata 29 n 217 rates & delta pp [64.26 81.58 17.33] CI [ 5.42 29.93]
+ch vs sh > qo, matching hand and BOTH stripped words
+strata 15 n 53 rates & delta pp [68.58 75.55  6.97] CI [-18.73  44.58]
+word 3 to next, LNR vs Y > qo given o/qo. Matching hand and next base
+strata 258 n 3583 rates & delta pp [25.46 54.83 29.37] CI [23.62 33.79]
+ch vs sh > q, matching hand and predecessor minus ch/sh any
+strata 170 n 2553 rates & delta pp [23.23 36.49 13.26] CI [ 9.52 17.57]
+ch vs sh > q, matching hand and predecessor minus ch/sh o or qo
+strata 92 n 1023 rates & delta pp [55.94 70.97 15.03] CI [ 9.81 20.92]
+ch vs sh > qo, matching hand and BOTH stripped words
+strata 80 n 359 rates & delta pp [68.42 72.79  4.37] CI [-5.26 12.26]
+ch vs sh at word two > q at 3,4,5, matching hand and predecessor minus ch/sh
+strata 69 n 625 rates & delta pp [23.76 37.93 14.17] CI [ 6.13 24.02]
+strata 69 n 625 rates & delta pp [18.76 18.87  0.1 ] CI [-4.7   5.13]
+strata 69 n 625 rates & delta pp [15.4  23.35  7.95] CI [ 1.44 12.83]
+same positions with paragraph matching instead
+strata 145 n 523 rates & delta pp [14.74 35.77 21.04] CI [12.36 28.49]
+strata 145 n 523 rates & delta pp [22.75 17.69 -5.06] CI [-11.67   1.27]
+strata 145 n 523 rates & delta pp [17.01 20.23  3.22] CI [-4.53  9.79]
+interior vs second word, matching hand and exact predecessor
+all ch strata 510 n 6990 rates & delta pp [19.39 24.55  5.16] CI [2.14 9.23]
+all sh strata 510 n 6990 rates & delta pp [ 8.4  17.87  9.47] CI [ 6.75 12.01]
+all q strata 510 n 6990 rates & delta pp [14.79 12.66 -2.13] CI [-4.7  -0.32]
+LNR ch strata 256 n 3781 rates & delta pp [24.67 29.95  5.27] CI [ 1.01 10.  ]
+LNR sh strata 256 n 3781 rates & delta pp [11.03 24.12 13.09] CI [ 8.37 17.  ]
+LNR q strata 256 n 3781 rates & delta pp [ 7.16  4.44 -2.72] CI [-4.62 -0.61]
+Y ch strata 191 n 2626 rates & delta pp [11.02 14.96  3.94] CI [0.22 9.76]
+Y sh strata 191 n 2626 rates & delta pp [4.96 8.02 3.06] CI [0.65 6.16]
+Y q strata 191 n 2626 rates & delta pp [30.64 31.54  0.9 ] CI [-6.09  4.91]
+joined
+n 2180 hands Counter({'2': 844, '1': 685, '3': 546, '5': 64, '4': 24, '': 17})
+all LNR 1187 ch sh q qo o 331 287 65 62 244
+all Y 766 ch sh q qo o 106 57 277 275 99
+all single-y 9 ch sh q qo o 2 2 0 0 2
+all rest 218 ch sh q qo o 37 25 27 26 44
+1 LNR 375 ch sh q qo o 134 62 17 16 61
+1 Y 196 ch sh q qo o 51 19 30 30 14
+1 rest 114 ch sh q qo o 28 11 13 12 21
+2 LNR 435 ch sh q qo o 99 129 26 24 105
+2 Y 367 ch sh q qo o 36 22 173 171 47
+2 single-y 7 ch sh q qo o 1 2 0 0 2
+2 rest 35 ch sh q qo o 3 4 7 7 10
+3 LNR 334 ch sh q qo o 87 81 21 21 72
+3 Y 163 ch sh q qo o 14 11 63 63 33
+3 single-y 2 ch sh q qo o 1 0 0 0 0
+3 rest 47 ch sh q qo o 4 5 5 5 10
+predecessor 1 (3 includes all later nonfinal targets)
+LNR all 1187 ch sh q qo o 331 287 65 62 244 q% 5.5 qo/(qo+o)% 20.3
+Y all 766 ch sh q qo o 106 57 277 275 99 q% 36.2 qo/(qo+o)% 73.5
+same base ol [('LNR', 2, 35), ('Y', 10, 18)]
+same base okeey [('LNR', 3, 9), ('Y', 21, 29)]
+same base okain [('LNR', 5, 10), ('Y', 12, 14)]
+same base okedy [('LNR', 0, 2), ('Y', 15, 17)]
+ch to q 16 83
+sh to q 22 122
+shedy to q 4 6
+chedy to q 2 6
+shey to q 0 2
+chey to q 0 4
+ending 680 right 519 baseline 343 accuracy 0.763 by fold 0.784 0.744
+ending_or_sh 680 right 512 baseline 343 accuracy 0.753 by fold 0.775 0.732
+predecessor 2 (3 includes all later nonfinal targets)
+LNR all 977 ch sh q qo o 261 139 91 89 214 q% 9.3 qo/(qo+o)% 29.4
+LNR ch 198 ch sh q qo o 63 27 12 12 29 q% 6.1 qo/(qo+o)% 29.3
+LNR sh 121 ch sh q qo o 17 21 35 34 17 q% 28.9 qo/(qo+o)% 66.7
+Y all 1010 ch sh q qo o 148 65 342 332 184 q% 33.9 qo/(qo+o)% 64.3
+Y ch 235 ch sh q qo o 43 15 61 59 41 q% 26.0 qo/(qo+o)% 59.0
+Y sh 213 ch sh q qo o 19 12 98 97 33 q% 46.0 qo/(qo+o)% 74.6
+same base ol [('LNR', 0, 15), ('Y', 14, 25)]
+same base okeey [('LNR', 6, 10), ('Y', 19, 26)]
+same base okain [('LNR', 8, 17), ('Y', 23, 27)]
+same base okedy [('LNR', 2, 7), ('Y', 29, 36)]
+ch to q 77 476
+sh to q 137 371
+shedy to q 33 50
+chedy to q 15 34
+shey to q 19 43
+chey to q 10 40
+ending 819 right 546 baseline 421 accuracy 0.667 by fold 0.663 0.67
+ending_or_sh 819 right 563 baseline 421 accuracy 0.687 by fold 0.676 0.699
+predecessor 3 (3 includes all later nonfinal targets)
+LNR all 5078 ch sh q qo o 1258 573 406 396 1362 q% 8.0 qo/(qo+o)% 22.5
+LNR ch 757 ch sh q qo o 203 57 73 71 183 q% 9.6 qo/(qo+o)% 28.0
+LNR sh 235 ch sh q qo o 32 35 57 56 36 q% 24.3 qo/(qo+o)% 60.9
+Y all 4740 ch sh q qo o 631 235 1363 1339 955 q% 28.8 qo/(qo+o)% 58.4
+Y ch 1135 ch sh q qo o 153 41 298 296 212 q% 26.3 qo/(qo+o)% 58.3
+Y sh 610 ch sh q qo o 58 42 262 256 97 q% 43.0 qo/(qo+o)% 72.5
+same base ol [('LNR', 11, 130), ('Y', 37, 69)]
+same base okeey [('LNR', 18, 45), ('Y', 100, 126)]
+same base okain [('LNR', 17, 49), ('Y', 115, 139)]
+same base okedy [('LNR', 12, 37), ('Y', 105, 136)]
+ch to q 395 2079
+sh to q 339 951
+shedy to q 83 161
+chedy to q 99 213
+shey to q 37 82
+chey to q 40 135
+ending 4052 right 2701 baseline 2317 accuracy 0.667 by fold 0.675 0.659
+ending_or_sh 4052 right 2721 baseline 2317 accuracy 0.672 by fold 0.68 0.664
+word 1 to next, LNR vs Y > qo given o/qo. Matching hand and next base
+strata 56 n 338 rates & delta pp [28.54 71.25 42.71] CI [28.15 53.79]
+word 2 to next, LNR vs Y > qo given o/qo. Matching hand and next base
+strata 70 n 499 rates & delta pp [32.75 66.76 34.02] CI [24.36 44.94]
+ch vs sh > q, matching hand and predecessor minus ch/sh any
+strata 69 n 579 rates & delta pp [23.23 38.67 15.44] CI [ 8.63 24.29]
+ch vs sh > q, matching hand and predecessor minus ch/sh o or qo
+strata 30 n 201 rates & delta pp [61.67 79.73 18.06] CI [ 3.84 32.62]
+ch vs sh > qo, matching hand and BOTH stripped words
+strata 14 n 46 rates & delta pp [65.15 75.19 10.04] CI [-24.56  54.41]
+word 3 to next, LNR vs Y > qo given o/qo. Matching hand and next base
+strata 249 n 3177 rates & delta pp [26.1  55.38 29.28] CI [23.3  34.04]
+ch vs sh > q, matching hand and predecessor minus ch/sh any
+strata 159 n 2146 rates & delta pp [24.43 36.51 12.08] CI [ 8.33 16.34]
+ch vs sh > q, matching hand and predecessor minus ch/sh o or qo
+strata 83 n 882 rates & delta pp [56.12 70.72 14.59] CI [ 8.29 20.53]
+ch vs sh > qo, matching hand and BOTH stripped words
+strata 64 n 280 rates & delta pp [71.48 77.58  6.1 ] CI [-5.89 15.21]
+ch vs sh at word two > q at 3,4,5, matching hand and predecessor minus ch/sh
+strata 69 n 579 rates & delta pp [23.23 38.67 15.44] CI [ 8.63 24.29]
+strata 69 n 579 rates & delta pp [20.33 21.26  0.93] CI [-5.56  7.84]
+strata 69 n 579 rates & delta pp [15.27 24.15  8.88] CI [ 1.57 15.22]
+same positions with paragraph matching instead
+strata 134 n 477 rates & delta pp [16.49 35.78 19.29] CI [10.57 27.2 ]
+strata 134 n 477 rates & delta pp [23.21 18.18 -5.03] CI [-11.91   0.85]
+strata 134 n 477 rates & delta pp [17.97 19.03  1.06] CI [-7.6   9.15]
+interior vs second word, matching hand and exact predecessor
+all ch strata 470 n 5727 rates & delta pp [19.99 25.02  5.03] CI [1.87 9.57]
+all sh strata 470 n 5727 rates & delta pp [ 8.6  18.88 10.28] CI [ 7.52 12.93]
+all q strata 470 n 5727 rates & delta pp [16.02 14.74 -1.29] CI [-4.79  1.16]
+LNR ch strata 241 n 3161 rates & delta pp [25.52 30.91  5.4 ] CI [ 1.04 10.77]
+LNR sh strata 241 n 3161 rates & delta pp [11.06 25.43 14.37] CI [ 9.69 18.58]
+LNR q strata 241 n 3161 rates & delta pp [ 7.72  4.64 -3.08] CI [-5.49 -0.56]
+Y ch strata 191 n 2381 rates & delta pp [11.33 14.89  3.56] CI [-0.36  9.72]
+Y sh strata 191 n 2381 rates & delta pp [4.94 8.15 3.22] CI [0.58 6.51]
+Y q strata 191 n 2381 rates & delta pp [30.19 33.65  3.46] CI [-4.25  8.24]
+short
+n 366 hands Counter({'3': 265, '1': 55, '2': 27, '': 13, '5': 4, '4': 2})
+all LNR 199 ch sh q qo o 74 34 9 9 43
+all Y 106 ch sh q qo o 13 9 28 27 23
+all single-y 8 ch sh q qo o 5 3 0 0 0
+all rest 53 ch sh q qo o 6 7 5 5 11
+1 LNR 39 ch sh q qo o 12 6 2 2 9
+1 Y 7 ch sh q qo o 0 1 1 1 2
+1 rest 9 ch sh q qo o 1 1 1 1 2
+2 LNR 13 ch sh q qo o 4 2 1 1 3
+2 Y 12 ch sh q qo o 1 2 2 2 3
+2 rest 2 ch sh q qo o 0 0 0 0 0
+3 LNR 140 ch sh q qo o 54 26 5 5 29
+3 Y 84 ch sh q qo o 11 6 24 23 18
+3 single-y 7 ch sh q qo o 4 3 0 0 0
+3 rest 34 ch sh q qo o 4 4 2 2 8
+predecessor 1 (3 includes all later nonfinal targets)
+LNR all 199 ch sh q qo o 74 34 9 9 43 q% 4.5 qo/(qo+o)% 17.3
+Y all 106 ch sh q qo o 13 9 28 27 23 q% 26.4 qo/(qo+o)% 54.0
+same base ol [('LNR', 0, 11), ('Y', 0, 2)]
+same base okeey [('LNR', 0, 1), ('Y', 4, 5)]
+same base okain [('LNR', 1, 2), ('Y', 2, 3)]
+same base okedy [('LNR', 0, 0), ('Y', 1, 2)]
+ch to q 0 9
+sh to q 2 13
+shedy to q 0 0
+chedy to q 0 0
+shey to q 0 1
+chey to q 0 0
+ending 102 right 70 baseline 66 accuracy 0.686 by fold 0.776 0.568
+ending_or_sh 102 right 68 baseline 66 accuracy 0.667 by fold 0.776 0.523
+predecessor 2 (3 includes all later nonfinal targets)
+LNR all 175 ch sh q qo o 53 15 23 23 45 q% 13.1 qo/(qo+o)% 33.8
+LNR ch 42 ch sh q qo o 15 2 9 9 6 q% 21.4 qo/(qo+o)% 60.0
+LNR sh 15 ch sh q qo o 3 1 5 5 3 q% 33.3 qo/(qo+o)% 62.5
+Y all 141 ch sh q qo o 22 6 51 50 16 q% 36.2 qo/(qo+o)% 75.8
+Y ch 46 ch sh q qo o 9 2 12 12 8 q% 26.1 qo/(qo+o)% 60.0
+Y sh 23 ch sh q qo o 2 0 13 13 3 q% 56.5 qo/(qo+o)% 81.2
+same base ol [('LNR', 0, 2), ('Y', 0, 0)]
+same base okeey [('LNR', 1, 1), ('Y', 5, 5)]
+same base okain [('LNR', 1, 3), ('Y', 1, 2)]
+same base okedy [('LNR', 0, 0), ('Y', 3, 3)]
+ch to q 22 98
+sh to q 22 53
+shedy to q 2 2
+chedy to q 0 4
+shey to q 3 5
+chey to q 3 15
+ending 134 right 95 baseline 73 accuracy 0.709 by fold 0.741 0.653
+ending_or_sh 134 right 97 baseline 73 accuracy 0.724 by fold 0.741 0.694
+predecessor 3 (3 includes all later nonfinal targets)
+LNR all 928 ch sh q qo o 232 68 75 75 257 q% 8.1 qo/(qo+o)% 22.6
+LNR ch 146 ch sh q qo o 34 10 8 8 35 q% 5.5 qo/(qo+o)% 18.6
+LNR sh 27 ch sh q qo o 3 3 13 13 6 q% 48.1 qo/(qo+o)% 68.4
+Y all 776 ch sh q qo o 128 34 246 240 152 q% 31.7 qo/(qo+o)% 61.2
+Y ch 198 ch sh q qo o 37 3 53 49 44 q% 26.8 qo/(qo+o)% 52.7
+Y sh 81 ch sh q qo o 11 4 30 30 19 q% 37.0 qo/(qo+o)% 61.2
+same base ol [('LNR', 1, 18), ('Y', 6, 12)]
+same base okeey [('LNR', 4, 14), ('Y', 28, 36)]
+same base okain [('LNR', 5, 10), ('Y', 7, 11)]
+same base okedy [('LNR', 3, 7), ('Y', 5, 9)]
+ch to q 64 388
+sh to q 48 124
+shedy to q 7 15
+chedy to q 18 41
+shey to q 6 13
+chey to q 8 23
+ending 724 right 497 baseline 409 accuracy 0.686 by fold 0.685 0.69
+ending_or_sh 724 right 504 baseline 409 accuracy 0.696 by fold 0.698 0.693

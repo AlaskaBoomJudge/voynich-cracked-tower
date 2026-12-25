@@ -1,0 +1,8 @@
+Verified both directions at 31355 joins, in both readings.
+literal 21773 operations 4 two-step templates 9 occurrences
+reduced 18889 operations 35 two-step templates 82 occurrences
+Matched middle Counter({'0': 10045, '1': 3284, '-1': 2766})
+Continuation outcomes checked 25677
+Masked retrieval Counter({'contacts': 89, 'profile': 89, 'role': 38, 'neighbors': 34, 'frequency': 6})
+Two-state scores match explicit path sums.
+Local links checked.

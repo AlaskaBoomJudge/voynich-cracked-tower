@@ -1,0 +1,10 @@
+last sign -> next first sign, % settled: inside lines | over line ends
+Turkish hymns (verse)                2.5 (4190 pairs) |   0.7 (870)
+Macer herbal (verse)                 6.3 (11744 pairs) |   0.2 (2262)
+Aegidius (verse)                     3.5 (26731 pairs) |   0.1 (4640)
+Latin herbal (prose)                 1.1 (35291 pairs) |   0.8 (5046)
+Italian baths (prose)                3.6 (4062 pairs) |   3.3 (435)
+Dede Korkut (prose, some verse)      2.1 (28020 pairs) |   1.5 (4205)
+Voynich scribe 1                     4.2 (9004 pairs) |  -0.2 (1247)
+Voynich scribe 2                     8.3 (9572 pairs) |   0.4 (1053)
+Voynich scribe 3                     7.7 (10517 pairs) |  -0.0 (892)
