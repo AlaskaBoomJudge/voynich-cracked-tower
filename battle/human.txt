@@ -1,0 +1,4 @@
+human gibberish, 38 writers       10075 words near2_5 2.48  two_apart -1.51  next_line 8.55  open_changes 0.33  near repeat × 1.06  repeated pairs × 2.01  same word above × 1.03
+real, home                         8020 words near2_5 5.87  two_apart 4.37  next_line 8.68  open_changes 0.37  near repeat × 1.24  repeated pairs × 1.30  same word above × 1.16
+real, stars                       10390 words near2_5 7.76  two_apart 11.00  next_line 7.04  open_changes 0.29  near repeat × 1.20  repeated pairs × 1.51  same word above × 1.24
+same humans, words shuffled       10075 words near2_5 -0.67  two_apart -1.36  next_line 1.21  open_changes -0.16  near repeat × 0.89  repeated pairs × 0.97  same word above × 1.09

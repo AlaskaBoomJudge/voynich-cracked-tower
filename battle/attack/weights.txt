@@ -1,0 +1,24 @@
+as ranked {'Markelov': 57.9, 'Markelov + repairs (our change)': 55.3, 'Big wheel': 62.0, 'Stream + position': 61.0, 'Echo wheel': 66.5, 'Drift wheel': 66.9, 'Letter chain': 54.2, 'Shuffled words': 42.7}
+random weights of the seven kinds, who is first: {'Echo wheel': '39%', 'Drift wheel': '36%', 'Markelov + repairs (our change)': '11%', 'Markelov': '7%', 'Big wheel': '7%', 'Stream + position': '0%'} | drift above Markelov 85%, echo above Markelov 82%, any of our four above Markelov 87%
+Drift wheel against Markelov: gap +9.0, ahead in 95.2% (range -1.5 to +19.3)
+Echo wheel against Markelov: gap +8.6, ahead in 92.7% (range -3.0 to +20.0)
+Big wheel against Markelov: gap +4.0, ahead in 74.4% (range -7.4 to +15.3)
+kinds redrawn as well as tests: drift above Markelov 82.3% echo 76.2%
+
+drop one test: gap drift - Markelov, echo - Markelov
+smallest [('join_kind', np.float64(5.1), np.float64(5.1)), ('top_pf', np.float64(6.9), np.float64(6.5)), ('par_js', np.float64(6.9), np.float64(6.5)), ('new_words', np.float64(6.9), np.float64(6.2))] largest [('middles', np.float64(10.9), np.float64(10.9)), ('junction, bits', np.float64(11.0), np.float64(9.9)), ('p,f at paragraph start', np.float64(13.3), np.float64(12.9))]
+all                                                           Drift wheel 67  Echo wheel 67  Big wheel 62  Markelov 58  Letter chain 54  | drift v Markelov: gap +9.0, ahead in 95.3% (range -1.5 to +19.6)
+no table tests                                                Drift wheel 67  Echo wheel 66  Big wheel 61  Markelov 67  Letter chain 54  | drift v Markelov: gap -0.4, ahead in 45.1% (range -9.2 to +9.1)
+no table tests, no 'words known from learning sheets'         Drift wheel 67  Echo wheel 66  Big wheel 61  Markelov 69  Letter chain 54  | drift v Markelov: gap -2.5, ahead in 25.9% (range -10.0 to +5.1)
+half weight his, half ours: his part                          Drift wheel 72  Echo wheel 63  Big wheel 67  Markelov 84  Letter chain 58  | drift v Markelov: gap -11.3, ahead in 0.0% (range -12.3 to -10.4)
+  ours part                                                   Drift wheel 64  Echo wheel 67  Big wheel 59  Markelov 43  Letter chain 54  | drift v Markelov: gap +20.0, ahead in 100.0% (range +9.7 to +30.2)
+  ours part, no tables                                        Drift wheel 64  Echo wheel 66  Big wheel 57  Markelov 55  Letter chain 54  | drift v Markelov: gap +9.1, ahead in 100.0% (range +5.6 to +14.5)
+each source counts half: {'Markelov': np.float64(63.6), 'Markelov + repairs (our change)': np.float64(61.1), 'Big wheel': np.float64(63.2), 'Stream + position': np.float64(62.7), 'Echo wheel': np.float64(65.0), 'Drift wheel': np.float64(68.0), 'Letter chain': np.float64(56.0), 'Shuffled words': np.float64(42.5)}
+
+rounds alone: {'A1': {'Drift wheel': 69.6, 'Echo wheel': 73.1, 'Big wheel': 64.2, 'Markelov': 62.6}, 'A2': {'Drift wheel': 71.1, 'Echo wheel': 69.2, 'Big wheel': 63.6, 'Markelov': 62.3}, 'B1': {'Drift wheel': 63.9, 'Echo wheel': 61.8, 'Big wheel': 62.6, 'Markelov': 51.8}, 'B2': {'Drift wheel': 63.2, 'Echo wheel': 62.0, 'Big wheel': 57.4, 'Markelov': 55.1}}
+other marks, from mean z: pass or fail at 2      {'Markelov': 56.7, 'Markelov + repairs (our change)': 54.3, 'Big wheel': 56.5, 'Stream + position': 53.8, 'Echo wheel': 59.0, 'Drift wheel': 64.4, 'Letter chain': 44.5, 'Shuffled words': 36.1}
+other marks, from mean z: pass or fail at 3      {'Markelov': 67.8, 'Markelov + repairs (our change)': 68.6, 'Big wheel': 73.0, 'Stream + position': 72.2, 'Echo wheel': 76.3, 'Drift wheel': 79.6, 'Letter chain': 62.8, 'Shuffled words': 49.2}
+other marks, from mean z: 0 at 3                 {'Markelov': 56.6, 'Markelov + repairs (our change)': 54.1, 'Big wheel': 55.1, 'Stream + position': 54.2, 'Echo wheel': 60.0, 'Drift wheel': 62.5, 'Letter chain': 46.2, 'Shuffled words': 35.9}
+other marks, from mean z: 0 at 8                 {'Markelov': 73.4, 'Markelov + repairs (our change)': 70.8, 'Big wheel': 77.7, 'Stream + position': 77.4, 'Echo wheel': 80.3, 'Drift wheel': 80.4, 'Letter chain': 73.3, 'Shuffled words': 59.6}
+other marks, from mean z: 0 at 15                {'Markelov': 83.0, 'Markelov + repairs (our change)': 80.8, 'Big wheel': 87.2, 'Stream + position': 87.0, 'Echo wheel': 88.3, 'Drift wheel': 88.6, 'Letter chain': 84.5, 'Shuffled words': 73.1}
+other marks, from mean z: 1/(1+z2/4)             {'Markelov': 57.2, 'Markelov + repairs (our change)': 54.8, 'Big wheel': 57.3, 'Stream + position': 55.8, 'Echo wheel': 59.4, 'Drift wheel': 60.6, 'Letter chain': 50.0, 'Shuffled words': 40.9}

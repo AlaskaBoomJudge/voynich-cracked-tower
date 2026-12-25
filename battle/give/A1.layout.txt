@@ -1,0 +1,650 @@
+# layout to fill, round A1: every x is one word
+@text 0
+@sheet A2
+@page f2r
+P x x x x x x
+L x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x x x x
+L x x x x x
+P x x x x x x x x x
+L x x x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x x x
+L x x x x x
+@page f2v
+P x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x
+P x x x x x x x x x
+L x x x x x x x x x x x
+L x x x x x x x
+L x x x x x
+@page f7r
+P x x x x x x x
+L x x x x x x x x x
+L x x x x x x
+L x x x x x x x
+L x x
+P x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x
+@page f7v
+P x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x x x x
+L x x x x x x x x x
+L x x x x
+P x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x x
+@sheet A4
+@page f4r
+P x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x
+L x x x x x x
+P x x x x
+L x x x
+L x x x x
+L x x x x x
+L x x x x x
+L x x x x
+L x x x
+L x x x
+L x x
+@page f4v
+P x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x
+L x x x x x x x
+L x x x
+P x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x
+L x x x x x x
+L x x x x x x x x
+L x x x x x x
+L x x x x
+@page f5r
+P x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x x x
+P x x x x x x x x
+L x x x x x x x x x
+L x x x x x
+@page f5v
+P x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x
+L x x x
+@sheet B2
+@page f10r
+P x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x x x x
+L x x x x x x x x x x
+L x x x x
+P x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x x
+L x x x x
+@page f10v
+P x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x
+P x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+@page f15r
+P x x x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x x
+L x x x x x x
+L x x x x x x x
+L x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x
+@page f15v
+P x x x x x
+L x x x x x x x
+L x x x x x
+L x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x x
+L x x x x x x
+L x x x x
+@sheet B4
+@page f13r
+P x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x x x x
+L x x x
+P x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x
+@page f13v
+P x x x x x x x
+L x x x x x x
+L x x x x x
+L x x x x x x x x
+L x x
+P x x x x x x x x
+L x x x x x x x
+L x x x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x
+@sheet C2
+@page f18r
+P x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x
+P x x x x x x
+L x x x x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x
+L x x x x x
+L x x x x x
+L x x x x x
+L x x x x x x
+L x x x
+@page f18v
+P x x x x x x x
+L x x x x x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x x
+@page f23r
+P x x x x x x x x x x x x
+L x x x x x x x x x x x x x
+L x x x x x x
+P x x x x x x x x x x
+L x x x x x x x x x x x
+P x x x x x x x x x x x x
+L x x x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x x x x x
+L x x x x x x x x x x
+L x x
+@page f23v
+P x x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x
+L x x x x x
+P x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x
+L x x x x x x x x
+L x x x x
+@sheet C4
+@page f20r
+P x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x
+P x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x
+P x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x
+@page f20v
+P x x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x x
+L x x x x x
+P x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x
+@page f21r
+P x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x x
+P x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x x x x
+L x x x x x x
+P x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+@page f21v
+P x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x
+L x x x x x x
+L x x x x x x x x
+L x x x
+@sheet D3
+@page f27r
+P x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+P x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x x
+L x
+@page f27v
+P x x x x x x x x x x
+L x x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x x
+L x x x x x
+L x x x x x x
+L x x
+@page f30r
+P x x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x x x
+L x x x x x x x x x
+L x x x
+P x x x x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x x
+@page f30v
+P x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x
+L x x x x x
+L x x x x x
+L x x x x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x x
+@sheet E3
+@page f35r
+P x x x x x x x
+L x x x x x
+L x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x
+L x x x
+L x x x x
+P x x x x x
+L x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x x x x x
+L x x x x x
+@page f35v
+P x x x x
+L x x x x x
+L x x x x
+L x x x x
+L x x x
+L x x x x
+L x x x x x x x
+L x x x x x
+L x x x x x
+L x x x
+L x x
+L x x x x x x x
+L x x x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x x x
+L x x x x x
+L x x x
+@page f38r
+P x x x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+@page f38v
+P x x x x x x x x x x
+L x x x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x
+L x x x x x
+@sheet F2
+@page f42r
+P x x x x x
+L x x x x x
+L x x x x x
+L x x x x x
+L x x x x x
+L x x
+P x x x x x x
+L x x x x x x x x
+L x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x
+L x x x
+P x x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x
+@page f42v
+P x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x x
+L x x
+P x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x
+L x x
+@page f47r
+P x x x x x x
+L x x x x x x
+L x x x x x x x x
+L x x x x x x
+L x x x
+P x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x
+L x x x x
+@page f47v
+P x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x
+P x x x
+L x x x x
+L x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x x x
+L x x
+@sheet G1
+@page f49r
+P x x x x x x x x x
+L x x x x x x x x
+L x x x x x x
+P x x x x
+L x x x x x
+L x x x x x
+L x x x x
+L x x x x x
+L x x x x
+L x x x x x x
+L x x
+P x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x
+L x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x
+@page f49v
+P x x x x
+L x x x x
+L x x x x
+L x x x
+L x x x
+L x x x
+L x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x x x
+L x x x x x x x
+P x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x
+P x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x x x
+L x x x x
+@page f56r
+P x x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x x x
+L x x x x
+L x x x x x x
+L x x x x x
+L x x x x
+P x x x x x
+L x x x x x x x x x
+L x x x x x x
+L x x x x
+L x x x
+L x x x x
+L x x x x
+L x x x x x x
+L x x x x x x
+L x x x x
+L x x x
+@page f56v
+P x x x x x x x
+L x x x x x x
+L x x x x x x x
+L x x x x x x x x
+L x x x x x
+L x x x
+P x x x x x
+L x x x x x
+L x x x x x
+L x x x x x x x x
+L x x x x x
+L x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x
+L x x x x x x
+@sheet G4
+@page f52r
+P x x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+@page f52v
+P x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x
+P x x x x
+L x x x x x
+L x x x x x
+L x x x x x x
+L x x x x x
+L x x x x
+L x x x x
+L x x x
+@page f53r
+P x x x
+L x x x x x x
+L x x x x
+L x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x
+@page f53v
+P x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x x
+L x x x
+L x x x x x
+L x x x x x
+L x x
+@sheet Q1
+@page f93r
+P x x x x x x x x
+L x x x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x
+L x x x x x
+L x x x
+L x x x x x
+L x x x x x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x
+L x x x
+L x x x
+L x x x x
+L x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x
+L x x x
+L x x x x
+L x x x x
+L x x x x
+L x x x
+L x x x x
+L x x x
+@page f93v
+P x x x x x x x x x
+L x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x
+L x x x x x x x x x x
+L x x x x x x x x x x
+L x x x x x
+@page f96r
+P x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x x
+L x x x x x x
+L x x x x x x
+L x x x x x
+L x x x x x x x
+L x x x x x x x x
+L x x
+@page f96v
+P x x x x x x x
+L x x x x x x x x
+L x x x x x x x
+L x x x x
+L x x x x x
+L x x x x
+L x x
+L x x x
+L x x x
+L x x x x
+L x x x x
+L x x x
+L x x

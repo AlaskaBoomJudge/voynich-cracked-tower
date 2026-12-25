@@ -1,0 +1,77 @@
+{
+ "verdict": "holds with limits",
+ "claims": [
+  {
+   "claim": "The scores repeat (drift and echo 67, big wheel 62, Markelov 58, real half 96)",
+   "result": "Holds",
+   "why": "Fresh texts with new seeds: drift 67.0, echo 66.3, big wheel 62.0, Markelov 59.2. On the IT2a reading: 67.0, 66.7, 62.3, 58.3."
+  },
+  {
+   "claim": "No contestant saw the judged words",
+   "result": "Holds",
+   "why": "With the same layout filled with dummy words and the same seed, all eight programs wrote identical text (checked in A1 and B2). Learning and judged halves share no sheet or page. One tiny leak in A2 favors Markelov, not us."
+  },
+  {
+   "claim": "Drift wheel ahead of Markelov is just past the mark for 'not a tie' (95.5% against 95%)",
+   "result": "Fails as worded",
+   "why": "Fresh texts give 91.6%, below the battle's own mark. IT2a gives 95.3%. If the kinds of test are redrawn too, it is 82%. It should be called a likely lead, not a settled one."
+  },
+  {
+   "claim": "The wheels lead on other pages too",
+   "result": "Holds, with limits",
+   "why": "Drift scored above Markelov in all 15 matches I ran: 4 repeats, 4 on IT2a, 5 random deals of the sheets, 2 on scribe 2's pages (73 to 60 on average there). Echo lost one random deal, 61 to 64. The two star list deals are unfair to Markelov because his settings were fitted with another word sheet. The scribe 2 pages had been used to pick the tests."
+  },
+  {
+   "claim": "The order depends on the choice of tests",
+   "result": "Holds, and it is the main weakness",
+   "why": "Without the five sign-table tests Markelov is level or slightly ahead on the battle's pages (69 to 67 with fresh texts), but still behind on scribe 2's pages (69 to 75). On his own 12 measures he wins 84 to 72. With random weights for the seven kinds, drift beats him in 85% of tries. Dropping any single test never flips the order."
+  },
+  {
+   "claim": "The comparison is fair to Markelov",
+   "result": "Partly",
+   "why": "22 of 34 tests are ours, we entered four wheels, and our wheels learn from all sheets while his words come from one. A wheel that learns from one sheet gets only 42, but his settings were tuned on more sheets, so that match is not equal either. His sign-table failures are real: they remain when he gets all learning sheets as word memory. The word sheet he was given is his best or nearly his best."
+  },
+  {
+   "claim": "The big wheel (62) beats Markelov (58)",
+   "result": "Not settled",
+   "why": "It is ahead in only 68 to 75% of redraws on the battle's pages."
+  },
+  {
+   "claim": "The copying check catches cheaters",
+   "result": "Fails for smarter cheats",
+   "why": "Real pages with one sign changed in every fourth word score 89.5 and pass with 0.0% copied runs. Lines pasted from three-word snippets score 60.5 and also pass. The slack count the battle already prints would catch both (100%, and 9.5 to 16%, against 5 to 7% for real pages), but it is not used to disqualify. No ranked contestant is guilty: 1 to 7% on that count."
+  },
+  {
+   "claim": "CONTESTANTS.md: skribe 73 of 88 unseen, real against real 78 of 88",
+   "result": "Right",
+   "why": "Both numbers are in the skribe's public results table. Its front page still says 75."
+  },
+  {
+   "claim": "CONTESTANTS.md: E3 33 of 40, swapped 28; unfitted 28 and 24 of 31",
+   "result": "Right, with a note",
+   "why": "All four are in its public report. The 33 is for learning on even sheets; our A1 direction is the one with 28."
+  },
+  {
+   "claim": "CONTESTANTS.md: syllable generator, word-pair rate 0.28 and 4.29% swapped error",
+   "result": "Mostly right",
+   "why": "0.28 and 140 merges are in the public settings file, 4.29% is on the front page. I could not confirm that the stored pairs are real Voynich words, or that the author admits looking at the test half."
+  },
+  {
+   "claim": "CONTESTANTS.md: Remote Fox's gen_e and Markelov's 19 of 19",
+   "result": "Right",
+   "why": "The gen_e file's own notes give the shortened alphabet, Currier B and 25 to 30 of 36. Markelov's page gives 19 of 19 on 12 unseen sheets. His 361 starting words are not stated there; I counted them on disk."
+  }
+ ],
+ "safe_wording": "In our own first test, using only fakes we already had, our drift and echo wheels scored 67 of 100 and Markelov's program 58. The real book's other half got 96. The wheels also came out ahead on another reading and on other pages. But most of the tests are ours, our wheels learn from more real text, and on Markelov's own measures he wins. Without five tests that suit our wheels, it is about level on these pages. So we cannot say who has the best fake, and the best-known outside rivals have not been tested.",
+ "untested": [
+  "The skribe, E3, the syllable generator, Remote Fox's program, W10 and Timm's own text (they need downloads and the owner's yes)",
+  "A full new search of Markelov's settings for the swapped halves. By his own error measure his published settings fit the A2 learning sheets better (16) than our search did (20), so our search was too short",
+  "Tests chosen by someone other than us",
+  "Truly equal learning text for every program",
+  "Whether a paragraph rule in a wheel changes the order",
+  "The separate class of finished texts and the human gibberish row",
+  "Scribe 2's pages in the swapped direction. The scribe 2 plant group is also small (973 judged words)",
+  "Public pages were read through a tool that summarizes them, not as raw files"
+ ],
+ "picture_ok": "Yes, after two changes. The numbers match the tables. (1) The heading 'Programs that learned from the same real sheets' misleads, because Markelov's words come from only one of those sheets. (2) The picture should say that most of the tests and four of the fakes are ours."
+}

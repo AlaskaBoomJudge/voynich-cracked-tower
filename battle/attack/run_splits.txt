@@ -1,0 +1,11 @@
+H1 learn 3884 judged 4136 | published (tuned on the odd sheets, so partly on judged ones: a gift to him) | ((0.03, 0.2, 4), 0.6)
+H2 learn 3817 judged 4203 | published (tuned on the odd sheets, so partly on judged ones: a gift to him) | ((0.03, 0.2, 12), 0.5)
+H3 learn 3879 judged 4141 | published (tuned on the odd sheets, so partly on judged ones: a gift to him) | ((0.03, 0.2, 12), 0.5)
+S1 learn 5772 judged 4618 | long refit (tuned on the odd sheets: a gift to him) | ((0.03, 0.2, 4), 0.6)
+S2 learn 4843 judged 5547 | long refit (tuned on the odd sheets: a gift to him) | ((0.1, 0.1, 12), 0.4)
+H1 {'Markelov': 62.9, 'Markelov + repairs (our change)': 65.7, 'Big wheel': 63.4, 'Stream + position': 62.6, 'Echo wheel': 70.4, 'Drift wheel': 69.0, 'Letter chain': 55.0, 'Shuffled words': 45.4} real 96.1
+H2 {'Markelov': 63.5, 'Markelov + repairs (our change)': 66.1, 'Big wheel': 57.3, 'Stream + position': 54.6, 'Echo wheel': 61.3, 'Drift wheel': 66.1, 'Letter chain': 48.2, 'Shuffled words': 37.8} real 94.3
+H3 {'Markelov': 62.6, 'Markelov + repairs (our change)': 64.9, 'Big wheel': 65.4, 'Stream + position': 61.9, 'Echo wheel': 70.7, 'Drift wheel': 73.2, 'Letter chain': 54.0, 'Shuffled words': 44.2} real 97.1
+S1 {'Markelov': 36.8, 'Markelov + repairs (our change)': 37.3, 'Big wheel': 60.8, 'Stream + position': 61.5, 'Echo wheel': 63.3, 'Drift wheel': 59.7, 'Letter chain': 55.7, 'Shuffled words': 41.5} real 93.9
+S2 {'Markelov': 40.8, 'Markelov + repairs (our change)': 38.4, 'Big wheel': 46.8, 'Stream + position': 51.7, 'Echo wheel': 54.1, 'Drift wheel': 50.7, 'Letter chain': 43.4, 'Shuffled words': 30.3} real 75.2
+ALL {'Markelov': np.float64(53.3), 'Markelov + repairs (our change)': np.float64(54.5), 'Big wheel': np.float64(58.7), 'Stream + position': np.float64(58.5), 'Echo wheel': np.float64(64.0), 'Drift wheel': np.float64(63.7), 'Letter chain': np.float64(51.3), 'Shuffled words': np.float64(39.8)} 600 s

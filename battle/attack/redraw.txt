@@ -1,0 +1,12 @@
+zl.pkl Drift wheel ahead of Markelov in 91.6% of redraws of the tests
+zl.pkl Echo wheel ahead of Markelov in 88.1% of redraws of the tests
+zl.pkl Big wheel ahead of Markelov in 68.1% of redraws of the tests
+it.pkl Drift wheel ahead of Markelov in 95.3% of redraws of the tests
+it.pkl Echo wheel ahead of Markelov in 92.7% of redraws of the tests
+it.pkl Big wheel ahead of Markelov in 75.4% of redraws of the tests
+new.pkl Drift wheel ahead of Markelov in 99.9% of redraws of the tests
+new.pkl Echo wheel ahead of Markelov in 99.9% of redraws of the tests
+new.pkl Big wheel ahead of Markelov in 99.7% of redraws of the tests
+splits.pkl Drift wheel ahead of Markelov in 97.0% of redraws of the tests
+splits.pkl Echo wheel ahead of Markelov in 96.2% of redraws of the tests
+splits.pkl Big wheel ahead of Markelov in 82.4% of redraws of the tests

@@ -1,0 +1,519 @@
+# Echo wheel, round B2, first of its texts
+@text 0
+@sheet T1
+@page f103r
+P y r al l l keey air ar shokeed dalsh s
+L oarar ol kee qeeeky qokaiin otain cheekeees al keair chckholteey al opchs aiirar otam
+L pol okeey qokaiin or ched iiro aiin sheey qeeeky al keeedaiin chekeedy qokeedy teitarain
+L sain okain sheocthol ycheo rodal okedy otair sheocthol okalaiin
+P ykain odl ol chotod chekeedy qotol chckholteey ral char cho ram
+L ycheo lcheey keair al aiir aiin chotod ykeaiin qoeeoly rodal kaiin arary
+L sheocthol shor tor alar okair chedy cheey qokey lokeedy
+P sshed qokeey qokar chos ol otal shedain chey rain qedar aiinam
+L tshodar lcheor qokchey lkar lchedy lchey cheekain okeeey chody qokeey lchedy teolkey qedar
+L lkeeoy olkeedy l okeey otaiin ofal lchedy qedar ockhy ol lchedy ches ol lkeeosy
+L dchor oteey lkeey r okair sheckheedal chdal shokchdy chedy olchedar oeey ol
+L ycheo{ith}eody shokchdy chokeey otcheees aiin okeal kar otchedy cheol
+P ychdain cheol tshedy sheey chey qokchedy qoteey lchol chor shoty qol llor
+L okeody l cheeol chedy ol kshy qoteeey lkchs lkaiir oteed otarain otchedy otain
+L yteor oeedy chea lkaiin olaim
+P oteed lchey okar cheo cheody oteedy okeeedy chody okeody ral ofchy
+L chedy okedy shor chor otedy keeody qokair qokar ar chody
+P ychedain chey qoteey osar shor opchedy lkair shdar shod
+L dair qotal cho karaiin cheor okeody shey cheekaiin oteaiin shey qot shodaiin
+L tcheoteey otchedy shol lkcheor aiin chody cheodar
+P shor aiin chey qokchdy lkeeo rakeey ol shor lpchedy qokain shckhar tcheoteey
+L daiin chear chl okeey dair opchedy lkaiin aiiikeey okeey shodar sheodar alaiin
+L ocheo rol chol qopchdy lody
+P olchey qoaiin cheoked tshy okar aiipchy chechedy chedy chey okaiin cheodl saiin
+L opchedy chaiin okain ch{ckhh}y dar ytchechdy qotchy oteed aiin chokos qokeedy qokaiin
+L y rokain chokos shey shoiir ykain y
+P solchey qokeo lody okain ykaiin cheodaiin chor okar shckhy qotchdy qopchy
+L shar shectheo lpchedy cheo dain qokey qokain sheedain oty checkhedy dal
+L y pchedy lcheolain qotchdy dalkar om
+P sheekeed qotchdy okain qokeedy dain char aiin otar ary
+L dchear o lkaiin y sheear cheodaiin chckhy qokchdy shectheo dain char
+L tain shed chedy chckhy otar or ain am
+P daiin cheey qoteey lkeey r aly kaiin olchdy shody otcheed cheey
+L otar shedy rody
+P y sheey tcheaiin sheor alkchdy qotar aiin cheedy l charam
+L dsheodaiin al chekal qokeol sheoy otedal cheekeedy darag
+P daiiin sheo chooiin okar otar al kedy qopchedy qopam
+L ycheo daiin otar opcheo lchor chor qokeochey qokeedy teody
+L qokeochey reeedy qokeedy r ar aiin
+P shod ykeedain otchedy cheo chel qoko dar odain ched om
+L ykchedaiin okeedy chey chol chey lcheedy oteey qokar okedar ykeedain okar oin opched
+L sheo lchey oko lcham
+P daiin chkair chckhy shed qokchedy taiin sheo lkaiin oko rota{iph}y orarain
+L ykeedain cheo chedytain chaiir charain
+P tedar aiin chl otal choojy qotchedy shey chl shal kedam
+L ysheol al qoky tecthy oteal chey sheo shedal kearal qotar oko
+L shed kearal qoeechedy otal chdalaiin charain oky
+P dair air al qoty tair ch{ckhh}y olky dal kearal
+L tchdoy shol chy otal qokeedy ch{ckhh}y shedy qotody qokeedy qokeey charchs chl chdalaiin
+L poaiin shedy okaiin okechy okaiin choteor okechy qokain ch{ckhh}y l dam
+L okcheol qotedy odaiin chey
+P dsheey choteor ar akar cheekeedy checheeol ly lchedy sho qokeedy
+L sheol okchey qokey qopchy cholshor ch{ckhh}y okeeey okcheol chedy lchg
+L sshodaiin sheey lkeedy keey lkchey
+@page f103v
+P oiir otedpchey otedpchey qokeedy otedpchey okar arshedar otedpchey qokain sheo al am
+L olaiin chedy okaiin chol shear sheeos aro dar qotedy ral lkeeeody
+L otedpchey lolk oteor arshedar @206;aiin cheor air chee otchy qokal qokeey oteeosy
+L yshodaiin chlar shedy chety qokain shkees arorain chedal
+P teo kal sheeo al o lkeey qokey qokain ailkeedy lkeeeody
+L dchedy oteeosy ky oka chedy chedy chlar s shey otalorar chlar
+L qoteey kar chor shel qoeeey qoky qotedol shal l s chair okam
+L okcheo cheos arorain y @206; aiin
+P y shodain chepaiin shol cho pchey okar olkain aiin otar aiin
+L dchechy lkar sheey qotchey char chedy rair ain qotedol chechey chal gmchedy
+L pchedair okeees okchdy qoteeol orar
+P o chedl qotaiin chol chdy qotol qoteeol chedy chedy l lchey l cheed
+L cheosos cheo ltchey qokar qokcheor okedy chedal otcheshedy lkeey kaiin otedy
+P pchedy cthey qotedol al cheeaiin otal chdy okeedy dair al qotchey ll
+L solar chedy qokaiin okedy lkeedy shearaiin chol chedy qoteeol kal oraiin
+L tsheo lkechey okchs lkedy qokal lkeedy qokar alody
+P y shedy qokeedy cheodal sheey rchor otar otal sheedy chedy cheeaiin
+L daiin ol raiin cfheol kedy otain chytey oteey chol keedy
+L ol r alchy oteeey lkain chekaiin oty
+P pcheol lkeey qol r por qokar qokar ytain shkear okchs aly
+L tche cheokeey qokey yteo lkchs ol keey chs arojy okaly
+L pcheol aiin cheody l qor cheol fchedy qody
+L solsar lkchs sody cheody chekaiin oto lshedy olchedy ol shdocphy oteey lkey ll
+L dcheoos lkeeo qoar chekaiin chedy sheodain qoar chdal lkchdaiin otchedol qokeey qotam
+L qoar aiin os chekaiin or r aiin chedy qokeedy chedal
+L ychedal qotar al aiin aiin odraiin
+P dshes aroiiin shey qokaiiin chor otecheey qotar chdy lkeeor ain
+L daraiin chok chey okeedy sar qoke{ci}r chaiin oteed qokeeo dal qokedy
+L ycheol ch{cthh}y oteedy qocheody chedy lopchas ain atal
+P okeey qokeey oteey sheain okeedy char otaiin arotar shar shaiindy
+L ysheo otaiin lkol shkain oteedy ocphedy qokain otedal l otecheey cheol lotaiin
+L ol oteey qotaiin qocheody qofy l chsydy
+P poro leaiin cheal keeey dal qokeey keodar arar sheain alodain
+L chey oteedy qokeey or oteaiin opshedy qotain qotain otain qotedy lcheor
+L qockheo aiin al qokal chedaiin chckhy chcthy ol aiin otalg
+L ykchedar alodain okeedy chokain chdy
+P pcheos okcheo lcheody qokol otal oteol cheol cheor chctham
+L tcheey cheedaiin chedy rlchedy okches ol tol okam
+P shchocthedy lchdy qokain chkeey chedeedy raiin lcheol qokeey qotol otaraiin
+L y shedy qokeedy qotedy chedy chkain chody lkeeedamd iiror ary
+L okeedaiin otedy okches okcheo shckhy qokedy cheey oeedy qoteedy ltain ytchedaiin chedy alod
+L pokeedy okeol cholol cheeody cheokeeedy lchedy
+P olsheo otaraiin cheaiin cheor ksheo ral chor otaraiin am
+L pcheeody lkar aiin cheeody chedy ytchedaiin cheey okey chytedy qokar llkam
+L lkeey cheokeeedy cheeody shedy lkeechedy okar odaiin okar otain or am
+L daiin chor chedy or ar cheeol shkal shedy lam
+@page f116r
+P ssheodain ssheodain ssheodain qotey qokey qotey cheor cheey ltamain
+L tey qopchedy olcheol chockheey olcheol qokain okeain sheol qotey aiin cheeody okchol cheedy qody
+L ysheedy qokshodaiin chaiin opchedy teeody cheody qotchdaiin chedy qosam
+P dair shedy ssheodain chey qosam okeedaiin taiin ykear oeey shedain shedy lchol
+L olcheol chkeechey okain oteed{ch'}es aiin shoar otain chedy qoyrshy qokeedy lkedy chdar choram
+L dshokshy qotar cheody qokedaitchedar okain shedar qokaiin okchom chdy
+P okain cheo l kal kaiin okeeey qokeedy ol ar oeey
+L dshedy okaiin otededy daiin oteey r ar ar air lketam
+L daisos cheom okeedar shey qotam
+P psar shdain chedy lkeey taiin chedy qoalteey qokeey lshechedy okaiin shedy
+L ychedy kchey keedar qokaiin chal chey chedy qol eeedar ain ol
+L qolshed qokeedy roedy kchdy qokaiin sheey oteey okeod qokeeol chey amd
+L dchdy lkaiin qoky lchdy oto fchy lol otodair chedy qolshed oty
+L tar air chedy qolshed lchedy qoteedy lkal
+P daiin chdy lchedy sheedy odain okal pchey qolshed amd okeedal ror alod
+L ysheody qokeeo keedl tar ol kedy kaiin shedal chcthy chody qodar alkeey
+L ychedy qotain cheedy okaiin qolshed keeeody chedar ram
+P tedys aiiin lo raiir lkeey ltalor lchdy lkeey cheody okedy cholkeey qokeedy l cholkeey
+L sallal qokeo chdy okal okedain ychal o cheeeo lchey dain sheedy qokey cheeeo
+L fshedy cheesheod chedy qokeeol lchsy shkashedy cholkeey qokeey qokain chs lkalain otedy qotaiin ol
+L qotain otchey qoteody qokeeedy okeey okey chedy qokeey or cthocphody lkeedy okchdy qokeedam
+L shedaiin okedain chee qody shedaiin shedy qoteedy otshed keedy qokeey cholkeeedy lkedy
+L pcheeody qokeedam chtaiin lkalain chedy qeor cheol ar otey cholkeey qotain qokches oldy
+L shkashedy sheekeey saiin chor cheo lkain lkeedy lkeedy otal py loram
+L dcheedy chedy qokar oty qokedy oteody l chedaiin olkchdy qokeedy qo{cthh}y qokar ofaiin
+L tchedchy qoar okaiin al shkashedy qopchy cheo cheor ar lolam
+L pshey qeor chaiin cheey ykedy shealkar chor oldy l sho otar adararaiin
+L daiin chdaiin okaiin chockhy qokar otsheaiin cfheodal kedy qokain otal pchedy olam
+L yshol loked cheeain shekedy qokeedy chdaiin okain choko loked cheda karol chy lkeo ar
+L otar ar aiin al qokeeches chedy okaldy rainol
+P kchedain chol{ch'}ey l kaiin qokair alo teeodaiin okeey chaiin she okam
+L qokar otedy qodar al okedaiin choechedy otedy keeol keedy qokeedy okal chockhy
+L y qokeedy daiin sho qokeey chdaiin okair orar chedain qokey
+L daiin qopchdy opchedy dar orar okeedain sheoaiin sheokar okor qoteey otedy tolchdy
+L dain aiin ar sho l ol keeody qotal kar tolchdy
+L sol al tcheedain okchey qotar otar ar chey okar ar qoky rar
+L qoteeol kaiin sheaiin akch olkar al cheey qopshdy otchedy keeod cho qokain chal
+L pcholkchy kockheeody sheokar shedaiiin tar otedy oltar aiin chekaain shedy chcthy
+L oiir aiiin chedam okaiir qokol otcheod lk{ch'}eey qokeedy qoteeod qok chtedy chol shey oteedy
+L dairos shedy qopshdy okaiir otedy okchdy qoty ocphy otcheod chey okeey oam
+L dar okeol chor ar air oteedy okeedy qokaiin okchedy qokshedy chearain
+L oiir ocphy lkeey cheekaiin shedy qoteeod oked qokl ain dam
+L ykiin okalchy shey ctheol chedy qokam choeos ar aiir sheody qoteeod
+L polkshey qoteol chkeol olar qokeey qokaiin ar chotchdy r aiin
+L dar cheain qokal cthdy
+P choeos aiin al chol pchckhy lchdy okaiin qokeey qopchy
+L dshedy qokchey qokeedy aiin shol cheeey qoteeod qokain opcham
+L ykaiin otal chekeedy oty sheor ain chckhy chopchdy kaiin chckhy qoteeod
+L ykeeey qokain qokeeo lkey qokchokeol s al okaiin octhedar qotaiin qokar oky
+L salkechechdy otechkain qoky otear o lkedy qokaiin otam
+@sheet T3
+@page f105r
+P saiin chor otar okar al shear okeey qotar olaiin alody
+L oar oto loalosain ar chedaiin chockhedy ral okaiin chokaiin qokaiin chokaiin okar olog
+L kcheey otar chedy lkaiin cho kar chokaiin okshedy lcheey olor sheo ary
+L paiin okalal okaiin chkeey oteey dal qotain qokedy cheo lkain chod
+L soin qokeey otaiin chekaiin choaiin chey olor al kedy
+P y @206;ar okair olkeekain chey qokaiin okshedy qokees lkain choraiiin
+L o kar ar sheedy qokeedy tcheey lteain otain char arody
+L qol chckhy okeechedy cheeody qopchy l keeokeechdy char otaiin qokedy om
+L tain air shedy rol
+L pcheeol cheain chedy qokaiim
+P dain cheodal chckhal cheedaiin chedar chedy cheedaiin o lchedar arody chedaiin oteedy
+L dcheodaiin cheal qokeol chdar cheedy chr otain chctheor qokeshedy qoky shain shal
+L dcheodl shedy odal dcheodaiin araiin qokeedy cheain qokeol sheesho daram
+P okeeol cheey chepshdy techedy lkain olkal olal cheodal keeedy qokeol keedy olkam
+L pocheey ro doeeey olal okeeol cheo olchedy cho lkchody qokshdy cheodal oral
+L saror alo keedy lcheoeey qokeeoy dy qotam
+P polkey lkedy lpchy oral otal tarain sheeda cheedy lchedy l ofchy
+L sorshd l cheedy chekeey l keedy qokeedy yotaiin sheolchy chockhedy lkeeedaiin oaity
+L ofaiin okain aiin yky okey qokeedy okal chopchdy qoteeos lcheeod lodaly
+L pches aiin olkeedar qokeeoy qopcheey lkeody qokaiin otchedy qokain aiin cheeeodaiin chotar qokytaiin aiin
+L y chl chol keeto chotar cheedy qodar ain chy okeedy sar
+L dair ar ol kaiin okeey qotedy qokeedy otar chy qodain qokeey okain
+L otaiin aiin chokar aiin
+P tchodchy oin chedy chedy cheekeey cheo lkal sheeos lkaiin qokshedy l sheos aiin
+L ykaiin chedaiin chedar o okeedy cholaiiin
+P ycheol lkam otos otchepchey l chedain chor otoaiin cheedy otaiin dar aldy
+L qolshey sheey otoaiin okeorl eees sheckhy qotal
+P tched l ro{iph}y olchedain otos sheos qokchey okchshy lkaiin chol lchedy
+L otchepchey lkar otain or chair aiin olaiin chedy qody lkair qokal ram
+L dchdo dchdo lkaiin otaiin ar ain okal otair qokaiin aram
+P darain sheey teedy lchocphy qokal otos shedy cheos aiinol lchey ch{ckhh}y otaiin chedy
+L tcheo chol lcheaiin lkeey qokeedy okaiin sheody otedy okeey shey orom
+L @187;aiin okaiin sheedy qokaiin chokchedy lpo dal dan shor okain okam
+L dair sheey lshaiin qol lkeey otear otoky okar oteedy chey chol
+P folshedy lkeedy rar aiin otair otaiin chpcheo lkar shey qokar olaiir otam
+L dain olaiir okshol pchey otain shkedy chy chey keeedy otaiin alkchy
+L dain chdain okar ald
+@page f105v
+P shoro l lo raiin okarf aiin o kchedy lo
+L cheodeey qotar okaiir al lkeed qotedy cheeor alchol o kaiin otedy chckhy
+L oeeedy scheedy okedy lchedy s qotain octheody pchdy okedy daiiin cheam
+L tcholos cheodar shor okaiir otedy qokeedain lkain oteedy
+P oteedy qokeedain okar okal qokey qotor @206; ar qokeedain chekam
+L okeedy kchdy chcthy teekeey chdain cheor alchol chekam okeey qoeeey or cheol keeolal
+L sain or chedy qokeeol otain okeedy qotydy
+P polos shedy otedy qofchdy qokchd qotydy pchdy otair chokeey shdy tam
+L salaiin okalkaiin sheody qokeeeol qotydy qol kar ar ar shotarar otedy chckhar qotydy raram
+L py lair ytain chedy chain sheey qocthy lodain qok sheeo keedain shotarar or aiin ypchdy charam
+L daiin chear ain cheear cheolorarx otair yteedy lodain ol keeody okalkaiin ofchdy
+L salaiin qokeeor ain lchedy qotody qopo daiin ykchy lkar qopchedy okalkaiin chedal
+L taiin cheeo potar otedy otain okal qokchedy choly
+P or otair air al l l kedy sheolorar aiin chedy
+L ycheo raiin shoaiin qotain chckhy keoltain okalkaiin chedal sheeoaiin ol chedar sheekchy qopo
+L podshedaiin aiin ol chedol pchedy chedal shetody chedy qotedy qokeeol chckhy chedamom
+L polchdy l cheeey or opchedy qoain oty cholchal cheody qotam
+P pcheedy cheedy lchedy qotal otshs aiin shedl oteey okaiin aram
+L opchedy okain qotain otoky lcheedy l karol cheodar shoaiin chol ls
+P sar ain a keor okain aiin otshy cheeal lkedy qotchedy otshy
+L solcheodl r chaiin chocfhy teeeo r aiin laiin oteol okeey qokam
+L ychedchy otshy dalkeor shcthain okal oked
+P tchedair cheodal okeedy chaiin okeolkaiin otal okedy lcho d lteeam
+L okeolkaiin oteeol aiin sheo lcheedy daiin orain am
+P sor okeody odain otedy chkeey ched lor qoky ychedchy sheey lkedy
+L okeolkaiin shy qotaiin shcthain shey chkeey chdain chdaiin otchey chkeedy otain arody
+L daiin otain shedy qokaiin chedy chy qotain aiin shedy okeeshdy lrom
+L ycheey otaiin okaiin chdy qokshes okam
+P saiin cheal okshedy okaiin chotar aiin okchol cheeos chain chey teedam
+L solchy shedys okain chokeey okaiin otchdy okchedy qokeeodar okchol kar chr opchry
+L podaiin cheekalaiin oraiin sheey qokain shoty otedy otaiin ar
+P sarain lkaiin okaiin otcheain chedy shed chol teey chokeey qopan
+L polkeeody oltar olchedy chey chedy otchy char okeechy otchey lkeo okchedy ol okchol
+L shey okeed lkaiin otokey shedy ror chor opchry kain aloshy
+L daiin otain chedy sheedy qokair aiin qochdaiin cheedy shey ol kedy tedy
+L fchol saiin qokeor shedaiin cholkeey ldaiin ykaiin olcho lkeod chekeedy daram
+L o lkeod al okar aiin chedy okeey l chl qotshedy qoteeor kai@175;
+L tsheey kair ar arody
+@page f114r
+P qokeey lol lkeedaiin chedy dal keor oteedy opchedy qotam
+L y qotaiin cheos loar chedaiin chcthy cheedy lkal qokaiin okaiin shain alo kchdy
+L pshoar
+P solshs aiin qokeey chedy teeko l chl shedy chor al
+L y qokeedy qokol chcthytal pol lked qotchodar olaiin okeey chedy lkchechl
+L sain chdy qotchedy qokam chcthytal otedy qokain oteedy okaiin qokol olorain
+L qotchodar chedy olkeechy qotar shedy qotchodar okeey ror
+P pcheeoly qoteey kchr yteey qotchodar al chedy teeoeees oteey rory
+L tcheedal chkeo lkedy qoiiin qoeain okar aiin chey qotchodar shor alkar chdy
+L polchy dar osar air olky
+P sheedy qotchodar shedain chey qokeey qoeain lokchedy okedy qokeain shey qotoky
+L ysheodal shey chey daiin chckhy okal otey sheedy qotchodar chedy qokol okalol
+L daiin chedy otam
+P tchodairoakair qoalor lkedy otam shedy otedar cheedain otcheody okain qokain chain
+L tshey qokeedy okeedy qokor shalkeey shckhy r ar olkeedy lotar shedy qokain chedy qotchodar
+L qokain okeedy lkl ro{iph}y cheain qotain qokar okain chso lkedy shalkeey laiin chedy ldy
+L dsheey qopch y chedain cho qokair otam chor qoalor arom
+L otcheody okodaiin okal dsheey ykchy cheoty lky
+P olkeedy qokyty okedy qoteedy qotar al chockhedy lky qokeedy qotar qokeedaiin okal
+L shalkeey lky otey pchedy shey olalkeedaiin chkeeeol tcheey otain qokyty qokeedy ral olalkeedaiin
+L dain cheo saiin shoram
+P polchdy otain okeo lkain oteey lkal oteedy qotol shdar al otedy
+L saiin chpochdy qotaaiin chedy chedy chedy lkeeey qokeey qokeey lchdy
+P shol teeopchy qokeey chl otaiin shdar sheor okeed qol shedl chepchdy rain sal
+L daiin okeo kain cheos lcheey kchy daiin shcthyr oteeaiin qokaitain lkey qokeey qokchey lky
+L olkeeor etaiin sheedy qokedar oteedaiin qoky sheedy qotey l cheody
+L chey qoty lkeey qokedy odl lchefaiin okchy
+P qokeey qokeeofochy opchdy lkaiin okey or aiin cheey otar chdaiin oros
+L oteeaiin oteeaiin otchedy cheey keeal kokeekeeaiin okeey qos ar otedy o chody l lo
+L oraiin otar oteedaiin cheaiin qokey lkal chdaiin chckhy qoky lkeey qoky lkal chdy qoky
+L sheey otal odaiin cheey okar sheedy ltam
+P daiin chcthy olkeedy qokal keedy chol lkey l chedy okal
+L okal cheey qotchedy qokaiin qoky l ain checthy chedaiin shotchdy soltain okeol otain oteey
+L daiin cheotalar shedy okaiin cheor ain {ch'}edaiin otain
+P tcheody cheos okeey ykeetain chey qol teckhes air al okeeol chdaiin shor otal
+L olkeedy ol cheeeokeechy lched chedain shot shdy keedy qotam oteey
+L pos air qokar otchey darol chekain aiin chaiin checheeey r shor opcheo qotam
+L ykeedy qodaiin choaiin sholchy qol sar okchdar or
+P polshey odaiin cheain okaiin shaiiin qokshy qokar lolam
+L qokar cholkey oteey qotal aiin qotchey qoteeor chedy okain olaiin
+L shar shedy qokeey chol chotchedy cholkey qokain otedy oil shee lol
+P dair aiiin olos ain chcthy qodees ar cholkair a{ith}alchy qokshy
+L cholain oteey qokeey qotor sheo laiin chlaiin shaiin cholkain cheaiin lol
+L ykaiin cheaiin al okaiin sho cheodair chedy qokchedy qotchedy qotchedail ol
+L chodaiin chckhedy qokam cheo r air rosy
+@page f114v
+P yteeey yteeey okeey qokey kedy otaiin cheain chor yteeey lchedy
+L qokeey kar olcheoaiin sheo qokain cheor o{i'h}oan cheaiin oteody keeoeees o{i'h}oan
+L dchedy otchedy chedy lkeeey qopchey lotaiin otain qopchey qofcheo daiin ol s
+L ol eeedar oechedy oteecheey cheey qokeedy sheey keey chey rarar
+L ychodair cthockhy o{i'h}oan chor choky
+P dshedshy opcheol cheal kal oteey o{i'h}oan okain okain qockhy qoky
+L tain oteey cheo otchedy orcheol kain okshey qokey qokeeedy qokedy
+P pchoain qoteey o{i'h}oan sheor otain qokaiin qokedar ol lol
+L sar sheeod chor cheain chedar olkain chal qodain otain chol ldy
+L cheoain okcheol o tey qotedy qotchedy tey
+P darary qokeedy oteey qotchey qokaiin chockheey otchedy qotaly qokain alked
+L ytey okol lcheo cthody cheody lchedy ytchsdaiin qoteedy qoka lkaiin cheoraiin
+L tshedy qotchedy qotedy cholkeeal chepain
+P darary qokchedy qokeedy tedal l kcheol opol qoka ar
+L ychedy kain chedar ar alked dl dy qokedy qokeedy qotal radkam
+L saiin cpheor otol otar otar r al keey cholkeeal qokain ol cholg
+L saiin chepain oteey qokeey lkshs opchoraiin
+P poeol cheey qokar iir oteey cheyr al shedol chctharamopaiin
+L dy cheoda keeody qoin
+P kchodl chkar ar okeain cheey qotey qokechy lkain o keedy
+L dcheody qokain aiiin shol kal qoteey lkedy qokeain chey laiinopam
+L okcheey qokechy qotey dar aiin cphalol kar okain
+P olsho lkchaiin chedy or aiir sheey o kam
+L scheol chotar qotey otees al ol shokchey qokechy cheos
+L oaisor ar okeeey qokeey cheo lkeeokshedam
+P pchedar chey tain chedar qopchedy r chedar sheeod opcheey opcheey qoteaiin
+L sar qotdy lteedy qokain chedy l cphaiin aiir okedy lkedy lkain
+L ysheeo lkeey okeey qokchedy okeeey lshedar alm
+P sheeo ls lkeey sheedy chedair opcheey okeey qokeedaiin air raram
+L cholchey r shcheshedyar okshol qokear sheok lkeedy cheair aiin chedy lty
+L shchodakaiin okain chekey chey okal chodain al aiin al
+L soshedy opcheey qopchedy s cheeo lkeedy
+P y chedy chekey lkal al chey solkeedy okeey qokain okeeady
+L dchedair sheok cheey l shed l shey qokaiin cheey chekey
+L chekey chedy chckhy lchedy rarody qotey rodkar
+P olchair sheckhy lkar or lkedy qolkal chckhy cheey chedy otar al
+L kchedy oteey qotaiin shdy qodaiin chaiin otain chlar chey keekeedy qokamom
+L olshedy qotar oteey qokeeo otor al potol sal
+L olar ain chcthy aiin lchol shedy okedy shokar air
+L dairy qotar chetchdy qokaiin ol karol shey qokeey chted chedar chl sholkam
+L daros arar al ksheol qokaiin chckhykeey qokeeor ldy
+@sheet T5
+@page f107r
+P pchedy lchedy shey dail kain al ykal shey s alaiin
+L tsheo lkal keo raiin lcheody lkar okeedy lkal kal okal qokal lkal cheos
+L yoros otain ar chekeey qodain alaiin opody kal
+P ykcheos okaiin chtaiin oteedy okey opody okedy olain sheo lokal lo
+L qochey pcheedy qokeey lo keey cheey qeo al lkain shky
+L ycheeodaiin chedy qokaiin qotar okedy o okedy lkain qokeey ror
+L oteeey qofchey qokchey okal kain olkam
+P pchotaiin chail arsheedy chedy qo lkshedy opchedy chealchy qokeeol qotam
+L qeo lksheedy qokam chey qokalkaiin olkam shaiin qoto dan cheeokchy lketal
+L qofchey qokalkaiin ched qokalkaiin otar shctheo lkey l keeokeeey ar cheteey qofchey
+L sheolky sheey lsheedl shedyteey olkam o chechdy r ar ar air lkey
+L dair ycheain chail chey chdyor
+P ssheedy qokalkaiin chechdy ssheedy chckhaiin shear a{ikh}y okeeey kair olom
+L o kchedy cheo rkain okol otedy otaiin okalchy lkedy chodam
+L saiin okain qokaiin chor chckhedy okeey cheor shaiin okshechedy lky
+L psheotody opcheedy opcheedy okal qokedy okeedy lor otain chedy
+L olom okey qotedy lam
+P saiin cheol qedy qokeey okeedal qoteedy qokain opain qotal opchedy loteedam
+L okeedal ykeey qokal okedy chopchshdy qoteedy qokedy otchedar opcheedy qotal lkal okam
+L okeed odram
+P ychedy qotedy odram cheol kary chckhokaiin sheeor shey oraiin otaiin okeey
+L okeedal okaiin cho lol oteoeedy okeedy qoky chckhokaiin chol{ch'}edy qokey chockhy
+L solkaiin ykeey ll
+P sain ody cho okeedal qchefaiin qokey otey lchal chedy okeedar shkeeeol llodl
+L olkeey lkchy qokedy lcheol sheodain okain shororaiin qotedy oteshdy r alod
+L ycheedy otechdy cphey dkeaiin qokey lchal o cheory dam
+P socheo sol dkeaiin choteod qokalchy cheda kaiin qokeedy qokar cham
+L ytaiin {c'hh}eo teey otechdy qokain okeedal chokeeey shar opchedy qotes aiin
+L dkeaiin opchy dl
+P opchy os aiiin otaiin qokain okchedy qokain kar chesheedy qokam
+L qokain chedy qokain ytcheey otal aiin aiin lchdyteedy qoiiin chody osal cheedy okain chcthy
+L taiin cheody otchedy qotar shedy shaiiin cheeey shdaiin otar oty
+L opchy qokeedy qoiin cheain os lshey sholkshy ol chedar chocthdaiin shar
+P daiin otaiin chesheedy opchy lkeey shar rocthy o lkar okchol lchedy
+L tcheda r aiin otaiin opchedy oir tar sheey lchedalal shedytain opchy
+L okaiin okchol qokeedy chctheody or a keey qokchey qokeey l lchey lcheain
+L teoiin chedy lchedy cheol llkedam
+P shair chol qokeey qotar otaiin cheeo dain opchedy chedy
+L okeey oir aly o{i'h}ol tchedy qokar otain oteey daiin cheody qokal los
+L ycheo dl teeaiir cheeey qokeeo rain qoshey qoky keeey lchedy
+L dair ykar chaiin chody qokeey lkaim
+P okeeey oteedaiin pchedy chaiin otar opchedy qoko os qokaiin chor alky
+L saiin okeey chedy qokarkeedy o{i'h}ol cheo chkeechedy cheedy qotchedy llky
+L okeedaiin chedy lpchedy qoshey
+P dar olked qoshey s alky qokey sheoky qotaiin cho shedy ram
+L pcheody qokain chedy or o{i'h}ol ar choarshar okedal lkar ch{ckhh}y qokeedy qody
+L okeedaiin aiin cheor ar lchal
+P olkeey qoky cho r arl opchedy chedal chckhedy daiin opchedy qokeol or
+L pshedy otain chal kaiin al okedal otar air qokaiin y
+L sair aiiir chetal shey qotaiin op kal qoteeo okaral otain okeeol qokedy okeey
+L solchol chetal chokain chckhykeechdal chey qokaiin chey rol kear alorshdy s
+@page f107v
+P dain chtl qokchdy qokair okchdy qokain dain sheekedy leey qoctheor chokchedy
+L daiin chokchedy dar otey checkhy qoctheor chckhy sh otedy r ar qokchdy teeol
+L tey or al qokchdy tekchdy or chchdy tor oteey cheo or qckhedar ar
+L saraiin ar aror oteo pchol otaiin oty
+P ykeey lkeedy ol lcheolkeey opchshdy ol chokchedy ar aiin sheaiin opchdy
+L oaiin ain ol ched chkal dkeey okeey qol chckhy qokeeo dam
+L ytaiin sheey lkokeaiin ol
+P okchedy cheedy otey lkeeey qokchy cheedoy lcheody lpain cheody
+L ched aro tcheey qokeo lcheedy o lkeody lk{ch'}eey chedy r al qokeeo
+L soteeaiin shcthy chekchedy qopchy otes shedy chal
+P polor aiin checkhol cheos olain tar otchod roteeedor chedal lkeeodal
+L dshey qokeeol okeeo r ar otedaiin dary okeey sheey teeol lo
+L dar sheo{cka}y lchey lkeey qosar ykey qotar otsheey or lcheam
+L otar oto l chedy qokeo rar chdy qotche sheain olchedy
+L dar aiin alaiin al qokedy ol keoeeedy chey oty
+P kchey qokchy otan qokeey qoky qotaiin otchedy okeedy shol dody
+L qokeeodaiin cheo ain qok sheey qokedy olchy qotal shol qokaiin okeey
+L sheey chedy qokain oteedy qokar okedy okeey oty chear qokedy
+L qokeeodaiin qopchy qokaiin cheodain chal chd
+P ycheey otal qokeey shaiin okar sheedy lkain okeedy okar shy
+L ykchedy cheolches l opalokaiin char chckhy okchey qokchey qokain cheo lkaiin dalkodydy
+L solchey qopchdy os okedy qokeedy lo
+P shosho opalokaiin cheol l lkey qotar lchedy shody opcheey lchey
+L otchey kchar aiin opchey lkain
+P poir lcheody qokeey chedain cheodar eeeso lchedy qoteear cheol shedy oteey lchamal
+L tsheos chedain otshey tchey or chey l kar opcheey chkcheshody alkedy lchey
+L so raiin okaiin chedy cheo cheol otor qoeey olkey keeos opcheey
+L sheeodchy chaiin chey shagar cheorol
+P okodaiin qokaiin aiin okeedy qokar chedeody cheain sheody raram
+L o qokchdey cheody chedy teoal lsharaiin cheor shedy chdaltam chaiin adalr
+L olaiin oteey lchedy chedy dar o qokeeey qoiram
+P yshdy sain checkhey qokal otam otaiin cho lr lkam
+L y qokeochedy y @206;a{ith}y okshedy qol saiin qotaiin or a{ith}al qokeedy
+L choteey qockhy lkal aral lsharaiin aiinom
+P ychedy qoiram sho choteey qokedy qoiram sheey chody lchr okam
+L sain okchedy lkar oaiin cheetod cheedy qokeedy kaiin qol oteam
+P sarairshy qo keedy taiin qo l r cho rar shdaiin checthain
+L fod cheor air ol chdy cheey okeedy chpcheey qody
+L olcheol okeedy shdaiin dl tar oteey qotchedy qokeey otar chosy
+L olchedair okar ar lksheo kar lkchedy
+P olchechy dar cheody otody qokeey qotedy ochedy qodar chedy qokchy chkeeody otchsho rolkeedam
+L polchey kaiin shocfhy laiiin
+P qokeeo daiin qoeedy qoky qoteey charol kedair ldaiin okeey qokeedy lchedain
+L ykair chedy ro llkar qokedy llkar am
+P okchedy okain aiin cthotain arockhekain chedy rchsy olky okedy teedy
+L okeey teal ar charol shedy qot okeeal qoshodal charol sair
+L ytalchdain al ar chedy qokeey lkeody ok{ch'}eey qokeol am oteeo ltal
+L saiin aiin qokeedy ycheeey cheody shedaiin opchy dar cheor al
+L ta{ith}y chokaiin chedar ar chcthar okeeal oar al
+@page f112r
+P pchol cheol cho olteechy qokedy qoteechy qokeey qoteechy
+L dchol cheor cheo kedy qoteedy qokeey chotaiin cheoly
+L qokeeor sheedy pcheody chol okeeolchedy s cheo dam
+L ykeey oteedy otar okedy otchey lsheeod sheeos
+L okeey qokeed d iir oteedy otchody qotol dar otekeechear chckhedy
+L qokeeol qokechy lkey qotal lkeedy lolar
+L qokechy otchdy qokeedy qokechy otchdy olkey qokal raram
+L qotol chedy qokain olody oteey lkar al cheom
+L otchdy lcheedy tey oin chekar cheor qokechy otey s alam
+L olody qokal chain okar okey
+P orshor okechy qokedy qoteof okeey qokeees okedy otal
+L okeey aiin sheo rar or or aiin olaiin okeedy
+L okey sheaiin ain aiin otol o raiin opain qokaiin alor
+L pchedy ykchedy qokeey oiin cheody rain
+P qokeey chedy lchedy qokchy opchs ar qol cholos
+L opchs aiiiky ol r chekeedy opchey qokal ofchol
+L ol chedy chedy lkeey l l alchy oteey chey kchedy qoky
+L pchedy chedy olchy oteeoeedy qody qotal chechedy lchedy oteo qokchy
+P opchs aiin or chedy cholfchy qokey qoky qokal cheedair ar ar shed
+L qokeedy or al kaiin oteeoeedy lkoeeey qotam otey qokeeol cheey opchs
+L taiin ok{ch'}eeos okeeom oteey olkeey otal qokeedy qok a alody
+L opchs okar oteeo
+P oteo l ok{ch'}eeos al chokeey cheey chcthaiin chey ok{ch'}eeos al
+L dcheain okeodedy dain otar otechedair checkhedy otaiin otechedair oraiin
+L tsheeodar ain chedy otar chokeey lchdy chaiin qotal okaiin chey shychy
+L pchedy ok{ch'}eeos al
+P sodshedy okeodedy qokeey lshd dan cheo qokain ar
+L fochedy rar chdain al shekolchdy qokaiin chy lolxy
+L saiin dar shekolchdy keeekedy qot choeshy otol shear al kain ary
+L tcheoy qoked qokeey shekolchdy qokain al shekolchdy olchey dain
+P tchodain choeshy chky otl ar aiin sheoteody cheeol kaiin shaiiin
+L qot al sheey fchedaros chedy qokaiin shokey oteedair otcheeey okeedy otedy saiin chlpchedy
+L dsheey dain ol kain shdy or chlam
+P sain okaiin shkeedy ytal sodar otaiin oteey ycheody otchodal dain dydl
+L oteedy qokain shosaiin chees a oteedair ar okal keeaiin okeaiin chdy
+L soiin shosaiin shar qol chedy qotam
+P ychedaiin sheed olkeedy cheeor chcthy ralchdy qokeey lkar cheey cheokorain
+L dar chedaiin cheeor sheeo sody qoeeedy oteedair checthan
+P qoeeedy chedy qokedy rchr otain odl lkeey okaiin aramar
+L ykeeo ar otedy cheokorain chedy lkcheody qocthy qokalchdy sheedy qokalchdy
+L pchokiin otey qokey cheeey or air aiin chedy oorady
+P ol shkar shedy qokain chol daiin chekeeo lcheey qoteo dar
+L dalchory qcthy dal ar cheo rchedy lkal shed qokeedy l dairaiin
+L otey cheal qoteo lkaiin otair okal chckhey chedy rairy
+L ysheor chey o qotain chekeeo kaiin tey chpchal chekeeo lkar chepasy
+@page f112v
+P dsheodair air ar orar cheodain okar ar shdy okal olody
+L dsheodair lr okal qokey cheaiin chor aiin chekar alkeedaiin
+L yshodakain or ain oteey ol kar okar amain cheokar okair chockhy
+L cheosoraiin shckhy otar cheedy qotain cheor lkeedy qotaiin otaim
+L olody chockhy qokeol chteeos al keey oteey okar taram
+L soin chopchedy qotar okeedy lcheals
+P ychoros otear sheey qotal ypolked kaiin os arom
+L dsheokchy otaim sheedair alodaiin shedy l etar y dairaraiin
+L sain cheoky qokeey r otain qokar qokeol kodam
+L ypolked chodar aiin ary
+P otchey tal sheedair otar a ralkchy otaim or qotain aiinam
+L tsheodal lol lkchedy qopchey tsheodal ychsy qokeedy qotar aiin
+L qochey lkedy okeey qokain shear tchedy qokeedy okalshol ol
+L qoteeaiin ol lkeedaiin okeedy qotedy otedy qotam
+P teol aiiin qotched qokedy qokeey chey qodain teear okeedy
+L teol aiin sheey qopchdy chedy chear rody olkeey teedam
+L saiir o as shedy cheey d okedy qopchedy lkeeam
+L tchedchy rchedy otaiin qokey chedy qoteedy qokeeoteey qoky qotain otam
+L pcheoy o ltchedy ocheey opcheol lkeeolchy qokal oey lchedy
+P teedam oteedy chedy qofchdy qoy ctheo okeaiin oty
+L sair aiin cholkey qokeeol qoksheedy s oty tar oteedy qokaiin
+L dchodlsaiin chedy rarchey okeedaiin opcheol okam
+P dain qolaiin chedy lkeeodain chckheodar cheedy o qokeey lody
+L qokaiin chedy or ain chaiin cheo lshain cheol oeedam
+L okeeo qotodain chokar al ll chey chpcheedy pchefchy chckheodar o kedy
+L sarar okeey lchedar o{ikh}y qokaiin otain chedy
+P daiin chkeey cheol keeekeeoy chol chl qokody otechedy chear chedy
+L qoteey qolkshedodain chedy otain cheo kchey qokal chckhedy chol chor porag
+L pchedy chear otal qopchs otechdy qokal oly
+P soaiin cfhedain okal chckhy qokain che lchear air ain teedy
+L y qotchedy qokeedy qetain chd
+P qokain qokeey chckhedy qok cho lcheey chdaiin cheykain qolkshedodain okeey lraiin
+L shaiin chey chey qotal olor ain qotar okar qotal oty
+L kcheochy sar olor olor shaiin qokchdy chan am
+L tsheoiin cheey qodain sheokey qokar aiin
+P sodaiin oeeor or qokar chs kcheochy okeeey chan cho dalkam
+L dcheedary cheeod qoteey chey qokeor sheykedy qoeor qotal lchedy oky ora{ifh}ys
+L por otedy okain otedar olkam opchy lsheedy qoteees aiin qokeor olchey qoteey
+P olchair sheol okar ora{ifh}ys oteedy olkeey qoteedy qotain cheodaiin
+L sheykedy okchey ora{ifh}ys aiin qeedy chor otchy dalkam orchey otchey raiin
+L opchy qokchedy qokchy orchey
+P dcheody shkeody lkeeedy dalkeey qokeey ch y cheol qoteees okaral
+L olchair ofal lchedy qotedy cho{iph}y ockhaiin cheodain okain chedy keeody qokaiin dalkeey
+L kcheoal qokeey orchey qokchdy qopchol sheykedy okal tcheedy saral
+P taiin qokchy l otain chey okeeey qotchey rchedy qotar pchedy
+L dshodar okeeey otshol qokain qokar o qokeeor okain chl okaral shol lchedain
+L dalkeey saiin oteo l lsheol y shodaiin shodaiin

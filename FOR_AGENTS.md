@@ -125,6 +125,12 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** a line hidden in a word code would not be seen (7% caught); a letter-by-letter disguise would (88% or more).
 - **Files:** [weirdlines](weirdlines/FINDINGS.md)
 
+### A18. A ring for fake Voynich generators, and a list of contestants
+- **Use:** [battle/README.txt](battle/README.txt) says how to hand in a text; [battle/CONTESTANTS.md](battle/CONTESTANTS.md) lists the programs we found, with what they learn from.
+- **Evidence:** on 34 tests of seven kinds, judged on unseen sheets, our drift and echo wheels get 67 of 100, Markelov's program 58, shuffled real words 43, the book's other half 96. Same scores on fresh texts and on IT2a.
+- **Trap:** the order depends on who picks the tests. On Markelov's own 12 measures he wins 84 to 72. Without five sign-table tests he is about level on these pages. The copying check misses real pages with one sign changed in every fourth word.
+- **Not tested:** the skribe (quimqu), E3 (beyse), the syllable generator (SachekDenis), gen_e (Bystroushaak).
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

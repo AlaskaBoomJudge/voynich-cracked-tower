@@ -1,0 +1,2 @@
+A1 score by word sheet: [(361, 62.2), (401, 60.3), (331, 59.0), (259, 60.5), (407, 59.1), (344, 63.5), (272, 60.9), (295, 61.4), (306, 60.2), (347, 59.7), (374, 58.7), (473, 51.1)] (words on it, score); drift 69.6 echo 73.1 in the battle
+B1 score by word sheet: [(1521, 52.6), (1607, 42.3), (1766, 49.9)] (words on it, score); drift 63.9 echo 61.8 in the battle

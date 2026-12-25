@@ -1,0 +1,9 @@
+A1 learn 4170 judged 3850 | published | ((0.03, 0.2, 12), 0.5)
+A2 learn 3850 judged 4170 | swap_home_11.json, loss 20 | ((0.03, 0.2, 12), 0.5)
+B1 learn 4894 judged 5496 | long_stars_21.json, loss 73 | ((0.06, 0.2, 4), 0.6)
+B2 learn 5496 judged 4894 | swap_stars_11.json, loss 40 | ((0.03, 0.2, 4), 0.6)
+A1 {'Markelov': 63.5, 'Markelov + repairs (our change)': 63.7, 'Big wheel': 63.5, 'Stream + position': 63.6, 'Echo wheel': 72.8, 'Drift wheel': 69.6, 'Letter chain': 56.9, 'Shuffled words': 46.3} real 97.0
+A2 {'Markelov': 64.1, 'Markelov + repairs (our change)': 60.3, 'Big wheel': 63.5, 'Stream + position': 60.9, 'Echo wheel': 69.2, 'Drift wheel': 70.9, 'Letter chain': 54.4, 'Shuffled words': 44.9} real 97.0
+B1 {'Markelov': 52.0, 'Markelov + repairs (our change)': 53.7, 'Big wheel': 62.4, 'Stream + position': 59.4, 'Echo wheel': 61.1, 'Drift wheel': 64.3, 'Letter chain': 55.4, 'Shuffled words': 40.3} real 94.7
+B2 {'Markelov': 57.0, 'Markelov + repairs (our change)': 44.4, 'Big wheel': 58.6, 'Stream + position': 56.9, 'Echo wheel': 62.0, 'Drift wheel': 63.1, 'Letter chain': 50.7, 'Shuffled words': 38.8} real 94.7
+ALL {'Markelov': np.float64(59.2), 'Markelov + repairs (our change)': np.float64(55.5), 'Big wheel': np.float64(62.0), 'Stream + position': np.float64(60.2), 'Echo wheel': np.float64(66.3), 'Drift wheel': np.float64(67.0), 'Letter chain': np.float64(54.3), 'Shuffled words': np.float64(42.6)} 841 s

@@ -1,0 +1,18 @@
+shared sheet keys, learn/judge: {'A1': 0, 'A2': 0, 'B1': 0, 'B2': 0, 'C1': 0, 'D1': 0}
+shared pages: {'A1': 0, 'A2': 0, 'B1': 0, 'B2': 0, 'C1': 0, 'D1': 0}
+A1 Markelov                             words 3850; same again: True; same with dummy pages: True
+A1 Markelov + repairs (our change)      words 3850; same again: True; same with dummy pages: True
+A1 Big wheel                            words 3850; same again: True; same with dummy pages: True
+A1 Stream + position                    words 3850; same again: True; same with dummy pages: True
+A1 Echo wheel                           words 3850; same again: True; same with dummy pages: True
+A1 Drift wheel                          words 3850; same again: True; same with dummy pages: True
+A1 Letter chain                         words 3850; same again: True; same with dummy pages: True
+A1 Shuffled words                       words 3850; same again: True; same with dummy pages: True
+B2 Markelov                             words 4894; same again: True; same with dummy pages: True
+B2 Markelov + repairs (our change)      words 4894; same again: True; same with dummy pages: True
+B2 Big wheel                            words 4894; same again: True; same with dummy pages: True
+B2 Stream + position                    words 4894; same again: True; same with dummy pages: True
+B2 Echo wheel                           words 4894; same again: True; same with dummy pages: True
+B2 Drift wheel                          words 4894; same again: True; same with dummy pages: True
+B2 Letter chain                         words 4894; same again: True; same with dummy pages: True
+B2 Shuffled words                       words 4894; same again: True; same with dummy pages: True

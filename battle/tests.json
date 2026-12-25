@@ -1,0 +1,50 @@
+{
+ "1": [
+  "h2",
+  "word length",
+  "length spread",
+  "glyph order",
+  "pairs_js",
+  "loop_l"
+ ],
+ "2": [
+  "hapax share",
+  "growth",
+  "cover_half",
+  "valid_once",
+  "new_words"
+ ],
+ "3": [
+  "near2_5",
+  "two_apart",
+  "next_line",
+  "open_changes",
+  "near repeat ×",
+  "repeated pairs ×",
+  "same word above ×"
+ ],
+ "4": [
+  "junction, bits",
+  "join_kind",
+  "middles"
+ ],
+ "5": [
+  "line edges, bits",
+  "second_sign",
+  "bare_bench",
+  "above",
+  "order",
+  "first_js",
+  "last_js"
+ ],
+ "6": [
+  "p,f at paragraph start",
+  "top_pf",
+  "par_js"
+ ],
+ "7": [
+  "island stability",
+  "page_taste",
+  "sheet_taste"
+ ]
+}

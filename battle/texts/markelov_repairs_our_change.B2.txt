@@ -1,0 +1,519 @@
+# Markelov + repairs (our change), round B2, first of its texts
+@text 0
+@sheet T1
+@page f103r
+P pqoteedy aiin ol ychedaiin olcho lkshedy cholaiim ycheos okchey chol echos
+L sqoteedy cholaiim ychokain ochody sheo ol s qoteedy cheedy qoeedy qokeedy ycheedaiin ochedaiin qokees
+L dqoeedy qokeedy sar qoteedy cheedy chol pcheol sheedy s okees ycheedy s chody dy
+L sqoeedy okor lsheedy s tchedy dy taiin or tchodam
+P pqody or sheedy cheo ys ylsheedy cheoltar otchey pcheochy cheedy opchdair
+L dsheed yor rchs ylsheedy or qoteedy sy chedal odaiin ochedy or lsheedy
+L sqoteedy chedam ysheed yor qokchey qotaiin lysheedy or ychem
+P pdaiin olpar shdy qokchy or qokeedy ocheedy chyfeody qopeedy aiin chedy
+L yroram or qoteedy chedy qokeedy ol or ycholkshedy or sheedy chdy qokaiin or
+L ssheedy chdy qotair orchos or qodaiin or sheedy cheedy sheedy chedy cheedy chedy l
+L ysheedy orodam ylchedy sheedy chdy cheedy choee ochcthy chey cheedy l sheedm
+L ssheedy chedy l keedy ylcheo cheedy qoteedy cheedy sheedm
+P pycheedy sheedy chedy o qopsheod ysheedy lod ylchey atam ypeedy chedy sheedy
+L ysheedy shos sheedy chedy sheedy chedy octhey cheedy chedy chedy chedy cheedy cheedy
+L dsheedy chod or sheedy cheedy
+P dsheedy chedy peol sheedy paiin ochedy okeedy cheeo rykeedy chedy chedy
+L dsheol ychedy chedy cheedy qotechy cheedy chod echdy okor ycheedm
+P yycheedy cheeos oteedy cheedy cheodalol cheedy cheedy chpy qokeedy
+L sycheedy cpheo chedy chedy laly cheedy qotchey qorar ycheoraiin okeedy cheedy cheedy
+L dycheedy cheedy qokeedy cheedy qotarar ycheedy qokeedm
+P pshedy cheedy chedy cheedy o cheedy qofeedy chedy okeedy scheedy pchedy cheedy
+L yrcheol ycheedy chdar qokeedy chedy cheedy cheedy cheedy cheedy cheedy chedy qokm
+L shedy cheedy cheedy cheedy cheedy
+P yqokeedy odl cheedy pcheedy par addam cheedy cheedy cheedy cheedy pchedy feedy
+L dycheedy qokaiin cheedy cheedy cheedy chedy cheedy cheedy cheedy lkshedy chedy cheedy
+L yolchd ypchedy chedy cheedy cheedy qokar ycheedm
+P pycheedy cheedy chedy chedy ocheedy cheedy qokaiin okain daiin ochedy chedm
+L yychedy cheedy chedy cheedy or qokaiin olkeeeey chedy qoteeey qoky am
+L spchees ychedy cheedy cheedy cheedy chedm
+P dychedy cheedy saiin keeshedy qotechy taiin ochedy oky lchey
+L ychedy cheedy saiin oky lod aiin daiin ocheedy taiin pchdor ychedy
+L sdaiin okchey chedy cheedy ky qokeeo talkshedy chedy
+P yotalkshedy qopaiin opair ychoeey saiin sheedy cphor cheedy old etar ykcheedom
+L dycheedy oky cphom
+P pokchey otalkshedy py aiin aiin opaiin chedy qopy cheody cheedy
+L yqokam oky cheedy chedy cheedy chedy aiin olchckhy
+P pychedy chedy qokam ypy chedy cheedy pcheody opchedy chedm
+L yycheedy cheda{iph}y chedy chedy cheedy cheedy ltaiin ary chey
+L sqoteedy saiin cheedy ly cheedy chedm
+P prxor ychedy chedy cheedy cheedy chpcheod ychedy ofcho aiiin chedy
+L ysheey chedy chedy cheedy cheedy ly sair chckhey cheedy oor ychedy saiin ochedm
+L sycheedy aiin or ychedm
+P pycheedy ycheedy chedy or ylpeedol ychedy chedy cheedy opchedy saiin ocheedm
+L yor okchedy chedy or or
+P daiin or ychedy cheedy aiin or cheedy cheedy ocphey om
+L daiin or or dalshdy teedchey chedy cheedy chedy shody cheedy cheedy
+L yr qokshedy chedy chedy cheedy cheedy cheedy
+P pychyteody or ychedy cheedy chedy soraiin ochedy lkaiin ocheedm
+L yokshedy ksheody cheedy cheedy oror chedy oraiin okchdy saiin ocheedy cheedy porchechy qokshedm
+L dqokey cheedy qoteedor ycheedy qokcheedy chedy cheedy s pchedy oror ycheedm
+L yycheedy choefcheey s okshedy
+P pqokchey cheedy taiin ocheeey chedor ycheedy cheedy opsheedy cheedy cheedy
+L dcheedy olkaiin otaiin pchedy chedy cheedy cheedy lko lkeedy cheedy
+L ssheedy cheor ycheedy cho cheedm
+@page f103v
+P psheedy cheedy cheody cheedy or cheedy chol ychedy cheedy @206;ar olchs otarl
+L yyor ychedaiin ocheody cheedy chol chqor ycheedy kam tshedor cheedy qotey
+L scheody taiin ocheedy cheedy raiin ocheedy cheedy okol sheedy chedy cheedy qokeedy
+L dycheedy techoros qokeedy chedaiin ochqor cheedy cheedy cheedm
+P pchoqor solched ycheedy cheedy opeeey cheedy odor taiin okeedy chedy
+L ychkain okeedy cheedy cheedy sor ychechy qokor qokal ycheey lky orar
+L qokal kchetam ycheedy cheedy chol ycheedy chedy cheedy cheedy cheeor ycheedy cheedm
+L yycheedy chol chedy cheedy cheedy lkl
+P pycheedy cheedy ocheedy tchdy cheedy chor qos ycheol cheedy chedy qopy
+L yychedy chedy ltaiin cheedy chedy cheedy cheedy tair cheedy cheedy cheedy ochedm
+L sor qoteeey chey chedy cheedm
+P pcho{cka}y chedy chey peedy chedy chedy cheedy cheedy cheedy chedy chedy qokeedy chedm
+L yqoteedy chedy cheedy cheodalor ycheedy cheedy cheedy okeedy chedy lkcheey saiiin
+P pochedy cheedy chedy qokeor dalshedy keey ocheedy opedy chedy chocphey chedy okar
+L ycheedy chedy lkaiiin cheedy lkeechey cheedy cheedy chedy chedy kain ocheedy
+L ysheedy chedy chedy choeedy oraiin teey chedy cheedy
+P fdaiin otchdy or ychedy qofaiin air cheedy sheey cheedy cholkeedy cheedy
+L ychedy sair cheedy ly sain choeedy chekain qotar oraiin oshom
+L sycheedy ain ocheedy chekaiiin s qotor lain
+P fycheedy ly ly s ycheedy cholpeedy cheedy chedaiin chor cholpeedy saiin
+L chdy saiin s cheedy oraiin cheedy cheedy cheedy l ychom
+L st{oh}edy cheedy or cheedy qokar yly chedy choltedy
+L yor yly chedy cheol kech ordaiin ocheedy chedy chdy or opchedy saiir qokam
+L qotecho ls olkcheedy ysheor or ychedy cheedy cheol chr or ly lchem
+L sechol qokchedy or or alched echol or qokol l sheedm
+L okchey cheedy sheedy lchey sain om
+P pechol sheedy cheedy aiin or cheedy cheedy chedy l yl
+L sqoporaiin okaiin osheedy cheedy okeeo cheedy l okchedy chedy cheedy qokom
+L dyl ychol lkeedy qotchor sheedy cheedy cheedy cheody
+P pylkeey opain sheedy lkeedy cheedy taiin okaiin ocheedy cheeody chedy
+L yor ycheedy sheedy l sheedy cheedy cheedy chedy qopcham tchor sheedy {ai}s
+L dqokeeey cheedy cheedy otchedy sheedy ssheedy l
+P folkchedy cheey aiin osheedy oetar sheedy chedy cheedy chokain sheedm
+L ysheedy chey chedy cheedy shedy cheedy cheedy saiin sheedy saiin keeodm
+L tcheo chedy cheedy chey chedy chey qotchedy shedy oral sheedy
+L lkcheey ol qokain chey chedm
+P pycheedy cheedy chedy chedy cheedy chedy sheedy ol sheedy
+L tcheedy chey cphey chedy cheedy oteedy sheedy chedy
+P sqoeky chedy peedy chedy qofl cheedy or sheedy qosaiin ochedm
+L tycheedy otedy or qokchedy chedy keedal teedy or okeedy chem
+L yor yair chedy sheedy or ylkeody chedy or saiin or cheedy cheedy qokl
+L or cheedy or ychedy or ychedy
+P dor or yor or or ychodain or or cheedy
+L yor qoteeey chedy chedy cheedy cheedy or ol ycheedy or chedm
+L sychedy chockhy chedy cheedy chedy cheedy cheedy or or qotedy l
+L tychedy cheedy chedy oor ychody shody cheedy chedy cheedm
+@page f116r
+P potair cheedy cheedy or ockhedy ltechedy char chedy cheedy
+L aiiin chdedy cheedy lchedy chedy chey l ycheedy lky cheedy tal ychedy cheedy cheda{iph}y
+L dychedy cheedy cheedy keeo otey cheey odar ychedy cheor
+P pchos qopy cheolcham poy chedy l sheey l chor chor chod dchor
+L dycheedy aiin daiin olkeechey chor ychor yl ycheey l l chedy poror lkeeey
+L sychedy shedy qotey cheedy okaiin ols ychedy kchdy chporor
+P pcheey ochor otal chor ychor ychor or ychor l shfee
+L yycheedy sor ycheedy chor chedy cheporor chekain ychor ychor okaiin
+L dqokeey l cheedy qockheey cheedy
+P pqodaiin ky cheporor ychedy tcheeo lshedy chepain ycheor ychor ychedy chor
+L yychor ycheor qoteedy l ychedy shey polched ychedy sair ky qokeey
+L sychedy sais ycholaiim ychor dar cheor ychor chedy cho ctheody lsheedy
+L ychor qokeey cheedy qokeedy ykshedy sair cheedy qotaiin ochey ltechdy chedm
+L yqokaiin ctheody qoeedaiin ochedy otaiin otir chel
+P pqokaiin opol chedy lcheedy ychedy qopey opchedor choror ychor ychey l ofam
+L yolcho taiin chedy lchedy chel chedy chedy l okaiin ochedy teedor qotchdam
+L yycheedy cheo l yl taiin cheedal ychockhar ychedm
+P otaiin ol chedy cheedy otechey cheedy cheedal taiin l kain qopecho chedy ofaiin ochedm
+L sdol yl taiin ochody orchos ar taiin ocheedy qotaiin qotchedy okeey l lchar
+L odeey chedy l yl kchdy l yl yl taiin chkchor alaiin dair chody chedy
+L yqokechy qotechdy l yl qoty okeol ychedy l ychedy chody taiin daiin otaiin
+L ychedy chody cheedy qoar ychody cheedy okaiin ochotain daiin al taiin chedy
+L dsheedy shtedy chody l chedy chody cheedy ochedy cheedy cheedy l ychedal ychody
+L ysheedy chedy cheedy chedy tshedy chockhey chedy ly qodain ycheedy chedm
+L sychockhey or ycheedal cheedy cheedy chody cheedy cheycphey cheedy alkchedy cheedy ockhey chodm
+L ytarar ycheedy chedy cheedy chody cheedy or ycheedy cheedy or
+L dycheedy chedy tcheeody cheedy cheedy chedy chody keedy chody orl sheedy cheedy
+L yycheedy lkain qotain or cheedy okchedam ychody chedy cheedy teeeodaiin or ycheedy
+L dchor ychedy cheedy chedy cheedy cheedy orchos ycheedy cheedy qoky cheedy choteedy l keedy
+L toltchey porched ychees cheedy cheedy cheedy or qokal
+P pshorail cheedy qotain ycheedy cheedy chedy chedy chedy chedy lchey or
+L yychedy shor ycheedy chedy cheedy cheedy qotaiin chedy or ycheedy or sheedy
+L sor ychedy cheedy chedy cheedy chedy or ychedy cheedy odaiin
+L sokain or ycheedy chedy cheedy chedy chain ychedy chodaiin daiin or qokaiin
+L yaiin ochedy ochedy lkchedy lteey chedy chaiin ochedy qoparaiin cheedm
+L dycheedy cheedy lkeeos ylcheedy ycheedy chedy ycheedy l chedy otodchey kcheody salm
+L scheedy chedy cheedy cheedy saiin ochedy ocheedy qokaiin ochedy chedy chedy chedy cheedy
+L ylcho cheedy cheedy sheey otcheychy qokchedy chedy choaiin ocheedy chedy chcthedm
+L sycheedy okeedy oltair chedy chedy keeo dalod yrosy chedy qoky qokaiin ochedy chedy chedy
+L dokeedy cheedy chedy lkor qokchdy chedy cheedy otchy chedy chedy keedy chedy
+L ysheedy cheedy cheedy chedy cheedy chedy chedy or qokaiin okchdy sheol
+L sychedy lkain oteedy cphoedy cheedy chedy cheedy chedy chedy cheedm
+L dycheedy cheedy lchod qokaiin otaiiin cheedy cheedy chedy chedy cheedy chedm
+L yycheedy chedy qokchedam ychedy saindl chedor ychedy chedy chokaiin alm
+L cheedy chedy cheedy cheedm
+P pchedy schar taiin ocheedy qodaiin cheedy cheedy chedy chedy
+L yyky chedy keeo ra cheedy cheedy chedy qotir sheem
+L tcheedy cheedy otchdor cheedy otaiin ochedy cheedy cheedy qokar ycheedy chem
+L ysheedy cheedy cheedy chedy chedy chedy chedy cheeda{iph}y chedy chedy chedy ocheedy
+L dairol ycheedy chey cheedy chedy qotych ocheedy chedy
+@sheet T3
+@page f105r
+P peol sheedy olcheol ychkchol qokeeo cheedy ochllo old ychedy om
+L dchoeedy qokych ol ycheckhd yar ychor ychedy qoteedy sheedy chedor chedy choeedy chey
+L sychedy saiin or ychkchol ychedy cheedy ocheedy chedy oteedy sar ychor qotam
+L dyl ychedy chedy ochedy chey chey sar ychor kchody otedy okcheym
+L sychor ychedy chey stshdol osar ychodaiin ocheedy chedy chedy
+P ytechoros chedy chedy ochedy chey opeey chey otchdy chedy chey
+L yychedy aiiin chedy sheedy otaiin qodain ychedy chedy qokchodaiin ochedy
+L tysh{ckhh}y chedy ochedy shoedy chedy chedy chedy chedy ssheey chedy cfheeeo
+L dtchedy sshor chor ychedy
+L yychedy chedy qotam ycheo
+P pychedy chedy chedy opeeey chedy chedy chedy chedy checkhy chor ychedy chedy
+L dychedy checkhy dair ychedy chedy chedy qekeeey chedy dal ychedy chedy chom
+L sychedy chedy chedy chedy okaiin ochedy chocthy chedy chedy chol
+P tychedy fcheor al sy chedy qopsheedy chedy chedy olkl ocheo chedy chedy
+L yyol os ychedy chosaiin oksheedy sheod qoksheedy chedy chor ychedy chedy chedy
+L sqoksheedy oteeoy chedy chedy chedy okal oksheedy
+P pyrain ychedy cheedy chor sholkeedy choky stol sain oksheedy chor ychedy
+L yqokeedal chedy rched oksheedy chedy chedy ochedy oteol ls ychedy opchdar ychedy
+L sckhedy chedy chor yksheedy chedy chedy ochedy chor ychedy saiiin chedm
+L ychedy okeedy chedy chedy qoetol ls ochedy chedy okeedy chor oriir ckheedy saiiin qokeodm
+L dychedy ycheeol ochor saiiin chedy tchedy chedy chedy chedy chedy ched
+L tychedy cpheeeo ltor yraram ychedy saiiin ochety chedy sheodar saiiin olkchedy okm
+L ycheol ychckhey chedy okaiin
+P yycheol ochedy chedy chedy chedy chedy saiiin sair ychol lpchedy dalaiin opy aiin
+L yychody saiiin lkshedy chedy chedy chedy
+P fychedy saiiin chedy chedy opeedy cheo okeesal ochedy chedy sdl saiiin ochain
+L sychody kaiiin saiiin saiiin oraiin ochedy chedy
+P pchoedy sos ychedy peeey saiiin cheedy chedy peeodey saiiin saiiin qopeedy
+L qoteedy chedy saiiin qotal qotar ychedy saiiin saiiin saiiin saiiin chedy sam
+L dychedy oedaiin aiiin oo saiiin saiiin ol saiiin ssheo sam
+P pqotar ychedy ool ssheedy saiiin saiiin saiiin qor qotar aiiin saiiin saiiin qotar
+L dkoedy cheokcheo ocheor or aiiin saiiin saiiin ocheo oroiin qotedy olsam
+L yaiiin ochol saiiin oraiin aiiin cheor qokaiin saiiin saiiin saiiin cheor
+L daiiin saiiin saiiin olcheod ycheor yor aiiin otsheodl saiiin qokar ychedaiin
+P pcheal saiiin saiiin saiiin aiiin ocheor aiiin saiiin saiiin saiiin saiiin aiiin
+L yaiiin saiiin qokaiiin qotcheedy saiiin os porched och saiiin saiiin saiiin
+L sqokaiiin qokaiiin saiiin saiiin
+@page f105v
+P pqokaiiin saiiin saiiin qoor aiiin saiiin saiiin aiiin saiiin
+L saiiin qokchey cpheaiin cheedy saiiin tchey saiiin arram ysheody qopol saiiin sam
+L yys aiiin saiiin ochal orodam saiiin salam ychotain saiiin saiiin chedoalol
+L sqotaiiin saiiin saiiin saiiin ochdor ylkeey saiiin saiiin
+P pcho rar air aiiin saiiin saiiin saiiin saiiin saiiin okain
+L dar aiiin ocheckhd aiiin saiiin saiiin cheo otaiin aiiin saiiin saiiin oram yrar
+L yaiiin saiiin ochodaiin otchdy saiiin saiiin sam
+P faiiin sor aiiin saiiin sar qotady saiiin saiiin olchedy saiiin saiiin
+L daiiin ocheed ytees aiiin saiiin qotchedy saiiin saiiin saiiin saiiin qokaiiin opchoror qotolchedy saiiin
+L daiiin saiiin saiiin otam octhy saiiin qokeeody saiiin tech ochckhar cheody saiiin saiiin qokaiiin saiiin saiiin
+L yqokoeedy saiiin ol chedy aiin chody saiiin saiiin saiiin qokaiiin ol sam
+L dqokaiiin saiiin olkaiin saiiin saiiin saiiin osaiin mchckhy qokoee okaiin aiiin sam
+L yysheey saiiin saiiin saiiin sshokchy saiiin saiiin okaiiin
+P pysheey saiiin saiiin ochedar aiiin saiiin saiiin saiiin ar qofoee
+L dychdy cheor aiiin saiiin saiiin chey qoiiin saiiin saiiin sapchedy saiiin saiiin saiiin
+L sycholkeedy chey qokchey saiiin sar aiiin saiiin otchdor aiiin or aiiin saiiin
+L saiiin saiiin saiiin saiiin saiiin saiiin saiiin ssheedy chey sam
+P pchees ychodain saiiin chotaiiin qopchedy saiiin saiiin saiiin saiiin oram
+L yycheed aiiin saiiin saiiin saiiin ksheeody lkeeeey s olcheeey saiiin sam
+P yqokeeey saiiin saiiin saiiin qofeedy cheockhy ssh saiiin s chokaiiin qokam
+L aiiin ssh saiiin saiiin saiiin saiiin lky qoteey saiiin okeedy saiiin
+L taiiin ochotchs qopaiiin saiiin s ychcphedy
+P dychokaiiin saiiin saiiin saiiin ochofaiiin olpy saiiin saiiin chopor qoteey
+L aiiin ocheo saiiin ochopor olcho aiiin saiiin sam
+P fychopor saiiin saiiin saiiin olcham ocheokaiiin saiiin saiiin ocholpeedy choopor aiiin
+L skeedy okaiin saiiin saiiin qokshey saiiin ain saiiin saiiin saiiin okar aiiin
+L dqokshey saiiin saiiin saiiin saiiin ssheet okeey qokar aiiin saiiin sam
+L yraiiin arl ssheo okar ylo saiiin
+P paiiin qopar ypees aiiin cheey raiiin qokeedy saiiin cheopy opaiiin orair
+L yytees ol okeedy raiiin sor yraiiin okchdy aiiin chedal lcheol saiiin saiiin
+L ychedar aiiin sheedain okchdy saiiin saiiin lchy qotam tees
+P fokchol saiiin saiiin chedal saiiin opar aiiin saiiin okechy opain
+L saiiin chearaiin saiiin shcthy saiiin qotaly saiiin qockhdy sol saiiin qokaiiin saiiin saiiin
+L yqockhedy saiiin saiiin ariin okaiiin alos qotar aiiin okechy sam
+L sam okeey talkshedy saiiin lkedaiiin saiiin sshokchy olkor chey saiiin qockhdy saiiin
+L daiin talkshedy saiiin saiiin aiiin saiiin saiiin qockhdy saiiin saiiin sam
+L qod okar okedaiin aiiin saiiin saiiin cheokcho ockhdy aiiin oky ch{cthh}y saiiin
+L saiiin saiiin saiiin sam
+@page f114r
+P paiiin saiiin saiiin saiiin chedy saiiin olchain qopeey saiiin
+L sykees aiiin orar ychol tchey saiiin chokeedy otar ockhdy saiiin ochedaiin aiiin am
+L ddaiiin
+P pychor ylcheedy qokeeey saiiin saiiin chedy or ain oo saiiin
+L raiiin saiiin sar saiiin saiiin otaiiin otar ylcheedy loched ycheokcheo sam
+L ychedy okol saiiin chodees aiiin saiiin saiiin qoeey saiiin otar s
+L draiiin saiiin ochocthy sar aiiin ochain saiiin chedam
+P paiiin saiiin otar aiiin saiiin saiiin otair ooeedain ys aiiin
+L yqoka sar aiiin ochpchs air otchey saiiin saiiin saiiin saiiin olcho oposairm
+L dyty saiiin saiiin sshos am
+P paiiin saiiin saiiin saiiin saiiin saiiin saiiin saiiin oposairy olpchey sam
+L sraiiin qotchedy saiiin otched qotar opam cho{cka}y saiiin saiiin saiiin qotaiin aiiin
+L aiiin saiiin airal
+P pqotar aiiin saly opor sal saiiin lchedy saiiin ol s aiiin
+L steeody lchedy saiiin saiiin saiiin or aiiin qokeeey s aiiin saiiin opor aiiin qoky
+L yaiiin saiiin saiiin saiiin ochody saiiin saiiin eedy s aiiin s aiiin saiiin oteedm
+L kchdal soraiin aiiin saiiin choee ycholxy saiiin saiiin saiiin sam
+L yraiiin chedy saiiin saiiin saiiin or yralom
+P paiiin saiiin saiiin saiiin saiiin saiiin saiiin sar sa raiiin ypeeoochdy saiiin
+L dsaiiin saiiin saiiin olchody chedy opor aiiin otchy okeeeol aiiin saiiin saiiin sam
+L saiiin saiiin olcheedy saiiin
+P paiiin qokaim qefy cheepan aiiin sam saiiin saiiin saiiin keey sam
+L dqokoee sshe{ck}eey saiiin chodees aiiin saiiin saiiin saiiin saiiin saiiin
+P paiiin saiiin saiiin ochey s@206; qor qofeedy saiiin saiiin saiiin ocphor aiiin opar
+L dtaiin aiiin saiiin saiiin qotain saiiin saiiin saiiin qokar aiin saiiin sain saiiin sam
+L ykar ychedal qotaiiin saiiin sain saiiin saiiin saiiin saiiin choryl
+L sqotaiiin saiiin saiiin saiiin ssham saiiin saiiin
+P pqotedain opych aiiin saiiin sol lkeeeodaiin opcheody saiiin saiiin saiiin saiiin
+L yaiiin olcheo raiiin saiiin airar ol sol tedy saiiin saiiin saiiin saiiin saiiin om
+L aiiin ochorol saiiin saiiin otaiin aiiin saiiin saiiin saiiin otlkshey saky saiiin saiiin okam
+L yaiiin oty ooeedain saiiin ochdar aiiin saiiin
+P paiiin okal saiiin qopeed opchedy ochoryl chedy saiiin saiiin saiiin
+L yychedy qokaiiin saiiin cheo{cka}y okaiiin saiiin oledy okaiin saiiin cheedy saiiin saiiin saiiin qokshedy
+L dychedy cheol saiiin ssham saiiin saiiin saiiin sam
+P paiiin saiiin ocheos kchol qopchor ypaiiin saiiin ochpchs qoksheedy saiiin olsheey saiiin saiiin
+L ysaiir aiiin saiiin saiiin osar tchedyr lkchy saiiin dar saiiin
+L yaiiin saiiin saiiin saiiin kchedyr aiiin saiiin saiiin lky saiiin saiiin saiiin sam
+L daiiin ariin sar aiiin olky sor aiiin saiiin
+P daiiin otol saiiin saiiin qokchedy saiiin saiiin raiin
+L yqokshedy saiiin saiiin saiiin saiiin saiiin saiiin saiiin saiin am
+L dqotaiin saiiin saiiin okchey okar aiiin saiiin saiiin olor aiiin sam
+P saiin aiiin saiiin oparar saiiin saiiin saiiin chool saiiin cheom
+L ychdy saiiin saiiin saiiin orar saiiin otair ol saiiin olcheedy saiiin
+L saiiin orar l okaiin opchedy olkaiin saiiin saiiin saiiin saiiin qoteem
+L daiiin aiiiry saiiin qoeeol lkaiiin saiiin saiiin
+@page f114v
+P daiiin saiiin saiiin cholpor saiiin saiiin saiiin qof aiiin opchey
+L yaiiin saiiin saiiin okchey aiiin ocho{iph}y saiiin saiiin saiiin chekar ycholxm
+L saiiin saiiin saiiin qodaiin aiiin okeedy shtedy saiiin saiiin oky qopol sam
+L diiin saiiin saiiin qoteeol oteody chekar aiiin saiiin saiiin saiiin
+L yaiiin saiiin olky qoky saiin
+P paiiin saiiin saiiin saiiin ochcphy saiiin saiiin chedol saiiin saiin
+L dsaiin aiiin oksheey qod aiiin saiiin saiiin oteedy chedy sam
+P pychotedy saiiin saiiin olcho saiiin saiiin saiiin saiiin saiiin
+L yyldar aiiin saiiin soiiin saiiin saiiin aiiin okchedy saiiin oteey saiiin
+L sqokam rchody otarr ol saiiin saiiin sam
+P fycheos aiiin choryl qokeedy saiiin saiiin ssheey saiiin saiiin saiiin
+L daiiin saiiin okar saiiin air aiiin oram shaiin aiiin saiiin sam
+L ypchedy sor aiiin saiiin ochm
+P paiiin ois aiiin saiiin saiiin shokych par aiiin sam
+L aiiin saiiin qoky cheol saiiin ocheeoy okchsal qodain saiiin saiiin sam
+L yaiiin saiiin qokaiin saiiin aiiin saiiin saiiin opcheedy okeeody okaiiin saiiin sam
+L sycheol ochol saiiin chedy saiiin saiiin
+P saiiin oraram saiiin saiiin saiiin opchedy opcheo ol saiiin
+L aiiin saiiin saiiin qokcho
+P paiiin orched ycheor saiiin saiiin saiiin saiiin saiiin saiiin saiiin
+L skair aiiin saiiin saiiin ochokor aiiin saiiin saiiin saiiin saiiin
+L yqoeedy saiiin saiiin saiiin aiin aiiin lkchedy tychedm
+P dsaiiin qopar airar saiiin saiiin saiiin opeechy saiiin
+L aiiin ar qopchyr aiiin saiiin fcheor stchodls aiiin saiiin
+L ysheey saiiin saiiin saiiin sar cheodaiin
+P psar saiiin ocheekain saiiin opaiin aiiin safam ycheeod yair aiiin saiiin
+L yycheor okeedy sheedy aiir ar saiiin saiiin saiiin saiiin saiiin saiiin
+L dqokar aiiin saiiin saiiin chedy cheody saiiin
+P faiiin saiiin oeeda ochotain sal saiiin saiiin ochdaiin aiiin qopom
+L ysaiiin saiiin tain saiiin qopaiiin chedy cheady otar ycheeo air oaiin
+L saiiin saiiin alchedy stain saiiin saiiin okar qolkeedy saiiin
+L ysaiiin saiiin olkechedy olko qokair chedm
+P pycheo ochol osaiin sshedaiin aiiin sol saiiin saiiin saiiin odl
+L saiiin ykchedy saiiin ocheol saiiin qodaiin aiiin ochey saiiin sa
+L ysaiiin saiiin saiiin saiiin saiiin saiiin chpdair
+P paiiin saiiin saiiin ochcphy aiin olchey oiinor aiiin saiiin saiiin saiiin
+L yaiiin saiiin oiinor aiiin otaiin aiiin otain sheey sa saiiin okaiiin
+L dqootee aiiin cheol aiiin oiinor aiiin oksheey saiiin
+L ysaiiin ochedaiin aiiin oo kaiiin qotaiin ocheol alched am
+L saiiin yt{oh}edy saiiin aiiin saiiin saiiin saiiin saiiin saiiin sa okshey sam
+L yaiiin otchedy ch{cthh}y saiiin saiiin ochey sol kaiiin
+@sheet T5
+@page f107r
+P paiiin opcheo ch{cthh}y saiiin sa saiiin saiiin saiiin saiiin sam
+L aiiin chody raly sain saiiin saiiin lkaiiin saiiin saiiin saiiin saiiin olkeey sch{cthh}y
+L yaiiin saiiin saiiin saiiin sain saiiin okchedy sain
+P paiiin saiiin saiiin saiiin ocheepa raiiin saiiin qopey saiiin saiiin sam
+L daiiin sshdy sain daiiin saiiin saiiin okeedy saiiin qokos qotsheom
+L saiiin qopaiiin saiiin sain olkos ychorol okar aiiin saiiin saiiin
+L dyraiin otair ysheot qopoiiin otchdy qoteom
+P pylkaiin sain qopoiiin qopoin yraiiin oiiin chodain lsheedy ychoryl chel
+L yraiiin opoin cheain ycheodaiin or raiiin saiiin ssheedy qopoiiin otopaiin opom
+L dqopaiiin airal saiiin ykeeochoky qopchedy r qopoin qokecho cheaim saiin okeol opoin
+L tylkchedy sor r r opchedy raiiin sar qotedy lkain olkaiin daiiin olkchedy
+L ytoeeey qopchedy r ochedy sor
+P dsor r ysh{ckhh}y s yr r raiiin ochedy scheeody lpain
+L yqokchy s yr r r r qodain ylkain qopchedy r
+L dys ys airod ylkain qopchedy ls ylkain tody r r
+L yaiin l chedaiin ols ys ylkain ylkoin ylcheod ys
+L sylkain dys tody ls
+P pys yltain peeody l k{ch'}eey ch{cthh}y l oin ylkoin dys ylpain
+L sys qotched lcheeo dsheedy lkain dys chockheedy r yl stchodls ys yltain
+L dlchoee ym
+P pchdy odaiin oair n dyl yl yl oin dys yr or
+L yspchdair ys yl sor yl ltain ycheo tal dyl l dys
+L dys yl yl
+P pqotched yl yl dys yl sheor oteeody sys dyl ys yl eeoal
+L yys qtochedy sys ys ary l l oram sal syl syl
+L tys ys ychdar sys ys yl yl okchedal stom
+P pyl stol syl sys yr ys dcheor r ys l
+L yqotchor opchol sys ychey qoeey syl s qotsheod qtochdy syl sym
+L ycheo dyl qotcheor
+P pyl sys chedain qopchor rys pcheochy qokaiiin opchol syl airam
+L yshol toaiin dyl cheolaiim qopchor rys yrodam ychedain yl s ys cheokain yl kchedm
+L dopcheol airol s qopchedy chotedy octhy skchedy yl otchdal s
+L tyl opchor yl qoksheod qopchor r yl yl s yl kchedm
+P yys yl qopain qopcheor dyl sheedy schedar ys yl peeo chom
+L ddyl syl opcheor ys qotain dyl teedal kchedy kcho kair otchdy
+L qopcheor yl opcheor qokaiin dyl qokeedy keeodaiin daiin dyl tair ocheodain dyl
+L yyl kchedy ocheo{ith}y dyl opcheom
+P dyl otar yl qopy opchor tary l qopaiiin okcheom
+L syl kar qockheeo r ykees ysheeo pcheor stchedy kchedy kair opcheor tochd
+L dlchd qokcheor opolaiin or ykair qopain chedy opchor opcheor lo
+L yopcheor r lod yor sheeos lkshedy
+P fopcheor r ychokedy opain opcheor r qokar ychedy qopchy opcheor tam
+L ds qoty opcheor oal ychedy s pocheor qokar ychody qokchedy
+L yopchor s ychedar qocheom
+P pys ycheeey l ylkeody cheody okchedy ylkeedy r ychedy ssheol qoechdy
+L ystedy s qocheor chsar lch olol chedy schody l s qokal ym
+L tyl kochedy lsh echdy l
+P pqocheor yl chedy lsh oom ocheor yl l kychedy speeo chedy opcheddy
+L ys ychody lsh opcheddy l yl ckhedy cheor yl qokam
+L checkhdy s ary cheody opcheddy syl qotchedy okal saiiin ocheor ylsh ochedy scheitaiin
+L dylsh teo cheor yl cheoky syl s polched yl syl keedy
+@page f107v
+P yyl l qopeeechy chedain lkchedy l qodaiiin ylsh ylch ochedy opeey
+L dylsh cheody syl schl cheor ylch qokchdy l chockhdy syl l syl l
+L yyl qokeedy scheor opchedy qopain yl syl syl lsh lcheey kar otch ochedy
+L sscheor opain yl sheor r okeeo l
+P pyl sheeo ocpheey otady opain sheeo dyl cheor qopain leeefy qotol
+L yaiiin ssheor opain yl sheeo pain dyl qokaiin ol syl sheom
+L yyl syl cheor ysh
+P sopolaiiin opain qokaiin dyl or yl okeedy yl kcheody
+L yopchedy syl kaiiin syl syl sheeor yl cheor yl sheeor olkchey qokecho
+L taiiin syl sheeor yl sor odain oram
+P fycheey l staiiin spaiiin or pchdyiin opchedy opamdy chopor ryl
+L dyl staiiin ychedy syl cheopor sheeor stain dyl staiiin sheor yl
+L yl staiiin ocheo{ith}y staiiin or staiiin opchedy okechor okar yl
+L dtaiiin qockheey qotchedy opchedy okar ycheeo dyl saiiin or yl
+L yyl staiiin qtochedy okech or yl sy staiiin sam
+P pdaiin lfaiiin staiiin octhy odaiin l qofy okchd y cheedy
+L yyor yl l stain taiiin octhy lkaiiin yl saiiin qoky staiiin
+L dqokain staiiin oor aiiin syl staiiin sheody l or raiiin
+L yokain cheody l taiiin ol stam
+P pyor aiiin airyl chodaiiin okchol saiin or l qokeody l
+L seeekdy opchey kor airyl opolaiin okain okain or aiiin or staiiin staiiin
+L dchodaiiin or r orr opchey sor
+P paiiin okeedy or r yr airyl sor yr ychodain qokcheochm
+L salchedy sairyl sor r ychkain
+P pairyl sor yrr ychedy l orr airyl sairyl yr qopchedy r ssho
+L dylor r airyl l chedy lkaiin airyl yl orr aiin airyl sairyl
+L yor ycheda{iph}y sairyl ysheoiin orr airyl sairyl sairyl sairyl tal sairyl
+L syral tchedar yl keey sairym
+P popchedy chtodls ycheopaiin olpeey sairyl chetal qopaiin or airyl
+L airyl sairyl sairyl schcthy orodly lkchedy schetal schedy saiin airyl sairyl
+L dairyl sairyl ssheey sairyl sairyl sar airyl chddar
+P tairyl sairyl ssheolfeedy lpchedy chedy sairyl sairyl sairyl shcphy
+L sairyl kll ssheey olar alchedy lsor airyl sairyl oposairy lkain pchedy
+L yairyl qotchy sairyl sairyl chekchol sairyl
+P pairyl sairyl sairyl sairyl sairyl sairyl ylsor airyl cheody sairyl
+L yqokain sairyl sairyl sairyl sairyl chdy sairyl sheodar cheodarol qoky
+P pqopar airyl sar sairyl or airyl sairyl sodam sairyl sairyl ylchedy
+L dairyl sairyl sairyl sairyl chos ykar airyl sairyl sairym
+L lkeeody sairyl salod ylchedy sairyl sairyl sairyl airyr lky qokechol
+L dairyl sairyl sairyl sairyl sairyl qtoeey
+P pairyl sairyl sairyr airyl sairyl cheylor ycheedaiin airyl qofar airyl sairyl sairyl qofol
+L sheeo airyl ylkeey sairym
+P pairyl sairyl sairyl sairyl sairyl sairyl sairyl sairol ylchedy opchedy sairyl
+L sairyl loeed asiryl cheody sairyl okechy ord
+P plkeedy sairyl sairyr or airyl sairyl sheos ylchedy lchedy cpheain
+L daiiin ol sairyl sheedy lchedy skary sairyl sshedy sair airyl
+L aiiin sairyl or airyl sairyl ylchedy sheol ain dairyl sair airyl
+L daiir ar teey sairyl chedy sairyl sair ylchedy saiiin sair
+L airyl okchy sairyl sairyl sairyl sairyr ylchedy schey
+@page f112r
+P pairyl cheol chedy sairyl tchedy pecho sairyl sar
+L dykaiiin sair ylchedy schedy sairyl lchedy saiiin sairyl
+L yairyl saiiin oair ykaiiin sair airyl sairyl sairym
+L stchedy sairyl sairyl sair lcheey sairyl chedm
+L yshedy oteedain cheo cheeor qopchor airyl sairyl sair ylchedy chodm
+L dairyl ylshedy sairyl sairyl sairyl chekam
+L kcho qopcheo rairyl cheody scheo dsheo airyl sairyl
+L dyls chsar ylchedy sairyl airyl opoly okeody schedy
+L yyls ylkar yls ylkaiin sairyl sairyl olko opchedy opcheochy sairym
+L dairyl sairyl sairyl airyl sar
+P pairyl okshedy syr eeepy sairyl sairyl ls ylkam
+L ycheol sairyl sairyl sairyl sairyl sairyl ylkechedy sairyl sairym
+L airyl sairyl qopaiin airyl sairyl sairyr airyl chdar kchedy sairyr
+L sykaiin chedaiin sairyl sairyl qokchedy scheom
+P dshee daiin sairyr sairyl qoopeey qopaiin sheoda rchel
+L sychotain qockheeo rairyl sairyl sairyl sairyl okar airym
+L dairyl choto qoko qtochey opcho airyr ol sairyl qokain ylko kchedal
+L sal sairyl chod qopcheo opcheo airyl sairyl sairyl sairyl sairym
+P sykcheo airyl sairyl sairyr rairyl kechol ylkeody sairyl schod airyl airyl sairyl
+L yairyl sairyr ychcthedy sairyl sairyr airyl qopchor rairyl spchoror sairyl aiin
+L dairyl sairyl sairyl chpcheor airyl sairyl cheol sairys atam sairyl
+L yairyl qopchor ssheo
+P pairyl scheos airyl sairyl y sairyr rairyl qodaiin sairys airym
+L yairyl yshey sairyl schey okeedy pchedy sairys pchcheor airym
+L sairys airyl cheos ychey ssheo pchedy schedar airys airyl sairyl okeeochey
+L dairys dairys porairy
+P ysheodar opcheky skcheody sairyl keedy airys airys qokeedy
+L yairys tar yksheody am otolchedy airys airys airys
+L sairys airyr sshodaiin sairys airys airys yrchos ycheoltar airys tor star
+L dairyr cheey qokeedy scheol sairys airyr tor airys airys
+P popody pochd ylkeechy sairys airys airys toar qopain sairys yor
+L yairys okechy airys opchear airyl sairys or airys ar sairys cheol airys qom
+L dycheoor ychedain opcheor sairys dain cheor qokar
+P dairys airys airys sairys airys ar cheor chdy actheody sairys airys
+L yylor airys airys ykcheo keedy sairys sorain qor cheocphy sairys tam
+L sairys ylo or airys ar airys
+P sairys airys tair or sairys ar qopy sorain qopcho airys
+L tairys airys airys ar airys airys toaiin airym
+P fairys qopar qokeeody sairys toaiin sairys ycheeol sairys pairm
+L ar airys qokar airys toaiiin sairys yshoefcheey sairys airys airys
+L ysairys airys airys teedaral sairys ycheitaiin ochchy sairys airyr
+P pshtedar sairys airys airys ylpedy spchedy sar airys cheey sairym
+L yairys airys airys airys airys sairys airys ylkeodaiin airys airys cheodaiiin
+L dairys airys lkaiiin oparar airys airys airys sairys airys
+L yairys airys airys airys airys airys octheody sairys airyr airys airym
+@page f112v
+P pycheol ychchy sairys airys qopchs airys dear airys ychedaiin sairys
+L ysairys qotchdy scheo{cka}y sairys yroiir airys qor airys airys
+L sycheo airys airys airys sairys ylkchdy sairys airys airys airyr sairym
+L dairys airys airys airys arcthy qopchedy sairys airys yo
+L sairys daiin chedaiiin sairys airys cheocphy solched airys airym
+L yairyr qokeeo rylsheedy ched airym
+P pairys airyr airys airys airys qopchedy airyr ychedaiiin
+L dairyr sairys ylky sairys airys qosaiin opal sar qoty
+L tqokchey shtee okeedy sar airys keey sairys teeem
+L dylky s airys sairym
+P fsar airys cheolkeedy lypy sairys airys airys airys airys airym
+L syraiin airys otol sairys airys lkeedol sairys l sairym
+L dqotain pcheody sairys airys ycheody ssheet airys ain ychlor
+L ytaiin opsheodar airys ycheeey sairys ycheekain qopam
+P pqopaiiin sairys airys qotain sairys airyr qopair os airym
+L sairys schodees aiir sol sain shtedar qodain sairys qokam
+L yairys airys airys ain dairys sairys airys chopain ykchdam
+L dchopoin qotchedy schol qotol airys airys ychopain dairys airys airym
+L yairys olkeechey sairys airys yld airys chopoin dairys aiiin
+P pairys ycheopain lcheeo cheed yfeeo airys chedain dairys
+L airys aiiin sairys opchdair okain sairys qopir airys airys chedam
+L yycheopoin qopir okeey sairys opir otoee
+P fdy aiiin sairys ypeeshedy qodal opaiin airys ychody sairym
+L yycheopoin sairys airys ycheeych ochedaiin airys airys airys airym
+L airys airys yrchedar opchdal lkeeodl sairys airys airys airys airys okaiin
+L tairyr airys airys als airys airys airys
+P pcholkych airys ylpeeo airys airys pochepy lpeedol sairys airys chem
+L sairyr airys aiin sairys airys olkody airys airys aiin cheor airys
+L dairys airys orom sairys airys airys airys
+P pyshey sairys airys qo{cthh}y qokeed qopol qokain sairys aiiiro airys
+L ychor dear airys opcheeo okcho
+P pairys airys pcheochy qopain sairys airys ychor qotaly sairys ain ychain
+L drcheol okain detar qokal chor sairys sairys airys qokain airym
+L ycheor tain sairyr saiin airys chor airys l
+L sairys qopain airyr aiiin sairys t{oh}edm
+P pqokoy lky l qokaiin airys opchdair oairys airys t{oh}edy opchedm
+L yairys t{oh}edy or ycheeych airys taiin qokar chey sairys airys airym
+L sairyr airyr tolksheey lkchedy sairys airys lky sairys oror airys airys al
+P dairyr ylky lkchedy skeey sairys qopoee sairys sairys airys
+L sylky sairys lcheey alched dairys airyr opchedar airys airys airys airym
+L yairys airys kchedy lkm
+P airys or sairys airys airys sor sairyr airys airys airym
+L tykeey tokchedy sairys ychedal sairyr ycheeo oteyd airys ylchedy sairys airys airym
+L ylchedy sairyr airys ychdor airys airys sairys airys airys
+P airys kolchey sairys o oykeey cheeo pchedy opechshy ofchedy ssheedy
+L yyo airys airys l orcheey otchdy lcheody qoiiin oo airys sheey sairyl
+L ysairys airys choeeol sheey sairys kylchey locheey opchedy

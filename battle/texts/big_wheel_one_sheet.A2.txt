@@ -1,0 +1,698 @@
+# Big wheel, one sheet, round A2, first of its texts
+@text 0
+@sheet A1
+@page f1v
+P dchain cthy tchey daiin o chol keteeey dkeey chaiildy
+L s sheodaiin shol shol foto l chotol daiisody
+L chokcho r shalo chor lshy deol daiiny chaiin
+L daiin dan cthey odar deeees daiin
+P dchor cthykey choschy chy kchey chky cpheol cholo cheaiin
+L okol chor chochaiin sheey qokchor lolo lol chol shor ydaiin chan
+L dooiin chor al keeseor ypchaiin daiin dain shoty dkaiin chodaiin chokey dain
+L choly dchey cthoke cheodaiin chol shey tchey dchey ypchaiin tshody
+L daiir al cholo choteeey yotol doscheo do keesaiin chor daiin chody {cto}
+L qoteeeb oeear an ctheo dor cthey saiin
+@page f8r
+P oaiir ykol daiin qotchey sho ychol chor s chaiildy
+L kshol dcho r chor cthy ykshoees chol dan cheody
+L oeeees qopchy dol deeeese chy cheey kcheey
+L kydaiin cthol korchy qotcheo dchey dan chcthy chor cheodody
+L okolo keey chol so dey daiin cthor lor olsheey otoldy ckhodaiin
+L kydain shol daiin chor cthol cheear odaiin
+L doly qotchy daiiny saiin
+L ychor qos
+P qoteeeb chor ypcho shol sheey teo chaiin chol
+L qoteeeory tchod daiiin chopchey ytsheey teo sheeain eaiisody
+L otchyshy dy otchoees chetchey sheodaiin shor ch{cphh}y cthy {cto}
+L sho loschy qotchey dan
+L dchain
+P qokchy sheey d daiin o ty daiiin chol daiin
+L daiin choky shaiin shol dain chkeey ykol san chr cheaiin
+L dchodaiiny dalal ytsh otsheey daiiin shor ckhyky {cto}
+L chotaishy daiin otcheey ctheod shy chochaiin shey cphey kchodol
+L oaiin choty chain shol dalo chol otod shty
+L qoteeeb otchol cho dcho kcho cho cheor ctheodaiin shy tcheey
+L qokchor dan chtchy qoy dody chol cheaiin
+L daiin cholsy
+@page f8v
+P oaiin qoy oeesain shol do loeees chcthy dodaiin ckhotchy
+L dchochor daiin daiin shor chol sheeody qokaiin tshody
+L otody chor lor chol cthy qoy qoo ykain daiin
+L qoteeeb chol ytol daiiin chor chtsho chor chodaiin
+L dchor chol oksheey ky yky o kcheey
+L otochy chkod shor chy s chy cthd
+L {c'o}aiidy ctheod sho shor cthey kshy chckhy
+L qotaishy yolo chain shykchor choiin d
+L saiin chy shor cthor daiin daiin
+L otolo chotchy yko dan cholsy
+L saiin
+P sholy keeol shol dain ychey cheod shey doaiin
+L shorcho shoiin shopchey chey dal choiin dan
+L daiidaiin shey qokaiin chetchy kchod daiin otol otol dol
+L okodaiin shckhy ol chold dain chy dol chyky dchol daiisol
+L poly dkoldy chey shol dain cthy chey ckhold
+L dooiiny chor qos
+@sheet A3
+@page f3r
+P qokcho kekan sholor sheor shtaiin
+L kydainy otcho ypchaiin choeees dan
+L chor dain chaiin dy dan
+L dchain cthy shotchy kchod deeeesan cholsy
+L qokcho key chkody kchy chold
+L qokoin shal kochaiin dy
+L shooiiny cthoty ch{cphh}y dy chaiin
+L oeeees chochaiin cheod dy daiildy
+L dls cheoldy choeees chor qos
+L choteeeo kchodody
+P chor yko pchey daiiny cholody
+L {c'o}aiin chol shol daiin chcthy
+L por cthy tchey dan qool d
+L okoy tchodaiin yty chcthy
+P shochy dan ctho sheey d dal o lor
+L sho choteeey cthy ykol chor chol daiin shol doaiin
+L chochy dy dol daiin eal
+P dor cthol y chy shor ctheoldy cthd
+L sho ydaiin y chor oeeodaiin sheke cho keey chcthy
+L shotaiiny cpheos chor chor yksh oty deeees chor shty
+@page f3v
+P okchey chtchy ydaiin otchaiin chor s shey chaiin
+L chor shckhy dchol daiin dain otoldy tchod
+L chorcho keol shy deeeseor chan shey dan
+L dls shey chan o cheey sokchy chey dol daiin
+L daiidy qksheey dchy key cthey kchodol
+L daiidy san chtcho keol dalsy
+P chochy otsh oty shor chal
+L qokchor daiir chky chey saiin
+L kchol kchey chey ols dotchy
+L kydain otol cphy cholor shor chaiisody
+L cho cholor sheos sheor shopchy chckhy
+L otchy chkos chr otaiin shaiin eaiin
+L okshodeeeb otshol yodaiin o cho lotchy
+L qokodeeeb o tcho chaiin
+@page f6r
+P kydain cthotchy daiin chor chey shain cholaiin ycho daiin
+L kydain shol keey ols qoo ky shol dar
+L kchainy chor chodain sho chol yol dy kcheey
+L daiin ch{cphh}y qkoldy kshy chr shotchy shor chaiin
+L kydaiin ypcho pcho ky dor chaiin
+L kydaishe chodan sheod dan chaiin olsaiin chor
+L oeeees chcthy chr cthy chey ty kchody
+L otodaiin sheeor al cho lodaiin
+L dokechy keody dan olshol darochy
+L shorchy shor ytain qoky ctho keey cheod
+L saiir chokaiin ch{cko}m saiildy
+L shokcho chodaiin shol kolo loaiin
+L qoky kchy {cto}
+L dcho chokey dan dolsy
+@page f6v
+P kcholo lol dchey qoty d dal dy deeeeseos chain ean
+L dchodaiin otchaiin cthol sheey shor dky daiin daiin chotchy
+L cho lo chor dchey olsh oty dain daiin
+L dchodaiin qotchy sheey qool daiin sho pchy ch{cko}m san cthoty tshod
+L ychor otain chopcheo chty daiiin dal dalsy
+P doly qotoees qotchy tshodol
+L dshoy cheeodaiin chey s shty
+L dshor shal sheey kchody
+L okshodeeeb otcho l chol d
+L qokoishy shotchy kchodody
+L daiin cthor cthey chol san ckhodaiin
+L okor chey qoty cthy
+L porchor o keteeey choty chol daiisody
+L qotaishy daiin qoty kchody
+L oaiidy sho chkaiin ctheody qokeor chor odaiin
+L okchy kchodaiin doeees dodaiin
+L s shodal chol daiir shtaiin
+L oto kcho dor
+L kydain qotchy tey cthy
+L shotain sheey daiin tshod
+L kydain chaiin daiin
+@sheet B1
+@page f9r
+P kchor shody daiin otchain olsaiin cho chy chy kchol d
+L kshody ykol chotcheos shor chol otshol keey chy cthy
+L okchechy chol sor cheesaiin shain otchain otchol ky ol chaiin
+L qokyshy qokchy dair chor dy s shol kchey doaiin
+L pochy cheey sheor cheol qokain cho kolo l cho r
+P kshor ydar shor yko r cheo chopchos oty
+L dooiin dy qotchy ty shotol chy shol deeees chor qos
+L kchochy shaiin sheor an qoky dan chol shol daiin
+L sho r chtchaiin shol dchy dochor chaiin
+L s sheey ckhodaiin
+@page f9v
+P okchey dain sho chey dal s shair odaiin chol daiin
+L {c'o}aiin shol chor cheeo chy cheol kchey cthor s shaiin ean
+L qokodeeeb oeeo pchey dor ykar chaiin cthor chtshol daiisol
+L qokey qotol dchey qoky o chey cho kcheey
+P qokcho shokcho ypchy qokaiin daiin shor choky chr aiin
+L qokchor dor ckhykey tchy daiin dan cthy tshodody
+L dokodeeeb odaiin dol dorchy dalo chal dor cheody
+L chooiin cheey daiin ydar dold
+L oeeees qoky otchoees qoky ch{cko}m saiin
+L shor sotchy ytchaiin ytody chold
+L kydain sho daiin chckhy
+L saiidaiin daiin tchody
+@page f16r
+P okolo kshy daiin sols chotchey sheey dan chol cthy cthy
+L oeeees qoy daiin shor chky shol yky tshod
+L kydainy dol dchol ypcheey chol qoty choaiin
+L qokcho ydaiin
+P cho cheey chor ckhy olshor shor lor cheol dy
+L dchody shol cthy chy chtar cho kcheey
+L okor daiin qotchy dy cthol deol dy daiin
+L {c'o}aiin sheey ctholor shy chcthy cheody
+L kydain ean
+P otor cthey chor lshody chtoldy qoty tcheey
+L okchy chokchy chy chr ytchy shochy cheaiin
+L kcholo chor dainy cheod dykey dey tshody
+L kchain chotor sho r
+@page f16v
+P saiidy s chcthy dey keoldy chckhy
+L s chol olsh oeeod dal chaiisol
+L okshodeeeb chkeey chcthy dol fol shol daiisol
+L ychor s chold dy chcthy
+L s shy key cpheodaiin ol chcthy
+L qoky qoody ytol dy dol dan ckholody
+P okchey dalor shor ykod shtaiin
+L shorcho lshy kchy oksheey qoty chol daiin shopchy {cto}
+L por s sheeaiin olsho cheear dair s shty
+L otchy dcho r shaiin shol daiin shodaiin daiin
+L kchol chor shty
+L kydaiin chochoees chey cheod
+L ychain ckhorody
+@sheet B3
+@page f11r
+P kchocho l chokchy chol y chor dain tshody
+L shor shaiin chcthy otchy dcholdy o l cheol dain
+L sho chochaiin chor cthy chey do ykeey shor ctho r
+L oeeees chol chorchy key chan
+P sholy s shol cthy chaiin chol ols cheodaiin qkaiin oky ckhol
+L kydain daiin qoodaiin chor yksh otoldy chol choiin chor ol cheear chckhy
+L ychor ychodaiin sheoldy kchody
+@page f11v
+P sho cheody odaiin shol cheol daiin shey {cto}
+L qoky ytaiin ody daiin shoty tchol chy dy kcheey
+L do lshy ytchaiin cthor lo cheo chkod dan dal
+L okchechy shol chorcheo lor dchol shol chcthy tshody
+L oeeees qoky qotchy cheod deees chol dor chorchy ckhold
+L fchodaiin shekaiin doty choke chor aiin
+@page f14r
+P po r sho chochol dodaiin dolsy
+L otchy kshy tchy cheol chokey sheos odaiin
+L okol chor olsh o cheodody
+L dls sheeos shetchey olshol daiin
+L pokcho key daiin daiin
+L qoky ksholdy d dain choaiin
+L qokoishy shor chckhy
+P saiin chkod dal chor chykan dy
+L kchain sholo l cheear chol daiin chy daiin ckhoaiin
+L s sheeor do lol dair cholor sheear chol
+L saiin qoty kshol cholaiin choky cheo shtaiin
+L dochy chor cheeoldy sheey ydy cthy
+L shorcho r shor chol chodaiin
+@page f14v
+P fchodaiiny dain sheey dan chotchy qoky daiiin chaiin
+L saiin daiin shol chaiin cheod dolor shy chody cthy cthy
+L saiin yko chor sal chol detchy keor ckhy dkol daiin
+L dorcho lshy chy chey kor chain ctheoldy {cto}
+L qokodeeeb chy qoteeey dokchy keeo cho dotchey ckhotchy
+L s sheo r chold daiin qoty cthy ty cthy ckhotchy
+L kchor dochaiin o chor shain sheey otchaiin chol chkar cthey saiisol
+L s chor ytcheey dain chor ykeey san
+L okchy chol chckhy
+@sheet C1
+@page f17r
+P kcheey cheor dal shckhy dokchey yor shol deeesaiin cthety chaiildy
+L s shckhy do daiin daiin ykol dain shotchor cholody
+L oaiir shol chko chor s shol dan
+P qoteeeb otar chody daiin daiin chol shey cthy ckhorody
+L chokchy tchey cthy cheey chy ytchain chr otod shtaiin
+L kydain chaiin okor dy chaiisol
+P chokcho chol cphey chor daiin ckhodaiin
+L shokchy daiin shol chan
+L dor cthy dain dan ckholsy
+L daiin cheoldy shotoees chody ykaiin cheaiin
+L sho lo kchey dan dan
+L kydaiin olshol dodaiin
+@page f17v
+P qoky deo kchy qopchy cheor chcthy
+L okchy tchy odain chees qoky cthd
+L otchey chor ypchaiin ydy otsheey saiisol
+L fchochory chopchy chy daiin daiin
+L shooiin s shey qotol shor chol
+L saiin chol chorchey tey ydaiin chcthy
+L sho chotchey qotchy qoty cthy cthol d
+L ychodaiin sheodaiin shor cholor sheeol dolsy
+L dls shaiin cheeo chotchy chaiin
+L fcheeyshe cho l cholo ty dan
+L saiidy qotchey ch{cko}m saiin
+L shokodeeeb otol oty olshol cheody daiin
+L kydain shey keo l chor qos
+L otody key odain chol chr aiin
+L okchey dopchy s chy cheey kcheey
+L dchain cheey o l chald
+L kchor chodaiin sheey ch{cphh}y dal daiin
+L qotaiiny dy dan shol cheey daiir sor aiin
+L choteeeor sal cheey deo lshody
+L kydain chksheey qotchy ky do kchodol
+L oaiin sho r shees chy o cheaiin
+L chorchy chol chy chy dchol chor qos
+L otchey oeey chol chol
+@page f24r
+P ycholo kchod shetol ksho r chor an shey doaiin
+L koly o lshol dan dalsy
+L okol dcho r cholor daiin
+L chooiin chr cheol sho chol dy
+L kydaiin sheeos shopcho keod dan cthol chol
+L shokchor dol qoky qoky choaiin
+L qoky kchey chor al key d
+L doteeeb chopchy dy cholo kcholdy chcthy
+L qoteeeory tchol chy shor otaiin
+L saiin otchaiin daiin sholo teol dald
+L kydain ody ty qokchy kchod
+L shooiin cheol deeees qoty chor
+L {c'o}aiin saiin chotchey sho chor dol daiin
+L dsho doschy cholor shaiin ealsy
+L oaiin cthy chkeey kor chcthy
+L okchechy doschy chodal cthey chalsy
+L qokyshe cheoldy s sho cheodody
+L sho chotchy qokaiin sheey chaiisol
+L sho keol chy dchey dy
+L saiidaiin dy
+@page f24v
+P qokoishe chotchey ykos shol ctheo ytchaiin shodan s shckhy cthd
+L porcho key chol chol dan o cheodaiin shor yotchey chotchy
+L qokey keoldy dair dain tcheey
+L saiidaiiny doeees qotor chaiin chol daiin
+L chochy daiin chy ckhotchy
+P ycho r shor d
+L oeeees qotchy shckhy ckhodaiin
+L oaiidy shor chor qos
+L s shorchy cheeol cthol daiin
+L shochy chol dy ckhol
+L poteeeb chy qotchy daiin
+L qokyshe chy ody daiin shor lor chalochy
+L qokodeeeb oeeain chodain cheoldy sheody odain dan
+L okor cheos sheo r dald
+L po ypchaiin ol chor
+L dshochy saiin
+@sheet C3
+@page f19r
+P do chol daiin dain ytchol cphy shol deteeey cthd
+L shorchy ody ytain chky cthy odar chy dykchy deeesain okol cheaiin
+L ycho kchey qokaiin daiin qoky dain
+L dchochory dol chkol daiin cheaiin
+L cholyshe cheeol daiin chr qos
+L dokchor chol cholo kshy cheody
+L kchain shols sheo cheol qoy cthykey char
+L kchody shol saiiny qotol sol dain dain
+L dcholo choeees cheol qoty kekchy qotchy cthy
+L ko dan daiin chy cthd
+L qokodeeeb chol sotcho cheodol
+L chor chol ky cthd
+L oeeees chotchy cthy
+@page f19v
+P ksho lor sainy daiir ctheos oty
+L s sholor sheeain ol ch{cko}m sal
+L ycho key dodaiin s shopchy daiin
+L kokyshe chody shekchy dair qos
+L otodaiin choschey dor odaiin tshod
+L shorcho chey daiin o chckhy
+L kshodaiin ody shol daiin
+P okshodeeeb otor chy ykain chodain tshody
+L kydain shees qkain sheey dchos shey dy
+L okshodeeeb oeeo l chol chey chaiildy
+L saiidy tchol cho lshy qoty dar
+L okchy dal cphyky qokchy cheey chaiin
+L kchain shor shoschy qotchey ctheod dchey cthd
+L kydaishe chotchy saiin
+@page f22r
+P qokcho l chotcho pchy keey dain chor daiin chy sheody ckhold
+L kchoyshe cho sho chol cheol shor cthor olsheey chol shor an dan
+L doteeeo r cho lor olshol sheesaiin qoty choty chaiin
+P s sheo chody o chksh ols qoy chochol dan
+L kydain otchaiin yotoees chor lol kchol kotchy dety ytchor dan
+L oeeees chol daiin
+P fchody ctheo chey daiin ytchaiin shal chor chy chold
+L pochyshy qoy chr sair dain otchal chor ychy cholody
+L {c'o}aiir an sheey keey chy cheaiin
+P qokey chey keeaiin o kchodaiin sho pchy kees chodaiin dy
+L okol cphy chey shey dain chetchey dol sheey shody tshody
+L poly deeeesey ctheol daiin shold dol daiin
+L sho l cheo chor daiin cheaiin
+@page f22v
+P s shor cthor dan dan shody o kcheey
+L qokchy kody dan san dal daiin cheo kchody
+L qokcho lshy dey shy dol qoty cheody
+L dls shey cthy ol chey chaiin
+L fchor cho pchey cthd
+P cho lor ckhy chan
+L qoteeeb odar chtodaiin dan
+L qokcho ytshol saiin cthotchey cthy
+L dor ypchain chor shol chodaiin chain
+L qokchor s chr yo kcheey
+L qoteeeb choschos otaiin
+L kydain chol daiin
+L saiir cthy chor
+L qokoishy daiin okos odaiin
+L poly dair saiin sheeo dan
+L okshoin ckhorochy
+@sheet D1
+@page f25r
+P dor chol chey ykshol daiiny chol dor ypche chotchy
+L pochy shol daiin daiin sheey qopchy daiir l chal
+L kchoy shan shol daiiny choeees chody dain daiin cheodol
+L kchodaiin y chey shol dchey ytchal cphey chaiildy
+L dchor cthor an oty qokchy qopchy cheody
+L qokechy cheaiin
+L do kcho r
+@page f25v
+P okshoin yols cholaiin daiin sheeos shody olsh okodaiin tcheey
+L otolo keor ckhy dain ypchaiin cthey shol shor chalochy
+L chokchy dol ytcheey dol chol ctheo r chol daiin
+L dls sheody dain shy olseor oko daiin daiin
+L s shol ytchol s shckhy dain shol dain cheod
+L dchor ody qkol kshol s shaiin olsey dainy shochey cthd
+L chor dolo kchol saiin chor shty
+@page f32r
+P oeeees qoy chal dain otar olshol sho daiisol
+L chooiin sheey ty kshy cthy chochol daiin
+L oto dy ykaiin qkor lshy daiin eaiin
+L qokchy daiin chokchy cheeaiin chor chain
+L otchey qoke chold
+P shochey ckhorochy
+L saiir cthodaiin chotchey chckhy
+L dcholo kodaiin cthey kcheey
+L shooiin daiin
+L sho chy cthd
+L chor dol dy
+L sholy chor
+L qokchor yty otchy cheey tshodody
+L oaiir o kopchy cphy san
+L okolo chor olsey chor
+L qokchy otchol cholsy
+L kchochy saiin
+L kchodaiin cheey cthd
+L poteeeb otcheey ckhor
+@page f32v
+P kydaiin ytar dain dan s shor shty
+L kchol daiin chold daiin dan sheey shan shaiiin daiin dan
+L qokyshe chkeey qokey odar daiin chor daiin sheey ckholochy
+L dchody cthody cho r cho r chor sheey ykos oty
+L kchain s shol shol ykshoees qoty tey qoty cthd
+L {c'o}aiidaiin shor ch{cko}m sor chold
+P kydaishe chtcho r chol kshy kchy dy cthor oeey saiin
+L shoteeeb chor sheey otshor chey chor al shey kcheey
+L shor chochaiin shey chol cheey chol dy
+L choly s sho kchey oeey tchey deeesey dair chto daiin
+L dor sheol dy
+@sheet D4
+@page f28r
+P shor otar dan shaiin dair chcthy daiin ypcho charochy
+L qokchy sheey qotchey qoteeey qopchy daiin otchoees chcthy tchody
+L qokey dal do key qoty chol dy
+L ksholo chor d dol d dain ypchan ckhol
+L qokcho daiin chorchy chor ytchaiin cthey chcthy
+L kchain san chol daiiny ykod daiin qoty chol
+L qokchy yody ctho shokchy daiin shol dkeey cthy
+L kchoy keey dal dy okod dain cthy saiin
+L cho chor cthy san
+@page f28v
+P okoy do kchy qotcho choky cheod daiin daiin
+L kchoy kolor chey cthy cheol shy kcholdy chol keeol dolsy
+L cho lshy chtchoees dal
+P sho lshy ch{cphh}y daiin do r shees qokaiin chaiiny chaiin
+L chorchor cthor dey ydaiin shol kchodaiin otar odaiin
+L kcho kcheey
+P dchol chol dal s chr al ytchaiin chor s chol daiin
+L por chol dchey oto r sheol odain okeey cthy
+L shooiin sheo cheeol fol cpheor chan
+@page f29r
+P dls chy chy s choky tchol cho chor cheodol
+L ychodaiiny dy tey chol shoky qotchey keey tchy choky daiin daiin
+L okshodeeeb cheos cheo l cho key chaiin
+L saiin shotchy {cto}
+P kydaiin cho shor chto r cheor dokchy chalsy
+L doteeeb olsaiin o choeees chr shty
+L qoky dain shody dair cheey chor shtaiin
+L fchodaiin qoty dolor shold daiiny chekaiin shor shty
+L daiin shoscho shol kchey chol chaiin
+@page f29v
+P dchain chol chey tchol ols cholo ty ydar al s shty
+L kochy chaiiny daiiny yksheey deeesey daiin qotchy chain dy
+L kshol dodain shol sho r shol dold daiir cho ykod shtaiin
+L sho daiin otcheo r chcthy dair cholal daiin chcthy
+P oeeees choky qokey cho shol dan
+L otor al keod dair choty kshy chcthy ckhotchy
+L {c'o}aiir daiin chochy ypchol s sheody shol daiin
+L otchy kokchey chol ctheol yksh o cheesey cthy
+L dcheeyshe chko pchy qotchey doeees qotchey qokeos odaiin
+P okolo lol daiin shol ctheo kcheey
+L kydain ctheod daiir dols shey chain
+L sho kshy dal dain
+@sheet E4
+@page f36r
+P kydain cthy dor dol chor chotchy kshol chcthy
+L fcholo keey qoky dyky choke chol dan ch{cphh}y chaiin
+L shor ctheody qoy chor cheody
+P kydain shckhy dol kchor al sheody chain chcthy cthy
+L otchy kcho loteeey qopchy chor ypchaiin qoty dy cheey {cto}
+L shor otchey cthody dy qoty ypcheey dolor darochy
+L otchechy chodaiin shol dol dy ty ckhol
+L ycheey y chtcheey cthd
+L qotaiin shol dan
+@page f36v
+P okchy qopchy chor dal chodaiin daiin ykor daiin dan
+L dchor chtsh ody kshy sheol kchor chr ckhy dotchey daiin
+L sho dalan otsh ody qoy chey cheey chan
+L kydain cthy cholor shodal daiin cthol d
+P kcheey deeees choeees dan
+L choly ch{cphh}y chol daiiin choaiin
+L saiir ytsheey dain olsaiin s chol d
+L {c'o}aiir cheeol dain cthol choschy daiin
+L okshodeeeb cholo chol chckhy
+L qoteeeor yksho chodaiin
+L shooiin chy chaiisody
+L sho shckhy keo kcheey
+L shorchor an oeey san
+L otchy saiisol
+@page f37r
+P por otchy olsh oty ky chal yko shety {cto}
+L cho r chotchy odaiin sain sheey otcho chodaiin d
+L kydaishe chey otaiin dchey qoty ody olsheey chain
+P fchor shckhy chol chody chol chan
+L dshodaiin cthor chokchy choeees daiin
+L kchochor chor ckhy ch{cko}m saiin dar
+L choly dain shol chol chaiin
+P shoteeeor shety chaiin qoty ytcheey qoy shaiin dal
+L kcheey chy ctho chol y cholor daiin
+L porchy qotchy qoty ykeey shees chody chy otcheey o cheodol
+L ksholo tchy cpheol chor cheaiin
+@page f37v
+P cho dy s chy chold
+L porcho lshy tekchey dal dan
+L qokoin shoty dan shey {cto}
+L chor an chols shty
+L cho shey s chaiin
+L dcho sheol s cheaiin
+L fcheey cthy
+P chor ckhy sho r
+L okshodeeeb chochan sholo tchey cheaiin
+L kchodaiin doteeey dair dan cthy kcheey
+L dcholo lshy kchor qos
+L okchy qoteeey oty dan eald
+L sholy
+P qotain dy chaiin
+L otor ch{cko}m sain tcheey
+L cholyshe ch{cphh}y {cto}
+L okshoin chol daiin
+L kchody qoty cheod
+L qokey ch{cko}m sopchy daiin
+L por cheo chor chol dal
+L kydain ctheoldy dor shtaiin
+L fchodaiiny shor odaiin
+L okshoishe cheol dain
+@sheet F4
+@page f44r
+P dshol keey dal dalo lshy cheodol
+L qoky kshy chor sheos chol daiir chty qoty {cto}
+L sho dain yto lolor sheky ckhotchy
+L kydain o ch{cko}m s chal
+P oto kcho lshy sol qokchy daiin cheor chan
+L do shckhy soty kety chor sheky dor dody tshody
+L oeeees qotchy chor cthol dain daiin
+P qotaishy qooldy otchain shalo kchol cphykchy cheaiin
+L {c'o}aiin shy ypchy chy deeeseo kodan tchod
+L kor daiin dan s chol cthy daiin tshody
+L daiir chor shtaiin
+@page f44v
+P qoteeeb o lol dy shor cholo teo dy ytchoees doaiin
+L saiin cholor sho keol qoody daiin qoteeey dal d
+L otoyshy deeees cheey y cheeol sho daiin
+P dshochy ychey dain s shor dal keo dal dair chaiildy
+L chooiin yor ypchy dals chorchy cheey chol s shty
+L okchy yor shol dain chol sor ykaiin ch{cphh}y dal o chol
+L otchey otshor sheodaiin dal dal d
+P kcho shor al dal daiin ytche chr chodaiin
+L ychodaiiny key qotcheor lor chy dy chokchey daiin
+L sho lshy o lshy choeees dotchy
+L kchodaiin chy chol otchy daiin deeese chan
+L qoteeeb chotchor cho kchodaiin choschey kcheey
+L saiin sho pchodody
+@page f45r
+P okshodeeeb chees qotchy yty kshy kshol choiin shey chal
+L korcho choty chy oty daiiin cthey s choty dky kcheey
+L saiidy chol qoky qoy oto dol dal s shty
+L fchoy qoy qoody otcheey dy dar
+P {c'o}aiin chy dan sheey daiin shor cheo sheey daiin cheaiin
+L otor daiin otchol ch{cphh}y daiin sheey cthy dal
+L okody kchey daiin otcheey kchody
+P qokechy dair cthy cthy dan shekcheor ol chcthy ckhold
+L saiidaiin sho chan odaiin otar otchal keol daiin dan
+L kcheey cheey chodaiin qopchy o chol saiin dy cheaiin
+L shor dal dain chols cheodody
+@page f45v
+P kchodaiin chty cheol dan cthol dy yor chol dain tshody
+L {c'o}aiin chkol fotchy chody ykody cho pchy qotchey chor chaiin
+L dls chol dodaiin o chor otol dy dal chor shotchy cheaiin
+L dsho kol cho lsholdy qotcheo cheody
+P sholy dain chol dchy y chr dain daiin eaiin
+L chochy cthy shal otchaiin chey cthekaiin doteeey chckhy
+L do pchy qotchy qotchey sheey tshod
+L dcholo chol chol shckhy tchy shoscheo cheodody
+L kchain oto chtar ckhy qokan ytche chalsy
+L qokechy qotchy chey keear chaiin
+L kchol yor chor ykodaiin dan
+@sheet G3
+@page f51r
+P kydain chol folor daiin
+L chorchor sheey yko kchody
+L dor ckhy odar chkody saiin
+L qokodeeeb chol ydain shey chy dan
+L {c'o}aiir shain chyky kshy dol
+L otolo tey ytchaiin cthol dan
+L kydaiin oto lol chol sheey chaiin
+L do r cho lshy qoteeey cheaiin
+L kydaishe chol fol shol shey cheodaiin cholsy
+L oeeees chol dey sholaiin cholor shor shty
+L oeeees chey dchol fols shol daiisody
+L dcheey okshol ydain ydar dain daiiin chalody
+L qoteeeb o kchey oeey tchey chy tchodody
+L dorchy tykaiin ytol saiin cheey ody tchody
+L s shol dalor chol daiir o chcthy
+@page f51v
+P kydaiin otaiin cthekchy shotchy sheor chor qos
+L s chor cho kchor cthy dykchy otchoees daiin
+L qoteeeb chain otor l choiin dodal daiin doaiin
+L s shor chold deeese chols shoiin otody qoy cheaiin
+L qoteeeb ch{cphh}y kshy daiiny tchody chkody cthykchy ypchaiin daiin
+L dooiin ctheol kchey olseo pchey odaiin dain ckhodaiin
+L kshochy dols shckhy daiiny ykeey chol fol shodaiin tshodody
+L kcheey ypchol shor cheey cthy
+L kydaiin deeees chkody cthy
+L sho daiin dal dy
+L kshody daiin shckhy cheaiin
+L po pcho dkshoees daiin
+L shooiin dain eaiin
+@page f54r
+P fcheey chol ch{cko}m sain chor chaiildy
+L shokchy dain qopchy dan chor chan
+L sholy ykeey shopchos shol daiin okeey keo lsholdy choky kcheey
+L cho r sheey okeey cholaiin dain qoty {cto}
+L kchor okain chotchy daiisody
+P kchain ypchoees chr yty chor sor an chr chan
+L oaiin chor chopchy okeey olshoees chain shaiin cho dair chal key chalody
+L okshoishy dekey ypchy kchody cholo key detchy qotchy chaiin
+L otchy daiin dain cho daiiin chy dan shol dol dor cheesaiin daiildy
+L fcheey dan chky daiin ctheos chol dchol chol kshy okol ytar chcthy
+L dooiin cheol cpheo r shol dor ykeey chtchaiin dain qoky daiin ckholsy
+L shochy dain cheol cphekeo daiin ytchy qoty chcthy s shtaiin
+@page f54v
+P dshol shaiiny qotchey chkol dor chodaiin qotchy otchy tchod
+L otchy kshy qoteeey qotchey chor chold daiin tshody
+L qokoishe chol dair al chopchos chol dan dy
+L qokodeeeb otchy chol dchey shol dol daiin tchod
+L shokoin o keey saiin cthol dan tshody
+L kchoy dald daiin odaiin chaiin
+L oeeees chcthy otchol cheey ykeey chodaiin
+L shoky chor ytchain cho kchey dy d
+L qokcho chal chol dy kchey d
+L qokchy sheeol cthokeor ctheodaiin shckhy charochy
+L sho l chain
+L dshochy qoy chodal daiin
+L dshol dy qotchy {cto}
+L choky shor daiin chodaiin
+L daiidy chol dan s shty
+L okolo keoldy sal
+@sheet O1
+@page f87r
+P dls sho pcho l chey chor chaiisol
+L do pchey okol sho ykody cholsy
+L dorchy daiin sholo chol dair lshos oty
+L kydain cheol dol s shor otchaiin chan
+L oeeees qoty dol shor cheey qoty chol dchey chckhy
+L {c'o}aiir daiin odar daiin cthy daiin qoty daiin
+L qokcho kshy ytcho r sheear sodaiin ch{cphh}y cthd
+L do r shol ydaiin eaiildy
+L dshoy dain ykeey qoty ckhold
+L dls shoky dkol chol dy
+P otocho dair lody dy cthodain chodaiin
+L oaiin chor loiin shoeees dy
+L qokchy ypchaiin shor otchy dain daiin dain
+L kchor cthodaiin qkeey doeees cheeol dan dotchy
+L shokodeeeb o keol shckhy sho kodan dal
+L sho kchy cheaiin
+@page f87v
+P shochyshy dy o kshy daiin dair otchol cheod
+L qokchor dchos chor ch{cphh}y daiin odaiin dodaiin
+L kydaiin deees qotol yokaiin shol dan
+L dcheey dal cheoldy d
+L fchochory daiin cho chotoees dotchy
+L otolo chol for sheodaiin daiisol
+L do r chor ckhy dy
+L dchor ols cholo lshy d dolsy
+L daiin chy dy
+P okshoin yty daiin otsho daiin chcthy
+L ychor chkol keey chol chopchy qky daiin
+L kydaiin cho r shol dy qotchy ch{cko}m san
+L dshor cthody okor ypchaiin chy kchol daiin
+L daiin shain cthy qoty cholor shor aiin
+L pokodeeeb chol oto daiiny keeod dolsy
+L okoy ckhol
+@page f90r1
+P kor cthy chody qky chckhy
+L shooiiny s sheey dol chey dan
+L sho lol shor cthoeees chor lshy chcthy
+L qoteeeb cheor dkod dair odar ykeey chckhy
+L shooiin shoschy oty cheey dair ctheos shor al chol dan chaiin
+L qokey dkody dchol cho sheey chol cholo keey chaiisol
+L do l chodaiin daiin shol dchey chan chto l chor
+L okshoin chotchey cthy shy chol shoty ykeey daiiin cthy cthd
+L otor chtoldy daiin chcthy
+@page f90r2
+P qoky shaiin shey dchy chr chaiin
+L chor lshy oeey dan chopchy cheody olshol cthor y cheaiin
+L kchain choky chees qoy ykeey qoty chey ol chy chodaiin
+L oeeees chol daiiin dain okeey chkodaiin shol odain cheol daiin
+L kydaiin cthey yksho l chol chol dan
+L do cheodaiin sheod shtaiin
+@page f90v2
+P okchy qotoees chol ctheo dain sheey chckhy
+L otor dol dain shol shol dchey dy dain s chtsh odaiin
+L kydaishe chkol chol shol chkshor chochy cho chykchy dchy cthd
+L otchy qokchey deeesaiin ckhor
+P qokchor cthey cheol sheeody choto r chor chocheey kcheey
+L kshodaiin shold daiin y chey shey dair dor cthy tchy saiin
+L chooiiny d dan qopchos sheear y chor chorchor shain d
+L ychain shol chor ckhy {cto}
+@page f90v1
+P pokey tchod daiin chtsh o chol sho chey dchy otcheey cholsy
+L pochey ctheky shodaiin shopchy chees chy y cho pchodody
+L dchol shol ychody daiin soeees chody qotchey s shol daiin dcholdy dar
+L kchol daiin y chor o chodaiin chotcho chor an eaiisol
+L kchor ckhy dor otchy qotchy daiin chtol ody daiin chaiisody
+L chorchy shor cheos shey cthd
+P qoteeeb otchy ol choteeey tchy cheey dy
+L dorchy dain chol chol chodal sho cheey dkor chaiin
+L kydaishy ykor dol sody daiin ypchaiin cthodal keey chckhy
+L qokey deeees chor cthoschy chol ypchy chor saiin ean
+L ychodaiin chol dy ypcheey cthd
