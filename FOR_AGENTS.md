@@ -49,6 +49,13 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** found while exploring. Less sure for scribe 2, nothing can be said for scribe 1. Two separate letters would fit too.
 - **Files:** [signs](signs/FINDINGS.md), [loops](loops/FINDINGS.md)
 
+### A7. Voynich word endings do not form Latin-style ending families
+- **Evidence:** in all 9 Latin books but one, groups of stems clearly share sets of endings (printed Latin 1.24 to 2.88). The Voynich scores 0.10 to 0.41, inside the range of made-up text (up to 0.74). The exception is a real, heavily abbreviated manuscript.
+- **Also:** neighbouring words repeat the same ending in about 1 extra pair in 100, while their middles do not repeat. Simple copying of whole nearby words does not give that.
+- **Use:** a quick test for anyone claiming a language with rich endings.
+- **Limits:** Latin with stems cut to about Voynich length nearly stops standing out too, so abbreviated Latin stays possible. English, French, Hungarian and old Turkish also fail the mark at this size. It is evidence against Latin-like endings, not against language.
+- **Files:** [middles](middles/INFLECTION_FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

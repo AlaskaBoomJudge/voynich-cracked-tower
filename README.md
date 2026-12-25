@@ -26,6 +26,7 @@ The house rules: practise a test on texts with a known answer before trying it o
 |---|---|
 | Within one scribe's pages, the bathing quire differs from the rest by a broad shift in spelling habits, not by subject words alone | attacked, holds with limits ([subject](subject/FINDINGS.md)) |
 | Simple codes where each word is a Roman-style number looked up in a list or book fit poorly; messier ones stay open | attacked, holds with limits ([numerals](numerals/FINDINGS.md)) |
+| Voynich endings do not behave like the endings of ordinary Latin. Latin with its words cut short stays possible | attacked, holds with limits ([middles](middles/INFLECTION_FINDINGS.md)) |
 | Voynich words fill most of the possible start and end combinations (87 to 94%), real books 43 to 62% | not attacked ([cube](cube/FINDINGS.md)) |
 | The Voynich has two to seven times more one-off words that look perfectly valid than the real books tried | not attacked ([benford](benford/FINDINGS.md)) |
 | Styles A and B pair up by wiring alone about as well as two books in one language | not attacked ([parts](parts/FINDINGS.md)) |
