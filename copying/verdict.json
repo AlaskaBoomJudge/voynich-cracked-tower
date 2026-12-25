@@ -1,0 +1,82 @@
+{
+ "verdict": "holds with limits",
+ "claims": [
+  {
+   "claim": "His own result stands: 19 of 19 on his test sheets",
+   "result": "holds",
+   "why": "Rerun with 40 fresh texts: 19 of 19. On a second reading of the same pages (IT): 18 match, 1 near. The changed scribe gives exactly his text when no option is switched on."
+  },
+  {
+   "claim": "On 21 outside features it matches 13, is near on 3 and misses 5",
+   "result": "holds, but the exact count is loose",
+   "why": "The count moves with the random numbers: 13/2/6 in my 40 texts, 14/3/4 on IT. The pass mark is lenient towards the program. Scored against 200 of its own texts, the book falls outside the program's normal range in 9 of 21 tests, not 5. The book's total distance is 133; the largest of the 200 program texts is 24. Give the kinds of failure, not the score."
+  },
+  {
+   "claim": "Which signs meet across a space is wrong in the program",
+   "result": "holds, the firmest miss",
+   "why": "Own code: book 0.83, program 0.24, z -5.5. Halves swapped -5.3, uncertain spaces joined up -4.4, IT -5.2. One real sheet can only show part of the pattern (the model page itself reaches 0.55), so the fair gap is 0.22 against about 0.55, not only against 0.83."
+  },
+  {
+   "claim": "Nearby words and lines are alike in the book but not in the program",
+   "result": "holds, but modest on his pages",
+   "why": "With edit distance instead of shared sign pairs: words 2 to 5 apart z -3.0 (halves swapped -3.7, IT -3.3), next line -2.8 in both halves. Without paragraph top lines these fall to -2.0 and -2.9 for words, -2.0 and -2.4 for lines, so part of the gap is the p/f top line counted twice. The study's other page groups show the gap more strongly."
+  },
+  {
+   "claim": "The program has no p/f along the top line and does not avoid the first sign of the line above",
+   "result": "holds",
+   "why": "Own code: top line z -5.3 and -9.4, line above +3.3 and +4.9 in the two halves. The study says openly that the program has no rule for these."
+  },
+  {
+   "claim": "o and qo take turns: 31% in the program against 96% in the book",
+   "result": "fails as worded",
+   "why": "The test counts steps between an o line and a qo line. The book has 57. A program text has 1.8 on average, and 34 of 100 texts have none, where the formula gives 50% by itself. It cannot judge taking turns. The real miss is that the program hardly ever starts lines with o or q (6% against 40%)."
+  },
+  {
+   "claim": "Line starts are among the passes",
+   "result": "misleading: a larger miss was overlooked",
+   "why": "The hand-made rule leaves y, d, s or t at the start of 75% of ordinary lines. The book has 36% on the test sheets (z +7.0) and 51% on the sheets he fitted (z +3.9). His measure sees only how strongly line edges differ, not which signs stand there. I found this after seeing the o/qo result, so it was not a planned test."
+  },
+  {
+   "claim": "A simple letter chain does as well (14 of 21), so the program does not beat an older kind of fake",
+   "result": "fails as a fair comparison",
+   "why": "The chain learned from 12 real sheets, the program was given one. A chain that learns from the same single sheet matches only 12 of his 19 and 8 of the 21. On equal material the program is clearly better."
+  },
+  {
+   "claim": "The program explains how words are built and how many there are",
+   "result": "holds as 'matches', not 'explains'",
+   "why": "The word-stock passes mean something: a one-sheet chain fails new words (-6.6), words that make half the text (-4.6) and once-only words (-3.0), and unchanged model words fail too. But the program starts from 361 real words. Passes on two-apart, start changes, order of first signs, t after l and first words minus first sign show little, because almost any fake passes them."
+  },
+  {
+   "claim": "Line starts: undecided, the book lies between adding signs and choosing existing words; half and half fits",
+   "result": "undecided holds; drop the half-and-half lead",
+   "why": "The test used a program that marks 74% of lines against the book's 44%. At the book's rate, always adding fits the share of unknown first words (z +1.3) and the page measure, but fails on the second sign (-4.6) and plain ch/sh (+3.1). Always choosing existing words fails at every rate tried."
+  },
+  {
+   "claim": "Refitting repairs his features for scribe 2 but not for the star list",
+   "result": "holds",
+   "why": "No leak found: the refits read only the fitting half. My longer search for the star list (15,360 texts) improved the loss from 89 to 73 and levelled off, still 13 of 19 and 12 of 21. Bathing with a longer search: 19 of 19 and 13 of 21. Scribe 2 rests on two judging sheets per group, so that part is weak."
+  },
+  {
+   "claim": "The tests were fixed before the scores were seen",
+   "result": "no sign against it, not fully checkable",
+   "why": "File times fit: the protocol was created in the same second as the first scoring output. But it was overwritten later and no early copy was kept. One measure was changed after scores were seen, which is stated and leaves the verdict the same. The tests come from features this project already knew to be strong, so 21 of 21 for the book's own half is no surprise."
+  },
+  {
+   "claim": "Wording is fair and says nothing about meaning; the picture is right",
+   "result": "holds, small fixes needed",
+   "why": "Credit is clear and nothing is claimed about meaning. The picture agrees with the text, but the letter chain column should say it learned from 12 sheets, and the o/qo row needs a new name. The DOI in FINDINGS and PROTOCOL (25258611) differs from the one in his README (25258711) and should be checked."
+  }
+ ],
+ "safe_wording": "Andrey Markelov wrote a program that imitates a scribe who copies words from one real Voynich sheet and changes them a little. It matches all 19 features he chose on his 12 test sheets, and we could repeat that. We tried 21 other features. It does well on the stock of words: how many different words there are, how fast new ones appear, and how rare words resemble common ones. A simple letter-by-letter fake that sees the same single sheet does clearly worse. The program misses other things. In the book, words and lines close together are somewhat alike, but in the program they are not. The signs that meet across a space are mostly the wrong ones. The line layout is off too: p and f do not run along the top line of a paragraph, lines do not avoid the first sign of the line above, and far too many lines start with y, d, s or t (75%, against 36% in the book's test sheets). So this kind of copying can explain a good part of the word stock, but this version does not explain how words and lines are arranged. A better copying program might. This says nothing about whether the book has meaning.",
+ "untested": [
+  "Other model pages than f1+f8 on the outside features",
+  "Page-turn, word-middle and rare-word measures with separate code (only the study's own code was used for these)",
+  "The share of lines starting with y, d, s, t in the other page groups",
+  "The small repairs to the program were read, not run again",
+  "Scribe 2 plants and jars: only the study's output was read, no longer search",
+  "A search as large as in his code (44,800 texts, 20 per setting), and a list of word changes made for scribe 3's pages",
+  "The first wording of the protocol, because no early copy was kept",
+  "Other copying programs, or copying in general",
+  "A truly independent reading: IT covers the same pages"
+ ]
+}

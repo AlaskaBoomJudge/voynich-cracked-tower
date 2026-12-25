@@ -1,0 +1,24 @@
+200 program texts
+near2_5        book z  -3.1 | 95% of program texts within 1.3 | as far as the book 0.000
+near6_20       book z  -1.7 | 95% of program texts within 1.5 | as far as the book 0.020
+two_apart      book z  -1.4 | 95% of program texts within 1.6 | as far as the book 0.085
+next_line      book z  -3.0 | 95% of program texts within 1.2 | as far as the book 0.000
+page_turn      book z  -2.2 | 95% of program texts within 1.3 | as far as the book 0.005
+rare_page      book z  +0.9 | 95% of program texts within 1.2 | as far as the book 0.140
+growth         book z  +0.9 | 95% of program texts within 1.4 | as far as the book 0.195
+cover_half     book z  +1.2 | 95% of program texts within 1.8 | as far as the book 0.160
+valid_once     book z  -0.5 | 95% of program texts within 1.3 | as far as the book 0.450
+open_changes   book z  -1.3 | 95% of program texts within 1.4 | as far as the book 0.075
+middles        book z  -2.8 | 95% of program texts within 0.9 | as far as the book 0.000
+join_kind      book z  -5.8 | 95% of program texts within 1.5 | as far as the book 0.000
+drop_in        book z  +1.1 | 95% of program texts within 1.3 | as far as the book 0.105
+drop_first     book z  -1.0 | 95% of program texts within 1.3 | as far as the book 0.170
+second_sign    book z  +0.6 | 95% of program texts within 1.7 | as far as the book 0.480
+bare_bench     book z  +0.4 | 95% of program texts within 1.8 | as far as the book 0.680
+top_pf         book z  -5.4 | 95% of program texts within 1.5 | as far as the book 0.000
+above          book z  +3.7 | 95% of program texts within 1.4 | as far as the book 0.000
+o_qo           book z  -3.7 | 95% of program texts within 1.4 | as far as the book 0.000
+order          book z  -0.5 | 95% of program texts within 1.0 | as far as the book 0.340
+loop_l         book z  -0.3 | 95% of program texts within 1.5 | as far as the book 0.720
+outside their own 95% range: 9 of 21
+sum z2 book 133, program texts 95% below 18, max 24

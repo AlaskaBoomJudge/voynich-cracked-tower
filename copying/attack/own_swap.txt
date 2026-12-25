@@ -1,0 +1,14 @@
+swap model page 306 judged 4170 sheets 12
+near2_5            book   4.705 +-1.114 | other half   3.806 | program  -0.503 (0.854) z -3.7
+near2_5_noedge     book   5.079 +-2.090 | other half   5.577 | program  -0.349 (1.312) z -2.2
+near2_5_notop      book   3.890 +-1.205 | other half   2.723 | program  -0.466 (0.935) z -2.9
+near6_20           book   1.743 +-0.719 | other half   1.184 | program   0.199 (0.454) z -1.8
+next_line          book   6.768 +-2.032 | other half   5.441 | program   0.433 (0.973) z -2.8
+next_line_noedge   book   7.084 +-3.605 | other half   4.638 | program   0.168 (1.602) z -1.8
+next_line_notop    book   6.596 +-2.248 | other half   5.131 | program   0.299 (1.452) z -2.4
+join_corr          book   0.873 +-0.031 | other half   0.820 | program   0.254 (0.112) z -5.3
+join_bits          book   0.082 +-0.017 | other half   0.102 | program  -0.141 (0.050) z -4.2
+top_pf             book  19.070 +-1.897 | other half  15.585 | program   0.082 (0.694) z -9.4
+above              book  -1.340 +-0.254 | other half  -1.471 | program  -0.011 (0.091) z +4.9
+o_qo               book  99.167 +-0.189 | other half  95.370 | program  36.765 (18.003) z -3.5
+n_oqo              book  59.000 +-10.871 | other half  53.000 | program   1.883 (2.076) z -5.2

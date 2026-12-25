@@ -1,0 +1,14 @@
+nocomma model page 342 judged 3559 sheets 12
+near2_5            book   3.710 +-1.307 | other half   3.955 | program  -0.396 (0.722) z -2.7
+near2_5_noedge     book   5.781 +-1.657 | other half   3.152 | program  -0.383 (1.284) z -2.9
+near2_5_notop      book   2.790 +-1.386 | other half   3.324 | program  -0.460 (0.740) z -2.1
+near6_20           book   0.892 +-0.496 | other half   1.279 | program   0.222 (0.445) z -1.0
+next_line          book   5.630 +-1.522 | other half   5.709 | program   0.516 (1.038) z -2.8
+next_line_noedge   book   5.370 +-2.730 | other half   6.053 | program  -0.145 (1.544) z -1.8
+next_line_notop    book   4.911 +-1.899 | other half   5.913 | program   0.410 (1.306) z -2.0
+join_corr          book   0.726 +-0.030 | other half   0.789 | program   0.229 (0.109) z -4.4
+join_bits          book   0.069 +-0.011 | other half   0.038 | program  -0.128 (0.052) z -3.7
+top_pf             book  16.317 +-2.881 | other half  20.695 | program  -0.144 (1.076) z -5.4
+above              book  -1.442 +-0.436 | other half  -1.395 | program   0.015 (0.101) z +3.3
+o_qo               book  95.690 +-2.386 | other half  99.123 | program  35.069 (19.394) z -3.1
+n_oqo              book  57.000 +-10.586 | other half  56.000 | program   1.667 (1.989) z -5.1

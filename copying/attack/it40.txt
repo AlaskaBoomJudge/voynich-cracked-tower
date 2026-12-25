@@ -1,0 +1,3 @@
+24 sheets
+his: match 18 near 1 miss 0 of 19, sum 19.9 | outside: match 14 near 3 miss 4 of 21, sum 119.5 |   of which could arise: match 12 near 2 miss 2 of 16, sum 69.9 |   of which no rule: match 2 near 1 miss 2 of 5, sum 49.5
+{'h2': 1.7, 'near repeat ×': -2.2, 'near2_5': -2.9, 'near6_20': -1.6, 'next_line': -3.4, 'page_turn': -1.9, 'open_changes': -1.6, 'middles': -2.8, 'join_kind': -5.4, 'drop_in': 1.6, 'top_pf': -4.9, 'above': 3.7, 'o_qo': -2.8}

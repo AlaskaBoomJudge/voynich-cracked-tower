@@ -1,0 +1,3 @@
+test half y,d,s,t and o,q share of ordinary line starts: book [36. 40.] +- [4.3 3. ] program [75.  6.] z [ 7.  -8.6]
+fitting half y,d,s,t and o,q share of ordinary line starts: book [51. 37.] +- [5.  5.4] program [75.  5.] z [ 3.9 -5.5]
+all 23 y,d,s,t and o,q share of ordinary line starts: book [44. 39.] +- [3.7 3. ] program [75.  6.] z [ 6.4 -8.5]

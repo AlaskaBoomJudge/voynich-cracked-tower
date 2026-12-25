@@ -1,0 +1,51 @@
+
+##### stars: model page 1521 words, fitting 3373, judging 5496 words in 3 sheets, 6 units; y d s t [64, 69, 65, 17], longest 9
+                                                   real    err               refitted           chain, half        shuffled, half
+* h2                                              2.250  0.056      2.43 (0.08)  +1.8     2.25 (0.01)  +0.0     2.25 (0.00)  +0.0
+* word length                                     4.252  0.055      4.06 (0.03)  -3.1     4.12 (0.02)  -2.3     4.25 (0.00)  +0.0
+* length spread                                   1.472  0.012      1.37 (0.02)  -4.6     1.69 (0.02)  +8.9     1.47 (0.00)  -0.0
+* glyph order                                     0.870  0.010      0.79 (0.03)  -2.9     0.86 (0.00)  -1.0     0.87 (0.00)  +0.0
+* hapax share                                     0.243  0.023      0.25 (0.02)  +0.3     0.23 (0.01)  -0.7     0.24 (0.00)  +0.0
+* repeated pairs ×                                1.620  0.310      1.28 (0.09)  -1.0     1.24 (0.07)  -1.2     1.00 (0.08)  -1.9
+* immediate repeat ×                              1.165  0.173      1.12 (0.22)  -0.1     1.03 (0.22)  -0.5     1.00 (0.24)  -0.6
+* near repeat ×                                   1.291  0.077      1.08 (0.08)  -1.9     1.05 (0.08)  -2.2     1.01 (0.09)  -2.4
+* junction, bits                                  0.262  0.013      0.10 (0.02)  -5.8     0.27 (0.01)  +0.7     0.00 (0.00) -19.4
+* shared glyphs left ×                            1.063  0.020      1.00 (0.01)  -2.9     1.00 (0.01)  -2.7     1.00 (0.01)  -2.9
+* junction across line, bits                      0.049  0.034      0.00 (0.02)  -1.3     0.00 (0.02)  -1.2    -0.00 (0.02)  -1.3
+* same word above ×                               1.248  0.079      1.01 (0.07)  -2.4     1.00 (0.06)  -2.5     0.99 (0.08)  -2.3
+* shared glyphs above ×                           1.017  0.011      0.99 (0.01)  -1.8     0.99 (0.01)  -1.8     0.99 (0.01)  -1.8
+* line edges, bits                                0.185  0.013      0.19 (0.02)  +0.2     0.12 (0.01)  -4.0     0.00 (0.00) -13.9
+* bifolio island                                  0.028  0.011      0.05 (0.02)  +1.0     0.00 (0.00)  -2.5     0.00 (0.00)  -2.5
+* p,f at paragraph start                          0.627  0.053      0.59 (0.04)  -0.5     0.00 (0.03) -10.0    -0.00 (0.02) -11.3
+* similar word above / displaced                  1.211  0.099      1.11 (0.09)  -0.8     1.08 (0.09)  -1.0     1.00 (0.09)  -1.6
+* gallows edit share                              0.186  0.013      0.21 (0.03)  +0.6     0.18 (0.02)  -0.3     0.17 (0.02)  -0.7
+* island stability                                0.868  0.182      0.96 (0.03)  +0.5    -0.02 (0.31)  -2.5     0.04 (0.32)  -2.3
+words 2 to 5 apart are alike                      7.434  1.219     -0.48 (0.85)  -5.3    -0.09 (0.83)  -5.1     0.10 (0.88)  -4.9
+words 6 to 20 apart are alike                     4.900  0.936      0.00 (0.46)  -4.7    -0.05 (0.43)  -4.8     0.02 (0.39)  -4.8
+words two apart in a line are alike               9.570  2.017      2.51 (1.89)  -2.6     1.36 (1.88)  -3.0    -0.08 (1.73)  -3.6
+next line more alike than far lines               6.749  1.270     -0.06 (0.69)  -4.7    -0.04 (0.62)  -4.8     0.01 (0.59)  -4.8
+jump in spelling at the page turn                 8.930 16.302      0.12 (8.68)  -0.5     0.38 (9.24)  -0.5    -2.07 (9.61)  -0.6
+rare words keep to one page                       0.527  0.174      0.57 (0.14)  +0.2    -0.01 (0.15)  -2.3     0.00 (0.14)  -2.4
+new words keep coming                            32.278  3.602     32.35 (1.81)  +0.0    28.55 (0.74)  -1.0    30.58 (0.43)  -0.5
+number of words that make half the text           6.989  0.241      7.07 (0.26)  +0.2     6.60 (0.05)  -1.6     6.99 (0.00)  +0.0
+once-only words one sign from a common word      42.792  2.411     45.51 (1.78)  +0.9    34.92 (1.48)  -2.8    42.79 (0.00)  -0.0
+word start changes, rest stays                    0.478  0.129      0.08 (0.15)  -2.0    -0.08 (0.17)  -2.6     0.00 (0.16)  -2.3
+tie between word middles                          7.043  1.901      0.14 (0.51)  -3.5     1.72 (0.54)  -2.7     0.03 (0.45)  -3.6
+the same joins between words                      0.900  0.021      0.23 (0.10)  -6.5     0.96 (0.01)  +2.9     0.02 (0.13)  -6.8
+drop first sign: unknown words become known      31.233  2.544     35.64 (1.87)  +1.4    28.10 (1.51)  -1.1    33.79 (1.31)  +0.9
+extra gain for line-first words                   0.436  5.048     15.74 (6.72)  +1.8    11.53 (5.50)  +1.5     0.72 (4.78)  +0.0
+second sign of line-first words                  20.050  1.508     21.36 (3.03)  +0.4    18.45 (1.54)  -0.7     0.12 (0.39) -12.8
+plain ch, sh words rare at line start           -20.402  0.805    -21.58 (1.56)  -0.7   -17.51 (1.39)  +1.8    -0.32 (2.02)  +9.2
+p, f through the paragraph's top line            15.264  1.341     -0.18 (1.04)  -9.1    -0.05 (0.68) -10.2     0.09 (0.80)  -9.7
+line avoids the first sign of the line above     -0.332  0.101     -0.00 (0.11)  +2.2     0.00 (0.13)  +2.0    -0.02 (0.15)  +1.7
+o and qo take turns down the page                71.875 10.115     46.80 (16.66)  -1.3    43.77 (13.76)  -1.6    49.21 (8.19)  -1.7
+order of first signs down the page                0.323  0.086      0.01 (0.44)  -0.7     0.02 (0.25)  -1.2    -0.02 (0.15)  -1.9
+t rare after l, against k                        -3.461  0.306     -2.09 (1.91)  +0.7    -3.62 (0.45)  -0.3    -3.46 (0.00)  -0.0
+refitted 
+    his: match 13 near 3 miss 3 of 19, sum 102.4 | outside: match 12 near 3 miss 6 of 21, sum 235.6 |   of which could arise: match 9 near 2 miss 5 of 16, sum 145.2 |   of which no rule: match 3 near 1 miss 1 of 5, sum 90.3
+chain, half 
+    his: match 10 near 6 miss 3 of 19, sum 240.1 | outside: match 10 near 7 miss 4 of 21, sum 239.2 |   of which could arise: match 7 near 6 miss 3 of 16, sum 126.8 |   of which no rule: match 3 near 1 miss 1 of 5, sum 112.4
+shuffled, half 
+    his: match 11 near 5 miss 3 of 19, sum 737.6 | outside: match 10 near 2 miss 9 of 21, sum 508.4 |   of which could arise: match 6 near 2 miss 8 of 16, sum 403.6 |   of which no rule: match 4 near 0 miss 1 of 5, sum 104.8
+refit, own sheets 
+    his: match 15 near 3 miss 1 of 19, sum 51.3 | outside: match 13 near 1 miss 7 of 21, sum 231.7 |   of which could arise: match 9 near 1 miss 6 of 16, sum 201.1 |   of which no rule: match 4 near 0 miss 1 of 5, sum 30.6

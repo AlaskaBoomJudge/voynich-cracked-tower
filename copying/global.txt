@@ -1,0 +1,5 @@
+his 19: real 14.7; program's own texts median 9.2, 95% below 18.3; at least as far as the book: 12 of 100
+outside 21: real 133.4; program's own texts median 10.7, 95% below 19.9; at least as far as the book: 0 of 100
+outside, could arise: real 72.4; program's own texts median 7.6, 95% below 16.7; at least as far as the book: 0 of 100
+outside, no rule: real 61.0; program's own texts median 2.3, 95% below 5.4; at least as far as the book: 0 of 100
+program's own texts fail a test (2 or more): mean 0.2 of 21; 3 or more: 0.0

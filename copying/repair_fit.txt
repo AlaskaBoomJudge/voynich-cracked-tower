@@ -1,0 +1,22 @@
+join likeness: one real sheet against the other 11: mean 0.44; model page 0.55
+one program sheet against its own other sheets: 0.38
+  program with sheet shift 0: join likeness 0.37
+  program with sheet shift 0.5: join likeness 0.33
+  program with sheet shift 1.33: join likeness 0.23
+none {} aim 154.7 {'join_kind': (0.99, np.float64(0.2), np.float64(-6.4)), 'near2_5': (5.94, np.float64(-0.96), np.float64(-3.6)), 'next_line': (8.12, np.float64(0.4), np.float64(-2.4)), 'near6_20': (1.77, np.float64(0.25), np.float64(-1.4)), 'above': (-1.48, np.float64(-0.04), np.float64(4.8)), 'top_pf': (19.61, np.float64(0.26), np.float64(-8.4))} | his 19 sum 10.8 | outside sum 194.3
+space {'space': 1} aim 52.5 {'join_kind': (0.99, np.float64(0.13), np.float64(-7.2))} | his 19 sum 12.3 | outside sum 196.9
+space+keep {'space': 1, 'keep_joins': 1} aim 82.0 {'join_kind': (0.99, np.float64(0.16), np.float64(-9.1))} | his 19 sum 29.9 | outside sum 240.0
+window {'window': 5} aim 51.0 {'near2_5': (5.94, np.float64(15.15), np.float64(4.3)), 'next_line': (8.12, np.float64(25.36), np.float64(4.7)), 'near6_20': (1.77, np.float64(5.81), np.float64(3.2))} | his 19 sum 90.1 | outside sum 274.8
+window {'window': 10} aim 22.5 {'near2_5': (5.94, np.float64(5.44), np.float64(-0.2)), 'next_line': (8.12, np.float64(17.85), np.float64(2.5)), 'near6_20': (1.77, np.float64(6.47), np.float64(4.0))} | his 19 sum 47.2 | outside sum 233.0
+window {'window': 20} aim 11.3 {'near2_5': (5.94, np.float64(1.21), np.float64(-2.4)), 'next_line': (8.12, np.float64(9.04), np.float64(0.3)), 'near6_20': (1.77, np.float64(4.63), np.float64(2.4))} | his 19 sum 15.3 | outside sum 223.0
+window {'window': 40} aim 13.8 {'near2_5': (5.94, np.float64(-0.6), np.float64(-3.2)), 'next_line': (8.12, np.float64(3.07), np.float64(-1.8)), 'near6_20': (1.77, np.float64(1.33), np.float64(-0.4))} | his 19 sum 11.4 | outside sum 226.5
+window {'window': 80} aim 21.3 {'near2_5': (5.94, np.float64(-1.13), np.float64(-3.7)), 'next_line': (8.12, np.float64(0.9), np.float64(-2.4)), 'near6_20': (1.77, np.float64(0.45), np.float64(-1.3))} | his 19 sum 10.7 | outside sum 206.3
+avoid {'avoid': 0.25} aim 17.9 {'above': (-1.48, np.float64(-0.23), np.float64(4.2))} | his 19 sum 11.4 | outside sum 171.5
+avoid {'avoid': 0.5} aim 7.5 {'above': (-1.48, np.float64(-0.61), np.float64(2.7))} | his 19 sum 9.2 | outside sum 168.0
+avoid {'avoid': 0.75} aim 0.3 {'above': (-1.48, np.float64(-1.28), np.float64(0.6))} | his 19 sum 12.4 | outside sum 163.7
+avoid {'avoid': 1} aim 109.4 {'above': (-1.48, np.float64(-5.73), np.float64(-10.5))} | his 19 sum 8.8 | outside sum 291.7
+top {'top': 0.2} aim 17.3 {'top_pf': (19.61, np.float64(8.24), np.float64(-4.2))} | his 19 sum 10.3 | outside sum 145.9
+top {'top': 0.35} aim 3.1 {'top_pf': (19.61, np.float64(13.61), np.float64(-1.8))} | his 19 sum 11.3 | outside sum 141.0
+top {'top': 0.5} aim 0.0 {'top_pf': (19.61, np.float64(19.59), np.float64(-0.0))} | his 19 sum 11.3 | outside sum 147.6
+top {'top': 0.65} aim 1.7 {'top_pf': (19.61, np.float64(24.18), np.float64(1.3))} | his 19 sum 11.2 | outside sum 148.0
+top {'top': 0.8} aim 6.0 {'top_pf': (19.61, np.float64(30.15), np.float64(2.5))} | his 19 sum 9.3 | outside sum 122.0

@@ -104,6 +104,14 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Trap:** do not quote a ceiling for how much could hide there. Totals ran from about 3,900 to 5,800 bits depending on what counts as an added sign.
 - **Files:** [choice](choice/FINDINGS.md)
 
+### A15. Copying with small changes explains the stock of words, not their arrangement
+- **Credit:** the program is Andrey Markelov's (paper 10.5281/zenodo.25258711, code github.com/amarcus/voynich, MIT). His 19 of 19 can be repeated.
+- **Evidence:** on features he did not fit, it matches how many different words there are, how fast new ones appear, and how rare words resemble common ones. A letter chain given the same single sheet does clearly worse.
+- **What it misses:** which signs meet across a space (z -5.5), likeness of nearby words and lines (z about -3), p and f along the top line of a paragraph, avoiding the first sign of the line above. Its hand-made line rule starts 75% of lines with y, d, s or t; the book has 36% on the test sheets.
+- **Trap:** the match count moves with the random numbers and the pass mark is lenient. Quote the kinds of failure, not the score.
+- **Limits:** one program, not copying in general. Says nothing about meaning.
+- **Files:** [copying](copying/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

@@ -1,0 +1,14 @@
+IT model page 355 judged 3779 sheets 12
+near2_5            book   3.667 +-1.137 | other half   4.466 | program  -0.690 (0.671) z -3.3
+near2_5_noedge     book   5.169 +-1.423 | other half   4.428 | program  -0.496 (1.146) z -3.1
+near2_5_notop      book   2.620 +-1.259 | other half   3.726 | program  -0.628 (0.686) z -2.3
+near6_20           book   0.954 +-0.535 | other half   1.500 | program   0.164 (0.426) z -1.2
+next_line          book   5.346 +-1.453 | other half   6.088 | program   0.226 (0.958) z -2.9
+next_line_noedge   book   4.762 +-2.603 | other half   5.467 | program   0.076 (1.610) z -1.5
+next_line_notop    book   5.513 +-1.949 | other half   6.225 | program   0.429 (1.249) z -2.2
+join_corr          book   0.798 +-0.044 | other half   0.835 | program   0.203 (0.107) z -5.2
+join_bits          book   0.067 +-0.018 | other half   0.051 | program  -0.115 (0.053) z -3.2
+top_pf             book  15.782 +-3.088 | other half  20.307 | program  -0.026 (0.970) z -4.9
+above              book  -1.405 +-0.432 | other half  -1.486 | program   0.034 (0.105) z +3.2
+o_qo               book  95.690 +-2.386 | other half  99.107 | program  35.706 (20.439) z -2.9
+n_oqo              book  57.000 +-10.586 | other half  55.000 | program   1.750 (2.030) z -5.1

@@ -1,0 +1,5 @@
+bath generation end fitting loss [60.2] study [59.5, 79.6]
+{'minlen': 1, 'maxlen': 9, 'p_sample': 0.67, 'p_local': 0.08, 'p_unchanged': 0.03, 'p_second_change': 0.25, 'weight_similar_glyph': 0.68, 'weight_word_start': 2, 'weight_word_end': 0.08, 'weight_e_glyphs_count': 0.45, 'weight_gallows': 0.28, 'p_first': 0.85, 'p_last': 0.37, 'p_par': 0.64, 'habit_strength': 3.94, 'habit_half_life_lines': 450.84, 'bifolio_habit_shift': 1.85, 'weight_swap': 1.14, 'judge_power': 0.57}
+{'repeated pairs ×': 10.7, 'near repeat ×': 13.6, 'junction, bits': 11.2, 'shared glyphs left ×': 3.5, 'same word above ×': 3.2, 'line edges, bits': 2.8, 'similar word above / displaced': 2.4, 'stability penalty': 5.7}
+his: match 19 near 0 miss 0 of 19, sum 18.3 | outside: match 13 near 3 miss 5 of 21, sum 328.8 |   of which could arise: match 11 near 1 miss 4 of 16, sum 206.0 |   of which no rule: match 2 near 2 miss 1 of 5, sum 122.8
+{'near2_5': np.float64(-7.3), 'near6_20': np.float64(-9.1), 'next_line': np.float64(-6.2), 'middles': np.float64(-2.5), 'join_kind': np.float64(-3.6), 'top_pf': np.float64(-10.4), 'above': np.float64(2.5), 'o_qo': np.float64(-2.4)}

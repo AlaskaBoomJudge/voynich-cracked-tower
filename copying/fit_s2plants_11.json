@@ -1,0 +1,26 @@
+{
+ "loss": 69.2387257412527,
+ "his": 172.90744642973976,
+ "params": {
+  "minlen": 1,
+  "maxlen": 8,
+  "p_sample": 0.8352898481822508,
+  "p_local": 0.22503817159541994,
+  "p_unchanged": 0,
+  "p_second_change": 0.0688489196734361,
+  "weight_similar_glyph": 1.0410490484137198,
+  "weight_word_start": 1.9907019347577923,
+  "weight_word_end": 0.12214325297049827,
+  "weight_e_glyphs_count": 0.281107132857881,
+  "weight_gallows": 1.0361238740215108,
+  "p_first": 0.8260699492756594,
+  "p_last": 0.3170505784676887,
+  "p_par": 0.5505969985832734,
+  "habit_strength": 3.847484876479043,
+  "habit_half_life_lines": 583.2814888578025,
+  "bifolio_habit_shift": 1.3640579932619201,
+  "weight_swap": 0.09210556162090834,
+  "judge_power": 0.6491042181708531
+ },
+ "seconds": 347.5467641353607
+}

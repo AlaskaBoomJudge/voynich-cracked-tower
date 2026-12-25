@@ -1,0 +1,14 @@
+comma model page 361 judged 3850 sheets 12
+near2_5            book   3.674 +-1.165 | other half   4.434 | program  -0.385 (0.710) z -3.0
+near2_5_noedge     book   5.731 +-1.426 | other half   4.440 | program  -0.311 (1.177) z -3.3
+near2_5_notop      book   2.717 +-1.195 | other half   3.556 | program  -0.283 (0.924) z -2.0
+near6_20           book   1.167 +-0.630 | other half   1.353 | program   0.255 (0.363) z -1.3
+next_line          book   5.256 +-1.464 | other half   5.990 | program   0.291 (1.024) z -2.8
+next_line_noedge   book   4.442 +-2.853 | other half   5.914 | program  -0.161 (1.516) z -1.4
+next_line_notop    book   5.423 +-2.235 | other half   5.519 | program   0.220 (1.393) z -2.0
+join_corr          book   0.826 +-0.033 | other half   0.873 | program   0.240 (0.101) z -5.5
+join_bits          book   0.101 +-0.011 | other half   0.080 | program  -0.132 (0.043) z -5.3
+top_pf             book  15.007 +-2.703 | other half  19.166 | program  -0.185 (0.877) z -5.3
+above              book  -1.442 +-0.436 | other half  -1.395 | program   0.028 (0.114) z +3.3
+o_qo               book  95.690 +-2.386 | other half  99.123 | program  29.944 (16.039) z -4.1
+n_oqo              book  57.000 +-10.586 | other half  56.000 | program   1.850 (2.284) z -5.1

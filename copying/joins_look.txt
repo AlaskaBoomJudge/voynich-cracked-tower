@@ -1,0 +1,23 @@
+program                                join likeness 0.23  join amount 0.127 bits, sheet likeness 0.085
+no sheet shift                         join likeness 0.39  join amount 0.073 bits, sheet likeness 0.013
+memory of 12 sheets                    join likeness 0.25  join amount 0.133 bits, sheet likeness 0.093
+12 sheets, no shift                    join likeness 0.58  join amount 0.059 bits, sheet likeness 0.009
+12 sheets, spaces apart, joins kept    join likeness 0.37  join amount 0.029 bits, sheet likeness 0.071
+the same, picks by join                join likeness 0.55  join amount 0.077 bits, sheet likeness 0.082
+
+log(observed/expected) of the strongest real joins
+join       book          model page             program      no sheet shift  memory of 12 sheet  12 sheets, no shif  12 sheets, spaces   the same, picks by
+y>a       -2.19               -0.81               -0.80               -1.60               -0.82               -1.29               -0.72               -0.62
+r>t       -1.74               -0.80               -0.15               -0.37               -0.40               -0.68               -0.31               -0.53
+r>k       -1.23               -1.62               -0.55               -0.34               -0.43               -0.40               -0.13               -0.51
+s>k       -2.14               -0.20               -0.17               -0.58               -0.29               -0.45               -0.53               -0.71
+n>k       -1.11               -0.73               -0.15               -0.05               -0.07               -0.32               -0.12               -0.34
+s>d       -0.96               -0.41               -0.48               -0.47               -0.07               -0.76               -0.52               -0.15
+y>k        0.67                0.20                0.08                0.04                0.06                0.32                0.16                0.35
+l>d        0.45                0.50               -0.19                0.07               -0.06                0.12                0.08                0.20
+o>C       -0.72               -0.83               -0.36               -0.62               -0.15               -0.69               -0.11               -0.39
+n>t       -1.23               -0.67               -0.05               -0.03               -0.50               -0.58               -0.37               -0.48
+r>C        0.38                0.30                0.18                0.15                0.13                0.13                0.09                0.21
+o>o       -0.72               -0.13               -0.46               -0.76               -1.06               -1.08               -0.03               -0.06
+y>t        0.78                0.63                0.02                0.11                0.19                0.49                0.18                0.31
+r>d       -0.38               -0.72               -0.07               -0.14               -0.04               -0.14               -0.12               -0.16

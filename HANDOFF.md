@@ -81,9 +81,9 @@ These are suggested tests, all still open. The first would give the most useful 
 - **cycle/** (attacked): no calendar cycle, no ring; see cycle/FINDINGS.md.
 - nine/ (quick, not attacked): EVA y sits where the Latin 9-sign does, but ends 40 of 100 words against 6 to 7 for Latin -us.
 - **weirdpages/** and **shorthand/** (both attacked): see the box at the top of each FINDINGS.md. Theory 4 down to 2%.
-- Markelov's copying program was run and gives his 19 of 19; outside tests of it are in copying/.
+- **copying/** (attacked): Markelov's program keeps its 19 of 19; it gets the stock of words right but not the arrangement of words and lines. No change to the odds.
 - **choice/** (attacked): which sign stands at a line start stays about 2 bits open, as Reiss found; no simple message, but habit-keeping codes are invisible.
-- Still running when this was written: copying/.
+- Nothing was running when this was written.
 **Opus 5.6 — append here when handing back.** Keep a short entry even if the test failed.
 
 ### 2026-12-24, fifteenth entry (newest, read this first) · Claude Opus 5.6

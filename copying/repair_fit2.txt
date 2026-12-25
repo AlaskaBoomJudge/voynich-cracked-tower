@@ -1,0 +1,14 @@
+join likeness: one real sheet against the other 11: mean 0.44; model page 0.55
+one program sheet against its own other sheets: 0.38
+  program with sheet shift 0: join likeness 0.37
+  program with sheet shift 0.5: join likeness 0.33
+  program with sheet shift 1.33: join likeness 0.23
+pick {'pick': 3} aim 42.3 {'join_kind': (0.99, np.float64(0.29), np.float64(-6.5))} | his 19 sum 48.9 | outside sum 212.7
+pick {'pick': 10} aim 49.3 {'join_kind': (0.99, np.float64(0.29), np.float64(-7.0))} | his 19 sum 108.4 | outside sum 254.0
+pick {'pick': 30} aim 59.8 {'join_kind': (0.99, np.float64(0.26), np.float64(-7.7))} | his 19 sum 133.0 | outside sum 274.4
+pickjoin {'space': 1, 'pickjoin': 3} aim 59.2 {'join_kind': (0.99, np.float64(0.22), np.float64(-7.7))} | his 19 sum 26.1 | outside sum 207.2
+pickjoin {'space': 1, 'pickjoin': 10} aim 49.4 {'join_kind': (0.99, np.float64(0.21), np.float64(-7.0))} | his 19 sum 31.1 | outside sum 203.1
+pickjoin {'space': 1, 'pickjoin': 30} aim 63.6 {'join_kind': (0.99, np.float64(0.23), np.float64(-8.0))} | his 19 sum 36.2 | outside sum 214.7
+pickjoin+keep {'space': 1, 'keep_joins': 1, 'pickjoin': 3} aim 69.8 {'join_kind': (0.99, np.float64(0.28), np.float64(-8.4))} | his 19 sum 22.9 | outside sum 228.0
+pickjoin+keep {'space': 1, 'keep_joins': 1, 'pickjoin': 10} aim 59.5 {'join_kind': (0.99, np.float64(0.28), np.float64(-7.7))} | his 19 sum 26.2 | outside sum 209.3
+pickjoin+keep {'space': 1, 'keep_joins': 1, 'pickjoin': 30} aim 66.5 {'join_kind': (0.99, np.float64(0.27), np.float64(-8.2))} | his 19 sum 25.6 | outside sum 221.7

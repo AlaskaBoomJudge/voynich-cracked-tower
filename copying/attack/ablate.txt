@@ -1,0 +1,57 @@
+program 
+    his: match 19 near 0 miss 0 of 19, sum 14.5 | outside: match 13 near 2 miss 6 of 21, sum 133.4 |   of which could arise: match 12 near 1 miss 3 of 16, sum 69.6 |   of which no rule: match 1 near 1 miss 3 of 5, sum 63.9
+no own copying 
+    his: match 16 near 2 miss 1 of 19, sum 49.1 | outside: match 10 near 5 miss 6 of 21, sum 159.1 |   of which could arise: match 9 near 4 miss 3 of 16, sum 102.4 |   of which no rule: match 1 near 1 miss 3 of 5, sum 56.7
+own copying only 
+    his: match 13 near 1 miss 5 of 19, sum 216.9 | outside: match 7 near 6 miss 8 of 21, sum 293.8 |   of which could arise: match 7 near 4 miss 5 of 16, sum 227.6 |   of which no rule: match 0 near 2 miss 3 of 5, sum 66.2
+no sheet shift 
+    his: match 14 near 3 miss 2 of 19, sum 63.0 | outside: match 12 near 3 miss 6 of 21, sum 138.6 |   of which could arise: match 10 near 3 miss 3 of 16, sum 79.9 |   of which no rule: match 2 near 0 miss 3 of 5, sum 58.7
+no line rule 
+    his: match 15 near 2 miss 2 of 19, sum 96.1 | outside: match 10 near 3 miss 8 of 21, sum 234.2 |   of which could arise: match 9 near 2 miss 5 of 16, sum 139.3 |   of which no rule: match 1 near 1 miss 3 of 5, sum 95.0
+model words, no edits 
+    his: match 14 near 2 miss 3 of 19, sum 234.4 | outside: match 8 near 3 miss 9 of 20, sum 450.7 |   of which could arise: match 6 near 3 miss 6 of 15, sum 397.7 |   of which no rule: match 2 near 0 miss 3 of 5, sum 53.0
+chain, model sheet 
+    his: match 12 near 3 miss 4 of 19, sum 492.6 | outside: match 8 near 3 miss 10 of 21, sum 271.5 |   of which could arise: match 6 near 3 miss 7 of 16, sum 207.1 |   of which no rule: match 2 near 0 miss 3 of 5, sum 64.4
+chain, other pages? 
+    his: match 10 near 3 miss 6 of 19, sum 249.0 | outside: match 8 near 5 miss 8 of 21, sum 186.3 |   of which could arise: match 6 near 5 miss 5 of 16, sum 99.8 |   of which no rule: match 2 near 0 miss 3 of 5, sum 86.5
+                        book         program  no own copying  own copying on  no sheet shift    no line rule  model words, n  chain, model s  chain, other p
+h2                      2.40     2.50   +1.4     2.63   +4.7     0.95   -5.5     2.23   -4.1     2.40   +0.1     2.42   +0.7     2.30   -2.6     2.40   +0.1
+word length             3.64     3.72   +0.8     3.85   +2.7     3.24   -0.6     3.75   +1.4     3.59   -0.4     3.62   -0.2     3.53   -1.4     3.59   -0.5
+length spread           1.38     1.32   -1.1     1.39   +0.1     0.67   -3.6     1.28   -1.9     1.29   -1.6     1.29   -1.8     1.40   +0.4     1.56   +3.5
+glyph order             0.80     0.77   -1.1     0.73   -2.7     0.97   +3.6     0.83   +1.6     0.78   -0.6     0.77   -1.7     0.80   +0.3     0.75   -3.3
+hapax share             0.27     0.26   -0.1     0.31   +2.0     0.02  -11.3     0.20   -2.9     0.21   -2.3     0.07   -9.5     0.12   -6.9     0.19   -3.7
+repeated pairs ×        1.37     1.36   -0.0     1.33   -0.1     1.04   -2.0     1.26   -0.6     1.09   -1.5     1.22   -0.8     1.38   +0.1     1.30   -0.4
+immediate repeat ×      1.15     1.16   +0.0     1.17   +0.0     1.15   +0.0     1.11   -0.1     1.04   -0.3     1.14   -0.0     1.01   -0.4     1.10   -0.1
+near repeat ×           1.26     1.08   -1.7     1.09   -1.5     0.90   -3.5     1.08   -1.8     1.01   -2.5     1.09   -1.6     1.03   -2.3     1.07   -2.0
+junction, bits          0.12     0.13   +0.3     0.10   -0.7     0.11   -0.2     0.08   -2.7     0.13   +0.3    -0.00  -10.3     0.63  +19.0     0.36  +11.6
+shared glyphs left ×    1.02     1.00   -1.0     1.00   -1.0     1.02   -0.2     1.00   -1.0     1.00   -0.8     1.00   -0.9     0.99   -1.3     0.99   -1.4
+junction across line    0.01     0.00   -0.1    -0.00   -0.3     0.02   +0.1     0.00   -0.2     0.00   -0.2     0.00   -0.2    -0.00   -0.3    -0.00   -0.3
+same word above ×       1.14     1.10   -0.3     1.09   -0.3     1.02   -1.1     1.09   -0.4     1.09   -0.4     1.10   -0.3     1.08   -0.4     1.05   -0.7
+shared glyphs above     1.08     1.07   -0.3     1.07   -0.3     1.07   -0.7     1.08   -0.3     1.07   -0.5     1.08   -0.3     1.07   -0.3     1.07   -0.5
+line edges, bits        0.08     0.09   +0.6     0.09   +0.7     0.19   +2.7     0.12   +3.0     0.02   -4.2     0.12   +2.8     0.10   +1.6     0.11   +2.6
+bifolio island          0.06     0.09   +1.7     0.04   -1.1     0.25   +1.5     0.02   -2.4     0.09   +1.5     0.00   -3.6    -0.00   -3.6    -0.00   -3.6
+p,f at paragraph sta    0.41     0.38   -0.3     0.40   -0.1     0.38   -0.3     0.38   -0.4     0.00   -7.4     0.39   -0.3     0.01   -6.5     0.00   -6.2
+similar word above /    1.18     1.14   -0.3     1.09   -0.5     1.08   -0.9     1.12   -0.4     1.00   -1.3     1.12   -0.4     1.07   -0.8     1.09   -0.6
+gallows edit share      0.24     0.30   +1.2     0.31   +1.4     0.16   -0.7     0.23   -0.5     0.30   +1.1     0.25   +0.3     0.26   +0.6     0.31   +2.4
+island stability        0.61     0.77   +0.6     0.56   -0.2     0.98   +1.8     0.30   -1.1     0.79   +0.8     0.02   -2.5    -0.03   -2.6     0.02   -2.4
+near2_5                 5.14    -0.64   -3.2    -0.07   -3.0     0.01   -3.7    -0.55   -3.3    -0.57   -3.0    -0.09   -2.8    -0.13   -3.0     0.15   -2.8
+near6_20                2.04     0.51   -1.7     0.14   -2.0     0.42   -2.1     0.37   -1.7     0.32   -1.8     0.19   -2.0     0.08   -2.0     0.02   -2.2
+two_apart               6.82     2.38   -1.4     2.29   -1.3     3.66   -1.1     2.40   -1.3    -0.42   -2.2     2.77   -1.1     0.66   -1.8     0.19   -2.2
+next_line               8.26     0.84   -3.1     1.02   -3.0     1.16   -3.6     1.02   -3.1     0.55   -3.6     0.73   -3.2     0.48   -3.4    -0.06   -3.6
+page_turn               7.64    -3.92   -2.3    -3.75   -2.3    -2.87   -2.1    -1.07   -1.4    -4.10   -2.2    -1.07   -1.7     0.53   -1.2     0.28   -1.4
+rare_page               0.76     1.25   +0.8     0.45   -0.5     2.53   +2.6     0.49   -0.5     1.37   +1.1    -0.19   -1.3    -0.06   -1.2    -0.04   -1.3
+growth                 33.50    36.41   +0.9    40.82   +2.6     5.35   -9.0    27.51   -2.3    30.90   -0.8     9.41   -9.6    16.66   -6.6    24.48   -3.3
+cover_half              6.61     6.98   +1.0     7.68   +4.9     0.90   -7.7     6.10   -2.4     6.42   -0.5     6.08   -2.8     5.70   -4.6     6.35   -1.4
+valid_once             42.33    40.22   -0.5    36.86   -1.4    68.92   +2.7    44.09   +0.4    42.39   +0.0    94.87  +14.1    29.96   -3.0    30.07   -3.2
+open_changes            0.28     0.02   -1.2     0.07   -1.0    -0.16   -1.3     0.03   -1.3    -0.08   -1.9     0.05   -1.5    -0.08   -2.1    -0.01   -1.6
+middles                 5.16     0.31   -2.6     0.01   -3.0     1.10   -1.2    -0.38   -3.0     0.15   -2.9    -0.11   -3.0     1.30   -2.1     0.36   -2.8
+join_kind               0.83     0.22   -5.6     0.19   -5.6     0.16   -5.7     0.37   -5.2     0.23   -5.9     0.03   -6.7     0.56   -7.7     0.69   -3.7
+drop_in                36.69    41.15   +1.0    41.63   +1.2    37.93   +0.1    41.38   +1.2    40.95   +1.0    34.69   -0.1    35.40   -0.3    32.74   -0.9
+drop_first             13.35     4.72   -1.1     1.01   -1.6    37.36   +0.9     9.98   -0.4     0.95   -1.6                    12.87   -0.1    16.29   +0.4
+second_sign             9.82    11.97   +0.6    10.58   +0.3    29.20   +2.2    14.90   +1.6     0.61   -6.7    17.74   +3.8    19.31   +5.8    15.22   +3.3
+bare_bench            -18.90   -17.10   +0.4   -17.24   +0.5   -23.55   -0.2   -20.03   -0.3    -0.97   +3.4   -24.98   -2.4   -16.30   +1.0   -25.26   -2.8
+top_pf                 15.69    -0.24   -5.4     0.07   -5.3     0.00   -5.5     0.05   -5.4    -0.25   -5.4    -0.01   -5.2    -0.26   -5.4    -0.14   -5.4
+above                  -1.36     0.01   +3.6    -0.00   +3.6    -0.02   +3.7    -0.00   +3.6    -0.03   +3.6     0.01   +3.7    -0.01   +3.5    -0.01   +3.6
+o_qo                   95.69    31.19   -4.0    31.82   -3.2    41.50   -3.2    35.48   -3.7    11.14   -6.9    45.94   -3.0    45.12   -4.5    41.82   -6.4
+order                   0.20     0.06   -0.4     0.04   -0.4     0.00   -2.7     0.04   -0.8    -0.04   -0.5     0.02   -0.4     0.01   -1.1    -0.03   -1.4
+loop_l                 -0.09    -0.48   -0.2    -0.60   -0.3    -0.50   -0.1    -1.08   -0.6    -0.57   -0.3    -0.71   -0.4    -0.61   -0.4     0.41   +0.4

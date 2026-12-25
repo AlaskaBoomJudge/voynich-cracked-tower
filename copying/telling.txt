@@ -1,0 +1,3 @@
+tests that tell the program from letter chain [('rare_page', np.float64(3.1)), ('growth', np.float64(2.0)), ('join_kind', np.float64(-7.0)), ('drop_in', np.float64(3.6))]
+tests that tell the program from shuffled [('rare_page', np.float64(3.0)), ('second_sign', np.float64(3.3)), ('bare_bench', np.float64(-3.9))]
+tests where a simple fake misses the book: ['next_line', 'join_kind', 'second_sign', 'bare_bench', 'top_pf', 'above', 'o_qo'] program there: {'next_line': np.float64(-3.0), 'join_kind': np.float64(-5.81), 'second_sign': np.float64(0.56), 'bare_bench': np.float64(0.39), 'top_pf': np.float64(-5.38), 'above': np.float64(3.66), 'o_qo': np.float64(-3.67)}

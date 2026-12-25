@@ -1,0 +1,18 @@
+
+== his program; page measure rests on 191 words
+extra gain when first sign is dropped    book   12.50 +-5.54 | added    6.08 (4.40) z -0.9 | existing word    8.05 (5.70) z -0.6 | told apart 59%
+second sign differs                      book    7.71 +-0.79 | added   11.16 (3.09) z +1.1 | existing word    5.32 (1.16) z -1.7 | told apart 98%
+plain ch, sh fewer                       book  -19.89 +-1.23 | added  -16.40 (2.90) z +1.1 | existing word  -16.27 (2.98) z +1.1 | told apart 51%
+d, s, y, t first words unknown, %        book   42.86 +-3.09 | added   66.78 (4.11) z +4.6 | existing word   28.75 (7.40) z -1.8 | told apart 100%
+base word raised on its page             book    0.07 +-0.19 | added    0.27 (0.16) z +0.8 | existing word   -0.21 (0.13) z -1.2 | told apart 99%
+ch_after                                 book   39.16 +-0.00 | added   44.77 (2.25) z +2.5 | existing word   45.22 (2.09) z +2.9 | told apart 56%
+combined score: right on fresh fakes 100%; added texts +28.3 (6.7), existing -28.3 (8.2), book -10.2 +-7.1
+
+== his program, copying from its last words and avoiding the line above; page measure rests on 191 words
+extra gain when first sign is dropped    book   12.50 +-5.54 | added    5.36 (3.58) z -1.1 | existing word    6.58 (7.15) z -0.7 | told apart 58%
+second sign differs                      book    7.71 +-0.79 | added   10.14 (2.45) z +0.9 | existing word    4.68 (1.00) z -2.4 | told apart 99%
+plain ch, sh fewer                       book  -19.89 +-1.23 | added  -15.05 (2.87) z +1.6 | existing word  -15.49 (3.04) z +1.3 | told apart 56%
+d, s, y, t first words unknown, %        book   42.86 +-3.09 | added   68.49 (3.26) z +5.7 | existing word   27.82 (6.41) z -2.1 | told apart 100%
+base word raised on its page             book    0.07 +-0.19 | added    0.56 (0.20) z +1.8 | existing word   -0.23 (0.12) z -1.4 | told apart 100%
+ch_after                                 book   39.16 +-0.00 | added   44.41 (1.87) z +2.8 | existing word   44.87 (2.72) z +2.1 | told apart 57%
+combined score: right on fresh fakes 100%; added texts +48.1 (8.6), existing -48.1 (10.8), book -16.8 +-9.5
