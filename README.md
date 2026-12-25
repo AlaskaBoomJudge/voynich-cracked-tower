@@ -37,6 +37,7 @@ None of these shows that the text has meaning, or that it has none.
 
 ## Where to look
 
+- [Eight crazy ideas, tested](crazy/FINDINGS.md): weaving, tunes, migraines, one letter per page and more.
 - **[FOR_AGENTS.md](FOR_AGENTS.md): start here if you are an AI agent or run one. Findings we did not see in earlier work, untested leads, dead ends, and tests nobody seems to have run.**
 - [THEORIES.md](THEORIES.md): 13 theories with running odds. The odds are judgement, not calculation.
 - [ASSUMPTIONS.md](ASSUMPTIONS.md): early assumptions about the manuscript that might be wrong, and tests of them.

@@ -1,0 +1,28 @@
+layout refilled by width 0, no counter       tries  124 p=0.0025 | words/line starred: multiples of 11 z=12.8 p=0.0025
+layout refilled by width 1, no counter       tries  124 p=0.0025 | words/line scribe3: multiples of 12 z=12.5 p=0.0025
+layout refilled by width 2, no counter       tries  123 p=0.0025 | words/line starred: multiples of 11 z=13.1 p=0.0025
+layout refilled by width 3, no counter       tries  124 p=0.0025 | words/line scribe3: multiples of 11 z=14.5 p=0.0025
+layout refilled by width 4, no counter       tries  124 p=0.0025 | words/line starred: multiples of 12 z=13.1 p=0.0025
+layout refilled by width 5, no counter       tries  125 p=0.0025 | words/line starred: multiples of 11 z=12.0 p=0.0025
+layout refilled by width 6, no counter       tries  124 p=0.0025 | words/line starred: multiples of 12 z=12.6 p=0.0025
+layout refilled by width 7, no counter       tries  123 p=0.0025 | words/line scribe3: multiples of 12 z=11.4 p=0.0025
+planted scribe 3 words/line x5 0.1           tries  124 p=0.0025 | words/line scribe3: multiples of 11 z=11.9 p=0.0025
+planted scribe 3 words/line x5 0.2           tries  125 p=0.0025 | words/line starred: multiples of 11 z=12.1 p=0.0025
+planted scribe 3 words/line x5 0.4           tries  125 p=0.0025 | words/line starred: multiples of 11 z=11.8 p=0.0025
+planted scribe 3 words/line x7 0.1           tries  125 p=0.0025 | words/line scribe3: multiples of 12 z=11.6 p=0.0025
+planted scribe 3 words/line x7 0.2           tries  127 p=0.0025 | words/line starred: multiples of 11 z=11.2 p=0.0025
+planted scribe 3 words/line x7 0.4           tries  126 p=0.0025 | words/line scribe3: total 14 z=15.2 p=0.0025
+planted scribe 3 words/line x8 0.1           tries  126 p=0.0025 | words/line starred: multiples of 12 z=11.5 p=0.0025
+planted scribe 3 words/line x8 0.2           tries  126 p=0.0025 | words/line starred: multiples of 11 z=12.1 p=0.0025
+planted scribe 3 words/line x8 0.4           tries  128 p=0.0025 | words/line scribe3: multiples of 4 z=14.1 p=0.0025
+planted scribe 3 words/line x10 0.1          tries  123 p=0.0025 | words/line scribe3: multiples of 11 z=12.9 p=0.0025
+planted scribe 3 words/line x10 0.2          tries  125 p=0.0025 | words/line starred: multiples of 12 z=12.8 p=0.0025
+planted scribe 3 words/line x10 0.4          tries  124 p=0.0025 | words/line scribe3: multiples of 10 z=13.3 p=0.0025
+planted scribe 3 words/line x12 0.1          tries  124 p=0.0025 | words/line scribe3: multiples of 12 z=12.9 p=0.0025
+planted scribe 3 words/line x12 0.2          tries  125 p=0.0025 | words/line starred: multiples of 12 z=12.0 p=0.0025
+planted scribe 3 words/line x12 0.4          tries  124 p=0.0025 | words/line scribe3: multiples of 6 z=15.6 p=0.0025
+lines of Brussels_3093-95.txt                tries   16 p=0.0010 | words/line all: total 1 z=7.6 p=0.001; words/line all: multiples of 6 z=6.2 p=0.001
+lines of F065_book.txt                       tries   28 p=0.2108 | words/line all: multiples of 10 z=2.4 p=0.2108; words/line all: multiples of 9 z=2.2 p=0.2957
+lines of F137_magic.txt                      tries   16 p=0.0010 | words/line all: multiples of 6 z=10.7 p=0.001; words/line all: total 1 z=7.0 p=0.001
+lines of Paris_fr..txt                       tries   20 p=0.0020 | words/line all: total 1 z=4.0 p=0.002; words/line all: multiples of 8 z=3.8 p=0.002
+lines of Salamanca_2709.txt                  tries   17 p=0.0010 | words/line all: multiples of 6 z=12.1 p=0.001; words/line all: multiples of 7 z=9.9 p=0.001

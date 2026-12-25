@@ -1,0 +1,16 @@
+recipes pooled (2)                           tries   29 p=0.8492 | words/par all: multiples of 25 z=1.6 p=0.8492; words/par all: multiples of 18 z=1.3 p=0.98
+paragraphs italianmed_aldobrandino_libro_ (98) tries   29 p=0.6883 | words/par all: multiples of 28 z=1.8 p=0.6883; words/par all: multiples of 17 z=1.4 p=0.9101
+paragraphs italianmed_benvenuto_grasso_of (116) tries   35 p=0.0809 | words/par all: multiples of 22 z=2.8 p=0.0809; words/par all: multiples of 27 z=2.2 p=0.4156
+paragraphs italianmed_crescenzi_libro_ses (195) tries   29 p=0.1558 | words/par all: multiples of 21 z=2.5 p=0.1558; words/par all: multiples of 14 z=2.3 p=0.3057
+paragraphs italianmed_frammento_libro_cuc (156) tries   37 p=0.0250 | words/par all: total 8 z=3.2 p=0.025; words/par all: multiples of 2 z=2.4 p=0.2747
+paragraphs italianmed_ippolito_lunense_la (85) tries   29 p=0.7742 | words/par all: multiples of 26 z=1.7 p=0.7742; words/par all: multiples of 8 z=1.4 p=0.9241
+paragraphs italianmed_libro_dei_colori_se (412) tries   56 p=0.0380 | words/par all: total 8 z=3.4 p=0.038; words/par all: multiples of 16 z=2.1 p=0.6623
+paragraphs italianmed_libro_di_cucina_sec (185) tries   29 p=0.9570 | words/par all: multiples of 19 z=1.3 p=0.957; words/par all: multiples of 10 z=0.9 p=0.998
+paragraphs italianmed_ricettario_galante_ (388) tries   72 p=0.0010 | words/par all: total 8 z=5.3 p=0.001; words/par all: total 47 z=2.1 p=0.8062
+paragraphs italianmed_spezi_due_trattati_ (168) tries   38 p=0.4695 | words/par all: total 8 z=2.1 p=0.4695; words/par all: multiples of 9 z=1.6 p=0.9131
+paragraphs latin_bacon_secretum_secretoru (283) tries   35 p=0.4975 | words/par all: multiples of 13 z=2.1 p=0.4975; words/par all: total 13 z=1.9 p=0.6434
+paragraphs latin_herbarium_egerton747.txt (529) tries   29 p=0.8192 | words/par all: multiples of 16 z=1.6 p=0.8192; words/par all: multiples of 18 z=1.4 p=0.9301
+paragraphs latin_michael_scot_liber_intro (676) tries  130 p=0.1908 | words/par all: multiples of 10 z=3.3 p=0.1908; words/par all: total 21 z=2.4 p=0.8252
+paragraphs latin_platearius_practica.txt (789) tries  103 p=0.1798 | words/par all: total 64 z=3.1 p=0.1798; words/par all: total 71 z=2.6 p=0.5235
+paragraphs latin_torrella_imaginibus_astr (485) tries   83 p=0.8062 | words/par all: total 23 z=2.2 p=0.8062; words/par all: multiples of 23 z=1.9 p=0.9451
+paragraphs latin_trotula.txt (308)           tries   69 p=0.3716 | words/par all: total 28 z=2.6 p=0.3716; words/par all: multiples of 16 z=2.0 p=0.8661

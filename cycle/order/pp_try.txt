@@ -1,0 +1,24 @@
+fitted levels                    p<=.05 0.00  p<=.01 0.00  largest look: [('pos/10/smooth/3', 1), ('own/8/smooth/1', 1), ('leaf/18/same/1', 1)]  18s
+straight drift                   p<=.05 0.00  p<=.01 0.00  largest look: [('leaf/3/same/1', 2), ('pos/4/same/1', 1), ('pos/23/same/1', 1)]  25s
+wandering                        p<=.05 0.33  p<=.01 0.00  largest look: [('pos/39/same/2', 1), ('pos/19/smooth/2', 1), ('sh/11/smooth/3', 1)]  34s
+page random                      p<=.05 0.00  p<=.01 0.00  largest look: [('leaf/15/same/1', 1), ('pos/38/same/1', 1), ('own/9/smooth/1', 1)]  41s
+two styles                       p<=.05 0.33  p<=.01 0.17  largest look: [('sh/7/smooth/1', 1), ('own/14/smooth/1', 1), ('sh/7/same/all', 1)]  48s
+real books                       p<=.05 0.00  p<=.01 0.00  largest look: [('leaf/9/same/all', 1), ('pos/7/smooth/1', 1), ('own/5/smooth/3', 1)]  56s
+copy text                        p<=.05 0.17  p<=.01 0.00  largest look: [('own/8/smooth/all', 1), ('own/7/smooth/2', 1), ('leaf/6/smooth/all', 1)]  63s
+letter chain                     p<=.05 0.17  p<=.01 0.00  largest look: [('pos/13/smooth/2', 1), ('pos/17/same/3', 1), ('own/38/same/1', 1)]  86s
+cycle 7 100 book regular         p<=.05 1.00  p<=.01 1.00  largest look: [('pos/7/smooth/all', 3), ('pos/7/same/all', 3)]  91s
+cycle 12 100 book regular        p<=.05 1.00  p<=.01 1.00  largest look: [('pos/12/smooth/all', 5), ('pos/12/same/all', 1)]  99s
+cycle 28 100 book regular        p<=.05 1.00  p<=.01 1.00  largest look: [('pos/28/same/all', 4), ('pos/28/smooth/all', 1), ('pos/28/smooth/1', 1)]  105s
+cycle 7 50 book regular          p<=.05 1.00  p<=.01 1.00  largest look: [('pos/7/same/all', 4), ('pos/7/smooth/all', 2)]  111s
+cycle 12 50 book regular         p<=.05 1.00  p<=.01 1.00  largest look: [('pos/12/same/all', 3), ('pos/12/smooth/all', 2), ('pos/4/same/1', 1)]  117s
+cycle 28 50 book regular         p<=.05 1.00  p<=.01 1.00  largest look: [('pos/28/smooth/all', 3), ('pos/28/same/all', 1), ('pos/28/same/1', 1)]  124s
+cycle 7 25 book regular          p<=.05 1.00  p<=.01 1.00  largest look: [('pos/7/same/all', 3), ('pos/7/smooth/all', 2), ('pos/7/same/1', 1)]  131s
+cycle 12 25 book regular         p<=.05 1.00  p<=.01 1.00  largest look: [('pos/12/same/all', 4), ('pos/12/smooth/all', 1), ('pos/12/same/1', 1)]  137s
+cycle 28 25 book regular         p<=.05 0.67  p<=.01 0.50  largest look: [('pos/28/same/all', 3), ('pos/28/smooth/all', 1), ('pos/28/same/1', 1)]  145s
+cycle 12 100 quire regular       p<=.05 0.83  p<=.01 0.50  largest look: [('pos/4/smooth/3', 1), ('pos/12/same/all', 1), ('pos/12/same/1', 1)]  152s
+cycle 28 100 quire regular       p<=.05 0.67  p<=.01 0.33  largest look: [('pos/28/smooth/all', 2), ('pos/38/same/2', 1), ('pos/28/smooth/1', 1)]  159s
+cycle 12 100 all regular         p<=.05 0.17  p<=.01 0.00  largest look: [('own/7/same/2', 1), ('pos/28/same/2', 1), ('pos/32/smooth/1', 1)]  166s
+cycle 28 100 all regular         p<=.05 0.33  p<=.01 0.17  largest look: [('leaf/20/smooth/1', 1), ('pos/12/same/1', 1), ('own/26/same/1', 1)]  174s
+cycle 12 100 book five           p<=.05 1.00  p<=.01 1.00  largest look: [('pos/12/same/all', 6)]  181s
+cycle 12 100 book irregular      p<=.05 0.83  p<=.01 0.67  largest look: [('pos/13/smooth/all', 2), ('pos/11/smooth/1', 1), ('pos/11/smooth/all', 1)]  190s
+cycle 28 100 book irregular      p<=.05 0.33  p<=.01 0.33  largest look: [('pos/30/smooth/all', 2), ('own/7/smooth/1', 1), ('pos/5/smooth/1', 1)]  196s

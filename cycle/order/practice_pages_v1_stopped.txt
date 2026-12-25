@@ -1,0 +1,4 @@
+fitted levels                    p<=.05 0.28  p<=.01 0.05  largest look: [('sh/8/same/1', 2), ('pos/10/smooth/3', 1), ('own/8/smooth/1', 1)]  54s
+straight drift                   p<=.05 0.00  p<=.01 0.00  largest look: [('leaf/3/same/1', 10), ('own/23/smooth/2', 3), ('pos/11/smooth/2', 3)]  91s
+wandering                        p<=.05 0.10  p<=.01 0.00  largest look: [('own/23/smooth/2', 3), ('own/20/smooth/2', 2), ('pos/4/smooth/1', 2)]  127s
+page random                      p<=.05 0.15  p<=.01 0.10  largest look: [('sh/13/smooth/1', 3), ('leaf/15/same/1', 1), ('pos/38/same/1', 1)]  160s

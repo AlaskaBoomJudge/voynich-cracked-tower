@@ -1,0 +1,19 @@
+selfcopy_1                                     lines  2600  z  2.86  p 0.6110  words: 1 down -1   (39s)
+selfcopy_2                                     lines  2600  z  2.61  p 0.8803  words: 4 down +2   (41s)
+naibbe                                         lines  2600  z  2.50  p 0.9227  signs: 1 down +7   (38s)
+latin_clean                                    lines  2600  z  1.97  p 1.0000  words: 6 down -2   (47s)
+italian_clean                                  lines  2600  z  2.41  p 0.9501  signs: 1 down -2   (45s)
+german_clean                                   lines  2600  z  4.53  p 0.0050  words: 1 down +1   (42s)
+spanish_clean                                  lines  2600  z  2.65  p 0.8204  signs: 6 down +5   (40s)
+Vienna_2875                                    lines  2600  z  2.55  p 0.8828  runs: 4 down -6   (33s)
+latin_egerton                                  lines  2600  z  1.97  p 1.0000  words: 6 down -2   (44s)
+F065_book                                      lines  1475  z  1.99  p 1.0000  runs: 3 down +0   (43s)
+F137_magic                                     lines  2600  z  2.83  p 0.6259  runs: 5 down -3   (43s)
+verse vergil_georgics                          lines  2000  z  2.82  p 0.6534  signs: 3 down +0   (34s)
+verse hymns                                    lines   405  z  3.87  p 0.1172  signs: 3 down -2   (24s)
+verse carmina_burana_songs                     lines    58  z  2.50  p 0.9751  signs+space: 6 down -8   (3s)
+verse archpoet_songs                           lines   849  z  2.52  p 0.9352  signs+space: 5 down -4   (13s)
+
+real	8m51.881s
+user	0m0.000s
+sys	0m0.016s

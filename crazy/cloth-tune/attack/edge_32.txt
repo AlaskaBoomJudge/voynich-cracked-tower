@@ -1,0 +1,10 @@
+ZL 3 all                      slid: best z 8.9 at 3 down, p 0.0050, d=1 z +5.9 | swapped on page: best z 4.0 at 1 down, p 0.0050, d=1 z +4.0 | swapped in 6: best z 0.9 at 1 down, p 0.9005, d=1 z +0.9
+ZL 3 no top                   slid: best z 7.0 at 2 down, p 0.0050, d=1 z +5.7 | swapped on page: best z 2.7 at 3 down, p 0.0299, d=1 z +2.6 | swapped in 6: best z 1.2 at 3 down, p 0.7015, d=1 z +0.4
+ZL 3 no top, no first sign    slid: best z 4.1 at 3 down, p 0.0050, d=1 z +3.6 | swapped on page: best z 3.3 at 1 down, p 0.0050, d=1 z +3.3 | swapped in 6: best z 1.0 at 3 down, p 0.8109, d=1 z +1.0
+ZL 3 no top, no first word    slid: best z 1.5 at 1 down, p 0.4677, d=1 z +1.5 | swapped on page: best z 3.0 at 1 down, p 0.0149, d=1 z +3.0 | swapped in 6: best z 1.0 at 1 down, p 0.7960, d=1 z +1.0
+ZL 3 no top, from sign 13     slid: best z 1.5 at 1 down, p 0.5174, d=1 z +1.5 | swapped on page: best z 3.3 at 1 down, p 0.0050, d=1 z +3.3 | swapped in 6: best z 1.5 at 1 down, p 0.4826, d=1 z +1.5
+ZL 2 all                      slid: best z 8.6 at 6 down, p 0.0050, d=1 z +5.5 | swapped on page: best z 3.3 at 2 down, p 0.0100, d=1 z +1.0 | swapped in 6: best z 1.7 at 2 down, p 0.3582, d=1 z -0.5
+ZL 2 no top                   slid: best z 7.7 at 5 down, p 0.0050, d=1 z +4.9 | swapped on page: best z 2.7 at 2 down, p 0.0299, d=1 z +1.2 | swapped in 6: best z 1.4 at 2 down, p 0.5473, d=1 z +0.0
+ZL 2 no top, no first sign    slid: best z 4.3 at 7 down, p 0.0100, d=1 z +3.2 | swapped on page: best z 2.9 at 1 down, p 0.0149, d=1 z +2.9 | swapped in 6: best z 1.3 at 1 down, p 0.6219, d=1 z +1.3
+ZL 2 no top, no first word    slid: best z 2.0 at 7 down, p 0.2139, d=1 z +0.6 | swapped on page: best z 2.8 at 1 down, p 0.0149, d=1 z +2.8 | swapped in 6: best z 1.4 at 1 down, p 0.4975, d=1 z +1.4
+ZL 2 no top, from sign 13     slid: best z 1.8 at 7 down, p 0.2786, d=1 z +0.2 | swapped on page: best z 2.3 at 1 down, p 0.0796, d=1 z +2.3 | swapped in 6: best z 1.1 at 7 down, p 0.7711, d=1 z +0.8

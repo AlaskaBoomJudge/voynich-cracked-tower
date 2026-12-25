@@ -1,0 +1,8 @@
+Voynich ZL scribe 23                          22606 words  19 sheets | W any start z   -0.8 p 0.7890 | R restart z   +1.7 p 0.0550 | C carry on z   +1.7 p 0.0590 | misfit join 0.013 like 0.0002
+Voynich ZL scribe 1                           10584 words  27 sheets | W any start z   -1.0 p 0.8460 | R restart z   -0.9 p 0.8130 | C carry on z   -0.9 p 0.8230 | misfit join 0.019 like 0.0009
+Voynich ZL scribe 2                           10841 words  11 sheets | W any start z   -0.0 p 0.4850 | R restart z   +0.9 p 0.1740 | C carry on z   -0.3 p 0.5950 | misfit join 0.018 like 0.0019
+Voynich ZL scribe 3                           11765 words   8 sheets | W any start z   +0.2 p 0.4000 | R restart z   -1.1 p 0.8740 | C carry on z   -1.2 p 0.8960 | misfit join 0.019 like 0.0009
+Voynich IT scribe 23                          22279 words  19 sheets | W any start z   -1.2 p 0.8850 | R restart z   +2.5 p 0.0230 | C carry on z   -0.2 p 0.5230 | misfit join 0.012 like 0.0003
+Voynich IT scribe 1                           10401 words  27 sheets | W any start z   -0.3 p 0.6140 | R restart z   -0.0 p 0.4820 | C carry on z   -0.0 p 0.4850 | misfit join 0.018 like 0.0005
+Voynich IT scribe 2                           10718 words  11 sheets | W any start z   -0.8 p 0.7890 | R restart z   +1.0 p 0.1490 | C carry on z   +0.5 p 0.2890 | misfit join 0.015 like 0.0008
+Voynich IT scribe 3                           11561 words   8 sheets | W any start z   -0.9 p 0.8170 | R restart z   -0.0 p 0.4850 | C carry on z   -1.5 p 0.9520 | misfit join 0.019 like 0.0008

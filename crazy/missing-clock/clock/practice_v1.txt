@@ -1,0 +1,49 @@
+{('pars/page', 'all'): 207, ('pars/page', 'scribe1'): 112, ('lines/page', 'all'): 207, ('lines/page', 'scribe1'): 112, ('words/page', 'all'): 207, ('words/page', 'scribe1'): 112, ('lines/par', 'all'): 742, ('lines/par', 'scribe1'): 227, ('words/par', 'all'): 742, ('words/par', 'scribe1'): 227, ('words/line', 'all'): 2178, ('words/line', 'scribe1'): 692, ('pars/page', 'scribe2'): 46, ('lines/page', 'scribe2'): 46, ('words/page', 'scribe2'): 46, ('lines/par', 'scribe2'): 162, ('words/par', 'scribe2'): 162, ('words/line', 'scribe2'): 805, ('words/ring', 'all'): 83, ('pars/page', 'scribe3'): 31, ('pars/page', 'starred'): 25, ('lines/page', 'scribe3'): 31, ('lines/page', 'starred'): 25, ('words/page', 'scribe3'): 31, ('words/page', 'starred'): 25, ('lines/par', 'scribe3'): 294, ('lines/par', 'starred'): 292, ('words/par', 'scribe3'): 294, ('words/par', 'starred'): 292, ('words/line', 'scribe3'): 585, ('words/line', 'starred'): 580}
+nudged layout 0, nothing planted             tries  903 p=0.9302 | lines/page scribe2: multiples of 17 z=2.8 p=0.9302
+nudged layout 1, nothing planted             tries  906 p=0.3741 | words/page scribe3: multiples of 9 z=3.4 p=0.3741
+nudged layout 2, nothing planted             tries  908 p=0.7406 | words/line all: total 17 z=3.0 p=0.7406
+nudged layout 3, nothing planted             tries  908 p=0.1546 | words/page scribe2: multiples of 8 z=3.7 p=0.1546
+nudged layout 4, nothing planted             tries  907 p=0.4115 | lines/par scribe2: total 6 z=3.3 p=0.4115
+nudged layout 5, nothing planted             tries  902 p=0.4613 | words/par scribe3: total 43 z=3.3 p=0.4613
+nudged layout 6, nothing planted             tries  907 p=0.7631 | lines/page scribe3: multiples of 6 z=3.0 p=0.7631
+nudged layout 7, nothing planted             tries  903 p=0.9302 | words/page scribe2: multiples of 2 z=2.8 p=0.9302
+nudged layout 8, nothing planted             tries  905 p=0.9900 | lines/page starred: multiples of 13 z=2.6 p=0.99
+nudged layout 9, nothing planted             tries  906 p=0.8678 | words/page scribe1: multiples of 26 z=2.9 p=0.8678
+planted words/line x7 0.2                    tries  907 p=0.0025 | words/line scribe1: total 7 z=7.8 p=0.0025
+planted words/line x7 0.4                    tries  907 p=0.0025 | words/line scribe1: total 7 z=12.6 p=0.0025
+planted words/line x10 0.2                   tries  898 p=0.0025 | words/line scribe1: total 10 z=9.1 p=0.0025
+planted words/line x10 0.4                   tries  905 p=0.0025 | words/line scribe1: total 10 z=14.7 p=0.0025
+planted words/line x12 0.2                   tries  909 p=0.0025 | words/line scribe1: total 12 z=11.4 p=0.0025
+planted words/line x12 0.4                   tries  906 p=0.0025 | words/line scribe1: total 12 z=16.7 p=0.0025
+planted words/par x7 0.2                     tries  906 p=0.0025 | words/par scribe3: multiples of 7 z=5.9 p=0.0025
+planted words/par x7 0.4                     tries  904 p=0.0025 | words/par scribe3: multiples of 7 z=9.5 p=0.0025
+planted words/par x10 0.2                    tries  909 p=0.0025 | words/par scribe3: total 40 z=6.8 p=0.0025
+planted words/par x10 0.4                    tries  909 p=0.0025 | words/par scribe3: total 40 z=10.5 p=0.0025
+planted words/par x12 0.2                    tries  905 p=0.0025 | words/par scribe3: total 36 z=8.8 p=0.0025
+planted words/par x12 0.4                    tries  907 p=0.0025 | words/par scribe3: total 24 z=12.0 p=0.0025
+planted lines/par x3 0.2                     tries  903 p=0.3815 | lines/par scribe3: multiples of 3 z=3.4 p=0.3815
+planted lines/par x3 0.4                     tries  900 p=0.0025 | lines/par scribe3: multiples of 3 z=6.7 p=0.0025
+planted lines/par x4 0.2                     tries  907 p=0.0923 | lines/par scribe3: multiples of 4 z=3.9 p=0.0923
+planted lines/par x4 0.4                     tries  904 p=0.0025 | lines/par scribe1: total 8 z=6.9 p=0.0025
+planted lines/par x7 0.2                     tries  910 p=0.0025 | lines/par scribe3: total 7 z=7.4 p=0.0025
+planted lines/par x7 0.4                     tries  910 p=0.0025 | lines/par scribe3: total 7 z=11.7 p=0.0025
+planted words/page x7 0.2                    tries  903 p=0.1397 | words/line scribe1: total 5 z=3.7 p=0.1397
+planted words/page x7 0.4                    tries  903 p=0.0025 | words/page scribe3: multiples of 7 z=5.5 p=0.0025
+planted words/page x10 0.2                   tries  911 p=0.2594 | words/page scribe1: multiples of 2 z=3.5 p=0.2594
+planted words/page x10 0.4                   tries  904 p=0.0025 | words/page scribe1: multiples of 10 z=5.7 p=0.0025
+planted words/page x12 0.2                   tries  905 p=0.0748 | words/page scribe1: multiples of 6 z=4.1 p=0.0748
+planted words/page x12 0.4                   tries  902 p=0.0025 | words/page scribe1: multiples of 6 z=7.5 p=0.0025
+planted words/par 28, 0.1                    tries  904 p=0.0075 | words/par scribe3: total 28 z=4.9 p=0.0075
+lines of Brussels_3093-95.txt                tries   16 p=0.0010 | words/line all: total 1 z=7.8 p=0.001; words/line all: multiples of 6 z=6.6 p=0.001
+lines of F065_book.txt                       tries   28 p=0.0010 | words/line all: multiples of 11 z=5.1 p=0.001; words/line all: multiples of 12 z=4.9 p=0.001
+lines of F137_magic.txt                      tries   16 p=0.0010 | words/line all: multiples of 6 z=8.0 p=0.001; words/line all: total 1 z=4.0 p=0.006
+lines of Paris_fr..txt                       tries   20 p=0.0010 | words/line all: multiples of 8 z=9.0 p=0.001; words/line all: multiples of 7 z=7.7 p=0.001
+lines of Salamanca_2709.txt                  tries   17 p=0.0010 | words/line all: total 1 z=5.6 p=0.001; words/line all: multiples of 5 z=5.3 p=0.001
+lines of Vienna_2875.txt                     tries   11 p=0.0010 | words/line all: multiples of 4 z=7.9 p=0.001; words/line all: total 8 z=4.4 p=0.001
+lines of Vienna_4135.txt                     tries   18 p=0.0010 | words/line all: multiples of 6 z=7.2 p=0.001; words/line all: multiples of 5 z=4.6 p=0.001
+[(3, 48), (4, 15), (6, 6), (5, 5), (12, 3)]
+stanzas latin_verse/hymns.txt                tries   10 p=0.0040 | lines/par all: multiples of 3 z=3.9 p=0.004; lines/par all: total 3 z=3.1 p=0.015
+[(4, 127), (8, 16), (1, 13), (7, 3), (5, 2)]
+stanzas latin_verse/archpoet_songs.txt       tries   14 p=0.0010 | lines/par all: multiples of 2 z=9.9 p=0.001; lines/par all: multiples of 4 z=9.6 p=0.001
+[(1, 739), (2, 46), (4, 21), (5, 1)]
+stanzas old_turkish/turkish_yunus_emre_ilahiler.txt tries    7 p=0.0010 | lines/par all: total 1 z=5.5 p=0.001; lines/par all: total 4 z=5.3 p=0.001

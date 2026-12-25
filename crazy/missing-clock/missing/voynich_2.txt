@@ -1,0 +1,10 @@
+Voynich ZL scribe 2 (43 pages)             c=0.32 burst=2.02 | words S=  12.3 (made  22.6) z=-1.3 p=0.928 | signs S=   5.1 (made  12.1) z=-1.1 p=0.888
+  items with most gain: okar 2.9 (19 empty, 17.0 expected), okaiin 1.6 (14 empty, 10.2 expected), okeedy 1.5 (18 empty, 18.7 expected), daiin 1.3 (3 empty, 2.7 expected), qokar 1.1 (13 empty, 11.7 expected), lCedy 1.0 (26 empty, 26.4 expected)
+  sharpest holes: daiin on f75r (0.0168), daiin on f79v (0.0270), qokal on f76v (0.0277), qokeedy on f81v (0.0472), qoky on f78v (0.0557), Seedy on f80r (0.0580)
+  items with most gain: Cd 2.8 (2 empty, 2.6 expected), ka 1.0 (1 empty, 0.1 expected), Co 0.7 (8 empty, 7.8 expected), ld 0.5 (2 empty, 4.6 expected), or 0.1 (1 empty, 0.1 expected), o 0.0 (0 empty, 0.0 expected)
+  sharpest holes: ka on f26r (0.0078), Cd on f31v (0.0130), or on f26r (0.0132), Cd on f31r (0.0167), ld on f80r (0.0224), m on f26v (0.0470)
+Voynich IT scribe 2 (43 pages)             c=0.32 burst=2.07 | words S=  12.8 (made  21.9) z=-1.2 p=0.902 | signs S=   6.3 (made  12.2) z=-0.9 p=0.832
+  items with most gain: Seey 3.9 (24 empty, 22.7 expected), okar 2.0 (19 empty, 15.3 expected), daiin 1.2 (3 empty, 4.4 expected), okaiin 1.2 (13 empty, 10.3 expected), lCedy 1.0 (28 empty, 27.0 expected), okain 0.8 (21 empty, 19.6 expected)
+  sharpest holes: qol on f83r (0.0283), qokal on f76v (0.0384), Cey on f78v (0.0452), qokeey on f78v (0.0452), qokeedy on f81v (0.0460), Cey on f78r (0.0472)
+  items with most gain: Cd 4.8 (2 empty, 2.5 expected), ka 0.7 (1 empty, 0.1 expected), or 0.5 (1 empty, 0.1 expected), Co 0.4 (7 empty, 5.1 expected), a 0.0 (0 empty, 0.0 expected), o 0.0 (0 empty, 0.0 expected)
+  sharpest holes: ka on f26r (0.0088), Cd on f31v (0.0089), or on f26r (0.0102), Cd on f31r (0.0114), m on f26v (0.0380), eo on f33r (0.0511)

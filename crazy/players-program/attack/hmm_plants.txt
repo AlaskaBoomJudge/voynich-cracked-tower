@@ -1,0 +1,6 @@
+plant 23 quarter lapse                   gain  -26.91 q 0.94 | copies -32.31 sd 1.79 max -29.21 q 0.95 | z  +3.0 p 0.050 79s
+plant 1 quarter lapse                    gain  -33.26 q 0.97 | copies -36.89 sd 2.54 max -31.85 q 0.97 | z  +1.4 p 0.150 58s
+plant 23 carry 10%                       gain  +15.61 q 0.94 | copies -31.60 sd 1.82 max -27.38 q 0.95 | z +25.9 p 0.050 73s
+plant 1 carry 10%                        gain  -17.60 q 0.97 | copies -36.48 sd 3.05 max -31.48 q 0.97 | z  +6.2 p 0.050 72s
+plant 23 60% apart quarter lapse         gain  -27.54 q 0.94 | copies -30.74 sd 1.64 max -27.32 q 0.95 | z  +2.0 p 0.100 70s
+plant 23 random halves 10%               gain +160.07 q 0.93 | copies -28.67 sd 1.66 max -25.18 q 0.94 | z +113.9 p 0.050 62s

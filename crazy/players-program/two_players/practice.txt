@@ -1,0 +1,44 @@
+MUST BE FOUND (z well over 3)
+stocks A/B, frame of scribe 1, restart        10584 words  27 sheets | W any start z   +3.2 p 0.0100 | R restart z  +18.1 p 0.0100 | C carry on z   +0.3 p 0.3200 | misfit join 0.017 like 0.0006
+stocks A/B, frame of scribe 1, carried on     10584 words  27 sheets | W any start z   +2.1 p 0.0400 | R restart z   +0.1 p 0.4600 | C carry on z   +5.5 p 0.0100 | misfit join 0.016 like 0.0004
+word list cut at random, frame of scribe 1    10584 words  27 sheets | W any start z   +0.3 p 0.3900 | R restart z   +5.8 p 0.0100 | C carry on z   -0.0 p 0.4800 | misfit join 0.015 like 0.0003
+A/B, frame of scribe 1, a quarter lapses      10584 words  27 sheets | W any start z   -1.1 p 0.8900 | R restart z   +0.5 p 0.2500 | C carry on z   -0.1 p 0.4900 | misfit join 0.018 like 0.0003
+A/B, frame of scribe 1, stocks only 60% apart  10584 words  27 sheets | W any start z   +1.0 p 0.1700 | R restart z   +8.0 p 0.0100 | C carry on z   -0.9 p 0.8100 | misfit join 0.016 like 0.0010
+A/B, frame of scribe 1, stocks only 40% apart  10584 words  27 sheets | W any start z   +0.2 p 0.4200 | R restart z   +3.3 p 0.0100 | C carry on z   -0.7 p 0.7700 | misfit join 0.018 like 0.0004
+A/B, frame of scribe 1, stocks only 20% apart  10584 words  27 sheets | W any start z   -1.0 p 0.8500 | R restart z   +2.0 p 0.0500 | C carry on z   -0.8 p 0.7500 | misfit join 0.014 like 0.0005
+stocks A/B, frame of 2+3, restart             22606 words  19 sheets | W any start z  +20.2 p 0.0100 | R restart z  +50.0 p 0.0100 | C carry on z   -0.9 p 0.8300 | misfit join 0.013 like 0.0003
+stocks A/B, frame of 2+3, carried on          22606 words  19 sheets | W any start z  +17.9 p 0.0100 | R restart z   +2.9 p 0.0200 | C carry on z  +18.2 p 0.0100 | misfit join 0.012 like 0.0008
+word list cut at random, frame of 2+3         22606 words  19 sheets | W any start z   +3.6 p 0.0100 | R restart z  +20.4 p 0.0100 | C carry on z   -1.0 p 0.8200 | misfit join 0.011 like 0.0006
+A/B, frame of 2+3, a quarter lapses           22606 words  19 sheets | W any start z   +1.4 p 0.0900 | R restart z   +2.5 p 0.0300 | C carry on z   +0.1 p 0.4500 | misfit join 0.014 like 0.0009
+A/B, frame of 2+3, stocks only 60% apart      22606 words  19 sheets | W any start z   +3.7 p 0.0100 | R restart z  +20.3 p 0.0100 | C carry on z   -0.8 p 0.7800 | misfit join 0.011 like 0.0004
+A/B, frame of 2+3, stocks only 40% apart      22606 words  19 sheets | W any start z   +3.7 p 0.0100 | R restart z  +10.7 p 0.0100 | C carry on z   -0.8 p 0.7800 | misfit join 0.013 like 0.0006
+A/B, frame of 2+3, stocks only 20% apart      22606 words  19 sheets | W any start z   +3.0 p 0.0100 | R restart z   +5.9 p 0.0100 | C carry on z   +1.0 p 0.2100 | misfit join 0.012 like 0.0002
+MUST NOT BE FOUND
+join-only fake 2+3 no 1                       21701 words  65 sheets | W any start z   -1.0 p 0.8500 | R restart z   +1.5 p 0.1000 | C carry on z   -0.5 p 0.6500 | misfit join 0.011 like 0.0005
+MUST NOT BE FOUND (199 copies; line above it: 99)
+join-only fake 2+3 no 2                       21701 words  65 sheets | W any start z   +1.8 p 0.0500 | R restart z   -1.2 p 0.8900 | C carry on z   -0.4 p 0.6550 | misfit join 0.012 like 0.0009
+join-only fake 2+3 no 3                       21701 words  65 sheets | W any start z   -0.4 p 0.6350 | R restart z   +0.6 p 0.3200 | C carry on z   -0.3 p 0.6200 | misfit join 0.014 like 0.0004
+join-only fake 2+3 no 4                       21701 words  65 sheets | W any start z   +0.9 p 0.1700 | R restart z   +1.0 p 0.1450 | C carry on z   +0.1 p 0.4200 | misfit join 0.012 like 0.0001
+join-only fake 1 no 1                         10481 words  52 sheets | W any start z   -0.6 p 0.7150 | R restart z   -0.6 p 0.6950 | C carry on z   +1.8 p 0.0600 | misfit join 0.015 like 0.0003
+join-only fake 1 no 2                         10481 words  52 sheets | W any start z   +0.2 p 0.3750 | R restart z   -0.8 p 0.7750 | C carry on z   +0.8 p 0.1850 | misfit join 0.016 like 0.0007
+join-only fake 1 no 3                         10481 words  52 sheets | W any start z   -0.2 p 0.5450 | R restart z   -1.1 p 0.8550 | C carry on z   -0.6 p 0.7300 | misfit join 0.021 like 0.0008
+join-only fake 1 no 4                         10481 words  52 sheets | W any start z   +2.3 p 0.0200 | R restart z   +0.0 p 0.5150 | C carry on z   -0.0 p 0.4850 | misfit join 0.017 like 0.0004
+self-copying 1                                21700 words  68 sheets | W any start z   -1.5 p 0.9350 | R restart z   -0.3 p 0.5650 | C carry on z   +2.2 p 0.0200 | misfit join 0.009 like 0.0001
+self-copying 2                                21700 words  68 sheets | W any start z   +0.6 p 0.2850 | R restart z   -0.3 p 0.6050 | C carry on z   -0.5 p 0.6700 | misfit join 0.010 like 0.0017
+Naibbe cipher                                 21700 words  68 sheets | W any start z   +0.8 p 0.1900 | R restart z   +1.1 p 0.1250 | C carry on z   -1.3 p 0.9200 | misfit join 0.011 like 0.0004
+latin                                         21700 words  68 sheets | W any start z   +2.6 p 0.0050 | R restart z   +1.2 p 0.1300 | C carry on z   +5.1 p 0.0050 | misfit join 0.023 like 0.0002
+german                                        21700 words  68 sheets | W any start z   +1.9 p 0.0450 | R restart z   +1.8 p 0.0500 | C carry on z   -0.3 p 0.6100 | misfit join 0.027 like 0.0005
+italian                                       21700 words  68 sheets | W any start z   +0.1 p 0.4550 | R restart z   +0.1 p 0.4550 | C carry on z   +2.7 p 0.0200 | misfit join 0.019 like 0.0004
+spanish                                       21700 words  68 sheets | W any start z   -0.6 p 0.7100 | R restart z   -1.7 p 0.9550 | C carry on z   -0.4 p 0.6550 | misfit join 0.020 like 0.0006
+Brussels_3093-95                              21704 words  88 sheets | W any start z   -0.5 p 0.6750 | R restart z   +0.1 p 0.4150 | C carry on z   +1.7 p 0.0650 | misfit join 0.027 like 0.0027
+F065_book                                     18167 words  37 sheets | W any start z   -1.3 p 0.9000 | R restart z   -1.8 p 0.9750 | C carry on z   +2.4 p 0.0100 | misfit join 0.031 like 0.0001
+F137_magic                                    21702 words  84 sheets | W any start z   -0.3 p 0.5950 | R restart z   +0.5 p 0.3000 | C carry on z   -0.4 p 0.6450 | misfit join 0.035 like 0.0007
+Paris_fr.                                     20796 words  75 sheets | W any start z   +1.8 p 0.0500 | R restart z   -0.1 p 0.5300 | C carry on z   +0.9 p 0.1850 | misfit join 0.021 like 0.0012
+Salamanca_2709                                21702 words  83 sheets | W any start z   -0.5 p 0.6950 | R restart z   -0.9 p 0.8450 | C carry on z   -0.9 p 0.8000 | misfit join 0.026 like 0.0005
+Vienna_2875                                   20883 words 132 sheets | W any start z   +0.5 p 0.2750 | R restart z   +1.4 p 0.0900 | C carry on z   +0.5 p 0.2250 | misfit join 0.014 like 0.0005
+Vienna_4135                                   21704 words  72 sheets | W any start z   -1.0 p 0.8750 | R restart z   +0.2 p 0.4400 | C carry on z   +1.2 p 0.1250 | misfit join 0.048 like 0.0017
+latin_egerton                                 21700 words  68 sheets | W any start z   +2.6 p 0.0050 | R restart z   +1.2 p 0.1300 | C carry on z   +5.1 p 0.0050 | misfit join 0.023 like 0.0002
+latin_torrella                                21700 words  68 sheets | W any start z   -1.3 p 0.8850 | R restart z   -0.8 p 0.7750 | C carry on z   +2.4 p 0.0200 | misfit join 0.018 like 0.0002
+verse vergil_georgics                         14229 words  55 sheets | W any start z   -0.6 p 0.7250 | R restart z   +1.2 p 0.1300 | C carry on z   +2.7 p 0.0200 | misfit join 0.034 like 0.0002
+verse hymns                                    1831 words  11 sheets | W any start z   +0.4 p 0.3300 | R restart z   -0.6 p 0.7000 | C carry on z   -0.0 p 0.4900 | misfit join 0.087 like 0.0011
+verse Macer                                   14123 words  59 sheets | W any start z   +1.0 p 0.1650 | R restart z   +4.3 p 0.0050 | C carry on z   -0.8 p 0.7800 | misfit join 0.032 like 0.0004

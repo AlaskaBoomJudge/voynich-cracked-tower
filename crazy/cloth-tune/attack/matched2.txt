@@ -1,0 +1,3 @@
+counts real [ 45  70 187 168  48] plain chance [ 37.3  59.5 183.6 160.2  42.8]
+ZL scribe 3                        matched  p all 0.0099 one-dist 0.0099 mixed 0.2574 | ratio all 1.04(+0.7) 1.10(+2.3) 1.07(+0.8) 1.08(+1.1) 1.12(+3.9) 1.04(+0.6) | mixed 1.06(+0.9) 1.06(+1.5) 0.99(-0.2) 1.05(+0.6) 1.06(+1.6) 0.92(-1.3) | unmatched neighbours per copy 4.5 [362s]
+counts real [ 52  81 192 158  51] plain chance [ 52.4  68.9 178.6 155.6  45. ]

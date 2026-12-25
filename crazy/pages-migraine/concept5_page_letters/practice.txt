@@ -1,0 +1,23 @@
+pages 202 consecutive pairs 195 sheets 50 signs oeyadiCklrtnqSshcpm
+family sizes [21, 5, 4, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+spread of look: sheet part, page part, word noise (trace, noise units): 20.63 27.70 19
+true letters handed over                     trials  40 | p<=.02: G 1.00 D 0.42 | p<=.002: G 0.82 D 0.17 | median p G 0.001 D 0.048 | types chosen 19 (17-21)
+true letters, 10% of pages misread           trials  30 | p<=.02: G 0.93 D 0.27 | p<=.002: G 0.77 D 0.13 | median p G 0.001 D 0.096 | types chosen 19 (17-21)
+true letters, 20% of pages misread           trials  30 | p<=.02: G 0.60 D 0.17 | p<=.002: G 0.33 D 0.00 | median p G 0.009 D 0.132 | types chosen 19 (17-21)
+true letters, 30% of pages misread           trials  30 | p<=.02: G 0.30 D 0.13 | p<=.002: G 0.10 D 0.03 | median p G 0.106 D 0.308 | types chosen 19 (17-20)
+true letters, 50% of pages misread           trials  30 | p<=.02: G 0.03 D 0.03 | p<=.002: G 0.00 D 0.00 | median p G 0.396 D 0.357 | types chosen 19 (17-20)
+FAKE sheet pattern, facing likeness 0        trials  40 | p<=.02: G 0.00 D 0.03 | p<=.002: G 0.00 D 0.00 | median p G 0.502 D 0.435 | types chosen 17 (10-26)
+FAKE sheet pattern, facing likeness 0.5      trials  40 | p<=.02: G 0.05 D 0.03 | p<=.002: G 0.00 D 0.00 | median p G 0.355 D 0.692 | types chosen 17 (6-26)
+PLANT Latin, one letter a page, spread x1    trials  20 | p<=.02: G 0.10 D 0.00 | p<=.002: G 0.05 D 0.00 | median p G 0.320 D 0.430 | types chosen 20 (12-26) | types vs letters agreement 0.28
+PLANT Latin, one letter a page, spread x2    trials  20 | p<=.02: G 0.35 D 0.05 | p<=.002: G 0.15 D 0.00 | median p G 0.059 D 0.337 | types chosen 23 (14-26) | types vs letters agreement 0.50
+PLANT Latin, one letter a page, spread x4    trials  20 | p<=.02: G 0.35 D 0.10 | p<=.002: G 0.20 D 0.00 | median p G 0.049 D 0.381 | types chosen 26 (17-26) | types vs letters agreement 0.55
+PLANT Latin, one letter a page, spread x8    trials  20 | p<=.02: G 0.40 D 0.20 | p<=.002: G 0.20 D 0.10 | median p G 0.029 D 0.097 | types chosen 26 (23-26) | types vs letters agreement 0.54
+seconds 238
+FAKE join-only text                          trials   8 | p<=.02: G 0.00 D 0.12 | p<=.002: G 0.00 D 0.00 | median p G 1.000 D 0.208 | types chosen 2 (2-2)
+text selfcopy_1 (4 starts)                   trials   4 | p<=.02: G 0.00 D 0.00 | p<=.002: G 0.00 D 0.00 | median p G 0.381 D 0.873 | types chosen 20 (17-23)
+text selfcopy_2 (4 starts)                   trials   4 | p<=.02: G 0.50 D 0.00 | p<=.002: G 0.50 D 0.00 | median p G 0.061 D 0.886 | types chosen 15 (14-17)
+text naibbe (4 starts)                       trials   4 | p<=.02: G 0.00 D 0.00 | p<=.002: G 0.00 D 0.00 | median p G 1.000 D 0.730 | types chosen 2 (2-2)
+text latin_clean (4 starts)                  trials   4 | p<=.02: G 0.25 D 0.00 | p<=.002: G 0.00 D 0.00 | median p G 0.097 D 0.544 | types chosen 9 (6-10)
+text italian_clean (4 starts)                trials   4 | p<=.02: G 0.00 D 0.00 | p<=.002: G 0.00 D 0.00 | median p G 0.457 D 0.416 | types chosen 4 (3-5)
+text german_clean (4 starts)                 trials   4 | p<=.02: G 0.00 D 0.00 | p<=.002: G 0.00 D 0.00 | median p G 0.883 D 0.955 | types chosen 7 (5-12)
+text spanish_clean (4 starts)                trials   4 | p<=.02: G 0.00 D 0.00 | p<=.002: G 0.00 D 0.00 | median p G 0.256 D 0.581 | types chosen 5 (4-8)

@@ -1,0 +1,12 @@
+FAKE Voynich lines shuffled                    n 24 | LINES p<=.02 0.00 p<=.002 0.00 mean z  0.14 | PAGES p<=.02 0.00 p<=.002 0.00 mean z -0.37 | nearby reuse 1.02
+FAKE copies from nearby lines 10%              n 12 | LINES p<=.02 0.08 p<=.002 0.00 mean z  0.39 | PAGES p<=.02 0.00 p<=.002 0.00 mean z -0.59 | nearby reuse 1.45
+FAKE copies from nearby lines 20%              n 12 | LINES p<=.02 0.00 p<=.002 0.00 mean z  0.56 | PAGES p<=.02 0.00 p<=.002 0.00 mean z -0.71 | nearby reuse 1.76
+FAKE copies nearby 20%, half with a slip       n 12 | LINES p<=.02 0.00 p<=.002 0.00 mean z  0.37 | PAGES p<=.02 0.00 p<=.002 0.00 mean z -0.77 | nearby reuse 1.53
+FAKE join-only text                            n  8 | LINES p<=.02 0.00 p<=.002 0.00 mean z  0.39 | PAGES p<=.02 0.00 p<=.002 0.00 mean z -0.35 | nearby reuse 1.02
+text selfcopy_1                                n  5 | LINES p<=.02 0.80 p<=.002 0.20 mean z  2.61 | PAGES p<=.02 0.00 p<=.002 0.00 mean z  0.10 | nearby reuse 1.34
+text selfcopy_2                                n  5 | LINES p<=.02 0.00 p<=.002 0.00 mean z  0.67 | PAGES p<=.02 0.00 p<=.002 0.00 mean z  0.59 | nearby reuse 1.21
+text naibbe                                    n  5 | LINES p<=.02 0.00 p<=.002 0.00 mean z  1.11 | PAGES p<=.02 0.00 p<=.002 0.00 mean z  0.16 | nearby reuse 1.00
+text latin_clean                               n  5 | LINES p<=.02 1.00 p<=.002 1.00 mean z 13.33 | PAGES p<=.02 0.00 p<=.002 0.00 mean z  0.80 | nearby reuse 1.28
+text italian_clean                             n  5 | LINES p<=.02 0.00 p<=.002 0.00 mean z -0.17 | PAGES p<=.02 0.00 p<=.002 0.00 mean z  0.52 | nearby reuse 1.16
+text german_clean                              n  5 | LINES p<=.02 0.80 p<=.002 0.80 mean z  4.75 | PAGES p<=.02 0.00 p<=.002 0.00 mean z  0.31 | nearby reuse 1.24
+text spanish_clean                             n  5 | LINES p<=.02 0.40 p<=.002 0.20 mean z  1.66 | PAGES p<=.02 0.00 p<=.002 0.00 mean z -0.18 | nearby reuse 1.19

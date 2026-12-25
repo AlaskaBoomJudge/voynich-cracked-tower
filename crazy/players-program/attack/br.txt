@@ -1,0 +1,60 @@
+planted 5% in shuffled Voynich 1   line      word by word       7976 pairs | sign t..sign k (1825,2204) 0.64; en y..en l (3074,1757) 0.64; en l..sign r (1757,1848) 0.65
+planted 5% in shuffled Voynich 1   line      inside words too    258 pairs | sign c..sign h (993,995) 0.07; sign a..sign n (2672,1563) 0.30; sign a..sign i (2672,3104) 0.34
+planted 5% in shuffled Voynich 1   paragraph word by word       7976 pairs | en 4..en 7 (465,465) 0.00; en 4..sign 7 (465,465) 0.00; en 4..st 7 (465,465) 0.00
+planted 5% in shuffled Voynich 1   paragraph inside words too    258 pairs | sign 4..sign 7 (465,465) 0.00; sign c..sign h (993,995) 0.06; sign d..sign a (2656,2672) 0.19
+planted 5% in shuffled Voynich 1   page      word by word       7976 pairs | en 4..en 7 (465,465) 0.00; en 4..sign 7 (465,465) 0.00; en 4..st 7 (465,465) 0.00
+planted 5% in shuffled Voynich 1   page      inside words too    258 pairs | sign 4..sign 7 (465,465) 0.00; sign c..sign h (993,995) 0.05; sign d..sign a (2656,2672) 0.15
+planted 0.5%                       line      word by word       9552 pairs | sign t..sign k (2005,2398) 0.61; en y..en l (3350,1906) 0.63; en l..en y (1906,3350) 0.63
+planted 0.5%                       line      inside words too    238 pairs | sign c..sign h (1073,1072) 0.07; sign a..sign n (2912,1697) 0.30; sign a..sign i (2912,3375) 0.33
+planted 0.5%                       paragraph word by word       9552 pairs | en 4..en 7 (51,51) 0.00; en 4..sign 7 (51,51) 0.00; en 4..st 7 (51,51) 0.00
+planted 0.5%                       paragraph inside words too    238 pairs | sign 4..sign 7 (51,51) 0.00; sign c..sign h (1073,1072) 0.06; sign d..sign a (2892,2912) 0.19
+planted 0.5%                       page      word by word       9552 pairs | en 4..en 7 (51,51) 0.00; en 4..sign 7 (51,51) 0.00; en 4..st 7 (51,51) 0.00
+planted 0.5%                       page      inside words too    238 pairs | sign 4..sign 7 (51,51) 0.00; sign c..sign h (1073,1072) 0.05; sign d..sign a (2892,2912) 0.14
+ZL 1                               line      word by word       8256 pairs | sign k..st d (2398,1611) 0.62; en ol..sign a (1543,2911) 0.63; sign t..st d (2004,1611) 0.64
+ZL 1                               line      inside words too    228 pairs | sign c..sign h (1073,1072) 0.07; sign a..sign n (2911,1696) 0.31; sign i..sign n (3373,1696) 0.35
+ZL 1                               paragraph word by word       8256 pairs | sign t..st d (2004,1611) 0.38; sign r..en l (2008,1906) 0.40; en r..sign n (1688,1696) 0.40
+ZL 1                               paragraph inside words too    228 pairs | sign c..sign h (1073,1072) 0.06; sign a..sign i (2911,3373) 0.24; sign h..sign c (1072,1073) 0.24
+ZL 1                               page      word by word       8256 pairs | sign r..en l (2008,1906) 0.31; en r..en l (1688,1906) 0.31; sign t..st d (2004,1611) 0.32
+ZL 1                               page      inside words too    228 pairs | sign c..sign h (1073,1072) 0.06; sign h..sign c (1072,1073) 0.15; sign d..sign a (2891,2911) 0.20
+ZL 2                               line      word by word       8792 pairs | sign q..st o (2127,2405) 0.60; st q..st o (2112,2405) 0.60; st qo..st o (2069,2405) 0.61
+ZL 2                               line      inside words too    194 pairs | sign c..sign h (539,574) 0.05; sign e..sign y (6005,5846) 0.24; sign d..sign y (4362,5846) 0.27
+ZL 2                               paragraph word by word       8792 pairs | sign S..st C (1525,1378) 0.34; sign S..en in (1525,1591) 0.35; sign S..en n (1525,1606) 0.35
+ZL 2                               paragraph inside words too    194 pairs | sign c..sign h (539,574) 0.05; sign e..sign y (6005,5846) 0.16; sign o..sign y (6089,5846) 0.17
+ZL 2                               page      word by word       8792 pairs | en r..en in (1460,1591) 0.23; en r..en n (1460,1606) 0.23; en r..sign n (1460,1622) 0.24
+ZL 2                               page      inside words too    194 pairs | sign c..sign h (539,574) 0.05; sign e..sign y (6005,5846) 0.12; sign y..sign e (5846,6005) 0.12
+ZL 3                               line      word by word       8990 pairs | sign n..en y (2286,4717) 0.59; en n..en y (2256,4717) 0.59; en in..en y (2228,4717) 0.59
+ZL 3                               line      inside words too    182 pairs | sign c..sign h (414,466) 0.09; sign e..sign y (7468,5186) 0.31; sign i..sign n (4357,2286) 0.32
+ZL 3                               paragraph word by word       8990 pairs | st q..st C (1931,1868) 0.33; sign q..st C (1941,1868) 0.33; st qo..st C (1892,1868) 0.33
+ZL 3                               paragraph inside words too    182 pairs | sign c..sign h (414,466) 0.09; sign a..sign i (5494,4357) 0.22; sign o..sign a (7122,5494) 0.23
+ZL 3                               page      word by word       8990 pairs | st qo..st C (1892,1868) 0.16; st q..st C (1931,1868) 0.16; sign q..st C (1941,1868) 0.16
+ZL 3                               page      inside words too    182 pairs | sign c..sign h (414,466) 0.06; sign h..sign c (466,414) 0.14; sign l..sign k (3358,3762) 0.14
+ZL 23                              line      word by word      20766 pairs | sign q..st o (4068,5143) 0.60; st q..st o (4043,5143) 0.60; st qo..st o (3961,5143) 0.61
+ZL 23                              line      inside words too    188 pairs | sign c..sign h (953,1040) 0.07; sign e..sign y (13473,11032) 0.27; sign i..sign n (7241,3908) 0.30
+ZL 23                              paragraph word by word      20766 pairs | st qo..st C (3961,3246) 0.35; st q..st C (4043,3246) 0.35; sign q..st C (4068,3246) 0.35
+ZL 23                              paragraph inside words too    188 pairs | sign c..sign h (953,1040) 0.07; sign o..sign y (13211,11032) 0.20; sign e..sign y (13473,11032) 0.21
+ZL 23                              page      word by word      20766 pairs | en r..en in (3218,3819) 0.22; en r..en n (3218,3862) 0.23; en r..sign n (3218,3908) 0.23
+ZL 23                              page      inside words too    188 pairs | sign c..sign h (953,1040) 0.05; sign h..sign c (1040,953) 0.13; sign o..sign y (13211,11032) 0.15
+IT 1                               line      word by word       7664 pairs | sign k..st d (2401,1628) 0.62; en ol..sign a (1571,2894) 0.63; sign t..st d (2036,1628) 0.64
+IT 1                               line      inside words too    230 pairs | sign c..sign h (1095,1081) 0.05; sign a..sign n (2894,1715) 0.31; sign i..sign n (3367,1715) 0.34
+IT 1                               paragraph word by word       7664 pairs | sign t..st d (2036,1628) 0.39; sign r..en l (2029,1910) 0.40; en r..en n (1700,1694) 0.41
+IT 1                               paragraph inside words too    230 pairs | sign c..sign h (1095,1081) 0.04; sign h..sign c (1081,1095) 0.23; sign a..sign i (2894,3367) 0.24
+IT 1                               page      word by word       7664 pairs | sign r..en l (2029,1910) 0.31; en r..en l (1700,1910) 0.32; sign t..st d (2036,1628) 0.32
+IT 1                               page      inside words too    230 pairs | sign c..sign h (1095,1081) 0.04; sign h..sign c (1081,1095) 0.14; sign d..sign a (2909,2894) 0.20
+IT 2                               line      word by word       8330 pairs | sign q..st o (2134,2401) 0.60; st q..st o (2119,2401) 0.60; st qo..st o (2076,2401) 0.61
+IT 2                               line      inside words too    200 pairs | sign c..sign h (568,584) 0.07; sign e..sign y (5999,5845) 0.24; sign d..sign y (4367,5845) 0.27
+IT 2                               paragraph word by word       8330 pairs | sign S..st C (1518,1370) 0.34; en r..en in (1443,1597) 0.35; en r..en n (1443,1615) 0.35
+IT 2                               paragraph inside words too    200 pairs | sign c..sign h (568,584) 0.06; sign e..sign y (5999,5845) 0.16; sign o..sign y (6177,5845) 0.17
+IT 2                               page      word by word       8330 pairs | en r..en in (1443,1597) 0.23; en r..en n (1443,1615) 0.24; en r..sign n (1443,1629) 0.24
+IT 2                               page      inside words too    200 pairs | sign c..sign h (568,584) 0.05; sign e..sign y (5999,5845) 0.12; sign y..sign e (5845,5999) 0.13
+IT 3                               line      word by word       9010 pairs | sign n..en y (2306,4700) 0.58; en n..en y (2289,4700) 0.59; en in..en y (2259,4700) 0.59
+IT 3                               line      inside words too    182 pairs | sign c..sign h (419,465) 0.09; sign e..sign y (7518,5183) 0.31; sign i..sign n (4360,2306) 0.31
+IT 3                               paragraph word by word       9010 pairs | sign q..st C (1943,1836) 0.33; st q..st C (1933,1836) 0.34; st qo..st C (1889,1836) 0.34
+IT 3                               paragraph inside words too    182 pairs | sign c..sign h (419,465) 0.09; sign a..sign i (5455,4360) 0.22; sign o..sign a (7222,5455) 0.23
+IT 3                               page      word by word       9010 pairs | st qo..st C (1889,1836) 0.17; st q..st C (1933,1836) 0.17; sign q..st C (1943,1836) 0.17
+IT 3                               page      inside words too    182 pairs | sign c..sign h (419,465) 0.07; sign h..sign c (465,419) 0.14; sign l..sign k (3370,3761) 0.14
+IT 23                              line      word by word      19950 pairs | sign q..st o (4077,5155) 0.60; st q..st o (4052,5155) 0.60; st qo..st o (3965,5155) 0.61
+IT 23                              line      inside words too    190 pairs | sign c..sign h (987,1049) 0.08; sign e..sign y (13517,11028) 0.28; sign i..sign n (7247,3935) 0.30
+IT 23                              paragraph word by word      19950 pairs | st qo..st C (3965,3206) 0.36; st q..st C (4052,3206) 0.36; sign q..st C (4077,3206) 0.36
+IT 23                              paragraph inside words too    190 pairs | sign c..sign h (987,1049) 0.07; sign o..sign y (13399,11028) 0.21; sign e..sign y (13517,11028) 0.21
+IT 23                              page      word by word      19950 pairs | en r..en in (3149,3856) 0.23; en r..en n (3149,3904) 0.24; en r..sign n (3149,3935) 0.24
+IT 23                              page      inside words too    190 pairs | sign c..sign h (987,1049) 0.06; sign h..sign c (1049,987) 0.14; sign a..sign i (9197,7247) 0.15

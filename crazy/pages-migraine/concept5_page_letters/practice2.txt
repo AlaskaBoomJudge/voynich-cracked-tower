@@ -1,0 +1,7 @@
+best possible reader, spread x1            trials 40 | G p<=.02 0.97 p<=.002 0.78 median 0.001 | types 19 | pages read right 98%
+best possible reader, spread x2            trials 40 | G p<=.02 0.97 p<=.002 0.88 median 0.001 | types 19 | pages read right 100%
+best possible reader, spread x4            trials 40 | G p<=.02 1.00 p<=.002 0.90 median 0.001 | types 19 | pages read right 100%
+PLANT, amended sorter, spread x1           trials 12 | G p<=.02 0.33 p<=.002 0.08 median 0.070 | types 14 
+PLANT, amended sorter, spread x2           trials 12 | G p<=.02 0.83 p<=.002 0.58 median 0.002 | types 22 
+PLANT, amended sorter, spread x4           trials 12 | G p<=.02 0.58 p<=.002 0.17 median 0.015 | types 30 
+FAKE sheet pattern, facing likeness .5     trials 16 | G p<=.02 0.00 p<=.002 0.00 median 0.512 | types 8 

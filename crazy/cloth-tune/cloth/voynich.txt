@@ -1,0 +1,24 @@
+ZL scribe 1: z 2.59 p 0.9002 at runs: 5 down +2, sheets positive 0.63
+   next best [('runs: 5 down +2', 2.59), ('words: 3 down -2', 2.53), ('signs: 6 down -1', 2.06), ('signs: 4 down +0', 2.05), ('signs: 1 down +3', 1.92)]
+   slants {'signs: slant -3': -1.27, 'signs: slant -2': 1.19, 'signs: slant -1': -0.94, 'signs: slant +0': 0.98, 'signs: slant +1': 0.73, 'signs: slant +2': -0.58, 'signs: slant +3': 1.53, 'words: slant -3': -0.39, 'words: slant -2': 0.13, 'words: slant -1': 0.8, 'words: slant +0': -0.44, 'words: slant +1': -0.22, 'words: slant +2': 1.34, 'words: slant +3': -0.89}
+IT scribe 1: z 2.83 p 0.7082 at signs+space: slant -2, sheets positive 0.63
+   next best [('signs+space: slant -2', 2.83), ('signs: 1 down +3', 2.7), ('runs: 2 down -1', 2.44), ('words: 1 down -1', 2.4), ('signs: slant +3', 2.31)]
+   slants {'signs: slant -3': -0.62, 'signs: slant -2': 0.73, 'signs: slant -1': -0.97, 'signs: slant +0': 0.75, 'signs: slant +1': 0.21, 'signs: slant +2': -1.06, 'signs: slant +3': 2.31, 'words: slant -3': -1.23, 'words: slant -2': -0.47, 'words: slant -1': 1.23, 'words: slant +0': -1.06, 'words: slant +1': 0.23, 'words: slant +2': 0.7, 'words: slant +3': -1.79}
+ZL scribe 2: z 2.33 p 0.9875 at runs: 4 down -2, sheets positive 0.73
+   next best [('runs: 4 down -2', 2.33), ('signs+space: 1 down +1', 2.15), ('runs: 3 down -8', 2.06), ('signs+space: 1 down -8', 1.89), ('signs: slant +2', 1.87)]
+   slants {'signs: slant -3': 0.59, 'signs: slant -2': -0.58, 'signs: slant -1': -0.48, 'signs: slant +0': -0.74, 'signs: slant +1': 0.14, 'signs: slant +2': 1.87, 'signs: slant +3': -0.45, 'words: slant -3': -1.17, 'words: slant -2': -0.2, 'words: slant -1': 0.73, 'words: slant +0': 0.69, 'words: slant +1': 0.38, 'words: slant +2': -0.65, 'words: slant +3': -1.99}
+IT scribe 2: z 3.18 p 0.3441 at words: 4 down +3, sheets positive 0.64
+   next best [('words: 4 down +3', 3.18), ('signs+space: 3 down -3', 2.39), ('runs: 1 down +0', 2.32), ('signs: slant +2', 2.04), ('runs: 3 down +4', 1.97)]
+   slants {'signs: slant -3': 0.62, 'signs: slant -2': -0.28, 'signs: slant -1': 0.14, 'signs: slant +0': -1.06, 'signs: slant +1': -0.14, 'signs: slant +2': 2.04, 'signs: slant +3': -0.62, 'words: slant -3': -0.86, 'words: slant -2': -0.43, 'words: slant -1': 0.85, 'words: slant +0': 0.17, 'words: slant +1': 0.35, 'words: slant +2': -0.8, 'words: slant +3': -1.9}
+ZL scribe 3: z 2.87 p 0.6135 at signs+space: 6 down -3, sheets positive 0.75
+   next best [('signs+space: 6 down -3', 2.87), ('signs+space: slant -2', 2.35), ('signs+space: 1 down -7', 2.32), ('runs: 1 down +3', 2.21), ('runs: 3 down +6', 2.05)]
+   slants {'signs: slant -3': 0.63, 'signs: slant -2': -0.41, 'signs: slant -1': -0.56, 'signs: slant +0': -0.66, 'signs: slant +1': 1.33, 'signs: slant +2': -0.49, 'signs: slant +3': 0.3, 'words: slant -3': 0.42, 'words: slant -2': 0.6, 'words: slant -1': 0.05, 'words: slant +0': -0.25, 'words: slant +1': 0.65, 'words: slant +2': -0.3, 'words: slant +3': -1.54}
+IT scribe 3: z 3.04 p 0.4813 at signs: 5 down -4, sheets positive 0.88
+   next best [('signs: 5 down -4', 3.04), ('runs: 6 down -4', 2.79), ('runs: slant +2', 2.42), ('signs: 1 down +1', 2.39), ('signs+space: 5 down -5', 2.17)]
+   slants {'signs: slant -3': 0.42, 'signs: slant -2': 0.0, 'signs: slant -1': -0.56, 'signs: slant +0': -0.35, 'signs: slant +1': 0.92, 'signs: slant +2': -0.57, 'signs: slant +3': 0.69, 'words: slant -3': 0.98, 'words: slant -2': -0.23, 'words: slant -1': -0.45, 'words: slant +0': -0.74, 'words: slant +1': 0.04, 'words: slant +2': 0.64, 'words: slant +3': -2.09}
+ZL scribe 23: z 2.26 p 0.9950 at signs+space: 1 down +1, sheets positive 0.63
+   next best [('signs+space: 1 down +1', 2.26), ('signs: 5 down +6', 1.96), ('words: 3 down +3', 1.74), ('words: 1 down +0', 1.72), ('signs: 1 down +1', 1.69)]
+   slants {'signs: slant -3': 0.89, 'signs: slant -2': -0.57, 'signs: slant -1': -0.74, 'signs: slant +0': -0.9, 'signs: slant +1': 0.88, 'signs: slant +2': 0.88, 'signs: slant +3': 0.01, 'words: slant -3': -0.84, 'words: slant -2': 0.57, 'words: slant -1': 0.36, 'words: slant +0': 0.49, 'words: slant +1': 1.4, 'words: slant +2': -0.96, 'words: slant +3': -2.4}
+IT scribe 23: z 2.57 p 0.8953 at signs: 1 down +1, sheets positive 0.63
+   next best [('signs: 1 down +1', 2.57), ('words: 4 down +3', 2.56), ('signs+space: 3 down -3', 2.54), ('runs: 6 down -4', 2.22), ('signs: 5 down -4', 2.0)]
+   slants {'signs: slant -3': 0.81, 'signs: slant -2': -0.01, 'signs: slant -1': -0.27, 'signs: slant +0': -0.91, 'signs: slant +1': 0.55, 'signs: slant +2': 1.24, 'signs: slant +3': 0.29, 'words: slant -3': -0.16, 'words: slant -2': -0.12, 'words: slant -1': 0.24, 'words: slant +0': -0.29, 'words: slant +1': 0.5, 'words: slant +2': -0.37, 'words: slant +3': -2.42}

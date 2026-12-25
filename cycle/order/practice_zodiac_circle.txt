@@ -1,0 +1,12 @@
+true circle, share 1 median closing-up 0.32
+   beats 95% of [wander, any directions]: 75% of circles
+   beats 95% of [wander, two directions]: 15% of circles
+   beats 95% of [straight]: 100% of circles
+   beats 95% of [horseshoe (gradient bent by saturation)]: 13% of circles
+   beats 95% of [random]: 63% of circles
+true circle, share 0.5 median closing-up 0.16
+   beats 95% of [wander, any directions]: 55% of circles
+   beats 95% of [wander, two directions]: 1% of circles
+   beats 95% of [straight]: 100% of circles
+   beats 95% of [horseshoe (gradient bent by saturation)]: 1% of circles
+   beats 95% of [random]: 39% of circles

@@ -1,0 +1,4 @@
+ZL scribe 3 (first matched chance) matched  p all 0.0164 one-dist 0.0164 mixed 0.3607 | ratio all 1.04(+0.5) 1.08(+1.8) 1.04(+0.4) 1.07(+1.0) 1.11(+3.5) 1.04(+0.6) | mixed 1.04(+0.7) 1.04(+1.2) 0.97(-0.4) 1.06(+0.7) 1.04(+1.0) 0.91(-1.6) | unmatched neighbours per copy 0.2 [72s]
+IT scribe 3 (first matched chance) matched  p all 0.0820 one-dist 0.1148 mixed 0.2951 | ratio all 1.02(+0.4) 1.05(+1.1) 1.03(+0.3) 1.07(+1.1) 1.07(+2.3) 1.01(+0.2) | mixed 1.04(+1.0) 1.05(+1.4) 0.97(-0.3) 1.05(+0.8) 1.05(+1.2) 0.90(-1.6) | unmatched neighbours per copy 0.0 [178s]
+scribe 2 12 signs runs-as-one one-distance pairs 5541.0 chance 3986.0 top pages [('f75r', 1362, 794), ('f77r', 716, 427), ('f76r', 390, 186), ('f77v', 419, 259), ('f75v', 210, 81)] pages above 18 of 46
+scribe 3 9 signs runs-as-one one-distance pairs 27768.0 chance 23360.0 top pages [('f108r', 5389, 4177), ('f108v', 5778, 4585), ('f112r', 889, 560), ('f107v', 1487, 1166), ('f106v', 911, 649)] pages above 23 of 31

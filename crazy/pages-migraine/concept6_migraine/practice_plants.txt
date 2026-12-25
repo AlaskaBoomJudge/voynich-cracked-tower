@@ -1,0 +1,8 @@
+PLANT lines attacks, peak 10%                  n 12 | LINES p<=.02 0.17 p<=.002 0.00 mean z  1.03 | PAGES p<=.02 0.00 p<=.002 0.00 mean z -0.37 | nearby reuse 1.02
+PLANT lines attacks, peak 20%                  n 12 | LINES p<=.02 1.00 p<=.002 1.00 mean z  5.30 | PAGES p<=.02 0.00 p<=.002 0.00 mean z -0.47 | nearby reuse 1.02
+PLANT lines attacks, peak 30%                  n 12 | LINES p<=.02 1.00 p<=.002 1.00 mean z 11.51 | PAGES p<=.02 0.00 p<=.002 0.00 mean z -0.33 | nearby reuse 1.02
+PLANT lines attacks, peak 40%                  n 12 | LINES p<=.02 1.00 p<=.002 1.00 mean z 19.36 | PAGES p<=.02 0.00 p<=.002 0.00 mean z -0.26 | nearby reuse 1.02
+PLANT pages attacks, peak 10%                  n 12 | LINES p<=.02 0.00 p<=.002 0.00 mean z -0.14 | PAGES p<=.02 0.58 p<=.002 0.17 mean z  2.27 | nearby reuse 1.02
+PLANT pages attacks, peak 20%                  n 12 | LINES p<=.02 0.00 p<=.002 0.00 mean z -0.58 | PAGES p<=.02 1.00 p<=.002 0.83 mean z  3.34 | nearby reuse 1.02
+PLANT pages attacks, peak 30%                  n 12 | LINES p<=.02 0.00 p<=.002 0.00 mean z -0.13 | PAGES p<=.02 1.00 p<=.002 1.00 mean z  3.70 | nearby reuse 1.02
+PLANT pages attacks, peak 40%                  n 12 | LINES p<=.02 0.00 p<=.002 0.00 mean z -0.26 | PAGES p<=.02 1.00 p<=.002 1.00 mean z  3.74 | nearby reuse 1.02

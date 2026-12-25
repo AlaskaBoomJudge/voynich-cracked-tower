@@ -1,0 +1,8 @@
+ZL scribe all | pages 202 pairs 195 | types chosen in 9 sorts [5, 6, 6, 6, 8, 8, 8, 10, 13] | G p: middle 0.574, range 0.2034 to 0.946
+ZL scribe 1 | pages 112 pairs 100 | types chosen in 9 sorts [4, 4, 5, 6, 6, 6, 8, 8, 10] | G p: middle 0.473, range 0.0365 to 0.972
+ZL scribe 2 | pages 46 pairs 36 | types chosen in 9 sorts [2, 2, 2, 2, 3, 3, 3, 3, 3] | G p: middle 0.675, range 0.0015 to 1.000
+ZL scribe 3 | pages 31 pairs 26 | types chosen in 9 sorts [2, 2, 2, 3, 3, 5, 5, 5, 5] | G p: middle 0.769, range 0.3263 to 1.000
+IT scribe all | pages 201 pairs 194 | types chosen in 9 sorts [5, 6, 6, 8, 8, 10, 10, 10, 13] | G p: middle 0.163, range 0.0225 to 0.832
+IT scribe 1 | pages 112 pairs 100 | types chosen in 9 sorts [4, 4, 5, 5, 5, 5, 5, 6, 6] | G p: middle 0.560, range 0.1279 to 0.897
+IT scribe 2 | pages 46 pairs 37 | types chosen in 9 sorts [2, 2, 2, 3, 4, 5, 5, 5, 5] | G p: middle 0.525, range 0.2804 to 1.000
+IT scribe 3 | pages 31 pairs 26 | types chosen in 9 sorts [2, 2, 2, 3, 3, 3, 4, 4, 4] | G p: middle 0.873, range 0.0130 to 1.000

@@ -1,0 +1,8 @@
+ZL scribe 3: one-distance stretches of 9: 4175, of which touching a same or one-edit neighbour pair 1454 = 0.35
+ZL scribe 3: one-distance stretches of 12: 4101, of which touching a same or one-edit neighbour pair 1187 = 0.29
+counts same, one edit, same ending, same beginning: real [115 355 843 406] plain chance [ 96.8 343.8 797.6 362.2]
+ZL scribe 3                        matched  p all 0.0495 one-dist 0.0297 mixed 0.6337 | ratio all 1.01(+0.1) 1.04(+1.0) 1.03(+0.4) 1.03(+0.4) 1.08(+2.7) 1.03(+0.4) | mixed 1.05(+0.9) 1.03(+0.8) 0.96(-0.5) 1.03(+0.4) 1.04(+0.8) 0.90(-1.7) | unmatched neighbours per copy 3.0 [305s]
+ZL scribe 2: one-distance stretches of 9: 4154, of which touching a same or one-edit neighbour pair 1530 = 0.37
+ZL scribe 2: one-distance stretches of 12: 4320, of which touching a same or one-edit neighbour pair 1372 = 0.32
+counts same, one edit, same ending, same beginning: real [133 350 988 330] plain chance [121.3 334.2 894.8 315.8]
+ZL scribe 2                        matched  p all 0.0099 one-dist 0.0099 mixed 0.0792 | ratio all 0.96(-0.5) 1.02(+0.5) 1.25(+2.3) 0.94(-0.9) 1.06(+1.9) 1.25(+3.5) | mixed 1.05(+0.6) 1.13(+2.2) 1.21(+2.0) 1.13(+1.1) 0.99(-0.2) 1.04(+0.6) | unmatched neighbours per copy 4.0 [518s]

@@ -1,0 +1,7 @@
+selfcopy_1                                 c=0.26 burst=1.93 | words S=  27.9 (made  17.9) z=+1.6 p=0.050 | signs S=   0.1 (made   2.1) z=-0.6 p=0.485
+selfcopy_2                                 c=0.39 burst=2.97 | words S=  15.4 (made  15.9) z=-0.1 p=0.465 | signs S=   0.0 (made   2.5) z=-0.8 p=1.000
+naibbe                                     c=0.00 burst=0.94 | words S=  16.4 (made   9.6) z=+1.4 p=0.129 | signs S=   0.0 (made   0.5) z=-0.3 p=1.000
+seam_ZL_23_1                               c=0.03 burst=1.00 | words S=   9.4 (made   9.3) z=+0.0 p=0.446 | signs S=   1.8 (made   1.6) z=+0.1 p=0.347
+seam_ZL_23_2                               c=0.00 burst=0.98 | words S=   6.1 (made   7.9) z=-0.5 p=0.634 | signs S=   0.0 (made   1.1) z=-0.5 p=1.000
+seam_ZL_23_3                               c=0.00 burst=0.93 | words S=   7.7 (made   8.5) z=-0.2 p=0.564 | signs S=   3.1 (made   1.6) z=+0.5 p=0.218
+seam_ZL_23_4                               c=0.00 burst=0.93 | words S=   2.4 (made   7.8) z=-1.3 p=0.931 | signs S=   3.8 (made   1.6) z=+0.7 p=0.139

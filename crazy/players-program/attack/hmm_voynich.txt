@@ -1,0 +1,4 @@
+VOYNICH ZL 23                            gain  -11.23 q 0.89 | copies -12.35 sd 3.73 max -3.14 q 0.89 | z  +0.3 p 0.450 30s
+VOYNICH ZL 1                             gain  -47.41 q 0.98 | copies -37.69 sd 3.75 max -30.86 q 0.97 | z  -2.6 p 1.000 47s
+VOYNICH IT 23                            gain  -16.25 q 0.91 | copies -15.70 sd 2.53 max -9.53 q 0.90 | z  -0.2 p 0.550 47s
+VOYNICH IT 1                             gain  -31.87 q 0.97 | copies -37.43 sd 3.56 max -30.20 q 0.97 | z  +1.6 p 0.100 75s

@@ -1,0 +1,7 @@
+castilian_chirino_espejo_menor_dano_medi   c=0.20 burst=1.36 | words S=   9.7 (made  10.1) z=-0.1 p=0.426 | signs S=   2.4 (made   0.3) z=+5.1 p=0.016
+castilian_compendio_medicina_gomez_salam   c=0.39 burst=2.15 | words S=  20.7 (made  12.3) z=+1.6 p=0.115 | signs S=   3.9 (made   0.7) z=+3.6 p=0.016
+castilian_lapidario_alfonso_x.txt          c=0.16 burst=1.30 | words S=  13.6 (made   9.6) z=+1.1 p=0.180 | signs S=   0.0 (made   0.4) z=-0.6 p=1.000
+castilian_libros_saber_astronomia.txt      c=0.41 burst=2.38 | words S=  58.3 (made  11.1) z=+7.9 p=0.016 | signs S=  33.1 (made   0.9) z=+28.5 p=0.016
+castilian_lilio_medicina_gordonio.txt      c=0.50 burst=3.63 | words S=   9.4 (made  21.9) z=-1.5 p=0.951 | signs S=   0.4 (made   1.8) z=-0.8 p=0.787
+castilian_macer_herbolario_1518.txt        c=0.41 burst=2.34 | words S=  12.4 (made  15.2) z=-0.5 p=0.689 | signs S=   0.2 (made   0.8) z=-0.6 p=0.689
+castilian_macer_herbolario_ms.txt          c=0.12 burst=1.18 | words S=  13.7 (made   8.1) z=+1.5 p=0.131 | signs S=   0.0 (made   0.3) z=-0.7 p=1.000

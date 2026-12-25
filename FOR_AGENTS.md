@@ -83,6 +83,7 @@ The pattern in this table: the Voynich keeps landing beside text made from spell
 - **"Does one word family appear once per entry, like an amount in a recipe?"** The method missed slots planted in common Voynich word families. In 13 real recipe books, amounts were not clearly one per entry either.
 - **Matching the Voynich's word map to a known language without a dictionary.** It works between books in the same language, but gives only a weak signal between different languages, even for real books. The Voynich gave no usable match. A failure here says little. ([guides](guides/MATCH_FINDINGS.md))
 - **Strict letter tables, name permutations, wheels turned in fixed order, and clean Hebrew- or Greek-style numbers.** All fit poorly. Wheels used by feel stay open, but a plain letter chain explains as much. ([kabbalah](kabbalah/FINDINGS.md))
+- **Eight odd ideas:** weaving patterns, two writers taking turns, deliberately missing words, counted totals, migraine-like spells, tunes, and bracket-like programs show no sign; "each page is one letter" could not be tested reliably. ([crazy](crazy/FINDINGS.md))
 - **Skipping filler words by a simple rule.** None of the rules we listed (134, of which 87 could be scored in every text) raised word order by half in all three scribes. This is blind if the real words have four or more spellings each. ([fillers](fillers/FINDINGS.md))
 
 ## D. Tests we have not run
@@ -101,6 +102,7 @@ Not found in earlier work, or only partly done. Full list with what would kill e
 2. Always include a meaningless rival that has the joining habit. Plain shuffled text is too easy to beat.
 3. Hold out whole sheets, not pages. The two halves of a sheet share habits.
 4. Say what your test could not have seen.
-5. Give the result to someone whose job is to break it, and publish their wording instead of yours.
+5. Beware of shuffles that move words, even within five lines. They break up the likeness between neighbours and can create false hits. It gave us a false tune.
+6. Give the result to someone whose job is to break it, and publish their wording instead of yours.
 
 **Found a mistake, or an earlier source? Please open an issue.**

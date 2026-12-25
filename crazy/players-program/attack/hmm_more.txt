@@ -1,0 +1,6 @@
+plant 23 random halves carry quarter lapse gain  +39.17 q 0.86 | copies -28.15 sd 1.76 max -24.52 q 0.94 | z +38.2 p 0.050 113s
+plant 1 random halves carry quarter lapse gain   -2.10 q 0.92 | copies -39.38 sd 3.38 max -30.54 q 0.97 | z +11.0 p 0.050 77s
+fake 23 no 1                             gain  -24.20 q 0.93 | copies -23.48 sd 3.99 max -16.39 q 0.92 | z  -0.2 p 0.600 72s
+selfcopy 1                               gain  -24.09 q 0.94 | copies -25.43 sd 1.61 max -21.43 q 0.94 | z  +0.8 p 0.200 87s
+latin prose                              gain  +17.54 q 0.85 | copies -23.18 sd 2.60 max -17.19 q 0.92 | z +15.7 p 0.050 86s
+german prose                             gain  +17.92 q 0.86 | copies -27.60 sd 2.53 max -23.82 q 0.93 | z +18.0 p 0.050 87s

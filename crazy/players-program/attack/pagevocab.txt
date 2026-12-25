@@ -1,0 +1,12 @@
+own page words, 23, lapse 0.1, restart True: flip test z +15.1 p 0.001
+own page words, 23, lapse 0.1, restart False: flip test z -1.1 p 0.867
+  same, hidden-turn model                gain  +29.41 q 0.94 | copies -28.77 sd 2.52 max -24.23 q 0.94 | z +23.1 p 0.050 79s
+own page words, 23, lapse 0.25, restart True: flip test z +0.6 p 0.266
+own page words, 23, lapse 0.25, restart False: flip test z -0.1 p 0.515
+  same, hidden-turn model                gain  -21.57 q 0.93 | copies -28.94 sd 1.90 max -26.19 q 0.95 | z  +3.9 p 0.050 62s
+own page words, 1, lapse 0.1, restart True: flip test z +7.5 p 0.001
+own page words, 1, lapse 0.1, restart False: flip test z +3.1 p 0.006
+  same, hidden-turn model                gain   -8.91 q 0.96 | copies -38.58 sd 3.61 max -32.88 q 0.97 | z  +8.2 p 0.050 74s
+own page words, 1, lapse 0.25, restart True: flip test z -0.6 p 0.682
+own page words, 1, lapse 0.25, restart False: flip test z +0.4 p 0.304
+  same, hidden-turn model                gain  -39.79 q 0.98 | copies -37.86 sd 2.67 max -32.51 q 0.97 | z  -0.7 p 0.750 59s

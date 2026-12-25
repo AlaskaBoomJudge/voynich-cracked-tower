@@ -1,0 +1,10 @@
+Voynich ZL scribe 3 (28 pages)             c=0.34 burst=2.38 | words S=  22.7 (made  19.1) z=+0.5 p=0.283 | signs S=  10.5 (made   5.1) z=+1.3 p=0.104
+  items with most gain: dain 5.8 (13 empty, 11.5 expected), al 3.8 (6 empty, 5.3 expected), okain 2.5 (9 empty, 7.5 expected), oteey 2.3 (8 empty, 5.1 expected), otaiin 2.0 (9 empty, 8.2 expected), lCedy 1.3 (10 empty, 9.4 expected)
+  sharpest holes: al on f103r (0.0128), qokaiin on f108v (0.0143), Ceey on f111r (0.0176), okaiin on f111r (0.0261), daiin on f115v (0.0372), daiin on f112r (0.0398)
+  items with most gain: Ca 4.9 (4 empty, 2.8 expected), lo 4.3 (6 empty, 3.3 expected), sa 0.8 (4 empty, 2.9 expected), ea 0.5 (8 empty, 6.8 expected), o 0.0 (0 empty, 0.0 expected), e 0.0 (0 empty, 0.0 expected)
+  sharpest holes: lo on f105r (0.0155), lo on f114v (0.0159), sa on f114v (0.0159), Ca on f105v (0.0193), Ca on f105r (0.0230), ky on f95v1 (0.0327)
+Voynich IT scribe 3 (28 pages)             c=0.33 burst=2.39 | words S=  14.9 (made  18.9) z=-0.6 p=0.723 | signs S=  12.0 (made   4.7) z=+1.8 p=0.068
+  items with most gain: dain 2.2 (12 empty, 10.7 expected), otaiin 2.2 (10 empty, 10.0 expected), al 2.2 (6 empty, 5.2 expected), okain 1.2 (8 empty, 6.9 expected), daiin 1.1 (2 empty, 2.0 expected), oteey 1.0 (9 empty, 6.3 expected)
+  sharpest holes: al on f103r (0.0082), qokaiin on f108v (0.0151), Ceey on f111r (0.0183), daiin on f115v (0.0393), daiin on f112r (0.0405), Cey on f113v (0.0508)
+  items with most gain: lo 6.7 (6 empty, 3.8 expected), Ca 3.7 (4 empty, 2.7 expected), sa 1.5 (4 empty, 2.8 expected), o 0.0 (0 empty, 0.0 expected), d 0.0 (0 empty, 0.0 expected), e 0.0 (0 empty, 0.0 expected)
+  sharpest holes: sa on f114v (0.0115), lo on f105r (0.0163), lo on f114v (0.0175), Ca on f105v (0.0206), Ca on f105r (0.0240), ky on f95v1 (0.0318)
