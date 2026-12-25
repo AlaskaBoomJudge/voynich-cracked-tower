@@ -1,0 +1,77 @@
+{
+ "verdict": "holds with limits",
+ "claims": [
+  {
+   "claim": "Whole sheets stay apart, and early stopping is harmless",
+   "result": "Holds",
+   "why": "50 sheets, none split over groups; all 8 copies rated exactly their own hidden group. No line of 4+ words and no run of 5 words stands on two pages. The stopping group is never the rated group. The recipe was chosen using groups 1 and 4, but the gain over the chain there (10.0 and 11.5%) is like the other groups (9.5 to 12.0%)."
+  },
+  {
+   "claim": "Each word's color is stable",
+   "result": "Holds, with a warning about the darkest words",
+   "why": "Another seed of the same recipe (groups 0 and 3 only, last words of lines left out): word link 0.97 to 0.98, 82 to 84% of the top 5% shared, pages 0.99. Words read the same in IT2a: link 0.997. But IT2a has the same word for only 56% of the most surprising 5% of words, against 89% of the others (spacing differences included)."
+  },
+  {
+   "claim": "The map shows something beyond word frequency or a letter chain",
+   "result": "Only a little",
+   "why": "A two-sign chain gives nearly the same map: link 0.87 for words, 0.91 for pages. Chains of orders 1 to 4 explain 77% of the color differences, word counts alone 29%. The AI needs 1.84 bits per sign against 2.06 for the best chain, about 11% better. With only 12 signs of memory the map is already 0.92 to 0.94 the same."
+  },
+  {
+   "claim": "The planted-word check is fair",
+   "result": "Fair in outline, but the high scores are not the AI's merit",
+   "why": "Recounted against the true word in the same spot, AI / chain: random letters 99/99%, scrambled 100/99, one letter changed 97/96, look-alike slip 87/85, other style 72/57, same style 62/53, same scribe and kind of page 60/53, slip that makes another known word 57/47. With a top 5% cut-off, look-alike slips are caught only 30% of the time."
+  },
+  {
+   "claim": "Calm bathing pages and wild plant pages are only a matter of training amount",
+   "result": "No, the difference is real",
+   "why": "Chain trained on 10,000 signs of the same kind: bathing 1.80, scribe 1 plants 2.27 bits per sign. On 28,000 signs of each: 1.83 against 2.31. New AI copies trained on about 20,000 signs of each (three groups): gaps 0.41, 0.61, 0.50, against 0.39, 0.60, 0.47 in the published copies. Bathing repeats more: 767 different words in 2,500 against 1,074. Subject, scribe and style cannot be separated; style B plant pages sit between."
+  },
+  {
+   "claim": "The color scale is fair to short words",
+   "result": "Fails",
+   "why": "One-sign words average 3.5 bits per sign, five-sign words 1.7. Words of 1 or 2 signs are 12% of all words but 51% of the darkest boxes. A quarter of the darkest boxes are common words such as o, s, y, r, l."
+  },
+  {
+   "claim": "Clue 1: words run together at line ends",
+   "result": "Holds as a count; the dull cause gained support",
+   "why": "y or n inside the last word: ZL 155 against 38 expected (4.1 times, 2.9 to 5.4), IT2a 124 against 32 (3.8), RF1b 178 against 50 (3.6; not an independent witness). Seen with scribes 1, 2 and 3. After y or n, ZL doubts the space before a one-sign last word in 34% of cases, mid-line 6%, so short last words look squeezed. Two real books, by a looser rule, also lean this way (1.9 times each, Voynich 3.5; the sizes are not comparable). Signs added on purpose are not excluded."
+  },
+  {
+   "claim": "Clue 2: last words of lines are different words",
+   "result": "Holds",
+   "why": "Final m 15.5% against 0.8%. Five-sign words without m found on no other sheet: 25% of last words, 11% of middle words. Of the extra, m explains 31%, inner y or n 17%, other 52%. First words are raised too (18%), so it is a habit of line edges, not only of ends."
+  },
+  {
+   "claim": "Clue 3: five pages change spelling in a run of lines",
+   "result": "Holds for f76v and f81v; depends on the measure for the other three",
+   "why": "With my own sign count all five pass after correction (.021 each, the smallest my shuffles can give), and so do f78r and f108r. With word starts and ends f76v and f81v pass (.021), f116r just misses (.063), f107r has .21 and f86v3 .81."
+  },
+  {
+   "claim": "Clue 4: the more surprising a sign, the more the readings disagree",
+   "result": "Holds, but a simple chain does nearly as well",
+   "why": "IT2a differs at 0.5% of the least and 9.1% of the most surprising signs; RF1b 0.2 to 8.4%. Picking a disputed sign over a random one: AI 68%, chain 65% (RF1b 70 and 68%). The 45% preference for IT2a's sign was not recounted."
+  },
+  {
+   "claim": "Clue 5: the most surprising plant pages have few words ending in n",
+   "result": "Counts hold; the link is nearly all arithmetic",
+   "why": "f27v has none in all three readings. The link between page surprise and the share of -n words is -0.49, but only -0.07 when just the page's other words are scored (digger: -0.27 after his corrections)."
+  },
+  {
+   "claim": "Clue 6: surprising words sit side by side more than chance",
+   "result": "Not confirmed",
+   "why": "Middle words shuffled inside the line: +0.013, z 1.6. With length, word count and chain taken out: 0.001, z 0.1."
+  }
+ ],
+ "safe_wording": "The map shows how unusual each word's spelling is, judged by a small AI that never studied that sheet. A simple letter chain gives nearly the same map (link 0.87); the AI predicts about 11% better, partly because it remembers the page so far. Red does not mean error, secret or foreign text. About half of the darkest boxes are words of one or two signs, and 44% of the most surprising words are read or spaced differently in the second reading. Bathing pages really are more predictable than scribe 1's plant pages, also at equal training size. At line ends, a y or n stands inside the last word about four times as often as in middle words of the same length. Tight spacing before short last words is the likely cause, but this was not measured on the photos.",
+ "untested": [
+  "Gaps at line ends on the photos: tight spacing or signs really added",
+  "Other training seeds for groups 1, 2 and 4 to 7 (no _s2 or _s3 copies existed yet)",
+  "A copy trained on the IT2a reading; only IT2a's text was rated, by the copies taught on ZL",
+  "Whether bathing pages are calm because of subject, scribe or style",
+  "The claim that Jackdaw prefers IT2a's sign in 45% of disagreements",
+  "The digger's comparison of page changes with the Latin herbal, the self-copying program and the Naibbe cipher",
+  "The spacing rules of the transcribers of the two real books, whose lines also end in broken words",
+  "Earlier literature on run-together words at line ends"
+ ],
+ "picture_fixes": "1) surprise_map.png: replace 'every word in the book' with 'every word of running text'; labels and ring text are not shown. 2) close_f77v.png: 'The most predictable page in the book' is too strong. f77v and f77r tie at 1.58; f77r wins when every sign counts equally (1.43 against 1.51) and in IT2a. Write 'One of the most predictable pages'. 'The biggest shock is rohr' is correct. 3) All three: color each word by its rank among words of the same length, or gray out words of 1 or 2 signs, because short words are dark by construction. 4) Add a line: 'Red = rare spelling, not a mistake or a message. A simple letter chain gives nearly the same map.' Full report: PROJECT\\tinyai\\attack\\REPORT.md"
+}

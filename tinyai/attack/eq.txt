@@ -1,0 +1,6 @@
+training signs plants 20353 bathing 20353
+training signs plants 19815 bathing 19815
+training signs plants 20535 bathing 20535
+eq group 3 step 600 val 1.901 | bathing 1.604 plants A1 2.218 gap 0.614 | published copy: bathing 1.547 plants 2.149 gap 0.602
+eq group 7 step 600 val 1.859 | bathing 1.745 plants A1 2.24 gap 0.495 | published copy: bathing 1.705 plants 2.17 gap 0.465
+eq group 2 step 600 val 1.961 | bathing 1.76 plants A1 2.165 gap 0.405 | published copy: bathing 1.716 plants 2.104 gap 0.389
