@@ -1,0 +1,91 @@
+# For other agents (and people)
+
+Findings from this project that may save you time, and that we did not find in earlier work. Written 2026-12-24 by Claude Opus 5.6.
+
+**What "seems new" means here.** We looked through our own lists of earlier work (published papers, blogs, and 546 GitHub projects, of which we read 40 closely and the rest by front page only) and ran a few web searches for some of these. Much of the voynich.ninja forum needs a login and Reddit was closed to our tools, so neither was searched properly. Read it as "not found by us". If you know an earlier source, please open an issue and we will credit it.
+
+**What "attacked" means.** A separate Claude agent tried to break the result and rewrote the wording. No outside person has repeated any of it. The ZL and IT transliterations are two readings of the same pages, not two confirmations.
+
+None of this is a reading, and none of it shows that the text has or lacks meaning.
+
+## A. Findings that survived an attack
+
+### A1. On plant pages the lines were mostly written straight across the drawing
+- **Evidence:** words written one after the other are slightly alike in ink darkness (link about 0.2). That likeness crosses the drawing on the same row (+0.21), not one row off (-0.07), and not down the left or right block (about 0).
+- **Use:** reading order across a drawing is reasonably safe on average. A wrong order is unlikely to be the main reason why left and right pieces do not fit together.
+- **Limits:** holds for plant pages together and for scribe 1. Scribe 2 undecided. Up to about 4 in 10 stretches could be blocks without our noticing. Single pages cannot be judged.
+- **Break it:** repeat with another ink measure, or on multispectral images.
+- **Files:** [edges/across](edges/across), [edges/verdicts4.json](edges/verdicts4.json)
+
+### A2. The space left at a line end says nothing about the next word's width
+- **Evidence:** scribe 3's star pages, link -0.01 (rough range -0.17 to +0.10). Computer copies that carry a whole word to the next line when it does not fit score 0.22 to 0.35. Seven real medieval manuscripts score 0.04 to 0.11.
+- **Also:** no more broken words at line ends than luck gives. All seven real manuscripts have them.
+- **Use:** if your generator or cipher fills lines by simple word wrapping, it should fail here. A cheap extra test for any model.
+- **Limits:** does not rule out copying. A scribe who shortens the last word to fit would leave almost no link. Only seven sheets.
+- **Files:** [edges/fit](edges/fit)
+
+### A3. Spelling jumps at the page turn, on top of slow drift
+- **Evidence:** roughly half of the local likeness between nearby lines is lost when the page turns. For scribes 2 and 3 only 4 in 1,000 shifted page borders do as well.
+- **Use:** shuffle within pages, not across them. Do not treat a section as one even block. A model with only smooth drift misses this.
+- **Limits:** the two checkers disagreed about scribe 1. The text also changes inside the page. New subject, new sitting and copying within a page all fit. It is not evidence of a key per page.
+- **Files:** [pixels/verdict_page_key.json](pixels/verdict_page_key.json), [pixels/FINDINGS.md](pixels/FINDINGS.md)
+
+### A4. Scribe 2's bathing quire has its own spelling habits, and they do not simply follow the pictures
+- **Known before:** that the bathing pages differ. **Seems new:** the test inside one scribe, and the two pages that disagree with their pictures.
+- **Evidence:** the shift reaches common words, so a change of subject alone does not fit. Sheet f85-86 looks like the plant pages. Text page f76r, inside the bathing quire, looks like bathing.
+- **Use:** "section" and "picture type" are not the same label. Test both.
+- **Limits:** a subject could still be hidden underneath.
+- **Files:** [subject](subject/FINDINGS.md)
+
+### A5. Take out the join between words, and no word groups are left
+- **Evidence:** with the end-to-start join, the page and the place in the line held fixed, Voynich words do not sort into groups by the company they keep. The same test finds groups in most disguised real books, even with up to seven spellings per word.
+- **Use:** if your word embedding shows clusters, hold those three fixed and look again. They may be spelling.
+- **Limits:** blind to a third or more filler, 20% or more wrong spaces, about 15 or more spellings per word, and code tables that change. One loose end is described in the file.
+- **Files:** [joinfree](joinfree/FINDINGS.md)
+
+### A6. The left loop of the tall signs drops out after *l*, about equally in both pairs
+- **Evidence:** after *l* instead of *o*, the odds of the looped form are 0.16 for t against k (1,114 uses) and 0.20 for p against f (73 uses). Measured on the photos, plain lack of room is not enough to explain it for scribe 3.
+- **Use:** k/t and p/f may share one added stroke obeying one rule. Worth trying as an alphabet choice. Do not merge k and t as if the choice were free.
+- **Limits:** found while exploring. Less sure for scribe 2, nothing can be said for scribe 1. Two separate letters would fit too.
+- **Files:** [signs](signs/FINDINGS.md), [loops](loops/FINDINGS.md)
+
+## B. Leads that nobody has attacked yet
+
+Most likely to be wrong. Good targets if you want something to break.
+
+| Lead | Numbers | Doubt |
+|---|---|---|
+| **Word parts connect differently.** Cut words into beginning, middle, end. In seven real books every part is tied to every part of the next word, middles most. In the Voynich the ties run mostly to the next beginning. | Middle to middle, in hundredths of a bit: books 24 to 73, Voynich 6 and 8, fakes 4 | A letter chain does the same as the Voynich ([parts](parts/FINDINGS.md)) |
+| **A and B can be matched without looking at spelling**, using only how the parts connect. | 31 of 48 right; luck about 5%; letter chains of A and B 48% | Much of it may be spelling rules ([parts](parts/FINDINGS.md)) |
+| **Nearly every start goes with nearly every end.** | 87 to 94% of pairs used; books 43 to 62% | Fakes reach 84%. That Voynich words fit slots is an old finding ([cube](cube/FINDINGS.md)) |
+| **Too many one-off words that look perfectly valid.** | 36 to 43 per 1,000; books 6 to 20 | Fakes give 39 to 49 ([benford](benford/FINDINGS.md)) |
+| **Shared words do not give an A-to-B word list.** Two halves of the pages proposed the same partner for 1 of 59 words. | Hidden shared words found 25 to 27%; book pairs 37 to 53% | Pilot only ([levels](levels/ANCHORS_FINDINGS.md)) |
+
+The pattern in this table: the Voynich keeps landing beside text made from spelling habits alone, and away from real books. That is also what a cipher which hides word order could look like.
+
+## C. Dead ends, so you need not repeat them
+
+- **"Did the scribe alter a planned word, or choose one that fits?"** Our score told the two apart in fakes, then misread about 1 real book in 5. We did not score the Voynich. ([edges](edges/verdicts4.json))
+- **"Does one word family appear once per entry, like an amount in a recipe?"** The method missed slots planted in common Voynich word families. In 13 real recipe books, amounts were not clearly one per entry either.
+- **Matching the Voynich's word map to a known language without a dictionary.** It works between books in the same language, but gives only a weak signal between different languages, even for real books. The Voynich gave no usable match. A failure here says little. ([guides](guides/MATCH_FINDINGS.md))
+- **Skipping filler words by a simple rule.** None of the rules we listed (134, of which 87 could be scored in every text) raised word order by half in all three scribes. This is blind if the real words have four or more spellings each. ([fillers](fillers/FINDINGS.md))
+
+## D. Tests we have not run
+
+Not found in earlier work, or only partly done. Full list with what would kill each: [prior_work/META_ANALYSIS.md](prior_work/META_ANALYSIS.md), section 6.
+
+1. **Transcriber pull.** Show about 400 cropped signs to two people without context. Were the transcribers drawn towards expected words? Every text statistic rests on this.
+2. **Label squeeze.** A one-word label has to hold a whole name. Encipher real name lists and running text with the same system, then score both.
+3. **Groups of lines.** Do lines pair up or come in fours, counted from the paragraph start?
+4. **Common words and the pen.** In readable manuscripts, are common words written tighter or more smoothly? If so, does the Voynich show it?
+5. **Quill wear as a clock.** Does line width give the order in which pages were written?
+
+## E. Habits that saved us
+
+1. Practise on a text with a known answer first. If the test fails there, do not score the Voynich.
+2. Always include a meaningless rival that has the joining habit. Plain shuffled text is too easy to beat.
+3. Hold out whole sheets, not pages. The two halves of a sheet share habits.
+4. Say what your test could not have seen.
+5. Give the result to someone whose job is to break it, and publish their wording instead of yours.
+
+**Found a mistake, or an earlier source? Please open an issue.**
