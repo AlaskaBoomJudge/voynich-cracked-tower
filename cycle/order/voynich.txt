@@ -1,0 +1,42 @@
+
+===== ZL
+PAGES 179 looks 772 family p 0.4959 
+   own/12/smooth/2 z 3.9 (alone p 0.004); own/12/smooth/all z 3.4 (alone p 0.004); leaf/3/same/1 z 3.1 (alone p 0.014); leaf/3/smooth/1 z 3.1 (alone p 0.014); own/17/smooth/1 z 2.9 (alone p 0.012); leaf/3/same/all z 2.8 (alone p 0.014); leaf/3/smooth/all z 2.8 (alone p 0.014); own/11/smooth/all z 2.6 (alone p 0.015); pos/15/smooth/2 z 2.4 (alone p 0.024); leaf/6/same/1 z 2.4 (alone p 0.022)
+   steps asked about, pages in book order, all scribes: T7 same z 0.2; T7 smooth z -1.4; T12 same z 1.0; T12 smooth z 0.2; T28 same z -0.7; T28 smooth z -1.3; T29 same z -0.1; T29 smooth z -1.1; T30 same z 0.5; T30 smooth z -0.5
+   without quire A family p 0.625 largest ('own', 17, 'smooth', '1')
+   without quire B family p 0.571 largest ('own', 12, 'smooth', '2')
+   without quire C family p 0.475 largest ('own', 12, 'smooth', '2')
+   without quire D family p 0.487 largest ('pos', 15, 'smooth', '2')
+   without quire E family p 0.341 largest ('own', 13, 'smooth', '2')
+   without quire F family p 0.900 largest ('own', 4, 'same', '3')
+   without quire G family p 0.625 largest ('pos', 13, 'smooth', '2')
+   without quire M family p 0.758 largest ('own', 4, 'smooth', '3')
+   without quire N family p 0.938 largest ('own', 17, 'smooth', '1')
+   without quire O family p 0.637 largest ('own', 12, 'smooth', '2')
+   without quire Q family p 0.363 largest ('own', 12, 'smooth', '2')
+   without quire S family p 0.559 largest ('own', 12, 'smooth', 'all')
+   without quire T family p 0.178 largest ('own', 12, 'smooth', '2')
+STAR LIST 285 paragraphs, family p 0.4826 
+   30/same z 1.4 (alone p 0.081); 7/same z 0.6 (alone p 0.270); 30/smooth z 0.4 (alone p 0.317); 7/block z 0.2 (alone p 0.373); 12/same z -0.3 (alone p 0.589); 30/block z -0.4 (alone p 0.584); 7/smooth z -0.4 (alone p 0.630); 12/smooth z -0.4 (alone p 0.649); 12/block z -0.7 (alone p 0.756)
+ZODIAC element, mode, day/night: family p 0.8793 {'labels element': np.float64(0.1), 'labels mode': np.float64(-0.9), 'labels day/night': np.float64(0.1), 'circles element': np.float64(0.2), 'circles mode': np.float64(-0.2), 'circles day/night': np.float64(0.4)}
+
+===== IT
+PAGES 177 looks 764 family p 0.5884 
+   own/12/smooth/2 z 3.6 (alone p 0.008); leaf/3/same/1 z 3.2 (alone p 0.010); leaf/3/smooth/1 z 3.2 (alone p 0.010); leaf/3/same/all z 3.0 (alone p 0.011); leaf/3/smooth/all z 3.0 (alone p 0.011); own/12/smooth/all z 3.0 (alone p 0.007); own/11/smooth/all z 2.8 (alone p 0.012); leaf/6/same/1 z 2.8 (alone p 0.012); leaf/6/same/all z 2.7 (alone p 0.014); own/11/smooth/3 z 2.6 (alone p 0.019)
+   steps asked about, pages in book order, all scribes: T7 same z 0.1; T7 smooth z -1.2; T12 same z 1.6; T12 smooth z 0.6; T28 same z -0.5; T28 smooth z -1.2; T29 same z -0.3; T29 smooth z -0.8; T30 same z 1.2; T30 smooth z -0.2
+   without quire A family p 0.595 largest ('own', 12, 'smooth', '2')
+   without quire B family p 0.671 largest ('own', 12, 'smooth', '2')
+   without quire C family p 0.447 largest ('own', 12, 'smooth', '2')
+   without quire D family p 0.731 largest ('pos', 15, 'smooth', '2')
+   without quire E family p 0.509 largest ('own', 13, 'smooth', '2')
+   without quire F family p 0.665 largest ('leaf', 3, 'same', '1')
+   without quire G family p 0.601 largest ('pos', 13, 'smooth', '2')
+   without quire M family p 0.631 largest ('pos', 5, 'smooth', '2')
+   without quire N family p 0.836 largest ('leaf', 3, 'same', '1')
+   without quire O family p 0.627 largest ('own', 12, 'smooth', '2')
+   without quire Q family p 0.525 largest ('own', 12, 'smooth', '2')
+   without quire S family p 0.475 largest ('leaf', 3, 'same', '1')
+   without quire T family p 0.513 largest ('own', 12, 'smooth', '2')
+STAR LIST 284 paragraphs, family p 0.4386 
+   30/same z 1.5 (alone p 0.067); 30/smooth z 1.1 (alone p 0.133); 12/smooth z 0.8 (alone p 0.190); 7/block z 0.7 (alone p 0.213); 12/same z 0.3 (alone p 0.369); 30/block z -0.2 (alone p 0.535); 12/block z -0.5 (alone p 0.662); 7/same z -1.7 (alone p 0.961); 7/smooth z -2.1 (alone p 0.992)
+ZODIAC element, mode, day/night: family p 0.9350 {'labels element': np.float64(-0.2), 'labels mode': np.float64(-0.4), 'labels day/night': np.float64(-0.2), 'circles element': np.float64(0.2), 'circles mode': np.float64(-0.1), 'circles day/night': np.float64(0.1)}

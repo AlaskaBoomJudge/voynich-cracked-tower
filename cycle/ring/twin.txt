@@ -1,0 +1,10 @@
+ZL Counter({'H': 88, 'P': 16, 'T': 1})
+ as is 0.75  picture kind removed 0.61
+ plant pages only 0.67
+ share of all page difference carried by the 10 most unusual pages 22% ['f27v', 'f99v', 'f18v', 'f14v', 'f13r', 'f24v', 'f51r', 'f44r', 'f102v2', 'f54v']
+ twin has the same picture kind: 87%, by chance 70%
+IT Counter({'H': 87, 'P': 16, 'T': 1})
+ as is 0.68  picture kind removed 0.55
+ plant pages only 0.67
+ share of all page difference carried by the 10 most unusual pages 22% ['f27v', 'f18v', 'f99v', 'f14v', 'f51r', 'f44r', 'f102v2', 'f102r2', 'f54v', 'f102v1']
+ twin has the same picture kind: 86%, by chance 70%

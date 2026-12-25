@@ -25,3 +25,15 @@ Written 2026-12-24, before practice and before any Voynich shape was looked at. 
 - The 400 fakes (b) are only run for a group and test that passes (a); a score below the mark is a "no" already.
 - Added group: scribes 2+3 in HALF pages (upper and lower lines apart), with its own practice. 12 looks, so 0.004 each. Scribe 1 half pages are too short (about 25 words).
 - Added after-check: the same wheels put into the REAL pages (each page's own words redrawn with a tilt), to see that the real pages' own shape does not hide a wheel.
+
+## Outcome of practice, fixed before the Voynich run (practice_summary.txt)
+- **Ring test: passed** for scribe 1, scribes 2+3, 2+3 half pages, all pages; barely for scribe 2 alone; **blind for scribe 3 alone** (28 pages). No-cycle texts almost never score above 0 (0 to 3%). Marks = largest no-cycle score (marks.json).
+- **Returning settings: weak.** No-cycle texts often score above 0 (up to 55%), so marks had to go up, as the protocol allows. It still finds unrelated settings when they make up 90% of page differences, not at 70% or less (scribe 1: 7 settings from 70%). **Blind for scribes 2 alone and 3 alone.**
+- Number of settings is only a rough guess (off by up to 3; capped at 10).
+- Scribe 3 (both tests) and scribe 2 (returning settings) are printed without a verdict.
+- Not a full stop on running two practice jobs: the half-page run overlapped the main one for some minutes (6 processes, over the limit of 3); results do not depend on it.
+
+## After the Voynich run (logged 2026-12-24)
+- Nothing passed (a), so the 400 fakes (b) were not run.
+- The planned after-check, wheels put into real pages by redrawing each page's own words, **found almost none** (1 of 96), even at 70%. That way of planting doubles the counting noise and adds the wheel on top of the full real differences, so its shares are not the practice's shares.
+- Added after seeing that: a second way. Pages keep the real page-to-page differences as measured (with their real shape), shrunk to make room for the wheel, total held at the Voynich's own. Same shares as in practice. Reported whatever it shows. 0% is included to see what the real shape gives by itself.

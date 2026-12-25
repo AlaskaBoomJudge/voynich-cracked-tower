@@ -1,0 +1,27 @@
+('1A', 0.7, 'u', 7) 12 ring 0% states 92% either 92%
+('1A', 0.7, 'w', 12) 12 ring 92% states 0% either 92%
+('1A', 0.9, 'u', 7) 12 ring 0% states 92% either 92%
+('1A', 0.9, 'w', 12) 12 ring 92% states 0% either 92%
+('23B', 0.7, 'u', 7) 12 ring 0% states 25% either 25%
+('23B', 0.7, 'w', 12) 12 ring 67% states 0% either 67%
+('23B', 0.9, 'u', 7) 12 ring 0% states 92% either 92%
+('23B', 0.9, 'w', 12) 12 ring 83% states 0% either 83%
+('all', 0.7, 'u', 7) 8 ring 0% states 25% either 25%
+('all', 0.7, 'w', 12) 8 ring 75% states 0% either 75%
+('all', 0.9, 'u', 7) 8 ring 0% states 62% either 62%
+('all', 0.9, 'w', 12) 8 ring 100% states 0% either 100%
+ring only, middle of 5 splits, at the study's marks
+('1A', 0, 'real') found 0%, scores above the Voynich 0%
+('1A', 0, 'sheet') found 0%, scores above the Voynich 4%
+('1A', 0, 'page') found 0%, scores above the Voynich 17%
+('1A', 0.5, 'sheet') found 71%, scores above the Voynich 92%
+('1A', 0.7, 'sheet') found 75%, scores above the Voynich 96%
+('1A', 0.5, 'real') found 42%, scores above the Voynich 96%
+('1A', 0.7, 'real') found 71%, scores above the Voynich 100%
+('23B', 0, 'real') found 0%, scores above the Voynich 0%
+('23B', 0, 'sheet') found 4%, scores above the Voynich 4%
+('23B', 0, 'page') found 0%, scores above the Voynich 4%
+('23B', 0.5, 'sheet') found 58%, scores above the Voynich 100%
+('23B', 0.7, 'sheet') found 54%, scores above the Voynich 96%
+('23B', 0.5, 'real') found 29%, scores above the Voynich 88%
+('23B', 0.7, 'real') found 79%, scores above the Voynich 100%

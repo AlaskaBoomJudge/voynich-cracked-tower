@@ -1,0 +1,12 @@
+ZL {'A': 12, 'B': 14, 'C': 16, 'D': 10, 'E': 7, 'F': 8, 'G': 12, 'O': 6, 'Q': 3}
+ twin 0.60 vs sheet 50%, page 20%, slow drift 30% 0.44 [0.32,0.55] p(high) 0.007
+ twin 0.60 vs sheet 35%, page 15%, drift 50% 0.42 [0.31,0.56] p(high) 0.020
+ twin 0.60 vs drift 70%, page 30% 0.46 [0.34,0.58] p(high) 0.033
+ leave one quire out [('A', np.float64(0.62)), ('B', np.float64(0.58)), ('C', np.float64(0.62)), ('D', np.float64(0.63)), ('E', np.float64(0.57)), ('F', np.float64(0.59)), ('G', np.float64(0.51)), ('O', np.float64(0.62)), ('Q', np.float64(0.61))]
+ without 8 most unusual pages 0.64
+IT {'A': 12, 'B': 12, 'C': 16, 'D': 10, 'E': 7, 'F': 8, 'G': 12, 'O': 6, 'Q': 4}
+ twin 0.68 vs sheet 50%, page 20%, slow drift 30% 0.42 [0.32,0.55] p(high) 0.003
+ twin 0.68 vs sheet 35%, page 15%, drift 50% 0.43 [0.29,0.57] p(high) 0.003
+ twin 0.68 vs drift 70%, page 30% 0.46 [0.35,0.60] p(high) 0.003
+ leave one quire out [('A', np.float64(0.55)), ('B', np.float64(0.64)), ('C', np.float64(0.64)), ('D', np.float64(0.72)), ('E', np.float64(0.66)), ('F', np.float64(0.63)), ('G', np.float64(0.61)), ('O', np.float64(0.65)), ('Q', np.float64(0.58))]
+ without 8 most unusual pages 0.63

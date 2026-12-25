@@ -13,3 +13,15 @@ cycle 7 50 book regular          p<=.05 1.00  p<=.01 1.00  largest look: [('pos/
 cycle 12 50 book regular         p<=.05 1.00  p<=.01 1.00  largest look: [('pos/12/same/all', 13), ('pos/12/smooth/all', 6), ('pos/4/same/1', 1)]  457s
 cycle 28 50 book regular         p<=.05 1.00  p<=.01 1.00  largest look: [('pos/28/smooth/all', 9), ('pos/28/same/all', 8), ('pos/29/smooth/all', 1)]  483s
 cycle 7 25 book regular          p<=.05 1.00  p<=.01 1.00  largest look: [('pos/7/same/all', 10), ('pos/7/smooth/all', 10)]  510s
+cycle 12 25 book regular         p<=.05 0.90  p<=.01 0.70  largest look: [('pos/12/same/all', 9), ('pos/12/smooth/all', 7), ('pos/12/same/1', 2)]  538s
+cycle 28 25 book regular         p<=.05 0.45  p<=.01 0.30  largest look: [('pos/28/smooth/all', 7), ('pos/28/same/all', 6), ('pos/28/same/1', 2)]  558s
+cycle 7 10 book regular          p<=.05 0.40  p<=.01 0.20  largest look: [('pos/7/smooth/all', 6), ('pos/7/smooth/1', 3), ('pos/7/same/all', 2)]  578s
+cycle 12 10 book regular         p<=.05 0.10  p<=.01 0.05  largest look: [('pos/12/smooth/all', 7), ('own/12/smooth/2', 2), ('pos/12/smooth/1', 2)]  599s
+cycle 28 10 book regular         p<=.05 0.20  p<=.01 0.05  largest look: [('pos/28/smooth/all', 5), ('pos/29/smooth/2', 2), ('pos/28/same/all', 1)]  619s
+cycle 12 100 quire regular       p<=.05 0.25  p<=.01 0.10  largest look: [('pos/12/smooth/1', 3), ('pos/12/same/1', 2), ('pos/6/same/all', 2)]  639s
+cycle 28 100 quire regular       p<=.05 0.50  p<=.01 0.40  largest look: [('pos/28/smooth/all', 8), ('pos/28/smooth/1', 2), ('pos/29/smooth/all', 2)]  659s
+cycle 12 100 all regular         p<=.05 0.05  p<=.01 0.05  largest look: [('pos/6/smooth/2', 2), ('own/7/same/2', 1), ('pos/28/same/2', 1)]  675s
+cycle 28 100 all regular         p<=.05 0.05  p<=.01 0.00  largest look: [('sh/8/smooth/2', 2), ('pos/12/same/1', 2), ('leaf/9/smooth/3', 1)]  692s
+cycle 12 100 book five           p<=.05 1.00  p<=.01 1.00  largest look: [('pos/12/same/all', 19), ('pos/3/smooth/all', 1)]  709s
+cycle 12 100 book irregular      p<=.05 0.45  p<=.01 0.35  largest look: [('pos/13/smooth/all', 2), ('pos/11/smooth/1', 2), ('pos/12/smooth/all', 2)]  725s
+cycle 28 100 book irregular      p<=.05 0.50  p<=.01 0.40  largest look: [('pos/29/smooth/all', 2), ('leaf/12/smooth/all', 2), ('own/7/smooth/1', 1)]  748s

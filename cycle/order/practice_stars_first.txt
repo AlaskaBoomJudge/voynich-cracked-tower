@@ -1,0 +1,23 @@
+fitted levels                    p<=.05 0.00  p<=.01 0.00  largest look: [('7/same', 5), ('30/smooth', 4), ('7/block', 4)]  35s
+straight drift                   p<=.05 0.00  p<=.01 0.00  largest look: [('12/block', 12), ('7/same', 4), ('7/block', 3)]  67s
+wandering                        p<=.05 0.00  p<=.01 0.00  largest look: [('7/block', 5), ('12/smooth', 4), ('12/same', 2)]  100s
+page random                      p<=.05 0.00  p<=.01 0.00  largest look: [('7/same', 5), ('30/same', 3), ('12/same', 3)]  139s
+two styles                       p<=.05 0.05  p<=.01 0.00  largest look: [('7/same', 5), ('30/same', 4), ('7/smooth', 4)]  175s
+real books                       p<=.05 0.00  p<=.01 0.00  largest look: [('12/block', 5), ('12/smooth', 3), ('7/same', 3)]  210s
+copy text                        p<=.05 0.00  p<=.01 0.00  largest look: [('7/same', 6), ('12/smooth', 4), ('12/same', 3)]  239s
+letter chain                     p<=.05 0.00  p<=.01 0.00  largest look: [('7/block', 5), ('12/smooth', 4), ('7/smooth', 4)]  288s
+cycle 7 100 book regular         p<=.05 1.00  p<=.01 1.00  largest look: [('7/same', 5), ('7/smooth', 3), ('7/block', 2)]  306s
+cycle 12 100 book regular        p<=.05 1.00  p<=.01 1.00  largest look: [('12/block', 7), ('12/smooth', 2), ('12/same', 1)]  323s
+cycle 30 100 book regular        p<=.05 0.90  p<=.01 0.90  largest look: [('30/smooth', 4), ('30/same', 3), ('30/block', 3)]  341s
+cycle 7 50 book regular          p<=.05 1.00  p<=.01 1.00  largest look: [('7/same', 5), ('7/smooth', 3), ('7/block', 2)]  359s
+cycle 12 50 book regular         p<=.05 1.00  p<=.01 0.90  largest look: [('12/same', 4), ('12/smooth', 4), ('12/block', 2)]  377s
+cycle 30 50 book regular         p<=.05 0.90  p<=.01 0.90  largest look: [('30/same', 5), ('30/smooth', 4), ('30/block', 1)]  396s
+cycle 7 25 book regular          p<=.05 0.70  p<=.01 0.70  largest look: [('7/smooth', 4), ('7/same', 3), ('7/block', 3)]  415s
+cycle 12 25 book regular         p<=.05 0.80  p<=.01 0.80  largest look: [('12/same', 5), ('12/smooth', 3), ('12/block', 2)]  434s
+cycle 30 25 book regular         p<=.05 0.70  p<=.01 0.70  largest look: [('30/smooth', 8), ('30/same', 1), ('7/smooth', 1)]  452s
+cycle 7 100 shuffled regular     p<=.05 0.70  p<=.01 0.60  largest look: [('7/smooth', 6), ('7/block', 3), ('7/same', 1)]  471s
+cycle 12 100 shuffled regular    p<=.05 0.60  p<=.01 0.40  largest look: [('12/smooth', 4), ('12/block', 3), ('12/same', 2)]  491s
+cycle 30 100 shuffled regular    p<=.05 0.10  p<=.01 0.10  largest look: [('12/same', 5), ('7/block', 2), ('12/block', 1)]  510s
+cycle 7 100 book irregular       p<=.05 0.30  p<=.01 0.00  largest look: [('30/same', 3), ('7/smooth', 3), ('7/same', 1)]  529s
+cycle 12 100 book irregular      p<=.05 0.20  p<=.01 0.10  largest look: [('12/smooth', 3), ('12/block', 3), ('7/smooth', 2)]  547s
+cycle 30 100 book irregular      p<=.05 0.40  p<=.01 0.40  largest look: [('30/smooth', 4), ('30/same', 2), ('30/block', 2)]  565s

@@ -1,0 +1,9 @@
+fitted levels p<=.05 0.03 p<=.01 0.00
+page random p<=.05 0.03 p<=.01 0.00
+wandering p<=.05 0.00 p<=.01 0.00
+cycle 7 50 book regular p<=.05 1.00 p<=.01 1.00
+cycle 12 50 book regular p<=.05 0.95 p<=.01 0.90
+cycle 30 50 book regular p<=.05 0.72 p<=.01 0.65
+cycle 7 25 book regular p<=.05 0.68 p<=.01 0.62
+cycle 12 25 book regular p<=.05 0.68 p<=.01 0.65
+cycle 30 25 book regular p<=.05 0.72 p<=.01 0.72

@@ -1,0 +1,11 @@
+nuisance names leaf sheet quire side f3 f10 f30 alone
+scribe 1 n 105 fit [0.003 0.156 0.    0.    0.    0.    0.034 0.16 ] sum 0.353 direct split-half 0.353 kinds Counter({np.str_('1H'): 88, np.str_('1P'): 16, np.str_('1x'): 1})
+scribe 2 n 46 fit [0.    0.055 0.    0.    0.    0.    0.    0.129] sum 0.184 direct split-half 0.184 kinds Counter({np.str_('2H'): 20, np.str_('2B'): 19, np.str_('2T'): 4, np.str_('2x'): 3})
+scribe 3 n 28 fit [0.012 0.058 0.    0.    0.    0.    0.    0.076] sum 0.146 direct split-half 0.146 kinds Counter({np.str_('3S'): 22, np.str_('3H'): 6})
+fitted levels {'1': (np.float64(0.454), 'x real', np.float64(1.29)), '2': (np.float64(0.221), 'x real', np.float64(1.2)), '3': (np.float64(0.16), 'x real', np.float64(1.1))}
+page random {'1': (np.float64(0.512), 'x real', np.float64(1.45)), '2': (np.float64(0.238), 'x real', np.float64(1.29)), '3': (np.float64(0.164), 'x real', np.float64(1.12))}
+cycle 12 100 book regular {'1': (np.float64(0.46), 'x real', np.float64(1.3)), '2': (np.float64(0.211), 'x real', np.float64(1.15)), '3': (np.float64(0.173), 'x real', np.float64(1.19))}
+cycle 12 25 book regular {'1': (np.float64(0.472), 'x real', np.float64(1.34)), '2': (np.float64(0.225), 'x real', np.float64(1.22)), '3': (np.float64(0.172), 'x real', np.float64(1.18))}
+[('f1r', 1), ('f4v', 8), ('f8v', 16), ('f11v', 22), ('f15v', 30), ('f18v', 36), ('f21v', 42), ('f24v', 48), ('f28r', 55), ('f31v', 62), ('f34v', 68), ('f37v', 74), ('f42r', 83), ('f45r', 89), ('f49r', 97), ('f52r', 103), ('f55r', 109), ('f76r', 163), ('f79r', 169), ('f82r', 175), ('f85r1', 181), ('f87r', 188), ('f89v2', 194), ('f93r', 204), ('f95v2', 210), ('f100v', 221), ('f102v1', 227), ('f105v', 233), ('f108v', 239), ('f113v', 249)]
+{'1': (1, 227), '2': (51, 187), '3': (206, 254)}
+clocks: Counter({('pos', '1'): 76, ('pos', '2'): 76, ('pos', 'all'): 76, ('own', '1'): 76, ('sh', '1'): 76, ('pos', '3'): 42, ('own', '2'): 42, ('own', 'all'): 42, ('sh', '2'): 42, ('sh', 'all'): 42, ('leaf', '1'): 38, ('leaf', '2'): 38, ('leaf', 'all'): 38, ('own', '3'): 24, ('sh', '3'): 24, ('leaf', '3'): 20})

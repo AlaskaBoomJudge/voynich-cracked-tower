@@ -1,0 +1,12 @@
+ZL pages seed 11 looks 772 p 0.446 [(('own', 12, 'smooth', '2'), 4.0, 0.0053), (('own', 12, 'smooth', 'all'), 3.3, 0.0057), (('leaf', 3, 'same', '1'), 2.9, 0.0143)]
+ZL pages seed 12 looks 772 p 0.443 [(('own', 12, 'smooth', '2'), 4.0, 0.004), (('own', 12, 'smooth', 'all'), 3.4, 0.004), (('leaf', 3, 'same', '1'), 3.0, 0.0147)]
+ZL stars 285 p 0.468
+ZL pages, 10 directions: p 0.351 ('leaf', 3, 'same', '1')
+ZL pages, 40 directions: p 0.619 ('leaf', 3, 'same', '1')
+ZL one setting per sheet, T 2-12 sheets: p 0.116 (8, 'smooth')
+IT pages seed 11 looks 764 p 0.555 [(('own', 12, 'smooth', '2'), 3.7, 0.0057), (('leaf', 3, 'same', '1'), 3.2, 0.0117), (('leaf', 3, 'smooth', '1'), 3.2, 0.0117)]
+IT pages seed 12 looks 764 p 0.625 [(('own', 12, 'smooth', '2'), 3.6, 0.004), (('leaf', 3, 'same', '1'), 3.1, 0.012), (('leaf', 3, 'smooth', '1'), 3.1, 0.012)]
+IT stars 284 p 0.419
+IT pages, 10 directions: p 0.441 ('leaf', 3, 'same', '1')
+IT pages, 40 directions: p 0.469 ('leaf', 3, 'same', '1')
+IT one setting per sheet, T 2-12 sheets: p 0.089 (8, 'smooth')

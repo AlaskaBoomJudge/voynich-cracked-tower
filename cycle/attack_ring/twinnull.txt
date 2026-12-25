@@ -1,0 +1,16 @@
+1A ZL as is twin 0.76 | sheets alike 0.49 [0.39,0.59] p(high) 0.003 p(low) 1.000 | pages free 0.54 [0.45,0.63] p(high) 0.003 p(low) 1.000
+1A ZL kind+scribe out twin 0.59 | sheets alike 0.46 [0.35,0.57] p(high) 0.030 p(low) 0.973 | pages free 0.49 [0.39,0.58] p(high) 0.030 p(low) 0.973
+1A IT as is twin 0.69 | sheets alike 0.49 [0.39,0.57] p(high) 0.003 p(low) 1.000 | pages free 0.54 [0.43,0.62] p(high) 0.007 p(low) 0.997
+1A IT kind+scribe out twin 0.56 | sheets alike 0.46 [0.34,0.56] p(high) 0.047 p(low) 0.957 | pages free 0.50 [0.41,0.60] p(high) 0.143 p(low) 0.860
+1H ZL as is twin 0.60 | sheets alike 0.45 [0.34,0.56] p(high) 0.010 p(low) 0.993 | pages free 0.50 [0.40,0.60] p(high) 0.060 p(low) 0.944
+1H ZL kind+scribe out twin 0.60 | sheets alike 0.45 [0.34,0.55] p(high) 0.003 p(low) 1.000 | pages free 0.49 [0.38,0.59] p(high) 0.040 p(low) 0.963
+1H IT as is twin 0.68 | sheets alike 0.46 [0.36,0.56] p(high) 0.003 p(low) 1.000 | pages free 0.50 [0.41,0.60] p(high) 0.003 p(low) 1.000
+1H IT kind+scribe out twin 0.68 | sheets alike 0.46 [0.35,0.56] p(high) 0.003 p(low) 1.000 | pages free 0.50 [0.39,0.60] p(high) 0.003 p(low) 1.000
+23B ZL as is twin 0.49 | sheets alike 0.50 [0.39,0.59] p(high) 0.518 p(low) 0.485 | pages free 0.57 [0.48,0.66] p(high) 0.927 p(low) 0.076
+23B ZL kind+scribe out twin 0.39 | sheets alike 0.41 [0.30,0.52] p(high) 0.598 p(low) 0.405 | pages free 0.52 [0.41,0.62] p(high) 0.977 p(low) 0.027
+23B IT as is twin 0.46 | sheets alike 0.52 [0.40,0.62] p(high) 0.744 p(low) 0.259 | pages free 0.57 [0.50,0.66] p(high) 0.990 p(low) 0.013
+23B IT kind+scribe out twin 0.45 | sheets alike 0.42 [0.30,0.53] p(high) 0.329 p(low) 0.674 | pages free 0.52 [0.42,0.61] p(high) 0.880 p(low) 0.123
+all ZL as is twin 0.66 | sheets alike 0.58 [0.52,0.65] p(high) 0.040 p(low) 0.963 | pages free 0.61 [0.55,0.66] p(high) 0.106 p(low) 0.897
+all ZL kind+scribe out twin 0.51 | sheets alike 0.51 [0.44,0.60] p(high) 0.492 p(low) 0.512 | pages free 0.56 [0.50,0.64] p(high) 0.884 p(low) 0.120
+all IT as is twin 0.63 | sheets alike 0.58 [0.53,0.65] p(high) 0.116 p(low) 0.887 | pages free 0.61 [0.56,0.67] p(high) 0.282 p(low) 0.721
+all IT kind+scribe out twin 0.54 | sheets alike 0.52 [0.44,0.60] p(high) 0.349 p(low) 0.654 | pages free 0.57 [0.50,0.63] p(high) 0.771 p(low) 0.233

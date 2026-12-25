@@ -29,7 +29,7 @@ def cyc(rng,T,x,move):
     a,b=rng.standard_normal((2,8)); a/=np.sqrt((a**2).mean()); b/=np.sqrt((b**2).mean()); t=2*np.pi*ph/T; return np.cos(t)[:,None]*a+np.sin(t)[:,None]*b
 def make(kind,rng):
     k=kind.split(); s=np.sqrt(TOT)[:,None]
-    if k[0]=="cycle": T,c,how,move=int(k[1]),float(k[2])/100,k[3],k[4]; u=s*(np.sqrt(c)*cyc(rng,T,truepos(rng,how),move)+np.sqrt(1-c)*nuis(rng))
+    if k[0]=="cycle": T,c,how,move=int(k[1]),float(k[2])/100,k[3],k[4]; C=np.full(n,c); C[~np.isin(hh,list(how[4:]))]=0 if how[:4]=="only" else C[~np.isin(hh,list(how[4:]))]; C=C[:,None]; u=s*(np.sqrt(C)*cyc(rng,T,truepos(rng,"book" if how[:4]=="only" else how),move)+np.sqrt(1-C)*nuis(rng))
     elif kind=="fitted levels": u=s*nuis(rng)
     elif kind=="straight drift": u=1.5*s*((pos-pos.mean())/pos.std())[:,None]*(lambda a:a/np.sqrt((a**2).mean()))(rng.standard_normal((1,8)))
     elif kind=="wandering": w=np.cumsum(rng.standard_normal((pos.max()+1,8)),0)[pos]; w-=w.mean(0); u=1.5*s*w/w.std(0)

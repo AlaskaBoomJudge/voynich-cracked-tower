@@ -1,0 +1,91 @@
+errors 0
+
+== 1A ring: 154 no-cycle cases, above 0: 0%, median -29, mark 0.0; worst: [('naibbe.txt', -0.8), ('italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento.txt', -1.4), ('drift', -1.6)]
+
+== 1A states: 154 no-cycle cases, above 0: 26%, median -13, mark 49.5; worst: [('two', 49.5), ('latin_viterbo_de_balneis.txt', 42.2), ('twonoisy', 40.6)]
+ picture-kind clumps: [(-163, -39), (-169, -6), (-101, -21), (-80, 20)]
+ wheel  4 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 17% states 0% either 17% (K~5) | 70%: ring 17% states 17% either 33% (K~5) | 90%: ring 0% states 100% either 100% (K~4)
+ wheel  7 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 50% states 0% either 50% (K~4) | 70%: ring 83% states 0% either 83% (K~6) | 90%: ring 83% states 17% either 83% (K~8)
+ wheel 12 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 50% states 0% either 50% (K~4) | 70%: ring 100% states 0% either 100% (K~4) | 90%: ring 100% states 0% either 100% (K~5)
+ wheel 28 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 83% states 0% either 83% (K~5) | 70%: ring 83% states 0% either 83% (K~5) | 90%: ring 100% states 0% either 100% (K~7)
+ unrelated  4 settings | 30%: ring 0% states 0% either 0% (K~5) | 50%: ring 0% states 0% either 0% (K~6) | 70%: ring 0% states 33% either 33% (K~4) | 90%: ring 0% states 83% either 83% (K~7)
+ unrelated  7 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~6) | 70%: ring 0% states 83% either 83% (K~6) | 90%: ring 0% states 100% either 100% (K~8)
+ unrelated 12 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~6) | 90%: ring 0% states 83% either 83% (K~9)
+  step page in 71% shuf 93%
+  step irr in 71% shuf 79%
+  step sheet in 71% shuf 71%
+
+== 2B ring: 154 no-cycle cases, above 0: 1%, median -24, mark 13.2; worst: [('gradient', 13.2), ('gradient', -0.4), ('gradient', -3.3)]
+
+== 2B states: 154 no-cycle cases, above 0: 5%, median -48, mark 42.3; worst: [('two', 42.3), ('castilian_libros_saber_astronomia.txt', 23.0), ('two', 20.2)]
+ picture-kind clumps: [(-16, 27), (-9, 26), (-32, -42), (-32, -34)]
+ wheel  4 settings | 30%: ring 0% states 0% either 0% (K~5) | 50%: ring 0% states 0% either 0% (K~5) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 33% either 33% (K~4)
+ wheel  7 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 50% states 0% either 50% (K~4) | 90%: ring 33% states 0% either 33% (K~4)
+ wheel 12 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 17% states 0% either 17% (K~4) | 70%: ring 67% states 0% either 67% (K~4) | 90%: ring 83% states 0% either 83% (K~4)
+ wheel 28 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 50% states 0% either 50% (K~4) | 90%: ring 67% states 0% either 67% (K~4)
+ unrelated  4 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 33% either 33% (K~5)
+ unrelated  7 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 50% either 50% (K~7)
+ unrelated 12 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 0% either 0% (K~6)
+  step page in 50% shuf 36%
+  step irr in 29% shuf 36%
+  step sheet in 29% shuf 21%
+
+== 23B ring: 154 no-cycle cases, above 0: 1%, median -27, mark 8.2; worst: [('seam_ZL_23_6.txt', 8.2), ('seam_ZL_23_4.txt', 1.3), ('german_clean.txt', -1.7)]
+
+== 23B states: 154 no-cycle cases, above 0: 17%, median -23, mark 74.5; worst: [('castilian_libros_saber_astronomia.txt', 74.5), ('latin_viterbo_de_balneis.txt', 68.1), ('latin_viterbo_de_balneis.txt', 30.3)]
+ picture-kind clumps: [(-184, 9), (-47, 21), (-63, 68), (-43, -11)]
+ wheel  4 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 17% states 0% either 17% (K~4) | 70%: ring 0% states 0% either 0% (K~6) | 90%: ring 0% states 50% either 50% (K~4)
+ wheel  7 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 33% states 0% either 33% (K~4) | 70%: ring 33% states 0% either 33% (K~4) | 90%: ring 83% states 0% either 83% (K~8)
+ wheel 12 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 33% states 0% either 33% (K~4) | 70%: ring 100% states 0% either 100% (K~4) | 90%: ring 100% states 0% either 100% (K~6)
+ wheel 28 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 50% states 0% either 50% (K~4) | 70%: ring 50% states 0% either 50% (K~5) | 90%: ring 67% states 0% either 67% (K~5)
+ unrelated  4 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 17% either 17% (K~4)
+ unrelated  7 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 17% either 17% (K~6) | 90%: ring 0% states 100% either 100% (K~8)
+ unrelated 12 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 67% either 67% (K~9)
+  step page in 50% shuf 64%
+  step irr in 50% shuf 64%
+  step sheet in 36% shuf 29%
+
+== 3B ring: 154 no-cycle cases, above 0: 3%, median -41, mark 20.4; worst: [('gradient', 20.4), ('gradient', 13.3), ('latin_viterbo_de_balneis.txt', 5.0)]
+
+== 3B states: 154 no-cycle cases, above 0: 1%, median -96, mark 7.6; worst: [('twonoisy', 7.6), ('two', 1.4), ('two', -4.7)]
+ picture-kind clumps: [(-294, -412), (-245, -298), (-415, -492), (-517, -563)]
+ wheel  4 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 17% either 17% (K~4)
+ wheel  7 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 0% either 0% (K~4)
+ wheel 12 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 17% states 0% either 17% (K~4) | 90%: ring 33% states 0% either 33% (K~4)
+ wheel 28 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 17% states 0% either 17% (K~4) | 90%: ring 0% states 0% either 0% (K~4)
+ unrelated  4 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 33% either 33% (K~4) | 90%: ring 0% states 17% either 17% (K~4)
+ unrelated  7 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 17% either 17% (K~4)
+ unrelated 12 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 0% either 0% (K~4)
+  step page in 21% shuf 21%
+  step irr in 14% shuf 7%
+  step sheet in 0% shuf 0%
+
+== all ring: 77 no-cycle cases, above 0: 1%, median -33, mark 0.8; worst: [('seam_ZL_23_3.txt', 0.8), ('drift', -2.0), ('italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento.txt', -2.5)]
+
+== all states: 77 no-cycle cases, above 0: 55%, median 4, mark 188.7; worst: [('castilian_libros_saber_astronomia.txt', 188.7), ('flat2', 115.9), ('latin_clean.txt', 108.4)]
+ picture-kind clumps: [(-116, 74), (-71, 142), (-105, 107), (-41, 98)]
+ wheel  4 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 0% states 0% either 0% (K~5) | 70%: ring 0% states 0% either 0% (K~9) | 90%: ring 33% states 67% either 100% (K~9)
+ wheel  7 settings | 30%: ring 0% states 0% either 0% (K~5) | 50%: ring 33% states 0% either 33% (K~6) | 70%: ring 100% states 0% either 100% (K~10) | 90%: ring 67% states 0% either 67% (K~10)
+ wheel 12 settings | 30%: ring 0% states 0% either 0% (K~4) | 50%: ring 33% states 0% either 33% (K~7) | 70%: ring 100% states 0% either 100% (K~6) | 90%: ring 100% states 0% either 100% (K~8)
+ wheel 28 settings | 30%: ring 0% states 0% either 0% (K~5) | 50%: ring 67% states 0% either 67% (K~7) | 70%: ring 67% states 0% either 67% (K~7) | 90%: ring 100% states 0% either 100% (K~10)
+ unrelated  4 settings | 30%: ring 0% states 0% either 0% (K~7) | 50%: ring 0% states 0% either 0% (K~10) | 70%: ring 0% states 0% either 0% (K~9) | 90%: ring 0% states 100% either 100% (K~8)
+ unrelated  7 settings | 30%: ring 0% states 0% either 0% (K~5) | 50%: ring 0% states 0% either 0% (K~7) | 70%: ring 0% states 0% either 0% (K~8) | 90%: ring 0% states 67% either 67% (K~9)
+ unrelated 12 settings | 30%: ring 0% states 0% either 0% (K~5) | 50%: ring 0% states 0% either 0% (K~5) | 70%: ring 0% states 0% either 0% (K~9) | 90%: ring 0% states 67% either 67% (K~10)
+  step page in 57%
+  step irr shuf 71%
+  step sheet in 57%
+
+== 23Bh ring: 77 no-cycle cases, above 0: 0%, median -32, mark 0.0; worst: [('naibbe.txt', -1.8), ('naibbe.txt', -2.7), ('pagewise', -4.4)]
+
+== 23Bh states: 77 no-cycle cases, above 0: 36%, median -6, mark 133.2; worst: [('castilian_libros_saber_astronomia.txt', 133.2), ('latin_viterbo_de_balneis.txt', 132.3), ('castilian_libros_saber_astronomia.txt', 72.0)]
+ picture-kind clumps: []
+ wheel  4 settings | 50%: ring 0% states 0% either 0% (K~6) | 70%: ring 0% states 0% either 0% (K~4) | 90%: ring 0% states 0% either 0% (K~4)
+ wheel  7 settings | 50%: ring 100% states 0% either 100% (K~5) | 70%: ring 67% states 0% either 67% (K~6) | 90%: ring 100% states 0% either 100% (K~7)
+ wheel 12 settings | 50%: ring 67% states 0% either 67% (K~6) | 70%: ring 100% states 0% either 100% (K~5) | 90%: ring 100% states 0% either 100% (K~6)
+ wheel 28 settings | 50%: ring 67% states 0% either 67% (K~4) | 70%: ring 33% states 0% either 33% (K~6) | 90%: ring 67% states 0% either 67% (K~7)
+ unrelated  4 settings | 50%: ring 0% states 0% either 0% (K~4) | 70%: ring 0% states 0% either 0% (K~5) | 90%: ring 0% states 0% either 0% (K~5)
+ unrelated  7 settings | 50%: ring 0% states 0% either 0% (K~6) | 70%: ring 0% states 33% either 33% (K~8) | 90%: ring 0% states 100% either 100% (K~8)
+ unrelated 12 settings | 50%: ring 0% states 0% either 0% (K~5) | 70%: ring 0% states 0% either 0% (K~8) | 90%: ring 0% states 67% either 67% (K~9)
+  step page in 57%
+  step irr shuf 50%
+  step sheet in 36%

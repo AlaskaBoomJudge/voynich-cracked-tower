@@ -1,0 +1,12 @@
+('quire', 'fitted levels') p<=.05 0.07
+('quire', 'wandering') p<=.05 0.03
+('quire', 'cycle 7 50 book regular') p<=.05 1.00
+('quire', 'cycle 12 50 book regular') p<=.05 1.00
+('quire', 'cycle 12 25 book regular') p<=.05 0.87
+('quire', 'cycle 28 50 book regular') p<=.05 0.87
+('any', 'fitted levels') p<=.05 0.07
+('any', 'wandering') p<=.05 0.10
+('any', 'cycle 7 50 book regular') p<=.05 1.00
+('any', 'cycle 12 50 book regular') p<=.05 1.00
+('any', 'cycle 12 25 book regular') p<=.05 0.87
+('any', 'cycle 28 50 book regular') p<=.05 1.00

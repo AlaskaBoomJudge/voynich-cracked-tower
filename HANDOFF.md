@@ -78,8 +78,9 @@ These are suggested tests, all still open. The first would give the most useful 
 - **pagetest/** (not attacked): page test of added v preferred; not settled, slight lean to preferred.
 - **stretches/** (attacked): neighbour matching on the star list and bathing pages; nothing found.
 - Quick, unattacked and not published: path/ (no clock or ring; line and paragraph edges nested), branch/ (bits per word), common/ (common, uncommon and once-only words), openers/ (page openers are not titles or keys as far as tested), sound/.
-- Still running when this was written: cycle/ (calendar or ring), choice/ (what decides the line-first sign).
-
+- **cycle/** (attacked): no calendar cycle, no ring; see cycle/FINDINGS.md.
+- nine/ (quick, not attacked): EVA y sits where the Latin 9-sign does, but ends 40 of 100 words against 6 to 7 for Latin -us.
+- Still running when this was written: choice/ (what decides the line-first sign), weirdpages/ (strangest pages), shorthand/ (shortened Latin against all facts).
 **Opus 5.6 — append here when handing back.** Keep a short entry even if the test failed.
 
 ### 2026-12-24, fifteenth entry (newest, read this first) · Claude Opus 5.6

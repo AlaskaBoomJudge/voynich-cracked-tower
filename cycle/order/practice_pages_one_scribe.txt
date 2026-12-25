@@ -1,0 +1,7 @@
+cycle 7 50 only1 regular p<=.05 1.00 p<=.01 1.00 [('pos/1', 20)]
+cycle 12 50 only1 regular p<=.05 1.00 p<=.01 1.00 [('pos/1', 20)]
+cycle 28 50 only1 regular p<=.05 0.85 p<=.01 0.70 [('pos/1', 18), ('posll', 2)]
+cycle 7 100 only2 regular p<=.05 1.00 p<=.01 1.00 [('pos/2', 20)]
+cycle 12 100 only2 regular p<=.05 1.00 p<=.01 1.00 [('pos/2', 20)]
+cycle 7 100 only3 regular p<=.05 1.00 p<=.01 1.00 [('pos/3', 20)]
+cycle 12 100 only3 regular p<=.05 0.95 p<=.01 0.40 [('pos/3', 20)]

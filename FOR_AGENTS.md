@@ -77,6 +77,13 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** practice missed one of three marks under the final rules, so there is no formal verdict. About 4 in 10 matched words were wrong even in real books, and heavily respelled or abbreviated books can be missed.
 - **Files:** [stretches](stretches/FINDINGS.md)
 
+### A11. No calendar cycle and no ring in the page-to-page spelling changes
+- **Evidence:** spelling does not come back after a fixed number of pages, leaves, sheets or star-list entries, and pages do not fall on a closed ring. Planted 7-page cycles causing a quarter of the page-to-page difference were found nearly always, 28-page ones half the time.
+- **Use:** speaks against a wheel moved evenly once per page. If each page took its own random setting, that could cause at most about 20 to 30% of the difference, because pages on one sheet are too alike.
+- **Trap:** the star list seems to repeat at about 13 and 28 entries. That is mostly page layout (about 13 entries a page, 27 a leaf), not a moon cycle.
+- **Limits:** nearly blind if the sheets are bound out of order. Uneven turning, weak effects and changes inside a page stay open. The zodiac could not be judged.
+- **Files:** [cycle](cycle/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

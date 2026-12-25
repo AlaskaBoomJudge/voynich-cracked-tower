@@ -1,0 +1,6 @@
+setting per sheet, T 7 share 0 found 0.05
+setting per sheet, T 4 share 100 found 1.00
+setting per sheet, T 7 share 100 found 1.00
+setting per sheet, T 4 share 50 found 1.00
+setting per sheet, T 7 share 50 found 1.00
+setting per sheet, T 12 share 100 found 1.00
