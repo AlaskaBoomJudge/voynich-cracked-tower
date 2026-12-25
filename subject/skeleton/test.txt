@@ -1,0 +1,86 @@
+all          N=30 | 1A plants 0.82 like-freq 0.73 | 2B baths 0.84 like-freq 0.71 | 2B plants 0.83 like-freq 0.81 | 3B stars 0.90 like-freq 0.83 
+all          N=50 | 1A plants 0.83 like-freq 0.74 | 2B baths 0.83 like-freq 0.77 | 2B plants 0.82 like-freq 0.75 | 3B stars 0.87 like-freq 0.79 
+all          N=100 | 1A plants 0.84 like-freq 0.77 | 2B baths 0.82 like-freq 0.74 | 2B plants 0.78 like-freq 0.73 | 3B stars 0.84 like-freq 0.78 
+all+length   N=30 | 1A plants 0.93 like-freq 0.87 | 2B baths 0.93 like-freq 0.88 | 2B plants 0.94 like-freq 0.89 | 3B stars 0.95 like-freq 0.88 
+all+length   N=50 | 1A plants 0.90 like-freq 0.81 | 2B baths 0.91 like-freq 0.84 | 2B plants 0.93 like-freq 0.92 | 3B stars 0.92 like-freq 0.86 
+all+length   N=100 | 1A plants 0.89 like-freq 0.86 | 2B baths 0.89 like-freq 0.87 | 2B plants 0.90 like-freq 0.86 | 3B stars 0.89 like-freq 0.85 
+no freq      N=30 | 1A plants 0.82 like-freq 0.70 | 2B baths 0.84 like-freq 0.73 | 2B plants 0.84 like-freq 0.80 | 3B stars 0.91 like-freq 0.84 
+no freq      N=50 | 1A plants 0.81 like-freq 0.73 | 2B baths 0.81 like-freq 0.77 | 2B plants 0.81 like-freq 0.76 | 3B stars 0.87 like-freq 0.79 
+no freq      N=100 | 1A plants 0.81 like-freq 0.77 | 2B baths 0.80 like-freq 0.74 | 2B plants 0.74 like-freq 0.72 | 3B stars 0.84 like-freq 0.77 
+freq only    N=30 | 1A plants 0.73 like-freq 0.56 | 2B baths 0.78 like-freq 0.61 | 2B plants 0.76 like-freq 0.61 | 3B stars 0.78 like-freq 0.63 
+freq only    N=50 | 1A plants 0.74 like-freq 0.58 | 2B baths 0.72 like-freq 0.54 | 2B plants 0.76 like-freq 0.56 | 3B stars 0.74 like-freq 0.54 
+freq only    N=100 | 1A plants 0.71 like-freq 0.55 | 2B baths 0.69 like-freq 0.52 | 2B plants 0.72 like-freq 0.55 | 3B stars 0.69 like-freq 0.53 
+spread only  N=30 | 1A plants 0.56 like-freq 0.61 | 2B baths 0.57 like-freq 0.54 | 2B plants 0.60 like-freq 0.57 | 3B stars 0.54 like-freq 0.56 
+spread only  N=50 | 1A plants 0.54 like-freq 0.57 | 2B baths 0.56 like-freq 0.57 | 2B plants 0.55 like-freq 0.53 | 3B stars 0.53 like-freq 0.53 
+spread only  N=100 | 1A plants 0.56 like-freq 0.61 | 2B baths 0.55 like-freq 0.57 | 2B plants 0.54 like-freq 0.53 | 3B stars 0.54 like-freq 0.55 
+blanks only  N=30 | 1A plants 0.72 like-freq 0.71 | 2B baths 0.73 like-freq 0.69 | 2B plants 0.74 like-freq 0.73 | 3B stars 0.75 like-freq 0.75 
+blanks only  N=50 | 1A plants 0.72 like-freq 0.68 | 2B baths 0.71 like-freq 0.70 | 2B plants 0.71 like-freq 0.71 | 3B stars 0.69 like-freq 0.70 
+blanks only  N=100 | 1A plants 0.75 like-freq 0.75 | 2B baths 0.72 like-freq 0.72 | 2B plants 0.70 like-freq 0.68 | 3B stars 0.74 like-freq 0.73 
+fixed score [np.float64(0.62), np.float64(0.63), np.float64(0.63), np.float64(0.65)] loose
+weights {'page-clump': np.float64(-0.07), 'block-clump': np.float64(-0.23), 'rep1': np.float64(-0.22), 'rep2-6': np.float64(0.17), 'gapcv': np.float64(0.05), 'next-blank': np.float64(0.73), 'prev-blank': np.float64(0.07), 'next-variety': np.float64(-0.16), 'prev-variety': np.float64(0.98), 'freq': np.float64(1.02), 'length': np.float64(1.09)}
+loose 1A plants 0.86
+loose3 1A plants 0.8
+loose5 1A plants 0.89
+messy 1A plants 0.83
+  p>.8: words 21.083333333333332 right 0.89 base 0.62
+loose 2B baths 0.83
+loose3 2B baths 0.84
+loose5 2B baths 0.86
+messy 2B baths 0.81
+  p>.8: words 19.833333333333332 right 0.84 base 0.59
+loose 2B plants 0.83
+loose3 2B plants 0.84
+loose5 2B plants 0.84
+messy 2B plants 0.82
+  p>.8: words 19.833333333333332 right 0.83 base 0.55
+loose 3B stars 0.85
+loose3 3B stars 0.89
+loose5 3B stars 0.87
+messy 3B stars 0.88
+  p>.8: words 20.416666666666668 right 0.9 base 0.62
+
+text numbers, median [10,90]% and share of books above own fake
+1A plants real       count 19.00(0.00) glue 1.00(0.00) linkN1 5.40(0.00) linkP1 5.87(0.00) linkN2 1.19(0.00) linkP2 1.10(0.00) sdclump 0.25(0.00) sdnb 0.20(0.00) sdpb 0.21(0.00) cover 0.38(0.00) free2 0.58(0.00)
+1A plants loose      count 28.00(0.00) glue 0.50(0.42) linkN1 3.86(0.83) linkP1 4.79(0.92) linkN2 0.86(0.67) linkP2 0.84(0.83) sdclump 0.22(1.00) sdnb 0.17(0.92) sdpb 0.18(0.83) cover 0.33(1.00) free2 0.52(1.00)
+1A plants loose3     count 30.50(0.00) glue 0.00(0.50) linkN1 3.48(1.00) linkP1 3.50(1.00) linkN2 0.54(0.92) linkP2 0.62(1.00) sdclump 0.17(1.00) sdnb 0.15(0.92) sdpb 0.15(0.92) cover 0.27(1.00) free2 0.46(1.00)
+1A plants loose5     count 37.50(0.00) glue 0.00(0.58) linkN1 2.64(1.00) linkP1 3.57(1.00) linkN2 0.44(1.00) linkP2 0.44(1.00) sdclump 0.16(0.92) sdnb 0.12(1.00) sdpb 0.13(0.83) cover 0.23(1.00) free2 0.42(1.00)
+1A plants messy      count 32.50(0.00) glue 0.00(0.58) linkN1 3.07(1.00) linkP1 2.76(1.00) linkN2 0.49(0.92) linkP2 0.56(1.00) sdclump 0.19(1.00) sdnb 0.12(1.00) sdpb 0.13(0.92) cover 0.24(1.00) free2 0.40(1.00)
+1A plants deal       count 26.00(0.25) glue 0.00(0.58) linkN1 0.93(1.00) linkP1 1.02(1.00) linkN2 0.75(0.92) linkP2 0.66(1.00) sdclump 0.13(1.00) sdnb 0.08(1.00) sdpb 0.08(1.00) cover 0.38(0.00) free2 0.56(0.92)
+1A plants copy       count 20.00(0.50) glue 0.00(0.58) linkN1 1.19(1.00) linkP1 1.10(1.00) linkN2 0.79(0.92) linkP2 0.69(1.00) sdclump 0.51(0.17) sdnb 0.08(1.00) sdpb 0.08(1.00) cover 0.30(1.00) free2 0.65(0.17)
+1A plants copy hard  count 10.00(0.92) glue 0.00(0.58) linkN1 1.49(1.00) linkP1 1.24(1.00) linkN2 0.98(0.58) linkP2 0.99(0.67) sdclump 0.54(0.00) sdnb 0.09(1.00) sdpb 0.09(1.00) cover 0.34(0.92) free2 0.79(0.00)
+1A plants chain      count 21.50(0.33) glue 0.00(0.50) linkN1 1.36(1.00) linkP1 1.52(1.00) linkN2 0.64(1.00) linkP2 0.51(1.00) sdclump 0.13(0.92) sdnb 0.11(1.00) sdpb 0.10(1.00) cover 0.34(1.00) free2 0.47(1.00)
+1A plants seam       count 25.50(0.25) glue 0.00(0.58) linkN1 1.86(1.00) linkP1 1.85(1.00) linkN2 0.53(1.00) linkP2 0.49(0.92) sdclump 0.13(0.92) sdnb 0.12(1.00) sdpb 0.11(1.00) cover 0.38(0.25) free2 0.64(0.00)
+1A plants seam+page  count 24.00(0.33) glue 0.00(0.58) linkN1 1.77(1.00) linkP1 1.77(1.00) linkN2 0.70(1.00) linkP2 0.55(1.00) sdclump 0.15(0.92) sdnb 0.11(1.00) sdpb 0.10(1.00) cover 0.38(0.42) free2 0.62(0.00)
+2B baths real       count 19.00(0.00) glue 1.00(0.00) linkN1 5.74(0.00) linkP1 6.18(0.00) linkN2 0.84(0.00) linkP2 0.95(0.00) sdclump 0.44(0.00) sdnb 0.20(0.00) sdpb 0.21(0.00) cover 0.42(0.00) free2 0.59(0.00)
+2B baths loose      count 24.00(0.00) glue 0.00(0.33) linkN1 4.11(0.92) linkP1 4.29(0.83) linkN2 0.62(1.00) linkP2 0.70(0.83) sdclump 0.40(0.58) sdnb 0.18(1.00) sdpb 0.18(0.92) cover 0.36(1.00) free2 0.53(1.00)
+2B baths loose3     count 29.00(0.00) glue 0.00(0.67) linkN1 3.90(0.92) linkP1 3.55(0.83) linkN2 0.48(0.92) linkP2 0.48(0.92) sdclump 0.34(1.00) sdnb 0.15(1.00) sdpb 0.16(0.75) cover 0.29(1.00) free2 0.49(1.00)
+2B baths loose5     count 36.00(0.00) glue 0.00(0.58) linkN1 3.19(1.00) linkP1 3.13(1.00) linkN2 0.30(1.00) linkP2 0.45(1.00) sdclump 0.33(1.00) sdnb 0.14(0.92) sdpb 0.13(0.92) cover 0.25(1.00) free2 0.43(1.00)
+2B baths messy      count 30.00(0.00) glue 0.00(0.58) linkN1 2.50(1.00) linkP1 3.02(1.00) linkN2 0.32(0.75) linkP2 0.46(0.83) sdclump 0.36(0.75) sdnb 0.13(1.00) sdpb 0.14(1.00) cover 0.26(1.00) free2 0.41(1.00)
+2B baths deal       count 25.50(0.08) glue 0.00(0.67) linkN1 1.10(1.00) linkP1 1.00(1.00) linkN2 0.62(0.92) linkP2 0.60(0.83) sdclump 0.29(1.00) sdnb 0.08(1.00) sdpb 0.08(1.00) cover 0.42(0.00) free2 0.57(0.92)
+2B baths copy       count 20.00(0.42) glue 0.00(0.67) linkN1 1.03(1.00) linkP1 1.18(1.00) linkN2 0.72(0.83) linkP2 0.75(0.50) sdclump 0.58(0.00) sdnb 0.09(1.00) sdpb 0.09(1.00) cover 0.34(1.00) free2 0.67(0.08)
+2B baths copy hard  count 9.00(0.92) glue 0.00(0.67) linkN1 1.23(1.00) linkP1 1.36(1.00) linkN2 1.05(0.42) linkP2 1.15(0.42) sdclump 0.66(0.00) sdnb 0.09(1.00) sdpb 0.09(1.00) cover 0.39(0.67) free2 0.80(0.00)
+2B baths chain      count 22.00(0.25) glue 0.00(0.58) linkN1 1.36(1.00) linkP1 1.59(1.00) linkN2 0.59(0.92) linkP2 0.58(0.83) sdclump 0.28(1.00) sdnb 0.10(1.00) sdpb 0.10(1.00) cover 0.36(1.00) free2 0.51(1.00)
+2B baths seam       count 24.00(0.08) glue 0.00(0.67) linkN1 2.12(1.00) linkP1 1.60(1.00) linkN2 0.55(0.92) linkP2 0.54(0.75) sdclump 0.30(1.00) sdnb 0.12(1.00) sdpb 0.10(1.00) cover 0.43(0.17) free2 0.66(0.00)
+2B baths seam+page  count 23.00(0.25) glue 0.00(0.67) linkN1 1.63(1.00) linkP1 1.76(1.00) linkN2 0.57(0.92) linkP2 0.58(0.67) sdclump 0.33(0.92) sdnb 0.11(1.00) sdpb 0.11(1.00) cover 0.42(0.08) free2 0.64(0.08)
+2B plants real       count 19.50(0.00) glue 0.00(0.00) linkN1 2.30(0.00) linkP1 2.80(0.00) linkN2 0.32(0.00) linkP2 0.34(0.00) sdclump 0.40(0.00) sdnb 0.18(0.00) sdpb 0.18(0.00) cover 0.41(0.00) free2 0.47(0.00)
+2B plants loose      count 28.00(0.00) glue 0.00(0.08) linkN1 2.02(0.75) linkP1 2.08(1.00) linkN2 0.19(0.75) linkP2 0.21(0.58) sdclump 0.34(0.75) sdnb 0.16(0.83) sdpb 0.16(0.83) cover 0.35(1.00) free2 0.41(1.00)
+2B plants loose3     count 31.50(0.00) glue 0.00(0.08) linkN1 1.75(0.83) linkP1 2.00(0.92) linkN2 0.29(0.67) linkP2 0.33(0.75) sdclump 0.31(0.92) sdnb 0.13(0.92) sdpb 0.14(0.92) cover 0.29(1.00) free2 0.35(1.00)
+2B plants loose5     count 37.00(0.00) glue 0.00(0.08) linkN1 1.46(0.92) linkP1 1.74(1.00) linkN2 0.09(0.83) linkP2 0.16(0.83) sdclump 0.30(0.92) sdnb 0.11(0.92) sdpb 0.12(0.92) cover 0.25(1.00) free2 0.30(1.00)
+2B plants messy      count 33.00(0.00) glue 0.00(0.08) linkN1 1.34(0.92) linkP1 1.62(1.00) linkN2 0.21(0.67) linkP2 0.23(0.75) sdclump 0.32(0.83) sdnb 0.12(0.92) sdpb 0.13(0.92) cover 0.26(1.00) free2 0.28(1.00)
+2B plants deal       count 26.00(0.08) glue 0.00(0.08) linkN1 0.99(0.83) linkP1 0.99(1.00) linkN2 0.40(0.33) linkP2 0.43(0.50) sdclump 0.29(0.83) sdnb 0.09(1.00) sdpb 0.10(1.00) cover 0.41(0.00) free2 0.45(0.92)
+2B plants copy       count 20.50(0.33) glue 0.00(0.08) linkN1 1.05(1.00) linkP1 1.10(0.92) linkN2 0.57(0.08) linkP2 0.64(0.33) sdclump 0.57(0.08) sdnb 0.10(1.00) sdpb 0.11(1.00) cover 0.38(0.75) free2 0.62(0.08)
+2B plants copy hard  count 14.00(0.83) glue 0.00(0.00) linkN1 1.04(1.00) linkP1 1.17(0.92) linkN2 0.80(0.08) linkP2 0.84(0.08) sdclump 0.58(0.00) sdnb 0.10(1.00) sdpb 0.10(1.00) cover 0.53(0.25) free2 0.77(0.00)
+2B plants chain      count 21.50(0.33) glue 0.00(0.08) linkN1 1.15(0.83) linkP1 1.44(1.00) linkN2 0.44(0.58) linkP2 0.33(0.50) sdclump 0.26(0.92) sdnb 0.12(1.00) sdpb 0.11(1.00) cover 0.37(1.00) free2 0.38(1.00)
+2B plants seam       count 24.50(0.08) glue 0.00(0.08) linkN1 1.36(0.83) linkP1 1.37(1.00) linkN2 0.25(0.83) linkP2 0.30(0.58) sdclump 0.27(0.92) sdnb 0.12(0.92) sdpb 0.13(1.00) cover 0.43(0.08) free2 0.56(0.00)
+2B plants seam+page  count 24.50(0.25) glue 0.00(0.08) linkN1 1.44(0.75) linkP1 1.30(1.00) linkN2 0.27(0.58) linkP2 0.27(0.67) sdclump 0.31(0.83) sdnb 0.12(1.00) sdpb 0.13(1.00) cover 0.42(0.00) free2 0.54(0.00)
+3B stars real       count 19.00(0.00) glue 1.00(0.00) linkN1 5.63(0.00) linkP1 6.69(0.00) linkN2 1.30(0.00) linkP2 1.15(0.00) sdclump 0.48(0.00) sdnb 0.19(0.00) sdpb 0.21(0.00) cover 0.38(0.00) free2 0.63(0.00)
+3B stars loose      count 25.00(0.08) glue 0.50(0.33) linkN1 4.62(0.92) linkP1 5.89(0.83) linkN2 1.04(0.83) linkP2 0.96(0.92) sdclump 0.43(0.75) sdnb 0.17(1.00) sdpb 0.19(0.83) cover 0.33(1.00) free2 0.58(1.00)
+3B stars loose3     count 33.00(0.00) glue 0.00(0.58) linkN1 3.93(0.92) linkP1 4.70(0.83) linkN2 0.60(1.00) linkP2 0.74(1.00) sdclump 0.35(1.00) sdnb 0.14(1.00) sdpb 0.16(0.92) cover 0.27(1.00) free2 0.52(1.00)
+3B stars loose5     count 34.00(0.00) glue 0.00(0.67) linkN1 3.00(1.00) linkP1 3.77(1.00) linkN2 0.49(1.00) linkP2 0.56(1.00) sdclump 0.31(1.00) sdnb 0.11(1.00) sdpb 0.12(0.92) cover 0.23(1.00) free2 0.48(1.00)
+3B stars messy      count 33.50(0.00) glue 0.50(0.33) linkN1 3.22(1.00) linkP1 3.70(0.92) linkN2 0.56(1.00) linkP2 0.70(0.92) sdclump 0.35(1.00) sdnb 0.12(1.00) sdpb 0.15(1.00) cover 0.25(1.00) free2 0.45(1.00)
+3B stars deal       count 26.00(0.08) glue 0.00(0.67) linkN1 1.04(1.00) linkP1 0.85(1.00) linkN2 0.75(1.00) linkP2 0.75(1.00) sdclump 0.29(0.92) sdnb 0.08(1.00) sdpb 0.07(1.00) cover 0.38(0.00) free2 0.60(0.92)
+3B stars copy       count 18.50(0.58) glue 0.00(0.50) linkN1 1.05(1.00) linkP1 1.12(1.00) linkN2 0.85(0.83) linkP2 0.88(0.67) sdclump 0.56(0.33) sdnb 0.07(1.00) sdpb 0.07(1.00) cover 0.31(1.00) free2 0.68(0.25)
+3B stars copy hard  count 7.00(1.00) glue 0.00(0.67) linkN1 1.51(1.00) linkP1 1.62(1.00) linkN2 1.13(0.83) linkP2 1.16(0.50) sdclump 0.70(0.00) sdnb 0.09(1.00) sdpb 0.09(1.00) cover 0.36(1.00) free2 0.80(0.00)
+3B stars chain      count 23.50(0.25) glue 0.00(0.58) linkN1 1.51(1.00) linkP1 1.58(1.00) linkN2 0.77(0.92) linkP2 0.65(1.00) sdclump 0.28(1.00) sdnb 0.10(1.00) sdpb 0.09(1.00) cover 0.34(1.00) free2 0.51(1.00)
+3B stars seam       count 25.50(0.08) glue 0.00(0.67) linkN1 1.89(1.00) linkP1 1.93(1.00) linkN2 0.60(1.00) linkP2 0.59(0.92) sdclump 0.30(1.00) sdnb 0.12(1.00) sdpb 0.11(1.00) cover 0.38(0.17) free2 0.68(0.00)
+3B stars seam+page  count 24.00(0.17) glue 0.00(0.67) linkN1 2.20(1.00) linkP1 2.00(1.00) linkN2 0.60(1.00) linkP2 0.68(1.00) sdclump 0.31(1.00) sdnb 0.12(1.00) sdpb 0.11(1.00) cover 0.39(0.33) free2 0.66(0.08)

@@ -1,0 +1,40 @@
+real name patterns (places and spellings of the name in real entries) laid on Voynich pages in place of the words there; share of 20 draws that pass; same on Voynich words dealt
+== plants, scribe 1 A
+  egerton    uses 1:0.29 2:0.28 3+:0.39  on Voynich 0.95 (median ratio 0.69)  on dealt 0.35 (median ratio 0.70)
+  macerlat   uses 1:0.58 2:0.29 3+:0.12  on Voynich 0.00 (median ratio 0.79)  on dealt 0.00 (median ratio 0.86)
+  macercas   uses 1:0.53 2:0.15 3+:0.09  on Voynich 0.00 (median ratio 0.78)  on dealt 0.00 (median ratio 0.96)
+  crescenzi  uses 1:0.54 2:0.27 3+:0.10  on Voynich 0.00 (median ratio 0.78)  on dealt 0.00 (median ratio 0.84)
+  pozzuoli   uses 1:0.28 2:0.16 3+:0.25  on Voynich 1.00 (median ratio 0.67)  on dealt 0.20 (median ratio 0.72)
+  stars      uses 1:0.11 2:0.10 3+:0.64  on Voynich 1.00 (median ratio 0.62)  on dealt 1.00 (median ratio 0.59)
+== bathing, scribe 2 B, pages
+  egerton    uses 1:0.12 2:0.04 3+:0.84  on Voynich 1.00 (median ratio 0.30)  on dealt 0.10 (median ratio 0.70)
+  macerlat   uses 1:0.11 2:0.14 3+:0.75  on Voynich 0.90 (median ratio 0.35)  on dealt 0.00 (median ratio 0.91)
+  macercas   uses 1:0.42 2:0.10 3+:0.36  on Voynich 0.70 (median ratio 0.36)  on dealt 0.00 (median ratio 0.97)
+  crescenzi  uses 1:0.19 2:0.07 3+:0.71  on Voynich 1.00 (median ratio 0.34)  on dealt 0.05 (median ratio 0.77)
+  stars      uses 1:0.00 2:0.08 3+:0.77  on Voynich 1.00 (median ratio 0.30)  on dealt 0.05 (median ratio 0.78)
+== bathing, scribe 2 B, paragraphs
+  egerton    uses 1:0.35 2:0.25 3+:0.37  on Voynich 0.00 (median ratio 0.68)  on dealt 0.10 (median ratio 0.67)
+  macerlat   uses 1:0.65 2:0.24 3+:0.10  on Voynich 0.00 (median ratio 0.77)  on dealt 0.00 (median ratio 1.02)
+  macercas   uses 1:0.54 2:0.16 3+:0.07  on Voynich 0.00 (median ratio 0.76)  on dealt 0.00 (median ratio 0.85)
+  crescenzi  uses 1:0.59 2:0.22 3+:0.09  on Voynich 0.00 (median ratio 0.77)  on dealt 0.00 (median ratio 0.81)
+  pozzuoli   uses 1:0.32 2:0.16 3+:0.23  on Voynich 0.05 (median ratio 0.67)  on dealt 0.05 (median ratio 0.66)
+  stars      uses 1:0.07 2:0.12 3+:0.65  on Voynich 0.20 (median ratio 0.64)  on dealt 0.15 (median ratio 0.55)
+== plants, scribe 2 B
+  egerton    uses 1:0.21 2:0.18 3+:0.56  on Voynich 0.10 (median ratio 0.45)  on dealt 0.00 (median ratio 0.66)
+  macerlat   uses 1:0.50 2:0.31 3+:0.19  on Voynich 0.00 (median ratio 0.59)  on dealt 0.00 (median ratio 0.95)
+  macercas   uses 1:0.45 2:0.17 3+:0.12  on Voynich 0.00 (median ratio 0.60)  on dealt 0.00 (median ratio 0.94)
+  crescenzi  uses 1:0.46 2:0.25 3+:0.21  on Voynich 0.00 (median ratio 0.59)  on dealt 0.00 (median ratio 0.81)
+  pozzuoli   uses 1:0.20 2:0.21 3+:0.32  on Voynich 0.15 (median ratio 0.47)  on dealt 0.00 (median ratio 0.69)
+  stars      uses 1:0.11 2:0.09 3+:0.64  on Voynich 0.55 (median ratio 0.43)  on dealt 0.15 (median ratio 0.62)
+== stars, scribe 3 B, paragraphs
+  egerton    uses 1:0.50 2:0.28 3+:0.18  on Voynich 1.00 (median ratio 0.68)  on dealt 0.70 (median ratio 0.64)
+  macerlat   uses 1:0.70 2:0.22 3+:0.07  on Voynich 0.00 (median ratio 0.83)  on dealt 0.00 (median ratio 0.90)
+  macercas   uses 1:0.54 2:0.17 3+:0.05  on Voynich 0.00 (median ratio 0.77)  on dealt 0.10 (median ratio 0.79)
+  crescenzi  uses 1:0.65 2:0.18 3+:0.05  on Voynich 0.00 (median ratio 0.82)  on dealt 0.00 (median ratio 0.94)
+  pozzuoli   uses 1:0.38 2:0.11 3+:0.21  on Voynich 1.00 (median ratio 0.69)  on dealt 0.65 (median ratio 0.66)
+  stars      uses 1:0.12 2:0.11 3+:0.62  on Voynich 0.95 (median ratio 0.71)  on dealt 0.35 (median ratio 0.74)
+== stars, scribe 3 B, pages
+  egerton    uses 1:0.18 2:0.06 3+:0.75  on Voynich 0.00 (median ratio 0.90)  on dealt 0.10 (median ratio 0.57)
+  macercas   uses 1:0.27 2:0.18 3+:0.45  on Voynich 0.00 (median ratio 0.96)  on dealt 0.00 (median ratio 0.92)
+  crescenzi  uses 1:0.12 2:0.07 3+:0.81  on Voynich 0.00 (median ratio 0.98)  on dealt 0.00 (median ratio 0.92)
+  stars      uses 1:0.02 2:0.08 3+:0.77  on Voynich 0.00 (median ratio 0.89)  on dealt 0.10 (median ratio 0.76)

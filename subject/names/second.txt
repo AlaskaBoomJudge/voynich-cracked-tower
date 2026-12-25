@@ -1,0 +1,23 @@
+plants, scribe 1 A                ZL 95 units 7967 words: borders (80, 100.1, 0.0384, 94) leaf (48, 56.7, 0.1209, 48) pull 0.021 exact 0.1199
+plants, scribe 1 A                IT 95 units 7865 words: borders (76, 104.0, 0.0085, 94) leaf (45, 58.6, 0.0359, 48) pull 0.009 exact 0.0125
+bathing, scribe 2 B, pages        ZL 19 units 6240 words: borders (7, 19.3, 0.006, 18) leaf (2, 9.4, 0.009, 9) pull 0.033 exact 0.4048
+bathing, scribe 2 B, pages        IT 19 units 6227 words: borders (8, 16.6, 0.0299, 18) leaf (2, 8.1, 0.0232, 9) pull 0.008 exact 0.1384
+bathing, scribe 2 B, paragraphs   ZL 82 units 6199 words: borders (22, 27.1, 0.2362, 81) leaf (22, 22.6, 0.522, 62) pull 0.1634 exact 0.1439
+bathing, scribe 2 B, paragraphs   IT 81 units 6182 words: borders (20, 24.3, 0.2589, 80) leaf (19, 19.2, 0.5449, 61) pull 0.3063 exact 0.066
+plants, scribe 2 B                ZL 20 units 2345 words: borders (10, 15.8, 0.1376, 19) leaf (5, 8.6, 0.2171, 10) pull 0.1614 exact 0.1119
+plants, scribe 2 B                IT 20 units 2307 words: borders (9, 11.1, 0.3725, 19) leaf (4, 5.2, 0.4385, 10) pull 0.4073 exact 0.1169
+stars, scribe 3 B, paragraphs     ZL 272 units 10376 words: borders (71, 80.4, 0.1776, 271) leaf (66, 70.9, 0.3143, 250) pull 0.1099 exact 0.1149
+stars, scribe 3 B, paragraphs     IT 271 units 10204 words: borders (65, 82.5, 0.0368, 270) leaf (61, 71.1, 0.1463, 249) pull 0.007 exact 0.0595
+stars, scribe 3 B, pages          ZL 22 units 10376 words: borders (22, 21.9, 0.5629, 21) leaf (14, 10.2, 0.8712, 10) pull 0.001 exact 0.0015
+stars, scribe 3 B, pages          IT 22 units 10229 words: borders (25, 24.5, 0.5874, 21) leaf (17, 11.5, 0.9273, 10) pull 0.0005 exact 0.002
+star pages, one left out, pull: [('f103r', 0.0033), ('f103v', 0.0033), ('f104r', 0.0033), ('f104v', 0.0033), ('f105r', 0.0033), ('f105v', 0.0033), ('f106r', 0.0033), ('f106v', 0.0066), ('f107r', 0.0033), ('f107v', 0.0033), ('f108r', 0.0033), ('f108v', 0.0066), ('f111r', 0.0266), ('f111v', 0.01), ('f112r', 0.0033), ('f112v', 0.0033), ('f113r', 0.0033), ('f113v', 0.0033), ('f114r', 0.0033), ('f114v', 0.0066), ('f115v', 0.0066), ('f116r', 0.0066)]
+f108r okedy 16 of 32 places [24, 27, 64, 89, 201, 270, 280, 311, 321, 325, 326, 346, 380, 444, 454, 488] page length 493 other pages {'f103r': 2, 'f103v': 1, 'f105r': 1, 'f108v': 2, 'f111r': 1, 'f111v': 2, 'f112r': 3, 'f112v': 2, 'f116r': 2}
+f111r lkeedy 12 of 29 places [24, 117, 118, 132, 323, 343, 499, 525, 531, 550, 566, 590] page length 620 other pages {'f103r': 1, 'f103v': 1, 'f104r': 1, 'f104v': 1, 'f106r': 1, 'f107v': 1, 'f108r': 2, 'f108v': 4, 'f112r': 1, 'f112v': 1, 'f113v': 1, 'f114r': 1, 'f115v': 1}
+f111v otain 13 of 51 places [125, 169, 178, 190, 205, 213, 281, 309, 323, 338, 427, 483, 555] page length 565 other pages {'f103r': 2, 'f103v': 5, 'f104r': 3, 'f106v': 1, 'f107r': 2, 'f107v': 2, 'f108r': 1, 'f108v': 1, 'f111r': 2, 'f112r': 3, 'f113r': 5, 'f113v': 4, 'f114r': 1, 'f114v': 2, 'f116r': 4}
+f116r rain 7 of 14 places [96, 196, 222, 336, 345, 389, 476] page length 545 other pages {'f103r': 1, 'f103v': 2, 'f108r': 1, 'f113r': 1, 'f114v': 1, 'f115v': 1}
+f114v qotaiin 9 of 37 places [52, 76, 90, 96, 112, 128, 162, 266, 357] page length 373 other pages {'f104r': 2, 'f104v': 4, 'f105v': 1, 'f106v': 5, 'f107r': 4, 'f107v': 2, 'f108r': 1, 'f108v': 1, 'f111v': 1, 'f112v': 1, 'f113r': 2, 'f113v': 2, 'f114r': 2}
+f111v lkain 9 of 27 places [163, 250, 283, 320, 340, 350, 392, 399, 446] page length 565 other pages {'f103v': 1, 'f104r': 2, 'f107r': 2, 'f107v': 2, 'f108v': 3, 'f112v': 1, 'f115v': 3, 'f116r': 4}
+f108v qokeedar 4 of 4 places [1, 20, 363, 526] page length 580 other pages {}
+f111v Cear 7 of 16 places [116, 156, 255, 319, 429, 468, 484] page length 565 other pages {'f104r': 1, 'f106r': 1, 'f108v': 1, 'f112v': 2, 'f113r': 3, 'f116r': 1}
+f114v Ceo 8 of 33 places [49, 122, 160, 229, 273, 293, 354, 358] page length 373 other pages {'f104v': 4, 'f105v': 1, 'f106r': 1, 'f106v': 3, 'f107r': 1, 'f108r': 1, 'f111r': 1, 'f111v': 1, 'f112r': 1, 'f112v': 1, 'f113r': 2, 'f114r': 4, 'f115v': 4}
+f104r okar 9 of 41 places [77, 89, 115, 133, 151, 174, 363, 369, 371] page length 448 other pages {'f105r': 1, 'f106r': 1, 'f107r': 1, 'f107v': 1, 'f108r': 4, 'f108v': 3, 'f111r': 1, 'f111v': 2, 'f112r': 2, 'f112v': 2, 'f113r': 1, 'f113v': 7, 'f114r': 3, 'f115v': 2, 'f116r': 1}

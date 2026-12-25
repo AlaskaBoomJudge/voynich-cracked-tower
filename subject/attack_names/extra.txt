@@ -1,0 +1,36 @@
+plants, scribe 1 A
+   rare<= 0.5%: ZL 0.80(0.0382)  IT 0.73(0.0070)  IT slide 0.74(0.0029) ZL no paragraph first lines 0.84(0.0690)
+   rare<= 1.0%: ZL 0.77(0.0062)  IT 0.71(0.0005)  IT slide 0.71(0.0004) ZL no paragraph first lines 0.79(0.0087)
+   rare<= 2.0%: ZL 0.80(0.0035)  IT 0.79(0.0020)  IT slide 0.80(0.0005) ZL no paragraph first lines 0.82(0.0085)
+   dealt inside line-position classes, 0.5%: mean ratio 0.96, share as low as ZL 0.03, share chance<=.05 0.02 <=.008 0.01
+   dealt inside line-position classes, 1.0%: mean ratio 0.97, share as low as ZL 0.00, share chance<=.05 0.02 <=.008 0.00
+bathing, scribe 2 B, pages
+   rare<= 0.5%: ZL 0.36(0.0060)  IT 0.48(0.0360)  IT slide 0.49(0.0302) ZL no paragraph first lines 0.66(0.1142)
+   rare<= 1.0%: ZL 0.54(0.0065)  IT 0.55(0.0087)  IT slide 0.55(0.0047) ZL no paragraph first lines 0.57(0.0035)
+   rare<= 2.0%: ZL 0.60(0.0050)  IT 0.54(0.0012)  IT slide 0.54(0.0019) ZL no paragraph first lines 0.62(0.0025)
+   dealt inside line-position classes, 0.5%: mean ratio 0.89, share as low as ZL 0.03, share chance<=.05 0.09 <=.008 0.01
+   dealt inside line-position classes, 1.0%: mean ratio 0.89, share as low as ZL 0.03, share chance<=.05 0.10 <=.008 0.02
+bathing, scribe 2 B, paragraphs
+   rare<= 0.5%: ZL 0.81(0.2309)  IT 0.82(0.2479)  IT slide 0.82(0.2224) ZL no paragraph first lines 0.70(0.1290)
+   rare<= 1.0%: ZL 0.72(0.0382)  IT 0.83(0.1747)  IT slide 0.84(0.1436) ZL no paragraph first lines 0.74(0.0522)
+   rare<= 2.0%: ZL 0.69(0.0040)  IT 0.69(0.0062)  IT slide 0.69(0.0039) ZL no paragraph first lines 0.78(0.0225)
+   dealt inside line-position classes, 0.5%: mean ratio 0.80, share as low as ZL 0.49, share chance<=.05 0.16 <=.008 0.03
+   dealt inside line-position classes, 1.0%: mean ratio 0.86, share as low as ZL 0.20, share chance<=.05 0.14 <=.008 0.00
+plants, scribe 2 B
+   rare<= 0.5%: ZL 0.63(0.1495)  IT 0.81(0.3612)  IT slide 0.81(0.3277) ZL no paragraph first lines 0.76(0.2694)
+   rare<= 1.0%: ZL 0.76(0.1560)  IT 0.77(0.1712)  IT slide 0.76(0.1569) ZL no paragraph first lines 0.93(0.3979)
+   rare<= 2.0%: ZL 0.83(0.2272)  IT 0.68(0.0272)  IT slide 0.68(0.0061) ZL no paragraph first lines 0.95(0.4394)
+   dealt inside line-position classes, 0.5%: mean ratio 0.96, share as low as ZL 0.13, share chance<=.05 0.01 <=.008 0.00
+   dealt inside line-position classes, 1.0%: mean ratio 0.91, share as low as ZL 0.24, share chance<=.05 0.07 <=.008 0.00
+stars, scribe 3 B, paragraphs
+   rare<= 0.5%: ZL 0.88(0.1852)  IT 0.79(0.0327)  IT slide 0.79(0.0129) ZL no paragraph first lines 0.99(0.5016)
+   rare<= 1.0%: ZL 0.77(0.0035)  IT 0.77(0.0062)  IT slide 0.77(0.0005) ZL no paragraph first lines 0.95(0.3067)
+   rare<= 2.0%: ZL 0.84(0.0077)  IT 0.83(0.0045)  IT slide 0.83(0.0009) ZL no paragraph first lines 0.89(0.0502)
+   dealt inside line-position classes, 0.5%: mean ratio 0.89, share as low as ZL 0.56, share chance<=.05 0.09 <=.008 0.01
+   dealt inside line-position classes, 1.0%: mean ratio 0.84, share as low as ZL 0.24, share chance<=.05 0.41 <=.008 0.13
+stars, scribe 3 B, pages
+   rare<= 0.5%: ZL 1.01(0.5629)  IT 1.02(0.5816)  IT slide 1.02(0.5810) ZL no paragraph first lines 0.87(0.3877)
+   rare<= 1.0%: ZL 1.14(0.7691)  IT 1.08(0.6858)  IT slide 1.09(0.7141) ZL no paragraph first lines 0.91(0.3664)
+   rare<= 2.0%: ZL 0.95(0.4241)  IT 0.89(0.2934)  IT slide 0.90(0.2747) ZL no paragraph first lines 0.96(0.4251)
+   dealt inside line-position classes, 0.5%: mean ratio 1.01, share as low as ZL 0.50, share chance<=.05 0.02 <=.008 0.00
+   dealt inside line-position classes, 1.0%: mean ratio 0.99, share as low as ZL 0.79, share chance<=.05 0.03 <=.008 0.00

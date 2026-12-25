@@ -56,6 +56,13 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** Latin with stems cut to about Voynich length nearly stops standing out too, so abbreviated Latin stays possible. English, French, Hungarian and old Turkish also fail the mark at this size. It is evidence against Latin-like endings, not against language.
 - **Files:** [middles](middles/INFLECTION_FINDINGS.md)
 
+### A8. One section at a time does not help, and the plant pages do not change vocabulary like a herbal
+- **Evidence:** in Latin, Castilian and Italian books cut to one section's size, common words are clearly tied to the rarer words beside them. In three Voynich sections they are not, once the join is allowed for. In most real herbals rare words stay with their own plant; in scribe 1's plant pages only weakly.
+- **Use:** "the sections hide it, look at one alone" has now been tried. Any herbal reading should explain why each plant hardly has words of its own.
+- **Limits:** blind once about half the words are out of order or filler. Not a real test for names.
+- **Lead:** favourite words of single star pages, such as *okedy* on f108r and *lkeedy* on f111r.
+- **Files:** [subject/SECTIONS_FINDINGS.md](subject/SECTIONS_FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

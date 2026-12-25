@@ -1,0 +1,96 @@
+plants, scribe 1 A                 95 units 7967 words
+      pull                 (2.73, 2.6, np.float64(0.029))
+      borders              (80, 100.2, 0.0407, 94)
+      leaf                 (48, 56.7, 0.1114, 48)
+      copy rate            0.27
+      n                    (0.7052631578947368, 'copier 5.28+-0.18', 'dealt 0.16')
+      lean                 (0.034, 'copier -0.19+-0.02', 'dealt 0.00')
+      gap                  (1.353, 'copier 1.35+-0.06', 'dealt 0.95')
+      kin                  (1.635, 'copier 1.67+-0.11', 'dealt 0.93')
+      one                  (0.347, 'copier 0.02+-0.02', 'dealt 0.14')
+      more                 (0.158, 'copier 0.98+-0.02', 'dealt 0.01')
+      borders, stem        (85, 102.6, 0.089, 94)   leaf (56, 57.5, 0.4523, 48)
+      borders, front       (68, 77.9, 0.1786, 94)   leaf (39, 39.8, 0.488, 48)
+      first five           [0.09 0.6  0.06]
+      strongest            f2r:dan(4/14) f27r:t(3/6) f16r:opCy(3/7) f19r:tCy(4/22) f54r:dam(5/30) f90r1:qokeos(2/2) f19r:Cordy(2/2) f13r:oldy(2/2) f13v:otCy(4/28) f3r:Cam(3/7) f16r:dyky(2/2) f23r:g(3/8) f87r:soraiin(2/2) f24r:Sam(2/2)
+      planted names, share of 12 trials that pass 0.008 on borders: 30% of pages x2: 0.00; 60% of pages x2: 0.33; 100% of pages x2: 0.92; 30% of pages x3: 0.83; 60% of pages x3: 1.00; 100% of pages x3: 1.00; 30% of pages x4: 1.00; 60% of pages x4: 1.00; 100% of pages x4: 1.00;
+bathing, scribe 2 B, pages         19 units 6240 words
+      pull                 (3.12, 2.86, np.float64(0.037))
+      borders              (7, 19.3, 0.0063, 18)
+      leaf                 (2, 9.3, 0.0077, 9)
+      copy rate            0.4
+      n                    (0.7368421052631579, 'copier 8.59+-0.58', 'dealt 0.07')
+      lean                 (-0.209, 'copier -0.23+-0.03', 'dealt 0.04')
+      gap                  (1.433, 'copier 1.40+-0.11', 'dealt 0.52')
+      kin                  (1.409, 'copier 1.52+-0.12', 'dealt 1.06')
+      one                  (0.158, 'copier 0.00+-0.00', 'dealt 0.07')
+      more                 (0.263, 'copier 1.00+-0.00', 'dealt 0.00')
+      borders, stem        (9, 17.4, 0.0485, 18)   leaf (2, 8.8, 0.0173, 9)
+      borders, front       (7, 17.0, 0.0147, 18)   leaf (1, 8.4, 0.0037, 9)
+      first five           [0.07 0.94 0.05]
+      strongest            f84v:okey(6/11) f80v:olkain(9/26) f76v:saiin(9/30) f81v:ytedy(4/7) f80v:kain(6/14) f77r:Cedaiin(4/6) f78r:kedy(6/18) f84v:kCdy(3/3) f76v:okor(3/3) f77r:qotaiin(5/13) f80r:SeTy(5/11) f84v:dol(7/28) f75v:olCedy(6/22) f80r:CeTy(6/17)
+      planted names, share of 12 trials that pass 0.008 on borders: 30% of pages x2: 0.92; 60% of pages x2: 0.83; 100% of pages x2: 0.92; 30% of pages x3: 0.75; 60% of pages x3: 0.75; 100% of pages x3: 0.92; 30% of pages x4: 0.92; 60% of pages x4: 1.00; 100% of pages x4: 0.92;
+bathing, scribe 2 B, paragraphs    82 units 6199 words
+      pull                 (2.19, 2.11, np.float64(0.1738))
+      borders              (22, 27.1, 0.2344, 81)
+      leaf                 (22, 22.6, 0.5119, 62)
+      copy rate            0.29
+      n                    (0.32926829268292684, 'copier 3.72+-0.16', 'dealt 0.09')
+      lean                 (0.007, 'copier -0.18+-0.03', 'dealt -0.01')
+      gap                  (1.456, 'copier 1.31+-0.08', 'dealt 0.79')
+      kin                  (1.511, 'copier 1.71+-0.12', 'dealt 1.06')
+      one                  (0.256, 'copier 0.11+-0.04', 'dealt 0.08')
+      more                 (0.037, 'copier 0.85+-0.05', 'dealt 0.00')
+      borders, stem        (16, 19.4, 0.3006, 81)   leaf (13, 14.8, 0.4153, 62)
+      borders, front       (22, 20.7, 0.6573, 81)   leaf (21, 17.1, 0.8286, 62)
+      first five           [0.19 0.9  0.06]
+      strongest            f82v:rol(4/11) f84v:dol(7/28) f76v:okor(3/3) f84v:okey(5/11) f80v:olkain(5/26) f81v:ytedy(4/7) f78r:kedy(5/18) f77r:dalo(2/2) f80r:solCey(2/3) f77r:Cedaiin(3/6) f80r:SeTy(4/11) f77v:Cs(2/2) f83r:solkeedy(2/3) f83v:Seol(4/25)
+      planted names, share of 12 trials that pass 0.008 on borders: 30% of pages x2: 0.00; 60% of pages x2: 0.00; 100% of pages x2: 0.00; 30% of pages x3: 0.00; 60% of pages x3: 0.42; 100% of pages x3: 0.92; 30% of pages x4: 0.08; 60% of pages x4: 1.00; 100% of pages x4: 1.00;
+plants, scribe 2 B                 20 units 2345 words
+      pull                 (2.21, 2.1, np.float64(0.1588))
+      borders              (10, 15.9, 0.1417, 19)
+      leaf                 (5, 8.6, 0.2156, 10)
+      copy rate            0.17
+      n                    (0.15, 'copier 1.29+-0.20', 'dealt 0.04')
+      lean                 (-0.303, 'copier -0.30+-0.07', 'dealt 0.12')
+      gap                  (0.814, 'copier 1.34+-0.25', 'dealt 0.76')
+      kin                  (1.925, 'copier 1.22+-0.24', 'dealt 0.92')
+      one                  (0.15, 'copier 0.38+-0.09', 'dealt 0.04')
+      more                 (0.0, 'copier 0.36+-0.11', 'dealt 0.00')
+      borders, stem        (11, 13.2, 0.3588, 19)   leaf (5, 7.3, 0.2946, 10)
+      borders, front       (10, 12.1, 0.387, 19)   leaf (7, 6.2, 0.6945, 10)
+      first five           [0.   0.52 0.  ]
+      strongest            f46r:See(4/5) f55v:ykain(3/4) f26r:ytedy(4/10)
+      planted names, share of 12 trials that pass 0.008 on borders: 30% of pages x2: 0.00; 60% of pages x2: 0.00; 100% of pages x2: 0.00; 30% of pages x3: 0.00; 60% of pages x3: 0.00; 100% of pages x3: 0.00; 30% of pages x4: 0.00; 60% of pages x4: 0.08; 100% of pages x4: 1.00;
+stars, scribe 3 B, paragraphs      272 units 10376 words
+      pull                 (1.36, 1.28, np.float64(0.0929))
+      borders              (71, 80.4, 0.1815, 271)
+      leaf                 (66, 70.9, 0.3214, 250)
+      copy rate            0.3
+      n                    (0.23529411764705882, 'copier 3.10+-0.08', 'dealt 0.10')
+      lean                 (0.058, 'copier -0.17+-0.01', 'dealt 0.01')
+      gap                  (0.996, 'copier 1.17+-0.03', 'dealt 0.93')
+      kin                  (1.812, 'copier 2.37+-0.12', 'dealt 0.96')
+      one                  (0.151, 'copier 0.15+-0.02', 'dealt 0.09')
+      more                 (0.04, 'copier 0.81+-0.02', 'dealt 0.00')
+      borders, stem        (54, 62.0, 0.1814, 271)   leaf (50, 57.8, 0.1838, 250)
+      borders, front       (83, 73.2, 0.8654, 271)   leaf (81, 72.9, 0.8248, 250)
+      first five           [0.2  0.72 0.05]
+      strongest            f108r:okedy(4/32) f106r:aror(2/3) f112r:qeey(2/2) f104v:Seol(3/23) f106v:Codal(2/3) f107r:Ctl(2/2) f115v:qokCey(3/13) f112r:okeeor(2/3) f108r:qokeo(2/3) f113r:Cear(3/16) f104r:olkCedy(2/4) f104v:qotCeo(2/3) f116r:rain(4/14) f104r:yteeody(2/3)
+      planted names, share of 12 trials that pass 0.008 on borders: 30% of pages x2: 0.58; 60% of pages x2: 1.00; 100% of pages x2: 1.00; 30% of pages x3: 1.00; 60% of pages x3: 1.00; 100% of pages x3: 1.00; 30% of pages x4: 1.00; 60% of pages x4: 1.00; 100% of pages x4: 1.00;
+stars, scribe 3 B, pages           22 units 10376 words
+      pull                 (3.98, 3.48, np.float64(0.001))
+      borders              (22, 21.6, 0.5795, 21)
+      leaf                 (14, 10.2, 0.8716, 10)
+      copy rate            0.46
+      n                    (1.5909090909090908, 'copier 18.02+-0.65', 'dealt 0.17')
+      lean                 (0.012, 'copier -0.21+-0.02', 'dealt 0.15')
+      gap                  (1.039, 'copier 1.44+-0.14', 'dealt 1.83')
+      kin                  (2.093, 'copier 1.84+-0.17', 'dealt 0.96')
+      one                  (0.364, 'copier 0.00+-0.00', 'dealt 0.15')
+      more                 (0.455, 'copier 1.00+-0.00', 'dealt 0.01')
+      borders, stem        (10, 16.7, 0.0841, 21)   leaf (3, 8.1, 0.061, 10)
+      borders, front       (13, 20.2, 0.1104, 21)   leaf (10, 9.8, 0.6026, 10)
+      first five           [0.06 0.95 0.09]
+      strongest            f108r:okedy(16/32) f111r:lkeedy(12/29) f111v:otain(13/51) f116r:rain(7/14) f114v:qotaiin(9/37) f111v:lkain(9/27) f108v:qokeedar(4/4) f111v:Cear(7/16) f114v:Ceo(8/33) f104r:okar(9/41) f113v:polaiin(4/6) f114r:dair(7/26) f108r:ykeol(3/3) f116r:qol(7/23)
+      planted names, share of 12 trials that pass 0.008 on borders: 30% of pages x2: 0.00; 60% of pages x2: 0.00; 100% of pages x2: 0.00; 30% of pages x3: 0.00; 60% of pages x3: 0.00; 100% of pages x3: 0.00; 30% of pages x4: 0.00; 60% of pages x4: 0.00; 100% of pages x4: 0.00;

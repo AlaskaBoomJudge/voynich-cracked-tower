@@ -1,0 +1,8 @@
+test 1A plants same language: right among shared common words 0.228 best 0.76 luck 0.018 | other language: right side grammar/content [0.67 0.53] | language named right 4 of 12 | fake fits worse than the real text in 0.98
+    egerton:IT macerLA:LA macerCA:CA crescenzi:CA viterbo:IT pozzuoli:CA scot:CA torrella:CA astronomia:CA trotula:CA platearius:CA tratados:CA
+test 2B baths same language: right among shared common words 0.192 best 0.43 luck 0.021 | other language: right side grammar/content [0.65 0.51] | language named right 2 of 12 | fake fits worse than the real text in 0.96
+    egerton:CA macerLA:CA macerCA:CA crescenzi:CA viterbo:CA pozzuoli:CA scot:CA torrella:CA astronomia:CA trotula:CA platearius:IT tratados:IT
+test 2B plants same language: right among shared common words 0.129 best 0.36 luck 0.019 | other language: right side grammar/content [0.63 0.51] | language named right 6 of 12 | fake fits worse than the real text in 0.96
+    egerton:IT macerLA:LA macerCA:CA crescenzi:IT viterbo:IT pozzuoli:CA scot:CA torrella:LA astronomia:CA trotula:IT platearius:CA tratados:CA
+test 3B stars same language: right among shared common words 0.216 best 0.55 luck 0.019 | other language: right side grammar/content [0.67 0.54] | language named right 3 of 12 | fake fits worse than the real text in 0.94
+    egerton:CA macerLA:CA macerCA:CA crescenzi:CA viterbo:CA pozzuoli:CA scot:CA torrella:IT astronomia:CA trotula:CA platearius:CA tratados:CA

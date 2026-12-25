@@ -1,0 +1,7 @@
+false alarms: dealt / near copier (Voynich words) / running books, share of 200 (books 40) with chance <=.05 and <=.008
+plants, scribe 1 A dealt: 0.01 0.000 | near .4/40: 0.00 0.000 | near .5/15: 0.03 0.000 | platearius: 0.00 0.000 | scot: 0.00 0.000 | torrella: 0.00 0.000 | tratados: 0.00 0.000
+bathing, scribe 2 B, pages dealt: 0.01 0.000 | near .4/40: 0.06 0.000 | near .5/15: 0.05 0.000 | platearius: 0.05 0.000 | scot: 0.03 0.000 | torrella: 0.00 0.000 | tratados: 0.03 0.025
+bathing, scribe 2 B, paragraphs dealt: 0.02 0.000 | near .4/40: 0.04 0.007 | near .5/15: 0.04 0.000 | platearius: 0.00 0.000 | scot: 0.05 0.000 | torrella: 0.05 0.000 | tratados: 0.00 0.000
+plants, scribe 2 B dealt: 0.01 0.000 | near .4/40: 0.02 0.000 | near .5/15: 0.03 0.000 | platearius: 0.03 0.000 | scot: 0.03 0.000 | torrella: 0.05 0.000 | tratados: 0.03 0.000
+stars, scribe 3 B, paragraphs dealt: 0.01 0.000 | near .4/40: 0.00 0.000 | near .5/15: 0.02 0.000 | platearius: 0.00 0.000 | scot: 0.03 0.000 | torrella: 0.00 0.000 | tratados: 0.03 0.000
+stars, scribe 3 B, pages dealt: 0.03 0.007 | near .4/40: 0.03 0.000 | near .5/15: 0.05 0.007 | platearius: 0.10 0.025 | scot: 0.03 0.000 | torrella: 0.00 0.000 | tratados: 0.05 0.025

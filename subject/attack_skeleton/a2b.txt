@@ -1,0 +1,12 @@
+1A plants plain          linkN50 pass all 12 beats seam 12 of 12, ratio 2.40/3.01/4.95 | linkP50 pass all 11 beats seam 12 of 12, ratio 1.71/3.44/4.77 | PAIR50 pass all 8 beats seam 10 of 12, ratio 0.91/1.46/1.98
+1A plants dressed        linkN50 pass all 12 beats seam 12 of 12, ratio 2.95/4.70/9.80 | linkP50 pass all 12 beats seam 12 of 12, ratio 3.05/6.51/11.30 | PAIR50 pass all 11 beats seam 12 of 12, ratio 1.54/2.38/3.27
+1A plants messy dressed  linkN50 pass all 10 beats seam 12 of 12, ratio 1.55/3.59/9.36 | linkP50 pass all 11 beats seam 12 of 12, ratio 2.57/4.45/8.53 | PAIR50 pass all 4 beats seam 6 of 12, ratio 0.87/1.15/1.63
+   mean z2, before-rarer grammar/content, after-rarer grammar/content [6.87 3.52 6.77 5.38]
+2B baths plain          linkN50 pass all 11 beats seam 12 of 12, ratio 1.79/2.74/3.77 | linkP50 pass all 12 beats seam 12 of 12, ratio 1.78/2.80/4.31 | PAIR50 pass all 6 beats seam 10 of 12, ratio 0.86/1.34/1.76
+2B baths dressed        linkN50 pass all 12 beats seam 12 of 12, ratio 2.72/6.62/11.81 | linkP50 pass all 12 beats seam 12 of 12, ratio 2.67/6.87/11.77 | PAIR50 pass all 10 beats seam 12 of 12, ratio 1.40/2.91/6.47
+2B baths messy dressed  linkN50 pass all 9 beats seam 11 of 12, ratio 1.25/3.98/12.30 | linkP50 pass all 11 beats seam 12 of 12, ratio 2.30/3.98/12.13 | PAIR50 pass all 3 beats seam 6 of 12, ratio 0.78/1.16/4.27
+   mean z2, before-rarer grammar/content, after-rarer grammar/content [6.51 2.81 5.41 4.6 ]
+3B stars plain          linkN50 pass all 12 beats seam 12 of 12, ratio 2.20/2.91/4.53 | linkP50 pass all 12 beats seam 12 of 12, ratio 1.93/3.52/6.56 | PAIR50 pass all 10 beats seam 10 of 12, ratio 1.06/1.56/2.17
+3B stars dressed        linkN50 pass all 12 beats seam 12 of 12, ratio 4.22/6.79/22.26 | linkP50 pass all 12 beats seam 12 of 12, ratio 3.95/9.32/21.27 | PAIR50 pass all 12 beats seam 12 of 12, ratio 2.19/3.88/7.58
+3B stars messy dressed  linkN50 pass all 9 beats seam 12 of 12, ratio 1.87/4.84/16.74 | linkP50 pass all 11 beats seam 12 of 12, ratio 2.53/6.14/16.87 | PAIR50 pass all 5 beats seam 8 of 12, ratio 0.91/1.46/3.38
+   mean z2, before-rarer grammar/content, after-rarer grammar/content [6.43 3.95 7.95 5.45]

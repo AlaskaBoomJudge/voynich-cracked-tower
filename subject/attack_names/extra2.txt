@@ -1,0 +1,12 @@
+scribe 1, rare<=0.5%: leaf only ZL (48, 56.7, 0.1197, 48) IT (45, 58.7, 0.037, 48)
+scribe 1, rare<=1.0%: leaf only ZL (84, 98.3, 0.065, 48) IT (76, 97.1, 0.017, 48)
+scribe 1, rare<=2.0%: leaf only ZL (161, 186.0, 0.0497, 48) IT (152, 178.0, 0.0235, 48)
+  1% limit, dealt: median 0.99 <=.05 0.01 <=.008 0.007
+  1% limit, near .4/40: median 1.00 <=.05 0.01 <=.008 0.007
+  1% limit, near .5/15: median 1.01 <=.05 0.01 <=.008 0.000
+  1% limit, page taste in signs: median 0.91 <=.05 0.15 <=.008 0.020
+  1% limit, page copier .05: median 0.77 <=.05 0.87 <=.008 0.533
+  1% limit, page copier .1: median 0.60 <=.05 1.00 <=.008 1.000
+star pages pull: slide 0.0007 inside leaf 0.0047 no paragraph first lines, slide 0.0027
+star pages pull, rare limit 0.0025 0.05
+star pages pull, rare limit 0.01 0.0013

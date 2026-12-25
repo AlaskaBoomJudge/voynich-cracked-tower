@@ -1,0 +1,36 @@
+12 1A plants>2B baths              n= 44 shared 0.38 [0.29,0.45] steady 0.36 [0.30,0.47] coverB 0.25 [0.17,0.30] keep 0.51 [0.33,0.61] auc 0.69 [0.59,0.83] aucf 0.66 [0.56,0.84]
+   its seam+page fakes             n= 44 shared 0.38 [0.30,0.47] steady 0.35 [0.28,0.49] coverB 0.25 [0.15,0.30] keep 0.50 [0.33,0.60] auc 0.59 [0.46,0.71] aucf 0.53 [0.40,0.69]
+   steady words are grammar words, AUC 0.76
+12 2B baths>1A plants              n= 44 shared 0.39 [0.30,0.47] steady 0.36 [0.29,0.45] coverB 0.24 [0.17,0.35] keep 0.51 [0.33,0.62] auc 0.70 [0.58,0.82] aucf 0.66 [0.54,0.81]
+   its seam+page fakes             n= 44 shared 0.38 [0.29,0.44] steady 0.34 [0.27,0.43] coverB 0.25 [0.15,0.35] keep 0.50 [0.30,0.60] auc 0.61 [0.52,0.75] aucf 0.56 [0.44,0.70]
+   steady words are grammar words, AUC 0.74
+12 1A plants>2B plants             n= 44 shared 0.35 [0.26,0.41] steady 0.35 [0.26,0.44] coverB 0.24 [0.15,0.34] keep 0.50 [0.34,0.62] auc 0.73 [0.58,0.82] aucf 0.67 [0.54,0.82]
+   its seam+page fakes             n= 44 shared 0.34 [0.25,0.41] steady 0.36 [0.24,0.44] coverB 0.24 [0.15,0.35] keep 0.48 [0.30,0.62] auc 0.61 [0.49,0.77] aucf 0.55 [0.44,0.67]
+   steady words are grammar words, AUC 0.72
+12 2B plants>1A plants             n= 44 shared 0.34 [0.26,0.44] steady 0.30 [0.21,0.42] coverB 0.23 [0.14,0.35] keep 0.46 [0.29,0.56] auc 0.71 [0.62,0.84] aucf 0.72 [0.56,0.86]
+   its seam+page fakes             n= 44 shared 0.34 [0.22,0.41] steady 0.29 [0.17,0.37] coverB 0.22 [0.14,0.34] keep 0.44 [0.25,0.53] auc 0.63 [0.46,0.74] aucf 0.57 [0.37,0.70]
+   steady words are grammar words, AUC 0.75
+12 1A plants>3B stars              n= 44 shared 0.38 [0.29,0.49] steady 0.36 [0.28,0.48] coverB 0.24 [0.16,0.35] keep 0.51 [0.34,0.64] auc 0.71 [0.61,0.85] aucf 0.70 [0.55,0.89]
+   its seam+page fakes             n= 44 shared 0.40 [0.30,0.48] steady 0.36 [0.25,0.48] coverB 0.24 [0.16,0.36] keep 0.49 [0.34,0.63] auc 0.57 [0.46,0.66] aucf 0.55 [0.43,0.62]
+   steady words are grammar words, AUC 0.75
+12 3B stars>1A plants              n= 44 shared 0.39 [0.31,0.46] steady 0.36 [0.28,0.46] coverB 0.25 [0.15,0.35] keep 0.52 [0.35,0.65] auc 0.70 [0.56,0.86] aucf 0.70 [0.50,0.84]
+   its seam+page fakes             n= 44 shared 0.37 [0.29,0.44] steady 0.34 [0.26,0.46] coverB 0.25 [0.15,0.35] keep 0.51 [0.34,0.64] auc 0.60 [0.49,0.72] aucf 0.58 [0.41,0.71]
+   steady words are grammar words, AUC 0.75
+12 2B baths>2B plants              n= 44 shared 0.36 [0.28,0.46] steady 0.34 [0.26,0.53] coverB 0.24 [0.17,0.39] keep 0.46 [0.33,0.64] auc 0.71 [0.56,0.84] aucf 0.69 [0.54,0.81]
+   its seam+page fakes             n= 44 shared 0.36 [0.28,0.44] steady 0.35 [0.24,0.49] coverB 0.24 [0.16,0.39] keep 0.47 [0.32,0.64] auc 0.60 [0.49,0.71] aucf 0.55 [0.40,0.70]
+   steady words are grammar words, AUC 0.72
+12 2B plants>2B baths              n= 44 shared 0.34 [0.26,0.44] steady 0.28 [0.21,0.38] coverB 0.23 [0.15,0.33] keep 0.44 [0.30,0.57] auc 0.71 [0.64,0.85] aucf 0.69 [0.57,0.84]
+   its seam+page fakes             n= 44 shared 0.31 [0.26,0.40] steady 0.26 [0.19,0.36] coverB 0.22 [0.15,0.33] keep 0.43 [0.28,0.55] auc 0.58 [0.46,0.72] aucf 0.51 [0.37,0.69]
+   steady words are grammar words, AUC 0.73
+12 2B baths>3B stars               n= 44 shared 0.38 [0.30,0.47] steady 0.36 [0.29,0.46] coverB 0.25 [0.16,0.31] keep 0.49 [0.33,0.60] auc 0.73 [0.63,0.84] aucf 0.74 [0.59,0.84]
+   its seam+page fakes             n= 44 shared 0.37 [0.30,0.48] steady 0.35 [0.26,0.44] coverB 0.24 [0.15,0.31] keep 0.48 [0.32,0.59] auc 0.59 [0.50,0.72] aucf 0.54 [0.42,0.64]
+   steady words are grammar words, AUC 0.76
+12 3B stars>2B baths               n= 44 shared 0.38 [0.29,0.47] steady 0.36 [0.25,0.47] coverB 0.24 [0.16,0.35] keep 0.51 [0.34,0.61] auc 0.74 [0.55,0.83] aucf 0.71 [0.55,0.84]
+   its seam+page fakes             n= 44 shared 0.38 [0.29,0.47] steady 0.38 [0.25,0.45] coverB 0.24 [0.15,0.35] keep 0.51 [0.34,0.61] auc 0.60 [0.44,0.73] aucf 0.53 [0.38,0.70]
+   steady words are grammar words, AUC 0.75
+12 2B plants>3B stars              n= 44 shared 0.34 [0.28,0.42] steady 0.30 [0.22,0.40] coverB 0.24 [0.15,0.36] keep 0.46 [0.30,0.58] auc 0.70 [0.56,0.88] aucf 0.72 [0.55,0.87]
+   its seam+page fakes             n= 44 shared 0.32 [0.25,0.38] steady 0.26 [0.18,0.35] coverB 0.22 [0.13,0.38] keep 0.42 [0.27,0.53] auc 0.62 [0.49,0.74] aucf 0.51 [0.40,0.68]
+   steady words are grammar words, AUC 0.72
+12 3B stars>2B plants              n= 44 shared 0.34 [0.28,0.45] steady 0.33 [0.25,0.50] coverB 0.25 [0.16,0.31] keep 0.48 [0.34,0.65] auc 0.69 [0.54,0.81] aucf 0.70 [0.55,0.80]
+   its seam+page fakes             n= 44 shared 0.32 [0.28,0.43] steady 0.32 [0.25,0.50] coverB 0.25 [0.14,0.30] keep 0.49 [0.32,0.64] auc 0.64 [0.48,0.72] aucf 0.57 [0.42,0.71]
+   steady words are grammar words, AUC 0.73

@@ -1,0 +1,24 @@
+1A plants real    vs seam              linkN1: above in 1.00, 2.35 times linkP1: above in 1.00, 3.28 times sdnb: above in 1.00, 1.59 times sdpb: above in 1.00, 1.75 times
+1A plants real    vs seam+page         linkN1: above in 1.00, 2.67 times linkP1: above in 1.00, 2.97 times sdnb: above in 1.00, 1.62 times sdpb: above in 1.00, 1.65 times
+1A plants real    vs chain             linkN1: above in 1.00, 3.63 times linkP1: above in 1.00, 5.14 times sdnb: above in 1.00, 2.00 times sdpb: above in 1.00, 2.28 times
+1A plants real    vs copy hard         linkN1: above in 1.00, 4.24 times linkP1: above in 1.00, 5.36 times sdnb: above in 1.00, 2.16 times sdpb: above in 1.00, 2.41 times
+1A plants messy2  vs messy2 seam       linkN1: above in 0.96, 2.16 times linkP1: above in 1.00, 1.97 times sdnb: above in 0.87, 1.30 times sdpb: above in 1.00, 1.32 times
+1A plants messy2  vs messy2 seam+page  linkN1: above in 0.96, 1.93 times linkP1: above in 1.00, 1.93 times sdnb: above in 0.87, 1.39 times sdpb: above in 0.96, 1.31 times
+2B baths  real    vs seam              linkN1: above in 1.00, 2.75 times linkP1: above in 1.00, 2.96 times sdnb: above in 1.00, 1.62 times sdpb: above in 1.00, 1.61 times
+2B baths  real    vs seam+page         linkN1: above in 1.00, 2.44 times linkP1: above in 1.00, 3.14 times sdnb: above in 1.00, 1.51 times sdpb: above in 1.00, 1.74 times
+2B baths  real    vs chain             linkN1: above in 1.00, 3.66 times linkP1: above in 1.00, 4.29 times sdnb: above in 1.00, 1.79 times sdpb: above in 1.00, 2.08 times
+2B baths  real    vs copy hard         linkN1: above in 1.00, 4.13 times linkP1: above in 1.00, 4.94 times sdnb: above in 0.96, 2.21 times sdpb: above in 1.00, 2.27 times
+2B baths  messy2  vs messy2 seam       linkN1: above in 1.00, 1.54 times linkP1: above in 0.96, 2.00 times sdnb: above in 0.87, 1.21 times sdpb: above in 1.00, 1.29 times
+2B baths  messy2  vs messy2 seam+page  linkN1: above in 0.91, 1.95 times linkP1: above in 0.96, 2.17 times sdnb: above in 0.91, 1.29 times sdpb: above in 0.96, 1.35 times
+2B plants real    vs seam              linkN1: above in 1.00, 1.70 times linkP1: above in 0.96, 2.09 times sdnb: above in 0.96, 1.42 times sdpb: above in 1.00, 1.55 times
+2B plants real    vs seam+page         linkN1: above in 1.00, 1.85 times linkP1: above in 0.96, 2.02 times sdnb: above in 1.00, 1.48 times sdpb: above in 1.00, 1.42 times
+2B plants real    vs chain             linkN1: above in 1.00, 2.25 times linkP1: above in 1.00, 2.37 times sdnb: above in 1.00, 1.56 times sdpb: above in 1.00, 1.61 times
+2B plants real    vs copy hard         linkN1: above in 1.00, 2.54 times linkP1: above in 1.00, 2.64 times sdnb: above in 1.00, 1.77 times sdpb: above in 1.00, 1.77 times
+2B plants messy2  vs messy2 seam       linkN1: above in 0.83, 1.18 times linkP1: above in 0.87, 1.43 times sdnb: above in 0.70, 1.11 times sdpb: above in 0.74, 1.20 times
+2B plants messy2  vs messy2 seam+page  linkN1: above in 0.78, 1.39 times linkP1: above in 0.87, 1.42 times sdnb: above in 0.70, 1.11 times sdpb: above in 0.87, 1.16 times
+3B stars  real    vs seam              linkN1: above in 1.00, 3.58 times linkP1: above in 1.00, 3.73 times sdnb: above in 1.00, 1.70 times sdpb: above in 1.00, 1.87 times
+3B stars  real    vs seam+page         linkN1: above in 1.00, 2.89 times linkP1: above in 1.00, 3.42 times sdnb: above in 1.00, 1.79 times sdpb: above in 1.00, 1.73 times
+3B stars  real    vs chain             linkN1: above in 1.00, 4.55 times linkP1: above in 1.00, 6.06 times sdnb: above in 1.00, 2.05 times sdpb: above in 1.00, 2.25 times
+3B stars  real    vs copy hard         linkN1: above in 0.96, 5.09 times linkP1: above in 1.00, 6.40 times sdnb: above in 1.00, 2.49 times sdpb: above in 1.00, 2.51 times
+3B stars  messy2  vs messy2 seam       linkN1: above in 1.00, 2.11 times linkP1: above in 1.00, 2.35 times sdnb: above in 0.96, 1.42 times sdpb: above in 0.96, 1.42 times
+3B stars  messy2  vs messy2 seam+page  linkN1: above in 1.00, 2.31 times linkP1: above in 0.96, 2.28 times sdnb: above in 0.96, 1.32 times sdpb: above in 0.96, 1.35 times

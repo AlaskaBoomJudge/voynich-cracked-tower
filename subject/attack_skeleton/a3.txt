@@ -1,0 +1,25 @@
+egerton 84547 most shared 6-word runs with practice book latin_bacon_secretum_secretorum 0.0000
+macerLA 14123 most shared 6-word runs with practice book castilian_chirino_espejo_menor_dano_medicina 0.0000
+macerCA 16740 most shared 6-word runs with practice book castilian_compendio_medicina_gomez_salamanca 0.0012
+crescenzi 32596 most shared 6-word runs with practice book italianmed_spezi_due_trattati_uccelli 0.0000
+viterbo 4814 most shared 6-word runs with practice book castilian_chirino_espejo_menor_dano_medicina 0.0000
+pozzuoli 4341 most shared 6-word runs with practice book castilian_chirino_espejo_menor_dano_medicina 0.0000
+scot 79149 most shared 6-word runs with practice book latin_bacon_secretum_secretorum 0.0000
+torrella 49224 most shared 6-word runs with practice book castilian_chirino_espejo_menor_dano_medicina 0.0000
+astronomia 272989 most shared 6-word runs with practice book castilian_lapidario_alfonso_x 0.0009
+trotula 15985 most shared 6-word runs with practice book castilian_chirino_espejo_menor_dano_medicina 0.0000
+platearius 40741 most shared 6-word runs with practice book castilian_chirino_espejo_menor_dano_medicina 0.0000
+tratados 127305 most shared 6-word runs with practice book castilian_lilio_medicina_gordonio 0.0005
+1A plants 2B baths 0.54 0.64 p 0.278
+2B baths 1A plants 0.59 0.67 p 0.291
+1A plants 2B plants 0.61 0.71 p 0.212
+2B plants 1A plants 0.55 0.7 p 0.503
+1A plants 3B stars 0.69 0.68 p 0.046
+3B stars 1A plants 0.76 0.66 p 0.007
+2B baths 2B plants 0.55 0.63 p 0.212
+2B plants 2B baths 0.46 0.65 p 0.709
+2B baths 3B stars 0.73 0.63 p 0.013
+3B stars 2B baths 0.58 0.63 p 0.205
+2B plants 3B stars 0.46 0.64 p 0.728
+3B stars 2B plants 0.56 0.61 p 0.192
+Voynich hits 3 | fakes' hits: mean 0.64 share with 3 or more 0.013333333333333334 2 or more 0.16666666666666666

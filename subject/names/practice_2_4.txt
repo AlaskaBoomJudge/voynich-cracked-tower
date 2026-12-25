@@ -1,0 +1,503 @@
+== bathing, scribe 2 B, paragraphs
+egerton 0                          82 units 6199 words
+      pull                 (4.23, 3.5, np.float64(0.005))
+      borders              (6, 49.5, 0.0005, 81)
+      leaf                 (5, 38.5, 0.0005, 61)
+      copy rate            0.24
+      n                    (1.9878048780487805, 'copier 4.25+-0.15', 'dealt 0.13')
+      lean                 (-0.048, 'copier -0.19+-0.03', 'dealt -0.04')
+      gap                  (0.969, 'copier 1.33+-0.07', 'dealt 0.99')
+      kin                  (3.59, 'copier 3.59+-0.75', 'dealt 0.82')
+      one                  (0.183, 'copier 0.08+-0.03', 'dealt 0.12')
+      more                 (0.476, 'copier 0.91+-0.03', 'dealt 0.01')
+      name uses 0/1/2/3+   [2, 26, 19, 35]
+      best word is the name 30 of 54 pages with a special word; 44 of them use the name twice
+      name among special   47 of 163
+      lean of names        -0.407
+egerton 1                          82 units 6199 words
+      pull                 (3.88, 3.37, np.float64(0.005))
+      borders              (0, 45.0, 0.0005, 81)
+      leaf                 (0, 34.7, 0.0005, 62)
+      copy rate            0.19
+      n                    (2.097560975609756, 'copier 3.41+-0.22', 'dealt 0.17')
+      lean                 (-0.037, 'copier -0.22+-0.03', 'dealt 0.03')
+      gap                  (0.904, 'copier 1.36+-0.09', 'dealt 0.98')
+      kin                  (3.876, 'copier 3.45+-1.03', 'dealt 0.89')
+      one                  (0.22, 'copier 0.13+-0.04', 'dealt 0.14')
+      more                 (0.476, 'copier 0.83+-0.04', 'dealt 0.01')
+      name uses 0/1/2/3+   [3, 26, 23, 30]
+      best word is the name 30 of 57 pages with a special word; 41 of them use the name twice
+      name among special   45 of 172
+      lean of names        -0.437
+egerton 2                          82 units 6199 words
+      pull                 (4.48, 3.73, np.float64(0.005))
+      borders              (7, 54.1, 0.0005, 81)
+      leaf                 (7, 41.2, 0.0005, 62)
+      copy rate            0.16
+      n                    (2.182926829268293, 'copier 2.88+-0.20', 'dealt 0.16')
+      lean                 (-0.041, 'copier -0.22+-0.03', 'dealt -0.01')
+      gap                  (0.969, 'copier 1.33+-0.08', 'dealt 1.04')
+      kin                  (4.266, 'copier 3.01+-0.71', 'dealt 0.96')
+      one                  (0.171, 'copier 0.17+-0.03', 'dealt 0.13')
+      more                 (0.549, 'copier 0.77+-0.05', 'dealt 0.01')
+      name uses 0/1/2/3+   [2, 25, 21, 34]
+      best word is the name 29 of 59 pages with a special word; 47 of them use the name twice
+      name among special   52 of 179
+      lean of names        -0.406
+egerton 3                          82 units 6199 words
+      pull                 (4.39, 3.77, np.float64(0.005))
+      borders              (7, 56.2, 0.0005, 81)
+      leaf                 (7, 44.9, 0.0005, 63)
+      copy rate            0.21
+      n                    (2.0609756097560976, 'copier 3.84+-0.20', 'dealt 0.14')
+      lean                 (-0.099, 'copier -0.21+-0.03', 'dealt 0.02')
+      gap                  (1.143, 'copier 1.34+-0.07', 'dealt 0.98')
+      kin                  (4.658, 'copier 3.63+-1.05', 'dealt 0.94')
+      one                  (0.195, 'copier 0.09+-0.03', 'dealt 0.12')
+      more                 (0.549, 'copier 0.87+-0.03', 'dealt 0.01')
+      name uses 0/1/2/3+   [1, 24, 22, 35]
+      best word is the name 32 of 61 pages with a special word; 50 of them use the name twice
+      name among special   52 of 169
+      lean of names        -0.497
+macerlat 0                         76 units 6069 words
+      pull                 (2.69, 2.49, np.float64(0.0398))
+      borders              (9, 20.6, 0.0045, 75)
+      leaf                 (7, 15.2, 0.0205, 58)
+      copy rate            0.06
+      n                    (0.5526315789473685, 'copier 1.35+-0.12', 'dealt 0.19')
+      lean                 (-0.067, 'copier -0.20+-0.04', 'dealt -0.00')
+      gap                  (0.953, 'copier 1.39+-0.18', 'dealt 0.98')
+      kin                  (2.363, 'copier 2.46+-0.85', 'dealt 0.92')
+      one                  (0.276, 'copier 0.34+-0.05', 'dealt 0.15')
+      more                 (0.132, 'copier 0.39+-0.05', 'dealt 0.02')
+      name uses 0/1/2/3+   [1, 49, 19, 7]
+      best word is the name 10 of 31 pages with a special word; 16 of them use the name twice
+      name among special   11 of 42
+      lean of names        -0.002
+macercas 0                         58 units 5306 words
+      pull                 (2.64, 2.51, np.float64(0.1194))
+      borders              (3, 19.4, 0.0005, 57)
+      leaf                 (0, 15.2, 0.0005, 44)
+      copy rate            0.11
+      n                    (0.8793103448275862, 'copier 1.25+-0.14', 'dealt 0.10')
+      lean                 (0.123, 'copier -0.24+-0.06', 'dealt 0.01')
+      gap                  (1.269, 'copier 1.45+-0.16', 'dealt 0.74')
+      kin                  (0.809, 'copier 1.58+-0.43', 'dealt 1.02')
+      one                  (0.328, 'copier 0.36+-0.04', 'dealt 0.09')
+      more                 (0.207, 'copier 0.36+-0.06', 'dealt 0.00')
+      name uses 0/1/2/3+   [13, 30, 9, 6]
+      best word is the name 6 of 31 pages with a special word; 11 of them use the name twice
+      name among special   8 of 51
+      lean of names        -0.653
+crescenzi 0                        82 units 6199 words
+      pull                 (3.19, 2.72, np.float64(0.005))
+      borders              (11, 38.3, 0.001, 81)
+      leaf                 (6, 30.0, 0.0005, 61)
+      copy rate            0.09
+      n                    (1.2682926829268293, 'copier 1.30+-0.14', 'dealt 0.11')
+      lean                 (0.085, 'copier -0.23+-0.05', 'dealt -0.01')
+      gap                  (1.099, 'copier 1.30+-0.18', 'dealt 1.00')
+      kin                  (1.313, 'copier 1.40+-0.28', 'dealt 0.94')
+      one                  (0.402, 'copier 0.35+-0.05', 'dealt 0.10')
+      more                 (0.256, 'copier 0.38+-0.05', 'dealt 0.01')
+      name uses 0/1/2/3+   [10, 42, 23, 7]
+      best word is the name 14 of 54 pages with a special word; 26 of them use the name twice
+      name among special   17 of 104
+      lean of names        -0.418
+pozzuoli 0                         33 units 3673 words
+      pull                 (3.37, 3.13, np.float64(0.0448))
+      borders              (4, 12.9, 0.0075, 32)
+      leaf                 (3, 10.4, 0.012, 24)
+      copy rate            0.09
+      n                    (0.7575757575757576, 'copier 1.07+-0.20', 'dealt 0.09')
+      lean                 (-0.143, 'copier -0.27+-0.09', 'dealt 0.03')
+      gap                  (1.095, 'copier 1.73+-0.40', 'dealt 1.07')
+      kin                  (2.198, 'copier 1.72+-1.04', 'dealt 0.90')
+      one                  (0.485, 'copier 0.34+-0.08', 'dealt 0.08')
+      more                 (0.121, 'copier 0.29+-0.08', 'dealt 0.00')
+      name uses 0/1/2/3+   [9, 11, 6, 7]
+      best word is the name 8 of 20 pages with a special word; 8 of them use the name twice
+      name among special   9 of 25
+      lean of names        -0.525
+stars 0                            13 units 1983 words
+      pull                 (4.01, 3.13, np.float64(0.0249))
+      borders              (0, 3.0, 0.065, 12)
+      leaf                 (0, 2.7, 0.0865, 10)
+      copy rate            0.09
+      n                    (1.0, 'copier 0.20+-0.12', 'dealt 0.03')
+      lean                 (0.01, 'copier -0.29+-0.34', 'dealt 0.01')
+      gap                  (0.441, 'copier 1.33+-1.25', 'dealt 0.00')
+      kin                  (9.814, 'copier 1.58+-1.02', 'dealt 0.95')
+      one                  (0.538, 'copier 0.17+-0.11', 'dealt 0.03')
+      more                 (0.231, 'copier 0.02+-0.04', 'dealt 0.00')
+      name uses 0/1/2/3+   [2, 1, 1, 9]
+      best word is the name 7 of 10 pages with a special word; 8 of them use the name twice
+      name among special   9 of 13
+      lean of names        -0.098
+platearius running, no entries     82 units 6199 words
+      pull                 (3.56, 3.44, np.float64(0.1841))
+      borders              (60, 53.5, 0.7811, 81)
+      leaf                 (46, 42.8, 0.6862, 62)
+      copy rate            0.23
+      n                    (1.8780487804878048, 'copier 4.58+-0.18', 'dealt 0.18')
+      lean                 (0.048, 'copier -0.20+-0.02', 'dealt 0.01')
+      gap                  (0.803, 'copier 1.31+-0.08', 'dealt 0.93')
+      kin                  (2.312, 'copier 4.32+-0.92', 'dealt 1.08')
+      one                  (0.232, 'copier 0.05+-0.02', 'dealt 0.15')
+      more                 (0.524, 'copier 0.93+-0.02', 'dealt 0.02')
+scot running, no entries           82 units 6199 words
+      pull                 (4.07, 3.86, np.float64(0.0597))
+      borders              (79, 74.2, 0.6692, 81)
+      leaf                 (40, 49.5, 0.1739, 62)
+      copy rate            0.41
+      n                    (2.048780487804878, 'copier 6.83+-0.25', 'dealt 0.17')
+      lean                 (0.033, 'copier -0.14+-0.02', 'dealt -0.01')
+      gap                  (0.898, 'copier 1.23+-0.06', 'dealt 1.08')
+      kin                  (1.518, 'copier 5.85+-0.78', 'dealt 0.83')
+      one                  (0.268, 'copier 0.02+-0.01', 'dealt 0.14')
+      more                 (0.488, 'copier 0.98+-0.01', 'dealt 0.02')
+torrella running, no entries       82 units 6199 words
+      pull                 (3.33, 3.26, np.float64(0.2537))
+      borders              (53, 40.1, 0.9075, 81)
+      leaf                 (40, 29.8, 0.907, 62)
+      copy rate            0.03
+      n                    (1.524390243902439, 'copier 0.76+-0.08', 'dealt 0.18')
+      lean                 (0.025, 'copier -0.19+-0.05', 'dealt 0.01')
+      gap                  (1.13, 'copier 1.28+-0.19', 'dealt 0.96')
+      kin                  (1.695, 'copier 1.39+-0.50', 'dealt 1.13')
+      one                  (0.366, 'copier 0.36+-0.06', 'dealt 0.15')
+      more                 (0.366, 'copier 0.17+-0.04', 'dealt 0.01')
+tratados running, no entries       82 units 6199 words
+      pull                 (4.05, 3.86, np.float64(0.1095))
+      borders              (61, 68.2, 0.2569, 81)
+      leaf                 (41, 48.0, 0.2219, 62)
+      copy rate            0.31
+      n                    (1.829268292682927, 'copier 4.11+-0.19', 'dealt 0.14')
+      lean                 (0.03, 'copier -0.18+-0.03', 'dealt -0.00')
+      gap                  (1.327, 'copier 1.27+-0.07', 'dealt 1.00')
+      kin                  (1.605, 'copier 3.29+-0.60', 'dealt 1.20')
+      one                  (0.293, 'copier 0.08+-0.03', 'dealt 0.12')
+      more                 (0.524, 'copier 0.90+-0.03', 'dealt 0.01')
+egerton, half in 2 odd spellings   82 units 6199 words
+      pull                 (3.38, 2.9, np.float64(0.005))
+      borders              (4, 28.6, 0.0005, 81)
+      leaf                 (3, 20.3, 0.0005, 61)
+      copy rate            0.09
+      n                    (1.353658536585366, 'copier 2.06+-0.13', 'dealt 0.16')
+      lean                 (-0.002, 'copier -0.22+-0.05', 'dealt -0.05')
+      gap                  (0.853, 'copier 1.45+-0.16', 'dealt 1.25')
+      kin                  (5.387, 'copier 2.59+-0.83', 'dealt 1.00')
+      one                  (0.244, 'copier 0.25+-0.04', 'dealt 0.13')
+      more                 (0.341, 'copier 0.59+-0.03', 'dealt 0.01')
+egerton, always odd spelling (2)   82 units 6199 words
+      pull                 (3.38, 2.9, np.float64(0.005))
+      borders              (8, 29.7, 0.0005, 81)
+      leaf                 (5, 22.8, 0.001, 61)
+      copy rate            0.16
+      n                    (1.475609756097561, 'copier 3.44+-0.15', 'dealt 0.15')
+      lean                 (-0.001, 'copier -0.21+-0.02', 'dealt -0.02')
+      gap                  (0.714, 'copier 1.40+-0.10', 'dealt 1.04')
+      kin                  (6.475, 'copier 5.06+-1.11', 'dealt 0.80')
+      one                  (0.268, 'copier 0.12+-0.03', 'dealt 0.13')
+      more                 (0.354, 'copier 0.84+-0.04', 'dealt 0.01')
+fake dealt                         82 units 6199 words
+      pull                 (1.63, 1.73, np.float64(0.8557))
+      borders              (15, 11.2, 0.8996, 81)
+      leaf                 (13, 9.3, 0.9145, 61)
+      copy rate            0.0
+      n                    (0.18292682926829268, 'copier 0.21+-0.06', 'dealt 0.16')
+      lean                 (-0.157, 'copier -0.06+-0.10', 'dealt 0.00')
+      gap                  (0.978, 'copier 1.22+-0.48', 'dealt 0.89')
+      kin                  (1.79, 'copier 1.10+-0.63', 'dealt 0.86')
+      one                  (0.159, 'copier 0.17+-0.03', 'dealt 0.13')
+      more                 (0.012, 'copier 0.02+-0.02', 'dealt 0.01')
+fake near copier                   82 units 6199 words
+      pull                 (6.85, 6.9, np.float64(0.6219))
+      borders              (179, 190.0, 0.2874, 81)
+      leaf                 (130, 142.3, 0.2184, 61)
+      copy rate            0.33
+      n                    (7.195121951219512, 'copier 5.99+-0.24', 'dealt 0.20')
+      lean                 (-0.006, 'copier -0.18+-0.02', 'dealt -0.01')
+      gap                  (1.333, 'copier 1.29+-0.05', 'dealt 0.94')
+      kin                  (3.236, 'copier 3.76+-0.53', 'dealt 0.79')
+      one                  (0.098, 'copier 0.02+-0.01', 'dealt 0.17')
+      more                 (0.89, 'copier 0.97+-0.01', 'dealt 0.01')
+fake near copier strong            82 units 6199 words
+      pull                 (5.13, 5.0, np.float64(0.1194))
+      borders              (82, 73.0, 0.8256, 81)
+      leaf                 (63, 55.8, 0.8311, 61)
+      copy rate            0.41
+      n                    (5.390243902439025, 'copier 9.63+-0.25', 'dealt 0.25')
+      lean                 (0.001, 'copier -0.14+-0.01', 'dealt -0.00')
+      gap                  (0.996, 'copier 1.25+-0.05', 'dealt 1.06')
+      kin                  (8.231, 'copier 6.13+-0.58', 'dealt 1.01')
+      one                  (0.061, 'copier 0.00+-0.00', 'dealt 0.20')
+      more                 (0.902, 'copier 1.00+-0.01', 'dealt 0.03')
+fake page copier .15               82 units 6199 words
+      pull                 (4.73, 3.87, np.float64(0.005))
+      borders              (17, 48.8, 0.0005, 81)
+      leaf                 (11, 36.2, 0.0005, 61)
+      copy rate            0.17
+      n                    (2.792682926829268, 'copier 3.24+-0.17', 'dealt 0.16')
+      lean                 (-0.289, 'copier -0.21+-0.03', 'dealt -0.02')
+      gap                  (1.22, 'copier 1.33+-0.08', 'dealt 1.13')
+      kin                  (3.913, 'copier 2.50+-0.53', 'dealt 1.06')
+      one                  (0.195, 'copier 0.15+-0.03', 'dealt 0.14')
+      more                 (0.744, 'copier 0.81+-0.04', 'dealt 0.01')
+fake page copier .4                82 units 6199 words
+      pull                 (8.7, 6.31, np.float64(0.005))
+      borders              (10, 139.6, 0.0005, 81)
+      leaf                 (3, 106.6, 0.0005, 61)
+      copy rate            0.41
+      n                    (6.426829268292683, 'copier 7.07+-0.19', 'dealt 0.18')
+      lean                 (-0.141, 'copier -0.14+-0.02', 'dealt 0.02')
+      gap                  (1.302, 'copier 1.23+-0.06', 'dealt 0.91')
+      kin                  (4.437, 'copier 5.11+-0.78', 'dealt 1.02')
+      one                  (0.012, 'copier 0.02+-0.01', 'dealt 0.15')
+      more                 (0.988, 'copier 0.98+-0.01', 'dealt 0.02')
+fake letter chain                  82 units 6199 words
+      pull                 (1.6, 1.6, np.float64(0.4776))
+      borders              (3, 7.3, 0.076, 81)
+      leaf                 (2, 5.7, 0.0915, 61)
+      copy rate            0.0
+      n                    (0.08536585365853659, 'copier 0.23+-0.05', 'dealt 0.10')
+      lean                 (0.009, 'copier -0.14+-0.10', 'dealt 0.05')
+      gap                  (0.757, 'copier 1.23+-0.56', 'dealt 0.87')
+      kin                  (0.792, 'copier 0.89+-0.27', 'dealt 0.99')
+      one                  (0.085, 'copier 0.17+-0.04', 'dealt 0.09')
+      more                 (0.0, 'copier 0.03+-0.02', 'dealt 0.00')
+fake page taste                    82 units 6199 words
+      pull                 (1.96, 1.86, np.float64(0.1692))
+      borders              (16, 13.0, 0.8331, 81)
+      leaf                 (13, 9.2, 0.9125, 61)
+      copy rate            0.06
+      n                    (0.2073170731707317, 'copier 1.05+-0.12', 'dealt 0.18')
+      lean                 (-0.066, 'copier -0.23+-0.06', 'dealt 0.03')
+      gap                  (0.922, 'copier 1.40+-0.21', 'dealt 1.06')
+      kin                  (0.24, 'copier 2.50+-1.35', 'dealt 1.22')
+      one                  (0.159, 'copier 0.38+-0.06', 'dealt 0.14')
+      more                 (0.024, 'copier 0.28+-0.05', 'dealt 0.02')
+fake selfcopy_1                    82 units 6199 words
+      pull                 (4.28, 4.25, np.float64(0.398))
+      borders              (62, 74.9, 0.1154, 81)
+      leaf                 (48, 57.5, 0.1664, 62)
+      copy rate            0.29
+      n                    (2.268292682926829, 'copier 5.40+-0.24', 'dealt 0.17')
+      lean                 (0.026, 'copier -0.18+-0.02', 'dealt 0.03')
+      gap                  (1.323, 'copier 1.28+-0.06', 'dealt 1.06')
+      kin                  (3.57, 'copier 2.23+-0.23', 'dealt 1.02')
+      one                  (0.195, 'copier 0.05+-0.02', 'dealt 0.14')
+      more                 (0.598, 'copier 0.94+-0.02', 'dealt 0.02')
+fake seam_ZL_1_1                   82 units 6199 words
+      pull                 (1.51, 1.58, np.float64(0.8259))
+      borders              (4, 8.9, 0.066, 81)
+      leaf                 (3, 7.4, 0.0595, 62)
+      copy rate            0.0
+      n                    (0.14634146341463414, 'copier 0.21+-0.06', 'dealt 0.18')
+      lean                 (0.053, 'copier -0.02+-0.12', 'dealt -0.06')
+      gap                  (0.7, 'copier 1.04+-0.24', 'dealt 0.99')
+      kin                  (0.773, 'copier 0.94+-0.24', 'dealt 1.00')
+      one                  (0.146, 'copier 0.18+-0.05', 'dealt 0.15')
+      more                 (0.0, 'copier 0.02+-0.01', 'dealt 0.02')
+fake seam_ZL_23_1                  82 units 6199 words
+      pull                 (1.47, 1.52, np.float64(0.6965))
+      borders              (16, 13.2, 0.8196, 81)
+      leaf                 (11, 8.8, 0.8246, 62)
+      copy rate            0.0
+      n                    (0.12195121951219512, 'copier 0.20+-0.05', 'dealt 0.17')
+      lean                 (-0.077, 'copier -0.05+-0.11', 'dealt 0.00')
+      gap                  (0.6, 'copier 1.03+-0.44', 'dealt 0.99')
+      kin                  (0.638, 'copier 0.91+-0.19', 'dealt 1.01')
+      one                  (0.061, 'copier 0.16+-0.03', 'dealt 0.14')
+      more                 (0.024, 'copier 0.02+-0.01', 'dealt 0.01')
+== stars, scribe 3 B, paragraphs
+egerton 0                          272 units 10376 words
+      pull                 (3.09, 2.48, np.float64(0.005))
+      borders              (49, 133.1, 0.0005, 271)
+      leaf                 (44, 119.7, 0.0005, 246)
+      copy rate            0.0
+      n                    (1.0661764705882353, 'copier 0.13+-0.03', 'dealt 0.09')
+      lean                 (-0.056, 'copier -0.10+-0.08', 'dealt 0.01')
+      gap                  (0.851, 'copier 1.04+-0.14', 'dealt 1.03')
+      kin                  (2.688, 'copier 1.10+-0.44', 'dealt 1.25')
+      one                  (0.272, 'copier 0.11+-0.02', 'dealt 0.08')
+      more                 (0.257, 'copier 0.01+-0.00', 'dealt 0.00')
+      name uses 0/1/2/3+   [13, 129, 85, 45]
+      best word is the name 76 of 144 pages with a special word; 96 of them use the name twice
+      name among special   93 of 290
+      lean of names        -0.492
+egerton 1                          272 units 10376 words
+      pull                 (3.01, 2.34, np.float64(0.005))
+      borders              (35, 122.9, 0.0005, 271)
+      leaf                 (33, 111.6, 0.0005, 248)
+      copy rate            0.09
+      n                    (0.9632352941176471, 'copier 1.01+-0.05', 'dealt 0.09')
+      lean                 (-0.1, 'copier -0.23+-0.03', 'dealt 0.05')
+      gap                  (0.924, 'copier 1.27+-0.05', 'dealt 1.01')
+      kin                  (2.737, 'copier 2.70+-0.61', 'dealt 0.91')
+      one                  (0.29, 'copier 0.38+-0.03', 'dealt 0.08')
+      more                 (0.21, 'copier 0.26+-0.02', 'dealt 0.00')
+      name uses 0/1/2/3+   [10, 136, 74, 52]
+      best word is the name 70 of 136 pages with a special word; 92 of them use the name twice
+      name among special   85 of 262
+      lean of names        -0.519
+egerton 2                          272 units 10376 words
+      pull                 (2.93, 2.29, np.float64(0.005))
+      borders              (48, 123.4, 0.0005, 271)
+      leaf                 (38, 109.8, 0.0005, 245)
+      copy rate            0.14
+      n                    (0.8933823529411765, 'copier 1.52+-0.07', 'dealt 0.08')
+      lean                 (-0.093, 'copier -0.21+-0.02', 'dealt -0.00')
+      gap                  (0.777, 'copier 1.22+-0.04', 'dealt 0.99')
+      kin                  (2.78, 'copier 3.28+-0.81', 'dealt 0.71')
+      one                  (0.324, 'copier 0.34+-0.02', 'dealt 0.07')
+      more                 (0.195, 'copier 0.44+-0.03', 'dealt 0.00')
+      name uses 0/1/2/3+   [13, 133, 83, 43]
+      best word is the name 66 of 141 pages with a special word; 91 of them use the name twice
+      name among special   83 of 243
+      lean of names        -0.52
+egerton 3                          272 units 10376 words
+      pull                 (3.04, 2.41, np.float64(0.005))
+      borders              (39, 121.7, 0.0005, 270)
+      leaf                 (36, 109.9, 0.0005, 243)
+      copy rate            0.04
+      n                    (0.9852941176470589, 'copier 0.53+-0.04', 'dealt 0.08')
+      lean                 (-0.086, 'copier -0.22+-0.04', 'dealt -0.01')
+      gap                  (0.762, 'copier 1.19+-0.08', 'dealt 1.00')
+      kin                  (3.106, 'copier 1.95+-0.76', 'dealt 1.10')
+      one                  (0.287, 'copier 0.32+-0.03', 'dealt 0.07')
+      more                 (0.228, 'copier 0.10+-0.01', 'dealt 0.00')
+      name uses 0/1/2/3+   [14, 124, 88, 46]
+      best word is the name 73 of 140 pages with a special word; 97 of them use the name twice
+      name among special   87 of 268
+      lean of names        -0.532
+macerlat 0                         76 units 4918 words
+      pull                 (2.45, 2.2, np.float64(0.0348))
+      borders              (10, 19.4, 0.024, 75)
+      leaf                 (10, 18.6, 0.031, 70)
+      copy rate            0.09
+      n                    (0.4868421052631579, 'copier 1.72+-0.16', 'dealt 0.15')
+      lean                 (-0.056, 'copier -0.22+-0.04', 'dealt -0.03')
+      gap                  (1.026, 'copier 1.32+-0.15', 'dealt 1.01')
+      kin                  (1.174, 'copier 3.64+-1.11', 'dealt 1.03')
+      one                  (0.237, 'copier 0.32+-0.06', 'dealt 0.13')
+      more                 (0.118, 'copier 0.52+-0.06', 'dealt 0.01')
+      name uses 0/1/2/3+   [1, 55, 16, 4]
+      best word is the name 4 of 27 pages with a special word; 12 of them use the name twice
+      name among special   5 of 37
+      lean of names        -0.523
+macercas 0                         58 units 4165 words
+      pull                 (2.28, 2.14, np.float64(0.1692))
+      borders              (1, 21.9, 0.0005, 57)
+      leaf                 (0, 19.3, 0.0005, 53)
+      copy rate            0.03
+      n                    (0.6206896551724138, 'copier 0.36+-0.08', 'dealt 0.09')
+      lean                 (0.082, 'copier -0.19+-0.11', 'dealt 0.02')
+      gap                  (1.304, 'copier 1.29+-0.35', 'dealt 0.83')
+      kin                  (1.361, 'copier 1.66+-0.73', 'dealt 1.06')
+      one                  (0.241, 'copier 0.26+-0.06', 'dealt 0.09')
+      more                 (0.138, 'copier 0.05+-0.03', 'dealt 0.00')
+      name uses 0/1/2/3+   [13, 33, 8, 4]
+      best word is the name 7 of 22 pages with a special word; 8 of them use the name twice
+      name among special   7 of 36
+      lean of names        -0.742
+crescenzi 0                        114 units 6330 words
+      pull                 (2.72, 2.28, np.float64(0.005))
+      borders              (17, 41.6, 0.0005, 113)
+      leaf                 (15, 38.9, 0.001, 105)
+      copy rate            0.05
+      n                    (0.7017543859649122, 'copier 0.57+-0.07', 'dealt 0.10')
+      lean                 (-0.009, 'copier -0.21+-0.06', 'dealt -0.05')
+      gap                  (1.131, 'copier 1.24+-0.12', 'dealt 1.01')
+      kin                  (0.857, 'copier 1.23+-0.33', 'dealt 0.96')
+      one                  (0.289, 'copier 0.34+-0.06', 'dealt 0.09')
+      more                 (0.132, 'copier 0.11+-0.03', 'dealt 0.00')
+      name uses 0/1/2/3+   [12, 74, 23, 5]
+      best word is the name 14 of 48 pages with a special word; 21 of them use the name twice
+      name among special   17 of 80
+      lean of names        -0.382
+pozzuoli 0                         33 units 2689 words
+      pull                 (3.05, 2.75, np.float64(0.0199))
+      borders              (1, 13.8, 0.0005, 32)
+      leaf                 (1, 12.6, 0.0005, 30)
+      copy rate            0.0
+      n                    (0.5151515151515151, 'copier 0.10+-0.06', 'dealt 0.05')
+      lean                 (-0.121, 'copier -0.07+-0.20', 'dealt 0.07')
+      gap                  (1.062, 'copier 0.95+-0.94', 'dealt 0.65')
+      kin                  (0.697, 'copier 1.13+-0.54', 'dealt 0.95')
+      one                  (0.394, 'copier 0.10+-0.05', 'dealt 0.05')
+      more                 (0.061, 'copier 0.00+-0.01', 'dealt 0.00')
+      name uses 0/1/2/3+   [10, 12, 4, 7]
+      best word is the name 6 of 15 pages with a special word; 8 of them use the name twice
+      name among special   6 of 17
+      lean of names        -0.499
+stars 0                            13 units 1893 words
+      pull                 (3.53, 2.91, np.float64(0.0149))
+      borders              (1, 3.6, 0.1649, 12)
+      leaf                 (1, 3.6, 0.1574, 12)
+      copy rate            0.0
+      n                    (0.8461538461538461, 'copier 0.03+-0.05', 'dealt 0.02')
+      lean                 (0.078, 'copier -0.02+-0.13', 'dealt -0.08')
+      gap                  (0.0, 'copier 0.30+-0.73', 'dealt 0.20')
+      kin                  (2.897, 'copier 1.04+-0.36', 'dealt 0.99')
+      one                  (0.308, 'copier 0.03+-0.05', 'dealt 0.02')
+      more                 (0.154, 'copier 0.00+-0.00', 'dealt 0.00')
+      name uses 0/1/2/3+   [2, 2, 2, 7]
+      best word is the name 4 of 6 pages with a special word; 4 of them use the name twice
+      name among special   5 of 11
+      lean of names        -0.243
+platearius running, no entries     272 units 10376 words
+      pull                 (2.47, 2.63, np.float64(0.9652))
+      borders              (204, 193.5, 0.7266, 271)
+      leaf                 (196, 178.0, 0.8661, 250)
+      copy rate            0.14
+      n                    (0.8933823529411765, 'copier 1.85+-0.07', 'dealt 0.12')
+      lean                 (0.006, 'copier -0.21+-0.02', 'dealt -0.00')
+      gap                  (0.958, 'copier 1.22+-0.04', 'dealt 0.93')
+      kin                  (1.891, 'copier 3.75+-0.68', 'dealt 0.83')
+      one                  (0.246, 'copier 0.31+-0.03', 'dealt 0.11')
+      more                 (0.224, 'copier 0.54+-0.02', 'dealt 0.01')
+scot running, no entries           272 units 10376 words
+      pull                 (2.49, 2.46, np.float64(0.3731))
+      borders              (212, 185.6, 0.7511, 271)
+      leaf                 (202, 195.0, 0.6032, 250)
+      copy rate            0.12
+      n                    (0.7720588235294118, 'copier 1.72+-0.09', 'dealt 0.10')
+      lean                 (0.078, 'copier -0.21+-0.03', 'dealt 0.01')
+      gap                  (0.938, 'copier 1.24+-0.05', 'dealt 0.91')
+      kin                  (1.302, 'copier 3.33+-0.72', 'dealt 0.82')
+      one                  (0.265, 'copier 0.31+-0.02', 'dealt 0.09')
+      more                 (0.195, 'copier 0.51+-0.03', 'dealt 0.01')
+torrella running, no entries       272 units 10376 words
+      pull                 (2.5, 2.46, np.float64(0.2736))
+      borders              (159, 149.0, 0.7256, 271)
+      leaf                 (155, 144.6, 0.7326, 250)
+      copy rate            0.12
+      n                    (0.9080882352941176, 'copier 1.84+-0.07', 'dealt 0.12')
+      lean                 (0.019, 'copier -0.22+-0.02', 'dealt -0.00')
+      gap                  (0.872, 'copier 1.23+-0.03', 'dealt 0.99')
+      kin                  (1.723, 'copier 3.73+-0.91', 'dealt 0.86')
+      one                  (0.254, 'copier 0.31+-0.02', 'dealt 0.11')
+      more                 (0.221, 'copier 0.54+-0.03', 'dealt 0.00')
+tratados running, no entries       272 units 10376 words
+      pull                 (2.53, 2.6, np.float64(0.8209))
+      borders              (223, 225.6, 0.4773, 271)
+      leaf                 (202, 214.7, 0.2819, 250)
+      copy rate            0.25
+      n                    (0.8639705882352942, 'copier 2.23+-0.06', 'dealt 0.08')
+      lean                 (-0.017, 'copier -0.19+-0.02', 'dealt -0.02')
+      gap                  (1.015, 'copier 1.21+-0.04', 'dealt 0.94')
+      kin                  (1.691, 'copier 2.84+-0.32', 'dealt 0.91')
+      one                  (0.239, 'copier 0.26+-0.02', 'dealt 0.07')
+      more                 (0.235, 'copier 0.63+-0.02', 'dealt 0.00')
+egerton, half in 2 odd spellings   272 units 10376 words
+      pull                 (2.26, 1.98, np.float64(0.005))
+      borders              (54, 102.2, 0.0005, 271)
+      leaf                 (47, 88.9, 0.0005, 246)
+      copy rate            0.0
+      n                    (0.6691176470588235, 'copier 0.14+-0.02', 'dealt 0.09')
+      lean                 (0.021, 'copier -0.11+-0.08', 'dealt -0.03')
+      gap                  (1.004, 'copier 1.03+-0.16', 'dealt 0.92')
+      kin                  (5.818, 'copier 0.94+-0.42', 'dealt 1.07')
+      one                  (0.228, 'copier 0.12+-0.01', 'dealt 0.08')
+      more                 (0.154, 'copier 0.01+-0.00', 'dealt 0.00')

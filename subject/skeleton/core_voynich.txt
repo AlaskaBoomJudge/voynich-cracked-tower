@@ -1,0 +1,24 @@
+1A plants>2B baths shared 0.36 steady 0.36 coverB 0.19 keep 0.35 auc 0.53 aucf 0.54 fakes median 0.49 95th 0.65
+2B baths>1A plants shared 0.36 steady 0.42 coverB 0.19 keep 0.27 auc 0.59 aucf 0.59 fakes median 0.54 95th 0.68
+1A plants>2B plants shared 0.40 steady 0.44 coverB 0.23 keep 0.45 auc 0.60 aucf 0.61 fakes median 0.51 95th 0.67
+2B plants>1A plants shared 0.40 steady 0.32 coverB 0.21 keep 0.37 auc 0.54 aucf 0.55 fakes median 0.55 95th 0.67
+1A plants>3B stars shared 0.30 steady 0.28 coverB 0.15 keep 0.31 auc 0.70 aucf 0.69 fakes median 0.56 95th 0.68
+3B stars>1A plants shared 0.30 steady 0.28 coverB 0.18 keep 0.31 auc 0.74 aucf 0.76 fakes median 0.53 95th 0.67
+2B baths>2B plants shared 0.50 steady 0.44 coverB 0.30 keep 0.44 auc 0.54 aucf 0.55 fakes median 0.49 95th 0.62
+2B plants>2B baths shared 0.50 steady 0.52 coverB 0.32 keep 0.53 auc 0.51 aucf 0.46 fakes median 0.49 95th 0.62
+2B baths>3B stars shared 0.62 steady 0.60 coverB 0.28 keep 0.52 auc 0.72 aucf 0.73 fakes median 0.53 95th 0.64
+3B stars>2B baths shared 0.62 steady 0.76 coverB 0.41 keep 0.74 auc 0.55 aucf 0.58 fakes median 0.49 95th 0.64
+2B plants>3B stars shared 0.52 steady 0.44 coverB 0.24 keep 0.51 auc 0.47 aucf 0.46 fakes median 0.47 95th 0.63
+3B stars>2B plants shared 0.52 steady 0.58 coverB 0.32 keep 0.60 auc 0.56 aucf 0.56 fakes median 0.50 95th 0.61
+pairs above the 95th 3 of 12
+in all four top 50s: {'y': [9.2, 6.7, 8.1, 6.6], 'aiin': [4.7, 5.6, 25.5, 19.3], 'okaiin': [3.5, 4.8, 10.6, 9.2], 'daiin': [48.2, 12.9, 22.9, 10.9], 'Cey': [7.5, 12.1, 5.9, 11.5], 'or': [7.2, 10.2, 21.2, 6.4], 'dar': [8.5, 9.3, 17.0, 3.5], 'ol': [7.5, 35.3, 9.3, 10.5], 'Ceol': [3.2, 4.5, 3.4, 4.8]}
+in all three style B top 50s: 19 {'okaiin': [3.5, 4.8, 10.6, 9.2], 'qokedy': [0.0, 25.2, 12.7, 5.7], 'dar': [8.5, 9.3, 17.0, 3.5], 'ol': [7.5, 35.3, 9.3, 10.5], 'daiin': [48.2, 12.9, 22.9, 10.9], 'qokaiin': [1.9, 12.9, 5.1, 11.4], 'okal': [2.0, 3.7, 6.8, 4.1], 'qokar': [0.4, 7.2, 8.5, 3.8], 'y': [9.2, 6.7, 8.1, 6.6], 'aiin': [4.7, 5.6, 25.5, 19.3], 'Cey': [7.5, 12.1, 5.9, 11.5], 'otedy': [0.0, 7.2, 6.8, 5.7], 'or': [7.2, 10.2, 21.2, 6.4], 'okeedy': [0.1, 5.8, 5.1, 4.5], 'Sedy': [0.0, 34.8, 12.3, 10.9], 'Cedy': [0.0, 29.4, 20.0, 17.9], 'okain': [0.5, 6.1, 3.4, 6.5], 'CKy': [1.5, 5.6, 11.0, 3.6], 'Ceol': [3.2, 4.5, 3.4, 4.8]}
+egerton viterbo scot trotula 13 ad in de est sunt per ut quia cum non ex quod et
+egerton viterbo scot platearius 14 ad in est de etiam sunt aqua per ut cum non ex quod et
+egerton viterbo torrella trotula 15 autem eius ad in de est sunt sed per cum quia non ex quod et
+egerton viterbo torrella platearius 14 autem ad in est de etiam sunt per et cum non ex quod enim
+macerLA viterbo scot trotula 8 in de est ut cum non quod et
+macerLA viterbo scot platearius 8 in est de hoc ut cum quod et
+macerLA viterbo torrella trotula 8 in de est hoc cum non quod et
+macerLA viterbo torrella platearius 7 in de est cum non quod et
+Latin median 10.5

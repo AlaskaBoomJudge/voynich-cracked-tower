@@ -1,0 +1,9 @@
+1A plants shuffled 0.25 linkN50 pass 7 ratio 0.84/1.98/2.49 | linkP50 pass 8 ratio 1.16/1.86/3.49 | either passes 8
+1A plants shuffled 0.5 linkN50 pass 0 ratio 0.92/1.06/1.49 | linkP50 pass 0 ratio 0.64/1.12/1.58 | either passes 0
+1A plants shuffled 0.75 linkN50 pass 0 ratio 0.55/0.81/0.88 | linkP50 pass 0 ratio 0.64/0.91/1.33 | either passes 0
+2B baths shuffled 0.25 linkN50 pass 7 ratio 0.92/1.64/2.65 | linkP50 pass 6 ratio 1.25/1.73/2.33 | either passes 7
+2B baths shuffled 0.5 linkN50 pass 0 ratio 0.77/0.95/1.39 | linkP50 pass 0 ratio 0.86/1.16/1.60 | either passes 0
+2B baths shuffled 0.75 linkN50 pass 0 ratio 0.48/0.99/1.16 | linkP50 pass 0 ratio 0.65/0.97/1.20 | either passes 0
+3B stars shuffled 0.25 linkN50 pass 8 ratio 1.27/1.99/2.84 | linkP50 pass 7 ratio 1.15/2.11/2.84 | either passes 8
+3B stars shuffled 0.5 linkN50 pass 1 ratio 0.74/1.13/1.83 | linkP50 pass 0 ratio 0.84/1.22/1.67 | either passes 1
+3B stars shuffled 0.75 linkN50 pass 0 ratio 0.72/1.15/1.41 | linkP50 pass 0 ratio 0.74/0.90/1.38 | either passes 0

@@ -1,0 +1,45 @@
+== stars, scribe 3 B, paragraphs
+fake dealt                         272 units 10376 words
+      pull                 (0.73, 0.73, np.float64(0.4527))
+      borders              (26, 31.1, 0.2069, 271)
+      leaf                 (26, 27.4, 0.4463, 246)
+      copy rate            0.05
+      n                    (0.06985294117647059, 'copier 0.62+-0.05', 'dealt 0.09')
+      lean                 (-0.203, 'copier -0.24+-0.05', 'dealt -0.00')
+      gap                  (1.041, 'copier 1.25+-0.09', 'dealt 0.82')
+      kin                  (1.515, 'copier 2.30+-0.59', 'dealt 0.92')
+      one                  (0.07, 'copier 0.33+-0.04', 'dealt 0.08')
+      more                 (0.0, 'copier 0.13+-0.02', 'dealt 0.00')
+fake near copier                   272 units 10376 words
+      pull                 (5.38, 5.47, np.float64(0.8458))
+      borders              (566, 576.1, 0.3658, 271)
+      leaf                 (508, 521.3, 0.3198, 246)
+      copy rate            0.29
+      n                    (3.338235294117647, 'copier 3.39+-0.07', 'dealt 0.11')
+      lean                 (-0.015, 'copier -0.17+-0.01', 'dealt 0.00')
+      gap                  (1.055, 'copier 1.19+-0.03', 'dealt 1.02')
+      kin                  (3.094, 'copier 3.60+-0.43', 'dealt 0.97')
+      one                  (0.121, 'copier 0.12+-0.02', 'dealt 0.09')
+      more                 (0.768, 'copier 0.85+-0.02', 'dealt 0.01')
+fake near copier strong            272 units 10376 words
+      pull                 (4.18, 4.31, np.float64(0.9303))
+      borders              (227, 241.7, 0.2034, 271)
+      leaf                 (207, 215.5, 0.3148, 246)
+      copy rate            0.17
+      n                    (2.422794117647059, 'copier 3.15+-0.09', 'dealt 0.12')
+      lean                 (0.002, 'copier -0.21+-0.02', 'dealt 0.01')
+      gap                  (0.974, 'copier 1.24+-0.03', 'dealt 1.01')
+      kin                  (6.163, 'copier 3.13+-0.33', 'dealt 0.93')
+      one                  (0.221, 'copier 0.14+-0.02', 'dealt 0.10')
+      more                 (0.555, 'copier 0.82+-0.02', 'dealt 0.01')
+fake page copier .15               272 units 10376 words
+      pull                 (4.31, 3.26, np.float64(0.005))
+      borders              (36, 170.3, 0.0005, 271)
+      leaf                 (31, 157.2, 0.0005, 246)
+      copy rate            0.14
+      n                    (1.7389705882352942, 'copier 1.71+-0.07', 'dealt 0.08')
+      lean                 (-0.223, 'copier -0.21+-0.02', 'dealt -0.00')
+      gap                  (1.186, 'copier 1.24+-0.06', 'dealt 1.01')
+      kin                  (4.808, 'copier 2.70+-0.46', 'dealt 0.77')
+      one                  (0.32, 'copier 0.32+-0.03', 'dealt 0.08')
+      more                 (0.515, 'copier 0.50+-0.03', 'dealt 0.00')

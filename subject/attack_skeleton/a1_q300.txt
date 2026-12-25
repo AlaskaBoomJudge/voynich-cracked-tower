@@ -1,0 +1,48 @@
+
+== 1A plants 8030 block q drop ends False
+linkN30   real 2.03 | copyhard 1.86 p=0.3754 seam 1.39 p=0.0731 page4 1.39 p=0.0664 page8 1.42 p=0.0831
+linkP30   real 1.40 | copyhard 1.88 p=0.8738 seam 1.32 p=0.4153 page4 1.28 p=0.3787 page8 1.28 p=0.3488
+PAIR30    real 0.56 | copyhard 0.50 p=0.2591 seam 0.53 p=0.2359 page4 0.54 p=0.2924 page8 0.55 p=0.4186
+linkN50   real 1.90 | copyhard 1.59 p=0.2093 seam 1.26 p=0.0066 page4 1.25 p=0.0299 page8 1.29 p=0.0399
+linkP50   real 1.52 | copyhard 1.63 p=0.6445 seam 1.30 p=0.2259 page4 1.30 p=0.2359 page8 1.34 p=0.2757
+PAIR50    real 0.41 | copyhard 0.35 p=0.0897 seam 0.40 p=0.1993 page4 0.40 p=0.2392 page8 0.41 p=0.3522
+linkN100  real 1.32 | copyhard 1.35 p=0.5914 seam 1.11 p=0.1196 page4 1.11 p=0.1163 page8 1.13 p=0.1130
+linkP100  real 1.71 | copyhard 1.36 p=0.0498 seam 1.28 p=0.0133 page4 1.27 p=0.0199 page8 1.25 p=0.0166
+PAIR100   real 0.21 | copyhard 0.20 p=0.3090 seam 0.21 p=0.6844 page4 0.21 p=0.7010 page8 0.21 p=0.7176
+ strongest pairs otol.Col(7/1.8) oty.Cy(3/0.3) Ceor.Cey(3/0.4) qoty.Cy(3/0.4) Cy.kCy(5/1.2) Cy.Caiin(3/0.6) Col.Cody(4/1.1) qotCy.qokCy(4/1.1) dor.Col(4/1.1) s.Ceor(3/0.7) dor.otCol(2/0.0) dar.qoty(2/0.1)
+
+== 2B baths 6260 block q drop ends False
+linkN30   real 1.22 | copyhard 1.83 p=0.9103 seam 1.24 p=0.5282 page4 1.29 p=0.5748 page8 1.27 p=0.5648
+linkP30   real 1.31 | copyhard 1.84 p=0.8771 seam 1.15 p=0.2791 page4 1.14 p=0.2924 page8 1.16 p=0.2724
+PAIR30    real 0.75 | copyhard 0.75 p=0.4983 seam 0.69 p=0.1262 page4 0.70 p=0.0930 page8 0.69 p=0.1296
+linkN50   real 1.05 | copyhard 1.53 p=0.9568 seam 1.14 p=0.6910 page4 1.18 p=0.7143 page8 1.14 p=0.6445
+linkP50   real 1.11 | copyhard 1.51 p=0.9302 seam 1.14 p=0.5814 page4 1.15 p=0.5415 page8 1.13 p=0.5615
+PAIR50    real 0.52 | copyhard 0.51 p=0.4352 seam 0.51 p=0.4751 page4 0.52 p=0.5116 page8 0.51 p=0.4751
+linkN100  real 0.91 | copyhard 1.24 p=0.9867 seam 1.10 p=0.8804 page4 1.10 p=0.9003 page8 1.09 p=0.8870
+linkP100  real 1.16 | copyhard 1.28 p=0.7674 seam 1.08 p=0.3189 page4 1.11 p=0.3522 page8 1.14 p=0.4452
+PAIR100   real 0.27 | copyhard 0.27 p=0.4817 seam 0.27 p=0.7674 page4 0.27 p=0.7907 page8 0.27 p=0.7043
+ strongest pairs qoky.daiin(5/0.7) qokedy.Sedy(8/2.2) aiin.okain(3/0.4) okeedy.Cedy(3/0.4) qoky.saiin(3/0.4) or.oly(3/0.6) qokeedy.qokar(6/1.8) qotedy.qotedy(3/0.6) qoky.Cedy(4/1.0) qokain.CKy(8/2.9) qotal.Cedy(5/1.4) otedy.qotedy(3/0.6)
+
+== 2B plants 2355 block q drop ends False
+linkN30   real 0.90 | copyhard 1.27 p=0.9103 seam 1.14 p=0.7907 page4 1.13 p=0.8073 page8 1.13 p=0.7874
+linkP30   real 1.23 | copyhard 1.28 p=0.5449 seam 1.13 p=0.4053 page4 1.10 p=0.3488 page8 1.14 p=0.3621
+PAIR30    real 0.37 | copyhard 0.27 p=0.0664 seam 0.35 p=0.3787 page4 0.35 p=0.3422 page8 0.36 p=0.3422
+linkN50   real 0.98 | copyhard 1.19 p=0.8339 seam 1.09 p=0.7010 page4 1.10 p=0.7409 page8 1.10 p=0.6977
+linkP50   real 1.21 | copyhard 1.20 p=0.4850 seam 1.09 p=0.3389 page4 1.10 p=0.3289 page8 1.12 p=0.3854
+PAIR50    real 0.21 | copyhard 0.19 p=0.2658 seam 0.22 p=0.7209 page4 0.22 p=0.6545 page8 0.22 p=0.6279
+linkN100  real 0.97 | copyhard 1.09 p=0.7874 seam 1.04 p=0.6877 page4 1.06 p=0.7309 page8 1.06 p=0.7176
+linkP100  real 1.31 | copyhard 1.09 p=0.0465 seam 1.08 p=0.0664 page4 1.06 p=0.0565 page8 1.08 p=0.0731
+PAIR100   real 0.09 | copyhard 0.10 p=0.8306 seam 0.10 p=1.0000 page4 0.10 p=0.9834 page8 0.10 p=0.9568
+ strongest pairs okaiin.CKy(3/0.4) CKy.s(3/0.6) okar.okedy(2/0.1) or.aiin(12/5.8) air.Sedy(2/0.2) Cdy.okedy(2/0.2) or.air(3/0.8) qokCdy.s(2/0.2) Cedy.okeedy(2/0.2) okaiin.oky(2/0.2) okar.Cdy(2/0.3) daiin.okeedy(2/0.3)
+
+== 3B stars 10432 block q drop ends False
+linkN30   real 1.21 | copyhard 2.51 p=0.9734 seam 1.04 p=0.2957 page4 1.07 p=0.3389 page8 1.11 p=0.3721
+linkP30   real 2.06 | copyhard 2.45 p=0.7309 seam 1.11 p=0.0100 page4 1.16 p=0.0033 page8 1.21 p=0.0233
+PAIR30    real 0.86 | copyhard 0.83 p=0.3953 seam 0.78 p=0.0532 page4 0.78 p=0.0598 page8 0.80 p=0.1130
+linkN50   real 1.38 | copyhard 1.98 p=0.9601 seam 1.06 p=0.1030 page4 1.08 p=0.0963 page8 1.12 p=0.1196
+linkP50   real 1.75 | copyhard 1.92 p=0.6445 seam 1.12 p=0.0100 page4 1.10 p=0.0100 page8 1.18 p=0.0166
+PAIR50    real 0.61 | copyhard 0.57 p=0.2857 seam 0.59 p=0.2525 page4 0.59 p=0.1595 page8 0.59 p=0.2159
+linkN100  real 1.19 | copyhard 1.52 p=0.9302 seam 1.07 p=0.2558 page4 1.09 p=0.2492 page8 1.07 p=0.2226
+linkP100  real 1.32 | copyhard 1.49 p=0.7542 seam 1.11 p=0.0864 page4 1.07 p=0.1096 page8 1.15 p=0.1661
+PAIR100   real 0.32 | copyhard 0.31 p=0.3654 seam 0.31 p=0.2126 page4 0.31 p=0.1296 page8 0.31 p=0.1096
+ strongest pairs otain.ar(7/1.1) y.Ceey(4/0.5) Cdy.lCedy(3/0.2) Cedy.qokeey(15/5.7) qokedy.okain(3/0.4) otaiin.otal(4/0.8) okain.qokain(3/0.5) Sey.qokain(8/2.5) or.Ceey(3/0.5) y.Ceol(3/0.5) ol.aiin(6/1.6) otedy.qokedy(4/0.9)

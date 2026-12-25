@@ -1,0 +1,40 @@
+what does the test see in books? all / names made unique / only names kept in place, other words dealt; share of 12 draws that pass, median ratio
+== plants, scribe 1 A
+  egerton     95 units  all: 1.00 (0.22) no names: 1.00 (0.26) only names: 0.42 (0.65)
+  macerlat    74 units  all: 0.75 (0.60) no names: 0.58 (0.62) only names: 0.00 (0.95)
+  macercas    56 units  all: 1.00 (0.38) no names: 1.00 (0.37) only names: 0.00 (0.92)
+  crescenzi   95 units  all: 1.00 (0.38) no names: 1.00 (0.39) only names: 0.00 (0.90)
+  pozzuoli    32 units  all: 0.50 (0.45) no names: 0.00 (0.56) only names: 0.08 (0.75)
+  stars       13 units  all: 1.00 (0.04) no names: 0.00 (0.07) only names: 0.08 (0.24)
+== bathing, scribe 2 B, pages
+  egerton     19 units  all: 1.00 (0.12) no names: 1.00 (0.12) only names: 0.17 (0.58)
+  macerlat    14 units  all: 0.00 (0.61) no names: 0.00 (0.67) only names: 0.00 (0.83)
+  macercas    19 units  all: 0.58 (0.35) no names: 0.50 (0.35) only names: 0.00 (0.91)
+  crescenzi   19 units  all: 1.00 (0.24) no names: 0.92 (0.26) only names: 0.00 (0.87)
+  stars       13 units  all: 1.00 (0.14) no names: 0.92 (0.15) only names: 0.00 (0.55)
+== bathing, scribe 2 B, paragraphs
+  egerton     82 units  all: 1.00 (0.17) no names: 1.00 (0.18) only names: 0.17 (0.56)
+  macerlat    76 units  all: 0.58 (0.45) no names: 0.50 (0.46) only names: 0.00 (0.80)
+  macercas    58 units  all: 1.00 (0.23) no names: 1.00 (0.23) only names: 0.08 (0.76)
+  crescenzi   82 units  all: 1.00 (0.32) no names: 1.00 (0.32) only names: 0.00 (0.95)
+  pozzuoli    33 units  all: 0.75 (0.23) no names: 0.50 (0.26) only names: 0.00 (0.73)
+  stars       13 units  all: 0.00 (0.00) no names: 0.00 (0.00) only names: 0.00 (0.60)
+== plants, scribe 2 B
+  egerton     20 units  all: 1.00 (0.15) no names: 1.00 (0.17) only names: 0.25 (0.48)
+  macerlat    20 units  all: 0.08 (0.52) no names: 0.08 (0.54) only names: 0.00 (0.92)
+  macercas    20 units  all: 0.25 (0.40) no names: 0.33 (0.41) only names: 0.00 (0.99)
+  crescenzi   20 units  all: 0.75 (0.24) no names: 0.75 (0.28) only names: 0.00 (0.79)
+  pozzuoli    20 units  all: 0.58 (0.22) no names: 0.42 (0.33) only names: 0.00 (0.62)
+  stars       13 units  all: 1.00 (0.00) no names: 0.25 (0.00) only names: 0.17 (0.34)
+== stars, scribe 3 B, paragraphs
+  egerton    272 units  all: 1.00 (0.33) no names: 1.00 (0.36) only names: 0.92 (0.53)
+  macerlat    76 units  all: 0.00 (0.64) no names: 0.00 (0.67) only names: 0.00 (0.80)
+  macercas    58 units  all: 1.00 (0.15) no names: 1.00 (0.13) only names: 0.00 (0.72)
+  crescenzi  114 units  all: 0.92 (0.45) no names: 0.83 (0.46) only names: 0.08 (0.91)
+  pozzuoli    33 units  all: 0.92 (0.08) no names: 0.67 (0.10) only names: 0.00 (0.46)
+  stars       13 units  all: 0.00 (0.26) no names: 0.00 (0.34) only names: 0.00 (0.00)
+== stars, scribe 3 B, pages
+  egerton     22 units  all: 1.00 (0.06) no names: 1.00 (0.07) only names: 0.00 (0.53)
+  macercas    11 units  all: 0.08 (0.62) no names: 0.08 (0.63) only names: 0.00 (0.88)
+  crescenzi   21 units  all: 1.00 (0.28) no names: 1.00 (0.27) only names: 0.08 (0.77)
+  stars       13 units  all: 1.00 (0.24) no names: 0.67 (0.26) only names: 0.00 (1.00)
