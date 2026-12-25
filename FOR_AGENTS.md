@@ -112,6 +112,19 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** one program, not copying in general. Says nothing about meaning.
 - **Files:** [copying](copying/FINDINGS.md)
 
+### A16. Leaf f58 is full of *al* and lies between styles A and B
+- **Prior work:** Nick Pelling (2022, voynich.ninja thread 3916) already noted peaks of al-type words on f58 and suggested a midpoint between A and B.
+- **Evidence:** words with *al* 34% front, 31% back; no other ordinary 370-word run goes above 17%. Both readings agree. By sign pairs the nearest pages are circle pages of scribe 4 (f70r2, f67v2, f70v2, f72r2), which also use much *al*.
+- **Not explained:** one letter swap, fitted on one side and judged on the other, fails from several starting texts; *edy* to *al* at the word end came close.
+- **Trap:** a long list of differences is mostly the one *al* habit counted many times. The label "style A" hides that the back leans toward B.
+- **Files:** [leaf58](leaf58/FINDINGS.md)
+
+### A17. Strange single lines: one is firm, crowding is real, repeats are borderline
+- **Evidence:** f111v line 33 (four words in *an*) turns up in about 1 shuffled book in 240, about 1 in 35 after seven kinds of oddness tried, but only about 1 in 6 if words are shuffled inside each page. About 10 lines are crowded with one word part, against 1 by luck.
+- **Trap:** the famous repeat lines f75r.38 and f113v.22 are rare but not extreme: about 1 shuffled book in 7 to 10 has one like them.
+- **Limits:** a line hidden in a word code would not be seen (7% caught); a letter-by-letter disguise would (88% or more).
+- **Files:** [weirdlines](weirdlines/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

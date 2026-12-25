@@ -1,0 +1,61 @@
+
+==== ZL all words: leaf keeps 377 and 373 words
+ sign pairs: A blocks 67 to 116; B blocks -34 to 30; stars -34 to 28 | front 51 (mix dist 0.110, best A share 0.55); back 34 (mix dist 0.102, best A share 0.25); ordinary mix dist median 0.057, 95th 0.077, max 0.099 ('A1', 27)
+      f1r 208 112      f57r 87 41      f65v 45 27      f66r 294 18      f66v 114 35  H4 63
+ words: A blocks 73 to 117; B blocks -33 to 32; stars -25 to 26 | front 57 (mix dist 0.656, best A share 0.45); back 39 (mix dist 0.595, best A share 0.20); ordinary mix dist median 0.516, 95th 0.572, max 0.615 ('S3', 6)
+      f1r 208 98      f57r 87 37      f65v 45 33      f66r 294 14      f66v 114 35  H4 64
+
+==== ZL no al-words: leaf keeps 249 and 259 words
+ sign pairs: A blocks 66 to 114; B blocks -36 to 33; stars -36 to 29 | front 66 (mix dist 0.092, best A share 0.70); back 46 (mix dist 0.093, best A share 0.40); ordinary mix dist median 0.059, 95th 0.079, max 0.095 ('B2other', 4)
+ words: A blocks 73 to 117; B blocks -37 to 34; stars -24 to 27 | front 61 (mix dist 0.634, best A share 0.65); back 46 (mix dist 0.582, best A share 0.35); ordinary mix dist median 0.510, 95th 0.566, max 0.619 ('S3', 6)
+
+==== ZL no al- or ar-words: leaf keeps 191 and 215 words
+ sign pairs: A blocks 65 to 115; B blocks -37 to 38; stars -37 to 30 | front 75 (mix dist 0.081, best A share 0.75); back 53 (mix dist 0.091, best A share 0.50); ordinary mix dist median 0.059, 95th 0.082, max 0.097 ('A1', 27)
+ words: A blocks 73 to 115; B blocks -39 to 41; stars -24 to 28 | front 73 (mix dist 0.632, best A share 0.90); back 55 (mix dist 0.591, best A share 0.50); ordinary mix dist median 0.503, 95th 0.569, max 0.626 ('S3', 6)
+
+==== ZL no al-,ed-words: leaf keeps 248 and 256 words
+ sign pairs: A blocks 56 to 124; B blocks -40 to 40; stars -40 to 24 | front 43 (mix dist 0.081, best A share 0.40); back 15 (mix dist 0.074, best A share 0.10); ordinary mix dist median 0.064, 95th 0.090, max 0.094 ('A1', 27)
+ words: A blocks 59 to 124; B blocks -40 to 46; stars -39 to 26 | front 42 (mix dist 0.614, best A share 0.40); back 21 (mix dist 0.542, best A share 0.15); ordinary mix dist median 0.516, 95th 0.580, max 0.616 ('S3', 6)
+
+==== IT all words: leaf keeps 367 and 365 words
+ sign pairs: A blocks 70 to 116; B blocks -39 to 30; stars -39 to 24 | front 51 (mix dist 0.111, best A share 0.50); back 37 (mix dist 0.097, best A share 0.30); ordinary mix dist median 0.057, 95th 0.077, max 0.103 ('A1', 27)
+ words: A blocks 71 to 115; B blocks -31 to 30; stars -31 to 25 | front 54 (mix dist 0.678, best A share 0.45); back 39 (mix dist 0.606, best A share 0.25); ordinary mix dist median 0.526, 95th 0.583, max 0.628 ('S3', 6)
+
+==== IT no al-words: leaf keeps 239 and 256 words
+ sign pairs: A blocks 69 to 115; B blocks -40 to 33; stars -40 to 26 | front 64 (mix dist 0.092, best A share 0.65); back 49 (mix dist 0.085, best A share 0.45); ordinary mix dist median 0.060, 95th 0.079, max 0.099 ('A1', 27)
+ words: A blocks 71 to 115; B blocks -33 to 32; stars -33 to 27 | front 58 (mix dist 0.657, best A share 0.65); back 48 (mix dist 0.595, best A share 0.40); ordinary mix dist median 0.519, 95th 0.580, max 0.632 ('S3', 6)
+
+==== IT no al- or ar-words: leaf keeps 181 and 218 words
+ sign pairs: A blocks 68 to 116; B blocks -41 to 38; stars -41 to 26 | front 73 (mix dist 0.078, best A share 0.75); back 55 (mix dist 0.083, best A share 0.50); ordinary mix dist median 0.061, 95th 0.079, max 0.100 ('A1', 27)
+ words: A blocks 71 to 114; B blocks -34 to 40; stars -32 to 26 | front 71 (mix dist 0.657, best A share 0.85); back 56 (mix dist 0.601, best A share 0.60); ordinary mix dist median 0.515, 95th 0.581, max 0.640 ('S3', 6)
+
+==== IT no al-,ed-words: leaf keeps 238 and 252 words
+ sign pairs: A blocks 61 to 122; B blocks -43 to 37; stars -43 to 22 | front 41 (mix dist 0.080, best A share 0.40); back 21 (mix dist 0.072, best A share 0.15); ordinary mix dist median 0.064, 95th 0.087, max 0.099 ('A1', 27)
+ words: A blocks 59 to 121; B blocks -42 to 40; stars -42 to 20 | front 41 (mix dist 0.638, best A share 0.35); back 26 (mix dist 0.559, best A share 0.20); ordinary mix dist median 0.532, 95th 0.593, max 0.631 ('S3', 6)
+
+front-back distance of leaf (pairs): 0.076
+A1 neighbour blocks median 0.067 95th 0.097 max 0.100
+S3 neighbour blocks median 0.057 95th 0.087 max 0.095
+B2bath neighbour blocks median 0.051 95th 0.066 max 0.072
+front/back of leaves over 250 words a side: 21 [(0.057, 'f77r'), (0.06, 'f78r'), (0.063, 'f111r'), (0.066, 'f105r'), (0.066, 'f83r'), (0.076, 'f58r')] median 0.047
+
+mean signs per word / words with 2+ of al ar ol or / al-share by unit
+front 4.58 13.5 units per 100 words {'al': 36.1, 'ar': 18.3, 'ol': 19.1, 'or': 6.6} sum 80.1 junction y>q
+back 4.49 6.7 units per 100 words {'al': 31.6, 'ar': 14.2, 'ol': 11.5, 'or': 7.0} sum 64.3 junction y>q
+A1 4.12 1.5 units per 100 words {'al': 3.9, 'ar': 4.8, 'ol': 18.8, 'or': 12.1} sum 39.6 junction y>q
+S3 4.77 2.3 units per 100 words {'al': 8.5, 'ar': 10.0, 'ol': 9.8, 'or': 4.5} sum 32.9 junction y>q
+B2herb 4.27 1.7 units per 100 words {'al': 6.7, 'ar': 12.9, 'ol': 8.9, 'or': 5.5} sum 34.0 junction y>q
+B2bath 4.53 2.5 units per 100 words {'al': 8.2, 'ar': 5.9, 'ol': 20.5, 'or': 4.5} sum 39.1 junction y>q
+H4 4.36 2.8 units per 100 words {'al': 13.5, 'ar': 8.5, 'ol': 12.8, 'or': 5.9} sum 40.7 junction y>q
+H5 4.68 1.4 units per 100 words {'al': 10.8, 'ar': 6.3, 'ol': 10.2, 'or': 3.6} sum 30.8 junction y>q
+
+al-words by place in line, 1st/2nd/mid/last, %
+leaf [15.2, 19.0, 35.0, 44.9]
+A1 [1.7, 2.9, 3.7, 7.8]
+S3 [5.4, 7.1, 8.1, 14.9]
+B2bath [6.2, 6.0, 7.9, 13.5]
+B2herb [2.0, 4.9, 7.2, 9.9]
+
+balance per 100 words, leaf minus reference (pairs inside words)
+A1 short [('Co', -8.4), ('ii', -5.3), ('or', -5.3), ('in', -5.0), ('od', -4.5), ('kC', -4.1), ('ol', -3.5), ('Cy', -3.3), ('tC', -3.2), ('eo', -3.1)] over [('al', 29.9), ('ka', 15.2), ('ar', 11.5), ('ta', 8.4), ('ok', 8.0), ('ly', 7.3), ('la', 5.3), ('qo', 4.0), ('ir', 3.5), ('am', 3.0), ('lo', 2.4), ('ea', 2.4)]
+S3 short [('ed', -18.2), ('ee', -14.0), ('dy', -14.0), ('Ce', -10.8), ('in', -9.0), ('ai', -6.8), ('ke', -6.7), ('ey', -5.7), ('ii', -4.9), ('te', -3.6)] over [('al', 25.3), ('ly', 7.6), ('ka', 7.2), ('ar', 6.2), ('ol', 5.5), ('ta', 4.3), ('la', 4.3), ('Co', 4.2), ('ld', 2.6), ('So', 2.6), ('Ca', 2.6), ('or', 2.3)]

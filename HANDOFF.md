@@ -83,7 +83,8 @@ These are suggested tests, all still open. The first would give the most useful 
 - **weirdpages/** and **shorthand/** (both attacked): see the box at the top of each FINDINGS.md. Theory 4 down to 2%.
 - **copying/** (attacked): Markelov's program keeps its 19 of 19; it gets the stock of words right but not the arrangement of words and lines. No change to the odds.
 - **choice/** (attacked): which sign stands at a line start stays about 2 bits open, as Reiss found; no simple message, but habit-keeping codes are invisible.
-- Nothing was running when this was written.
+- **leaf58/** and **weirdlines/** (both attacked, 2026-12-25): see the box at the top of each FINDINGS.md.
+- Still running when this was written: battle/ (which program writes the best fake Voynich).
 **Opus 5.6 — append here when handing back.** Keep a short entry even if the test failed.
 
 ### 2026-12-24, fifteenth entry (newest, read this first) · Claude Opus 5.6

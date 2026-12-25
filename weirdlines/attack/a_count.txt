@@ -1,0 +1,22 @@
+ZL lines 3627 words 33229
+ scribe-3 star words 11029 clean 10972 -an 23
+ all -an words 96 lines with 2+ [('f2r.5', ['dan', 'dan']), ('f2r.11', ['San', 'dan']), ('f2r.12', ['an', 'Can']), ('f36r.6', ['an', 'dan']), ('f103v.24', ['olan', 'otan']), ('f111v.33', ['okan', 'qokan', 'Can', 'aman']), ('f116r.49', ['okeolan', 'lkan'])]
+ on f111: [('f111v.22', ['Can']), ('f111v.32', ['Caran']), ('f111v.33', ['okan', 'qokan', 'Can', 'aman'])]
+ -an whole book 118
+ opd running [('f37v.1', 'Copdain'), ('f46r.11', 'opdarSdy'), ('f75v.1', 'qopdy'), ('f86v6.20', 'opdaiin'), ('f89v2.7', 'qopdal'), ('f105v.23', 'qopdaiin'), ('f114r.14', 'qopdain'), ('f114r.14', 'opdaiin'), ('f114r.14', 'opdairody'), ('f114r.14', 'opdaildo'), ('f114r.28', 'opdaiin')]
+ opd whole book [('f37v.1', 'Copdain'), ('f46r.11', 'opdarSdy'), ('f75v.1', 'qopdy'), ('fRos.117', 'opdady'), ('f86v6.20', 'opdaiin'), ('f89v2.7', 'qopdal'), ('f105v.23', 'qopdaiin'), ('f114r.14', 'qopdain'), ('f114r.14', 'opdaiin'), ('f114r.14', 'opdairody'), ('f114r.14', 'opdaildo'), ('f114r.28', 'opdaiin')]
+ okaiin 3+ in line [('f40r.9', 3), ('f113v.22', 5)] any word 4+ [('f75r.13', ('qokedy', 4)), ('f76r.25', ('Cey', 4)), ('f78r.7', ('qokedy', 4)), ('f95r1.2', ('Cdy', 4)), ('f101r.8', ('daiin', 5)), ('f102v2.19', ('o', 4)), ('f104r.28', ('or', 4)), ('f113v.22', ('okaiin', 5))]
+ f113v okaiin 11 of 494
+ ordinary line word counts {'pCodain': 3, 'aiin': 504, 'teeedy': 4, 'qoeey': 16, 'okeedy': 111, 'qokeear': 2, 'al': 261, 'okedal': 10, 'olkeedy': 45, 'qotedy': 89}
+ lines with share of words seen <=2 at or above that line: 0.41 no word seen <=2: 0.2
+IT lines 3608 words 32625
+ scribe-3 star words 10804 clean 10795 -an 27
+ all -an words 102 lines with 2+ [('f2r.5', ['dan', 'dan']), ('f2r.11', ['San', 'dan']), ('f2r.12', ['an', 'Can']), ('f36r.6', ['an', 'dan']), ('f103v.24', ['olan', 'otan']), ('f111v.33', ['okan', 'qokan', 'Can', 'aman']), ('f116r.49', ['okeolan', 'lkan'])]
+ on f111: [('f111v.22', ['Can']), ('f111v.32', ['an']), ('f111v.33', ['okan', 'qokan', 'Can', 'aman'])]
+ -an whole book 121
+ opd running [('f37v.1', 'Copdain'), ('f46r.11', 'opdarSdy'), ('f75v.1', 'qopdy'), ('f86v6.20', 'opdaiin'), ('f89v2.7', 'qopdol'), ('f105v.23', 'qopdaiin'), ('f114r.14', 'qopdain'), ('f114r.14', 'opdaiin'), ('f114r.14', 'opdairody'), ('f114r.14', 'opdaildo'), ('f114r.28', 'opdaiin')]
+ opd whole book [('f37v.1', 'Copdain'), ('f46r.11', 'opdarSdy'), ('f75v.1', 'qopdy'), ('f86v6.20', 'opdaiin'), ('f89v2.7', 'qopdol'), ('f105v.23', 'qopdaiin'), ('f114r.14', 'qopdain'), ('f114r.14', 'opdaiin'), ('f114r.14', 'opdairody'), ('f114r.14', 'opdaildo'), ('f114r.28', 'opdaiin')]
+ okaiin 3+ in line [('f40r.9', 3), ('f113v.22', 5)] any word 4+ [('f75r.13', ('qokedy', 4)), ('f76r.25', ('Cey', 5)), ('f78r.7', ('qokedy', 4)), ('f81r.5', ('ol', 4)), ('f89r2.8', ('daiin', 4)), ('f95r1.2', ('Cdy', 4)), ('f101r.8', ('daiin', 5)), ('f113v.22', ('okaiin', 5))]
+ f113v okaiin 12 of 471
+ ordinary line word counts {'pCodain': 3, 'aiin': 469, 'teeedy': 4, 'qoeey': 15, 'okeedy': 105, 'qokeear': 2, 'al': 260, 'okedal': 7, 'olkeedy': 42, 'qotedy': 91}
+ lines with share of words seen <=2 at or above that line: 0.41 no word seen <=2: 0.21

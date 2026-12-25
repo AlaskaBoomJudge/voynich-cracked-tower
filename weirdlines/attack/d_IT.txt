@@ -1,0 +1,13 @@
+IT base ready
+line 1 as read 0.0021
+line 1 with 1 of 4 'an' read as 'ain': crowding E [0.174 0.174 0.174 0.174]
+line 1 with 2 of 4 'an' read as 'ain': crowding E [7.073 7.073 7.073 7.073 7.073 7.073]
+line 3 as read [1.20100e+01 4.92420e+02 3.60800e+03 1.32800e+02 2.84210e+02 6.00000e-02
+ 1.61543e+03]
+   3 of 4 opd words swapped for other tall-p words : wrong-home E median 194.32, at or under 0.1 in 0 of 12, at or under 1 in 0
+   all 4 swapped for tall-p words : wrong-home E median 580.69, at or under 0.1 in 0 of 12, at or under 1 in 0
+   3 of 4 swapped for any words : wrong-home E median 86.59, at or under 0.1 in 0 of 12, at or under 1 in 0
+   without the four words: E 339.32
+ordinary IT main rank of f112v.27 1 of 2605 best: ['f112v.27', 'f101v.22', 'f70r2.3']
+ordinary IT wide rank of f112v.27 1 of 2605 best: ['f112v.27', 'f101v.22', 'f70r2.3']
+ordinary IT simple rank of f112v.27 2 of 2605 best: ['f70r2.3', 'f112v.27', 'f9r.8']

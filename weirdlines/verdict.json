@@ -1,0 +1,70 @@
+{
+ "verdict": "holds with limits",
+ "claims": [
+  {
+   "claim": "Basic counts (3,627 lines, 24 -an words, no other line with three, okaiin five times, 'opd' in 10 words)",
+   "result": "Holds, one small error",
+   "why": "My own loader gives the same counts. The opd words number 11, not 10, also in the study's own loader."
+  },
+  {
+   "claim": "f111v.33 is the strangest line and stands on its own",
+   "result": "Holds",
+   "why": "With 1,000 shuffled books, E (lines this odd per shuffled book, worse of the two readings) is 0.004. Shuffled only inside each page it is 0.023. My simpler measure and the third reading (RF) agree. The photos show one short stroke in all four 'an' endings. Limits: one ending read as 'ain' raises E to about 0.2, two leave nothing. After seven tries it is about 1 in 35, or about 1 in 6 inside the page."
+  },
+  {
+   "claim": "Five lines are firmly odd in both readings",
+   "result": "The group holds, the list does not",
+   "why": "With 1,000 books, 6 lines (ZL) and 9 lines (IT) reach the 0.1 mark in one reading, against about 0.6 by luck and never more than 4 in 300 lucky books. But f113v.22 (0.115) and f75r.38 (0.141) miss the mark, and f3v.3 (0.056) comes under it. The stretched tail from 100 books was too kind to the repeat lines."
+  },
+  {
+   "claim": "f114r.14 is spelled more like another scribe's pages",
+   "result": "Label fails, oddness holds",
+   "why": "E is 0.035, or 0.058 inside the page. Swap three of the four opd words and it never passes in 48 tries, so the score is counting one odd string four times. The cluster itself is real: a shared three-sign string this rare appears in 0.3 to 0.4% of lucky books (check added later)."
+  },
+  {
+   "claim": "f102r2.3 is firm",
+   "result": "Fragile",
+   "why": "E is 0.07 with 1,000 books but 0.31 inside the page. It passed in only 5 of 10 IT reruns with 100 books. RF reads one word differently and doubts two spaces. There is no photo on disk."
+  },
+  {
+   "claim": "Crowding beats chance",
+   "result": "Holds",
+   "why": "10 lines in each reading against about 1 by luck, most 7 in 300 books. Inside the page 6 and 5 lines, still more than nearly all lucky books."
+  },
+  {
+   "claim": "Repeats beat chance, narrowly",
+   "result": "Holds under the study's shuffle, not clearly inside the page",
+   "why": "6 and 7 lines against at most 5 by luck. Inside the page 3 and 4 lines, which 6% (ZL) and 2% (IT) of lucky books match."
+  },
+  {
+   "claim": "Far fewer near-copied lines than real books",
+   "result": "Holds for prose, not for verse",
+   "why": "My own count of lines sharing a three-word run: Voynich 267, thirteen prose books 989 to 3,228. In 1,300 lines Ovid has 18 and Vergil 23, the Voynich 33 to 111. The Voynich is also above its own luck (72). The study tried no verse."
+  },
+  {
+   "claim": "A line of disguised plain Latin would have shown up",
+   "result": "Holds for letter-by-letter disguises, fails for word codes",
+   "why": "Four letter disguises were caught 88 to 100% of the time. A word code was caught 7% of the time."
+  },
+  {
+   "claim": "f112v.27 is the most ordinary line",
+   "result": "Holds",
+   "why": "It is first in five of six settings and second in the other. Three of its words are rare (2 to 4 uses), so 'ordinary' only means that no check rings."
+  },
+  {
+   "claim": "Photo remarks",
+   "result": "Holds for lines 1 to 4",
+   "why": "I looked at the photos of those four lines and saw no other hand or erasure. The last okaiin of f113v.22 looks right to me, though RF has otaiin."
+  }
+ ],
+ "safe_wording": "We looked for the oddest single lines in the Voynich's running text. One stands out: f111v line 33, where four words end in the rare \"an\". Shuffling words among nearby lines gives a line this odd in about 1 book in 240, or about 1 in 35 after allowing for the seven kinds of oddness we tried. Shuffling only inside each page gives about 1 in 45, or about 1 in 6 after the seven. A second line, f114r line 14, has four words in a row sharing \"opd\", a string found in only 11 words of the running text. The famous repeat lines f113v.22 and f75r.38 are rare too, but a line like them turns up in roughly 1 shuffled book in 7 to 10. Over the whole book, more lines than luck gives are crowded with one word part. None of this is a reading, or a sign of a message.",
+ "untested": [
+  "The near-copy score with 1,000 shuffled books, and its pairs f84r.15 with f84r.22 and f10r.4 with f44v.12",
+  "Lines kept apart (rings, f57v, f66r), and the patterns by place, scribe and distance",
+  "RF as a full third reading. Its file marks paragraphs differently, so only single lines were compared",
+  "The scan of f102r2 (not on disk) and the forum threads",
+  "My own simpler measures caught only 50% and 68% of planted lines at the strict mark (I had asked for 80%). Their failure to confirm lines 2, 4 and 5 means little; those verdicts rest on the study's own measure with more shuffles",
+  "ZL, IT and RF are readings of the same pages, not independent proof"
+ ],
+ "picture_ok": "Needs changes. It is clear, readable and shows the right lines. (1) Line 2 should say about 1 book in 9, line 4 about 1 in 7, and line 5 about 1 in 14 (1 in 3 inside the page). Line 1's 1 in 180 is fair. (2) On line 3, drop \"Spelled more like another scribe's pages than its own\" and change 10 words to 11. (3) Move the \"seven kinds of odd\" warning from the small gray note to the top. (4) A safer title is \"Five strange lines\". Full report: PROJECT\\weirdlines\\attack\\REPORT.md"
+}

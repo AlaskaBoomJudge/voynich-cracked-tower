@@ -1,0 +1,76 @@
+{
+ "verdict": "holds with limits",
+ "claims": [
+  {
+   "claim": "Leaf f58 is packed with al: 34% front, 31% back",
+   "result": "Holds",
+   "why": "Own loader gives 34.0/30.6 in ZL, 34.9/29.9 in IT, 36/33 with uncertain spaces joined, 34/31 with second alternative readings. The highest ordinary 370-word run of any group has 17% (18% in IT). Only f70r2 (33% of 101 words) comes near among text pages of 100+ words."
+  },
+  {
+   "claim": "36 and 33 firm differences",
+   "result": "Holds, but it is mostly one finding",
+   "why": "I get 35 and 31 (chance 4 to 5, at most 11). Without al-words 19 and 23 are left, where chance reaches 20 and 16. What remains against the star list is largely the missing ed."
+  },
+  {
+   "claim": "al is steady over both sides, paragraphs and lines",
+   "result": "Holds only as 'no change found'",
+   "why": "Side p 0.36, paragraph 0.14, line 0.25. A true 7-point change is missed about half the time. It takes about 10 points to be found 84% of the time. The study's 7-point figure is too hopeful."
+  },
+  {
+   "claim": "al rises toward the line end",
+   "result": "Holds",
+   "why": "p < 0.001 in ZL and 0.001 in IT."
+  },
+  {
+   "claim": "No single letter swap explains it",
+   "result": "Holds more narrowly",
+   "why": "The study's limits accept almost only scribe 1 or star-list text: of 42 unswapped runs from other groups, 0 pass as scribe 1 and 3 as star list. Real swaps planted in in-between text passed 0 to 3 of 9 times. In a fairer test with a free scribe 1 + star-list base, plants were named right 125 of 130 times and passed all marks 41 of 65 times. The leaf still fails in both readings (0.096 and 0.092, limit 0.071). Seven other bases also fail. One is a near miss: edy to al at the word end, on a herb-page plus ring-text base, gives 0.073 and 0.072 against a limit of 0.068. It passes a looser limit in ZL, not in IT. So 'ruled out' is too strong."
+  },
+  {
+   "claim": "The leaf sits between styles A and B",
+   "result": "Holds for the whole text, not for every version",
+   "why": "With all words, both sides lie in the gap in signs and words, in both readings. Without al and ed words the back falls inside the B range in 3 of 4 ZL versions. Without al and ar words the front falls inside A in 3 of 4."
+  },
+  {
+   "claim": "Nearest relatives are the zodiac/circle pages of scribe 4",
+   "result": "Holds for sign pairs; the zodiac label is wrong for two of the four",
+   "why": "Same top four pages in both readings. Not only the al share: of 47 ordinary runs boosted with al-words, 2 had scribe 4 filling the top four. But f70r2 and f67v2 are circle diagrams, not zodiac pages, the units have only 33 to 127 words, and scribe 1 pages mix in once al-words are removed."
+  },
+  {
+   "claim": "f70r2 has the same al habit",
+   "result": "Weak",
+   "why": "47% in its best 40-word window, where luck reaches 45%. Read from the study's printout, not rerun."
+  },
+  {
+   "claim": "New words are about what the al-words predict",
+   "result": "Holds for the leaf as a whole",
+   "why": "19% new, al-words 28% against 27% for scribe 1. The front alone is higher (26%; al-words 34%, others 22%) and the back lower (13%)."
+  },
+  {
+   "claim": "Words starting qo jump from front to back",
+   "result": "Holds, found after looking",
+   "why": "11.6 points, the largest change of 21 long leaves; the next is 9.2 on f83."
+  },
+  {
+   "claim": "Paler ink than the star list",
+   "result": "True, but not unusual in the book",
+   "why": "Own measure 0.25 and 0.22. The two sides rank 10th and 3rd palest of 125 pages, among scribe 1 pages such as f1r, f1v and f8v."
+  },
+  {
+   "claim": "Four larger, unpainted stars; indented opening",
+   "result": "Mostly holds",
+   "why": "Seen on the photos. The two lower front stars are clearly bigger than those on f111r, but the star on the back is about the same size as those."
+  }
+ ],
+ "safe_wording": "Leaf 58 uses \"al\" far more than ordinary running text: about 1 word in 3 on both sides, against 1 in 12 in the star list and 1 in 25 on scribe 1's pages. Its other habits are a mix of styles A and B, and the back leans toward B. We tried undoing the \"al\" with one letter swap, starting from several kinds of ordinary text. None passed our test, though one came close. By spelling, the closest pages are a few of scribe 4's circle diagrams, partly because they also use a lot of \"al\". We cannot tell why the leaf is like this, and nothing here is a reading.",
+ "untested": [
+  "Swap rules that change several signs at once or depend on neighboring words",
+  "The study's many-swap blends, its test of turning new words into known ones, and its size and make-up comparison of the al-words",
+  "The 40- and 100-word window search (read from the printout, not rerun)",
+  "The scribe label for this leaf",
+  "Fakes and plants in the IT reading (run in ZL only)",
+  "Real pages blended from two styles: made-up blends are more even than real pages, so plants there are easier to find",
+  "Earlier work: one web search found nothing on this leaf's al; the links the study cites were not opened"
+ ],
+ "picture_ok": "Needs small text fixes. The boxes, percentages and distances agree with the output, and no words are cut off. Change: (1) 'Closest match: the zodiac ring pages, which also like al' to 'Closest by spelling: some of scribe 4's circle pages, which also use a lot of al'. (2) 'Does undoing one letter swap make it ordinary? No' to 'Does undoing one letter swap make it look like scribe 1 or the star list? No'. (3) Say the blue dot is a typical planted swap (the middle result), not one test. (4) Say the green band is where 9 in 10 ordinary runs fall."
+}

@@ -1,0 +1,74 @@
+
+== ZL: leaf words 750, found on no other leaf 146 = 19% (with al 67 of 242, without 79 of 508)
+   A1 unknown 15%; with al 27%; without 15%
+   S3 unknown 14%; with al 22%; without 13%
+  share of unknown al-words that become known, by X: leaf | other pages (n=488)
+    ['al deleted 55|48', 'e 31|17', 'ee 27|8', 'o 16|18', 'ol 13|22', 'ar 13|14', 'ed 13|6', 'y 12|31', 'od 12|7', 'or 6|12', 'ey 6|8', 'l 4|9', 'edy 4|7', 'a 3|6', 'ain 3|5', 'air 3|4', 'am 3|4', 'aiin 1|8']
+    ol, ar or or (any of the three): leaf 28, others 31
+    same search on other pairs (pair, unknown leaf words, best X leaf, best X elsewhere): [('ar', 19, 47, 42), ('ol', 44, 52, 47), ('ai', 26, 23, 21), ('ok', 12, 17, 34), ('ot', 13, 31, 44), ('dy', 10, 40, 28)]
+    best over the same wide list for al: leaf 27 elsewhere 22 (np.float64(26.865671641791046), 'ee')
+    unknown words with 2+ L-units: leaf 26%, elsewhere 8%
+    A1 al+ar to ol+or 0.5 front pairs/words [0.099, 0.637] back [0.112, 0.627] 
+    A1 al+ar to ol+or 0.8 front pairs/words [0.098, 0.629] back [0.109, 0.614] 
+    A1 al+ar to ol+or 1 front pairs/words [0.114, 0.631] back [0.123, 0.626] unknown now 20%
+    A1 drop extra units 0.5 front pairs/words [0.121, 0.667] back [0.134, 0.65] 
+    A1 drop extra units 0.8 front pairs/words [0.116, 0.656] back [0.134, 0.648] 
+    A1 drop extra units 1 front pairs/words [0.111, 0.646] back [0.133, 0.647] unknown now 16%
+    A1 drop every al inside 0.5 front pairs/words [0.102, 0.637] back [0.121, 0.634] 
+    A1 drop every al inside 0.8 front pairs/words [0.092, 0.625] back [0.116, 0.621] 
+    A1 drop every al inside 1 front pairs/words [0.095, 0.618] back [0.117, 0.62] unknown now 15%
+    before: [0.127, 0.68, 0.139, 0.657]
+    S3 al+ar to ol+or 0.5 front pairs/words [0.145, 0.715] back [0.113, 0.631] 
+    S3 al+ar to ol+or 0.8 front pairs/words [0.158, 0.732] back [0.13, 0.661] 
+    S3 al+ar to ol+or 1 front pairs/words [0.195, 0.765] back [0.158, 0.692] 
+    S3 drop extra units 0.5 front pairs/words [0.131, 0.686] back [0.107, 0.609] 
+    S3 drop extra units 0.8 front pairs/words [0.128, 0.68] back [0.108, 0.609] 
+    S3 drop extra units 1 front pairs/words [0.128, 0.677] back [0.108, 0.608] 
+    S3 drop every al inside 0.5 front pairs/words [0.123, 0.691] back [0.098, 0.604] 
+    S3 drop every al inside 0.8 front pairs/words [0.121, 0.7] back [0.099, 0.625] 
+    S3 drop every al inside 1 front pairs/words [0.13, 0.695] back [0.104, 0.629] 
+    before: [0.136, 0.695, 0.109, 0.615]
+    L-units per 100 words, blocks of A1 29 to 59; 2+ words 0.3 to 4.8
+    L-units per 100 words, blocks of S3 21 to 42; 2+ words 0.5 to 4.5
+    L-units per 100 words, blocks of B2herb 23 to 39; 2+ words 0.5 to 2.6
+    L-units per 100 words, blocks of B2bath 28 to 52; 2+ words 0.5 to 5.7
+    L-units per 100 words, blocks of H4 41 to 41; 2+ words 2.8 to 2.8
+    L-units per 100 words, blocks of H5 27 to 35; 2+ words 1.1 to 1.6
+    L-units per 100 words, blocks of B3herb 32 to 40; 2+ words 1.4 to 2.1
+
+== IT: leaf words 732, found on no other leaf 153 = 21% (with al 71 of 237, without 82 of 495)
+   A1 unknown 16%; with al 28%; without 15%
+   S3 unknown 14%; with al 22%; without 14%
+  share of unknown al-words that become known, by X: leaf | other pages (n=478)
+    ['al deleted 56|51', 'e 35|16', 'ee 30|9', 'o 20|18', 'ed 17|6', 'ar 11|15', 'od 11|8', 'y 10|32', 'ol 10|19', 'or 10|13', 'ey 6|8', 'edy 4|7', 'air 4|4', 'l 3|10', 'aiin 1|9', 'a 1|6', 'ain 1|5', 'am 1|4']
+    ol, ar or or (any of the three): leaf 27, others 30
+    same search on other pairs (pair, unknown leaf words, best X leaf, best X elsewhere): [('ar', 23, 52, 42), ('ol', 46, 46, 47), ('or', 12, 75, 48), ('ai', 30, 13, 21), ('ok', 15, 20, 36), ('ot', 14, 36, 46)]
+    best over the same wide list for al: leaf 30 elsewhere 19 (np.float64(29.577464788732392), 'ee')
+    unknown words with 2+ L-units: leaf 29%, elsewhere 7%
+    A1 al+ar to ol+or 0.5 front pairs/words [0.097, 0.648] back [0.107, 0.634] 
+    A1 al+ar to ol+or 0.8 front pairs/words [0.098, 0.64] back [0.106, 0.624] 
+    A1 al+ar to ol+or 1 front pairs/words [0.113, 0.646] back [0.116, 0.631] unknown now 21%
+    A1 drop extra units 0.5 front pairs/words [0.119, 0.688] back [0.125, 0.655] 
+    A1 drop extra units 0.8 front pairs/words [0.113, 0.67] back [0.125, 0.654] 
+    A1 drop extra units 1 front pairs/words [0.11, 0.663] back [0.123, 0.651] unknown now 17%
+    A1 drop every al inside 0.5 front pairs/words [0.101, 0.655] back [0.112, 0.635] 
+    A1 drop every al inside 0.8 front pairs/words [0.095, 0.651] back [0.11, 0.628] 
+    A1 drop every al inside 1 front pairs/words [0.096, 0.65] back [0.111, 0.627] unknown now 16%
+    before: [0.128, 0.702, 0.13, 0.662]
+    S3 al+ar to ol+or 0.5 front pairs/words [0.141, 0.723] back [0.114, 0.656] 
+    S3 al+ar to ol+or 0.8 front pairs/words [0.164, 0.742] back [0.123, 0.664] 
+    S3 al+ar to ol+or 1 front pairs/words [0.194, 0.776] back [0.153, 0.701] 
+    S3 drop extra units 0.5 front pairs/words [0.131, 0.709] back [0.105, 0.625] 
+    S3 drop extra units 0.8 front pairs/words [0.127, 0.692] back [0.103, 0.621] 
+    S3 drop extra units 1 front pairs/words [0.127, 0.688] back [0.103, 0.62] 
+    S3 drop every al inside 0.5 front pairs/words [0.122, 0.716] back [0.094, 0.631] 
+    S3 drop every al inside 0.8 front pairs/words [0.121, 0.713] back [0.097, 0.633] 
+    S3 drop every al inside 1 front pairs/words [0.13, 0.721] back [0.103, 0.644] 
+    before: [0.135, 0.714, 0.106, 0.63]
+    L-units per 100 words, blocks of A1 30 to 60; 2+ words 0.3 to 4.6
+    L-units per 100 words, blocks of S3 21 to 48; 2+ words 0.5 to 4.3
+    L-units per 100 words, blocks of B2herb 25 to 41; 2+ words 1.0 to 2.6
+    L-units per 100 words, blocks of B2bath 28 to 53; 2+ words 0.5 to 6.0
+    L-units per 100 words, blocks of H4 42 to 42; 2+ words 2.7 to 2.7
+    L-units per 100 words, blocks of H5 27 to 34; 2+ words 0.7 to 1.4
+    L-units per 100 words, blocks of B3herb 31 to 40; 2+ words 1.0 to 2.0

@@ -1,0 +1,12 @@
+ZL A1 405 front 0.128 v own runs median 0.089 max 0.098 | back 0.154 v own runs median 0.080 max 0.101 | ly end 6% 2+units 9% qo 6%
+ZL S3 910 front 0.117 v own runs median 0.055 max 0.091 | back 0.100 v own runs median 0.062 max 0.083 | ly end 4% 2+units 13% qo 11%
+ZL B2bath 509 front 0.139 v own runs median 0.058 max 0.065 | back 0.105 v own runs median 0.057 max 0.075 | ly end 7% 2+units 11% qo 30%
+ZL B2herb 157 front 0.170 v own runs median 0.179 max 0.179 | back 0.122 v own runs median 0.139 max 0.139 | ly end 12% 2+units 11% qo 8%
+ZL zodiac/ring labels 454 front 0.103 v own runs median 0.071 max 0.085 | back 0.107 v own runs median 0.075 max 0.081 | ly end 16% 2+units 21% qo 2%
+ leaf 242 ly end 19% 2+units 25% qo 14%
+IT A1 396 front 0.137 v own runs median 0.092 max 0.095 | back 0.157 v own runs median 0.086 max 0.095 | ly end 6% 2+units 10% qo 5%
+IT S3 910 front 0.124 v own runs median 0.056 max 0.104 | back 0.102 v own runs median 0.062 max 0.116 | ly end 5% 2+units 12% qo 10%
+IT B2bath 490 front 0.145 v own runs median 0.057 max 0.064 | back 0.107 v own runs median 0.058 max 0.071 | ly end 8% 2+units 9% qo 30%
+IT B2herb 153 front 0.179 v own runs median 0.164 max 0.164 | back 0.098 v own runs median 0.133 max 0.133 | ly end 12% 2+units 13% qo 8%
+IT zodiac/ring labels 386 front 0.109 v own runs median 0.074 max 0.091 | back 0.106 v own runs median 0.074 max 0.093 | ly end 17% 2+units 19% qo 2%
+ leaf 237 ly end 20% 2+units 28% qo 14%

@@ -1,0 +1,130 @@
+matched 3612 of 3627
+firm in both, E<=1: [1 1 4 1 7 1 4] E<=.1: [0 0 2 0 2 1 0]
+f111v.33 3S pos 3 end  e 0.00546 | all ZL 33 8.6e+02 5.2e+02 1.7e+03 0.0055 6e+02 1.6e+02 | IT 74 1.9e+02 1.1e+03 1.7e+03 0.0038 6.8e+02 1.4e+02
+   ZL y Seeil ?oair ain okan Seain y qokan Can aman Ceal Car | ('ends', 'an') 3H f103v.13
+   IT ySeal qoair ain okan Seainy qokan Can aman Ceal Car
+f113v.22 3S pos 2   c 0.0534 | all ZL 3.6e+03 3.6e+03 0.047 2.9e+03 92 1.3e+03 2.6e+02 | IT 3.5e+03 3.6e+03 0.053 2.9e+03 1.2e+02 1.6e+03 4.9e+02
+   ZL okaiin okaiin Ceeky raiin olal okaiin Ceody okaiin okaiin otar aly | ('starts', 'ok') 3H f80r.47
+   IT okaiin okaiin Ceeky raiin olal okaiin Ceody okaiin okaiin otar aly
+f114r.14 3S pos 1   f 0.0602 | all ZL 8.5 4.8e+02 3.6e+03 1.1e+02 2.4e+02 0.046 1.7e+03 | IT 13 4.9e+02 3.6e+03 1.4e+02 2.8e+02 0.06 1.6e+03
+   ZL solpCd oiin CTdy qodair ol daldy qopdain opdaiin opdairody opdaildo ary | ('starts', 'op') 2TC f85r1.13
+   IT solpCd oiin CTdy qodair ol daldy qopdain opdaiin opdairody opdaildo ary
+f75r.38 2B pos 7   c 0.0636 | all ZL 3.6e+03 3.6e+03 0.047 3.2e+03 51 3e+03 89 | IT 3.6e+03 3.6e+03 0.064 3.2e+03 47 3e+03 1e+02
+   ZL qokeedy qokeedy qokedy qokedy qokeedy ldy | ('ends', 'dy') 3S f108r.48
+   IT qokeedy qokeedy qokedy qokedy qokeedy ldy
+f102r2.3 1P pos 2   e 0.0907 | all ZL 1.7e+03 3.6e+03 5.9e+02 2.7e+03 0.048 2.2e+03 3.4e+03 | IT 1.5e+03 3.6e+03 6e+02 2.6e+03 0.091 1.2e+03 3.5e+03
+   ZL yCeor olaiin olSo qokol olaiin oldam | ('starts', 'ol') 2TC 
+   IT yCeor olaiin olSo qokol olaiin oldam
+f108v.40 3S pos 11   c 0.195 | all ZL 3.6e+03 3.6e+03 0.18 2e+03 41 2.6e+02 3.4e+02 | IT 3.6e+03 1.9e+03 0.2 1.9e+03 41 3.9e+02 3e+02
+   ZL daiin Seeal qokeedy qokeedy qokeedy qotey qokeey qokeey otedy qotaiin | ('starts', 'qo') 2B f108v.45
+   IT daiin Seeal qokeedy qokeedy qokeedy qotey qokeey qokeey otedy qotaiin
+f6v.4 1H pos 4  brk e 0.198 | all ZL 24 3.9e+02 6.8e+02 2.8e+03 0.2 7.8e+02 1e+03 | IT 6.3e+02 9.1e+02 6.4e+02 2.8e+03 0.044 3e+03 7.8e+02
+   ZL y SKy ytCoy s os y jajy dCy dey okody ytody | ('ends', 'y') 2H f42r.19
+   IT y SKy ytCoy sos y dady dCy dey okody ytody
+f3v.3 1H pos 3   d 0.255 | all ZL 4.3e+02 5.9e+02 3.7e+02 0.25 8.7e+02 8.9e+02 1.7e+03 | IT 2.4e+02 5.7e+02 3.7e+02 0.052 1.1e+03 3e+02 2e+03
+   ZL okom Col Sol seees Com Ceeykam okai | ('ends', 'm') 1P 
+   IT okom Col Sol seees Com Ceeykam okai
+f105r.36 3S pos 2   e 0.348 | all ZL 2.7e+03 2.1e+03 1.3e+03 3.1e+02 0.16 1.6e+02 3.2e+03 | IT 2.7e+03 2.2e+03 1.4e+03 3.6e+02 0.35 1.8e+02 1.2e+03
+   ZL dyteey otedaiin otar ol Cedy ted qotar oteodar otam ytedy otaiin | ('has', 't') 3H 
+   IT dyteey otedaiin otar ol Cedy ted qotar oteodar otam ytedy otaiin
+f75v.16 2B pos 10  brk b 0.403 | all ZL 6.3e+02 0.3 3.6e+03 6.4e+02 2.3e+03 3.6e+03 3.2e+03 | IT 6.6e+02 0.4 3.6e+03 6.8e+02 2.4e+03 3.6e+03 3.1e+03
+   ZL odCedy qolSdy SokSdy qokain ? or Sedy qolol keedy qokalom | ('has', 'o') 2TC 
+   IT odCedy qolSdy SokSdy qokain or Sedy qolol keedy qokalom
+f108r.49 3S pos 2   c 0.453 | all ZL 3.6e+03 3.6e+03 0.45 3e+03 1e+02 7.5e+02 41 | IT 3.6e+03 3.6e+03 0.35 3e+03 1e+02 7.1e+02 39
+   ZL oteedy lCedy qokeedy qokeedy qokeo lCedy qokey qokeey lkedy lkedy | ('ends', 'dy') 2B f112v.16
+   IT oteedy lCedy qokeedy qokeedy qokeo lCedy qokey qokeey lkedy lkedy
+f84r.22 2B pos 1   g 0.531 | all ZL 3.6e+03 1.9e+03 3.2e+02 8.4e+02 2.3e+03 3.2e+03 0.53 | IT 3.6e+03 1.7e+03 3.5e+02 1.6e+03 2.6e+03 3.2e+03 0.074
+   ZL qotCsdy ykeedy qokal ol Sedy qokedy qokeedy qokeedy Cedy raiin Cey otar dar | ('starts', 'qo') 3S f84r.15
+   IT qotCsdy ykeedy qokal ol Sedy qokedy qokeedy qokeedy Cedy raiin Cey otar dar
+f84r.15 2B pos 3   g 0.531 | all ZL 3.5e+03 1.7e+03 6.6 3.2e+03 1.2e+03 2.4e+03 0.53 | IT 3.6e+03 3.6e+03 14 3.2e+03 8.2e+02 3.4e+03 0.074
+   ZL qokeey dar Sedy qokedy qokeedy qokedy Cedy okain Cey qokedy dar olardy | ('has', 'd') 2H f84r.22
+   IT qokeey dar Sedy qokedy qokeedy qokedy Cedy okain Cey qokedy dar olar dy
+f25r.5 1H pos 5   e 0.556 | all ZL 3.6e+03 1.7e+03 86 2.6e+03 0.17 3.5e+03 5.9e+02 | IT 3.6e+03 1.7e+03 88 2.6e+03 0.56 3.4e+03 6.2e+02
+   ZL qotCeaiin dCain Tain daiin daiin Tain qotaiin | ('ends', 'in') 2TC f21r.4
+   IT qotCeaiin dCain Tain daiin daiin Tain qotaiin
+f81v.13 2B pos 4   e 0.679 | all ZL 1.2e+02 42 2.9e+02 2.6e+02 0.27 0.13 93 | IT 7.1 55 2.8e+02 3e+02 0.68 5.5 1e+02
+   ZL ykeSey dCsed ytedy ytedy dar ykedaiphy qoty ykedy okal | ('starts', 'y') 2H f84r.32
+   IT ykecsey dCed ytedy ytedy dar ykeda iphy qoty ykedy okal
+f44v.12 1H pos 5   g 0.707 | all ZL 2e+03 3.6e+03 3.6e+03 1.6e+03 4.5e+02 2.3e+03 0.71 | IT 2e+03 3.6e+03 3.6e+03 1.5e+03 4.9e+02 2.9e+03 0.42
+   ZL yCey teol Caiin CTy To Tol | ('has', 'T') 1P f10r.4
+   IT yCey teol Caiin CTy To Tol
+f10r.4 1H pos 4   g 0.707 | all ZL 1.6e+03 2.3e+03 3.6e+03 2.1e+03 2.4e+03 2.2e+03 0.71 | IT 1.5e+03 2.3e+03 3.6e+03 2.1e+03 2.4e+03 2.3e+03 0.42
+   ZL sor Caiin CTy To Ky or aiin CtCor doiir ody | ('ends', 'r') 1P f44v.12
+   IT sor Caiin CTy To Ky or aiin CtCor doiir ody
+f76v.1 2B pos 1  brk a 0.887 | all ZL 0.89 29 3.6e+03 1.1e+02 5.4e+02 4.7 3.5e+03 | IT 0.68 17 3.6e+03 1.4e+02 5.9e+02 3.8 3.5e+03
+   ZL polarar okor opCeey yteey opCaly lSedy qofCdal lkodol opa korols | ('starts', 'op') 3x 
+   IT polarar okor opCeey yteey opCaly lSedy qofCdal lkodol opa korols
+f77v.14 2B pos 9   e 0.94 | all ZL 3.5e+02 74 3.6e+03 1e+03 0.52 3.9e+02 4.6e+02 | IT 3.3e+02 67 3.6e+03 1e+03 0.94 2e+02 5.5e+02
+   ZL darCeedal qeedy qeedeey olCey lCey qedy or Ceey qol rar ar | ('starts', 'qe') 2TC f84v.39
+   IT darCeedal qeedy qeedeey olCey lCey qedy or Ceey qol rar ar
+f19v.13 1H pos 6   e 1 | all ZL 1.3e+03 1.7e+03 3.7e+02 2.4e+03 0.92 8.4e+02 3.5e+03 | IT 2.1e+03 1.7e+03 3.7e+02 2.5e+03 1 2.1e+03 3.5e+03
+   ZL yees ykCol oty ytor ytar ytCor ytaiin | ('starts', 'y') 2TC 
+   IT yees ykCol oty ytor ytar ytCor ytaiin
+f26v.5 2H pos 5   g 1.03 | all ZL 1.8e+03 1.7e+03 2.1e+02 1.5e+02 5.5e+02 63 0.41 | IT 1.3e+03 2.3e+03 2e+02 2.2e+02 1.1e+03 30 1
+   ZL deeol Ceody qoteedy qokody qotedy qotedy opCedy ofCy Cs ar | ('has', 'o') 3S f79v.12
+   IT deeol eeeody qoteedy qokody qotedy qotedy opCedy ofCy Cs ar
+f76v.16 2B pos 1   b 1.04 | all ZL 3.8 1 3.6e+03 1.4e+02 4.7e+02 1e+03 3.6e+03 | IT 5.7 0.63 3.6e+03 1.8e+02 5.4e+02 3.6e+02 3.6e+03
+   ZL polSdal otedair opSedal qokedy Sedy fsCedal tSeokeedy oSepols | ('has', 'S') 2H 
+   IT polSdal otedair opSedal qokedy Sedy psCedal tSeokeedy oSepols
+f116r.31 3S pos 1   a 1.15 | all ZL 0.63 35 3.6e+03 4.2e+02 7.4e+02 2.9e+02 1.8e+03 | IT 1.1 35 3.6e+03 4.3e+02 8.5e+02 2.2e+03 1.6e+03
+   ZL pCallarar al Kal rain alolfCy rpCey Sfy Ces ar opCekan dlr | ('starts', 'a') 2TC f81r.31
+   IT pCallarar al Kal rain alolfCy rpCey Sfy Ces ar opCekan dlr
+f75r.13 2B pos 13  brk c 1.15 | all ZL 3.6e+03 3.6e+03 1 1.7e+02 91 3.5e+03 1.6e+02 | IT 3.6e+03 3.6e+03 1.1 1.8e+02 88 3.5e+03 1.6e+02
+   ZL pCedy keedy qokedy qokedy qokedy qokedy qokain olSedy | ('ends', 'dy') 3S f78r.9
+   IT pCedy keedy qokedy qokedy qokedy qokedy qokain olSedy
+f95r1.2 3H pos 2   c 1.37 | all ZL 3.1e+03 3.6e+03 0.31 1.4e+03 1.1e+02 9.8e+02 4.1e+02 | IT 3.1e+03 3.6e+03 1.4 1.5e+03 89 7.9e+02 4.8e+02
+   ZL ol Cdy Cdy qokaiin Sdy qokaiin Cdy kol Cdy qoty oky dan | ('starts', 'Cd') 2H f86v3.24
+   IT ol Cdy Cdy qokaiin Sdy qokaiin Cdy kol Cdy qoty oky dan
+f105v.25 3S pos 1   e 1.39 | all ZL 10 35 3.6e+03 33 1.1 2.2e+03 3.6e+03 | IT 8.1 35 3.6e+03 30 1.4 9.5e+02 3.6e+03
+   ZL kCdaldy alfo lfCeedy ofoiir opCey fCedy qotor oeeeodr qopar aifhhy dl | ('has', 'f') 3H 
+   IT kCdaldy alfo lfCeedy ofaiis opCey fCedy qotor oeeeodr qopar aifhhy dl
+f58r.37 3x pos 12   d 1.49 | all ZL 2.1e+02 67 3.6e+03 1.5 3.5e+02 2.9e+03 3.2e+03 | IT 1.6e+02 68 3.6e+03 0.047 4e+02 2.8e+03 3.2e+03
+   ZL opolkeor olCoFy Pol Cykaldy Colols Ckaiin olfCam | ('has', 'C') 1H 
+   IT opolkeor olCoFy Pol Cypaldy Colols Ckaiin olfCam
+f108v.8 3S pos 2   c 1.53 | all ZL 3.6e+03 3.6e+03 1.5 3.4e+03 2.7e+02 1.3e+03 3.3e+02 | IT 3.5e+03 3.6e+03 1.2 3.5e+03 2.7e+02 3.3e+03 3.5e+02
+   ZL ySeedy okeedy oteedy qokeedy okeedy okeedy Cedal okar qoteedar oty | ('has', 'd') 2B f108r.47
+   IT ySeedy okeedy oteedy qokeedy okeedy okeedy Cedal okair qoteedar aty
+f103r.49 3S pos 2   g 1.54 | all ZL 2.5e+03 2.5e+03 3.6e+03 2.3e+03 2.1e+03 2.6e+03 1.1 | IT 2.7e+03 2.5e+03 3.6e+03 2.3e+03 2.1e+03 3e+03 1.5
+   ZL okeey lr ain l ol Seed qokeey Seol qokeedy Sedy qoky leeesain am | ('starts', 'Se') 2B f103v.13
+   IT okeey lr ain l ol Seed qokeey Seol qokeedy Sedy qoky leeesain am
+f103v.13 3S pos 2 end  g 1.54 | all ZL 1.2e+03 3.6e+03 8.5e+02 3e+03 4.4e+02 26 1.1 | IT 8.4e+02 3.6e+03 8.5e+02 3.1e+03 5.3e+02 12 1.5
+   ZL dain Ceey olSy otey olSedy qotSdy okeey lr ain okan olSey | ('starts', 'ol') 2B f103r.49
+   IT dain cseey olSy otey olSedy qotSdy okeey lr ain okan olSey
+f86v6.9 2TC pos 9   g 1.58 | all ZL 2.7e+03 1.8e+03 3.6e+03 2.1e+03 2.5e+03 2.2e+03 0.42 | IT 2.8e+03 3.6e+03 3.6e+03 2.2e+03 2.2e+03 2.6e+03 1.6
+   ZL dSor ykaiin dar Seey qokol Ceol otar ar aiiin qoteeos aiin | ('starts', 'a') 2H f89v1.6
+   IT dSor ykaiin dar Seey qokol Ceol otar ar aiiin qoteeos aiin
+f99r.16 1P pos 2   e 1.68 | all ZL 6.1e+02 54 1.4e+03 2.7e+03 0.93 1.9e+03 1.6e+03 | IT 6e+02 3.4e+02 5.4 1.7e+02 1.7 2.3e+03 2.8e+02
+   ZL saroSy Sor s Sor Seol kolSeol qoeol Solkol Kol Kory | ('has', 'S') 1H f104v.27
+   IT raroSy Sor sSor Seol kol Seol qoeol Sol kol Kol Kory
+f76r.19 2TC pos 14   g 1.72 | all ZL 2.8e+03 1.8e+03 6.7 1.2e+03 64 5.5 0.52 | IT 2.8e+03 1.9e+03 8 1.2e+03 84 6.7 1.7
+   ZL dCeedy qolCey qokeey qokeey Cedy qokar Sedy Sedy lSedy qolCedy otedyl | ('has', 'e') 2B f83r.25
+   IT dCeedy qolCey qokeey qokeey Cedy qokar Sedy Sedy lSedy qolCedy otedyl
+f76r.34 2TC pos 26   c 1.83 | all ZL 6e+02 7.2e+02 0.92 1.1e+03 5 8.5e+02 2.5e+03 | IT 6.7e+02 7.6e+02 1.8 1.2e+03 4.7 9.7e+02 2.6e+03
+   ZL Ceor Sey qoolkal Sedy Sedy Sey Sedy ollCy SlCes STy sain oly | ('starts', 'S') 2B 
+   IT Ceor Sey qoolkal Sedy Sedy Sey Sedy ollCy SlCes STy sain oly
+f86v3.3 2TC pos 3   c 1.83 | all ZL 1.5e+03 1.2e+03 1.7 6.6e+02 57 2.9e+02 3.1e+03 | IT 2.3e+03 3.6e+03 1.8 2.1e+03 28 6.6e+02 3.1e+03
+   ZL taiin ytaiin ytaiin ytaiin or ar ytas am | ('starts', 'yt') 3x 
+   IT taiin ytaiin ytaiin ytaiin or ar ytar am
+f33r.1 2H pos 1   b 2.05 | all ZL 4.3e+02 2.1 3.6e+03 7e+02 76 5.4e+02 2.9e+03 | IT 3.6e+02 1.7 3.6e+03 6.7e+02 98 1.3e+03 2.8e+03
+   ZL tSdar Sdor SepCdy Pody yfoldy qofoikhdy otCedy lfCdy daiin | ('has', 'd') 3H 
+   IT tSdar Sdor SepCdy Pody yfoldy qofoKdy otCedy lfCdy daiin
+f115r.44 3S pos 3   e 2.05 | all ZL 1.6e+03 2.4e+03 1.6e+02 3.2e+03 2.1 7.4e+02 5.8e+02 | IT 1.7e+03 2.2e+03 2e+02 3.2e+03 0.63 5.1e+02 7.6e+02
+   ZL dCeos Sedar qoor Ceor Sody qokain otar ar otar ytar ar aloky | ('ends', 'r') 2TC f86v5.15
+   IT dCeor Sedar qoor Ceor Sody qokain otar ar otar ytar arolky
+f108r.42 3S pos 4   c 2.12 | all ZL 3.5e+03 1.9e+03 2.1 7.7e+02 2.1e+03 3.5e+03 2.4e+02 | IT 3.5e+03 1.9e+03 2 7.6e+02 2.2e+03 3.4e+03 2.5e+02
+   ZL okeey qokeey qokeedy qokeey Cedal Cedy qokeey okeedain otain oolals | ('ends', 'ey') 3H f108v.13
+   IT okeey qokeey qokeedy qokeey Cedal Cedy qokeey okeedain otain oolals
+f108v.38 3S pos 9   c 2.12 | all ZL 3.6e+03 3.6e+03 2.1 2.4e+03 5.5e+02 64 1.9e+02 | IT 3.6e+03 3.6e+03 2 2.4e+03 5.4e+02 79 70
+   ZL dSeol qokeedy qokeedy Cey qokeedy qokedy SeKy lkedy qoteedy otam | ('ends', 'dy') 2B f115v.3
+   IT dSeol qokeedy qokeedy Cey qokeedy qokedy SeKy lkedy qoteedy otam
+f115v.41 3S pos 1   a 2.19 | all ZL 2.2 8.4 3.6e+03 1.7e+02 1.9e+03 2.9e+02 3.6e+03 | IT 1.4 3.5 3.6e+03 1.5e+02 1.2e+03 1.7e+02 3.6e+03
+   ZL dCeodl Seo kolCey fCedol Sedy qotoee tCy Coiphy qopCyr | ('has', 'C') 2H 
+   IT dCeodl Seo kolCey fCedol Sedy qotoeetCy Coiphy qopCyr
+one reading only, E<=.1
+f3v.3 d 0.2549 0.0518
+f6v.4 e 0.1983 0.0439
+f58r.37 d 1.4918 0.0472
+f84r.15 g 0.5313 0.0739
+f84r.22 g 0.5313 0.0739
+f102v2.31 b 36.27 0.0375
+f114r.8 d 15.4896 0.0205

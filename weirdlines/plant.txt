@@ -1,0 +1,9 @@
+base ready
+Latin letters mapped             own kind a: E<=1 0.97 E<=.1 0.90 | any kind E<=1 1.00 E<=.1 0.93 | by kind at 1 [0.98 0.52 0.02 0.12 0.42 0.32 0.08]
+other group's line               own kind f: E<=1 0.23 E<=.1 0.12 | any kind E<=1 0.33 E<=.1 0.25 | by kind at 1 [0.   0.   0.   0.   0.02 0.22 0.12]
+exact copy                       own kind g: E<=1 0.97 E<=.1 0.97 | any kind E<=1 0.97 E<=.1 0.97 | by kind at 1 [0.   0.   0.   0.02 0.   0.22 0.98]
+copy, 1 in 3 altered             own kind g: E<=1 0.97 E<=.1 0.97 | any kind E<=1 0.97 E<=.1 0.97 | by kind at 1 [0.1  0.05 0.   0.12 0.12 0.08 0.98]
+one word three times             own kind c: E<=1 0.03 E<=.1 0.03 | any kind E<=1 0.23 E<=.1 0.03 | by kind at 1 [0.   0.   0.02 0.   0.15 0.02 0.02]
+one word five times              own kind c: E<=1 1.00 E<=.1 0.97 | any kind E<=1 1.00 E<=.1 0.97 | by kind at 1 [0.   0.02 1.   0.02 0.68 0.02 0.28]
+line backwards                   own kind d: E<=1 0.00 E<=.1 0.00 | any kind E<=1 0.00 E<=.1 0.00 | by kind at 1 [0. 0. 0. 0. 0. 0. 0.]
+half the words share an ending   own kind e: E<=1 0.47 E<=.1 0.33 | any kind E<=1 0.47 E<=.1 0.35 | by kind at 1 [0.   0.02 0.   0.1  0.48 0.02 0.  ]

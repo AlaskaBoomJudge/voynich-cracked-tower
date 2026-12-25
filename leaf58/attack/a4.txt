@@ -1,0 +1,27 @@
+base A1 + S3 limits [0.071 0.562] | before [0.111, 0.664, 0.102, 0.604] | best edy [0.096 0.663] ;  [0.092 0.583] passes False X that work both ways [] | closest any X gets to the limit (1 = at it): front 1.24 , back 1.09 ed
+base A1 + B2herb+ limits [0.078 0.568] | before [0.105, 0.64, 0.104, 0.599] | best edy [0.082 0.628] ;  [0.085 0.568] passes False X that work both ways [] | closest any X gets to the limit (1 = at it): front 1.03 , back 1.02 ed
+base A1 + B2bath limits [0.071 0.552] | before [0.119, 0.671, 0.116, 0.621] | best edy [0.1   0.657] ;  [0.101 0.591] passes False X that work both ways [] | closest any X gets to the limit (1 = at it): front 1.30 , back 1.20 edy
+base A1 + ring limits [0.072 0.626] | before [0.089, 0.64, 0.107, 0.63] | best od [0.074 0.637] ; ee [0.092 0.619] passes False X that work both ways [] | closest any X gets to the limit (1 = at it): front 0.95 , back 1.22 Co
+base S3 + ring limits [0.066 0.635] | before [0.094, 0.651, 0.096, 0.607] | best edy [0.084 0.654] ; ee [0.083 0.603] passes False X that work both ways [] | closest any X gets to the limit (1 = at it): front 1.15 ee, back 1.18 edy
+base B2herb+ + ring limits [0.068 0.644] | before [0.092, 0.635, 0.1, 0.602] | best edy [0.073 0.616] ; edy [0.072 0.616] passes False X that work both ways [] | closest any X gets to the limit (1 = at it): front 1.08 ed, back 1.06 edy
+base B2bath + ring limits [0.061 0.639] | before [0.094, 0.65, 0.1, 0.616] | best edy [0.077 0.646] ; ee [0.087 0.611] passes False X that work both ways [] | closest any X gets to the limit (1 = at it): front 1.25 ee, back 1.20 edy
+base B2herb+ + B2bath limits [0.051 0.504] | before [0.119, 0.652, 0.108, 0.6] | best edy [0.083 0.63 ] ; edy [0.067 0.585] passes False X that work both ways [] | closest any X gets to the limit (1 = at it): front 1.63 edy, back 1.32 edy
+unswapped B2herb+ inside scribe1+star blend limit 0 of 8 median [0.071 0.58 ]
+unswapped B2bath inside scribe1+star blend limit 3 of 17 median [0.077 0.539]
+unswapped B2other inside scribe1+star blend limit 3 of 6 median [0.06  0.562]
+unswapped H5 inside scribe1+star blend limit 0 of 2 median [0.068 0.584]
+unswapped ring inside scribe1+star blend limit 0 of 9 median [0.106 0.676]
+f70r2 101 al 32.7%
+f70r2 joined 94 al 35.1%
+ink, palest first, pages with 80+ words: 125
+[('f1r', 'A1', np.float64(0.21)), ('f1v', 'A1', np.float64(0.21)), ('f58v', 'leaf', np.float64(0.22)), ('f8v', 'A1', np.float64(0.22)), ('f24r', 'A1', np.float64(0.23)), ('f17v', 'A1', np.float64(0.24)), ('f8r', 'A1', np.float64(0.24)), ('f41r', 'H5', np.float64(0.24)), ('f88r', 'A1', np.float64(0.25)), ('f58r', 'leaf', np.float64(0.25)), ('f21r', 'A1', np.float64(0.25)), ('f20r', 'A1', np.float64(0.26)), ('f66v', 'H5', np.float64(0.26)), ('f4v', 'A1', np.float64(0.27)), ('f54r', 'A1', np.float64(0.27)), ('f30r', 'A1', np.float64(0.27)), ('f20v', 'A1', np.float64(0.27)), ('f24v', 'A1', np.float64(0.28)), ('f51v', 'A1', np.float64(0.28)), ('f18r', 'A1', np.float64(0.28)), ('f42v', 'A1', np.float64(0.29)), ('f66r', 'H5', np.float64(0.29)), ('f87v', 'A1', np.float64(0.29)), ('f99r', 'A1', np.float64(0.29)), ('f100r', 'A1', np.float64(0.29))]
+f58r rank 10 (np.float64(0.2526301208574301), np.float64(0.39000710050906373))
+f58v rank 3 (np.float64(0.2158998801329408), np.float64(0.3267010697687507))
+f1r rank 1 (np.float64(0.20799323752048182), np.float64(0.3619827894962523))
+f57r rank 27 (np.float64(0.2929611645288839), np.float64(0.4612180988628617))
+f66r rank 22 (np.float64(0.28744024428033843), np.float64(0.4860472877287327))
+f66v rank 13 (np.float64(0.25892620424520657), np.float64(0.43337531392574263))
+A1 55 min 0.21 median 0.31 max 0.45
+S3 23 min 0.30 median 0.36 max 0.47
+B2bath 19 min 0.36 median 0.38 max 0.46
+B2herb 19 min 0.30 median 0.34 max 0.41

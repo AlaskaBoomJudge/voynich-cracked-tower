@@ -1,0 +1,21 @@
+ZL 2 -word runs: lines sharing one with another line 2734 of 3627 | lucky 2593.0 max 2640  top 
+ZL 3 -word runs: lines sharing one with another line 267 of 3627 | lucky 72.0 max 96  top [('ol s aiin', 5), ('ol Sedy qokedy', 5), ('or or aiin', 4), ('or aiin ol', 4)]
+ZL 4 -word runs: lines sharing one with another line 2 of 3627 | lucky 0.0 max 2  top [('ol Sedy qokedy qokeedy', 2), ('faCys ykal ar ataiin', 1), ('ykal ar ataiin Sol', 1), ('ar ataiin Sol Sory', 1)]
+  book castilian_chirino_espejo_menor_dano_medicina. lines 3627 share a 3-word run 2068 4-word 571
+  book castilian_compendio_medicina_gomez_salamanca. lines 3627 share a 3-word run 2485 4-word 1131
+  book castilian_lapidario_alfonso_x.txt lines 3627 share a 3-word run 2819 4-word 1717
+  book castilian_libros_saber_astronomia.txt lines 3627 share a 3-word run 3228 4-word 2740
+  book castilian_lilio_medicina_gordonio.txt lines 3627 share a 3-word run 2276 4-word 734
+  book castilian_medicina_tratados_menores.txt lines 3627 share a 3-word run 2048 4-word 619
+  book castilian_sevillana_medicina.txt lines 3627 share a 3-word run 2433 4-word 1065
+  book italianmed_libro_dei_colori_sec15.txt lines 3627 share a 3-word run 2477 4-word 1046
+  book latin_bacon_secretum_secretorum.txt lines 3627 share a 3-word run 1014 4-word 363
+  book latin_herbarium_egerton747.txt lines 3627 share a 3-word run 1781 4-word 627
+  book latin_michael_scot_liber_introductorius.txt lines 3627 share a 3-word run 1176 4-word 286
+  book latin_platearius_practica.txt lines 3627 share a 3-word run 1852 4-word 695
+  book latin_torrella_imaginibus_astrologicis.txt lines 3627 share a 3-word run 989 4-word 269
+  book ovid_metamorphoses1_2.txt lines 1327 share a 3-word run 20 4-word 2
+  book vergil_georgics.txt lines 1697 share a 3-word run 34 4-word 12
+IT 2 -word runs: lines sharing one with another line 2663 of 3608 | lucky 2488.0 max 2526  top 
+IT 3 -word runs: lines sharing one with another line 219 of 3608 | lucky 71.0 max 95  top [('ol Sedy qokedy', 5), ('ol s aiin', 4), ('Cey qol Cedy', 4), ('r ol dain', 3)]
+IT 4 -word runs: lines sharing one with another line 4 of 3608 | lucky 0.0 max 2  top [('ol Sedy qokedy qokeedy', 2), ('Sedy qol Sedy qokaiin', 2), ('faCys ykal ar ataiin', 1), ('ykal ar ataiin Sol', 1)]

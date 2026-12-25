@@ -1,0 +1,27 @@
+ZL [('f58r', 139), ('f58r', 94), ('f58r', 144), ('f58v', 217), ('f58v', 60), ('f58v', 44), ('f58v', 52)]
+  al            [32, 37, 33, 33, 40, 20, 19]  front 34.0 back 30.6
+  ar            [18, 19, 17, 12, 13, 20, 21]  front 17.8 back 14.2
+  ol            [15, 17, 22, 12, 8, 14, 12]  front 18.0 back 11.5
+  q start       [5, 9, 9, 18, 27, 20, 15]  front 7.4 back 19.3
+  ain/aiin      [12, 13, 12, 24, 17, 11, 12]  front 12.2 back 19.6
+  ends y        [32, 39, 28, 28, 27, 30, 37]  front 32.4 back 29.2
+  C or S start  [31, 23, 26, 18, 13, 18, 21]  front 27.1 back 17.4
+  ed            [1, 1, 0, 1, 3, 2, 0]  front 0.5 back 1.3
+  2+ units      [14, 15, 12, 7, 5, 5, 8]  front 13.5 back 6.7
+   side change q start 11.9 other long leaves as large: 0 of 20
+   side change ain/aiin 7.4 other long leaves as large: 4 of 20
+   side change ol 6.5 other long leaves as large: 5 of 20
+IT [('f58r', 138), ('f58r', 93), ('f58r', 136), ('f58v', 212), ('f58v', 3), ('f58v', 57), ('f58v', 9), ('f58v', 34), ('f58v', 50)]
+  al            [34, 37, 35, 33, 33, 39, 22, 18, 16]  front 34.9 back 29.9
+  ar            [17, 22, 18, 10, 33, 14, 33, 18, 18]  front 18.8 back 13.4
+  ol            [16, 18, 23, 12, 0, 12, 22, 15, 16]  front 19.1 back 12.9
+  q start       [5, 9, 10, 18, 0, 28, 0, 26, 16]  front 7.6 back 19.7
+  ain/aiin      [12, 13, 12, 25, 0, 18, 11, 12, 12]  front 12.3 back 20.3
+  ends y        [33, 40, 30, 29, 67, 28, 22, 32, 38]  front 33.5 back 30.4
+  C or S start  [33, 23, 28, 17, 67, 14, 11, 21, 20]  front 28.3 back 17.5
+  ed            [1, 1, 0, 1, 0, 4, 0, 3, 0]  front 0.5 back 1.4
+  2+ units      [14, 15, 18, 8, 0, 9, 22, 0, 6]  front 15.8 back 7.7
+   side change q start 12.1 other long leaves as large: 0 of 20
+   side change ain/aiin 8.0 other long leaves as large: 4 of 20
+   side change ol 6.2 other long leaves as large: 5 of 20
+['yCeey qokain oKeody qokair otal qokaiin otal Socky qokaiin dalam', 'daiin Saiin okaiin qokar qokal qokal Ceody qokain okCdy dlkal', 'solain qokal okeey lkaiin okain Ckal otain CTy tarairy', 'parair okal opCol okal opaiin otedy qokeody tolkol lkar aiiraly', 'saiin or ykeear CKy okaiin okal qoklaiin Ceol qokar Cey lkam', 'qokain qokCey qekCdy okaiin lkl Col raiin otaiin alkaiin dal', 'soral olaiin Cor okaiin Ckain okaiin', 'palar or air kalkal okaiin Cpal Ceody qopCedy pColkal opalkam', 'taiin ol kaiin Col kCedy qokol ain air kaiin okal otar otalal', 'dar alol olaiin olkal Col Cdar', 'palCar ar akaiiky Car raikCy opCain opalkar otal otar alky']

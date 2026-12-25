@@ -1,0 +1,146 @@
+
+== ZL nearest to the leaf, all words (bits gained per sign pair; leaf front from back +0.069, back from front +0.066)
+  +0.082 f72r2   labels/rings  112 words H4
+  +0.081 f70v2   labels/rings  127 words H4
+  +0.071 f67v2   text           33 words H4
+  +0.068 f70r2   text          101 words H4
+  +0.038 f69r    labels/rings  122 words H4
+  +0.028 f72v1   labels/rings  100 words H4
+  +0.017 f71v    labels/rings   99 words H4
+  -0.023 f70v1   labels/rings   85 words H4
+  -0.024 f72r1   labels/rings  104 words H4
+  -0.032 f99r    labels/rings   35 words A1
+  -0.053 f95v2   text           60 words B3herb
+  -0.061 f54v    text           93 words A1
+  -0.063 f70r1   labels/rings  111 words H4
+  -0.079 f45r    text           87 words A1
+     rank 125 of 237: -0.385 f66v text 114
+     rank 178 of 237: -0.460 f1r text 208
+     rank 196 of 237: -0.496 f66r text 294
+     rank 224 of 237: -0.615 f57r text 87
+     rank 229 of 237: -0.694 f66r labels/rings 51
+     rank 231 of 237: -0.751 f65v text 45
+     rank 237 of 237: -0.967 f57v labels/rings 178
+  group medians {'labels H4': (-0.183, 26), 'H4': (-0.245, 10), 'B3herb': (-0.392, 7), 'A1': (-0.363, 112), 'B2other': (-0.386, 7), 'B2herb': (-0.405, 20), 'S3': (-0.445, 23), 'B2bath': (-0.554, 19), 'H5': (-0.449, 7), 'labels B2other': (-0.511, 2)}
+
+== ZL nearest to the leaf, no al-words (bits gained per sign pair; leaf front from back -0.148, back from front -0.088)
+  +0.065 f69r    labels/rings  122 words H4
+  +0.032 f72r1   labels/rings  104 words H4
+  +0.011 f3v     text           85 words A1
+  -0.003 f88r    text          134 words A1
+  -0.006 f70v2   labels/rings  127 words H4
+  -0.007 f86v5   text          389 words B2other
+  -0.008 f72v1   labels/rings  100 words H4
+  -0.016 f67r1   text           41 words H4
+  -0.021 f71v    labels/rings   99 words H4
+  -0.022 f72r2   labels/rings  112 words H4
+  -0.024 f3r     text          114 words A1
+  -0.029 f67r2   text          126 words H4
+  -0.039 f45r    text           87 words A1
+  -0.048 f69r    text           35 words H4
+     rank 129 of 237: -0.280 f1r text 208
+     rank 198 of 237: -0.433 f66v text 114
+     rank 206 of 237: -0.475 f66r text 294
+     rank 207 of 237: -0.478 f57r text 87
+     rank 230 of 237: -0.655 f65v text 45
+     rank 235 of 237: -0.746 f66r labels/rings 51
+     rank 237 of 237: -0.940 f57v labels/rings 178
+  group medians {'labels H4': (-0.165, 26), 'A1': (-0.228, 112), 'B2other': (-0.241, 7), 'H4': (-0.148, 10), 'B3herb': (-0.283, 7), 'B2herb': (-0.344, 20), 'S3': (-0.372, 23), 'labels B2other': (-0.38, 2), 'B2bath': (-0.559, 19), 'H5': (-0.454, 7)}
+
+ZL windows of 40: leaf 0.15 to 0.50; chance maximum elsewhere 95th 0.45 (median 0.38)
+   0.47 f70r2 line 4 to f70r2 line 10 text SAME HABIT
+   0.45 f70v1 line 3 to f70v1 line 16 labels/rings 
+   0.42 f70v2 line 21 to f70v1 line 1 labels/rings 
+   0.40 f72r2 line 6 to f72r2 line 22 labels/rings 
+   0.38 f72v2 line 24 to f72v1 line 1 labels/rings 
+   0.35 f73v line 32 to f75v line 27 labels/rings 
+   0.35 f77r line 7 to f82r line 5 labels/rings 
+   0.33 f66v line 1 to f66v line 5 text 
+   0.33 f107v line 18 to f107v line 23 text 
+
+ZL windows of 100: leaf 0.21 to 0.42; chance maximum elsewhere 95th 0.34 (median 0.30)
+   0.34 f69r line 3 to f70r2 line 12 text 
+   0.33 f72r2 line 6 to f72r2 line 32 labels/rings 
+   0.32 f70v2 line 21 to f70v1 line 12 labels/rings 
+   0.28 f107v line 13 to f107v line 23 text 
+   0.28 f73v line 22 to f80r line 3 labels/rings 
+   0.27 f71v line 1 to f72r1 line 1 labels/rings 
+   0.27 f72v2 line 33 to f72v1 line 33 labels/rings 
+   0.24 f107r line 46 to f107v line 4 text 
+   0.23 f70v1 line 12 to f71r line 18 labels/rings 
+page shares: [(34, 'f58r', 'text', 377), (33, 'f70r2', 'text', 101), (31, 'f58v', 'text', 373), (31, 'f75v', 'labels/rings', 36), (30, 'f72r2', 'labels/rings', 112), (29, 'f70v1', 'labels/rings', 85), (27, 'f70v2', 'labels/rings', 127), (25, 'f71v', 'labels/rings', 99), (24, 'f67v2', 'text', 33)]
+L-units per 100 words: [(80, 'f58r', 'text', 377), (74, 'f99r', 'labels/rings', 35), (73, 'f67v2', 'text', 33), (69, 'f99v', 'text', 146), (69, 'f88r', 'text', 134), (67, 'f102r1', 'text', 102), (65, 'f23v', 'text', 94), (64, 'f17v', 'text', 135), (64, 'f58v', 'text', 373)]
+words with 2+ units %: [(np.float64(13.5), 'f58r', 'text', 377), (np.float64(12.1), 'f67v2', 'text', 33), (np.float64(11.9), 'f72r3', 'labels/rings', 160), (np.float64(11.8), 'f70v2', 'labels/rings', 127), (np.float64(11.4), 'f99r', 'labels/rings', 35), (np.float64(11.1), 'f75v', 'labels/rings', 36), (np.float64(10.0), 'f72v1', 'labels/rings', 100), (np.float64(8.2), 'f70v1', 'labels/rings', 85), (np.float64(7.8), 'f71r', 'labels/rings', 90)]
+
+== IT nearest to the leaf, all words (bits gained per sign pair; leaf front from back +0.066, back from front +0.033)
+  +0.242 f67v2   text           36 words H4
+  +0.075 f72r2   labels/rings  110 words H4
+  +0.061 f70r2   text          100 words H4
+  +0.026 f70v2   labels/rings  139 words H4
+  +0.023 f72r1   labels/rings  105 words H4
+  +0.005 f72v1   labels/rings   99 words H4
+  -0.011 f99r    labels/rings   35 words A1
+  -0.017 f71v    labels/rings   99 words H4
+  -0.028 f69r    labels/rings  128 words H4
+  -0.035 f54v    text           90 words A1
+  -0.043 f3r     text          114 words A1
+  -0.043 f70v1   labels/rings   86 words H4
+  -0.059 f70r1   labels/rings  111 words H4
+  -0.078 f45r    text           86 words A1
+     rank 157 of 235: -0.410 f1r text 202
+     rank 175 of 235: -0.441 f66v text 113
+     rank 187 of 235: -0.474 f66r text 295
+     rank 221 of 235: -0.601 f57r text 87
+     rank 231 of 235: -0.794 f65v text 44
+     rank 233 of 235: -0.853 f66r labels/rings 50
+     rank 235 of 235: -0.990 f57v labels/rings 175
+  group medians {'H4': (-0.294, 9), 'labels H4': (-0.191, 25), 'A1': (-0.334, 112), 'B2other': (-0.352, 7), 'B3herb': (-0.376, 7), 'B2herb': (-0.398, 20), 'S3': (-0.425, 23), 'B2bath': (-0.547, 19), 'labels B2other': (-0.47, 2), 'H5': (-0.444, 7)}
+
+== IT nearest to the leaf, no al-words (bits gained per sign pair; leaf front from back -0.124, back from front -0.108)
+  +0.143 f67v2   text           36 words H4
+  +0.018 f3r     text          114 words A1
+  +0.004 f6r     text           85 words A1
+  +0.003 f72r1   labels/rings  105 words H4
+  -0.003 f88r    text          134 words A1
+  -0.009 f86v5   text          381 words B2other
+  -0.030 f54v    text           90 words A1
+  -0.039 f45r    text           86 words A1
+  -0.044 f72r2   labels/rings  110 words H4
+  -0.045 f24r    text          106 words A1
+  -0.049 f3v     text           83 words A1
+  -0.049 f69r    text           36 words H4
+  -0.051 f67r2   text          119 words H4
+  -0.053 f69r    labels/rings  128 words H4
+     rank 123 of 235: -0.251 f1r text 202
+     rank 197 of 235: -0.440 f66r text 295
+     rank 200 of 235: -0.453 f57r text 87
+     rank 203 of 235: -0.465 f66v text 113
+     rank 230 of 235: -0.721 f65v text 44
+     rank 234 of 235: -0.943 f57v labels/rings 175
+     rank 235 of 235: -0.954 f66r labels/rings 50
+  group medians {'H4': (-0.141, 9), 'A1': (-0.206, 112), 'labels H4': (-0.173, 25), 'B2other': (-0.2, 7), 'B2herb': (-0.326, 20), 'B3herb': (-0.28, 7), 'S3': (-0.356, 23), 'labels B2other': (-0.35, 2), 'B2bath': (-0.536, 19), 'H5': (-0.44, 7)}
+
+IT windows of 40: leaf 0.15 to 0.50; chance maximum elsewhere 95th 0.45 (median 0.38)
+   0.47 f70r2 line 6 to f70r2 line 12 text SAME HABIT
+   0.40 f70v2 line 21 to f70v2 line 32 labels/rings 
+   0.40 f70v1 line 1 to f70v1 line 12 labels/rings 
+   0.40 f72r2 line 6 to f72r2 line 22 labels/rings 
+   0.38 f72v2 line 24 to f72v1 line 1 labels/rings 
+   0.35 f107v line 18 to f107v line 23 text 
+   0.35 f73v line 32 to f75v line 27 labels/rings 
+   0.33 f66v line 1 to f66v line 5 text 
+   0.33 f77r line 5 to f82r line 4 labels/rings 
+
+IT windows of 100: leaf 0.19 to 0.42; chance maximum elsewhere 95th 0.33 (median 0.29)
+   0.33 f69r line 3 to f70r2 line 13 text 
+   0.33 f70v2 line 21 to f70v1 line 12 labels/rings 
+   0.31 f72r2 line 5 to f72r2 line 32 labels/rings 
+   0.29 f107v line 13 to f107v line 23 text 
+   0.29 f73v line 22 to f80r line 3 labels/rings 
+   0.27 f72v2 line 33 to f72v1 line 33 labels/rings 
+   0.25 f71v line 1 to f72r1 line 1 labels/rings 
+   0.24 f107r line 46 to f107v line 4 text 
+   0.24 f70v1 line 12 to f71r line 18 labels/rings 
+page shares: [(35, 'f58r', 'text', 367), (32, 'f70r2', 'text', 100), (30, 'f58v', 'text', 365), (30, 'f75v', 'labels/rings', 37), (29, 'f70v1', 'labels/rings', 86), (28, 'f72r2', 'labels/rings', 110), (24, 'f70v2', 'labels/rings', 139), (23, 'f72v1', 'labels/rings', 99), (22, 'f71v', 'labels/rings', 99)]
+L-units per 100 words: [(84, 'f58r', 'text', 367), (80, 'f99r', 'labels/rings', 35), (71, 'f23v', 'text', 89), (69, 'f99v', 'text', 147), (66, 'f88r', 'text', 134), (65, 'f58v', 'text', 365), (64, 'f17v', 'text', 134), (64, 'f67v2', 'text', 36), (64, 'f18r', 'text', 83)]
+words with 2+ units %: [(np.float64(15.8), 'f58r', 'text', 367), (np.float64(14.3), 'f99r', 'labels/rings', 35), (np.float64(10.8), 'f75v', 'labels/rings', 37), (np.float64(10.1), 'f23v', 'text', 89), (np.float64(9.2), 'f72r3', 'labels/rings', 163), (np.float64(9.1), 'f72v1', 'labels/rings', 99), (np.float64(8.3), 'f67v2', 'text', 36), (np.float64(7.7), 'f58v', 'text', 365), (np.float64(7.2), 'f67v1', 'labels/rings', 69)]

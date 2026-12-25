@@ -1,0 +1,27 @@
+ZL 3627
+   strings: f114r.14 opd 4 score 11.4 share of lucky books with any such line 0.003
+   strings: f86v6.30 qop 5 score 9.5 share of lucky books with any such line 0.048
+   strings: f57r.3 eod 6 score 8.6 share of lucky books with any such line 0.140
+   strings: f58v.1 opa 4 score 8.3 share of lucky books with any such line 0.218
+   strings: f99r.30 kol 5 score 8.1 share of lucky books with any such line 0.261
+   strings: f86v3.3 yta 4 score 7.8 share of lucky books with any such line 0.306
+IT 3608
+   strings: f114r.14 opd 4 score 11.4 share of lucky books with any such line 0.004
+   strings: f86v6.30 qop 5 score 9.4 share of lucky books with any such line 0.026
+   strings: f57r.3 eod 6 score 8.6 share of lucky books with any such line 0.152
+   strings: f58v.1 opa 4 score 8.3 share of lucky books with any such line 0.217
+   strings: f99r.30 kol 5 score 8.0 share of lucky books with any such line 0.308
+   strings: f86v3.3 yta 4 score 7.7 share of lucky books with any such line 0.408
+RF 3600
+   strings: f114r.14 opd 4 score 11.4 share of lucky books with any such line 0.000
+   strings: f86v6.30 qop 5 score 9.1 share of lucky books with any such line 0.029
+   strings: f99r.30 kol 5 score 8.2 share of lucky books with any such line 0.086
+   strings: f57r.4 ody 6 score 8.0 share of lucky books with any such line 0.140
+   strings: f57r.3 ody 6 score 8.0 share of lucky books with any such line 0.140
+   strings: f86v3.3 yta 4 score 7.6 share of lucky books with any such line 0.260
+  RF f111v.33 0.001 ySeal ?oair ain okan Seainy qokan Can aman Ceal Car
+  RF f113v.22 0.465 okaiin okaiin Ceeky raiin olal okaiin Ceody okaiin otaiin otar aly
+  RF f114r.14 0.008 solpCd oiin CTdy qodair ol daldy qopdain opdaiin opdairody opdaildo ary
+  RF f75r.38 0.109 qokeedy qokeedy qokedy qokedy qokeedy ldy
+  RF f102r2.3 529.419 yCeor ol aiin ol So qokal olaiin oldam
+  RF lines E<=1 [ 7 11  6 19 19  6]  top [('f86v6.13', 'd', np.float64(0.0)), ('f58v.1', 'd', np.float64(0.0)), ('f76r.1', 'd', np.float64(0.001)), ('f111v.33', 'e', np.float64(0.001)), ('f76v.16', 'b', np.float64(0.004)), ('f83r.1', 'e', np.float64(0.006)), ('f86v6.30', 'e', np.float64(0.006)), ('f114r.14', 'f', np.float64(0.008)), ('f111r.36', 'e', np.float64(0.009)), ('f58r.26', 'd', np.float64(0.012))]

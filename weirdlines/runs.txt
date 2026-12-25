@@ -1,0 +1,2 @@
+LATER ZL doubles, lines with 3+ in a row, lines with 4+ : (np.int64(280), np.int64(10), np.int64(1)) lucky mean [212.555   4.83    0.215] range 95% [[186.9, 1.0, 0.0], [238.0, 10.0, 2.0]]
+LATER IT doubles, lines with 3+ in a row, lines with 4+ : (np.int64(285), np.int64(10), np.int64(1)) lucky mean [2.0682e+02 5.1950e+00 2.0000e-01] range 95% [[181.95, 1.0, 0.0], [234.0, 10.0, 1.0]]

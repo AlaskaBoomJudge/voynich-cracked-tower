@@ -1,0 +1,8 @@
+ZL S3 fixed, crowding: [('f111v.33', 0.017), ('f81v.13', 0.253), ('f105r.36', 0.39), ('f19v.13', 0.687), ('f102r2.3', 0.78)] f102r2.3 0.78
+   S1 wrong home inside star pages: rank of f114r.14 1 share of lucky star sections with any such line 0.0
+   S2 wrong home inside star pages: rank of f114r.14 1 share of lucky star sections with any such line 0.002
+known answer five : found (share 0.10 or lower) 0.5 at 0.63 or lower (about once per book) 0.975
+known answer an : found (share 0.10 or lower) 0.675 at 0.63 or lower (about once per book) 0.875
+IT S3 fixed, crowding: [('f111v.33', 0.023), ('f81v.13', 0.32), ('f105r.36', 0.553), ('f19v.13', 0.69), ('f102r2.3', 0.943)] f102r2.3 0.9433333333333334
+   S1 wrong home inside star pages: rank of f114r.14 1 share of lucky star sections with any such line 0.006
+   S2 wrong home inside star pages: rank of f114r.14 1 share of lucky star sections with any such line 0.014

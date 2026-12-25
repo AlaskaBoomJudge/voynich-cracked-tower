@@ -1,0 +1,8 @@
+LATER 1,300 lines each. Voynich, stretches from line 0,400..: [33, 56, 101, 111, 81, 57]
+latin_clean.txt 21700 362
+ovid_metamorphoses1_2.txt 10827 18
+vergil_georgics.txt 14229 23
+latin_michael_scot_liber_introductorius.txt 79174 299
+latin_torrella_imaginibus_astrologicis.txt 49224 209
+latin_herbarium_egerton747.txt 84548 359
+castilian_medicina_tratados_menores.txt 122640 625

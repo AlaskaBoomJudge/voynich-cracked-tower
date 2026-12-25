@@ -1,0 +1,16 @@
+ZL wide lines 3627 words 33229 kinds 6811 groups {np.str_('1H'): 984, np.str_('2H'): 230, np.str_('misc'): 103, np.str_('3x'): 78, np.str_('3H'): 64, np.str_('2B'): 695, np.str_('2TC'): 217, np.str_('1P'): 214, np.str_('3S'): 1042} 3
+lines with E<= 1 Voynich [ 1  3  8  3 15  9 14] lucky mean [0.95 0.9  1.1  0.95 0.65 0.85 0.5 ] max [4 3 3 3 2 3 3]
+lines with E<= 0.1 Voynich [0 1 4 0 6 1 7] lucky mean [0.05 0.05 0.1  0.   0.   0.15 0.25] max [1 1 1 0 0 1 2]
+83 s
+IT wide lines 3608 words 32625 kinds 6744 groups {np.str_('1H'): 973, np.str_('2H'): 230, np.str_('misc'): 102, np.str_('3x'): 78, np.str_('3H'): 64, np.str_('2B'): 691, np.str_('2TC'): 217, np.str_('1P'): 215, np.str_('3S'): 1038} 4
+lines with E<= 1 Voynich [ 6  8 15  4 23 12 12] lucky mean [0.85 0.55 0.85 0.75 0.9  0.95 0.55] max [3 2 4 2 3 3 4]
+lines with E<= 0.1 Voynich [0 1 5 3 6 3 5] lucky mean [0.   0.   0.15 0.05 0.   0.05 0.25] max [0 0 1 1 0 1 2]
+82 s
+ZL simple lines 3627 words 33229 kinds 6811 groups {np.str_('1H'): 984, np.str_('2H'): 230, np.str_('misc'): 103, np.str_('3x'): 78, np.str_('3H'): 64, np.str_('2B'): 695, np.str_('2TC'): 217, np.str_('1P'): 214, np.str_('3S'): 1042} 6
+lines with E<= 1 Voynich [ 1  4  7  3 11  7  7] lucky mean [0.75 0.85 0.95 0.7  0.9  1.   0.45] max [2 3 3 3 3 3 2]
+lines with E<= 0.1 Voynich [0 1 2 0 2 1 0] lucky mean [0.   0.2  0.15 0.   0.05 0.1  0.25] max [0 1 2 0 1 1 1]
+93 s
+IT simple lines 3608 words 32625 kinds 6744 groups {np.str_('1H'): 973, np.str_('2H'): 230, np.str_('misc'): 102, np.str_('3x'): 78, np.str_('3H'): 64, np.str_('2B'): 691, np.str_('2TC'): 217, np.str_('1P'): 215, np.str_('3S'): 1038} 6
+lines with E<= 1 Voynich [ 5  7  7  4  9  4 17] lucky mean [1.   1.1  1.05 1.   1.   1.   0.5 ] max [4 3 3 2 3 3 5]
+lines with E<= 0.1 Voynich [0 1 2 3 3 1 6] lucky mean [0.1  0.05 0.25 0.05 0.05 0.05 0.25] max [1 1 1 1 1 1 3]
+61 s

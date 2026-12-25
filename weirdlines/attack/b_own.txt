@@ -1,0 +1,165 @@
+ZL S1 repeats: books 1000; lines at once-per-book level 4, 95% of lucky books have 3 or fewer, max 5
+     f113v.22 score 16.97 share of books with any such line 0.1050 
+     f75r.38 score 14.31 share of books with any such line 0.2290 
+     f103r.27 score 11.33 share of books with any such line 0.5260 
+     f95r1.2 score 11.07 share of books with any such line 0.5450 
+     f76r.34 score 9.22 share of books with any such line 0.7820 
+     f108r.49 score 8.92 share of books with any such line 0.8180 
+     f76r.25 score 8.81 share of books with any such line 0.8320 
+     f114r.33 score 8.49 share of books with any such line 0.8700 
+ZL S1 crowd: books 500; lines at once-per-book level 8, 95% of lucky books have 3 or fewer, max 6
+     f111v.33 score 6.87 share of books with any such line 0.0000 ('en', 'an')
+     f81v.13 score 5.67 share of books with any such line 0.0460 ('st', 'y')
+     f105r.36 score 5.48 share of books with any such line 0.0620 ('has', 't')
+     f19v.13 score 5.13 share of books with any such line 0.1600 ('st', 'y')
+     f102r2.3 score 4.98 share of books with any such line 0.2020 ('st', 'ol')
+     f113r.21 score 4.80 share of books with any such line 0.3040 ('has', 'S')
+     f25r.5 score 4.76 share of books with any such line 0.3380 ('en', 'in')
+     f105v.25 score 4.61 share of books with any such line 0.4640 ('has', 'f')
+ZL S1 home: books 1000; lines at once-per-book level 5, 95% of lucky books have 3 or fewer, max 5
+     f86v5.31 score 37.97 share of books with any such line 0.3000 ('2', 'B', 'H')
+     f85r1.31 score 37.01 share of books with any such line 0.3810 ('2', 'B', 'H')
+     f76r.19 score 36.16 share of books with any such line 0.4720 ('2', 'B', 'B')
+     f86v5.27 score 35.40 share of books with any such line 0.5520 ('2', 'B', 'H')
+     f86v5.22 score 35.31 share of books with any such line 0.5600 ('2', 'B', 'H')
+     f114r.14 score 31.41 share of books with any such line 0.9050 ('2', 'B', 'T')
+     f85r1.23 score 31.18 share of books with any such line 0.9180 ('2', 'B', 'H')
+     f76r.25 score 30.65 share of books with any such line 0.9460 ('3', 'B', 'S')
+ZL S2 repeats: books 1000; lines at once-per-book level 2, 95% of lucky books have 3 or fewer, max 6
+     f113v.22 score 15.99 share of books with any such line 0.1320 
+     f75r.38 score 13.25 share of books with any such line 0.3090 
+     f27v.2 score 8.78 share of books with any such line 0.8390 
+     f103r.27 score 8.67 share of books with any such line 0.8540 
+     f78r.7 score 7.81 share of books with any such line 0.9380 
+     f95r1.2 score 7.77 share of books with any such line 0.9420 
+     f114r.33 score 7.50 share of books with any such line 0.9630 
+     f108v.40 score 7.15 share of books with any such line 0.9740 
+ZL S2 crowd: books 500; lines at once-per-book level 5, 95% of lucky books have 3 or fewer, max 5
+     f111v.33 score 6.87 share of books with any such line 0.0100 ('en', 'an')
+     f81v.13 score 5.67 share of books with any such line 0.1520 ('st', 'y')
+     f105r.36 score 5.48 share of books with any such line 0.1960 ('has', 't')
+     f19v.13 score 5.13 share of books with any such line 0.4120 ('st', 'y')
+     f102r2.3 score 4.98 share of books with any such line 0.5280 ('st', 'ol')
+     f113r.21 score 4.80 share of books with any such line 0.7040 ('has', 'S')
+     f25r.5 score 4.76 share of books with any such line 0.7300 ('en', 'in')
+     f105v.25 score 4.61 share of books with any such line 0.8480 ('has', 'f')
+ZL S2 home: books 1000; lines at once-per-book level 3, 95% of lucky books have 3 or fewer, max 5
+     f86v5.31 score 37.97 share of books with any such line 0.4450 ('2', 'B', 'H')
+     f85r1.31 score 37.01 share of books with any such line 0.5460 ('2', 'B', 'H')
+     f76r.19 score 36.16 share of books with any such line 0.6240 ('2', 'B', 'B')
+     f86v5.27 score 35.40 share of books with any such line 0.7040 ('2', 'B', 'H')
+     f86v5.22 score 35.31 share of books with any such line 0.7130 ('2', 'B', 'H')
+     f114r.14 score 31.41 share of books with any such line 0.9760 ('2', 'B', 'T')
+     f85r1.23 score 31.18 share of books with any such line 0.9820 ('2', 'B', 'H')
+     f76r.25 score 30.65 share of books with any such line 0.9920 ('3', 'B', 'S')
+ZL S3 repeats: books 1000; lines at once-per-book level 2, 95% of lucky books have 3 or fewer, max 5
+     f113v.22 score 15.72 share of books with any such line 0.1590 
+     f75r.38 score 12.64 share of books with any such line 0.3980 
+     f103r.27 score 8.30 share of books with any such line 0.9200 
+     f27v.2 score 8.28 share of books with any such line 0.9220 
+     f95r1.2 score 8.20 share of books with any such line 0.9240 
+     f114r.33 score 7.48 share of books with any such line 0.9700 
+     f102v2.19 score 6.95 share of books with any such line 0.9910 
+     f78r.7 score 6.90 share of books with any such line 0.9910 
+ZL S3 crowd: books 500; lines at once-per-book level 0, 95% of lucky books have 3 or fewer, max 5
+     f111v.33 score 6.87 share of books with any such line 0.9740 ('en', 'an')
+     f81v.13 score 5.67 share of books with any such line 0.9980 ('st', 'y')
+     f105r.36 score 5.48 share of books with any such line 0.9980 ('has', 't')
+     f19v.13 score 5.13 share of books with any such line 1.0000 ('st', 'y')
+     f102r2.3 score 4.98 share of books with any such line 1.0000 ('st', 'ol')
+     f113r.21 score 4.80 share of books with any such line 1.0000 ('has', 'S')
+     f25r.5 score 4.76 share of books with any such line 1.0000 ('en', 'in')
+     f105v.25 score 4.61 share of books with any such line 1.0000 ('has', 'f')
+ZL S3 home: books 1000; lines at once-per-book level 3, 95% of lucky books have 3 or fewer, max 5
+     f86v5.31 score 37.97 share of books with any such line 0.4360 ('2', 'B', 'H')
+     f85r1.31 score 37.01 share of books with any such line 0.5250 ('2', 'B', 'H')
+     f76r.19 score 36.16 share of books with any such line 0.6060 ('2', 'B', 'B')
+     f86v5.27 score 35.40 share of books with any such line 0.6840 ('2', 'B', 'H')
+     f86v5.22 score 35.31 share of books with any such line 0.6900 ('2', 'B', 'H')
+     f114r.14 score 31.41 share of books with any such line 0.9740 ('2', 'B', 'T')
+     f85r1.23 score 31.18 share of books with any such line 0.9800 ('2', 'B', 'H')
+     f76r.25 score 30.65 share of books with any such line 0.9870 ('3', 'B', 'S')
+IT S1 repeats: books 1000; lines at once-per-book level 5, 95% of lucky books have 3 or fewer, max 6
+     f76r.25 score 17.75 share of books with any such line 0.1020 
+     f113v.22 score 17.39 share of books with any such line 0.1080 
+     f75r.38 score 13.93 share of books with any such line 0.2390 
+     f95r1.2 score 11.19 share of books with any such line 0.5000 
+     f1v.8 score 10.60 share of books with any such line 0.5680 
+     f76r.34 score 9.10 share of books with any such line 0.7650 
+     f114r.33 score 8.70 share of books with any such line 0.8140 
+     f108r.49 score 8.45 share of books with any such line 0.8530 
+IT S1 crowd: books 500; lines at once-per-book level 9, 95% of lucky books have 3 or fewer, max 5
+     f111v.33 score 7.07 share of books with any such line 0.0000 ('en', 'an')
+     f81v.13 score 5.66 share of books with any such line 0.0380 ('st', 'y')
+     f105r.36 score 5.27 share of books with any such line 0.0880 ('has', 't')
+     f19v.13 score 5.06 share of books with any such line 0.1480 ('st', 'y')
+     f102r2.3 score 4.70 share of books with any such line 0.3540 ('st', 'ol')
+     f25r.5 score 4.61 share of books with any such line 0.4280 ('en', 'in')
+     f105v.25 score 4.58 share of books with any such line 0.4480 ('has', 'f')
+     f85r2.10 score 4.45 share of books with any such line 0.6000 ('has', 'q')
+IT S1 home: books 1000; lines at once-per-book level 4, 95% of lucky books have 3 or fewer, max 4
+     f86v5.27 score 37.74 share of books with any such line 0.3280 ('2', 'B', 'H')
+     f86v5.31 score 37.69 share of books with any such line 0.3310 ('2', 'B', 'H')
+     f76r.25 score 36.60 share of books with any such line 0.4020 ('3', 'B', 'S')
+     f86v5.22 score 35.06 share of books with any such line 0.5530 ('2', 'B', 'H')
+     f85r1.31 score 33.56 share of books with any such line 0.7090 ('2', 'B', 'H')
+     f86v6.21 score 33.20 share of books with any such line 0.7430 ('2', 'B', 'H')
+     f76r.19 score 31.19 share of books with any such line 0.9000 ('2', 'B', 'B')
+     f85r1.32 score 30.29 share of books with any such line 0.9400 ('2', 'B', 'H')
+     * f114r.14 rank 10 share 0.9560
+IT S2 repeats: books 1000; lines at once-per-book level 3, 95% of lucky books have 3 or fewer, max 5
+     f113v.22 score 15.06 share of books with any such line 0.1790 
+     f75r.38 score 13.13 share of books with any such line 0.3150 
+     f76r.25 score 11.79 share of books with any such line 0.4470 
+     f95r1.2 score 8.68 share of books with any such line 0.8500 
+     f1v.8 score 8.38 share of books with any such line 0.8810 
+     f114r.33 score 7.30 share of books with any such line 0.9660 
+     f108v.40 score 7.18 share of books with any such line 0.9700 
+     f108r.49 score 7.07 share of books with any such line 0.9750 
+IT S2 crowd: books 500; lines at once-per-book level 4, 95% of lucky books have 3 or fewer, max 5
+     f111v.33 score 7.07 share of books with any such line 0.0100 ('en', 'an')
+     f81v.13 score 5.66 share of books with any such line 0.1340 ('st', 'y')
+     f105r.36 score 5.27 share of books with any such line 0.3300 ('has', 't')
+     f19v.13 score 5.06 share of books with any such line 0.4840 ('st', 'y')
+     f102r2.3 score 4.70 share of books with any such line 0.7740 ('st', 'ol')
+     f25r.5 score 4.61 share of books with any such line 0.8360 ('en', 'in')
+     f105v.25 score 4.58 share of books with any such line 0.8620 ('has', 'f')
+     f85r2.10 score 4.45 share of books with any such line 0.9280 ('has', 'q')
+IT S2 home: books 1000; lines at once-per-book level 3, 95% of lucky books have 3 or fewer, max 5
+     f86v5.27 score 37.74 share of books with any such line 0.4430 ('2', 'B', 'H')
+     f86v5.31 score 37.69 share of books with any such line 0.4490 ('2', 'B', 'H')
+     f76r.25 score 36.60 share of books with any such line 0.5580 ('3', 'B', 'S')
+     f86v5.22 score 35.06 share of books with any such line 0.6970 ('2', 'B', 'H')
+     f85r1.31 score 33.56 share of books with any such line 0.8230 ('2', 'B', 'H')
+     f86v6.21 score 33.20 share of books with any such line 0.8430 ('2', 'B', 'H')
+     f76r.19 score 31.19 share of books with any such line 0.9660 ('2', 'B', 'B')
+     f85r1.32 score 30.29 share of books with any such line 0.9840 ('2', 'B', 'H')
+     * f114r.14 rank 10 share 0.9950
+IT S3 repeats: books 1000; lines at once-per-book level 3, 95% of lucky books have 3 or fewer, max 5
+     f113v.22 score 14.69 share of books with any such line 0.2170 
+     f75r.38 score 12.14 share of books with any such line 0.4430 
+     f76r.25 score 10.99 share of books with any such line 0.5550 
+     f95r1.2 score 8.90 share of books with any such line 0.8520 
+     f1v.8 score 8.64 share of books with any such line 0.8850 
+     f114r.33 score 7.49 share of books with any such line 0.9720 
+     f27v.2 score 6.72 share of books with any such line 0.9930 
+     f42r.20 score 6.68 share of books with any such line 0.9950 
+IT S3 crowd: books 500; lines at once-per-book level 0, 95% of lucky books have 2 or fewer, max 4
+     f111v.33 score 7.07 share of books with any such line 0.9900 ('en', 'an')
+     f81v.13 score 5.66 share of books with any such line 1.0000 ('st', 'y')
+     f105r.36 score 5.27 share of books with any such line 1.0000 ('has', 't')
+     f19v.13 score 5.06 share of books with any such line 1.0000 ('st', 'y')
+     f102r2.3 score 4.70 share of books with any such line 1.0000 ('st', 'ol')
+     f25r.5 score 4.61 share of books with any such line 1.0000 ('en', 'in')
+     f105v.25 score 4.58 share of books with any such line 1.0000 ('has', 'f')
+     f85r2.10 score 4.45 share of books with any such line 1.0000 ('has', 'q')
+IT S3 home: books 1000; lines at once-per-book level 3, 95% of lucky books have 3 or fewer, max 4
+     f86v5.27 score 37.74 share of books with any such line 0.4850 ('2', 'B', 'H')
+     f86v5.31 score 37.69 share of books with any such line 0.4940 ('2', 'B', 'H')
+     f76r.25 score 36.60 share of books with any such line 0.6180 ('3', 'B', 'S')
+     f86v5.22 score 35.06 share of books with any such line 0.7750 ('2', 'B', 'H')
+     f85r1.31 score 33.56 share of books with any such line 0.8780 ('2', 'B', 'H')
+     f86v6.21 score 33.20 share of books with any such line 0.8980 ('2', 'B', 'H')
+     f76r.19 score 31.19 share of books with any such line 0.9830 ('2', 'B', 'B')
+     f85r1.32 score 30.29 share of books with any such line 0.9950 ('2', 'B', 'H')
+     * f114r.14 rank 10 share 0.9990

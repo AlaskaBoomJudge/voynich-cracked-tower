@@ -1,0 +1,35 @@
+their loader: opd words 11 | 3S words 10744 -an 24
+ZL theirs books 100 seeds 10
+    f111v.33 E median 0.0044 range 0.0029 to 0.0066, at or under 0.1 in 10 of 10
+    f113v.22 E median 0.0464 range 0.0297 to 0.0744, at or under 0.1 in 10 of 10
+    f114r.14 E median 0.0228 range 0.0166 to 0.0347, at or under 0.1 in 10 of 10
+    f75r.38 E median 0.0595 range 0.0371 to 0.1117, at or under 0.1 in 9 of 10
+    f102r2.3 E median 0.0243 range 0.0150 to 0.0407, at or under 0.1 in 10 of 10
+ZL theirs1000 books 1000 seeds 1
+    f111v.33 E median 0.0041 range 0.0041 to 0.0041, at or under 0.1 in 1 of 1
+    f113v.22 E median 0.0975 range 0.0975 to 0.0975, at or under 0.1 in 1 of 1
+    f114r.14 E median 0.0208 range 0.0208 to 0.0208, at or under 0.1 in 1 of 1
+    f75r.38 E median 0.1409 range 0.1409 to 0.1409, at or under 0.1 in 0 of 1
+    f102r2.3 E median 0.0285 range 0.0285 to 0.0285, at or under 0.1 in 1 of 1
+    direct f111v.33 hits 1 in 1000 books, whole-book rate 0.0035
+    direct f113v.22 hits 28 in 1000 books, whole-book rate 0.0975
+    direct f114r.14 hits 4 in 1000 books, whole-book rate 0.0139
+    direct f75r.38 hits 27 in 1000 books, whole-book rate 0.1409
+    direct f102r2.3 hits 0 in 1000 books, whole-book rate 0.0
+   lines E<=1 real [ 1  3  6  2 10  3] lucky mean [0.93 0.86 0.95 0.98 0.99 1.06] max [5 4 5 5 4 6] share of books as many [np.float64(0.607), np.float64(0.053), np.float64(0.0), np.float64(0.237), np.float64(0.0), np.float64(0.087)]
+   lines at E<=.1 any of six kinds: real 6 lucky mean 0.58 share with 5+ 0.0 max 4
+   top now [('f111v.33', 'e', np.float64(0.004)), ('f114r.14', 'f', np.float64(0.021)), ('f102r2.3', 'e', np.float64(0.028)), ('f3v.3', 'd', np.float64(0.052)), ('f81v.13', 'f', np.float64(0.063)), ('f113v.22', 'c', np.float64(0.097)), ('f105r.36', 'e', np.float64(0.104)), ('f75r.38', 'c', np.float64(0.141)), ('f82r.12', 'b', np.float64(0.162)), ('f95r1.2', 'c', np.float64(0.278)), ('f25r.5', 'e', np.float64(0.288)), ('f102r1.4', 'b', np.float64(0.288))]
+ZL page books 600 seeds 1
+    f111v.33 E median 0.0230 range 0.0230 to 0.0230, at or under 0.1 in 1 of 1
+    f113v.22 E median 0.3075 range 0.3075 to 0.3075, at or under 0.1 in 0 of 1
+    f114r.14 E median 0.0580 range 0.0580 to 0.0580, at or under 0.1 in 1 of 1
+    f75r.38 E median 0.1827 range 0.1827 to 0.1827, at or under 0.1 in 0 of 1
+    f102r2.3 E median 0.1739 range 0.1739 to 0.1739, at or under 0.1 in 0 of 1
+    direct f111v.33 hits 2 in 600 books, whole-book rate 0.0116
+    direct f113v.22 hits 53 in 600 books, whole-book rate 0.3075
+    direct f114r.14 hits 8 in 600 books, whole-book rate 0.0464
+    direct f75r.38 hits 21 in 600 books, whole-book rate 0.1827
+    direct f102r2.3 hits 3 in 600 books, whole-book rate 0.0847
+   lines E<=1 real [2 3 3 3 6 2] lucky mean [1.02 0.88 0.96 0.98 0.99 1.01] max [5 6 6 5 5 4] share of books as many [np.float64(0.29), np.float64(0.063), np.float64(0.063), np.float64(0.067), np.float64(0.0), np.float64(0.263)]
+   lines at E<=.1 any of six kinds: real 4 lucky mean 0.5 share with 5+ 0.0 max 3
+   top now [('f111v.33', 'e', np.float64(0.023)), ('f114r.14', 'f', np.float64(0.058)), ('f3v.3', 'd', np.float64(0.074)), ('f81v.13', 'f', np.float64(0.087)), ('f82r.12', 'b', np.float64(0.122)), ('f102r2.3', 'e', np.float64(0.174)), ('f75r.38', 'c', np.float64(0.183)), ('f76v.1', 'a', np.float64(0.27)), ('f113v.22', 'c', np.float64(0.307)), ('f75v.16', 'b', np.float64(0.374)), ('f89v2.17', 'd', np.float64(0.452)), ('f105r.36', 'e', np.float64(0.458))]

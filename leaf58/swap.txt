@@ -1,0 +1,50 @@
+
+######## ZL, target A1: ordinary blocks median, 90th pct, max: {'pairs': array([0.056, 0.078, 0.106]), 'words': array([0.516, 0.57 , 0.592])}
+fit back, judge front | best al -> ('Co', 'any', np.float64(0.7000000000000001)) fit 0.139->0.104 | judged pairs 0.127->0.096  words 0.680->0.671
+   runners: [('Co', 'any', np.float64(0.7), np.float64(0.104)), ('od', 'mid', np.float64(1.0), np.float64(0.11)), ('o', 'any', np.float64(0.7), np.float64(0.113)), ('ol', 'any', np.float64(0.8), np.float64(0.114)), ('Cy', 'any', np.float64(0.6), np.float64(0.114)), ('Ce', 'mid', np.float64(1.0), np.float64(0.115))]
+   then second rule ka -> ('da', 'any', np.float64(0.8)) pairs 0.097->0.096  words 0.681->0.674
+fit front, judge back | best al -> ('', 'mid', np.float64(1.0)) fit 0.127->0.092 | judged pairs 0.139->0.115  words 0.657->0.615
+   runners: [('', 'mid', np.float64(1.0), np.float64(0.092)), ('o', 'any', np.float64(0.7), np.float64(0.092)), ('Co', 'any', np.float64(0.6), np.float64(0.096)), ('od', 'mid', np.float64(1.0), np.float64(0.099)), ('ok', 'mid', np.float64(1.0), np.float64(0.101)), ('Ce', 'mid', np.float64(0.9), np.float64(0.103))]
+   then second rule ar -> ('Co', 'any', np.float64(0.6000000000000001)) pairs 0.115->0.098  words 0.615->0.611
+ordinary neighbour blocks, own most overused pair: judged pair gain median 0.0010, max 0.0178, below zero 7 of 27
+NO-SWAP fakes (al-words used more): judged gain 0.0188 (0.0085-0.0257), after 0.049-0.094; named [('y', 13), ('eo', 3), ('o', 2), ('', 2), ('ol', 2), ('aiin', 2)]
+PLANT ol->al: rate reached 0.22; right 27/27; judged gain 0.0341 (0.0234-0.0456); after 0.056 words 0.515; named [('ol', 27)]
+PLANT ar->al: rate reached 0.09; right 17/27; judged gain 0.0059 (-0.0035-0.0114); after 0.056 words 0.520; named [('ar', 17), ('eo', 4), ('Cy', 2), ('eey', 1)]
+PLANT or->al: rate reached 0.16; right 27/27; judged gain 0.0275 (0.0190-0.0373); after 0.055 words 0.514; named [('or', 27)]
+PLANT ed->al: rate reached 0.04; right 0/27; judged gain 0.0011 (-0.0016-0.0051); after 0.055 words 0.520; named [('eo', 6), ('Cy', 6), ('yk', 2), ('os', 2)]
+PLANT od->al: rate reached 0.12; right 25/27; judged gain 0.0181 (0.0080-0.0404); after 0.058 words 0.522; named [('od', 25), ('eo', 2)]
+PLANT ai->al: rate reached 0.20; right 27/27; judged gain 0.0457 (0.0298-0.0566); after 0.057 words 0.520; named [('ai', 27)]
+
+######## ZL, target S3: ordinary blocks median, 90th pct, max: {'pairs': array([0.05 , 0.065, 0.078]), 'words': array([0.532, 0.557, 0.615])}
+fit back, judge front | best al -> ('edy', 'end', np.float64(0.9)) fit 0.109->0.075 | judged pairs 0.136->0.104  words 0.695->0.677
+   runners: [('edy', 'end', np.float64(0.9), np.float64(0.075)), ('ed', 'any', np.float64(0.6), np.float64(0.078)), ('Ce', 'mid', np.float64(0.9), np.float64(0.086)), ('ee', 'mid', np.float64(0.9), np.float64(0.087)), ('e', 'mid', np.float64(0.9), np.float64(0.092)), ('Cd', 'mid', np.float64(0.8), np.float64(0.092))]
+   then second rule ly -> ('in', 'end', np.float64(0.9)) pairs 0.103->0.087  words 0.679->0.651
+fit front, judge back | best al -> ('ee', 'mid', np.float64(1.0)) fit 0.136->0.102 | judged pairs 0.109->0.087  words 0.615->0.594
+   runners: [('ee', 'mid', np.float64(1.0), np.float64(0.102)), ('ed', 'any', np.float64(0.6), np.float64(0.103)), ('edy', 'any', np.float64(0.5), np.float64(0.103)), ('e', 'mid', np.float64(1.0), np.float64(0.108)), ('Ce', 'mid', np.float64(0.9), np.float64(0.109)), ('eey', 'end', np.float64(0.9), np.float64(0.114))]
+   then second rule de -> ('lk', 'any', np.float64(0.9)) pairs 0.087->0.082  words 0.594->0.592
+ordinary neighbour blocks, own most overused pair: judged pair gain median 0.0010, max 0.0064, below zero 6 of 28
+NO-SWAP fakes (al-words used more): judged gain 0.0115 (-0.0022-0.0230), after 0.038-0.075; named [('aiin', 10), ('eey', 6), ('y', 5), ('edy', 4), ('ain', 2), ('', 1)]
+PLANT ol->al: rate reached 0.18; right 27/28; judged gain 0.0132 (0.0076-0.0218); after 0.047 words 0.530; named [('ol', 27), ('edy', 1)]
+PLANT ar->al: rate reached 0.18; right 27/28; judged gain 0.0147 (0.0081-0.0215); after 0.048 words 0.518; named [('ar', 27), ('edy', 1)]
+PLANT or->al: rate reached 0.13; right 24/28; judged gain 0.0055 (-0.0053-0.0121); after 0.047 words 0.527; named [('or', 24), ('edy', 2), ('Se', 1), ('eey', 1)]
+PLANT ed->al: rate reached 0.26; right 26/28; judged gain 0.0417 (0.0209-0.0579); after 0.048 words 0.534; named [('ed', 26), ('edy', 1), ('', 1)]
+PLANT od->al: rate reached 0.14; right 26/28; judged gain 0.0080 (0.0014-0.0145); after 0.046 words 0.532; named [('od', 26), ('ee', 1), ('edy', 1)]
+PLANT ai->al: rate reached 0.28; right 25/28; judged gain 0.0421 (0.0086-0.0619); after 0.051 words 0.537; named [('ai', 25), ('a', 2), ('edy', 1)]
+
+######## IT, target A1: ordinary blocks median, 90th pct, max: {'pairs': array([0.054, 0.076, 0.107]), 'words': array([0.525, 0.574, 0.59 ])}
+fit back, judge front | best al -> ('Co', 'any', np.float64(0.7000000000000001)) fit 0.130->0.097 | judged pairs 0.128->0.098  words 0.702->0.693
+   runners: [('Co', 'any', np.float64(0.7), np.float64(0.097)), ('od', 'mid', np.float64(1.0), np.float64(0.102)), ('Cy', 'any', np.float64(0.6), np.float64(0.106)), ('Ce', 'mid', np.float64(1.0), np.float64(0.107)), ('o', 'any', np.float64(0.7), np.float64(0.107)), ('ol', 'any', np.float64(0.8), np.float64(0.108))]
+   then second rule ka -> ('da', 'any', np.float64(0.8)) pairs 0.100->0.098  words 0.702->0.697
+fit front, judge back | best al -> ('', 'mid', np.float64(1.0)) fit 0.128->0.092 | judged pairs 0.130->0.108  words 0.662->0.618
+   runners: [('', 'mid', np.float64(1.0), np.float64(0.092)), ('o', 'any', np.float64(0.7), np.float64(0.093)), ('Co', 'any', np.float64(0.6), np.float64(0.097)), ('od', 'mid', np.float64(1.0), np.float64(0.099)), ('ok', 'mid', np.float64(1.0), np.float64(0.101)), ('Ce', 'mid', np.float64(0.9), np.float64(0.103))]
+   then second rule ar -> ('Co', 'any', np.float64(0.6000000000000001)) pairs 0.108->0.091  words 0.618->0.614
+ordinary neighbour blocks, own most overused pair: judged pair gain median 0.0010, max 0.0180, below zero 6 of 27
+
+######## IT, target S3: ordinary blocks median, 90th pct, max: {'pairs': array([0.049, 0.064, 0.075]), 'words': array([0.536, 0.578, 0.634])}
+fit back, judge front | best al -> ('edy', 'end', np.float64(1.0)) fit 0.106->0.074 | judged pairs 0.135->0.104  words 0.714->0.708
+   runners: [('edy', 'end', np.float64(1.0), np.float64(0.074)), ('ed', 'any', np.float64(0.6), np.float64(0.075)), ('Ce', 'mid', np.float64(0.9), np.float64(0.084)), ('ee', 'mid', np.float64(0.9), np.float64(0.084)), ('e', 'mid', np.float64(0.9), np.float64(0.089)), ('Cd', 'mid', np.float64(0.8), np.float64(0.089))]
+   then second rule ly -> ('in', 'end', np.float64(0.9)) pairs 0.104->0.088  words 0.708->0.684
+fit front, judge back | best al -> ('ee', 'mid', np.float64(1.0)) fit 0.135->0.101 | judged pairs 0.106->0.085  words 0.630->0.609
+   runners: [('ee', 'mid', np.float64(1.0), np.float64(0.101)), ('ed', 'mid', np.float64(0.9), np.float64(0.101)), ('edy', 'any', np.float64(0.5), np.float64(0.102)), ('e', 'mid', np.float64(1.0), np.float64(0.106)), ('Ce', 'mid', np.float64(0.9), np.float64(0.108)), ('ke', 'mid', np.float64(0.8), np.float64(0.114))]
+   then second rule de -> ('lk', 'any', np.float64(0.9)) pairs 0.085->0.078  words 0.609->0.606
+ordinary neighbour blocks, own most overused pair: judged pair gain median 0.0009, max 0.0078, below zero 8 of 28

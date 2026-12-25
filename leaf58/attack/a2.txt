@@ -1,0 +1,51 @@
+===== ZL
+3a limits {'A1': array([0.078, 0.57 ]), 'S3': array([0.065, 0.557])}
+   unswapped A1 28 runs; inside scribe-1 limit 27, star-list limit 0; median pair distance 0.053 / 0.155 (own runs are in the reference here)
+   unswapped B2herb 6 runs; inside scribe-1 limit 0, star-list limit 0; median pair distance 0.128 / 0.075 
+   unswapped H5 2 runs; inside scribe-1 limit 0, star-list limit 0; median pair distance 0.128 / 0.074 
+   unswapped B3herb 2 runs; inside scribe-1 limit 0, star-list limit 0; median pair distance 0.124 / 0.070 
+   unswapped H4 1 runs; inside scribe-1 limit 0, star-list limit 0; median pair distance 0.063 / 0.086 
+   unswapped B2bath 17 runs; inside scribe-1 limit 0, star-list limit 1; median pair distance 0.184 / 0.077 
+   unswapped B2other 6 runs; inside scribe-1 limit 0, star-list limit 2; median pair distance 0.132 / 0.060 
+   unswapped S3 29 runs; inside scribe-1 limit 0, star-list limit 28; median pair distance 0.150 / 0.047 (own runs are in the reference here)
+   unswapped H4 rings+labels 8 runs; inside scribe-1 limit 0, star-list limit 0; median pair distance 0.147 / 0.120 
+   leaf v A1 {'a': ('Co', 'any', np.float64(0.7000000000000001)), 'front': array([0.096, 0.671]), 'b': ('', 'mid', np.float64(1.0)), 'back': array([0.115, 0.615]), 'same': False, 'inside': False, 'passes': False, 'anyX': []}
+   leaf v S3 {'a': ('edy', 'end', np.float64(0.9)), 'front': array([0.104, 0.677]), 'b': ('ee', 'mid', np.float64(1.0)), 'back': array([0.087, 0.594]), 'same': False, 'inside': False, 'passes': False, 'anyX': []}
+3b in-between text, planted swaps, study's marks
+    none rate 0.06 of 9 {'A1 inside': 1, 'S3 inside': 1} 
+    ol rate 0.20 of 9 {'A1 passes': 0, 'A1 right X': 18, 'S3 passes': 0, 'S3 right X': 15} (right X out of 18) after median 0.067
+    or rate 0.14 of 9 {'A1 passes': 3, 'A1 right X': 18, 'S3 passes': 2, 'S3 right X': 10} (right X out of 18) after median 0.064
+    ar rate 0.14 of 9 {'A1 passes': 0, 'A1 right X': 11, 'S3 passes': 2, 'S3 right X': 17} (right X out of 18) after median 0.066
+    ed rate 0.17 of 9 {'A1 passes': 3, 'A1 right X': 0, 'S3 passes': 1, 'S3 right X': 17} (right X out of 18) after median 0.060
+    ai rate 0.27 of 9 {'A1 passes': 0, 'A1 right X': 18, 'S3 passes': 0, 'S3 right X': 18} (right X out of 18) after median 0.068
+4 free base
+   limits ordinary [0.071 0.562] max [0.098 0.615] in-between [0.051 0.572]
+   leaf before [np.float64(0.111), np.float64(0.664), np.float64(0.102), np.float64(0.604)]
+   leaf {'a': ('edy', 'any', np.float64(0.5)), 'front': array([0.096, 0.663]), 'b': ('', 'mid', np.float64(1.0)), 'back': array([0.092, 0.583]), 'same': False, 'inside': False, 'passes': False, 'anyX': []}
+    fitted on back, judged on front: [('edy', 'any', 0.5, 'A share 0.1', [0.096, 0.663]), ('ed', 'any', 0.5, 'A share 0.2', [0.091, 0.663]), ('Ce', 'mid', 0.9, 'A share 0.3', [0.089, 0.642]), ('ee', 'mid', 0.9, 'A share 0.2', [0.089, 0.638]), ('od', 'mid', 0.9, 'A share 0.4', [0.099, 0.66]), ('', 'mid', 1.0, 'A share 0.4', [0.088, 0.618]), ('e', 'mid', 0.9, 'A share 0.3', [0.089, 0.641])]
+    fitted on front, judged on back: [('', 'mid', 1.0, 'A share 0.7', [0.092, 0.583]), ('ee', 'mid', 0.9, 'A share 0.5', [0.087, 0.587]), ('Ce', 'mid', 0.9, 'A share 0.6', [0.083, 0.592]), ('e', 'mid', 1.0, 'A share 0.5', [0.088, 0.601]), ('ed', 'mid', 0.9, 'A share 0.4', [0.077, 0.591]), ('o', 'any', 0.7, 'A share 0.7', [0.095, 0.613]), ('Co', 'any', 0.5, 'A share 0.7', [0.088, 0.615])]
+    no swap rate 0.32 of 13 {'passes': 2, 'inside': 7, 'any one X works both ways': 10, 'right X': 0} after median [0.046 0.548]
+    ol rate 0.20 of 13 {'passes': 9, 'inside': 9, 'any one X works both ways': 9, 'right X': 26} after median [0.039 0.54 ]
+    or rate 0.15 of 13 {'passes': 9, 'inside': 10, 'any one X works both ways': 10, 'right X': 25} after median [0.04  0.528]
+    ar rate 0.14 of 13 {'passes': 9, 'inside': 10, 'any one X works both ways': 10, 'right X': 25} after median [0.041 0.534]
+    ed rate 0.16 of 13 {'passes': 7, 'inside': 8, 'any one X works both ways': 10, 'right X': 24} after median [0.041 0.544]
+    ai rate 0.25 of 13 {'passes': 7, 'inside': 7, 'any one X works both ways': 8, 'right X': 25} after median [0.043 0.544]
+===== IT
+3a limits {'A1': array([0.076, 0.574]), 'S3': array([0.064, 0.578])}
+   unswapped A1 28 runs; inside scribe-1 limit 27, star-list limit 0; median pair distance 0.051 / 0.153 (own runs are in the reference here)
+   unswapped B2herb 6 runs; inside scribe-1 limit 0, star-list limit 0; median pair distance 0.126 / 0.076 
+   unswapped H5 2 runs; inside scribe-1 limit 0, star-list limit 0; median pair distance 0.128 / 0.077 
+   unswapped B3herb 2 runs; inside scribe-1 limit 0, star-list limit 0; median pair distance 0.122 / 0.069 
+   unswapped H4 1 runs; inside scribe-1 limit 0, star-list limit 0; median pair distance 0.059 / 0.097 
+   unswapped B2bath 17 runs; inside scribe-1 limit 0, star-list limit 1; median pair distance 0.184 / 0.079 
+   unswapped B2other 6 runs; inside scribe-1 limit 0, star-list limit 1; median pair distance 0.130 / 0.062 
+   unswapped S3 29 runs; inside scribe-1 limit 0, star-list limit 27; median pair distance 0.148 / 0.046 (own runs are in the reference here)
+   unswapped H4 rings+labels 7 runs; inside scribe-1 limit 0, star-list limit 0; median pair distance 0.144 / 0.127 
+   leaf v A1 {'a': ('Co', 'any', np.float64(0.7000000000000001)), 'front': array([0.098, 0.693]), 'b': ('', 'mid', np.float64(1.0)), 'back': array([0.108, 0.618]), 'same': False, 'inside': False, 'passes': False, 'anyX': []}
+   leaf v S3 {'a': ('edy', 'end', np.float64(1.0)), 'front': array([0.104, 0.708]), 'b': ('ee', 'mid', np.float64(1.0)), 'back': array([0.085, 0.609]), 'same': False, 'inside': False, 'passes': False, 'anyX': []}
+4 free base
+   limits ordinary [0.073 0.576] max [0.102 0.633] in-between [0.046 0.58 ]
+   leaf before [np.float64(0.111), np.float64(0.685), np.float64(0.097), np.float64(0.615)]
+   leaf {'a': ('ed', 'mid', np.float64(0.9)), 'front': array([0.088, 0.671]), 'b': ('', 'mid', np.float64(1.0)), 'back': array([0.086, 0.588]), 'same': False, 'inside': False, 'passes': False, 'anyX': []}
+    fitted on back, judged on front: [('ed', 'mid', 0.9, 'A share 0.2', [0.088, 0.671]), ('edy', 'any', 0.5, 'A share 0.2', [0.092, 0.676]), ('Ce', 'mid', 0.9, 'A share 0.3', [0.087, 0.668]), ('ee', 'mid', 0.9, 'A share 0.3', [0.085, 0.65]), ('od', 'mid', 0.9, 'A share 0.4', [0.098, 0.683]), ('e', 'mid', 0.9, 'A share 0.3', [0.087, 0.662]), ('', 'mid', 1.0, 'A share 0.4', [0.087, 0.643])]
+    fitted on front, judged on back: [('', 'mid', 1.0, 'A share 0.7', [0.086, 0.588]), ('ee', 'mid', 0.9, 'A share 0.5', [0.081, 0.596]), ('e', 'mid', 1.0, 'A share 0.5', [0.082, 0.609]), ('Ce', 'mid', 0.9, 'A share 0.5', [0.075, 0.594]), ('ed', 'mid', 0.9, 'A share 0.4', [0.071, 0.6]), ('o', 'any', 0.7, 'A share 0.7', [0.09, 0.619]), ('edy', 'any', 0.4, 'A share 0.4', [0.074, 0.598])]

@@ -1,0 +1,40 @@
+
+== ZL distance to best A-B mixture, blocks thinned to the leaf's word count
+  all words                  pairs front 377 words 0.110 (ordinary 95th 0.077, max 0.099; beats 100%) | back 373 words 0.102 (ordinary 95th 0.078, max 0.099; beats 100%)
+  all words                  words front 377 words 0.656 (ordinary 95th 0.572, max 0.615; beats 100%) | back 373 words 0.595 (ordinary 95th 0.574, max 0.620; beats 99%)
+  no al-words                pairs front 249 words 0.092 (ordinary 95th 0.089, max 0.108; beats 96%) | back 259 words 0.093 (ordinary 95th 0.086, max 0.099; beats 96%)
+  no al-words                words front 249 words 0.634 (ordinary 95th 0.612, max 0.641; beats 99%) | back 259 words 0.582 (ordinary 95th 0.598, max 0.635; beats 86%)
+  no al- or ar-words         pairs front 191 words 0.081 (ordinary 95th 0.094, max 0.112; beats 70%) | back 215 words 0.091 (ordinary 95th 0.093, max 0.116; beats 94%)
+  no al- or ar-words         words front 191 words 0.632 (ordinary 95th 0.627, max 0.658; beats 97%) | back 215 words 0.591 (ordinary 95th 0.620, max 0.653; beats 78%)
+  no words with al ar ol or  pairs front 126 words 0.097 (ordinary 95th 0.115, max 0.133; beats 77%) | back 160 words 0.117 (ordinary 95th 0.101, max 0.131; beats 99%)
+  no words with al ar ol or  words front 126 words 0.637 (ordinary 95th 0.656, max 0.699; beats 89%) | back 160 words 0.596 (ordinary 95th 0.636, max 0.653; beats 84%)
+
+== IT distance to best A-B mixture, blocks thinned to the leaf's word count
+  all words                  pairs front 367 words 0.111 (ordinary 95th 0.077, max 0.103; beats 100%) | back 365 words 0.097 (ordinary 95th 0.078, max 0.103; beats 99%)
+  all words                  words front 367 words 0.678 (ordinary 95th 0.583, max 0.628; beats 100%) | back 365 words 0.606 (ordinary 95th 0.583, max 0.629; beats 99%)
+  no al-words                pairs front 239 words 0.092 (ordinary 95th 0.087, max 0.120; beats 97%) | back 256 words 0.085 (ordinary 95th 0.091, max 0.105; beats 92%)
+  no al-words                words front 239 words 0.657 (ordinary 95th 0.624, max 0.668; beats 99%) | back 256 words 0.595 (ordinary 95th 0.611, max 0.662; beats 84%)
+  no al- or ar-words         pairs front 181 words 0.078 (ordinary 95th 0.095, max 0.113; beats 64%) | back 218 words 0.083 (ordinary 95th 0.091, max 0.111; beats 88%)
+  no al- or ar-words         words front 181 words 0.657 (ordinary 95th 0.641, max 0.680; beats 99%) | back 218 words 0.601 (ordinary 95th 0.626, max 0.675; beats 82%)
+  no words with al ar ol or  pairs front 119 words 0.095 (ordinary 95th 0.110, max 0.130; beats 74%) | back 156 words 0.111 (ordinary 95th 0.104, max 0.125; beats 97%)
+  no words with al ar ol or  words front 119 words 0.656 (ordinary 95th 0.669, max 0.729; beats 89%) | back 156 words 0.606 (ordinary 95th 0.635, max 0.680; beats 82%)
+
+== any blend of swaps (sign pairs). fitted before>after | judged before>after
+  A1 ['al'] judge front 0.139>0.075 | 0.127>0.073 [('al', 'Co', 'any', 0.2), ('al', 'ol', 'any', 0.16), ('al', 'od', 'any', 0.12), ('al', 'Cy', 'any', 0.11), ('al', 'So', 'any', 0.08), ('al', 'or', 'mid', 0.07)]
+  A1 ['al'] judge back 0.127>0.066 | 0.139>0.082 [('al', 'Co', 'any', 0.16), ('al', 'aiin', 'any', 0.13), ('al', 'od', 'any', 0.09), ('al', 'or', 'mid', 0.08), ('al', 'ol', 'any', 0.08), ('al', 'eey', 'any', 0.07)]
+  A1 ['al', 'ar'] judge front 0.139>0.073 | 0.127>0.071 [('al', 'Co', 'any', 0.2), ('ar', 'ol', 'any', 0.14), ('al', 'od', 'any', 0.14), ('al', 'Cy', 'any', 0.11), ('al', 'ol', 'any', 0.08), ('al', 'So', 'any', 0.08)]
+  A1 ['al', 'ar'] judge back 0.127>0.064 | 0.139>0.081 [('al', 'Co', 'any', 0.18), ('ar', 'aiin', 'any', 0.13), ('al', 'od', 'any', 0.11), ('al', 'or', 'any', 0.1), ('al', 'eey', 'any', 0.07), ('al', 'aiin', 'any', 0.07)]
+  S3 ['al'] judge front 0.109>0.054 | 0.136>0.082 [('al', 'Ce', 'mid', 0.26), ('al', 'edy', 'any', 0.19), ('al', 'edy', 'end', 0.13), ('al', 'ed', 'any', 0.07), ('al', 'lC', 'mid', 0.07), ('al', 'aiin', 'any', 0.04)]
+  S3 ['al'] judge back 0.136>0.075 | 0.109>0.061 [('al', 'edy', 'any', 0.16), ('al', 'ee', 'mid', 0.12), ('al', 'aiin', 'end', 0.12), ('al', 'aiin', 'any', 0.11), ('al', 'Ce', 'mid', 0.11), ('al', 'ed', 'any', 0.1)]
+  S3 ['al', 'ar'] judge front 0.109>0.054 | 0.136>0.080 [('al', 'edy', 'any', 0.25), ('al', 'Ce', 'mid', 0.19), ('al', 'ed', 'any', 0.08), ('al', 'lC', 'mid', 0.07), ('ar', 'aiin', 'end', 0.06), ('ar', 'ra', 'any', 0.05)]
+  S3 ['al', 'ar'] judge back 0.136>0.073 | 0.109>0.060 [('al', 'edy', 'any', 0.16), ('ar', 'aiin', 'end', 0.15), ('al', 'eey', 'any', 0.12), ('al', 'ed', 'any', 0.12), ('al', 'aiin', 'any', 0.11), ('al', 'Ce', 'mid', 0.1)]
+  half A half stars ['al'] judge front 0.108>0.052 | 0.115>0.064 [('al', 'edy', 'any', 0.13), ('al', 'Ce', 'mid', 0.12), ('al', 'Co', 'any', 0.09), ('al', 'ot', 'mid', 0.09), ('al', 'Cy', 'any', 0.07), ('al', 'od', 'any', 0.07)]
+  half A half stars ['al'] judge back 0.115>0.056 | 0.108>0.061 [('al', 'aiin', 'any', 0.14), ('al', 'aiin', 'end', 0.13), ('al', 'ed', 'any', 0.12), ('al', 'Ce', 'mid', 0.09), ('al', 'o', 'any', 0.08), ('al', 'kC', 'mid', 0.08)]
+  half A half stars ['al', 'ar'] judge front 0.108>0.051 | 0.115>0.062 [('al', 'edy', 'any', 0.14), ('al', 'Co', 'any', 0.1), ('al', 'Cy', 'any', 0.08), ('ar', 'aiin', 'end', 0.08), ('al', 'od', 'any', 0.07), ('al', 'ed', 'any', 0.07)]
+  half A half stars ['al', 'ar'] judge back 0.115>0.054 | 0.108>0.060 [('ar', 'aiin', 'any', 0.17), ('al', 'ed', 'any', 0.13), ('al', 'aiin', 'any', 0.12), ('al', 'eey', 'any', 0.08), ('al', 'edy', 'any', 0.06), ('al', 'Co', 'any', 0.05)]
+  ordinary A1 90th pct 0.078 max 0.106
+  planted blend of two swaps, judged before>after median 0.118>0.047, worst after 0.067
+  ordinary S3 90th pct 0.065 max 0.078
+  planted blend of two swaps, judged before>after median 0.089>0.046, worst after 0.066
+f58r words on no other PAGE (paragraph text) 27%
+f58v words on no other PAGE (paragraph text) 14%

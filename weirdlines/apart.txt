@@ -1,0 +1,30 @@
+== ZL other text, lines of 5 or more 127 at E<=1 by kind [ 5  3  4  2 13  0  8]
+f73v.5 <!09:30>otoa e 4.1e-06 ('has', 'y') otoar ykeody okodeey qopCey opaiin qoteedy dpy otedy Sedy qokeody Ceor al okegal oteody Sedy otesalod air Cy ykeesaly y keoly dys opCey dy toly CfaikCy ytedar e
+f73r.5 <!11:00>ypol e 0.0017 ('has', 'e') ypolCeey salCedal CepCey daraly oteos air ar oteosdal Cotoey soteees alSey ohes al Cees Ceoly jeiii? Coteey Ceteey Ceteeeos aiin CetCody Cedar ar Ceteey otecos 
+f66r.50 <%>pdaiin.ot d 0.0018 ('has', 'p') pdaiin oteedy opCedy Cap CefCy Sddy ypCes ColpCd okedals
+f68r2.6 <!09:30>okeo a 0.0096 ('starts', 'ok') okeo okar oky okozy okaesy qokool Cio qoiol
+f57v.3 <!10:30>o.l. c 0.011 ('starts', 'r') o l d r v x k m f ?v t r ? ? y I ? o l d r v x k m f ?v t r ? ? y c ? o l d r v x k m p ?v t r ? ? y c ? o l d r v x k m p ?v t r ? ? y c ?
+fRos.94 <!07:30>otch g 0.014 ('ends', 'r') otCdaiin otodar otedar otar odaiin olkaiin otl xasaSe ol ar aikhe Cedaiin oKedy Seda otody okedal d or aiin otody toor Cepar ol CKy opCdar o r a r al xar opor o
+f72v1.22 <!08:30>otar d 0.021 ('has', 'p') otar ar otol topar oteolaiin ofaral otSedy ofalar alSdy Cpar aiin okaly oka? yaly opCeolfy opar Ceockey otolopaiin Saldy CepCy otey tean
+f73v.22 <!10:00>oteo e 0.021 ('ends', 'y') oteotos alSy oteolain Cokeedam otody qoty Sedy Cdy tCol oteody Ceytey Coty okey dy okeColy otey Codaiin Cey okeedy saly ar daly
+f66r.68 sair,ol.daii e 0.031 ('starts', 'd') sair ol daiin daiin dal dol Ceody dair aly dairal dolarSy dor
+f86v4.1 <!09:00>opos b 0.039 ('has', 'S') opos os Seody pC???ar odSeo qody CeepCdy lpCedy olkar Sdar dCdor qopCer Ces os eeedar odaiin pCeodar Cdair orarorCy Sar opCsey otedy CPhy Cedy sarSed odar Seey 
+f66r.63 <%>pchof.sho e 0.04 ('has', 'f') pCof Solfordaiin qotar otalor fCedyr Cedy dar odair ofaram
+f66r.54 qokeeody.qok e 0.085 ('has', 'k') qokeeody qokeody qokeody qokar Seky qokeeody okedy kodary
+f57v.5 <!10:00>o.[v g 0.16 ('starts', 'l') o v l r m aiin d ? c f s y l k x l r ? ar o r a t l s d y dar teodar otodal Seky oteeody x s l
+f70r2.15 <!10:00>sal. g 0.36 ('has', 'k') sal air am Sedy Cokal Coikhy Sokeey Coky Col dy okeeal o teedy dgr dair aiin okees okeear ar alekeey ar kam oteoodalry Cekeoar Cokey dar dCeoky otai doithy dair
+== IT other text, lines of 5 or more 114 at E<=1 by kind [2 2 3 3 9 0 2]
+f57v.3 o<->l<->d<-> c 2.6e-07 ('starts', 'k') o l d r v x k k f ? t r ? ? y c ? o l d r v x k m f ? t r ? ? y c ? o l d r v x k k p ? t r ? ? y c ? o l d r v x k k p ? t r ? ? y c r n
+f66r.50 <%>pdaiin.ot d 0.0034 ('has', 'p') pdaiin oteedy opCedy Cap CefCy Sddy ypCer ColpCd okedals
+f72v1.22 otariir.otol d 0.033 ('has', 'a') otariir otoltopar oteol aiin ofas al otSedy ofalar alSdy Cpar aiin okaly okar yaly opCeolfy opar Ceoekey otolopaiin Saldy CepCy atey tear
+f68r3.7 pchody.qokch a 0.035 ('has', 'd') pCody qokCy dSol dsy otgoldl
+f69v.2 ykay.chol.yk e 0.04 ('starts', 'y') ykay Col ykar dal ykady eokeeor Ceoy Coly ykCal Ceos oaram oKy SCy aiiny daiial Ceody Ceol yekey Csar ydy ykey Cy dy Col ykar oly ykeeody Cey dal ody airCy Coky
+f66r.68 sair.ol.daii e 0.068 ('starts', 'd') sair ol daiin daiin dal dol Ceody dair aly dairal dolar Sy dos
+f66r.63 <%>pchof.sho e 0.081 ('has', 'f') pCof Solfosdaiin qotar otalor fCedys Cedy dar odair ofaram
+f66r.54 qokeeody.qok e 0.11 ('has', 'k') qokeeody qokeody qokeody qokar Seky qokeeody okedy kodary
+f86v4.1 opor.os.sheo b 0.12 ('ends', 'r') opor os Seody pCedar odSeo qody CeepCdy lpCedy olkar Sdar dCdor qopCer Cer oseeedar odaiin pCeodar Cdair orarorCy Sar opCsey otedy CPhy Cedy sar Sed odar Seey s
+f70r2.15 sal.air.am.s g 0.43 ('has', 'k') sal air am Sedy Cokal Coikhy Sokeey Coky Col dy okeeal oteedy dgs dair aiin okees okeear okeear ar alekeey ar kam oteeodalsy Cekeoar Cokey dar dCeoky otar doith
+f72v2.20 otees.ody.ot g 0.43 ('has', 'a') otees ody otey otCos Seot? yteed dCsaiin Sol okCes air am Sey qokeodal oteotey oteoldy otealCedy Cotal al okal Ceol saraiin Ceokaidy sandy otol Cskar alteol olt
+f68r3.1 odchd.otchdy e 0.47 ('has', 'd') odCd otCdy Ceoteeo oSCey Cokol Ceody Cedy oteodaiin otCodal sol Ceor oteo oteey oetCdy opCeody dCedy daiin oteeody da?Ceedy oteeody qoCeT?m dCreo okeodly do ls 
+f66r.51 rair.shekey. e 0.67 ('has', 'k') rair Sekey qokeedar okal okedy qokeedy qokal okedy qokSd
+f73v.5 otoar.ykeody e 0.73 ('has', 'y') otoar ykeody okodeey qopCey opaiin qoteedy dpy otedy csedy qokeody Ceoral okedal oteody Sedy otesalod air Cy ykCs aly ykeol ydys opCey dy toly CfaikC ytedar eCy
