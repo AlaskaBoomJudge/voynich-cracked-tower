@@ -8,6 +8,12 @@ The name comes from our main question: is a basic, very early assumption about t
 
 *Each word is cut into a start, a middle and an end. Thicker lines mean one piece tells you more about a piece of the next word. In the real languages tried, every piece is tied to every piece. In the Voynich, most of the tie runs to the next word's start, much as in a meaningless letter chain.* ([notes](parts/FINDINGS.md); nobody has tried to break this one yet)
 
+## The book at a glance
+
+![Every page against every other page](pixels/page_map_labelled.png)
+
+*Each tiny square compares two pages. Bright means their words are built alike. The plaid in the plant pages is the two known writing styles, A and B, mixed together. This compares spelling habits, not meaning.* ([more pictures](pixels/gallery))
+
 ## How it was done
 
 The owner of the project is a hobbyist who asked the questions, chose the directions and came up with many of the ideas. The code, tests and write-ups were made by AI models: Claude (Anthropic) and Astra. Please read everything here as unreviewed work. No Voynich scholar has checked it.
