@@ -1,0 +1,127 @@
+
+==== ZL all: line-first 2711, inside 13571, paragraph-first 635, line-last 2711
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n 1493/ 1918  edge  61-> 87%  control  78-> 82%  extra gain +22.1 [+18,+26]
+  all words, sign+length                               n 1465/ 1887  edge  61-> 88%  control  74-> 84%  extra gain +15.5 [+12,+20]
+  UNKNOWN AS WRITTEN, sign                             n  586/  363  edge   0-> 70%  control   0-> 55%  extra gain +14.8 [+9,+21]
+  UNKNOWN AS WRITTEN, sign+length                      n  553/  344  edge   0-> 71%  control   0-> 56%  extra gain +14.3 [+7,+23]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  481/  317  edge   0-> 70%  control   0-> 71%  extra gain  -1.6 [-11,+9]
+ each sign, unknown as written, sign+length
+  d                                                    n  149/  117  edge   0-> 78%  control   0-> 57%  extra gain +20.6 [+10,+28]
+  s                                                    n   94/   58  edge   0-> 66%  control   0-> 67%  extra gain  -1.4 [-19,+20]
+  y                                                    n  222/  100  edge   0-> 71%  control   0-> 53%  extra gain +17.9 [+2,+31]
+  t                                                    n   78/   60  edge   0-> 59%  control   0-> 53%  extra gain  +6.2 [-16,+27]
+  p                                                    n   10/    9  edge   0-> 90%  control   0-> 40%  extra gain +50.0 [-7,+76]
+ other cuts on the same or other words (unknown as written, against mid-line words matched the same way)
+  line-first NOT flagged: drop first sign              n  255/ 1028  edge   0-> 53%  control   0-> 34%  extra gain +19.6 [+12,+27]
+  flagged: drop second sign                            n  553/  344  edge   0-> 18%  control   0-> 15%  extra gain  +3.0 [-2,+11]
+  flagged: drop a random sign                          n  553/  344  edge   0-> 29%  control   0-> 27%  extra gain  +1.9 [-6,+9]
+  flagged: drop last sign                              n  553/  344  edge   0->  7%  control   0-> 10%  extra gain  -2.4 [-7,+2]
+  second word, d s y t p dropped                       n   41/  154  edge   0-> 56%  control   0-> 47%  extra gain  +9.1 [-12,+31]
+  last word of line, d s y t p dropped                 n  184/  312  edge   0-> 40%  control   0-> 57%  extra gain -17.7 [-27,-11]
+  rest of top line, d s y t p dropped                  n  304/  341  edge   0-> 43%  control   0-> 51%  extra gain  -7.6 [-17,+0]
+  first word after a drawing                           n   81/  172  edge   0-> 62%  control   0-> 56%  extra gain  +5.9 [-8,+19]
+ CLAIM 3, paragraph-first words starting p t k f, sign dropped
+  all, sign                                            n  559/  795  edge  17-> 61%  control  54-> 74%  extra gain +24.0 [+12,+37]
+  unknown as written, sign                             n  465/  166  edge   0-> 55%  control   0-> 54%  extra gain  +0.4 [-19,+16]
+  unknown as written, sign+length                      n  263/  144  edge   0-> 52%  control   0-> 42%  extra gain  +9.6 [-5,+23]
+  unknown as written, sign+next sign                   n  308/  136  edge   0-> 56%  control   0-> 61%  extra gain  -5.5 [-23,+10]
+  unknown: drop second sign                            n  263/  144  edge   0-> 17%  control   0-> 17%  extra gain  -0.7 [-7,+9]
+  p, unknown, sign                                     n  289/   15  edge   0-> 60%  control   0-> 55%  extra gain  +5.0 [-28,+31]
+  t, unknown, sign                                     n  103/   63  edge   0-> 52%  control   0-> 48%  extra gain  +4.1 [-12,+19]
+  k, unknown, sign                                     n   47/   84  edge   0-> 32%  control   0-> 38%  extra gain  -6.3 [-22,+8]
+  f, unknown, sign                                     n   26/    4  edge   0-> 46%  control   0->100%  extra gain -53.8 [-72,-29]
+ CLAIM 4, line-last words
+  m g d s dropped, all, last sign                      n  634/  603  edge  45-> 32%  control  50-> 34%  extra gain  +3.3 [-8,+19]
+  m g d s dropped, unknown, last+length                n  304/  220  edge   0-> 25%  control   0-> 26%  extra gain  -0.8 [-10,+8]
+  m dropped, unknown                                   n  211/   59  edge   0-> 12%  control   0-> 21%  extra gain  -9.5 [-19,+5]
+  m > r, unknown                                       n  211/   59  edge   0-> 49%  control   0-> 57%  extra gain  -8.2 [-24,+5]
+  m > l, unknown                                       n  211/   59  edge   0-> 45%  control   0-> 58%  extra gain -12.4 [-28,+3]
+  m > n, unknown                                       n  211/   59  edge   0->  9%  control   0-> 13%  extra gain  -4.4 [-15,+5]
+  m > in, unknown                                      n  211/   59  edge   0-> 34%  control   0-> 32%  extra gain  +2.2 [-10,+20]
+  m > iin, unknown                                     n  211/   59  edge   0-> 41%  control   0-> 36%  extra gain  +5.6 [-11,+24]
+  m > y, unknown                                       n  211/   59  edge   0->  5%  control   0->  7%  extra gain  -1.3 [-9,+4]
+  m > dy, unknown                                      n  211/   59  edge   0->  8%  control   0-> 21%  extra gain -12.8 [-27,+0]
+  m > ol, unknown                                      n  211/   59  edge   0->  1%  control   0->  2%  extra gain  -0.3 [-3,+2]
+
+==== ZL scribe 1: line-first 957, inside 3619, paragraph-first 194, line-last 933
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n  447/  826  edge  54-> 81%  control  71-> 76%  extra gain +23.2 [+17,+29]
+  all words, sign+length                               n  446/  807  edge  54-> 81%  control  68-> 79%  extra gain +15.6 [+10,+21]
+  UNKNOWN AS WRITTEN, sign                             n  207/  196  edge   0-> 65%  control   0-> 52%  extra gain +12.8 [+4,+20]
+  UNKNOWN AS WRITTEN, sign+length                      n  204/  178  edge   0-> 66%  control   0-> 53%  extra gain +12.8 [+5,+22]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  199/  169  edge   0-> 65%  control   0-> 64%  extra gain  +0.7 [-27,+10]
+
+==== ZL scribe 2: line-first 952, inside 5024, paragraph-first 151, line-last 955
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n  532/  726  edge  54-> 84%  control  72-> 77%  extra gain +25.3 [+18,+33]
+  all words, sign+length                               n  523/  722  edge  55-> 84%  control  65-> 79%  extra gain +15.3 [+9,+23]
+  UNKNOWN AS WRITTEN, sign                             n  245/  175  edge   0-> 68%  control   0-> 51%  extra gain +17.6 [+1,+31]
+  UNKNOWN AS WRITTEN, sign+length                      n  234/  173  edge   0-> 68%  control   0-> 51%  extra gain +16.5 [+7,+27]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  225/  163  edge   0-> 67%  control   0-> 60%  extra gain  +6.9 [-13,+21]
+
+==== ZL scribe 3: line-first 802, inside 4928, paragraph-first 290, line-last 823
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n  514/  366  edge  44-> 79%  control  64-> 78%  extra gain +20.0 [+16,+24]
+  all words, sign+length                               n  496/  358  edge  46-> 80%  control  62-> 78%  extra gain +17.3 [+13,+24]
+  UNKNOWN AS WRITTEN, sign                             n  286/  137  edge   0-> 63%  control   0-> 53%  extra gain  +9.7 [-1,+19]
+  UNKNOWN AS WRITTEN, sign+length                      n  256/  133  edge   0-> 62%  control   0-> 51%  extra gain +11.9 [-3,+24]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  204/  126  edge   0-> 62%  control   0-> 80%  extra gain -17.9 [-27,+4]
+
+==== ZL style A: line-first 1026, inside 4008, paragraph-first 201, line-last 1002
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n  491/  892  edge  53-> 79%  control  71-> 76%  extra gain +20.9 [+15,+27]
+  all words, sign+length                               n  487/  860  edge  53-> 80%  control  66-> 78%  extra gain +13.9 [+9,+20]
+  UNKNOWN AS WRITTEN, sign                             n  228/  219  edge   0-> 62%  control   0-> 52%  extra gain +10.5 [+2,+18]
+  UNKNOWN AS WRITTEN, sign+length                      n  224/  193  edge   0-> 63%  control   0-> 51%  extra gain +12.1 [+5,+21]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  204/  184  edge   0-> 65%  control   0-> 62%  extra gain  +2.4 [-20,+10]
+
+==== ZL style B: line-first 1681, inside 9552, paragraph-first 432, line-last 1705
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n  999/ 1024  edge  57-> 86%  control  74-> 81%  extra gain +22.7 [+18,+28]
+  all words, sign+length                               n  972/ 1013  edge  58-> 87%  control  70-> 83%  extra gain +15.6 [+10,+21]
+  UNKNOWN AS WRITTEN, sign                             n  431/  236  edge   0-> 71%  control   0-> 56%  extra gain +14.3 [+6,+23]
+  UNKNOWN AS WRITTEN, sign+length                      n  397/  231  edge   0-> 71%  control   0-> 60%  extra gain +10.9 [+3,+20]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  342/  211  edge   0-> 70%  control   0-> 70%  extra gain  +0.2 [-13,+16]
+
+==== ZL, doubtful spaces closed: line-first 2707, inside 12102, paragraph-first 631, line-last 2663
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n 1518/ 1733  edge  57-> 83%  control  73-> 79%  extra gain +19.5 [+16,+23]
+  all words, sign+length                               n 1492/ 1719  edge  58-> 84%  control  69-> 80%  extra gain +14.5 [+12,+18]
+  UNKNOWN AS WRITTEN, sign                             n  647/  408  edge   0-> 65%  control   0-> 48%  extra gain +17.3 [+11,+23]
+  UNKNOWN AS WRITTEN, sign+length                      n  623/  390  edge   0-> 65%  control   0-> 49%  extra gain +16.4 [+9,+23]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  547/  365  edge   0-> 65%  control   0-> 68%  extra gain  -3.6 [-13,+6]
+
+==== IT2a all: line-first 2732, inside 13391, paragraph-first 671, line-last 2711
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n 1499/ 1935  edge  62-> 87%  control  77-> 84%  extra gain +18.1 [+14,+22]
+  all words, sign+length                               n 1469/ 1923  edge  63-> 88%  control  73-> 86%  extra gain +11.7 [+8,+16]
+  UNKNOWN AS WRITTEN, sign                             n  565/  374  edge   0-> 70%  control   0-> 58%  extra gain +11.7 [+3,+18]
+  UNKNOWN AS WRITTEN, sign+length                      n  533/  352  edge   0-> 71%  control   0-> 58%  extra gain +12.9 [+6,+22]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  472/  329  edge   0-> 69%  control   0-> 74%  extra gain  -4.9 [-13,+7]
+  claim 3 IT2a unknown, sign                           n  483/  168  edge   0-> 57%  control   0-> 58%  extra gain  -1.4 [-19,+15]
+  claim 4 IT2a unknown, last+length                    n  305/  232  edge   0-> 22%  control   0-> 23%  extra gain  -1.4 [-11,+6]
+
+==== IT2a scribe 1: line-first 945, inside 3534, paragraph-first 214, line-last 920
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n  437/  824  edge  53-> 82%  control  72-> 77%  extra gain +25.1 [+19,+31]
+  all words, sign+length                               n  435/  817  edge  53-> 83%  control  70-> 80%  extra gain +19.7 [+14,+26]
+  UNKNOWN AS WRITTEN, sign                             n  206/  190  edge   0-> 67%  control   0-> 49%  extra gain +17.6 [+10,+25]
+  UNKNOWN AS WRITTEN, sign+length                      n  202/  173  edge   0-> 68%  control   0-> 51%  extra gain +17.1 [+8,+24]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  199/  173  edge   0-> 67%  control   0-> 70%  extra gain  -3.3 [-14,+12]
+
+==== IT2a scribe 2: line-first 958, inside 4981, paragraph-first 161, line-last 963
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n  529/  732  edge  57-> 85%  control  71-> 79%  extra gain +20.4 [+13,+27]
+  all words, sign+length                               n  522/  729  edge  58-> 85%  control  64-> 80%  extra gain +11.7 [+5,+18]
+  UNKNOWN AS WRITTEN, sign                             n  228/  180  edge   0-> 68%  control   0-> 55%  extra gain +12.4 [-4,+26]
+  UNKNOWN AS WRITTEN, sign+length                      n  221/  178  edge   0-> 67%  control   0-> 53%  extra gain +14.3 [+2,+24]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  208/  159  edge   0-> 66%  control   0-> 68%  extra gain  -2.1 [-17,+12]
+
+==== IT2a scribe 3: line-first 829, inside 4876, paragraph-first 296, line-last 828
+ CLAIM 2, line-first words starting d s y t p, sign dropped
+  all words, matched on sign                           n  533/  379  edge  45-> 78%  control  62-> 80%  extra gain +14.6 [+9,+20]
+  all words, sign+length                               n  512/  377  edge  47-> 79%  control  58-> 80%  extra gain +11.1 [+4,+19]
+  UNKNOWN AS WRITTEN, sign                             n  294/  142  edge   0-> 62%  control   0-> 54%  extra gain  +7.4 [-6,+17]
+  UNKNOWN AS WRITTEN, sign+length                      n  269/  139  edge   0-> 63%  control   0-> 52%  extra gain +11.6 [-9,+26]
+  UNKNOWN AS WRITTEN, sign+next sign                   n  209/  133  edge   0-> 59%  control   0-> 74%  extra gain -14.6 [-28,+6]

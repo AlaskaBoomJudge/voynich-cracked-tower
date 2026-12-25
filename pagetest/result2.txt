@@ -1,0 +1,6 @@
+b 0.10 c 0.16
+check, plain words' page lift: real -0.666, preferred -0.662, added -0.660
+X_clean    real -0.578 | ADDED -0.692 [-0.878,-0.526] real beats 90% | PREFERRED -0.630 [-0.797,-0.458] real beats 69.0% | told apart 32%
+X_wide     real -0.656 | ADDED -0.757 [-0.910,-0.643] real beats 95% | PREFERRED -0.746 [-0.875,-0.621] real beats 88.7% | told apart 46%
+diff_clean real +0.577 | ADDED +0.725 [+0.495,+0.957] real beats 11% | PREFERRED +0.610 [+0.369,+0.854] real beats 37.0% | told apart 75%
+diff_wide  real +0.122 | ADDED +0.302 [+0.138,+0.463] real beats 2% | PREFERRED +0.072 [-0.068,+0.228] real beats 73.3% | told apart 97%

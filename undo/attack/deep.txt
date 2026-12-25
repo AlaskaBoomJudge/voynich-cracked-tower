@@ -1,0 +1,172 @@
+######## ZL
+CLAIM 1. Difference from inside words, luck off, mean of scribes. 'given first sign' = inside words reweighted to the edge's own first signs
+  F  plain              first  22.3 | second  13.7 | last but one   2.8 | last   2.0 | length   2.6
+  F  given first sign   first  -0.3 | second   6.9 | last but one   2.5 | last   1.9 | length   1.0
+  F  given first two    first  -0.2 | second   0.8 | last but one   1.8 | last   1.9 | length   0.9
+  S  plain              first   2.2 | second   1.9 | last but one   0.9 | last   0.4 | length   0.4
+  S  given first sign   first  -0.3 | second   0.7 | last but one   0.7 | last   0.3 | length   0.3
+  S  given first two    first  -0.2 | second  -0.4 | last but one   0.4 | last   0.2 | length   0.2
+  T1 plain              first  65.2 | second  32.3 | last but one   4.0 | last   1.8 | length  12.2
+  T1 given first sign   first  -0.9 | second  12.7 | last but one   7.2 | last   3.6 | length  14.9
+  T1 given first two    first   0.6 | second   2.5 | last but one   7.4 | last   4.3 | length  15.2
+PROFILE of the words left after dropping d s y t p, against inside words that start with the same sign; control = inside words with the same drop (no selection on known/unknown)
+  all flagged          line-first first two signs   9.2 | first three  12.8 | last two   4.1 | length   0.9 | whole word (100 commonest, rest pooled)   6.3
+  all flagged          control    first two signs   7.3 | first three  11.7 | last two   2.1 | length   1.6 | whole word (100 commonest, rest pooled)   3.1
+  unknown as written   line-first first two signs   7.8 | first three  18.1 | last two   3.9 | length   3.6 | whole word (100 commonest, rest pooled)   9.8
+  unknown as written   control    first two signs   7.4 | first three  20.9 | last two   6.3 | length   2.4 | whole word (100 commonest, rest pooled)  13.8
+LINE-FIRST WORDS NOT FLAGGED, unknown as written, first sign dropped, by sign (matched on sign)
+  o                                                    n  126/  330  edge   0-> 52%  control   0-> 24%  extra gain +28.5 [+18,+40]
+  q                                                    n   46/  260  edge   0-> 33%  control   0-> 29%  extra gain  +3.3 [-14,+21]
+  k                                                    n    4/   66  edge   0-> 50%  control   0-> 38%  extra gain +12.4 [-29,+62]
+  C                                                    n   19/  296  edge   0-> 68%  control   0-> 38%  extra gain +30.2 [+6,+50]
+  S                                                    n   32/  140  edge   0-> 62%  control   0-> 42%  extra gain +20.5 [+2,+43]
+  T                                                    n    1/    1  edge   0->100%  control   0->  0%  extra gain +100.0 [+0,+100]
+  K                                                    n    0/    0  edge   0->  0%  control   0->  0%  extra gain  +0.0 [+0,+0]
+  l                                                    n   19/  106  edge   0-> 74%  control   0-> 71%  extra gain  +2.7 [-26,+31]
+  r                                                    n    5/   26  edge   0-> 40%  control   0-> 71%  extra gain -31.0 [-89,+29]
+  a                                                    n    4/   57  edge   0-> 50%  control   0-> 46%  extra gain  +4.2 [-35,+49]
+CLAIM 5. Added sign against next sign
+  line-first, unknown as written, known after    scribe 1 n  128  0.284 bits, shuffled 0.118, z   5.1
+  line-first, unknown as written, known after    scribe 2 n  147  0.527 bits, shuffled 0.204, z  10.6
+  line-first, unknown as written, known after    scribe 3 n  136  0.527 bits, shuffled 0.142, z  11.5
+  inside, same                                   scribe 1 n   87  0.680 bits, shuffled 0.424, z   4.2
+  inside, same                                   scribe 2 n   70  0.775 bits, shuffled 0.480, z   4.5
+  inside, same                                   scribe 3 n   39  1.057 bits, shuffled 0.720, z   2.9
+  line-first, all flagged                        scribe 1 n  447  0.531 bits, shuffled 0.060, z  39.5
+  line-first, all flagged                        scribe 2 n  532  0.693 bits, shuffled 0.066, z  59.0
+  line-first, all flagged                        scribe 3 n  514  0.606 bits, shuffled 0.061, z  51.6
+  inside, all flagged                            scribe 1 n  826  0.775 bits, shuffled 0.040, z  89.9
+  inside, all flagged                            scribe 2 n  726  0.918 bits, shuffled 0.049, z 114.0
+  inside, all flagged                            scribe 3 n  366  1.023 bits, shuffled 0.083, z  59.0
+  paragraph-first p t k f, unknown/known after   scribe 1 n   64  0.322 bits, shuffled 0.177, z   2.8
+  paragraph-first p t k f, unknown/known after   scribe 2 n   67  0.047 bits, shuffled 0.086, z  -1.0
+  paragraph-first p t k f, unknown/known after   scribe 3 n  124  0.146 bits, shuffled 0.079, z   2.4
+  table (line-first, unknown as written, known after; row = next sign)
+    C d  41 s  10 y  81 t   8 p   7    inside, all: d  40 s  13 y  13 t  57 p  19
+    S d  59 s   7 y  40 t   7 p   1    inside, all: d  14 s   3 y   4 t   9 p   3
+    a d   4 s   8 y   8 t   4 p   8    inside, all: d 714 s 105 y   0 t  59 p   1
+    o d   3 s  41 y  11 t  24 p   8    inside, all: d 121 s  53 y   2 t  30 p   3
+    e d   1 s   0 y   0 t   1 p   0    inside, all: d  12 s   2 y   1 t  72 p   1
+    k d   0 s   0 y   5 t   0 p   0    inside, all: d   6 s   7 y 210 t   0 p   0
+    l d   2 s   0 y   0 t   0 p   0    inside, all: d   9 s   2 y   4 t   0 p   0
+    T d   0 s   0 y   1 t   0 p   0    inside, all: d   0 s   1 y   1 t   0 p   0
+    K d   0 s   0 y   2 t   0 p   0    inside, all: d   0 s   0 y   1 t   0 p   0
+    q d   0 s   0 y   0 t   0 p   0    inside, all: d   0 s   0 y   2 t   0 p   0
+    d d   1 s   0 y   4 t   2 p   0    inside, all: d   2 s   1 y  14 t   1 p   0
+    y d   4 s   1 y   0 t   0 p   0    inside, all: d 112 s   9 y   0 t  12 p   0
+BROKEN WORDS? last word of the line before + first word (same paragraph), known inside other sheets; chance = previous line's last word taken from other lines of the same scribe
+  all line-first                 whole word joined            n 2682: 0.7% vs 0.8 +-0.2
+  all line-first                 first sign only moved back   n 2682: 4.4% vs 4.8 +-0.3
+  flagged, unknown as written    whole word joined            n  580: 0.0% vs 0.0 +-0.1
+  flagged, unknown as written    first sign only moved back   n  580: 5.9% vs 6.0 +-0.7
+  link last sign -> first sign, scribe 1: over the line break -0.001 bits (z -0.1), inside a line, same size +0.142
+  link last sign -> first sign, scribe 2: over the line break +0.017 bits (z 1.6), inside a line, same size +0.245
+  link last sign -> first sign, scribe 3: over the line break +0.005 bits (z 0.4), inside a line, same size +0.222
+JOIN RULE. Can any mix of inside contexts (last sign of the word before) give the line-first signs? best mix by EM; difference left (0 = explained)
+  scribe 1: as is 13.9, best mix 10.6; share of d s y t p: line-first 47%, inside 23%, best mix 22%, highest after any one sign 27%
+  scribe 2: as is 20.5, best mix 14.6; share of d s y t p: line-first 56%, inside 15%, best mix 17%, highest after any one sign 23%
+  scribe 3: as is 33.4, best mix 32.0; share of d s y t p: line-first 64%, inside 7%, best mix 9%, highest after any one sign 10%
+ONCE-ONLY WORDS (paragraph text, scribes 1-3)
+  once-only kinds 4336; of them line-first 485, line-first starting d s y t p 294
+  drop on all 1493 flagged line-first words: once-only kinds fall by 138 (3.2%)
+  same number of drops (1254), same scribe and sign: line-first 112, inside words 77 (range 64-89)
+  once-only line-first d s y t p words: 294, left-over seen elsewhere 60%
+  once-only inside     d s y t p words: 238, left-over seen elsewhere 54%
+  matched on sign and next sign: line-first 55%, inside 60% (n 195)
+DOES THE FORM WITH THE SIGN FOLLOW THE COMMONNESS OF THE PLAIN FORM? rank link between count of x+word and count of plain word inside, over the 150 commonest plain ch/sh/a/o words, within the same first sign
+   C with dys line-first r 0.56 (n 201); inside r 0.66 (n 59)
+   S with dy line-first r 0.57 (n 129); inside r 0.45 (n 16)
+   a with ds line-first r 0.49 (n 380); inside r 0.62 (n 759)
+   o with sdy line-first r 0.04 (n 141); inside r 0.17 (n 139)
+WHICH STORY PREDICTS UNSEEN PAGES? bits per word better than 'an ordinary inside word' (higher = better), and share of words with an added sign in the add story
+  line-first                         first sign liked/disliked +1.001 | first two signs liked/disliked +2.016 | sign added to ordinary word +2.151 | share 39%  ( 1:27 2:42 3:51 )
+  line-first, any of 9 signs         first sign liked/disliked +1.001 | first two signs liked/disliked +2.016 | sign added to ordinary word +2.411 | share 50%  ( 1:42 2:53 3:58 )
+  second word                        first sign liked/disliked +0.048 | first two signs liked/disliked -0.094 | sign added to ordinary word +0.020 | share 2%  ( 1:2 2:2 3:2 )
+  last word                          first sign liked/disliked +0.170 | first two signs liked/disliked +0.184 | sign added to ordinary word +0.049 | share 5%  ( 1:8 2:3 3:5 )
+  paragraph-first, p t k f           first sign liked/disliked +5.003 | first two signs liked/disliked +6.322 | sign added to ordinary word +6.948 | share 80%  ( 1:75 2:82 3:83 )
+######## IT
+CLAIM 1. Difference from inside words, luck off, mean of scribes. 'given first sign' = inside words reweighted to the edge's own first signs
+  F  plain              first  21.8 | second  13.5 | last but one   2.9 | last   2.1 | length   2.4
+  F  given first sign   first  -0.3 | second   6.9 | last but one   2.5 | last   1.9 | length   0.8
+  F  given first two    first  -0.2 | second   0.9 | last but one   1.6 | last   1.6 | length   0.9
+  S  plain              first   2.0 | second   1.9 | last but one   0.9 | last   0.4 | length   0.4
+  S  given first sign   first  -0.4 | second   0.6 | last but one   0.7 | last   0.3 | length   0.2
+  S  given first two    first  -0.3 | second  -0.3 | last but one   0.4 | last   0.3 | length   0.2
+  T1 plain              first  62.7 | second  29.6 | last but one   4.4 | last   1.8 | length   9.9
+  T1 given first sign   first  -1.1 | second  11.2 | last but one   6.9 | last   4.2 | length  12.5
+  T1 given first two    first   0.3 | second   2.4 | last but one   7.2 | last   4.6 | length  12.6
+PROFILE of the words left after dropping d s y t p, against inside words that start with the same sign; control = inside words with the same drop (no selection on known/unknown)
+  all flagged          line-first first two signs  10.5 | first three  14.6 | last two   4.6 | length   1.1 | whole word (100 commonest, rest pooled)   7.3
+  all flagged          control    first two signs   7.0 | first three  11.7 | last two   1.8 | length   2.2 | whole word (100 commonest, rest pooled)   3.4
+  unknown as written   line-first first two signs   9.1 | first three  19.0 | last two   5.0 | length   2.6 | whole word (100 commonest, rest pooled)  10.9
+  unknown as written   control    first two signs   8.1 | first three  20.5 | last two   6.0 | length   1.5 | whole word (100 commonest, rest pooled)  11.7
+LINE-FIRST WORDS NOT FLAGGED, unknown as written, first sign dropped, by sign (matched on sign)
+  o                                                    n  127/  363  edge   0-> 50%  control   0-> 26%  extra gain +24.3 [+13,+34]
+  q                                                    n   52/  249  edge   0-> 29%  control   0-> 31%  extra gain  -1.8 [-15,+12]
+  k                                                    n    5/   84  edge   0-> 60%  control   0-> 48%  extra gain +12.1 [-20,+55]
+  C                                                    n   21/  309  edge   0-> 67%  control   0-> 34%  extra gain +33.1 [+7,+53]
+  S                                                    n   30/  146  edge   0-> 70%  control   0-> 39%  extra gain +30.8 [+11,+51]
+  T                                                    n    1/    1  edge   0->100%  control   0->  0%  extra gain +100.0 [+0,+100]
+  K                                                    n    0/    0  edge   0->  0%  control   0->  0%  extra gain  +0.0 [+0,+0]
+  l                                                    n   16/  118  edge   0-> 69%  control   0-> 68%  extra gain  +0.3 [-25,+29]
+  r                                                    n    9/   34  edge   0-> 56%  control   0-> 63%  extra gain  -7.3 [-42,+44]
+  a                                                    n    4/   56  edge   0-> 25%  control   0-> 49%  extra gain -23.9 [-59,+34]
+CLAIM 5. Added sign against next sign
+  line-first, unknown as written, known after    scribe 1 n  135  0.329 bits, shuffled 0.148, z   5.3
+  line-first, unknown as written, known after    scribe 2 n  132  0.530 bits, shuffled 0.247, z   8.1
+  line-first, unknown as written, known after    scribe 3 n  128  0.467 bits, shuffled 0.158, z   9.2
+  inside, same                                   scribe 1 n   88  0.671 bits, shuffled 0.399, z   4.4
+  inside, same                                   scribe 2 n   84  0.648 bits, shuffled 0.462, z   3.1
+  inside, same                                   scribe 3 n   43  0.971 bits, shuffled 0.679, z   2.9
+  line-first, all flagged                        scribe 1 n  437  0.548 bits, shuffled 0.062, z  41.0
+  line-first, all flagged                        scribe 2 n  529  0.711 bits, shuffled 0.066, z  55.1
+  line-first, all flagged                        scribe 3 n  533  0.586 bits, shuffled 0.060, z  49.7
+  inside, all flagged                            scribe 1 n  824  0.772 bits, shuffled 0.038, z 100.5
+  inside, all flagged                            scribe 2 n  732  0.885 bits, shuffled 0.056, z  96.4
+  inside, all flagged                            scribe 3 n  379  1.003 bits, shuffled 0.089, z  60.3
+  paragraph-first p t k f, unknown/known after   scribe 1 n   71  0.304 bits, shuffled 0.167, z   2.8
+  paragraph-first p t k f, unknown/known after   scribe 2 n   75  0.170 bits, shuffled 0.108, z   1.5
+  paragraph-first p t k f, unknown/known after   scribe 3 n  128  0.173 bits, shuffled 0.068, z   3.9
+  table (line-first, unknown as written, known after; row = next sign)
+    C d  47 s  10 y  70 t   8 p   5    inside, all: d  38 s  17 y  21 t  55 p  16
+    S d  35 s   7 y  37 t   7 p   1    inside, all: d  16 s   4 y   6 t   8 p   3
+    a d   4 s   6 y   9 t   3 p   5    inside, all: d 705 s 117 y   0 t  56 p   1
+    o d   6 s  49 y  10 t  25 p  13    inside, all: d 128 s  61 y   3 t  30 p   4
+    e d   0 s   0 y   1 t   2 p   0    inside, all: d  12 s   2 y   1 t  69 p   1
+    k d   0 s   0 y   9 t   0 p   0    inside, all: d   6 s   7 y 211 t   0 p   0
+    l d   1 s   0 y   1 t   0 p   0    inside, all: d   8 s   2 y   5 t   0 p   0
+    T d   0 s   0 y   0 t   0 p   0    inside, all: d   0 s   1 y   1 t   0 p   0
+    K d   0 s   0 y   2 t   0 p   0    inside, all: d   0 s   0 y   1 t   0 p   0
+    q d   0 s   1 y   0 t   0 p   0    inside, all: d   0 s   0 y   3 t   0 p   0
+    d d   1 s   0 y   5 t   2 p   0    inside, all: d   2 s   1 y  12 t   1 p   0
+    y d   4 s   1 y   0 t   0 p   0    inside, all: d 102 s  10 y   0 t   9 p   0
+BROKEN WORDS? last word of the line before + first word (same paragraph), known inside other sheets; chance = previous line's last word taken from other lines of the same scribe
+  all line-first                 whole word joined            n 2730: 0.6% vs 0.7 +-0.2
+  all line-first                 first sign only moved back   n 2730: 5.0% vs 5.3 +-0.3
+  flagged, unknown as written    whole word joined            n  564: 0.0% vs 0.0 +-0.1
+  flagged, unknown as written    first sign only moved back   n  564: 7.4% vs 7.5 +-0.7
+  link last sign -> first sign, scribe 1: over the line break -0.007 bits (z -0.7), inside a line, same size +0.130
+  link last sign -> first sign, scribe 2: over the line break +0.013 bits (z 1.4), inside a line, same size +0.241
+  link last sign -> first sign, scribe 3: over the line break -0.003 bits (z -0.3), inside a line, same size +0.195
+JOIN RULE. Can any mix of inside contexts (last sign of the word before) give the line-first signs? best mix by EM; difference left (0 = explained)
+  scribe 1: as is 13.4, best mix 8.5; share of d s y t p: line-first 46%, inside 23%, best mix 24%, highest after any one sign 27%
+  scribe 2: as is 19.8, best mix 14.0; share of d s y t p: line-first 55%, inside 15%, best mix 18%, highest after any one sign 23%
+  scribe 3: as is 33.2, best mix 29.9; share of d s y t p: line-first 64%, inside 8%, best mix 10%, highest after any one sign 11%
+ONCE-ONLY WORDS (paragraph text, scribes 1-3)
+  once-only kinds 4342; of them line-first 486, line-first starting d s y t p 283
+  drop on all 1499 flagged line-first words: once-only kinds fall by 105 (2.4%)
+  same number of drops (1263), same scribe and sign: line-first 87, inside words 80 (range 64-93)
+  once-only line-first d s y t p words: 283, left-over seen elsewhere 57%
+  once-only inside     d s y t p words: 245, left-over seen elsewhere 59%
+  matched on sign and next sign: line-first 53%, inside 64% (n 214)
+DOES THE FORM WITH THE SIGN FOLLOW THE COMMONNESS OF THE PLAIN FORM? rank link between count of x+word and count of plain word inside, over the 150 commonest plain ch/sh/a/o words, within the same first sign
+   C with dys line-first r 0.53 (n 210); inside r 0.68 (n 65)
+   S with dy line-first r 0.57 (n 135); inside r 0.52 (n 18)
+   a with ds line-first r 0.46 (n 361); inside r 0.65 (n 770)
+   o with sdy line-first r 0.03 (n 161); inside r 0.06 (n 153)
+WHICH STORY PREDICTS UNSEEN PAGES? bits per word better than 'an ordinary inside word' (higher = better), and share of words with an added sign in the add story
+  line-first                         first sign liked/disliked +0.963 | first two signs liked/disliked +1.980 | sign added to ordinary word +2.092 | share 38%  ( 1:26 2:40 3:51 )
+  line-first, any of 9 signs         first sign liked/disliked +0.963 | first two signs liked/disliked +1.980 | sign added to ordinary word +2.387 | share 50%  ( 1:41 2:51 3:58 )
+  second word                        first sign liked/disliked +0.057 | first two signs liked/disliked -0.105 | sign added to ordinary word +0.011 | share 2%  ( 1:2 2:3 3:2 )
+  last word                          first sign liked/disliked +0.179 | first two signs liked/disliked +0.177 | sign added to ordinary word +0.063 | share 5%  ( 1:7 2:3 3:5 )
+  paragraph-first, p t k f           first sign liked/disliked +4.892 | first two signs liked/disliked +5.912 | sign added to ordinary word +6.616 | share 78%  ( 1:71 2:80 3:82 )

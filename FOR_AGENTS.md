@@ -63,6 +63,20 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Lead:** favourite words of single star pages, such as *okedy* on f108r and *lkeedy* on f111r.
 - **Files:** [subject/SECTIONS_FINDINGS.md](subject/SECTIONS_FINDINGS.md)
 
+### A9. Line-first words: the odd part is the front, but "a sign was added" is not shown
+- **Not new as a pattern:** detachable first signs, odd line starts and extra signs there were described before us by Grove and Stolfi, Tiltman, Timm, Emma May Smith and Denis Reiss (2026), among others. What we add is the check on the explanation.
+- **Evidence:** of line-first words not known from mid-line on other sheets, 71% become known when the first sign is dropped, against 56% for fair controls (+14 points, range +7 to +23; +13 in the IT reading). Fakes that only *prefer* such words give +13; fakes with signs really added give +20.
+- **Use:** do not strip line-first signs and call the result the original text. Any claim that signs were added needs a "preferred words" fake beside it.
+- **Also tried:** does the bare word run high on the same page? Not settled, slight lean to "preferred" ([pagetest](pagetest/FINDINGS.md), not attacked).
+- **Limits:** paragraph openers and line ends gave no gain over controls, but those controls are thin.
+- **Files:** [undo](undo/FINDINGS.md), [the attack](undo/attack/REPORT.md)
+
+### A10. Matching word neighbours in one even stretch at a time finds nothing
+- **Evidence:** the star list (about 9,900 words) and the bathing pages (about 7,000) were each matched to 19 guide texts. The main score put 22 of 23 and 21 of 23 hidden real books above the made-up-text cut; the Voynich stayed below it in every run.
+- **Use:** speaks against a word-for-word book with steady spelling in the tested languages. Even stretches did no better than random pages.
+- **Limits:** practice missed one of three marks under the final rules, so there is no formal verdict. About 4 in 10 matched words were wrong even in real books, and heavily respelled or abbreviated books can be missed.
+- **Files:** [stretches](stretches/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

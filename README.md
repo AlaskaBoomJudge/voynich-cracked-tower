@@ -29,6 +29,8 @@ The house rules: practise a test on texts with a known answer before trying it o
 | Voynich endings do not behave like the endings of ordinary Latin. Latin with its words cut short stays possible | attacked, holds with limits ([middles](middles/INFLECTION_FINDINGS.md)) |
 | Taken one section at a time, common words show no tie to the rarer words beside them, as they do in real books. Plant pages do not change vocabulary from plant to plant the way most real herbals do | attacked, holds with limits ([sections](subject/SECTIONS_FINDINGS.md)) |
 | Strict letter tables, name rearranging and wheels turned in fixed order are unlikely; so are clean Hebrew- or Greek-style numbers. Looser versions stay open | attacked, holds with limits ([kabbalah](kabbalah/FINDINGS.md)) |
+| The first word of a line differs from mid-line words mostly in its first two signs. Many look like an ordinary word with *d, s, y, t, p* (or *o*) in front. Whether a sign was added or such words were preferred is open | attacked, holds with limits ([undo](undo/FINDINGS.md)). The pattern itself was reported before us |
+| Matching word neighbours against 19 guide texts found nothing in the two longest even stretches (star list, bathing). A loosely spelled or abbreviated book could be missed | attacked, holds with limits ([stretches](stretches/FINDINGS.md)) |
 | Voynich words fill most of the possible start and end combinations (87 to 94%), real books 43 to 62% | not attacked ([cube](cube/FINDINGS.md)) |
 | The Voynich has two to seven times more one-off words that look perfectly valid than the real books tried | not attacked ([benford](benford/FINDINGS.md)) |
 | Styles A and B pair up by wiring alone about as well as two books in one language | not attacked ([parts](parts/FINDINGS.md)) |

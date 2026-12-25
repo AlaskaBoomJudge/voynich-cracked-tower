@@ -1,0 +1,177 @@
+
+######## star
+  control shuffled     n  6 wagree max 0.31 mean 0.29  halves max 3.49 mean 2.49  agree max 0.32 mean 0.29  unseen max -41.00 mean -46.72  wfit max 63.10 mean 59.60
+  control join+place   n 14 wagree max 0.34 mean 0.30  halves max 4.31 mean 2.53  agree max 0.30 mean 0.29  unseen max -30.11 mean -42.06  wfit max 68.27 mean 63.62
+  control copy-change  n  9 wagree max 0.36 mean 0.32  halves max 4.92 mean 2.47  agree max 0.32 mean 0.30  unseen max -18.70 mean -34.27  wfit max 93.63 mean 74.61
+  THE CUT {'wagree': 0.36, 'halves': 4.92, 'agree': 0.32, 'unseen': -18.7, 'wfit': 93.63} texts 29 guides {19}
+  star|latin_michael_scot_liber_introductorius                       own   192  best 0.53 Latin star*  right 11/61, sure 9/21  | best possible same-tongue 19/60 Latin medieval
+  star|latin_bacon_secretum_secretorum                               own   283  best 0.85 Latin star*  right 17/72, sure 13/58  | best possible same-tongue 26/66 Latin medieval
+  star|latin_herbarium_egerton747                                    own   211  best 0.76 Latin medieval*  right 36/58, sure 28/40  | best possible same-tongue 36/58 Latin medieval
+  star|latin_aegidius_corboliensis_medicaminum                       own   111  best 0.35 Latin bath*  right 2/50, sure 1/2  | best possible same-tongue 5/52 Latin all
+  star|classic_celsus                                                own    86  best 0.53 Latin all*  right 31/77, sure 17/20  | best possible same-tongue 31/77 Latin all
+  star|classic_livy                                                  own    36  best 0.41 Latin all*  right 18/68, sure 7/11  | best possible same-tongue 18/68 Latin all
+  star|classic_jerome                                                own    58  best 0.56 Latin all*  right 26/75, sure 14/19  | best possible same-tongue 26/75 Latin all
+  star|castilian_libros_saber_astronomia                             own  1239  best 0.43 Finnish Bible  | best possible same-tongue 2/29 Spanish Bible
+  star|castilian_lapidario_alfonso_x                                 own   489  best 0.57 Castilian star*  right 31/68, sure 22/28  | best possible same-tongue 34/70 Castilian all
+  star|castilian_lilio_medicina_gordonio                             own   317  best 0.91 Castilian all*  right 38/64, sure 36/84  | best possible same-tongue 38/64 Castilian all
+  star|castilian_sevillana_medicina                                  own   264  best 1.00 Castilian all*  right 52/70, sure 52/100  | best possible same-tongue 52/70 Castilian all
+  star|castilian_compendio_medicina_gomez_salamanca                  own   418  best 0.70 Castilian all*  right 44/65, sure 32/40  | best possible same-tongue 44/65 Castilian all
+  star|italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento    own   165  best 0.55 Italian*  right 28/69, sure 14/23  | best possible same-tongue 28/69 Italian
+  star|italianmed_ricettario_galante_sec16                           own   377  best 0.61 Italian*  right 40/64, sure 13/22  | best possible same-tongue 40/64 Italian
+  star|italianmed_spezi_due_trattati_uccelli                         own   248  best 0.68 Italian*  right 45/69, sure 26/36  | best possible same-tongue 45/69 Italian
+  star|german_F116                                                   own   260  best 0.95 German medieval*  right 31/61, sure 29/87  | best possible same-tongue 31/61 German medieval
+  star|german_F137                                                   own   153  best 0.72 German medieval*  right 37/75, sure 27/44  | best possible same-tongue 37/75 German medieval
+  star|german_F112                                                   own   162  best 0.90 German medieval*  right 34/68, sure 29/79  | best possible same-tongue 34/68 German medieval
+  star|german_F065                                                   own   142  best 0.76 German medieval*  right 20/65, sure 18/57  | best possible same-tongue 14/40 German Bible
+  star|gospel_Italian                                                own   211  best 1.00 Italian Bible*  right 66/89, sure 66/100  | best possible same-tongue 66/89 Italian Bible
+  star|gospel_English                                                own   289  best 1.00 English Bible*  right 86/95, sure 86/100  | best possible same-tongue 86/95 English Bible
+  star|gospel_Turkish                                                own   264  best 0.59 Turkish Bible*  right 41/83, sure 34/38  | best possible same-tongue 41/83 Turkish Bible
+  star|gospel_Hebrew                                                 own   250  best 0.43 Finnish Bible  | best possible same-tongue 22/74 Hebrew Bible
+  star|messy_vienna4135                                              own    63  best 0.38 German Bible  | best possible same-tongue 5/37 Latin star
+  star|french_412                                                    own   184  best 0.46 Spanish Bible
+  star|dutch_herne                                                   own   113  best 0.55 German medieval
+  MARK 1 above cut 22 of 23 (need half) | MARK 2 right-language guide 20 of 22 (need 80%) | MARK 3 agreed words right 572 of 1007 (need 60%)
+  READING LEVEL .65: 12 texts reach it, 10 of them right language and 40%+ right (need 80%)
+    beside it, halves: above cut 22 of 23, best guide in right language 18
+    beside it, agree: above cut 23 of 23, best guide in right language 20
+    beside it, unseen: above cut 23 of 23, best guide in right language 22
+    beside it, wfit: above cut 23 of 23, best guide in right language 21
+    over 74 same-tongue tries: correlation of score with share right 0.86
+  HARD 2 spellings: above cut 5 of 7, reading level 2; score [0.48, 0.55, 0.34, 0.35, 0.72, 0.53, 0.74]; share right [0.16, 0.16, 0.03, 0.02, 0.26, 0.15, 0.22]
+  HARD 3 spellings: above cut 6 of 7, reading level 0; score [0.48, 0.5, 0.33, 0.51, 0.44, 0.47, 0.5]; share right [0.05, 0.06, 0.03, 0.02, 0.16, 0.12, 0.14]
+  HARD abbreviated: above cut 5 of 7, reading level 3; score [0.46, 0.93, 0.33, 0.34, 0.82, 0.48, 1.0]; share right [0.29, 0.78, 0.14, 0.03, 0.75, 0.42, 0.54]
+  star|ZL|VOYNICH                                                    own    24  best 0.33 Turkish Bible | {'wagree': (0.33, 'Turkish Bible'), 'halves': (2.21, 'Latin bath'), 'agree': (0.3, 'Spanish Bible'), 'unseen': (-29.74, 'Latin bath'), 'wfit': (83.49, 'Turkish Bible')} above cut {'wagree': False, 'halves': False, 'agree': False, 'unseen': False, 'wfit': False}
+  star|IT|VOYNICH                                                    own    18  best 0.34 Latin bath | {'wagree': (0.34, 'Latin bath'), 'halves': (3.19, 'Castilian star'), 'agree': (0.3, 'Turkish Bible'), 'unseen': (-33.11, 'Latin bath'), 'wfit': (74.74, 'Hebrew Bible')} above cut {'wagree': False, 'halves': False, 'agree': False, 'unseen': False, 'wfit': False}
+  MIX ZL wagree: stretch 0.33, mixes [0.31, 0.31, 0.31, 0.32, 0.35], above 4 of 5
+  MIX ZL halves: stretch 2.21, mixes [1.44, 1.8, 2.9, 3.72, 5.69], above 2 of 5
+  MIX ZL agree: stretch 0.30, mixes [0.29, 0.3, 0.3, 0.32, 0.32], above 1 of 5
+  MIX ZL unseen: stretch -29.74, mixes [-35.81, -27.63, -24.99, -21.11, -11.72], above 1 of 5
+  MIX ZL wfit: stretch 83.49, mixes [80.28, 93.12, 95.52, 96.68, 98.28], above 1 of 5
+  MIX ZL own: stretch 23.80, mixes [21.6, 22.0, 23.5, 30.3, 31.6], above 3 of 5
+  MIX IT wagree: stretch 0.34, mixes [0.32, 0.32, 0.33, 0.34, 0.34], above 3 of 5
+  MIX IT halves: stretch 3.19, mixes [1.76, 2.74, 2.84, 3.45, 4.93], above 3 of 5
+  MIX IT agree: stretch 0.30, mixes [0.29, 0.29, 0.3, 0.3, 0.31], above 2 of 5
+  MIX IT unseen: stretch -33.11, mixes [-34.04, -32.12, -32.01, -29.12, -29.05], above 1 of 5
+  MIX IT wfit: stretch 74.74, mixes [76.07, 88.64, 90.71, 101.07, 101.93], above 0 of 5
+  MIX IT own: stretch 18.20, mixes [17.1, 22.4, 27.0, 27.6, 29.2], above 1 of 5
+
+######## bath
+  control shuffled     n  6 wagree max 0.31 mean 0.30  halves max 2.53 mean 1.63  agree max 0.29 mean 0.28  unseen max -33.94 mean -40.15  wfit max 45.20 mean 43.71
+  control join+place   n 14 wagree max 0.33 mean 0.30  halves max 4.26 mean 2.79  agree max 0.32 mean 0.29  unseen max -28.28 mean -36.23  wfit max 50.66 mean 47.94
+  control copy-change  n 15 wagree max 0.39 mean 0.31  halves max 4.54 mean 2.78  agree max 0.35 mean 0.30  unseen max -27.56 mean -44.67  wfit max 134.67 mean 97.44
+  THE CUT {'wagree': 0.39, 'halves': 4.54, 'agree': 0.35, 'unseen': -27.56, 'wfit': 134.67} texts 35 guides {19}
+  bath|latin_michael_scot_liber_introductorius                       own   185  best 0.53 Latin bath*  right 13/53, sure 4/12  | best possible same-tongue 18/58 Latin medieval
+  bath|latin_bacon_secretum_secretorum                               own   147  best 0.73 Latin star*  right 22/68, sure 16/39  | best possible same-tongue 22/68 Latin star
+  bath|latin_herbarium_egerton747                                    own   173  best 0.81 Latin bath*  right 33/63, sure 29/57  | best possible same-tongue 31/57 Latin medieval
+  bath|latin_aegidius_corboliensis_medicaminum                       own    87  best 0.38 Latin all*  right 1/55, sure 1/1  | best possible same-tongue 7/55 Latin medieval
+  bath|classic_celsus                                                own    66  best 0.47 Latin all*  right 36/77, sure 10/10  | best possible same-tongue 36/77 Latin all
+  bath|classic_livy                                                  own    22  best 0.42 Latin all*  right 15/69, sure 6/7  | best possible same-tongue 15/69 Latin all
+  bath|classic_jerome                                                own    42  best 0.49 Latin all*  right 17/68, sure 10/14  | best possible same-tongue 17/68 Latin all
+  bath|castilian_libros_saber_astronomia                             own  1285  best 0.41 Hungarian Bible  | best possible same-tongue 3/48 Castilian star
+  bath|castilian_lapidario_alfonso_x                                 own   377  best 0.90 Castilian all*  right 45/68, sure 43/72  | best possible same-tongue 45/68 Castilian all
+  bath|castilian_lilio_medicina_gordonio                             own   314  best 0.90 Castilian all*  right 37/66, sure 34/66  | best possible same-tongue 37/66 Castilian all
+  bath|castilian_sevillana_medicina                                  own   167  best 0.93 Castilian all*  right 58/75, sure 52/86  | best possible same-tongue 58/75 Castilian all
+  bath|castilian_compendio_medicina_gomez_salamanca                  own   350  best 0.79 Castilian all*  right 42/66, sure 31/49  | best possible same-tongue 42/66 Castilian all
+  bath|italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento    own   135  best 0.49 German medieval  | best possible same-tongue 36/70 Italian
+  bath|italianmed_ricettario_galante_sec16                           own   316  best 0.45 German medieval  | best possible same-tongue 30/65 Italian
+  bath|italianmed_spezi_due_trattati_uccelli                         own   186  best 0.48 Italian*  right 35/70, sure 13/16  | best possible same-tongue 35/70 Italian
+  bath|german_F116                                                   own   280  best 0.58 German medieval*  right 26/61, sure 15/23  | best possible same-tongue 26/61 German medieval
+  bath|german_F137                                                   own   144  best 0.56 German Bible*  right 23/54, sure 9/14  | best possible same-tongue 23/54 German Bible
+  bath|german_F112                                                   own   167  best 0.81 German medieval*  right 26/62, sure 25/75  | best possible same-tongue 26/62 German medieval
+  bath|german_F065                                                   own   118  best 0.68 German medieval*  right 18/65, sure 15/43  | best possible same-tongue 13/41 German Bible
+  bath|gospel_Italian                                                own   176  best 0.93 Italian Bible*  right 60/87, sure 58/88  | best possible same-tongue 60/87 Italian Bible
+  bath|gospel_English                                                own   254  best 1.00 English Bible*  right 85/93, sure 85/100  | best possible same-tongue 85/93 English Bible
+  bath|gospel_Turkish                                                own   214  best 0.38 German medieval  | best possible same-tongue 21/81 Turkish Bible
+  bath|gospel_Hebrew                                                 own   208  best 0.46 Hebrew Bible*  right 21/70, sure 9/12  | best possible same-tongue 21/70 Hebrew Bible
+  bath|messy_vienna4135                                              own    55  best 0.52 Latin medieval*  right 3/33, sure 2/12  | best possible same-tongue 5/32 Latin bath
+  bath|french_412                                                    own   155  best 0.36 Italian
+  bath|dutch_herne                                                   own   103  best 0.44 Italian Bible
+  MARK 1 above cut 21 of 23 (need half) | MARK 2 right-language guide 18 of 21 (need 80%) | MARK 3 agreed words right 464 of 783 (need 60%)
+  READING LEVEL .65: 10 texts reach it, 8 of them right language and 40%+ right (need 80%)
+    beside it, halves: above cut 22 of 23, best guide in right language 19
+    beside it, agree: above cut 21 of 23, best guide in right language 17
+    beside it, unseen: above cut 22 of 23, best guide in right language 19
+    beside it, wfit: above cut 23 of 23, best guide in right language 19
+    over 74 same-tongue tries: correlation of score with share right 0.85
+  HARD 2 spellings: above cut 6 of 7, reading level 1; score [0.4, 0.5, 0.33, 0.4, 0.73, 0.46, 0.48]; share right [0.07, 0.26, 0.03, 0.02, 0.35, 0.18, 0.09]
+  HARD 3 spellings: above cut 2 of 7, reading level 0; score [0.34, 0.45, 0.33, 0.62, 0.34, 0.35, 0.32]; share right [0.08, 0.07, 0.0, 0.02, 0.11, 0.04, 0.12]
+  HARD abbreviated: above cut 5 of 7, reading level 2; score [0.45, 0.75, 0.34, 0.39, 0.95, 0.47, 0.55]; share right [0.3, 0.57, 0.03, 0.0, 0.67, 0.21, 0.47]
+  bath|ZL|VOYNICH                                                    own     5  best 0.33 Hungarian Bible | {'wagree': (0.33, 'Hungarian Bible'), 'halves': (4.88, 'Hungarian Bible'), 'agree': (0.32, 'Hungarian Bible'), 'unseen': (-36.24, 'Latin bath'), 'wfit': (53.55, 'Hebrew Bible')} above cut {'wagree': False, 'halves': True, 'agree': False, 'unseen': False, 'wfit': False}
+  bath|IT|VOYNICH                                                    own     6  best 0.31 Hungarian Bible | {'wagree': (0.31, 'Hungarian Bible'), 'halves': (1.6, 'Latin medieval'), 'agree': (0.31, 'Italian Bible'), 'unseen': (-35.77, 'Latin bath'), 'wfit': (52.53, 'Hebrew Bible')} above cut {'wagree': False, 'halves': False, 'agree': False, 'unseen': False, 'wfit': False}
+  MIX ZL wagree: stretch 0.33, mixes [0.3, 0.3, 0.3, 0.32, 0.33], above 4 of 5
+  MIX ZL halves: stretch 4.88, mixes [2.04, 2.1, 2.53, 2.95, 3.22], above 5 of 5
+  MIX ZL agree: stretch 0.32, mixes [0.29, 0.3, 0.3, 0.32, 0.33], above 3 of 5
+  MIX ZL unseen: stretch -36.24, mixes [-40.22, -39.95, -38.52, -38.43, -19.9], above 4 of 5
+  MIX ZL wfit: stretch 53.55, mixes [100.16, 114.54, 117.21, 123.57, 127.53], above 0 of 5
+  MIX ZL own: stretch 5.30, mixes [16.3, 16.9, 17.6, 24.5, 28.3], above 0 of 5
+  MIX IT wagree: stretch 0.31, mixes [0.3, 0.31, 0.32, 0.33, 0.34], above 2 of 5
+  MIX IT halves: stretch 1.60, mixes [1.59, 2.31, 2.63, 2.67, 2.98], above 1 of 5
+  MIX IT agree: stretch 0.31, mixes [0.3, 0.3, 0.3, 0.31, 0.31], above 4 of 5
+  MIX IT unseen: stretch -35.77, mixes [-48.46, -41.61, -39.68, -34.66, -29.54], above 3 of 5
+  MIX IT wfit: stretch 52.53, mixes [97.9, 104.36, 113.69, 124.26, 124.67], above 0 of 5
+  MIX IT own: stretch 6.50, mixes [6.5, 19.7, 21.2, 22.2, 25.5], above 0 of 5
+
+######## size ladder (one full-size guide in the same language)
+  clean          4000 words: share right [0.26, 0.12, 0.17, 0.73, 0.37, 0.53] mean 0.36  score [0.41, 0.41, 0.39, 0.88, 0.42, 0.72]  own [73, 14, 32, 232, 347, 105]
+  clean          7000 words: share right [0.29, 0.2, 0.28, 0.46, 0.53, 0.73] mean 0.41  score [0.45, 0.34, 0.4, 0.53, 0.7, 1.0]  own [171, 23, 41, 379, 314, 169]
+  clean         10000 words: share right [0.45, 0.18, 0.35, 0.73, 0.58, 0.8] mean 0.51  score [0.47, 0.39, 0.58, 0.68, 0.94, 1.0]  own [212, 36, 58, 485, 316, 265]
+  clean         15000 words: share right [0.12, 0.43, 0.39, 0.51, 0.8, 0.81] mean 0.51  score [0.46, 0.55, 0.51, 0.67, 0.99, 0.93]  own [315, 45, 90, 584, 348, 265]
+  clean         20000 words: share right [0.2, 0.39, 0.46, 0.55, 0.8, 0.87] mean 0.54  score [0.35, 0.54, 0.61, 0.67, 0.87, 0.98]  own [369, 57, 109, 627, 364, 306]
+  clean         40000 words: share right [0.31, 0.61, 0.57, 0.41, 0.85, 0.81] mean 0.59  score [0.46, 0.61, 0.75, 0.68, 0.93, 0.96]  own [512, 95, 171, 806, 405, 442]
+  clean         80000 words: share right [0.24, 0.68, 0.76, 0.59, 0.81, 0.89] mean 0.66  score [0.46, 0.85, 0.88, 0.6, 0.94, 0.98]  own [668, 143, 179, 1004, 461, 440]
+  2 spellings    4000 words: share right [0.08, 0.03, 0.08, 0.22, 0.17, 0.16] mean 0.12  score [0.38, 0.28, 0.3, 0.37, 0.5, 0.44]  own [35, 8, 12, 94, 207, 36]
+  2 spellings    7000 words: share right [0.19, 0.09, 0.09, 0.22, 0.21, 0.33] mean 0.19  score [0.45, 0.33, 0.31, 0.65, 0.44, 0.61]  own [87, 9, 11, 179, 190, 74]
+  2 spellings   10000 words: share right [0.19, 0.05, 0.1, 0.3, 0.27, 0.26] mean 0.20  score [0.4, 0.34, 0.38, 0.48, 0.58, 0.5]  own [112, 13, 21, 254, 190, 129]
+  2 spellings   15000 words: share right [0.13, 0.04, 0.19, 0.26, 0.32, 0.39] mean 0.22  score [0.37, 0.3, 0.42, 0.51, 0.4, 0.72]  own [171, 16, 36, 337, 204, 127]
+  2 spellings   20000 words: share right [0.18, 0.13, 0.16, 0.28, 0.41, 0.39] mean 0.26  score [0.4, 0.33, 0.39, 0.53, 0.62, 0.75]  own [204, 25, 44, 376, 217, 159]
+  2 spellings   40000 words: share right [0.19, 0.18, 0.26, 0.21, 0.41, 0.39] mean 0.27  score [0.53, 0.5, 0.51, 0.62, 0.59, 0.63]  own [303, 43, 98, 569, 258, 282]
+  2 spellings   80000 words: share right [0.15, 0.24, 0.31, 0.24, 0.42, 0.42] mean 0.30  score [0.49, 0.43, 0.84, 0.56, 0.75, 0.73]  own [431, 72, 100, 795, 316, 301]
+  abbreviated    4000 words: share right [0.11, 0.13, 0.06, 0.79, 0.28, 0.51] mean 0.31  score [0.49, 0.32, 0.3, 0.96, 0.33, 0.9]  own [50, 6, 14, 155, 258, 69]
+  abbreviated    7000 words: share right [0.14, 0.15, 0.33, 0.77, 0.29, 0.7] mean 0.40  score [0.35, 0.29, 0.44, 0.89, 0.48, 0.93]  own [101, 9, 23, 268, 246, 116]
+  abbreviated   10000 words: share right [0.31, 0.03, 0.28, 0.41, 0.67, 0.73] mean 0.41  score [0.42, 0.27, 0.44, 0.71, 0.8, 0.88]  own [126, 14, 35, 348, 244, 198]
+  abbreviated   15000 words: share right [0.38, 0.24, 0.38, 0.49, 0.7, 0.76] mean 0.49  score [0.4, 0.32, 0.49, 0.92, 0.8, 1.0]  own [201, 19, 49, 427, 261, 203]
+  abbreviated   20000 words: share right [0.4, 0.17, 0.33, 0.48, 0.78, 0.82] mean 0.50  score [0.44, 0.34, 0.52, 0.9, 0.76, 0.83]  own [233, 24, 63, 455, 274, 235]
+  abbreviated   40000 words: share right [0.34, 0.08, 0.57, 0.47, 0.73, 0.75] mean 0.49  score [0.45, 0.3, 0.5, 0.88, 0.95, 0.82]  own [303, 35, 106, 623, 295, 339]
+  abbreviated   80000 words: share right [0.15, 0.22, 0.61, 0.37, 0.81, 0.88] mean 0.51  score [0.39, 0.33, 0.81, 0.7, 1.0, 0.99]  own [400, 61, 96, 802, 341, 336]
+
+######## one book against five books mixed
+  star|five books mixed Latin 0                                      own   105  best 0.60 Latin medieval*  right 25/65, sure 17/32  | best possible same-tongue 25/65 Latin medieval halves 17
+  star|one book latin_michael_scot_liber_introductorius              own   192  best 0.32 Latin medieval*  right 3/50, sure 1/2  | best possible same-tongue 4/61 Latin all halves 4
+  star|five books mixed Latin 1                                      own   106  best 0.85 Latin medieval*  right 32/62, sure 26/67  | best possible same-tongue 32/62 Latin medieval halves 7
+  star|one book latin_herbarium_egerton747                           own   211  best 0.71 Latin medieval*  right 20/66, sure 11/38  | best possible same-tongue 20/66 Latin medieval halves 10
+  star|five books mixed Latin 2                                      own   106  best 0.83 Latin medieval*  right 26/71, sure 21/62  | best possible same-tongue 26/71 Latin medieval halves 23
+  star|one book latin_bacon_secretum_secretorum                      own   283  best 0.56 Latin medieval*  right 5/48, sure 1/9  | best possible same-tongue 8/61 Latin all halves 20
+  star|five books mixed Latin 3                                      own    98  best 0.64 Latin medieval*  right 26/73, sure 15/32  | best possible same-tongue 26/73 Latin medieval halves 15
+  star|one book latin_torrella_imaginibus_astrologicis               own   116  best 0.51 Latin all*  right 18/53, sure 6/8  | best possible same-tongue 18/53 Latin all halves 8
+  star|five books mixed Latin 4                                      own    93  best 0.67 Latin medieval*  right 19/65, sure 15/43  | best possible same-tongue 19/65 Latin medieval halves 8
+  star|one book latin_platearius_practica                            own   250  best 0.50 Latin medieval*  right 16/56, sure 8/11  | best possible same-tongue 16/56 Latin medieval halves 9
+  bath|five books mixed Latin 0                                      own   100  best 0.70 Latin medieval*  right 13/64, sure 7/34  | best possible same-tongue 19/67 Latin all halves 9
+  bath|one book latin_michael_scot_liber_introductorius              own   185  best 0.35 Latin medieval*  right 5/50, sure 2/3  | best possible same-tongue 6/58 Latin all halves 3
+  bath|five books mixed Latin 1                                      own    93  best 0.50 Latin all*  right 21/67, sure 6/12  | best possible same-tongue 21/67 Latin all halves 11
+  bath|one book latin_herbarium_egerton747                           own   173  best 0.54 Latin all*  right 7/47, sure 5/16  | best possible same-tongue 18/64 Latin medieval halves 5
+  bath|five books mixed Latin 2                                      own    98  best 0.70 Latin medieval*  right 20/64, sure 15/45  | best possible same-tongue 20/64 Latin medieval halves 9
+  bath|one book latin_bacon_secretum_secretorum                      own   147  best 0.38 Latin all*  right 9/56, sure 3/3  | best possible same-tongue 9/56 Latin all halves 12
+  bath|five books mixed Latin 3                                      own    84  best 0.55 Latin medieval*  right 20/66, sure 7/16  | best possible same-tongue 22/63 Latin all halves 6
+  bath|one book latin_torrella_imaginibus_astrologicis               own   112  best 0.45 Latin all*  right 19/58, sure 8/8  | best possible same-tongue 19/58 Latin all halves 9
+  bath|five books mixed Latin 4                                      own    65  best 0.61 Latin medieval*  right 8/63, sure 5/22  | best possible same-tongue 15/69 Latin all halves 4
+  bath|one book latin_platearius_practica                            own   269  best 0.48 Latin medieval*  right 7/51, sure 5/17  | best possible same-tongue 7/51 Latin medieval halves 5
+  star|five books mixed Castilian 0                                  own   322  best 0.93 Castilian all*  right 53/74, sure 46/76  | best possible same-tongue 53/74 Castilian all halves 41
+  star|one book castilian_libros_saber_astronomia                    own  1239  best 0.30 Castilian all*  right 0/41, sure 0/0  | best possible same-tongue 0/41 Castilian all halves 7
+  star|five books mixed Castilian 1                                  own   388  best 0.90 Castilian all*  right 52/71, sure 47/76  | best possible same-tongue 52/71 Castilian all halves 52
+  star|one book castilian_lapidario_alfonso_x                        own   489  best 0.50 Castilian all*  right 20/62, sure 13/14  | best possible same-tongue 20/62 Castilian all halves 20
+  star|five books mixed Castilian 2                                  own   333  best 0.86 Castilian all*  right 54/75, sure 46/65  | best possible same-tongue 54/75 Castilian all halves 41
+  star|one book castilian_sevillana_medicina                         own   264  best 0.64 Castilian all*  right 53/68, sure 35/45  | best possible same-tongue 53/68 Castilian all halves 40
+  star|five books mixed Castilian 3                                  own   308  best 0.91 Castilian all*  right 53/74, sure 50/87  | best possible same-tongue 53/74 Castilian all halves 46
+  star|one book castilian_chirino_espejo_menor_dano_medicina         own   192  best 0.96 Castilian all*  right 44/63, sure 42/90  | best possible same-tongue 44/63 Castilian all halves 40
+  star|five books mixed Castilian 4                                  own   399  best 0.79 Castilian all*  right 50/71, sure 38/53  | best possible same-tongue 50/71 Castilian all halves 48
+  star|one book castilian_medicina_tratados_menores                  own   337  best 0.99 Castilian all*  right 54/72, sure 54/97  | best possible same-tongue 54/72 Castilian all halves 35
+  bath|five books mixed Castilian 0                                  own   342  best 0.73 Castilian all*  right 41/72, sure 31/49  | best possible same-tongue 41/72 Castilian all halves 30
+  bath|one book castilian_libros_saber_astronomia                    own  1285  best 0.30 Castilian star*  right 3/42, sure 0/0  | best possible same-tongue 3/42 Castilian star halves 0
+  bath|five books mixed Castilian 1                                  own   235  best 0.95 Castilian all*  right 46/65, sure 44/85  | best possible same-tongue 46/65 Castilian all halves 31
+  bath|one book castilian_lapidario_alfonso_x                        own   377  best 0.67 Castilian all*  right 29/60, sure 20/28  | best possible same-tongue 29/60 Castilian all halves 31
+  bath|five books mixed Castilian 2                                  own   344  best 0.81 Castilian all*  right 48/68, sure 35/51  | best possible same-tongue 48/68 Castilian all halves 21
+  bath|one book castilian_sevillana_medicina                         own   167  best 0.89 Castilian all*  right 53/71, sure 46/85  | best possible same-tongue 53/71 Castilian all halves 37
+  bath|five books mixed Castilian 3                                  own   238  best 0.76 Castilian all*  right 38/66, sure 33/63  | best possible same-tongue 38/66 Castilian all halves 29
+  bath|one book castilian_chirino_espejo_menor_dano_medicina         own   173  best 1.00 Castilian all*  right 42/63, sure 42/100  | best possible same-tongue 42/63 Castilian all halves 34
+  bath|five books mixed Castilian 4                                  own   305  best 0.91 Castilian all*  right 53/73, sure 46/69  | best possible same-tongue 53/73 Castilian all halves 31
+  bath|one book castilian_medicina_tratados_menores                  own   314  best 0.80 Castilian all*  right 47/67, sure 34/57  | best possible same-tongue 47/67 Castilian all halves 35

@@ -73,6 +73,13 @@ These are suggested tests, all still open. The first would give the most useful 
 
 ## Return log
 
+### 2026-12-24, late (Opus 5.6)
+- **undo/** (attacked): line-first words are odd at the front, but added v preferred cannot be told apart. The first report claimed too much; see its box. **plain/** (costume-free text) is therefore only one possible cleaned text.
+- **pagetest/** (not attacked): page test of added v preferred; not settled, slight lean to preferred.
+- **stretches/** (attacked): neighbour matching on the star list and bathing pages; nothing found.
+- Quick, unattacked and not published: path/ (no clock or ring; line and paragraph edges nested), branch/ (bits per word), common/ (common, uncommon and once-only words), openers/ (page openers are not titles or keys as far as tested), sound/.
+- Still running when this was written: cycle/ (calendar or ring), choice/ (what decides the line-first sign).
+
 **Opus 5.6 — append here when handing back.** Keep a short entry even if the test failed.
 
 ### 2026-12-24, fifteenth entry (newest, read this first) · Claude Opus 5.6

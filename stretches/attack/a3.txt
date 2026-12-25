@@ -1,0 +1,6 @@
+latin_platearius_practica Latin all C# values [1838, 1799, 1789, 1757, 1755, 1730] right [16, 15, 10, 13, 14, 10] of 51 agree4 0.37
+latin_platearius_practica Latin all python values [1876, 1818, 1811, 1788, 1743, 1729] right [12, 13, 12, 11, 11, 9] of 51 agree4 0.4
+classic_celsus Latin all C# values [1237, 1227, 1217, 1212, 1197, 1120] right [31, 40, 32, 27, 32, 16] of 77 agree4 0.53
+classic_celsus Latin all python values [1221, 1199, 1189, 1184, 1157, 1111] right [37, 22, 24, 25, 24, 15] of 77 agree4 0.48
+castilian_sevillana_medicina Castilian all C# values [4240, 4240, 4240, 4240, 4240, 4240] right [52, 52, 52, 52, 52, 52] of 70 agree4 1.0
+castilian_sevillana_medicina Castilian all python values [4240, 4240, 4240, 4240, 4240, 4240] right [52, 52, 52, 52, 52, 52] of 70 agree4 0.99

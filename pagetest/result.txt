@@ -1,0 +1,12 @@
+pages 141 line-first words 2388 usable s+X: clean 393 wide 840
+tuning: spelling likeness real -0.243, preferred fakes by b [-0.486 -0.154  0.174  0.533  0.901  1.781] -> b 0.18; plain words' own page lift real -0.666, added fakes by m [-0.384 -0.511 -0.656 -0.74  -0.916 -1.031] -> m 0.42
+X_clean    ADDED -0.695 [-0.863,-0.531] | PREFERRED -0.809 [-0.963,-0.643] | told apart 83%
+X_wide     ADDED -0.770 [-0.875,-0.642] | PREFERRED -0.890 [-1.002,-0.769] | told apart 92%
+sX_own     ADDED -2.677 [-2.775,-2.552] | PREFERRED -2.715 [-2.854,-2.562] | told apart 64%
+plain_own  ADDED -0.662 [-0.799,-0.490] | PREFERRED -0.928 [-1.070,-0.762] | told apart 99%
+words counted: added 430 preferred 387
+REAL {'X_clean': -0.578, 'X_wide': -0.656, 'plain_own': -0.666, 'sX_own': -2.843, 'n': 393.0, 'nw': 840.0}
+mid-line s+X words (wide): X page lift -0.732 n 926
+scribe 1: real -0.411 (n 151) added -0.546 [-0.745,-0.364] preferred -0.730 [-0.972,-0.498]
+scribe 2: real -0.456 (n 127) added -0.690 [-0.953,-0.448] preferred -0.611 [-0.883,-0.352]
+scribe 3: real -0.934 (n 115) added -0.959 [-1.351,-0.578] preferred -1.123 [-1.448,-0.762]

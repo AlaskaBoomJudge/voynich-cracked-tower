@@ -1,0 +1,25 @@
+LINE STARTS 
+  missing (points, inside %): Ce -8.4(9.6) Se -4.1(5.7) ok -3.8(7.5) ot -3.6(6.3) Co -2.7(5.0) ai -2.6(2.6) qo -2.1(17.7) ol -1.6(4.8) lk -1.4(1.6) ke -1.4(1.5) ar -1.2(1.3) al -1.0(1.1) Cd -1.0(1.0) ka -1.0(1.1) 
+  surplus: sa +4.9(0.8) yC +4.8(0.1) so +4.7(0.4) da +4.2(5.3) dC +3.7(0.3) dS +3.1(0.1) yS +2.4(0.0) yk +2.1(1.5) to +2.1(0.2) So +1.8(1.6) yt +1.7(1.2) tC +1.5(0.4) ta +0.9(0.4) oa +0.7(0.1) sC +0.6(0.1) oC +0.6(0.1)
+   d: da +4.2, bare a- -5.0, all other Xa- -0.4, dC +3.7, bare C- -16.2, all other XC- -0.1, dS +3.1, bare S- -3.1, all other XS- +0.6, do +0.5, bare o- -6.6, all other Xo- -3.3
+   s: sa +4.9, bare a- -5.0, all other Xa- -0.4, so +4.7, bare o- -6.6, all other Xo- -3.3, sC +0.6, bare C- -16.2, all other XC- -0.1, sS +0.6, bare S- -3.1, all other XS- +0.6
+   y: yC +4.8, bare C- -16.2, all other XC- -0.1, yS +2.4, bare S- -3.1, all other XS- +0.6, yk +2.1, bare k- -3.0, all other Xk- -6.0, yt +1.7, bare t- +5.1, all other Xt- -4.0, yo +0.5, bare o- -6.6, all other Xo- -3.3, yd +0.4, bare d- +11.2, all other Xd- -1.3
+   t: to +2.1, bare o- -6.6, all other Xo- -3.3, tC +1.5, bare C- -16.2, all other XC- -0.1, ta +0.9, bare a- -5.0, all other Xa- -0.4
+   p: pC +0.5, bare C- -16.2, all other XC- -0.1
+PARAGRAPH STARTS 
+  missing (points, inside %): qo -14.1(17.7) Ce -9.6(9.6) ok -6.6(7.5) ot -5.8(6.3) Se -5.5(5.7) Co -5.0(5.0) ol -4.7(4.8) da -4.5(5.3) ai -2.6(2.6) lk -1.6(1.6) or -1.6(1.7) yk -1.5(1.5) So -1.5(1.6) ar -1.3(1.3) 
+  surplus: po +19.5(0.0) pC +18.0(0.1) tC +6.8(0.4) tS +6.4(0.1) to +5.6(0.2) pS +4.5(0.0) ko +3.7(0.4) pa +3.0(0.0) kC +2.7(0.6) pd +2.0(0.0) py +1.7(0.0) fo +1.7(0.0) fC +1.7(0.1) kS +1.6(0.1) te +1.2(0.5) ta +1.0(0.4)
+   t: tC +6.8, bare C- -19.9, all other XC- -1.2, tS +6.4, bare S- -8.5, all other XS- -0.5, to +5.6, bare o- -19.6, all other Xo- -21.7, te +1.2, bare e- -0.4, all other Xe- -16.3, ta +1.0, bare a- -5.2, all other Xa- -2.0
+   p: po +19.5, bare o- -19.6, all other Xo- -21.7, pC +18.0, bare C- -19.9, all other XC- -1.2, pS +4.5, bare S- -8.5, all other XS- -0.5, pa +3.0, bare a- -5.2, all other Xa- -2.0, pd +2.0, bare d- -6.0, all other Xd- -1.7, py +1.7, bare y- -1.8, all other Xy- -1.4
+   k: ko +3.7, bare o- -19.6, all other Xo- -21.7, kC +2.7, bare C- -19.9, all other XC- -1.2, kS +1.6, bare S- -8.5, all other XS- -0.5
+   f: fo +1.7, bare o- -19.6, all other Xo- -21.7, fC +1.7, bare C- -19.9, all other XC- -1.2, fa +0.4, bare a- -5.2, all other Xa- -2.0
+REST OF PARAGRAPH TOP LINES: signs per 100 words, inside other lines -> top line
+  p: 0.7 -> 12.3;  t: 14.2 -> 16.9;  k: 31.8 -> 23.3;  f: 0.2 -> 4.0;  T: 2.7 -> 1.5;  K: 3.1 -> 1.5;  P: 0.3 -> 2.0;  F: 0.1 -> 0.7;
+  all tall letters 53.0 -> 62.2
+  top-line words with p: real inside words 30% as written, 55% with t instead, 48% with it left out (678)
+  top-line words with p: real inside words 30% as written, 58% with k instead, 48% with it left out (678)
+  top-line words with f: real inside words 12% as written, 52% with k instead, 46% with it left out (220)
+  top-line words with f: real inside words 12% as written, 44% with t instead, 46% with it left out (220)
+  paragraph openers in p-: as written 8%, k instead 23%, t instead 23%, ok instead 21%, qok instead 21%, ot instead 19%, dropped 65% (311)
+  paragraph openers in f-: as written 7%, k instead 18%, t instead 14%, ok instead 21%, qok instead 18%, ot instead 11%, dropped 50% (28)
+  paragraph openers in t-: as written 31%, k instead 34%, t instead 31%, ok instead 34%, qok instead 33%, ot instead 34%, dropped 67% (148)

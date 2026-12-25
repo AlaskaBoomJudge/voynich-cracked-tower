@@ -1,0 +1,72 @@
+cuts {'star': 0.365, 'bath': 0.39}
+star own -99 to 15: 0 of 1 above cut [(14, 0.33, 'classic_livy|abbreviated|abbr')]
+star own 15 to 30: 0 of 2 above cut [(18, 0.34, 'classic_livy|2 spellings|2 sp'), (17, 0.33, 'classic_livy|3 spellings|3 sp')]
+star own 30 to 60: 4 of 4 above cut [(36, 0.41, 'classic_livy|clas'), (58, 0.56, 'classic_jerome|clas'), (56, 0.5, 'latin_herbarium_egerton747|3 spell|3 sp'), (51, 0.47, 'italianmed_crescenzi_libro_sesto_o|3 sp')]
+star own 60 to 120: 8 of 9 above cut 
+star own 120 to 9999: 27 of 29 above cut 
+  controls own -13.8 14.8
+bath own -99 to 15: 0 of 3 above cut [(9, 0.33, 'classic_livy|2 spellings|2 sp'), (10, 0.33, 'classic_livy|3 spellings|3 sp'), (9, 0.34, 'classic_livy|abbreviated|abbr')]
+bath own 15 to 30: 1 of 1 above cut [(22, 0.42, 'classic_livy|clas')]
+bath own 30 to 60: 4 of 6 above cut [(42, 0.49, 'classic_jerome|clas'), (55, 0.52, 'messy_vienna4135|mess'), (51, 0.45, 'latin_herbarium_egerton747|3 spell|3 sp'), (41, 0.34, 'castilian_sevillana_medicina|3 spe|3 sp'), (57, 0.46, 'italianmed_crescenzi_libro_sesto_o|2 sp'), (39, 0.35, 'italianmed_crescenzi_libro_sesto_o|3 sp')]
+bath own 60 to 120: 9 of 12 above cut 
+bath own 120 to 9999: 21 of 23 above cut 
+  controls own -24.2 16.4
+
+agreed words right, by size
+  clean         4000 87 of 157 = 55%; books with 40% right or more 2 of 6; books at 60% 1
+  clean         7000 112 of 180 = 62%; books with 40% right or more 3 of 6; books at 60% 1
+  clean        10000 149 of 262 = 57%; books with 40% right or more 4 of 6; books at 60% 2
+  clean        15000 173 of 287 = 60%; books with 40% right or more 4 of 6; books at 60% 2
+  clean        20000 184 of 268 = 69%; books with 40% right or more 4 of 6; books at 60% 2
+  clean        40000 196 of 291 = 67%; books with 40% right or more 5 of 6; books at 60% 3
+  clean        80000 247 of 365 = 68%; books with 40% right or more 5 of 6; books at 60% 4
+  2 spellings   4000 11 of 22 = 50%; books with 40% right or more 0 of 6; books at 60% 0
+  2 spellings   7000 30 of 70 = 43%; books with 40% right or more 0 of 6; books at 60% 0
+  2 spellings  10000 25 of 54 = 46%; books with 40% right or more 0 of 6; books at 60% 0
+  2 spellings  15000 36 of 66 = 55%; books with 40% right or more 0 of 6; books at 60% 0
+  2 spellings  20000 50 of 95 = 53%; books with 40% right or more 1 of 6; books at 60% 0
+  2 spellings  40000 45 of 90 = 50%; books with 40% right or more 1 of 6; books at 60% 0
+  2 spellings  80000 81 of 165 = 49%; books with 40% right or more 2 of 6; books at 60% 0
+  abbreviated   4000 61 of 154 = 40%; books with 40% right or more 2 of 6; books at 60% 1
+  abbreviated   7000 82 of 179 = 46%; books with 40% right or more 2 of 6; books at 60% 2
+  abbreviated  10000 88 of 205 = 43%; books with 40% right or more 3 of 6; books at 60% 2
+  abbreviated  15000 107 of 256 = 42%; books with 40% right or more 3 of 6; books at 60% 2
+  abbreviated  20000 113 of 235 = 48%; books with 40% right or more 4 of 6; books at 60% 2
+  abbreviated  40000 107 of 249 = 43%; books with 40% right or more 4 of 6; books at 60% 2
+  abbreviated  80000 135 of 306 = 44%; books with 40% right or more 3 of 6; books at 60% 3
+
+mean share right by same-tongue guide; and wrong-tongue guides above the cut
+  star Latin medieval   0.22 over 8 {'michael': 0.32, 'bacon': 0.39, 'herbarium': 0.62, 'aegidius': 0.02, 'celsus': 0.07, 'livy': 0.12, 'jerome': 0.13, 'vienna413': 0.06}
+  star Latin all        0.22 over 8 {'michael': 0.23, 'bacon': 0.17, 'herbarium': 0.22, 'aegidius': 0.1, 'celsus': 0.4, 'livy': 0.26, 'jerome': 0.35, 'vienna413': 0.0}
+  star Latin star       0.15 over 8 {'michael': 0.18, 'bacon': 0.24, 'herbarium': 0.3, 'aegidius': 0.06, 'celsus': 0.1, 'livy': 0.04, 'jerome': 0.11, 'vienna413': 0.14}
+  star Latin bath       0.16 over 8 {'michael': 0.12, 'bacon': 0.19, 'herbarium': 0.59, 'aegidius': 0.04, 'celsus': 0.08, 'livy': 0.04, 'jerome': 0.17, 'vienna413': 0.03}
+  star Latin Bible      0.05 over 8 {'michael': 0.08, 'bacon': 0.11, 'herbarium': 0.04, 'aegidius': 0.0, 'celsus': 0.08, 'livy': 0.05, 'jerome': 0.03, 'vienna413': 0.03}
+  star Castilian all    0.50 over 5 {'libros': 0.02, 'lapidario': 0.49, 'lilio': 0.59, 'sevillana': 0.74, 'compendio': 0.68}
+  star Castilian star   0.32 over 5 {'libros': 0.02, 'lapidario': 0.46, 'lilio': 0.35, 'sevillana': 0.51, 'compendio': 0.27}
+  star Spanish Bible    0.17 over 5 {'libros': 0.07, 'lapidario': 0.22, 'lilio': 0.16, 'sevillana': 0.26, 'compendio': 0.16}
+  star Italian          0.46 over 4 {'crescenzi': 0.41, 'ricettari': 0.62, 'spezi': 0.65, 'Italian': 0.17}
+  star Italian Bible    0.30 over 4 {'crescenzi': 0.24, 'ricettari': 0.06, 'spezi': 0.16, 'Italian': 0.74}
+  star German medieval  0.45 over 4 {'F116': 0.51, 'F137': 0.49, 'F112': 0.5, 'F065': 0.31}
+  star German Bible     0.32 over 4 {'F116': 0.26, 'F137': 0.43, 'F112': 0.25, 'F065': 0.35}
+  some wrong-tongue guide above the cut: 23 of 26
+  best same-tongue guide, share right: median 0.49 ; 40% or more in 15 of 23
+  guide picked without a key, share right: median 0.49
+  bath Latin medieval   0.19 over 8 {'michael': 0.31, 'bacon': 0.25, 'herbarium': 0.54, 'aegidius': 0.13, 'celsus': 0.06, 'livy': 0.08, 'jerome': 0.11, 'vienna413': 0.09}
+  bath Latin all        0.20 over 8 {'michael': 0.11, 'bacon': 0.2, 'herbarium': 0.22, 'aegidius': 0.02, 'celsus': 0.47, 'livy': 0.22, 'jerome': 0.25, 'vienna413': 0.07}
+  bath Latin star       0.15 over 8 {'michael': 0.18, 'bacon': 0.32, 'herbarium': 0.3, 'aegidius': 0.02, 'celsus': 0.07, 'livy': 0.06, 'jerome': 0.08, 'vienna413': 0.15}
+  bath Latin bath       0.18 over 8 {'michael': 0.25, 'bacon': 0.17, 'herbarium': 0.52, 'aegidius': 0.02, 'celsus': 0.13, 'livy': 0.06, 'jerome': 0.15, 'vienna413': 0.16}
+  bath Latin Bible      0.04 over 8 {'michael': 0.02, 'bacon': 0.12, 'herbarium': 0.12, 'aegidius': 0.0, 'celsus': 0.02, 'livy': 0.02, 'jerome': 0.05, 'vienna413': 0.0}
+  bath Castilian all    0.53 over 5 {'libros': 0.0, 'lapidario': 0.66, 'lilio': 0.56, 'sevillana': 0.77, 'compendio': 0.64}
+  bath Castilian star   0.30 over 5 {'libros': 0.06, 'lapidario': 0.63, 'lilio': 0.29, 'sevillana': 0.39, 'compendio': 0.14}
+  bath Spanish Bible    0.12 over 5 {'libros': 0.0, 'lapidario': 0.26, 'lilio': 0.11, 'sevillana': 0.14, 'compendio': 0.11}
+  bath Italian          0.39 over 4 {'crescenzi': 0.51, 'ricettari': 0.46, 'spezi': 0.5, 'Italian': 0.09}
+  bath Italian Bible    0.24 over 4 {'crescenzi': 0.15, 'ricettari': 0.0, 'spezi': 0.11, 'Italian': 0.69}
+  bath German medieval  0.38 over 4 {'F116': 0.43, 'F137': 0.39, 'F112': 0.42, 'F065': 0.28}
+  bath German Bible     0.32 over 4 {'F116': 0.31, 'F137': 0.43, 'F112': 0.23, 'F065': 0.32}
+  some wrong-tongue guide above the cut: 17 of 26
+  best same-tongue guide, share right: median 0.43 ; 40% or more in 14 of 23
+  guide picked without a key, share right: median 0.42
+star Latin five mixed: score 0.72 right 0.38 n 5 | one book: score 0.52 right 0.22 n 5
+star Castilian five mixed: score 0.88 right 0.72 n 5 | one book: score 0.68 right 0.51 n 5
+bath Latin five mixed: score 0.61 right 0.25 n 5 | one book: score 0.44 right 0.17 n 5
+bath Castilian five mixed: score 0.83 right 0.66 n 5 | one book: score 0.73 right 0.53 n 5

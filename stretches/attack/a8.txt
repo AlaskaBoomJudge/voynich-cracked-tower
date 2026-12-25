@@ -1,0 +1,10 @@
+star best guide among stored controls: [('Latin Bible', 4), ('German medieval', 3), ('Korean Bible', 3), ('Latin bath', 3), ('Hebrew Bible', 2), ('Castilian star', 2)]
+bath best guide among stored controls: [('German medieval', 5), ('Italian', 4), ('Latin star', 3), ('Latin Bible', 3), ('English Bible', 3), ('Spanish Bible', 3)]
+VOYNICH ZL 8 runs of 6: [0.32 0.32 0.28 0.37 0.32 0.3  0.28 0.31] mean 0.312 best 8 of 48 agree 0.203
+VOYNICH IT 8 runs of 6: [0.3  0.33 0.33 0.28 0.31 0.33 0.34 0.31] mean 0.316 best 8 of 48 agree 0.201
+VOYNICH mean of 8 runs: [np.float64(0.312), np.float64(0.316)] | best 8 of 48: [0.201, 0.203]
+shuffled mean of 8 runs: [np.float64(0.263), np.float64(0.263), np.float64(0.264), np.float64(0.265)] | best 8 of 48: [0.141, 0.141, 0.142, 0.17]
+join+place mean of 8 runs: [np.float64(0.26), np.float64(0.262), np.float64(0.263), np.float64(0.265), np.float64(0.265), np.float64(0.266), np.float64(0.266), np.float64(0.266), np.float64(0.267), np.float64(0.267), np.float64(0.268), np.float64(0.269), np.float64(0.269), np.float64(0.269), np.float64(0.271), np.float64(0.272), np.float64(0.272), np.float64(0.279), np.float64(0.282), np.float64(0.293)] | best 8 of 48: [0.129, 0.131, 0.133, 0.134, 0.134, 0.14, 0.14, 0.144, 0.145, 0.146, 0.147, 0.149, 0.15, 0.152, 0.161, 0.161, 0.164, 0.164, 0.17, 0.247]
+copy-change mean of 8 runs: [np.float64(0.262), np.float64(0.263), np.float64(0.265), np.float64(0.267), np.float64(0.267), np.float64(0.27), np.float64(0.275), np.float64(0.276), np.float64(0.277), np.float64(0.278), np.float64(0.279), np.float64(0.281), np.float64(0.284), np.float64(0.286), np.float64(0.298)] | best 8 of 48: [0.135, 0.138, 0.138, 0.138, 0.14, 0.141, 0.142, 0.145, 0.149, 0.155, 0.166, 0.175, 0.175, 0.194, 0.2]
+page mix mean of 8 runs: [np.float64(0.268), np.float64(0.269), np.float64(0.276), np.float64(0.278), np.float64(0.279), np.float64(0.282), np.float64(0.284), np.float64(0.291), np.float64(0.293), np.float64(0.306)] | best 8 of 48: [0.138, 0.141, 0.142, 0.146, 0.149, 0.15, 0.15, 0.165, 0.169, 0.207]
+common words given the same Hungarian word in ZL and IT: 1 of 95

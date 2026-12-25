@@ -1,0 +1,20 @@
+star cut 4.92 | mark 1 22 23 | mark 2 18 22 | mark 3 378 496
+   without gospels 250 354 0.71
+   2 spellings 4 7 [3.7, 5.9, 4.8, 2.1, 8.7, 9.0, 7.0]
+   3 spellings 5 7 [6.2, 6.8, 1.8, 11.7, 5.5, 0.7, 9.1]
+   abbreviated 5 7 [6.8, 17.1, 2.4, 0.7, 26.6, 8.6, 23.8]
+   star|ZL|VOYNICH [(2.21, 'Latin bath', 3), (1.62, 'English Bible', 2), (1.62, 'Turkish Bible', 2)]
+   star|IT|VOYNICH [(3.19, 'Castilian star', 4), (1.14, 'Hebrew Bible', 2), (0.8, 'Finnish Bible', 1)]
+   messy_vienna4135 7.3 Latin star
+   french_412 9.4 German Bible
+   dutch_herne 11.6 German Bible
+bath cut 4.54 | mark 1 22 23 | mark 2 19 22 | mark 3 274 384
+   without gospels 186 289 0.64
+   2 spellings 4 7 [8.3, 4.5, 1.2, 2.5, 12.8, 6.0, 4.8]
+   3 spellings 3 7 [4.8, 4.7, -0.1, 6.1, 2.1, 1.0, 3.7]
+   abbreviated 5 7 [8.6, 19.2, 1.6, 15.0, 13.0, 2.6, 19.2]
+   bath|ZL|VOYNICH [(4.88, 'Hungarian Bible', 6), (4.44, 'English Bible', 5), (2.31, 'Latin all', 3)]
+   bath|IT|VOYNICH [(1.6, 'Latin medieval', 2), (1.55, 'Latin bath', 2), (1.45, 'Korean Bible', 2)]
+   messy_vienna4135 5.2 Hebrew Bible
+   french_412 5.8 Castilian all
+   dutch_herne 8.3 English Bible

@@ -1,0 +1,12 @@
+star wagree cut 0.36 {'2 spellings': ('5/7', [(0.34, 'livy')]), '3 spellings': ('6/7', [(0.33, 'livy')]), 'abbreviated': ('5/7', [(0.33, 'livy')])}
+star halves cut 4.92 {'2 spellings': ('5/7', [(5.0, 'livy')]), '3 spellings': ('5/7', [(2.0, 'livy')]), 'abbreviated': ('5/7', [(2.0, 'livy')])}
+star agree cut 0.32 {'2 spellings': ('6/7', [(0.32, 'livy')]), '3 spellings': ('6/7', [(0.31, 'livy')]), 'abbreviated': ('6/7', [(0.32, 'livy')])}
+star unseen cut -18.7 {'2 spellings': ('6/7', [(-62.0, 'livy')]), '3 spellings': ('5/7', [(-34.0, 'livy')]), 'abbreviated': ('6/7', [(-35.0, 'livy')])}
+star wfit cut 93.63 {'2 spellings': ('7/7', [(234.0, 'michael'), (292.0, 'herbari'), (319.0, 'livy'), (406.0, 'libros'), (230.0, 'sevilla'), (224.0, 'crescen'), (208.0, 'F116')]), '3 spellings': ('7/7', [(240.0, 'michael'), (280.0, 'herbari'), (388.0, 'livy'), (339.0, 'libros'), (164.0, 'sevilla'), (211.0, 'crescen'), (186.0, 'F116')]), 'abbreviated': ('7/7', [(154.0, 'michael'), (239.0, 'herbari'), (131.0, 'livy'), (514.0, 'libros'), (243.0, 'sevilla'), (198.0, 'crescen'), (234.0, 'F116')])}
+  exam wfit lowest: [(152, 'dutch_herne'), (203, 'german_F065'), (207, 'messy_vienna4135'), (216, 'german_F137'), (224, 'german_F112')]
+bath wagree cut 0.39 {'2 spellings': ('6/7', [(0.33, 'livy')]), '3 spellings': ('2/7', [(0.33, 'livy')]), 'abbreviated': ('5/7', [(0.34, 'livy')])}
+bath halves cut 4.54 {'2 spellings': ('4/7', [(1.0, 'livy')]), '3 spellings': ('3/7', [(-0.0, 'livy')]), 'abbreviated': ('5/7', [(2.0, 'livy')])}
+bath agree cut 0.35 {'2 spellings': ('5/7', [(0.32, 'livy')]), '3 spellings': ('5/7', [(0.32, 'livy')]), 'abbreviated': ('6/7', [(0.31, 'livy')])}
+bath unseen cut -27.56 {'2 spellings': ('6/7', [(-44.0, 'livy')]), '3 spellings': ('4/7', [(-66.0, 'livy')]), 'abbreviated': ('6/7', [(-52.0, 'livy')])}
+bath wfit cut 134.67 {'2 spellings': ('7/7', [(266.0, 'michael'), (306.0, 'herbari'), (376.0, 'livy'), (449.0, 'libros'), (232.0, 'sevilla'), (236.0, 'crescen'), (233.0, 'F116')]), '3 spellings': ('7/7', [(281.0, 'michael'), (304.0, 'herbari'), (476.0, 'livy'), (396.0, 'libros'), (188.0, 'sevilla'), (236.0, 'crescen'), (201.0, 'F116')]), 'abbreviated': ('7/7', [(168.0, 'michael'), (240.0, 'herbari'), (176.0, 'livy'), (514.0, 'libros'), (222.0, 'sevilla'), (198.0, 'crescen'), (243.0, 'F116')])}
+  exam wfit lowest: [(180, 'dutch_herne'), (222, 'german_F137'), (238, 'german_F065'), (241, 'german_F112'), (252, 'messy_vienna4135')]

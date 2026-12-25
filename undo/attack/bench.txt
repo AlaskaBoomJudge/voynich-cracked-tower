@@ -1,0 +1,22 @@
+#### ZL known inside on other sheets: left-over words, against inside words with the same scribe, first sign and length (95% range by sheets)
+  line-first, d s y t p        n 1429  as written  62%  left-over  90%  ordinary  91%  difference  -0.7 [-2,+1]
+    before ch/sh               n  509  as written  39%  left-over  91%  ordinary  90%  difference  +0.6 [-1,+3]
+    before a                   n  446  as written  89%  left-over  96%  ordinary  95%  difference  +1.4 [-0,+3]
+    before o                   n  260  as written  55%  left-over  89%  ordinary  93%  difference  -4.2 [-9,-1]
+  paragraph-first, p t k f     n  541  as written  17%  left-over  63%  ordinary  80%  difference -17.0 [-21,-14]
+  inside, d s y t p            n 1674  as written  82%  left-over  91%  ordinary  92%  difference  -0.6 [-2,+1]
+  inside, p t k f              n  609  as written  80%  left-over  85%  ordinary  88%  difference  -2.5 [-6,+1]
+  length: paragraph-first 5.72, after the drop 4.75, inside 4.48, line-first 4.86
+  SHARE of line-first words with an added sign: (a) surplus of d s y t p over inside [ (line-first - inside)/(100 - inside) ]; (b) unknown as written, known after; (c) all d s y t p words whose left-over is known; (d) add story fitted, d s y t p; (e) same with o
+    (a) 46% [41,50] (b) 15% [14,17] (c) 48% [45,50] (d) 39% (e) 46%
+#### IT known inside on other sheets: left-over words, against inside words with the same scribe, first sign and length (95% range by sheets)
+  line-first, d s y t p        n 1433  as written  64%  left-over  90%  ordinary  90%  difference  +0.3 [-1,+2]
+    before ch/sh               n  520  as written  46%  left-over  90%  ordinary  89%  difference  +0.6 [-2,+3]
+    before a                   n  422  as written  90%  left-over  95%  ordinary  93%  difference  +1.4 [-0,+3]
+    before o                   n  288  as written  57%  left-over  92%  ordinary  93%  difference  -0.5 [-4,+3]
+  paragraph-first, p t k f     n  559  as written  16%  left-over  65%  ordinary  80%  difference -15.5 [-19,-12]
+  inside, d s y t p            n 1696  as written  81%  left-over  92%  ordinary  91%  difference  +0.9 [-1,+2]
+  inside, p t k f              n  536  as written  77%  left-over  89%  ordinary  88%  difference  +1.4 [-2,+5]
+  length: paragraph-first 5.61, after the drop 4.67, inside 4.50, line-first 4.86
+  SHARE of line-first words with an added sign: (a) surplus of d s y t p over inside [ (line-first - inside)/(100 - inside) ]; (b) unknown as written, known after; (c) all d s y t p words whose left-over is known; (d) add story fitted, d s y t p; (e) same with o
+    (a) 46% [39,51] (b) 14% [13,16] (c) 48% [44,51] (d) 38% (e) 45%
