@@ -1,0 +1,38 @@
+
+ZL. Among words made of [one sign +] ch/sh...: share with y d s t o p in front; which one (percent); 95% range over pages
+  line start (ordinary)    n   920   67.8% [64, 72] scribes 1:60 2:76 3:73  | of 624: y 37 d 34 s 7 t 12 o 7 p 3 | before ch / sh: y 161/69 d 124/91 s 24/17 t 62/13 o 29/13 p 20/1
+  paragraph start          n   249   99.2% [98, 100] scribes 1:99 2:98 3:100 | of 247: y 2 d 1 s 0 t 37 o 0 p 60 | before ch / sh: y 3/1 d 1/1 s 0/0 t 49/42 o 1/0 p 120/29
+  second word              n  1268    3.7% [3, 5] scribes 1:4 2:4 3:3     | of 47: y 17 d 23 s 4 t 38 o 9 p 9 | before ch / sh: y 7/1 d 8/3 s 2/0 t 15/3 o 3/1 p 4/0
+  inside, 3rd word on      n  4678    4.4% [4, 5] scribes 1:8 2:4 3:2     | of 207: y 8 d 28 s 7 t 40 o 6 p 11 | before ch / sh: y 12/4 d 43/14 s 14/1 t 73/10 o 12/1 p 20/3
+  after a drawing gap      n   178   24.2% [17, 32] scribes 1:23 2:30 3:0   | of 43: y 16 d 65 s 16 t 0 o 2 p 0 | before ch / sh: y 6/1 d 23/5 s 4/3 t 0/0 o 1/0 p 0/0
+  before a drawing gap     n   100    7.0% [2, 14] scribes 1:9 2:0 3:0     | of 7: y 0 d 29 s 0 t 43 o 14 p 14 | before ch / sh: y 0/0 d 1/1 s 0/0 t 2/1 o 1/0 p 1/0
+  last word                n   590    6.3% [4, 8] scribes 1:11 2:4 3:2    | of 37: y 14 d 32 s 8 t 24 o 11 p 11 | before ch / sh: y 5/0 d 11/1 s 3/0 t 9/0 o 4/0 p 4/0
+  labels                   n    29   20.7% [8, 39] scribes 1:12 2:75 3:nan | of 6: y 0 d 67 s 0 t 17 o 17 p 0 | before ch / sh: y 0/0 d 3/1 s 0/0 t 0/1 o 0/1 p 0/0
+  rings and rays           n    60   23.3% [20, 38] scribes 1:38 2:21 3:nan | of 14: y 0 d 21 s 14 t 21 o 14 p 29 | before ch / sh: y 0/0 d 2/1 s 2/0 t 3/0 o 2/0 p 4/0
+  Is the mix of signs elsewhere foretold by the line-start mix? bits per sign: own shares / line-start table(sign given ch or sh) / inside table / even odds
+    second word                47 signs: own 2.26 line-start 2.62 inside 2.34 even 2.58
+    after a drawing gap        43 signs: own 1.42 line-start 2.03 inside 2.58 even 2.58
+    labels too few 6
+    rings and rays             14 signs: own 2.32 line-start 3.31 inside 2.61 even 2.58
+    last word                  37 signs: own 2.40 line-start 2.64 inside 2.50 even 2.58
+    paragraph start           247 signs: own 1.16 line-start 4.22 inside 2.55 even 2.58
+    line start (ordinary)     624 signs: own 2.11 line-start 2.08 inside 2.72 even 2.58
+
+IT. Among words made of [one sign +] ch/sh...: share with y d s t o p in front; which one (percent); 95% range over pages
+  line start (ordinary)    n   933   68.7% [65, 72] scribes 1:60 2:76 3:75  | of 641: y 39 d 34 s 6 t 11 o 7 p 2 | before ch / sh: y 176/74 d 122/93 s 26/15 t 60/13 o 30/16 p 15/1
+  paragraph start          n   259   97.7% [95, 100] scribes 1:96 2:98 3:98  | of 253: y 2 d 1 s 0 t 36 o 0 p 61 | before ch / sh: y 3/1 d 1/1 s 0/0 t 50/41 o 1/0 p 126/29
+  second word              n  1258    4.2% [3, 5] scribes 1:5 2:4 3:3     | of 53: y 19 d 25 s 6 t 38 o 6 p 8 | before ch / sh: y 9/1 d 9/4 s 3/0 t 16/4 o 2/1 p 4/0
+  inside, 3rd word on      n  4602    4.6% [4, 6] scribes 1:8 2:4 3:2     | of 213: y 12 d 28 s 8 t 36 o 6 p 10 | before ch / sh: y 19/6 d 44/15 s 17/1 t 70/7 o 12/1 p 18/3
+  after a drawing gap      n   182   23.6% [17, 31] scribes 1:22 2:35 3:0   | of 43: y 19 d 63 s 19 t 0 o 0 p 0 | before ch / sh: y 7/1 d 22/5 s 5/3 t 0/0 o 0/0 p 0/0
+  before a drawing gap     n   105    5.7% [1, 11] scribes 1:6 2:4 3:0     | of 6: y 0 d 33 s 17 t 33 o 17 p 0 | before ch / sh: y 0/0 d 1/1 s 1/0 t 1/1 o 1/0 p 0/0
+  last word                n   574    7.0% [5, 9] scribes 1:13 2:4 3:2    | of 40: y 12 d 28 s 12 t 28 o 10 p 10 | before ch / sh: y 5/0 d 10/1 s 5/0 t 11/0 o 4/0 p 4/0
+  labels                   n    27   18.5% [6, 37] scribes 1:9 2:75 3:nan  | of 5: y 0 d 80 s 0 t 20 o 0 p 0 | before ch / sh: y 0/0 d 3/1 s 0/0 t 0/1 o 0/0 p 0/0
+  rings and rays           n    59   20.3% [17, 33] scribes 1:17 2:21 3:nan | of 12: y 0 d 8 s 17 t 25 o 17 p 33 | before ch / sh: y 0/0 d 1/0 s 2/0 t 3/0 o 2/0 p 4/0
+  Is the mix of signs elsewhere foretold by the line-start mix? bits per sign: own shares / line-start table(sign given ch or sh) / inside table / even odds
+    second word                53 signs: own 2.23 line-start 2.61 inside 2.29 even 2.58
+    after a drawing gap        43 signs: own 1.37 line-start 2.05 inside 2.48 even 2.58
+    labels too few 5
+    rings and rays             12 signs: own 2.24 line-start 3.77 inside 2.83 even 2.58
+    last word                  40 signs: own 2.44 line-start 2.79 inside 2.46 even 2.58
+    paragraph start           253 signs: own 1.15 line-start 4.47 inside 2.75 even 2.58
+    line start (ordinary)     641 signs: own 2.07 line-start 2.04 inside 2.53 even 2.58

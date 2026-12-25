@@ -1,0 +1,38 @@
+
+ZL, plain habit books: centre 200, line 100 books; bits per line real 1.269 fakes 1.279; per sign 1.594 / 1.585; signs 1368.0 / 1374
+  5% line 4.74; real largest |z| 6.61 p 0.020; without echo 2.32 p 0.624; top: ALL: echo total +6.6; SIGNS: echo total +3.6; SIGNS: echo largest +2.4; SIGNS: learner 4 +2.3; SIGNS halves: longest repeat +2.3; ALL halves: beat +2.3
+  M1_0.1                     found  90% of 20, without echo  85%; signs/bits carried 136, median |z| 6.7, bits/sign 1.78, mostly SIGNS halves: echo total
+  M1_0.25                    found 100% of 20, without echo 100%; signs/bits carried 347, median |z| 18.4, bits/sign 1.97, mostly SIGNS halves: echo total
+  M1_0.5                     found 100% of 20, without echo 100%; signs/bits carried 708, median |z| 26.2, bits/sign 2.27, mostly SIGNS halves: echo total
+  M1_1                       found 100% of 20, without echo 100%; signs/bits carried 1370, median |z| 23.1, bits/sign 2.43, mostly SIGNS: learner 1
+  M1scatter_0.25             found 100% of 20, without echo 100%; signs/bits carried 347, median |z| 10.5, bits/sign 2.01, mostly SIGNS: learner 1
+  M1scatter_0.5              found 100% of 20, without echo 100%; signs/bits carried 678, median |z| 16.9, bits/sign 2.27, mostly SIGNS: learner 1
+  M1page_1                   found 100% of 20, without echo 100%; signs/bits carried 1365, median |z| 22.5, bits/sign 2.47, mostly SIGNS: learner 1
+  M2_0.1                     found  85% of 20, without echo  90%; signs/bits carried 143, median |z| 8.1, bits/sign 1.78, mostly SIGNS halves: echo total
+  M2_0.25                    found 100% of 20, without echo 100%; signs/bits carried 344, median |z| 19.7, bits/sign 1.98, mostly SIGNS halves: echo total
+  M2_1                       found 100% of 20, without echo 100%; signs/bits carried 1368, median |z| 34.9, bits/sign 2.45, mostly SIGNS: beat
+  CLASS_0.25                 found  40% of 20, without echo  40%; signs/bits carried 338, median |z| 4.4, bits/sign 1.76, mostly SIGNS halves: echo total
+  CLASS_1                    found 100% of 20, without echo 100%; signs/bits carried 1363, median |z| 9.1, bits/sign 2.06, mostly SIGNS: learner 1
+  WHETHER_0.25               found 100% of 20, without echo 100%; signs/bits carried 773, median |z| 13.7, bits/sign 1.65, mostly ALL halves: echo total
+  WHETHER_1                  found 100% of 20, without echo 100%; signs/bits carried 3094, median |z| 22.5, bits/sign 1.80, mostly ALL: learner 1
+  theirs A_0.1               found  92% of 25, without echo  92%; signs/bits carried 135, median |z| 10.2, bits/sign 1.80, mostly SIGNS halves: echo total
+  theirs A1_0.1              found  88% of 25, without echo  88%; signs/bits carried 130, median |z| 9.8, bits/sign 1.76, mostly SIGNS halves: echo total
+  theirs B_1                 found   0% of 25, without echo   4%; signs/bits carried 1382, median |z| 2.8, bits/sign 1.59, mostly SIGNS halves: blocks of 3, best minus rest
+
+ZL, page favourites tuned on bits AND echo: centre 75, line 75 books; bits per line real 1.269 fakes 1.261; per sign 1.594 / 1.558; signs 1368.0 / 1372
+  5% line 4.96; real largest |z| 3.01 p 0.487; without echo 3.01 p 0.461; top: SIGNS: learner 4 +3.0; SIGNS halves: longest repeat +2.2; ALL halves: beat +2.2; ALL: repeats of 5 -1.8; SIGNS: learner 3 +1.6; ALL: blocks of 5, best minus rest +1.5
+  TM1_0.1                    found  85% of 20, without echo  80%; signs/bits carried 136, median |z| 7.4, bits/sign 1.74, mostly SIGNS halves: echo total
+  TM1_0.25                   found 100% of 20, without echo 100%; signs/bits carried 352, median |z| 26.7, bits/sign 1.97, mostly SIGNS halves: echo total
+  TM1_1                      found 100% of 20, without echo 100%; signs/bits carried 1356, median |z| 25.0, bits/sign 2.40, mostly SIGNS: learner 1
+  TM1page_1                  found 100% of 20, without echo 100%; signs/bits carried 1365, median |z| 23.9, bits/sign 2.48, mostly SIGNS: learner 1
+  TCLASS_1                   found 100% of 20, without echo 100%; signs/bits carried 1350, median |z| 10.2, bits/sign 2.07, mostly SIGNS: learner 1
+  TWHETHER_1                 found 100% of 20, without echo 100%; signs/bits carried 3094, median |z| 22.9, bits/sign 1.78, mostly ALL: learner 1
+
+  same, halves swapped: centre 75, line 75 books; bits per line real 1.269 fakes 1.261; per sign 1.594 / 1.558; signs 1368.0 / 1372
+  5% line 4.35; real largest |z| 2.40 p 0.553; without echo 2.40 p 0.513; top: SIGNS: learner 4 +2.4; SIGNS halves: longest repeat +2.2; ALL halves: beat +2.0; SIGNS: blocks of 3, best minus rest +1.6; ALL: repeats of 5 -1.5; ALL: blocks of 5, best minus rest +1.5
+
+IT, same: centre 40, line 40 books; bits per line real 1.278 fakes 1.267; per sign 1.642 / 1.601; signs 1349.0 / 1352
+  5% line 4.27; real largest |z| 2.85 p 0.415; without echo 2.85 p 0.390; top: ALL halves: longest repeat +2.8; SIGNS: learner 4 +2.1; SIGNS halves: drift +1.9; SIGNS: beat +1.3; ALL halves: learner 3 +1.3; ALL halves: blocks of 2, best start +1.3
+
+  swapped: centre 40, line 40 books; bits per line real 1.278 fakes 1.267; per sign 1.642 / 1.601; signs 1349.0 / 1352
+  5% line 4.89; real largest |z| 2.51 p 0.683; without echo 2.51 p 0.610; top: SIGNS: learner 4 +2.5; ALL halves: longest repeat +2.2; SIGNS halves: drift +1.8; ALL: drift +1.4; SIGNS: blocks of 3, best start -1.4; SIGNS: learner 3 +1.2

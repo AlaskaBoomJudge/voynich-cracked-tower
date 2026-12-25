@@ -1,0 +1,30 @@
+
+ZL rule clean: 920 lines, 624 signs
+  scribe 123 WHETHER n 920 start 0.911; left with all +0.687 [+0.642, +0.735], with crossings 0.662; saved: rest +0.173 [+0.112, +0.235]; above +0.061 [+0.033, +0.086]; page +0.029 [+0.008, +0.049]; scribe +0.012 [-0.009, +0.033]; rest+above+page+scribe +0.224 [+0.175, +0.271]
+     inside-line vocabulary alone saves -0.001 [-0.004, +0.001] ; rest adds on top +0.174 [+0.113, +0.236]
+  scribe 123 WHICH n 624 start 2.140; left with all +1.987 [+1.854, +2.120], with crossings 1.965; saved: rest +0.049 [+0.004, +0.093]; above +0.074 [+0.041, +0.108]; page +0.057 [+0.022, +0.089]; scribe +0.045 [-0.004, +0.090]; rest+above+page+scribe +0.153 [+0.072, +0.229]
+  scribe 1 WHETHER n 406 start 0.984; left with all +0.738 [+0.689, +0.785], with crossings 0.731; saved: rest +0.232 [+0.177, +0.281]; above +0.025 [-0.007, +0.059]; page +0.040 [+0.016, +0.065]; scribe +0.004 [-0.006, +0.013]; rest+above+page+scribe +0.246 [+0.188, +0.297]
+  scribe 1 WHICH n 243 start 2.143; left with all +2.076 [+1.868, +2.318], with crossings 2.069; saved: rest -0.010 [-0.033, +0.012]; above +0.069 [+0.019, +0.118]; page +0.044 [+0.020, +0.065]; scribe +0.006 [-0.013, +0.024]; rest+above+page+scribe +0.067 [+0.020, +0.114]
+  scribe 2 WHETHER n 252 start 0.805; left with all +0.628 [+0.547, +0.721], with crossings 0.578; saved: rest +0.024 [-0.015, +0.061]; above +0.174 [+0.101, +0.242]; page +0.051 [+0.024, +0.082]; scribe -0.009 [-0.026, +0.001]; rest+above+page+scribe +0.177 [+0.109, +0.232]
+  scribe 2 WHICH n 191 start 2.306; left with all +2.188 [+2.030, +2.311], with crossings 2.187; saved: rest +0.098 [+0.048, +0.154]; above +0.006 [-0.026, +0.036]; page +0.025 [+0.007, +0.044]; scribe -0.001 [-0.044, +0.041]; rest+above+page+scribe +0.118 [+0.047, +0.209]
+  scribe 3 WHETHER n 262 start 0.856; left with all +0.713 [+0.655, +0.783], with crossings 0.725; saved: rest +0.083 [+0.035, +0.130]; above +0.034 [+0.000, +0.063]; page +0.004 [-0.005, +0.011]; scribe +0.001 [-0.004, +0.005]; rest+above+page+scribe +0.143 [+0.070, +0.224]
+  scribe 3 WHICH n 190 start 1.921; left with all +1.903 [+1.630, +2.274], with crossings 1.921; saved: rest +0.022 [-0.017, +0.058]; above +0.013 [-0.020, +0.049]; page +0.001 [-0.022, +0.022]; scribe -0.002 [-0.014, +0.008]; rest+above+page+scribe +0.018 [-0.049, +0.082]
+  share with a sign by next two: {'Ce': '88% of 285', 'Co': '60% of 196', 'Se': '76% of 198', 'So': '28% of 148'}
+  scribe 123 same sign as above, signed lines only: 53, shuffled in page 93.8, z -5.9
+  scribe 123 no sign added when q is above: 113, shuffled in page 79.1, z +7.4
+  scribe 1 same sign as above, signed lines only: 13, shuffled in page 28.2, z -4.2
+  scribe 1 no sign added when q is above: 49, shuffled in page 40.5, z +2.5
+  scribe 2 same sign as above, signed lines only: 18, shuffled in page 30.6, z -3.1
+  scribe 2 no sign added when q is above: 46, shuffled in page 28.6, z +6.8
+  scribe 3 same sign as above, signed lines only: 22, shuffled in page 34.7, z -3.1
+  scribe 3 no sign added when q is above: 18, shuffled in page 10.2, z +4.0
+
+ZL rule wide: 3094 lines, 2120 signs
+  scribe 123 WHETHER n 3094 start 0.902; left with all +0.428 [+0.397, +0.466], with crossings 0.404; saved: rest +0.470 [+0.422, +0.515]; above +0.027 [+0.016, +0.038]; page +0.020 [+0.010, +0.031]; scribe +0.015 [+0.001, +0.028]; rest+above+page+scribe +0.474 [+0.422, +0.521]
+  scribe 123 WHICH n 2120 start 2.364; left with all +1.610 [+1.533, +1.686], with crossings 1.629; saved: rest +0.695 [+0.633, +0.751]; above +0.051 [+0.032, +0.072]; page +0.055 [+0.029, +0.086]; scribe +0.028 [-0.013, +0.065]; rest+above+page+scribe +0.754 [+0.687, +0.813]
+
+ZL rule strict: 3094 lines, 1414 signs
+  scribe 123 WHETHER n 3094 start 0.996; left with all +0.525 [+0.488, +0.563], with crossings 0.501; saved: rest +0.473 [+0.438, +0.504]; above +0.003 [-0.001, +0.007]; page +0.003 [-0.001, +0.008]; scribe +0.004 [-0.002, +0.011]; rest+above+page+scribe +0.472 [+0.433, +0.507]
+  scribe 123 WHICH n 1414 start 2.378; left with all +1.686 [+1.602, +1.778], with crossings 1.693; saved: rest +0.627 [+0.552, +0.688]; above +0.042 [+0.018, +0.067]; page +0.067 [+0.035, +0.104]; scribe +0.028 [-0.023, +0.070]; rest+above+page+scribe +0.692 [+0.610, +0.756]
+
+ZL no hidden state: first sign given the rest, 3094 lines: start 3.116, left +1.875 [+1.778, +1.976], total 5802 bits; the rows starting y d s t o p: 1.828 over 2197

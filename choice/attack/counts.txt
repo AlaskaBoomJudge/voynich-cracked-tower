@@ -1,0 +1,20 @@
+
+ ZL ordinary readable lines 3094 sheets 46
+  scribe 123: clean 920 with sign 624 = 68%; inside 4.5%; so ordinary words among the signed ones about 14; all first words in y d s t o p: 0.71; which [('y', 230), ('d', 215), ('t', 75), ('o', 42), ('s', 41), ('p', 21)]
+  scribe 1: clean 406 with sign 243 = 60%; inside 7.7%; so ordinary words among the signed ones about 14; all first words in y d s t o p: 0.68; which [('y', 89), ('d', 87), ('o', 28), ('t', 22), ('s', 16), ('p', 1)]
+  scribe 2: clean 252 with sign 191 = 76%; inside 3.9%; so ordinary words among the signed ones about 2; all first words in y d s t o p: 0.67; which [('d', 71), ('y', 45), ('t', 36), ('p', 16), ('s', 16), ('o', 7)]
+  scribe 3: clean 262 with sign 190 = 73%; inside 2.0%; so ordinary words among the signed ones about 1; all first words in y d s t o p: 0.81; which [('y', 96), ('d', 57), ('t', 17), ('s', 9), ('o', 7), ('p', 4)]
+  under q none: q 59% of 193; s 16% of 69; t 16% of 93; y 29% of 133; d 35% of 115;
+  after a drawing (paragraph-first lines left out), all signs: 43 of 178, shuffled within pages 16.4, p 0.0002
+  after a drawing (paragraph-first lines left out), without d: 15 of 178, shuffled within pages 7.2, p 0.0015
+  after a drawing (paragraph-first lines left out), d only: 28 of 178, shuffled within pages 10.5, p 0.0002
+
+ IT ordinary readable lines 3115 sheets 46
+  scribe 123: clean 933 with sign 641 = 69%; inside 4.7%; so ordinary words among the signed ones about 14; all first words in y d s t o p: 0.71; which [('y', 250), ('d', 215), ('t', 73), ('o', 46), ('s', 41), ('p', 16)]
+  scribe 1: clean 404 with sign 241 = 60%; inside 7.8%; so ordinary words among the signed ones about 14; all first words in y d s t o p: 0.67; which [('y', 87), ('d', 86), ('o', 29), ('t', 21), ('s', 18)]
+  scribe 2: clean 246 with sign 187 = 76%; inside 4.0%; so ordinary words among the signed ones about 2; all first words in y d s t o p: 0.66; which [('d', 72), ('y', 47), ('t', 34), ('s', 14), ('p', 12), ('o', 8)]
+  scribe 3: clean 283 with sign 213 = 75%; inside 2.4%; so ordinary words among the signed ones about 2; all first words in y d s t o p: 0.81; which [('y', 116), ('d', 57), ('t', 18), ('s', 9), ('o', 9), ('p', 4)]
+  under q none: q 57% of 196; s 16% of 67; t 16% of 97; y 29% of 131; d 34% of 119;
+  after a drawing (paragraph-first lines left out), all signs: 43 of 182, shuffled within pages 16.9, p 0.0002
+  after a drawing (paragraph-first lines left out), without d: 16 of 182, shuffled within pages 8.2, p 0.0015
+  after a drawing (paragraph-first lines left out), d only: 27 of 182, shuffled within pages 10.3, p 0.0002

@@ -1,0 +1,65 @@
+
+ZL against null: 200 simulated books. bits per line: real 1.269, simulated 1.281 (0.025); per added sign 1.594 against 1.587 (0.039); added signs 1368.0 / 1373
+  JOINT: largest |z| 6.61 (ALL: echo total), 5% line 4.19, p = 0.010; without drift p = 0.010
+    echo     p 0.005  largest +6.6 ALL: echo total
+    beat     p 0.104  largest +2.3 ALL halves: beat
+    repeats  p 0.194  largest +2.3 SIGNS halves: longest repeat
+    learner  p 0.134  largest +2.3 SIGNS: learner 4
+    blocks   p 0.478  largest +2.2 SIGNS: blocks of 3, best minus rest
+    drift    p 0.174  largest +1.8 ALL halves: drift
+  without the echo measures: p = 0.592
+  ten largest: ALL: echo total +6.6; SIGNS: echo total +3.6; SIGNS: echo largest +2.4; SIGNS: learner 4 +2.3; SIGNS halves: longest repeat +2.3; ALL halves: beat +2.3; SIGNS: blocks of 3, best minus rest +2.2; ALL: echo largest +2.0; SIGNS: blocks of 2, best minus rest +1.9; ALL halves: drift +1.8
+  fresh: 100 books, alarm 10% (without drift measure 10%)
+  drift: 40 books, alarm 22% (without drift measure 22%)
+  planted A   10% : found 96% of 25  signs 135 median z 10.2 bits/sign 1.80; mostly SIGNS halves: echo total
+  planted A   25% : found 100% of 25  signs 349 median z 25.2 bits/sign 2.01; mostly SIGNS halves: echo total
+  planted A   50% : found 100% of 25  signs 693 median z 37.3 bits/sign 2.24; mostly SIGNS halves: echo total
+  planted A  100% : found 100% of 25  signs 1362 median z 36.9 bits/sign 2.39; mostly SIGNS halves: echo total
+  planted A1  10% : found 88% of 25  signs 130 median z 9.8 bits/sign 1.76; mostly SIGNS halves: echo total
+  planted A1  25% : found 100% of 25  signs 339 median z 19.0 bits/sign 1.97; mostly SIGNS halves: echo total
+  planted A1  50% : found 100% of 25  signs 691 median z 26.1 bits/sign 2.19; mostly SIGNS halves: echo total
+  planted A1 100% : found 100% of 25  signs 1347 median z 23.2 bits/sign 2.25; mostly SIGNS: learner 1
+  planted B   10% : found 16% of 25  signs 137 median z 2.7 bits/sign 1.59; mostly ALL halves: blocks of 5, best minus rest
+  planted B   25% : found 16% of 25  signs 348 median z 2.9 bits/sign 1.59; mostly ALL: drift
+  planted B   50% : found 8% of 25  signs 695 median z 2.7 bits/sign 1.61; mostly ALL: echo largest
+  planted B  100% : found 8% of 25  signs 1382 median z 2.8 bits/sign 1.59; mostly SIGNS halves: blocks of 3, best minus rest
+
+IT against null: 120 simulated books. bits per line: real 1.278, simulated 1.282 (0.024); per added sign 1.642 against 1.627 (0.039); added signs 1349.0 / 1353
+  JOINT: largest |z| 7.42 (ALL: echo total), 5% line 4.46, p = 0.008; without drift p = 0.008
+    echo     p 0.008  largest +7.4 ALL: echo total
+    beat     p 0.165  largest +2.2 SIGNS: beat
+    repeats  p 0.223  largest +2.3 ALL halves: longest repeat
+    learner  p 0.157  largest +2.3 SIGNS: learner 4
+    blocks   p 0.777  largest +1.6 ALL halves: blocks of 5, best minus rest
+    drift    p 0.008  largest +4.4 ALL: drift
+  without the echo measures: p = 0.050
+  ten largest: ALL: echo total +7.4; SIGNS: echo total +4.8; ALL: drift +4.4; SIGNS: drift +2.8; ALL: echo largest +2.7; SIGNS halves: drift +2.5; SIGNS: echo largest +2.5; SIGNS: learner 4 +2.3; ALL halves: longest repeat +2.3; SIGNS: beat +2.2
+
+ZL against tastes: 150 simulated books. bits per line: real 1.269, simulated 1.373 (0.031); per added sign 1.594 against 1.669 (0.041); added signs 1368.0 / 1419
+  JOINT: largest |z| 3.44 (ALL: learner 4), 5% line 4.78, p = 0.219; without drift p = 0.205
+    echo     p 0.987  largest -0.6 ALL: echo largest
+    beat     p 0.252  largest +1.8 ALL halves: beat
+    repeats  p 0.146  largest +2.7 SIGNS halves: longest repeat
+    learner  p 0.013  largest -3.4 ALL: learner 4
+    blocks   p 0.768  largest -1.6 ALL: blocks of 3, best start
+    drift    p 0.715  largest +1.0 ALL halves: drift
+  without the echo measures: p = 0.172
+  ten largest: ALL: learner 4 -3.4; ALL: learner 3 -2.8; SIGNS halves: longest repeat +2.7; ALL: learner 1 -2.1; ALL: repeats of 5 -2.1; ALL: learner 2 -2.0; ALL halves: beat +1.8; ALL: repeats of 4 -1.7; SIGNS: learner 4 +1.7; ALL: blocks of 3, best start -1.6
+  planted DA  10% : found 88% of 25  signs 141 median z 9.0 bits/sign 1.84; mostly SIGNS halves: echo total
+  planted DA  25% : found 100% of 25  signs 361 median z 27.6 bits/sign 2.05; mostly SIGNS halves: echo total
+  planted DA  50% : found 100% of 25  signs 707 median z 30.3 bits/sign 2.25; mostly SIGNS halves: echo total
+  planted DA1  10% : found 72% of 25  signs 138 median z 6.3 bits/sign 1.85; mostly SIGNS halves: echo total
+  planted DA1  25% : found 100% of 25  signs 372 median z 11.8 bits/sign 2.00; mostly SIGNS halves: echo total
+  planted DA1  50% : found 100% of 25  signs 715 median z 17.6 bits/sign 2.19; mostly SIGNS halves: echo total
+  planted DB 100% : found 4% of 25  signs 1432 median z 2.7 bits/sign 1.68; mostly ALL: beat
+
+IT against tastes: 80 simulated books. bits per line: real 1.278, simulated 1.382 (0.029); per added sign 1.642 against 1.715 (0.040); added signs 1349.0 / 1400
+  JOINT: largest |z| 3.70 (ALL: learner 4), 5% line 5.29, p = 0.185; without drift p = 0.185
+    echo     p 0.827  largest -1.0 SIGNS halves: echo largest
+    beat     p 0.864  largest -0.8 SIGNS halves: beat
+    repeats  p 0.099  largest +3.3 ALL halves: longest repeat
+    learner  p 0.037  largest -3.7 ALL: learner 4
+    blocks   p 0.346  largest +2.4 ALL halves: blocks of 2, best start
+    drift    p 0.457  largest +1.5 SIGNS halves: drift
+  without the echo measures: p = 0.148
+  ten largest: ALL: learner 4 -3.7; ALL halves: longest repeat +3.3; ALL: learner 3 -3.2; ALL halves: blocks of 2, best start +2.4; ALL halves: blocks of 5, best start +2.3; ALL halves: repeats of 3 +2.2; ALL halves: repeats of 4 +2.2; ALL halves: blocks of 3, best start +2.2; ALL halves: repeats of 5 +2.1; ALL: learner 2 -2.1

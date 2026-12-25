@@ -97,6 +97,13 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** the exact order is soft. No link with the drawings was found, but that test was nearly blind.
 - **Files:** [weirdpages](weirdpages/FINDINGS.md)
 
+### A14. The extra sign at line starts: most of the choice stays unexplained
+- **Not new:** Denis Reiss (2026) reported about 2 bits per extra sign unexplained. We get 2.0 of 2.1 bits, on sheets kept out of the fit.
+- **Evidence:** of 920 ordinary lines whose first word is built on ch or sh, 68% have one more sign in front, against about 4% inside lines. The word and the line above explain about a quarter of WHETHER, and little of WHICH. The sign of the line above is avoided (53 repeats, 94 expected). Signs on one page are somewhat alike.
+- **Hidden message?** Latin planted with a simple fixed table was found in 90% of trials at 10% of the signs. The real signs show nothing beyond page favourites. A code built to keep the scribe's habits was not found at all, so this is no all-clear.
+- **Trap:** do not quote a ceiling for how much could hide there. Totals ran from about 3,900 to 5,800 bits depending on what counts as an added sign.
+- **Files:** [choice](choice/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

@@ -1,0 +1,46 @@
+
+ZL clean WHETHER: weight 920, sheets 46
+  [303s]
+  bits per item: shares only 0.912 [0.858, 0.974]  all factors 0.707 [0.660, 0.752]  + pairs 0.685 [0.640, 0.730]
+  saved by all factors +0.205 [+0.155, +0.257] | with pairs +0.227 [+0.175, +0.280]
+  next sign              alone +0.038 [+0.013, +0.065] | fair order +0.017 [+0.005, +0.028] | lost if taken away +0.007 [-0.002, +0.016] 
+  next two signs         alone +0.137 [+0.089, +0.185] | fair order +0.063 [+0.042, +0.085] | lost if taken away +0.014 [+0.005, +0.023] COUNTS
+  rest of word           alone +0.118 [+0.061, +0.174] | fair order +0.061 [+0.032, +0.090] | lost if taken away +0.017 [-0.003, +0.036] COUNTS
+  scribe                 alone +0.008 [-0.009, +0.027] | fair order +0.002 [-0.003, +0.007] | lost if taken away -0.003 [-0.006, -0.000] 
+  style                  alone +0.009 [-0.009, +0.027] | fair order +0.001 [-0.001, +0.003] | lost if taken away +0.004 [+0.001, +0.006] 
+  page so far            alone +0.028 [+0.012, +0.046] | fair order +0.015 [+0.008, +0.023] | lost if taken away +0.013 [+0.008, +0.018] COUNTS
+  picture kind           alone +0.005 [-0.007, +0.018] | fair order -0.000 [-0.004, +0.003] | lost if taken away -0.002 [-0.005, +0.000] 
+  line number            alone +0.007 [-0.003, +0.019] | fair order -0.001 [-0.007, +0.005] | lost if taken away -0.003 [-0.008, +0.003] 
+  line above: sign       alone +0.066 [+0.036, +0.097] | fair order +0.026 [+0.010, +0.043] | lost if taken away +0.001 [-0.005, +0.008] 
+  two above: sign        alone +0.006 [-0.005, +0.019] | fair order +0.002 [-0.004, +0.010] | lost if taken away -0.002 [-0.008, +0.004] 
+  line above: last word  alone +0.003 [-0.003, +0.009] | fair order -0.003 [-0.009, +0.003] | lost if taken away -0.005 [-0.011, +0.002] 
+  words above            alone +0.058 [+0.030, +0.086] | fair order +0.016 [+0.001, +0.031] | lost if taken away -0.006 [-0.017, +0.002] 
+  line length            alone +0.002 [-0.009, +0.013] | fair order -0.001 [-0.007, +0.005] | lost if taken away -0.006 [-0.011, -0.000] 
+  second word            alone +0.004 [-0.009, +0.016] | fair order -0.002 [-0.014, +0.010] | lost if taken away -0.001 [-0.011, +0.010] 
+  scribe 1: shares 1.003 -> all 0.751 (406)
+  scribe 2: shares 0.822 -> all 0.634 (252)
+  scribe 3: shares 0.859 -> all 0.710 (262)
+  [530s]
+
+ZL clean WHICH: weight 624, sheets 46
+  [832s]
+  bits per item: shares only 2.144 [2.011, 2.282]  all factors 2.026 [1.888, 2.157]  + pairs 2.009 [1.871, 2.140]
+  saved by all factors +0.118 [+0.059, +0.170] | with pairs +0.135 [+0.073, +0.192]
+  next sign              alone +0.017 [-0.000, +0.035] | fair order +0.007 [+0.001, +0.015] | lost if taken away +0.006 [+0.001, +0.011] 
+  next two signs         alone +0.015 [-0.002, +0.031] | fair order +0.010 [-0.000, +0.019] | lost if taken away +0.001 [-0.004, +0.005] 
+  rest of word           alone +0.041 [+0.004, +0.076] | fair order +0.026 [+0.003, +0.049] | lost if taken away +0.004 [-0.015, +0.021] 
+  scribe                 alone +0.036 [-0.000, +0.073] | fair order +0.021 [-0.001, +0.042] | lost if taken away +0.010 [+0.002, +0.018] 
+  style                  alone +0.002 [-0.013, +0.019] | fair order -0.000 [-0.006, +0.005] | lost if taken away +0.000 [-0.005, +0.005] 
+  page so far            alone +0.024 [+0.001, +0.046] | fair order +0.009 [+0.001, +0.018] | lost if taken away +0.003 [-0.000, +0.007] 
+  picture kind           alone +0.019 [-0.019, +0.054] | fair order +0.002 [-0.012, +0.016] | lost if taken away -0.002 [-0.011, +0.007] 
+  line number            alone +0.015 [-0.005, +0.035] | fair order +0.000 [-0.012, +0.011] | lost if taken away -0.004 [-0.013, +0.003] 
+  line above: sign       alone +0.069 [+0.030, +0.112] | fair order +0.042 [+0.025, +0.062] | lost if taken away +0.025 [+0.012, +0.038] COUNTS
+  two above: sign        alone +0.002 [-0.012, +0.015] | fair order -0.005 [-0.017, +0.006] | lost if taken away -0.008 [-0.020, +0.001] 
+  line above: last word  alone +0.000 [-0.006, +0.006] | fair order -0.010 [-0.022, +0.001] | lost if taken away -0.010 [-0.022, +0.002] 
+  words above            alone +0.031 [+0.006, +0.056] | fair order +0.026 [+0.012, +0.040] | lost if taken away +0.015 [+0.005, +0.025] COUNTS
+  line length            alone +0.006 [-0.005, +0.019] | fair order -0.002 [-0.012, +0.009] | lost if taken away -0.002 [-0.012, +0.008] 
+  second word            alone +0.005 [-0.006, +0.017] | fair order -0.007 [-0.021, +0.007] | lost if taken away -0.012 [-0.027, +0.003] 
+  scribe 1: shares 2.106 -> all 2.024 (243)
+  scribe 2: shares 2.407 -> all 2.229 (191)
+  scribe 3: shares 1.927 -> all 1.823 (190)
+  [949s]

@@ -1,0 +1,102 @@
+{
+ "verdict": "holds with limits",
+ "claims": [
+  {
+   "claim": "3,094 ordinary lines, 920 clean cases, 624 (68%) with a sign in front",
+   "result": "holds",
+   "why": "Same numbers from my own loader. IT2a: 933 and 641 (69%). By scribe 60, 76 and 73%."
+  },
+  {
+   "claim": "Ordinary words starting with d, s, o are not driving the clean cases",
+   "result": "holds",
+   "why": "At the inside-line rate they would be about 14 of the 624. This does not prove a sign was added; such words may have been preferred."
+  },
+  {
+   "claim": "The word decides much of WHETHER a sign is added",
+   "result": "fails",
+   "why": "It saves 0.17 of 0.91 bit, about a fifth. All known factors together save about a quarter. It is clear in scribes 1 and 3, but not in scribe 2 (0.02, range touches 0), where the line above matters more."
+  },
+  {
+   "claim": "WHICH sign stays mostly open, about 2 bits, in line with Denis Reiss (2026)",
+   "result": "holds",
+   "why": "My own fit leaves 1.99 [1.85, 2.12] of 2.14 bits in the clean cases, and 1.95 in IT2a. Crossed factors save only 0.02 more. The all-lines figure of 1.61 is partly circular."
+  },
+  {
+   "claim": "The sign of the line above matters",
+   "result": "holds",
+   "why": "Same sign as above: 53 times against 94 expected after shuffling within pages (z -5.9), in all three scribes. No sign added under q: 113 against 79 (z +7.4). Known before this study."
+  },
+  {
+   "claim": "The rest of the word helps decide WHICH",
+   "result": "holds with limits",
+   "why": "Small: 0.05 [0.00, 0.09]. By scribe, only scribe 2 is clear."
+  },
+  {
+   "claim": "Leftover in the whole book is at most about 2,200 bits (WHICH) and 3,930 bits (WHETHER + WHICH)",
+   "result": "fails",
+   "why": "It is not a ceiling. It depends on the guess of what was added: about 4,010 and 4,740 bits under two other definitions, and 5,800 for the first sign with no guess. The quoted range is too narrow; their own output gives 1,771 to 2,649 for WHICH."
+  },
+  {
+   "claim": "Signs on one page resemble each other more than the known habits say",
+   "result": "holds",
+   "why": "My own test without a fitted model: 528 equal pairs against 457 (z +3.7), IT2a 611 against 550 (z +2.8). It stays without the three named pages, without lines under a short line, and without p and t. Clear in scribe 3, weak in scribe 2, not shown in scribe 1 in the clean cases."
+  },
+  {
+   "claim": "The planned order test fired at p 0.007 in ZL",
+   "result": "holds with limits",
+   "why": "With centre and alarm line taken from separate simulated books it is p 0.02, which misses their own 0.01 rule. It rests on the page echo alone (p 0.62 without it). An IT2a drift along the book (z +4.4) was not mentioned; it goes away once pages have favourites."
+  },
+  {
+   "claim": "The leftover shows only page favourites and no message-like order",
+   "result": "holds with limits",
+   "why": "Their page-favourite books were off (1.37 against 1.27 bits per line). With better-tuned books (1.26) nothing sticks out: p 0.49 and 0.55 in ZL, 0.42 and 0.68 in IT2a. Favourites are enough to copy the echo but not proven, and only the message types tried are covered."
+  },
+  {
+   "claim": "The planted messages were fair and nothing found is not just weak power",
+   "result": "holds with limits",
+   "why": "Their planted signs had the wrong overall mix, but giving them the right mix changed little: 90% found at 10% of the signs, 100% from 25%. Scattered messages, a new key per page and messages in WHETHER were also found. A half-hidden code was found in 100% when it filled the book but only 40% at a quarter of the signs."
+  },
+  {
+   "claim": "A message that keeps the scribe's habits would escape, so free choice and hidden information cannot be told apart",
+   "result": "holds",
+   "why": "Their habit-keeping code filling the book was found in 0 of 25 trials with my alarm line and 8% with theirs, no more than false alarms."
+  },
+  {
+   "claim": "The habit returns, weaker, after a drawing, mostly with d",
+   "result": "holds",
+   "why": "43 of 178 against 16 expected within pages (p 0.0002). Without d still 15 against 7 (p 0.0015). Few cases, and the check was added after seeing the data."
+  },
+  {
+   "claim": "No leaks between learning and test sheets",
+   "result": "holds with limits",
+   "why": "None that matters in the clean cases. In all lines the rest of the word helps define the added sign and is then used to foretell it. They admit this for WHICH but not for WHETHER or the book total."
+  }
+ ],
+ "safe_wording": "Most Voynich lines whose first word is built on ch or sh have one more sign in front: 68%, against about 4% inside lines. The rest of the word and the line above tell us a little about whether it is there, about a quarter of the uncertainty. Which sign it is stays mostly open, about 2 bits, as Denis Reiss reported in 2026. The sign of the line above is avoided, and signs on one page are somewhat alike. We found no trace of a message written with a simple fixed table, but a message that follows the scribe's habits would not be seen. We cannot tell free choice from hidden information, nor an added sign from a preferred word.",
+ "numbers": [
+  "Clean cases: 624 of 920 (68%) in ZL, 641 of 933 (69%) in IT2a; inside lines 4.5%; about 14 ordinary words among the 624",
+  "WHETHER, own fit: start 0.91 bit, left 0.69; the word saves 0.17 [0.11, 0.24], the line above 0.06, everything 0.22 [0.18, 0.27]",
+  "WHETHER saved by the word, by scribe: 0.23, 0.02 (touches 0), 0.08",
+  "WHICH, own fit: start 2.14, left 1.99 [1.85, 2.12]; IT2a 1.95 [1.80, 2.10]",
+  "Sign in front by what follows: che 88%, she 76%, cho 60%, sho 28%",
+  "Same sign as the line above: 53 against 94 expected (z -5.9); by scribe z -4.2, -3.1, -3.1",
+  "Book total, WHICH + WHETHER, by definition: 3,930 (theirs), about 4,010, about 4,740; no guess at all about 5,800 bits",
+  "Page echo, clean cases: 528 equal pairs against 457 (z +3.7, p 0.001); IT2a 611 against 550 (z +2.8, p 0.005)",
+  "Lines under a short line start with p or t 3% of the time against 8% elsewhere, so unmarked paragraph openings do not explain the echo",
+  "Order alarm against plain habit books: p 0.02 with separate calibration; 0.62 without the echo",
+  "Better-tuned page-favourite books: p 0.49 and 0.55 (ZL), 0.42 and 0.68 (IT2a)",
+  "Planted Latin with the right sign mix, 20 trials each: 90% found at 10% of the signs, 100% from 25%; 85% and 100% on page-favourite books",
+  "Half-hidden code: 100% found in the whole book, 40% at a quarter of the signs; fully habit-keeping code: 0 of 25",
+  "After a drawing: 43 of 178 against 16 expected (p 0.0002); without d 15 against 7 (p 0.0015)"
+ ],
+ "untested": [
+  "Messages in the clean cases alone, in the choice of whole words, or in signs outside y d s t o p",
+  "Other page orders, codes tied to pictures, messages under about 140 signs",
+  "Half-hidden messages between a quarter and all of the signs",
+  "Order tests on each scribe apart, and planted messages in IT2a",
+  "Whether the echo belongs to the page or to the sheet; the page images were not checked",
+  "Any outside witness: ZL and IT2a are two readings of the same pages",
+  "The order measures were read and reused from the first study, not rewritten; only the page echo was tested with my own code",
+  "One stray timing file, choice/attack/ord/ZL_M1_0.5_100.json, remains because its removal was refused; no result uses it"
+ ]
+}
