@@ -1,0 +1,4 @@
+Hebrew alphabetical list size 5199 Hebrew 0 Greek 0 Roman 0 Voy 0
+Hebrew first use list size 5199 Hebrew 7 Greek 9 Roman 10 Voy 14
+Latin alphabetical list size 4561 Hebrew 1 Greek 1 Roman 0 Voy 0
+Latin first use list size 4561 Hebrew 13 Greek 15 Roman 10 Voy 13

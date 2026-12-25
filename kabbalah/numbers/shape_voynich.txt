@@ -1,0 +1,18 @@
+
+Share obeying, distinct unseen words 
+                         A1 Greek    A2 Hebrew A3 Heb+thous     A4 free3     A4 free4     A4 free6     A4 free8           B3           B4           B5
+VOYNICH 1                       9            6           22           14           19           32           37           15           36           55
+VOYNICH 2                       9            7           20           13           17           32           33           15           37           59
+VOYNICH 3                       9            5           20           11           16           30           35           12           33           56
+
+Share obeying, unseen running words 
+                         A1 Greek    A2 Hebrew A3 Heb+thous     A4 free3     A4 free4     A4 free6     A4 free8           B3           B4           B5
+VOYNICH 1                      41           35           57           51           57           67           71           53           72           83
+VOYNICH 2                      52           36           57           61           53           72           75           59           81           90
+VOYNICH 3                      46           27           56           51           48           66           68           47           72           85
+
+Share obeying, unseen running words of 4+ signs 
+                         A1 Greek    A2 Hebrew A3 Heb+thous     A4 free3     A4 free4     A4 free6     A4 free8           B3           B4           B5
+VOYNICH 1                      25           18           45           33           41           54           60           43           63           77
+VOYNICH 2                      39           21           42           47           35           65           66           50           74           85
+VOYNICH 3                      36           16           48           41           37           59           62           42           67           81

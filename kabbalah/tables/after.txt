@@ -1,0 +1,15 @@
+scribe 2 first sign to first sign inside lines, forward/back on scribe 2's circle: o>C 314/275 C>l 93/47 l>s 11/8 s>a 66/9 a>y 28/24 y>k 19/13 k>d 28/22 d>S 112/56 S>q 416/246 q>o 463/306
+  total 1550 1006
+  away from line starts and ends: 996 687
+scribe 3 first sign to first sign inside lines, forward/back on scribe 2's circle: o>C 427/392 C>l 164/122 l>s 10/8 s>a 70/10 a>y 25/27 y>k 18/7 k>d 16/9 d>S 67/22 S>q 303/150 q>o 462/412
+  total 1562 1159
+  away from line starts and ends: 1056 858
+fitted, steps 0           | ana     5 freq      5 page      6 z   -0.2 line      4 z    0.6 ratio  0.92 ctl  1.05 rich  28% | step z    1.4   8.9% of   135 spread  2.0 lag 1 clean ending    | chi/df    1.74 (34%) rep  0.95 z   -1.1 back  0.94 z  -0.4 scribe 1
+fitted, steps 0.1         | ana     5 freq      6 page      8 z   -1.0 line      7 z   -1.2 ratio  0.68 ctl  1.01 rich  31% | step z   22.1  53.0% of   338 spread  7.5 lag 1 clean middle    | chi/df    1.18 (32%) rep  1.02 z    0.4 back  0.84 z  -1.1 scribe 1
+fitted, steps 0.35        | ana    14 freq      6 page      6 z    3.1 line      9 z    2.7 ratio  2.06 ctl  1.03 rich  30% | step z   50.0  82.1% of   786 spread  7.5 lag 1 clean middle    | chi/df    1.47 (27%) rep  0.87 z   -2.0 back  1.03 z   0.1 scribe 1
+fitted, steps 0           | ana     3 freq      4 page      4 z   -0.5 line      3 z   -0.1 ratio  0.84 ctl  1.00 rich  24% | step z    2.3   1.4% of  8369 spread  6.0 lag 3 second          | chi/df    8.11 (24%) rep  1.03 z    0.6 back  0.84 z  -1.1 scribe 2
+fitted, steps 0.1         | ana     3 freq      4 page      4 z   -0.6 line      4 z   -0.8 ratio  0.75 ctl  1.07 rich  25% | step z   16.8  51.2% of   260 spread  7.0 lag 1 clean middle    | chi/df    8.14 (25%) rep  1.08 z    1.5 back  1.00 z  -0.0 scribe 2
+fitted, steps 0.35        | ana     4 freq      4 page      4 z   -0.1 line      3 z    0.5 ratio  0.98 ctl  1.36 rich  31% | step z   44.4  90.7% of   527 spread  6.5 lag 1 clean beginning | chi/df    6.63 (20%) rep  0.97 z   -0.4 back  1.14 z   0.7 scribe 2
+fitted, steps 0           | ana     4 freq      3 page      3 z    0.4 line      3 z    0.6 ratio  1.14 ctl  0.98 rich  22% | step z    1.5   0.9% of  7999 spread  5.0 lag 2 ending          | chi/df    4.22 (17%) rep  1.03 z    0.4 back  0.97 z  -0.1 scribe 3
+fitted, steps 0.1         | ana     3 freq      4 page      4 z   -0.5 line      2 z    0.6 ratio  0.82 ctl  1.09 rich  25% | step z   21.6  66.8% of   232 spread  6.5 lag 1 clean beginning | chi/df   10.10 (18%) rep  0.98 z   -0.4 back  1.10 z   0.6 scribe 3
+fitted, steps 0.35        | ana     5 freq      4 page      4 z    0.8 line      3 z    1.4 ratio  1.31 ctl  1.37 rich  29% | step z   61.8  94.2% of   689 spread  6.5 lag 1 clean beginning | chi/df    2.25 (14%) rep  0.91 z   -1.2 back  0.99 z  -0.1 scribe 3

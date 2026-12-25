@@ -1,0 +1,9 @@
+ZL, scribe 1              | ana     9 freq      4 page      5 z    1.5 line     10 z   -0.5 ratio  1.55 ctl  1.02 rich  31% | step z    5.8   3.0% of  6431 spread  6.0 lag 1 ending          | chi/df   47.09 (27%) rep  1.14 z    4.5 back  1.03 z   0.4
+  anagram test: not found | steps strict: not found (clean chains up to 4.2) | evenness: not table-like
+  four highest looks: lag 1 ending z 5.8 share 3.0% spread 6.0 chains 0.9 to 4.2; lag 1 first z 3.6 share 2.2% spread 7.0 chains 0.9 to 3.4; lag 1 last z 3.5 share 1.8% spread 5.0 chains 1.2 to 4.2; lag 1 beginning z 2.2 share 1.6% spread 8.0 chains 1.5 to 3.8
+  best circle, half 1 : y dy l n m s ey in o r
+  best circle, half 2 : y m ey dy l n in o s r
+ZL, scribe 2              | ana     2 freq      4 page      4 z   -1.1 line      5 z   -2.1 ratio  0.59 ctl  1.02 rich  31% | step z   10.2   6.6% of  5718 spread  9.0 lag 1 beginning       | chi/df   99.58 (24%) rep  1.29 z    9.8 back  1.14 z   2.1
+  anagram test: not found | steps strict: not found (clean chains up to 11.8) | evenness: not table-like
+  four highest looks: lag 1 beginning z 10.2 share 6.6% spread 9.0 chains 3.5 to 6.6; lag 1 first z 6.3 share 3.6% spread 7.5 chains 3.0 to 7.8; lag 1 middle z 5.8 share 6.6% spread 7.5 chains 2.1 to 4.6; lag 2 ending z 2.6 share 1.4% spread 7.0 chains 0.6 to 2.1
+  best circle, half 1 : o y s a C l d S qo q

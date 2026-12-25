@@ -75,6 +75,7 @@ The pattern in this table: the Voynich keeps landing beside text made from spell
 - **"Did the scribe alter a planned word, or choose one that fits?"** Our score told the two apart in fakes, then misread about 1 real book in 5. We did not score the Voynich. ([edges](edges/verdicts4.json))
 - **"Does one word family appear once per entry, like an amount in a recipe?"** The method missed slots planted in common Voynich word families. In 13 real recipe books, amounts were not clearly one per entry either.
 - **Matching the Voynich's word map to a known language without a dictionary.** It works between books in the same language, but gives only a weak signal between different languages, even for real books. The Voynich gave no usable match. A failure here says little. ([guides](guides/MATCH_FINDINGS.md))
+- **Strict letter tables, name permutations, wheels turned in fixed order, and clean Hebrew- or Greek-style numbers.** All fit poorly. Wheels used by feel stay open, but a plain letter chain explains as much. ([kabbalah](kabbalah/FINDINGS.md))
 - **Skipping filler words by a simple rule.** None of the rules we listed (134, of which 87 could be scored in every text) raised word order by half in all three scribes. This is blind if the real words have four or more spellings each. ([fillers](fillers/FINDINGS.md))
 
 ## D. Tests we have not run

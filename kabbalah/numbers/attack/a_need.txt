@@ -1,0 +1,26 @@
+words longer than 4 / 6 signs, %: {'1': (np.float64(40.8), np.float64(7.3)), '2': (np.float64(48.4), np.float64(10.0)), '3': (np.float64(56.0), np.float64(13.8))} | all numbers 1-9999 mean length Hebrew 4.20 Greek 3.60 Roman 10.50; longest 6 4
+{'VOYNICH 3': (3302, np.float64(4.74)), 'chain 3': (3378, np.float64(4.74)), 'numbers 3, 1 spellings, 0% damaged': (3204, np.float64(3.74)), 'numbers 3, 1 spellings, 15% damaged': (3799, np.float64(3.75)), 'numbers 3, 2 spellings, 0% damaged': (4965, np.float64(4.15)), 'numbers 3, 3 spellings, 0% damaged': (5801, np.float64(4.18)), 'numbers 3, 3 spellings, 15% damaged': (6179, np.float64(4.19)), 'numbers 3, 3 spellings, uneven, 0% damaged': (5601, np.float64(4.11))}
+('VOYNICH 3', 4, 18, 0.5, 'B') running 89.1 (sd 0.4) distinct 64.8 (sd 0.8) n=2
+('VOYNICH 3', 4, 27, 0.5, 'B') running 94.7 (sd 0.0) distinct 82.0 (sd 0.2) n=2
+('VOYNICH 3', 4, 9, 0.5, 'B') running 71.7 (sd 1.1) distinct 32.6 (sd 1.4) n=2
+('chain 3', 4, 18, 0.5, 'B') running 87.8 (sd 0.2) distinct 60.9 (sd 0.1) n=2
+('chain 3', 4, 27, 0.5, 'B') running 93.0 (sd 0.0) distinct 76.3 (sd 0.5) n=2
+('chain 3', 4, 9, 0.5, 'B') running 73.3 (sd 0.5) distinct 32.2 (sd 0.2) n=2
+('numbers 3, 1 spellings, 0% damaged', 4, 18, 0.5, 'B') running 100.0 (sd 0.0) distinct 100.0 (sd 0.0) n=2
+('numbers 3, 1 spellings, 0% damaged', 4, 27, 0.5, 'B') running 100.0 (sd 0.0) distinct 100.0 (sd 0.0) n=2
+('numbers 3, 1 spellings, 0% damaged', 4, 9, 0.5, 'B') running 100.0 (sd 0.0) distinct 100.0 (sd 0.0) n=2
+('numbers 3, 1 spellings, 15% damaged', 4, 18, 0.5, 'B') running 96.4 (sd 0.4) distinct 89.2 (sd 0.8) n=2
+('numbers 3, 1 spellings, 15% damaged', 4, 27, 0.5, 'B') running 97.2 (sd 0.5) distinct 91.6 (sd 1.0) n=2
+('numbers 3, 1 spellings, 15% damaged', 4, 9, 0.5, 'B') running 92.1 (sd 0.5) distinct 80.2 (sd 0.5) n=2
+('numbers 3, 2 spellings, 0% damaged', 4, 18, 0.5, 'B') running 100.0 (sd 0.0) distinct 100.0 (sd 0.0) n=2
+('numbers 3, 2 spellings, 0% damaged', 4, 27, 0.5, 'B') running 100.0 (sd 0.0) distinct 100.0 (sd 0.0) n=2
+('numbers 3, 2 spellings, 0% damaged', 4, 9, 0.5, 'B') running 63.5 (sd 1.4) distinct 27.9 (sd 0.4) n=2
+('numbers 3, 3 spellings, 0% damaged', 4, 18, 0.5, 'B') running 73.3 (sd 0.4) distinct 52.9 (sd 0.3) n=2
+('numbers 3, 3 spellings, 0% damaged', 4, 27, 0.5, 'B') running 99.4 (sd 0.6) distinct 99.0 (sd 1.0) n=2
+('numbers 3, 3 spellings, 0% damaged', 4, 9, 0.5, 'B') running 51.5 (sd 0.6) distinct 20.7 (sd 0.5) n=2
+('numbers 3, 3 spellings, 15% damaged', 4, 18, 0.5, 'B') running 71.3 (sd 0.4) distinct 50.2 (sd 0.6) n=2
+('numbers 3, 3 spellings, 15% damaged', 4, 27, 0.5, 'B') running 94.9 (sd 0.0) distinct 91.1 (sd 0.1) n=2
+('numbers 3, 3 spellings, 15% damaged', 4, 9, 0.5, 'B') running 52.6 (sd 0.1) distinct 20.5 (sd 0.9) n=2
+('numbers 3, 3 spellings, uneven, 0% damaged', 4, 18, 0.5, 'B') running 81.8 (sd 1.4) distinct 62.3 (sd 0.9) n=2
+('numbers 3, 3 spellings, uneven, 0% damaged', 4, 27, 0.5, 'B') running 100.0 (sd 0.0) distinct 100.0 (sd 0.0) n=2
+('numbers 3, 3 spellings, uneven, 0% damaged', 4, 9, 0.5, 'B') running 59.9 (sd 2.4) distinct 23.6 (sd 0.3) n=2

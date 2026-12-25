@@ -1,0 +1,40 @@
+circle search errors in 40: 0
+rerun ZL 1                | ana     9 freq      4 page      6 z    1.3 line     10 z   -0.6 ratio  1.50 ctl  1.03 rich  31% | step z    3.8   2.7% of  7269 spread  7.5 lag 1 first           | chi/df   47.09 (27%) rep  1.13 z    4.1 back  1.03 z   0.3
+looks above ALL 30 chains, same look: [((1, 'first'), 3.8, 3.5), ((1, 'last but one'), 2.8, 2.5), ((2, 'first'), 1.7, 1.4)]
+same count for each chain against the other 29: mean 0.8 max 3
+  edges held (1, 'first') Voynich 2.1 chains -1.1 to 2.5
+  edges held (1, 'second') Voynich 1.0 chains -0.3 to 3.5
+  edges held (1, 'last but one') Voynich 3.5 chains -0.6 to 1.3
+  edges held (1, 'last') Voynich 2.7 chains -0.2 to 3.7
+  edges held (1, 'beginning') Voynich 1.0 chains -1.0 to 3.9
+  edges held (1, 'middle') Voynich 1.1 chains -2.1 to 3.1
+  edges held (1, 'ending') Voynich 2.6 chains -0.3 to 2.9
+one-way inside a page, any order; places first,second,last-1,last,beg,mid,end
+  Voynich next [3.  0.4 0.  1.9 2.5 1.8 1.6]
+  Voynich below [ 0.8 -1.   0.9  1.8 -1.7 -2.1  0.9]
+  chains  next highest by place [2.4 1.9 2.6 1.7 2.1 2.8 1. ] mark 4.0
+  chains  below highest by place [1.9 1.5 1.9 1.3 2.6 2.2 1.3] mark 4.0
+   Latin {'next': 9.7, 'below': 0.2}
+   German {'next': 22.3, 'below': 0.9}
+   Italian {'next': 16.2, 'below': 1.2}
+   Spanish {'next': 30.6, 'below': 0.3}
+   Self-citation {'next': 2.6, 'below': -0.2}
+   Naibbe {'next': 0.6, 'below': 1.6}
+plant 25-part ring free             10% (really changed  8.6%): study's step test z  11.9 found 0/6; one-way next z    4.7 found 3/6; below z    1.1 found 0/6
+plant 25-part ring free             20% (really changed 17.2%): study's step test z  21.7 found 5/6; one-way next z   14.5 found 6/6; below z    1.2 found 0/6
+plant 25-part ring free             40% (really changed 35.6%): study's step test z  40.5 found 6/6; one-way next z   58.5 found 6/6; below z    1.2 found 0/6
+plant 25-part ring copied            5% (really changed  4.3%): study's step test z  16.1 found 2/6; one-way next z    2.9 found 1/6; below z    1.7 found 0/6
+plant 25-part ring copied           10% (really changed  8.6%): study's step test z  26.7 found 6/6; one-way next z    5.2 found 4/6; below z    1.9 found 0/6
+plant 25-part ring copied           20% (really changed 17.2%): study's step test z  41.3 found 6/6; one-way next z   17.0 found 6/6; below z    2.9 found 0/6
+plant 25-part ring free pagekey     10% (really changed  8.6%): study's step test z   3.5 found 0/6; one-way next z    4.0 found 4/6; below z    1.5 found 0/6
+plant 25-part ring free pagekey     20% (really changed 17.5%): study's step test z   3.2 found 0/6; one-way next z   15.1 found 6/6; below z    1.1 found 0/6
+plant 25-part ring free pagekey     40% (really changed 35.5%): study's step test z   3.3 found 0/6; one-way next z   60.5 found 6/6; below z    0.9 found 0/6
+plant 25-part ring copied pagekey    5% (really changed  4.4%): study's step test z   3.4 found 0/6; one-way next z    2.5 found 0/6; below z    1.3 found 0/6
+plant 25-part ring copied pagekey   10% (really changed  8.6%): study's step test z   4.4 found 0/6; one-way next z    4.5 found 5/6; below z    1.7 found 0/6
+plant 25-part ring copied pagekey   20% (really changed 17.5%): study's step test z   5.0 found 0/6; one-way next z   16.3 found 6/6; below z    3.7 found 3/6
+plant 25-part ring free below       10% (really changed  7.1%): study's step test z   3.0 found 0/6; one-way next z    1.6 found 0/6; below z    3.5 found 3/6
+plant 25-part ring free below       20% (really changed 14.1%): study's step test z   3.3 found 0/6; one-way next z    1.7 found 0/6; below z   11.1 found 6/6
+plant 25-part ring free below       40% (really changed 29.2%): study's step test z   3.3 found 0/6; one-way next z    1.7 found 0/6; below z   44.1 found 6/6
+plant 25-part ring copied below      5% (really changed  3.5%): study's step test z   2.9 found 0/6; one-way next z    2.0 found 0/6; below z    1.9 found 0/6
+plant 25-part ring copied below     10% (really changed  7.1%): study's step test z   2.9 found 0/6; one-way next z    2.3 found 0/6; below z    3.9 found 2/6
+plant 25-part ring copied below     20% (really changed 14.1%): study's step test z   2.9 found 0/6; one-way next z    2.9 found 1/6; below z   12.4 found 6/6
