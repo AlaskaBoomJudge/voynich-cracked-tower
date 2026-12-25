@@ -1,0 +1,14 @@
+## it texts {('skribe', 'A1'): 12} 431 s
+REAL            97.0 [97, 97, 97, 97] | Sign chai 95 Stock of  100 Look-alik 99 Joins acr 97 Line star 92 Paragraph 99 Page to p 97 | without paragraph tops 96.7
+skribe          84.3 [90, 85, 81, 81] | Sign chai 80 Stock of  88 Look-alik 78 Joins acr 85 Line star 78 Paragraph 90 Page to p 89 | without paragraph tops 83.3
+drift           69.1 [72, 72, 67, 66] | Sign chai 88 Stock of  98 Look-alik 66 Joins acr 77 Line star 69 Paragraph 0 Page to p 86 | without paragraph tops 80.5
+echo            66.0 [73, 68, 60, 63] | Sign chai 93 Stock of  93 Look-alik 73 Joins acr 81 Line star 72 Paragraph 0 Page to p 51 | without paragraph tops 77.0
+big             61.8 [65, 63, 61, 58] | Sign chai 93 Stock of  100 Look-alik 66 Joins acr 78 Line star 69 Paragraph 0 Page to p 27 | without paragraph tops 72.1
+stream          61.6 [65, 62, 62, 57] | Sign chai 93 Stock of  92 Look-alik 66 Joins acr 80 Line star 71 Paragraph 0 Page to p 28 | without paragraph tops 71.9
+e3              59.9 [67, 60, 63, 50] | Sign chai 69 Stock of  87 Look-alik 78 Joins acr 66 Line star 54 Paragraph 0 Page to p 64 | without paragraph tops 69.8
+markelov        58.4 [61, 62, 54, 56] | Sign chai 58 Stock of  77 Look-alik 66 Joins acr 37 Line star 49 Paragraph 30 Page to p 93 | without paragraph tops 63.2
+markelov_rep    56.4 [66, 59, 56, 45] | Sign chai 48 Stock of  67 Look-alik 75 Joins acr 43 Line star 49 Paragraph 52 Page to p 60 | without paragraph tops 57.1
+chain           55.0 [59, 52, 56, 54] | Sign chai 77 Stock of  90 Look-alik 62 Joins acr 70 Line star 57 Paragraph 0 Page to p 29 | without paragraph tops 64.2
+syll            51.5 [55, 51, 51, 49] | Sign chai 78 Stock of  97 Look-alik 61 Joins acr 81 Line star 20 Paragraph 1 Page to p 23 | without paragraph tops 60.0
+shuffled        42.0 [46, 43, 41, 38] | Sign chai 95 Stock of  77 Look-alik 58 Joins acr 15 Line star 20 Paragraph 0 Page to p 28 | without paragraph tops 49.0
+e3_pub          61.6 [63, 69, 59, 56] | Sign chai 57 Stock of  87 Look-alik 72 Joins acr 78 Line star 65 Paragraph 0 Page to p 72 | without paragraph tops 71.8

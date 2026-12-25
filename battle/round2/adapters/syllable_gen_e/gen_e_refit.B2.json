@@ -1,0 +1,14 @@
+{
+ "settings": {
+  "echo": 0.05,
+  "glue": 0.025,
+  "taste": 0.7,
+  "vertical": 0.35,
+  "reuse": 0.22,
+  "fresh": 0.2
+ },
+ "published_error": 0.24977814070832707,
+ "search_error": 0.1688544467171974,
+ "published_fresh_seeds_error": 0.22345364224549435,
+ "fresh_seeds_error": 0.18800048624899632
+}

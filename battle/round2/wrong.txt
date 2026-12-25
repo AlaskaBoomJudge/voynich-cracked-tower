@@ -1,0 +1,70 @@
+TESTS LOOKED AT: 210 | missed by all 11: 0
+
+
+MISSED BY ALL EXCEPT (PERHAPS) THE SHUFFLED REAL WORDS: 0
+
+
+LOWEST SHARE OF (program, match) THAT PASS, average z under 2; real half passes everywhere:
+    9%  Round one: par_js   best: A1 skribe, A2 skribe, B1 skribe, B2 skribe
+   14%  Round one: top_pf   best: A1 skribe, A2 markelov_rep, B1 skribe, B2 skribe
+   14%  Quadrada: Spearman correlation of neighbour word lengths   best: A1 drift, A2 markelov_rep, B1 skribe, B2 markelov_rep
+   14%  Quadrada: [R5.1] Gallows on first word of paragraph (%)   best: A1 skribe, A2 skribe, B1 skribe, B2 skribe
+   14%  Quadrada: [R1.3] p/f among gallows, first line of paragraph (%)   best: A1 skribe, A2 markelov_rep, B1 skribe, B2 skribe
+   14%  Beyer: T5 step to next page   best: A1 e3, A2 e3, B1 echo, B2 e3
+   16%  Round one: next_line   best: A1 markelov_rep, A2 markelov_rep, B1 e3, B2 markelov_rep
+   20%  Round one: near2_5   best: A1 skribe, A2 skribe, B1 skribe, B2 markelov_rep
+   20%  Beyer: T5 any two pages   best: A1 markelov_rep, A2 drift, B1 markelov, B2 skribe
+   23%  SachekDenis: line chars sd   best: A1 e3, A2 e3, B1 e3, B2 e3
+   25%  Round one: p,f at paragraph start   best: A1 skribe, A2 markelov, B1 markelov, B2 skribe
+   25%  Markelov: p,f at paragraph start   best: A1 skribe, A2 markelov, B1 markelov, B2 skribe
+   27%  Quadrada: [R14.1] Bare gallows at line start (%)   best: A1 skribe, A2 skribe, B1 skribe, B2 markelov_rep
+   30%  Round one: first_js   best: A1 skribe, A2 skribe, B1 skribe, B2 skribe
+   34%  Quadrada: [first line] frequent words, first line / other lines   best: A1 skribe, A2 markelov_rep, B1 skribe, B2 skribe
+   36%  Beyer: battery page_mi   best: A1 e3, A2 drift, B1 markelov_rep, B2 echo
+   39%  Round one: middles   best: A1 skribe, A2 e3, B1 skribe, B2 markelov_rep
+   39%  Round one: last_js   best: A1 stream, A2 skribe, B1 stream, B2 echo
+   41%  Round one: two_apart   best: A1 markelov, A2 markelov, B1 skribe, B2 skribe
+   41%  Round one: page_taste   best: A1 skribe, A2 echo, B1 markelov_rep, B2 markelov
+   41%  Markelov: island stability   best: A1 skribe, A2 markelov, B1 markelov, B2 markelov_rep
+   41%  Quadrada: Same first glyph as line n-1 / null   best: A1 markelov_rep, A2 markelov_rep, B1 skribe, B2 skribe
+   43%  Round one: sheet_taste   best: A1 skribe, A2 markelov, B1 skribe, B2 markelov
+   43%  Quadrada: [range] Page overdispersion of the 50 most frequent words   best: A1 markelov, A2 drift, B1 markelov_rep, B2 markelov
+   45%  Round one: island stability   best: A1 skribe, A2 markelov, B1 drift, B2 markelov_rep
+   45%  Beyer: T4c next line alike   best: A1 markelov_rep, A2 markelov_rep, B1 e3, B2 markelov_rep
+   48%  Quadrada: Adjacent repeats: first line of paragraph / rest   best: A1 skribe, A2 skribe, B1 skribe, B2 skribe
+   48%  Beyer: T2b room left at line ends   best: A1 e3, A2 e3, B1 e3, B2 e3
+   48%  Beyer: T6a near-copies come back   best: A1 e3, A2 skribe, B1 e3, B2 skribe
+   50%  Quadrada: [R2.2] Words with 2+ gallows (%)   best: A1 shuffled, A2 shuffled, B1 skribe, B2 markelov_rep
+   52%  Quadrada: [R4.3] Closed last word, non-final lines (%)   best: A1 echo, A2 skribe, B1 e3, B2 skribe
+   52%  Beyer: T2a length of last word, para   best: A1 e3, A2 e3, B1 e3, B2 e3
+   52%  SachekDenis: len>=10 %   best: A1 syll, A2 shuffled, B1 stream, B2 shuffled
+   55%  Round one: above   best: A1 markelov_rep, A2 skribe, B1 skribe, B2 skribe
+   55%  Quadrada: [R14.2] Closed last word of paragraph (%)   best: A1 e3, A2 drift, B1 skribe, B2 skribe
+   55%  Quadrada: [first line] sh share (sh/ch), first line / other lines   best: A1 skribe, A2 skribe, B1 skribe, B2 markelov
+   55%  Quadrada: [last line] ch- words, last line / other lines   best: A1 skribe, A2 markelov_rep, B1 skribe, B2 skribe
+   55%  Beyer: T2a last sign, para   best: A1 drift, A2 big, B1 skribe, B2 skribe
+   57%  Round one: junction, bits   best: A1 e3, A2 markelov, B1 big, B2 markelov
+   57%  Markelov: bifolio island   best: A1 skribe, A2 markelov, B1 skribe, B2 skribe
+
+
+DETECTIVE CLUES: machine-made features with the same side for all 11 in all 4 matches (gap in spreads between chunks; other real half beside it)
+
+# all 4 1 features of 12025
+  line and paragraph place: ('paragraph start', 'length')  smallest gap 0.31, middle 0.74, book has more, between real halves at most 0.18 | book 5.015 4.922 5.165 5.415 fakes 3.633 to 4.313 3.672 to 4.553 3.766 to 4.544 4.165 to 5.142
+
+# style A 3 features of 12025
+  line and paragraph place: ('paragraph start', 'length')  smallest gap 0.35, middle 0.76, book has more, between real halves at most 0.09 | book 5.015 4.922 fakes 3.633 to 4.313 3.672 to 4.553
+  line and paragraph place: ('paragraph start', 'has', 'o')  smallest gap 0.29, middle 0.58, book has more, between real halves at most 0.35 | book 0.897 0.957 fakes 0.598 to 0.819 0.639 to 0.889
+  line and paragraph place: ('rest of top line', 'last', 't')  smallest gap 0.27, middle 0.36, book has less, between real halves at most 0.00 | book 0.000 0.000 fakes 0.009 to 0.055 0.012 to 0.042
+
+# style B 10 features of 12025
+  line and paragraph place: ('2nd word of line', 'has', 't')  smallest gap 0.50, middle 1.04, book has less, between real halves at most 0.17 | book 0.136 0.169 fakes 0.329 to 0.380 0.267 to 0.365
+  line and paragraph place: ('paragraph start', 'has', 'r')  smallest gap 0.36, middle 0.53, book has more, between real halves at most 0.12 | book 0.425 0.464 fakes 0.207 to 0.316 0.217 to 0.338
+  line and paragraph place: ('paragraph start', 'has', 'l')  smallest gap 0.34, middle 0.57, book has more, between real halves at most 0.34 | book 0.483 0.593 fakes 0.267 to 0.368 0.272 to 0.446
+  line and paragraph place: ('paragraph start', 'length')  smallest gap 0.31, middle 0.73, book has more, between real halves at most 0.18 | book 5.165 5.415 fakes 3.766 to 4.544 4.165 to 5.142
+  line and paragraph place: ('paragraph start', 'last', 'r')  smallest gap 0.30, middle 0.49, book has more, between real halves at most 0.13 | book 0.349 0.387 fakes 0.177 to 0.261 0.167 to 0.286
+  line and paragraph place: ('paragraph start', 'has', 'ee')  smallest gap 0.28, middle 0.43, book has less, between real halves at most 0.37 | book 0.097 0.186 fakes 0.201 to 0.298 0.259 to 0.304
+  line and paragraph place: ('2nd word of line', 'first', 'sh')  smallest gap 0.27, middle 0.59, book has more, between real halves at most 0.10 | book 0.350 0.326 fakes 0.185 to 0.268 0.108 to 0.269
+  line and paragraph place: ('line end', 'has', 'p')  smallest gap 0.26, middle 0.62, book has less, between real halves at most 0.53 | book 0.008 0.062 fakes 0.086 to 0.180 0.099 to 0.139
+  line and paragraph place: ('line start', 'has', 'm')  smallest gap 0.25, middle 0.55, book has less, between real halves at most 0.00 | book 0.000 0.000 fakes 0.011 to 0.091 0.009 to 0.101
+  line and paragraph place: ('line start', 'last', 'm')  smallest gap 0.25, middle 0.55, book has less, between real halves at most 0.00 | book 0.000 0.000 fakes 0.011 to 0.082 0.009 to 0.096

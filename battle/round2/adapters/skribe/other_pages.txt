@@ -1,0 +1,10 @@
+pass 1: mean error per class 0.0238
+pass 2: mean error per class 0.0154
+pass 3: mean error per class 0.0120
+saved PROJECT\battle\round2\adapters\skribe\work_other\scribe\len_w.json
+lines 1865 words 15330 pages 90
+slots accept 95.5%
+within 25%: 74 of 88, median error 0.075 (he reports 81 of 88, 0.046, on the whole book)
+missed: [('Same word at distance 3 / shuffled', np.float64(1.91), 3.03), ('Same word at distance 5 / shuffled', np.float64(1.5), 2.96), ('Lift -y | a-', 0.19, 0.12), ('Last word of line ends -m (%)', np.float64(15.1), 19.27), ('Line-end -m: lines of 10+ words / 1-4 words', np.float64(2.8), 1.39), ('Spearman correlation of neighbour word lengths', np.float64(0.13), 0.17), ('[R2.2] Words with 2+ gallows (%)', np.float64(1.53), 0.96), ('[R3.4] q- on first word of paragraph (%)', np.float64(5.19), 7.68), ('[R6.1] q- after a drawing gap (%)', np.float64(7.79), 9.87), ('[eye] Strange words (rare trigram in the real text) (%)', 7.15, 5.02), ('[eye] Strange words per line', 0.59, 0.41), ('[page] Page overdispersion of e-words', np.float64(15.29), 21.3), ('[range] Shared vocabulary, 100 pages apart', nan, nan), ('[range] Neighbouring / 100 pages apart', nan, nan)]
+[R1.3] Plain p/f followed by e (%) real 0.4 skribe 0.5
+[R1.3] Plain p among plain p+f, first line (%) real 68.0 skribe 78.8

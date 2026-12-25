@@ -1,0 +1,10 @@
+B1 book {'two_apart': (9.66, 2.09, 12.88), 'near2_5': (6.01, 1.52, 7.0), 'next_line': (6.31, 1.11, 6.23), 'near repeat ×': (1.24, 0.17, 1.06)} (value, error width, other half)
+   gen_e_as_published {'two_apart': '4.50 (-2.5 errors)', 'near2_5': '7.54 (+1.0 errors)', 'next_line': '5.36 (-0.9 errors)', 'near repeat ×': '1.16 (-0.5 errors)'}
+   gen_e_refitted {'two_apart': '2.57 (-3.4 errors)', 'near2_5': '4.20 (-1.2 errors)', 'next_line': '3.64 (-2.4 errors)', 'near repeat ×': '1.18 (-0.4 errors)'}
+   skribe {'two_apart': '4.46 (-2.5 errors)', 'near2_5': '4.76 (-0.8 errors)', 'next_line': '2.40 (-3.5 errors)', 'near repeat ×': '1.04 (-1.2 errors)'}
+   echo {'two_apart': '3.00 (-3.2 errors)', 'near2_5': '2.83 (-2.1 errors)', 'next_line': '3.25 (-2.8 errors)', 'near repeat ×': '1.06 (-1.1 errors)'}
+B2 book {'two_apart': (12.88, 2.09, 9.66), 'near2_5': (7.0, 1.52, 6.01), 'next_line': (6.23, 1.11, 6.31), 'near repeat ×': (1.06, 0.17, 1.24)} (value, error width, other half)
+   gen_e_as_published {'two_apart': '4.78 (-3.9 errors)', 'near2_5': '7.98 (+0.6 errors)', 'next_line': '5.81 (-0.4 errors)', 'near repeat ×': '1.26 (+1.2 errors)'}
+   gen_e_refitted {'two_apart': '3.39 (-4.5 errors)', 'near2_5': '10.75 (+2.5 errors)', 'next_line': '9.73 (+3.2 errors)', 'near repeat ×': '1.18 (+0.7 errors)'}
+   skribe {'two_apart': '3.93 (-4.3 errors)', 'near2_5': '4.79 (-1.4 errors)', 'next_line': '1.83 (-4.0 errors)', 'near repeat ×': '1.07 (+0.0 errors)'}
+   echo {'two_apart': '4.39 (-4.1 errors)', 'near2_5': '2.83 (-2.7 errors)', 'next_line': '2.82 (-3.1 errors)', 'near repeat ×': '1.14 (+0.4 errors)'}

@@ -1,0 +1,17 @@
+tests 210
+missed by at least 10 of 11 programs by 2 error widths, same side, 3+ matches: 3 [('Quadrada', '[R5.1] Gallows on first word of paragraph (%)'), ('Round one', 'par_js'), ('SachekDenis', 'line chars sd')]
+missed by at least 10 of 11 programs by 1.5 error widths, same side, 3+ matches: 6 [('Quadrada', '[R5.1] Gallows on first word of paragraph (%)'), ('Quadrada', '[first line] sh share (sh/ch), first line / other lines'), ('Round one', 'middles'), ('Round one', 'near2_5'), ('Round one', 'par_js'), ('SachekDenis', 'line chars sd')]
+missed by at least 11 of 11 programs by 1 error widths, same side, 3+ matches: 1 [('Round one', 'two_apart')]
+missed by at least 10 of 11 programs by 1 error widths, same side, 3+ matches: 17 [('Beyer', 'T2a length of last word, para'), ('Beyer', 'T2b room left at line ends'), ('Quadrada', 'Spearman correlation of neighbour word lengths'), ('Quadrada', '[R14.1] Bare gallows at line start (%)'), ('Quadrada', '[R5.1] Gallows on first word of paragraph (%)'), ('Quadrada', '[first line] frequent words, first line / other lines'), ('Quadrada', '[first line] sh share (sh/ch), first line / other lines'), ('Quadrada', '[last line] ch- words, last line / other lines'), ('Round one', 'first_js'), ('Round one', 'join_kind'), ('Round one', 'middles'), ('Round one', 'near repeat ×')]
+strict search (11 programs, 2 widths): 0
+passed by no program in all four matches: 10
+   ('Beyer', 'T2b room left at line ends') 3
+   ('Beyer', 'T4b same place, 3 below') 3
+   ('Beyer', 'T5 any two pages') 2
+   ('Beyer', 'T5 step to next page') 2
+   ('Quadrada', 'Spearman correlation of neighbour word lengths') 2
+   ('Quadrada', '[R1.3] p/f among gallows, first line of paragraph (%)') 3
+   ('Round one', 'junction, bits') 3
+   ('Round one', 'middles') 3
+   ('Round one', 'next_line') 2
+   ('Round one', 'two_apart') 2

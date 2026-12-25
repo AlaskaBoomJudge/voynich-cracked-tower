@@ -1,0 +1,17 @@
+34 tests as ranked                            skribe 84  drift 67  echo 67  big 62  stream 61  e3 61  markelov 58  markelov_rep 55  chain 54  syll 50  shuffled 43
+without Sign chains                           skribe 85  drift 64  echo 62  e3 59  markelov 58  markelov_rep 57  big 57  stream 55  chain 50  syll 46  shuffled 34
+without Stock of words                        skribe 84  echo 64  drift 62  e3 57  stream 56  big 56  markelov 55  markelov_rep 53  chain 49  syll 43  shuffled 37
+without Look-alike neighbors                  skribe 86  drift 68  echo 66  big 62  stream 61  e3 59  markelov 57  chain 54  markelov_rep 53  syll 50  shuffled 41
+without Joins across spaces                   skribe 84  drift 66  echo 64  markelov 61  big 60  e3 60  stream 58  markelov_rep 58  chain 52  shuffled 47  syll 46
+without Line starts, ends                     skribe 85  drift 67  echo 66  e3 62  big 61  markelov 60  stream 59  markelov_rep 57  syll 56  chain 54  shuffled 47
+without Paragraph tops                        skribe 83  drift 79  echo 78  big 72  stream 71  e3 71  chain 63  markelov 63  syll 59  markelov_rep 56  shuffled 50
+without Page to page                          skribe 83  big 67  echo 66  stream 65  drift 65  e3 59  chain 58  syll 55  markelov_rep 54  markelov 52  shuffled 44
+without the five table tests                  skribe 84  markelov 67  drift 67  echo 66  markelov_rep 66  e3 64  big 61  stream 60  chain 54  syll 52  shuffled 44
+
+average rank with one program per author, ours is ...
+   drift {'drift': 1.6, 'skribe': 3.0, 'e3': 3.4, 'chain': 3.7, 'shuffled': 4.9, 'syll': 5.0, 'markelov': 7.0}
+   big {'big': 1.3, 'skribe': 3.0, 'e3': 3.4, 'chain': 3.7, 'syll': 5.0, 'shuffled': 5.2, 'markelov': 7.0}
+   echo {'echo': 2.2, 'skribe': 3.0, 'e3': 3.0, 'chain': 3.4, 'shuffled': 4.9, 'syll': 5.0, 'markelov': 7.0}
+   stream {'stream': 1.6, 'skribe': 2.6, 'e3': 3.4, 'chain': 3.7, 'syll': 5.0, 'shuffled': 5.2, 'markelov': 7.0}
+head to head on the three lists that are not the skribe's: {'skribe': [87.0, 81.9, 76.6], 'drift': [82.7, 85.4, 85.5], 'big': [81.2, 83.4, 88.0]}
+second detective: skribe harder to spot than the drift wheel in 100% of redraws

@@ -1,0 +1,15 @@
+my own marks, 34 tests: {'skribe': np.float64(84.1), 'drift': np.float64(67.4), 'echo': np.float64(66.5), 'big': np.float64(62.0), 'stream': np.float64(61.0), 'e3': np.float64(61.0), 'markelov': np.float64(57.9), 'markelov_rep': np.float64(55.3), 'chain': np.float64(54.2), 'syll': np.float64(50.5), 'shuffled': np.float64(42.7)}
+random weights for the seven kinds, first place: {'skribe': np.float64(97.2), 'drift': np.float64(1.2), 'echo': np.float64(0.4), 'big': np.float64(1.1), 'stream': np.float64(0.0)}
+redrawing tests AND kinds AND texts, all seven kinds: skribe 84, drift 67; skribe ahead of drift 92%, ahead of both drift and echo 89%
+redrawing tests AND kinds AND texts, without paragraph tops: skribe 83, drift 79; skribe ahead of drift 78%, ahead of both drift and echo 70%
+redrawing tests AND kinds AND texts, without paragraph tops and page to page: skribe 81, drift 78; skribe ahead of drift 64%, ahead of both drift and echo 50%
+skribe minus drift by kind: [ -7. -13.  11.  10.  13.  92.  12.]
+
+other people's lists, all four: {'big': 2.2, 'drift': 2.7, 'stream': 3.6, 'skribe': 4.7, 'echo': 5.0, 'e3': 6.4, 'chain': 6.8, 'shuffled': 7.9, 'syll': 8.4, 'markelov': 9.9, 'markelov_rep': 11.0}
+  without Markelov's list: {'big': 1.7, 'drift': 2.9, 'stream': 3.2, 'echo': 4.7, 'e3': 6.0, 'chain': 6.2, 'skribe': 6.6, 'shuffled': 6.9, 'syll': 7.7, 'markelov': 9.9, 'markelov_rep': 11.0}
+  without Quadrada's list: {'drift': 2.5, 'big': 2.6, 'stream': 4.1, 'skribe': 4.7, 'echo': 5.3, 'chain': 6.8, 'e3': 6.9, 'shuffled': 7.7, 'syll': 8.7, 'markelov': 9.9, 'markelov_rep': 11.0}
+  without Beyer's list: {'big': 1.8, 'stream': 3.0, 'drift': 3.3, 'skribe': 4.9, 'echo': 6.0, 'e3': 6.4, 'chain': 6.8, 'shuffled': 7.7, 'syll': 8.7, 'markelov': 9.9, 'markelov_rep': 11.0}
+  without SachekDenis's list: {'drift': 2.2, 'big': 2.6, 'skribe': 2.7, 'stream': 4.1, 'echo': 4.1, 'e3': 6.3, 'chain': 7.2, 'syll': 8.4, 'shuffled': 9.5, 'markelov': 9.9, 'markelov_rep': 11.0}
+  points on the lists, skribe / drift / big / shuffled words: {'Markelov': [87, 83, 81, 69], 'Quadrada': [85, 79, 79, 67], 'Beyer': [82, 85, 83, 75], 'SachekDenis': [77, 85, 88, 88]}
+  marks = passed or not (2 error widths): {'drift': 2.4, 'big': 2.5, 'stream': 3.6, 'skribe': 5.4, 'echo': 5.6, 'e3': 6.0, 'chain': 6.5, 'shuffled': 7.1, 'syll': 8.8, 'markelov': 9.9, 'markelov_rep': 11.0}
+  three lists nobody of skribe or wheels wrote, mean points: {'skribe': np.float64(81.8), 'drift': np.float64(84.5), 'big': np.float64(84.2), 'stream': np.float64(83.5), 'echo': np.float64(80.4)} | Markelov and Beyer only: {'skribe': np.float64(84.4), 'drift': np.float64(84.1), 'big': np.float64(82.3), 'stream': np.float64(81.3), 'echo': np.float64(80.7)}

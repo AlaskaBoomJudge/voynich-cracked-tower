@@ -1,0 +1,14 @@
+## s2 texts {('skribe', 'B1'): 12} 179 s
+REAL            87.4 [87, 87] | Sign chai 99 Stock of  76 Look-alik 89 Joins acr 88 Line star 99 Paragraph 67 Page to p 94 | without paragraph tops 90.9
+skribe          76.2 [68, 85] | Sign chai 75 Stock of  67 Look-alik 75 Joins acr 72 Line star 85 Paragraph 79 Page to p 81 | without paragraph tops 75.7
+drift           68.0 [71, 65] | Sign chai 87 Stock of  82 Look-alik 64 Joins acr 70 Line star 79 Paragraph 26 Page to p 68 | without paragraph tops 74.9
+echo            71.0 [69, 73] | Sign chai 90 Stock of  86 Look-alik 73 Joins acr 79 Line star 78 Paragraph 27 Page to p 65 | without paragraph tops 78.4
+big             65.6 [65, 66] | Sign chai 97 Stock of  92 Look-alik 61 Joins acr 80 Line star 80 Paragraph 24 Page to p 25 | without paragraph tops 72.5
+stream          63.6 [64, 64] | Sign chai 96 Stock of  83 Look-alik 63 Joins acr 70 Line star 80 Paragraph 24 Page to p 30 | without paragraph tops 70.3
+e3              59.8 [61, 59] | Sign chai 70 Stock of  65 Look-alik 62 Joins acr 74 Line star 65 Paragraph 29 Page to p 54 | without paragraph tops 65.0
+markelov        52.1 [56, 49] | Sign chai 61 Stock of  61 Look-alik 60 Joins acr 30 Line star 45 Paragraph 48 Page to p 60 | without paragraph tops 52.8
+markelov_rep    58.2 [63, 53] | Sign chai 60 Stock of  56 Look-alik 65 Joins acr 30 Line star 50 Paragraph 59 Page to p 88 | without paragraph tops 58.1
+chain           59.7 [60, 60] | Sign chai 81 Stock of  75 Look-alik 61 Joins acr 78 Line star 70 Paragraph 23 Page to p 30 | without paragraph tops 65.7
+syll            50.8 [51, 50] | Sign chai 77 Stock of  80 Look-alik 59 Joins acr 69 Line star 23 Paragraph 20 Page to p 27 | without paragraph tops 55.9
+shuffled        40.1 [45, 36] | Sign chai 98 Stock of  55 Look-alik 52 Joins acr 5 Line star 22 Paragraph 19 Page to p 30 | without paragraph tops 43.6
+e3_pub          60.0 [57, 63] | Sign chai 53 Stock of  64 Look-alik 65 Joins acr 70 Line star 71 Paragraph 27 Page to p 70 | without paragraph tops 65.5

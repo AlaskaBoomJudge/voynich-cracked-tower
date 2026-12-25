@@ -1,0 +1,4 @@
+A1 real pages 4.8 (shuffled 4.0) | skribe 5.4 (2.9) | drift 3.4 (2.8) | chain 4.0 (3.6)
+A2 real pages 4.8 (shuffled 3.5) | skribe 6.6 (4.5) | drift 4.7 (3.9) | chain 6.0 (5.0)
+B1 real pages 3.9 (shuffled 0.9) | skribe 2.4 (1.3) | drift 1.6 (1.0) | chain 2.1 (1.3)
+B2 real pages 4.1 (shuffled 1.0) | skribe 2.4 (1.1) | drift 1.6 (0.6) | chain 1.7 (1.2)

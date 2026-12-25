@@ -1,0 +1,36 @@
+words even, odd 17205 16436
+even->odd real against real, tier 2 error 2.90
+   his unedited document() tier 2 error 4.23 | both tiers 3.38
+   our layout version tier 2 error 3.81 | both tiers 3.33
+     line chars mean                real   42.029 his   44.301 ours   42.175
+     line chars sd                  real   16.050 his   14.477 ours   17.590
+     words per line mean            real    8.125 his    8.539 ours    8.125
+     lines                          real 2023.000 his 1937.000 ours 2023.000
+     paras                          real  392.000 his  377.000 ours  392.000
+     para lines mean                real    5.161 his    5.138 ours    5.161
+     para/line-initial gallows %    real   21.997 his   19.205 ours   19.179
+     all gallows %                  real   10.653 his   11.070 ours   11.505
+     onset ent ropy                 real    3.489 his    3.472 ours    3.480
+     qo- onset %                    real   15.192 his   15.502 ours   15.320
+     ch- onset %                    real   15.782 his   16.493 ours   16.543
+     y- onset %                     real    4.399 his    4.740 ours    4.581
+     top10 (first,last) pairs %     real   50.402 his   49.813 ours   50.085
+     distinct (first,last) pairs    real  187.000 his  182.000 ours  191.000
+     zipf slope (top500)            real   -0.904 his   -0.928 ours   -0.916
+     hapax share of types %         real   71.586 his   68.386 ours   68.047
+     adjacent identical words %     real    0.870 his    1.028 ours    1.205
+     repeated word-pair %           real   15.284 his   16.011 ours   15.394
+     H pos1 from start              real    3.203 his    3.213 ours    3.218
+     H pos1 from end                real    2.451 his    2.381 ours    2.384
+     H pos2 from start              real    3.260 his    3.267 ours    3.272
+     H pos2 from end                real    2.893 his    2.926 ours    2.925
+     H pos3 from start              real    3.478 his    3.498 ours    3.507
+     H pos3 from end                real    3.275 his    3.302 ours    3.289
+     H pos4 from start              real    3.604 his    3.614 ours    3.610
+     H pos4 from end                real    3.364 his    3.392 ours    3.392
+     len>=8 %                       real    8.329 his    9.317 ours    8.859
+     len>=10 %                      real    1.758 his    1.741 ours    1.807
+     len<=2 %                       real    7.240 his    7.322 ours    7.307
+odd->even real against real, tier 2 error 2.92
+   his unedited document() tier 2 error 5.55 | both tiers 3.45
+   our layout version tier 2 error 4.64 | both tiers 2.91

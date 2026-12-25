@@ -1,0 +1,6 @@
+## deal2 texts {('skribe', 'A1'): 8} 138 s
+REAL            84.7 [94, 94, 75, 75] | Sign chai 75 Stock of  62 Look-alik 97 Joins acr 93 Line star 97 Paragraph 86 Page to p 82 | without paragraph tops 84.6
+skribe          80.4 [79, 94, 75, 74] | Sign chai 75 Stock of  60 Look-alik 80 Joins acr 81 Line star 88 Paragraph 93 Page to p 84 | without paragraph tops 78.2
+drift           60.0 [66, 68, 51, 55] | Sign chai 77 Stock of  62 Look-alik 64 Joins acr 73 Line star 78 Paragraph 0 Page to p 65 | without paragraph tops 70.0
+echo            60.8 [61, 69, 56, 57] | Sign chai 73 Stock of  58 Look-alik 71 Joins acr 80 Line star 80 Paragraph 0 Page to p 64 | without paragraph tops 70.9
+big             55.6 [58, 63, 47, 54] | Sign chai 74 Stock of  61 Look-alik 63 Joins acr 76 Line star 81 Paragraph 0 Page to p 34 | without paragraph tops 64.9

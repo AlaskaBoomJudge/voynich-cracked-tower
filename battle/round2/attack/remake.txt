@@ -1,0 +1,4 @@
+A1 {'skribe': True, 'e3': True, 'e3_pub': True, 'syll': True}
+A2 {'skribe': True, 'e3': True, 'e3_pub': True, 'syll': True}
+B1 {'skribe': True, 'e3': True, 'e3_pub': True, 'syll': True}
+B2 {'skribe': True, 'e3': True, 'e3_pub': True, 'syll': True}

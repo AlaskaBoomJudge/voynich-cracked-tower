@@ -1,0 +1,77 @@
+first word of a paragraph / inner words, length in signs
+   skribe       A1   0%  A2   0%  B1   0%  B2   0%
+   e3           A1   0%  A2   0%  B1   0%  B2   0%
+   syll         A1   0%  A2   0%  B1   0%  B2   0%
+   drift        A1   0%  A2   0%  B1   0%  B2   0%
+   echo         A1   0%  A2   0%  B1   0%  B2   0%
+   big          A1   0%  A2   0%  B1   0%  B2   0%
+   stream       A1   0%  A2   0%  B1   0%  B2   0%
+   markelov     A1   0%  A2   0%  B1   6%  B2   0%
+   markelov_rep A1   0%  A2   0%  B1   0%  B2  19%
+   chain        A1   0%  A2   0%  B1   0%  B2   0%
+   shuffled     A1   0%  A2   0%  B1   0%  B2   0%
+second words starting sh, %
+   skribe       A1   0%  A2  81%  B1   0%  B2   0%
+   e3           A1   0%  A2  69%  B1   0%  B2   0%
+   syll         A1   0%  A2  69%  B1   0%  B2   0%
+   drift        A1   0%  A2  88%  B1   0%  B2   6%
+   echo         A1   0%  A2  94%  B1   0%  B2   0%
+   big          A1   0%  A2  94%  B1   0%  B2   0%
+   stream       A1   0%  A2 100%  B1   0%  B2   0%
+   markelov     A1   0%  A2   0%  B1   0%  B2   0%
+   markelov_rep A1   0%  A2   6%  B1   0%  B2   0%
+   chain        A1   0%  A2  75%  B1   0%  B2   0%
+   shuffled     A1   0%  A2  81%  B1   0%  B2   0%
+second words with t, %
+   skribe       A1  25%  A2   0%  B1   0%  B2   6%
+   e3           A1  12%  A2   0%  B1   0%  B2   0%
+   syll         A1   6%  A2   0%  B1   0%  B2   0%
+   drift        A1  19%  A2   0%  B1   0%  B2   0%
+   echo         A1  25%  A2   0%  B1   0%  B2   0%
+   big          A1  31%  A2   0%  B1   0%  B2   0%
+   stream       A1  44%  A2   0%  B1   0%  B2   0%
+   markelov     A1  44%  A2   6%  B1   0%  B2   0%
+   markelov_rep A1  12%  A2  25%  B1   0%  B2  19%
+   chain        A1  38%  A2   0%  B1   0%  B2   0%
+   shuffled     A1   0%  A2   0%  B1   0%  B2   0%
+words two apart alike, % above same page
+   skribe       A1  50%  A2  50%  B1   0%  B2   0%
+   e3           A1   6%  A2   6%  B1   0%  B2   0%
+   syll         A1   0%  A2   0%  B1   0%  B2   0%
+   drift        A1   0%  A2   0%  B1   0%  B2   0%
+   echo         A1   6%  A2  19%  B1   0%  B2   0%
+   big          A1   0%  A2   0%  B1   0%  B2   0%
+   stream       A1   6%  A2   0%  B1   0%  B2   0%
+   markelov     A1   0%  A2   0%  B1   0%  B2   0%
+   markelov_rep A1   0%  A2   6%  B1   0%  B2   0%
+   chain        A1   0%  A2   0%  B1   0%  B2   0%
+   shuffled     A1   0%  A2   0%  B1   0%  B2   0%
+next line alike, % above lines 5 to 7 down
+   skribe       A1  12%  A2   0%  B1   0%  B2   0%
+   e3           A1   0%  A2   0%  B1   0%  B2   0%
+   syll         A1   0%  A2   0%  B1   0%  B2   0%
+   drift        A1   0%  A2   0%  B1   0%  B2   0%
+   echo         A1   0%  A2   0%  B1  19%  B2   0%
+   big          A1   0%  A2   0%  B1   0%  B2   0%
+   stream       A1   0%  A2   0%  B1   0%  B2   0%
+   markelov     A1   0%  A2   0%  B1   0%  B2   0%
+   markelov_rep A1  25%  A2  75%  B1   0%  B2  62%
+   chain        A1   0%  A2   0%  B1   0%  B2   0%
+   shuffled     A1   0%  A2   0%  B1   0%  B2   0%
+one-off words, % of different words
+   skribe       A1   0%  A2   0%  B1   0%  B2   0%
+   e3           A1   0%  A2   0%  B1   0%  B2   0%
+   syll         A1  50%  A2  75%  B1 100%  B2 100%
+   drift        A1  38%  A2   0%  B1  56%  B2  31%
+   echo         A1   0%  A2   0%  B1   0%  B2   0%
+   big          A1   6%  A2   0%  B1  50%  B2  38%
+   stream       A1   0%  A2   0%  B1   0%  B2   0%
+   markelov     A1   0%  A2   0%  B1   0%  B2   0%
+   markelov_rep A1   0%  A2   0%  B1  19%  B2   6%
+   chain        A1   0%  A2   0%  B1  69%  B2  25%
+   shuffled     A1  94%  A2   0%  B1   0%  B2   0%
+gen_e, star list, short alphabet
+B1 as_published {'first word of a paragraph / inner words, length in signs': (np.float64(1.29), 0.97), 'words two apart alike, % above same page': (np.float64(10.37), 9.51), 'next line alike, % above lines 5 to 7 down': (np.float64(3.02), 3.15)} (book, gen_e)
+B1 refitted {'first word of a paragraph / inner words, length in signs': (np.float64(1.29), 0.98), 'words two apart alike, % above same page': (np.float64(10.37), 7.77), 'next line alike, % above lines 5 to 7 down': (np.float64(3.02), 0.86)} (book, gen_e)
+B2 as_published {'first word of a paragraph / inner words, length in signs': (np.float64(1.3), 0.96), 'words two apart alike, % above same page': (np.float64(11.39), 10.62), 'next line alike, % above lines 5 to 7 down': (np.float64(2.93), 3.28)} (book, gen_e)
+B2 refitted {'first word of a paragraph / inner words, length in signs': (np.float64(1.3), 0.98), 'words two apart alike, % above same page': (np.float64(11.39), 11.41), 'next line alike, % above lines 5 to 7 down': (np.float64(2.93), 5.51)} (book, gen_e)

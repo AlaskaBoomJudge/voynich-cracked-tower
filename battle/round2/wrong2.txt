@@ -1,0 +1,266 @@
+183 of 205 tests are passed by the real other half in all four matches.
+How many of these each program passes in all four: {'Big wheel': np.int64(124), 'Skribe (Quadrada)': np.int64(123), 'Stream + position': np.int64(122), 'Drift wheel': np.int64(121), 'Letter chain': np.int64(103), 'Echo wheel': np.int64(96), 'Shuffled words': np.int64(94), 'Syllables (SachekDenis)': np.int64(89), 'E3 (Beyer)': np.int64(84), 'Markelov': np.int64(68), 'Markelov + repairs (our change)': np.int64(48)}
+
+PASSED BY NO PROGRAM IN ALL FOUR MATCHES: 10
+
+Quadrada: Spearman correlation of neighbour word lengths | most matches passed: markelov_rep 2, skribe 2, drift 1, e3 1
+   A1 book 0.099 (other half 0.102) skribe 0.181 drift 0.055  all programs -0.003 to 0.181
+   A2 book 0.102 (other half 0.099) skribe 0.182 drift 0.040  all programs 0.001 to 0.182
+   B1 book 0.223 (other half 0.178) skribe 0.217 drift 0.067  all programs -0.002 to 0.217
+   B2 book 0.178 (other half 0.223) skribe 0.224 drift 0.076  all programs -0.002 to 0.224
+
+Beyer: T5 step to next page | most matches passed: echo 2, e3 2, markelov_rep 1, drift 1
+   A1 book 0.071 (other half 0.064) skribe 0.044 drift 0.088  all programs 0.021 to 0.088
+   A2 book 0.064 (other half 0.071) skribe 0.042 drift 0.084  all programs 0.020 to 0.084
+   B1 book 0.026 (other half 0.032) skribe 0.013 drift 0.092  all programs 0.004 to 0.092
+   B2 book 0.032 (other half 0.026) skribe 0.013 drift 0.099  all programs 0.004 to 0.099
+
+Round one: next_line | most matches passed: markelov_rep 2, skribe 2, e3 2, echo 1
+   A1 book 8.261 (other half 9.093) skribe 7.083 drift 0.310  all programs 0.159 to 9.175
+   A2 book 9.093 (other half 8.261) skribe 5.138 drift 0.853  all programs -0.266 to 11.238
+   B1 book 6.749 (other half 7.385) skribe 2.550 drift -0.068  all programs -0.240 to 5.066
+   B2 book 7.385 (other half 6.749) skribe 2.500 drift -0.029  all programs -0.149 to 10.163
+
+Beyer: T5 any two pages | most matches passed: markelov 2, markelov_rep 2, drift 2, e3 2
+   A1 book 0.102 (other half 0.105) skribe 0.060 drift 0.087  all programs 0.021 to 0.088
+   A2 book 0.105 (other half 0.102) skribe 0.059 drift 0.084  all programs 0.020 to 0.158
+   B1 book 0.044 (other half 0.057) skribe 0.029 drift 0.094  all programs 0.004 to 0.094
+   B2 book 0.057 (other half 0.044) skribe 0.028 drift 0.096  all programs 0.004 to 0.143
+
+Round one: two_apart | most matches passed: markelov 2, markelov_rep 2, big 2, echo 2
+   A1 book 6.821 (other half 1.954) skribe 1.871 drift 1.180  all programs -1.783 to 2.379
+   A2 book 1.954 (other half 6.821) skribe 3.121 drift 2.565  all programs -1.706 to 3.121
+   B1 book 9.570 (other half 12.606) skribe 3.551 drift 2.554  all programs -0.080 to 3.551
+   B2 book 12.606 (other half 9.570) skribe 3.928 drift 3.010  all programs -0.235 to 3.928
+
+Quadrada: [R1.3] p/f among gallows, first line of paragraph (%) | most matches passed: skribe 3, markelov_rep 1, shuffled 1, syll 1
+   A1 book 35.743 (other half 44.937) skribe 32.861 drift 11.278  all programs 7.796 to 52.849
+   A2 book 44.937 (other half 35.743) skribe 31.102 drift 8.943  all programs 7.194 to 52.677
+   B1 book 23.804 (other half 23.886) skribe 28.946 drift 11.448  all programs 10.066 to 55.530
+   B2 book 23.886 (other half 23.804) skribe 29.038 drift 8.958  all programs 7.973 to 55.524
+
+Round one: middles | most matches passed: big 3, skribe 3, markelov_rep 2, syll 2
+   A1 book 5.162 (other half 2.107) skribe 0.785 drift 0.218  all programs -0.054 to 0.785
+   A2 book 2.107 (other half 5.162) skribe 0.808 drift 0.717  all programs -0.082 to 1.070
+   B1 book 7.043 (other half 6.911) skribe 3.391 drift 1.606  all programs 0.052 to 3.391
+   B2 book 6.911 (other half 7.043) skribe 2.752 drift 1.662  all programs 0.074 to 4.603
+
+Beyer: T2b room left at line ends | most matches passed: e3 3, markelov 2, markelov_rep 2, big 2
+   A1 book 4.769 (other half 4.838) skribe 6.382 drift 5.708  all programs 5.316 to 6.382
+   A2 book 4.838 (other half 4.769) skribe 6.452 drift 5.733  all programs 4.913 to 6.452
+   B1 book 2.028 (other half 2.487) skribe 6.693 drift 5.021  all programs 3.268 to 6.693
+   B2 book 2.487 (other half 2.028) skribe 6.523 drift 5.053  all programs 2.768 to 6.523
+
+Round one: junction, bits | most matches passed: markelov 3, markelov_rep 3, stream 3, echo 3
+   A1 book 0.122 (other half 0.124) skribe 0.138 drift 0.163  all programs 0.001 to 0.190
+   A2 book 0.124 (other half 0.122) skribe 0.161 drift 0.173  all programs 0.001 to 0.189
+   B1 book 0.262 (other half 0.229) skribe 0.249 drift 0.244  all programs 0.000 to 0.274
+   B2 book 0.229 (other half 0.262) skribe 0.252 drift 0.271  all programs 0.001 to 0.296
+
+Beyer: T4b same place, 3 below | most matches passed: markelov 3, markelov_rep 3, big 3, stream 3
+   A1 book 1.494 (other half 1.141) skribe 0.989 drift 0.981  all programs 0.975 to 1.047
+   A2 book 1.141 (other half 1.494) skribe 1.062 drift 0.959  all programs 0.959 to 1.062
+   B1 book 0.968 (other half 0.911) skribe 1.024 drift 1.002  all programs 0.990 to 1.024
+   B2 book 0.911 (other half 0.968) skribe 1.012 drift 1.005  all programs 0.988 to 1.026
+
+MISSED BY skribe in 3 or 4 matches, always on the same side, real half passes all four:
+   Round one | hapax share z [-2.2, -3.2, -2.1, -1.5] book [0.266, 0.278, 0.243, 0.246] fake [0.21, 0.196, 0.177, 0.199]
+   Markelov | hapax share z [-2.2, -3.2, -2.1, -1.5] book [0.266, 0.278, 0.243, 0.246] fake [0.21, 0.196, 0.177, 0.199]
+   Quadrada | Hapax (% of types) z [-4.3, -5.1, -3.4, -3.5] book [71.904, 72.268, 69.367, 70.581] fake [62.896, 61.705, 61.366, 62.414]
+   Beyer | battery hapax z [-4.3, -5.1, -3.4, -3.5] book [0.719, 0.722, 0.694, 0.706] fake [0.629, 0.617, 0.614, 0.624]
+   Beyer | T2b room left at line ends z [2.4, 2.4, 13.8, 12.0] book [4.769, 4.838, 2.028, 2.487] fake [6.382, 6.452, 6.693, 6.523]
+   Beyer | T5 step to next page z [-2.9, -2.4, -2.6, -3.7] book [0.071, 0.064, 0.026, 0.032] fake [0.044, 0.042, 0.013, 0.013]
+   Beyer | T5 any two pages z [-2.5, -2.7, -1.4, -2.7] book [0.102, 0.105, 0.044, 0.057] fake [0.06, 0.059, 0.029, 0.028]
+   Beyer | T7b odd words per 1000 z [-3.1, -4.7, -1.6, -2.3] book [91.429, 99.281, 85.699, 102.37] fake [56.227, 46.205, 48.854, 51.272]
+   Beyer | T7b odd words that recur z [8.0, 6.6, 2.9, 1.8] book [0.006, 0.015, 0.024, 0.064] fake [0.088, 0.082, 0.128, 0.127]
+   SachekDenis | line chars sd z [3.8, 3.6, 3.6, 4.3] book [9.92, 10.644, 12.764, 12.001] fake [12.493, 13.046, 16.298, 16.198]
+   SachekDenis | hapax share of types % z [-4.3, -5.1, -3.4, -3.5] book [71.904, 72.268, 69.367, 70.581] fake [62.896, 61.705, 61.366, 62.414]
+
+MISSED BY drift in 3 or 4 matches, always on the same side, real half passes all four:
+   Round one | near2_5 z [-2.8, -3.3, -4.9, -5.4] book [5.135, 6.605, 7.434, 8.11] fake [-0.552, -0.148, -0.382, -0.548]
+   Round one | next_line z [-2.6, -2.7, -4.9, -5.4] book [8.261, 9.093, 6.749, 7.385] fake [0.31, 0.853, -0.068, -0.029]
+   Round one | middles z [-2.4, -0.7, -2.2, -2.1] book [5.162, 2.107, 7.043, 6.911] fake [0.218, 0.717, 1.606, 1.662]
+   Round one | first_js z [2.2, 1.3, 7.4, 5.0] book [4.423, 4.423, 3.163, 3.163] fake [9.617, 7.447, 12.921, 9.772]
+   Round one | p,f at paragraph start z [-5.6, -6.1, -9.3, -8.2] book [0.405, 0.445, 0.627, 0.563] fake [-0.007, -0.002, 0.003, 0.014]
+   Round one | top_pf z [-4.8, -5.8, -4.7, -4.7] book [15.688, 19.481, 15.264, 14.71] fake [-0.639, -0.274, 0.412, -0.041]
+   Round one | par_js z [11.9, 15.0, 13.7, 9.5] book [7.235, 7.235, 3.285, 3.285] fake [45.979, 56.333, 40.658, 29.185]
+   Markelov | p,f at paragraph start z [-5.6, -6.1, -9.3, -8.2] book [0.405, 0.445, 0.627, 0.563] fake [-0.007, -0.002, 0.003, 0.014]
+   Quadrada | Spearman correlation of neighbour word lengths z [-1.5, -2.2, -4.1, -2.7] book [0.099, 0.102, 0.223, 0.178] fake [0.055, 0.04, 0.067, 0.076]
+   Quadrada | [R14.1] Bare gallows at line start (%) z [4.4, 2.5, 8.2, 7.5] book [6.09, 7.821, 4.988, 7.104] fake [21.081, 16.313, 26.746, 27.179]
+   Quadrada | [R5.1] Gallows on first word of paragraph (%) z [-8.3, -9.0, -11.7, -10.4] book [90.123, 94.898, 96.296, 91.971] fake [50.957, 52.296, 46.63, 47.792]
+   Quadrada | [R1.3] p/f among gallows, first line of paragraph (%) z [-4.0, -5.9, -2.2, -2.6] book [35.743, 44.937, 23.804, 23.886] fake [11.278, 8.943, 11.448, 8.958]
+   Quadrada | [first line] frequent words, first line / other lines z [2.2, 1.5, 5.1, 4.3] book [0.784, 0.846, 0.61, 0.685] fake [0.993, 0.991, 0.995, 1.013]
+   Beyer | T4c next line alike z [-2.1, -2.0, -2.4, -2.8] book [1.059, 1.056, 1.05, 1.059] fake [1.014, 1.014, 1.0, 1.0]
+   Beyer | T5 step to next page z [1.9, 2.2, 13.3, 13.4] book [0.071, 0.064, 0.026, 0.032] fake [0.088, 0.084, 0.092, 0.099]
+   Beyer | T6a near-copies come back z [-2.8, -2.4, -1.1, -2.6] book [0.155, 0.144, 0.071, 0.182] fake [-0.017, -0.001, -0.01, -0.007]
+   SachekDenis | line chars sd z [2.6, 2.2, 2.0, 2.8] book [9.92, 10.644, 12.764, 12.001] fake [11.691, 12.154, 14.722, 14.719]
+
+PLAIN COUNTS
+
+signs in the first word of a paragraph
+   book A1 4.93 A2 4.93 B1 5.61 B2 5.35  | pages outside the battle: scribe 2 bathing 5.43, plants 5.14
+   markelov     A1 4.27 A2 4.45 B1 4.91 B2 5.16
+   markelov_rep A1 4.33 A2 4.50 B1 4.92 B2 4.98
+   big          A1 4.20 A2 4.24 B1 4.37 B2 4.49
+   stream       A1 4.15 A2 4.24 B1 4.39 B2 4.49
+   echo         A1 4.12 A2 4.19 B1 4.35 B2 4.46
+   drift        A1 4.13 A2 4.22 B1 4.36 B2 4.46
+   chain        A1 3.97 A2 4.10 B1 4.11 B2 4.28
+   shuffled     A1 3.62 A2 3.64 B1 4.14 B2 4.25
+   skribe       A1 4.17 A2 4.15 B1 4.43 B2 4.83
+   e3           A1 4.00 A2 4.15 B1 4.34 B2 4.90
+   syll         A1 3.68 A2 3.75 B1 4.30 B2 4.44
+
+same, against inner words of other lines (ratio)
+   book A1 1.44 A2 1.41 B1 1.37 B2 1.37  | pages outside the battle: scribe 2 bathing 1.33, plants 1.39
+   markelov     A1 1.18 A2 1.18 B1 1.23 B2 1.20
+   markelov_rep A1 1.18 A2 1.18 B1 1.23 B2 1.21
+   big          A1 1.19 A2 1.22 B1 1.08 B2 1.07
+   stream       A1 1.17 A2 1.22 B1 1.08 B2 1.07
+   echo         A1 1.16 A2 1.19 B1 1.06 B2 1.05
+   drift        A1 1.18 A2 1.22 B1 1.09 B2 1.07
+   chain        A1 1.11 A2 1.16 B1 1.00 B2 1.01
+   shuffled     A1 1.00 A2 1.00 B1 1.01 B2 1.00
+   skribe       A1 1.19 A2 1.19 B1 1.12 B2 1.18
+   e3           A1 1.11 A2 1.16 B1 1.05 B2 1.12
+   syll         A1 1.01 A2 1.01 B1 1.04 B2 1.05
+
+paragraph's first word 5 signs or more, %
+   book A1 62.96 A2 59.18 B1 85.19 B2 75.18  | pages outside the battle: scribe 2 bathing 72.34, plants 64.29
+   markelov     A1 38.40 A2 41.84 B1 61.57 B2 70.11
+   markelov_rep A1 39.66 A2 44.34 B1 61.94 B2 65.53
+   big          A1 40.74 A2 43.21 B1 46.54 B2 50.60
+   stream       A1 38.49 A2 43.24 B1 46.28 B2 49.85
+   echo         A1 38.64 A2 41.53 B1 45.50 B2 50.29
+   drift        A1 37.96 A2 42.70 B1 45.76 B2 48.74
+   chain        A1 29.38 A2 34.67 B1 35.89 B2 40.57
+   shuffled     A1 26.05 A2 26.51 B1 40.17 B2 43.58
+   skribe       A1 33.83 A2 36.12 B1 46.56 B2 60.24
+   e3           A1 32.75 A2 37.24 B1 41.30 B2 58.01
+   syll         A1 26.76 A2 29.62 B1 43.61 B2 48.83
+
+line-first words that end in m, %
+   book A1 0.39 A2 0.74 B1 0.00 B2 0.00  | pages outside the battle: scribe 2 bathing 0.00, plants 0.47
+   markelov     A1 2.06 A2 0.41 B1 3.37 B2 2.77
+   markelov_rep A1 2.28 A2 0.30 B1 2.87 B2 2.50
+   big          A1 0.97 A2 0.74 B1 0.30 B2 0.23
+   stream       A1 0.92 A2 0.62 B1 0.35 B2 0.17
+   echo         A1 1.32 A2 0.86 B1 0.75 B2 0.53
+   drift        A1 1.00 A2 0.81 B1 0.50 B2 0.16
+   chain        A1 3.58 A2 1.39 B1 2.59 B2 2.81
+   shuffled     A1 3.89 A2 1.61 B1 2.61 B2 2.75
+   skribe       A1 2.12 A2 0.69 B1 0.58 B2 0.58
+   e3           A1 2.75 A2 1.19 B1 2.01 B2 2.94
+   syll         A1 3.15 A2 1.43 B1 1.00 B2 1.42
+
+m-ending inner words, %
+   book A1 0.81 A2 2.69 B1 0.72 B2 0.58  | pages outside the battle: scribe 2 bathing 0.02, plants 1.71
+   markelov     A1 2.05 A2 0.34 B1 3.14 B2 2.74
+   markelov_rep A1 2.20 A2 0.35 B1 2.80 B2 2.45
+   big          A1 2.71 A2 0.87 B1 0.56 B2 0.70
+   stream       A1 2.73 A2 0.86 B1 0.53 B2 0.66
+   echo         A1 2.76 A2 0.93 B1 0.78 B2 0.99
+   drift        A1 2.82 A2 0.92 B1 0.56 B2 0.74
+   chain        A1 4.09 A2 1.60 B1 2.69 B2 3.17
+   shuffled     A1 4.02 A2 1.51 B1 2.65 B2 3.08
+   skribe       A1 2.23 A2 0.72 B1 0.55 B2 0.70
+   e3           A1 3.92 A2 1.55 B1 2.94 B2 3.94
+   syll         A1 3.54 A2 1.35 B1 1.03 B2 1.44
+
+second words of lines with t, %
+   book A1 11.97 A2 10.44 B1 5.26 B2 6.87  | pages outside the battle: scribe 2 bathing 10.25, plants 6.70
+   markelov     A1 13.72 A2 14.68 B1 14.74 B2 18.51
+   markelov_rep A1 14.68 A2 16.60 B1 16.52 B2 18.70
+   big          A1 12.63 A2 14.29 B1 16.16 B2 14.99
+   stream       A1 12.40 A2 14.64 B1 16.45 B2 14.85
+   echo         A1 12.98 A2 14.21 B1 17.05 B2 15.22
+   drift        A1 13.10 A2 13.94 B1 15.88 B2 13.72
+   chain        A1 13.64 A2 14.52 B1 15.98 B2 15.25
+   shuffled     A1 15.15 A2 15.77 B1 16.12 B2 15.12
+   skribe       A1 13.70 A2 15.14 B1 16.08 B2 13.32
+   e3           A1 14.50 A2 16.33 B1 16.43 B2 15.93
+   syll         A1 14.57 A2 16.94 B1 15.80 B2 14.01
+
+inner words with t, %
+   book A1 14.42 A2 13.13 B1 12.97 B2 15.88  | pages outside the battle: scribe 2 bathing 12.80, plants 9.53
+   markelov     A1 13.42 A2 14.70 B1 14.66 B2 18.28
+   markelov_rep A1 14.35 A2 16.88 B1 16.55 B2 18.58
+   big          A1 13.02 A2 14.44 B1 16.70 B2 15.19
+   stream       A1 13.06 A2 14.58 B1 16.74 B2 15.32
+   echo         A1 13.16 A2 14.31 B1 17.79 B2 16.00
+   drift        A1 13.04 A2 14.49 B1 16.55 B2 15.06
+   chain        A1 13.25 A2 14.72 B1 16.35 B2 15.12
+   shuffled     A1 15.07 A2 15.93 B1 16.43 B2 15.15
+   skribe       A1 13.73 A2 14.90 B1 17.00 B2 14.14
+   e3           A1 14.35 A2 16.23 B1 16.50 B2 16.30
+   syll         A1 14.37 A2 16.50 B1 15.88 B2 14.20
+
+second words of lines that begin with sh, %
+   book A1 14.20 A2 9.28 B1 17.29 B2 16.76  | pages outside the battle: scribe 2 bathing 19.56, plants 12.92
+   markelov     A1 6.72 A2 6.75 B1 10.38 B2 4.69
+   markelov_rep A1 6.84 A2 6.35 B1 10.41 B2 5.43
+   big          A1 10.01 A2 11.19 B1 8.34 B2 10.13
+   stream       A1 9.60 A2 11.17 B1 8.35 B2 9.22
+   echo         A1 9.49 A2 11.36 B1 7.56 B2 8.93
+   drift        A1 9.69 A2 11.31 B1 8.80 B2 10.74
+   chain        A1 8.53 A2 10.18 B1 7.95 B2 8.37
+   shuffled     A1 8.10 A2 10.13 B1 7.19 B2 7.71
+   skribe       A1 8.39 A2 12.20 B1 9.19 B2 8.78
+   e3           A1 9.26 A2 10.04 B1 7.99 B2 9.94
+   syll         A1 7.42 A2 10.26 B1 7.74 B2 7.88
+
+inner words that begin with sh, %
+   book A1 9.81 A2 7.61 B1 7.62 B2 7.81  | pages outside the battle: scribe 2 bathing 13.45, plants 7.30
+   markelov     A1 6.86 A2 6.88 B1 10.38 B2 4.80
+   markelov_rep A1 7.11 A2 6.63 B1 10.62 B2 5.54
+   big          A1 9.82 A2 11.33 B1 8.33 B2 8.90
+   stream       A1 9.67 A2 11.32 B1 8.32 B2 8.70
+   echo         A1 9.15 A2 11.16 B1 7.47 B2 8.17
+   drift        A1 9.84 A2 11.13 B1 8.35 B2 9.24
+   chain        A1 8.49 A2 10.07 B1 7.81 B2 8.08
+   shuffled     A1 7.90 A2 10.14 B1 7.25 B2 7.71
+   skribe       A1 7.85 A2 10.88 B1 7.54 B2 7.85
+   e3           A1 9.40 A2 9.81 B1 8.00 B2 9.07
+   syll         A1 7.76 A2 10.22 B1 7.41 B2 7.85
+
+last words of lines with p, %
+   book A1 0.39 A2 0.56 B1 0.25 B2 1.64  | pages outside the battle: scribe 2 bathing 0.62, plants 0.47
+   markelov     A1 2.02 A2 1.94 B1 4.58 B2 4.36
+   markelov_rep A1 1.88 A2 2.17 B1 4.98 B2 5.49
+   big          A1 1.83 A2 0.92 B1 4.54 B2 4.16
+   stream       A1 1.88 A2 0.94 B1 4.77 B2 3.80
+   echo         A1 1.90 A2 0.96 B1 4.43 B2 3.98
+   drift        A1 2.05 A2 0.95 B1 4.54 B2 4.27
+   chain        A1 2.49 A2 1.66 B1 4.15 B2 3.42
+   shuffled     A1 3.26 A2 2.17 B1 5.90 B2 4.57
+   skribe       A1 1.21 A2 0.68 B1 3.17 B2 2.84
+   e3           A1 1.96 A2 1.86 B1 4.73 B2 4.14
+   syll         A1 3.25 A2 1.99 B1 5.45 B2 4.29
+
+inner words with p, %
+   book A1 0.22 A2 0.38 B1 0.22 B2 1.06  | pages outside the battle: scribe 2 bathing 0.46, plants 0.59
+   markelov     A1 2.09 A2 2.07 B1 4.59 B2 4.17
+   markelov_rep A1 2.06 A2 2.21 B1 4.99 B2 5.28
+   big          A1 2.75 A2 1.84 B1 4.24 B2 3.23
+   stream       A1 2.75 A2 1.85 B1 4.28 B2 3.39
+   echo         A1 2.67 A2 1.88 B1 4.42 B2 3.30
+   drift        A1 2.96 A2 1.95 B1 4.40 B2 3.58
+   chain        A1 2.61 A2 1.56 B1 4.30 B2 3.28
+   shuffled     A1 3.17 A2 2.17 B1 5.49 B2 4.53
+   skribe       A1 0.46 A2 0.20 B1 0.94 B2 0.31
+   e3           A1 2.40 A2 1.87 B1 4.32 B2 4.27
+   syll         A1 3.04 A2 2.03 B1 5.45 B2 4.42
+
+top-line words (not first) that end in t, %
+   book A1 0.00 A2 0.00 B1 0.07 B2 0.00  | pages outside the battle: scribe 2 bathing 0.14, plants 0.27
+   markelov     A1 1.62 A2 0.83 B1 0.17 B2 0.23
+   markelov_rep A1 0.79 A2 0.65 B1 0.12 B2 0.11
+   big          A1 0.27 A2 0.45 B1 0.19 B2 0.09
+   stream       A1 0.27 A2 0.46 B1 0.15 B2 0.14
+   echo         A1 0.23 A2 0.41 B1 0.19 B2 0.12
+   drift        A1 0.28 A2 0.55 B1 0.15 B2 0.13
+   chain        A1 0.29 A2 0.53 B1 0.15 B2 0.13
+   shuffled     A1 0.22 A2 0.53 B1 0.15 B2 0.11
+   skribe       A1 0.32 A2 0.96 B1 0.22 B2 0.16
+   e3           A1 0.25 A2 0.57 B1 0.13 B2 0.08
+   syll         A1 0.23 A2 0.75 B1 0.21 B2 0.19

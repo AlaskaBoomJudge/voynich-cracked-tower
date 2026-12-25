@@ -1,0 +1,15 @@
+{
+ "settings": {
+  "merges": 30,
+  "p_pair": 0.1,
+  "p_copy": 0.03,
+  "recency_alpha": 0.6,
+  "p_repeat": 0.0,
+  "gallows_scale": 0.7,
+  "fit_penalty": 0.75
+ },
+ "search_error": 7.080171836958779,
+ "frozen_search_error": 11.668384704357342,
+ "fresh_seeds_error": 7.4772166437057805,
+ "frozen_fresh_seeds_error": 11.411072968397754
+}

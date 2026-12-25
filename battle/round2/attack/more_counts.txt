@@ -1,0 +1,25 @@
+last words with a plain p (benched p not counted) below the top line: words / lines, %
+  book         {'A1': '2/508 = 0.4', 'A2': '3/534 = 0.6', 'B1': '1/401 = 0.2', 'B2': '6/365 = 1.6'}
+  skribe        A1 1.2 (2% of texts as low as the book) A2 0.7 (50% of texts as low as the book) B1 3.2 (0% of texts as low as the book) B2 2.8 (5% of texts as low as the book)
+  e3            A1 2.0 (0% of texts as low as the book) A2 1.9 (0% of texts as low as the book) B1 4.7 (0% of texts as low as the book) B2 4.1 (0% of texts as low as the book)
+  syll          A1 3.3 (0% of texts as low as the book) A2 2.0 (0% of texts as low as the book) B1 5.4 (0% of texts as low as the book) B2 4.3 (0% of texts as low as the book)
+  drift         A1 2.0 (0% of texts as low as the book) A2 0.9 (31% of texts as low as the book) B1 5.0 (0% of texts as low as the book) B2 4.3 (0% of texts as low as the book)
+  echo          A1 2.0 (0% of texts as low as the book) A2 0.9 (31% of texts as low as the book) B1 4.5 (0% of texts as low as the book) B2 3.6 (0% of texts as low as the book)
+  big           A1 2.1 (0% of texts as low as the book) A2 0.8 (38% of texts as low as the book) B1 4.9 (0% of texts as low as the book) B2 3.7 (0% of texts as low as the book)
+  stream        A1 1.8 (0% of texts as low as the book) A2 0.7 (50% of texts as low as the book) B1 4.7 (0% of texts as low as the book) B2 3.7 (0% of texts as low as the book)
+  markelov      A1 2.3 (0% of texts as low as the book) A2 1.5 (0% of texts as low as the book) B1 3.9 (0% of texts as low as the book) B2 3.3 (12% of texts as low as the book)
+  markelov_rep  A1 2.3 (0% of texts as low as the book) A2 1.7 (25% of texts as low as the book) B1 4.1 (0% of texts as low as the book) B2 2.1 (38% of texts as low as the book)
+  chain         A1 2.1 (0% of texts as low as the book) A2 1.5 (6% of texts as low as the book) B1 4.1 (0% of texts as low as the book) B2 3.3 (6% of texts as low as the book)
+  shuffled      A1 3.3 (0% of texts as low as the book) A2 1.9 (6% of texts as low as the book) B1 5.6 (0% of texts as low as the book) B2 4.4 (0% of texts as low as the book)
+  skribe_noslot A1 1.3 (5% of texts as low as the book) A2 0.7 (45% of texts as low as the book) B1 4.0 (0% of texts as low as the book) B2 2.8 (5% of texts as low as the book)
+  skribe_refit  A1 1.4 (2% of texts as low as the book) A2 0.7 (45% of texts as low as the book) B1 3.4 (0% of texts as low as the book) B2 2.7 (18% of texts as low as the book)
+  e3_pub        A1 2.3 (0% of texts as low as the book) A2 1.4 (5% of texts as low as the book) B1 4.5 (0% of texts as low as the book) B2 3.9 (0% of texts as low as the book)
+  syll_pub      A1 2.7 (0% of texts as low as the book) A2 1.9 (0% of texts as low as the book) B1 5.1 (0% of texts as low as the book) B2 4.2 (0% of texts as low as the book)
+
+Habits on all other pages of running text (only groups with 25 or more paragraphs)
+group | paragraphs | first word ratio | after a leading p t k f is taken off | 2nd word sh %, inner % | 2nd word t %, inner % | last word plain p %, inner plain p %
+in the battle, style A                  179 | 1.40 | 1.17 | 12, 9 | 11, 14 | 0.5, 0.3 | two apart 5%
+in the battle, style B                  272 | 1.28 | 1.08 | 17, 8 | 6, 14 | 0.9, 0.6 | two apart 12%
+scribe 1, section P, style A             44 | 1.32 | 1.16 | 16, 8 | 2, 4 | 0.6, 0.1 | two apart 12%
+scribe 2, section B, style B             86 | 1.27 | 1.10 | 20, 13 | 10, 13 | 0.6, 0.5 | two apart 8%
+scribe 2, section H, style B             42 | 1.35 | 1.12 | 13, 7 | 7, 10 | 0.5, 0.6 | two apart 2%

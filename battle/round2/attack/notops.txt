@@ -1,0 +1,2 @@
+all kinds : skribe ahead of drift in 100%, of both drift and echo in 100% of redraws
+without paragraph tops : skribe ahead of drift in 90%, of both drift and echo in 87% of redraws

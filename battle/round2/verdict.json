@@ -1,0 +1,92 @@
+{
+ "verdict": "holds with limits",
+ "claims": [
+  {
+   "claim": "The skribe clearly wins the 34-test checklist (84 against 67, real half 96)",
+   "result": "Holds, but most of the lead is one kind of test",
+   "why": "He is first in every set-up I ran: fresh texts 84 to 68, IT2a reading 84 to 69, two random deals of the sheets 82 to 66 and 80 to 61, scribe 2's bathing pages 76 to 71 (he loses one direction there). Paragraph tops give 13 of the 17 points, because our wheels have no paragraph rule. Without them it is 83 to 79, ahead in 90% of redraws, below the battle's own 95% mark. On scribe 2's pages the echo wheel then leads, 78 to 76."
+  },
+  {
+   "claim": "The detective picks out the real page at least 84% of the time against every fake",
+   "result": "Fails as worded",
+   "why": "The battle's own second detective gives 80% for the skribe. On scribe 2's pages the first one gives 75%, on a random deal 80%. The numbers depend on which sheets are dealt: the real other half gets 40% in the battle, but 8%, 16% and 84% in my other set-ups. What does hold: inside each deal, every fake tested is caught more often than the real half, by 13 points or more."
+  },
+  {
+   "claim": "The top places with the detective are too close to call",
+   "result": "Holds",
+   "why": "The battle's detective favors the drift wheel in two of my set-ups and the skribe in three. A detective I wrote anew favors drift on the battle's matches (85 against 91%). The battle's second one favors the skribe."
+  },
+  {
+   "claim": "The detective is fair: controls, page length, layout, rare signs",
+   "result": "Holds, with a loose yardstick",
+   "why": "Hiding the same word places on both sides changes nothing (skribe 87%, drift 85%). Line and page shapes are identical by design, and the judged pages have no ? marks. But star list results rest on three sheets a side."
+  },
+  {
+   "claim": "On other people's tests there is no settled winner",
+   "result": "Holds",
+   "why": "The order hangs on one weak list (SachekDenis), which gives shuffled real words 88 and the skribe 77. Without it the average places are drift 2.2, big wheel 2.6, skribe 2.7. I re-weighed the saved numbers; I did not run these lists on new texts."
+  },
+  {
+   "claim": "The outside programs ran as their authors meant",
+   "result": "Holds, near enough",
+   "why": "Run the authors' way, scores barely move: E3 62 and 63 instead of 61 and 62, syllables 49 and 45 instead of 50 and 49, skribe with drawing gaps put back 84. The skribe's files are byte for byte the author's, but his own slot file is still missing. E3 and the syllable program learn from far less text than their authors used."
+  },
+  {
+   "claim": "No judged words leaked into any contestant",
+   "result": "Holds",
+   "why": "From folders that hold only the learning file and a layout of x's, the ranked newcomers and E3 as published came out letter for letter the same (first two texts, all four matches). In all my matches every program, ours included, got dummy words instead of the judged ones, and scores did not drop."
+  },
+  {
+   "claim": "The skribe's settings had seen judged pages, effect unknown",
+   "result": "The effect is small",
+   "why": "With his hand-set numbers changed at random by about 30%, a new set for every text, he still scores 82."
+  },
+  {
+   "claim": "The contest is not tilted toward our own programs",
+   "result": "Mostly holds",
+   "why": "22 of 34 tests and four of the 11 programs are ours, yet an outsider wins. The copying rule was softened after copy counts on learning sheets were known. By round one's stricter advice the skribe would be out in one match (9.0 against a limit of 8.6). My own count finds no real copying by him."
+  },
+  {
+   "claim": "The strict search came back empty, and 10 tests are passed by no program in all four matches",
+   "result": "Holds",
+   "why": "My own recount gives 0 of 210 and the same 10 tests."
+  },
+  {
+   "claim": "No program makes a paragraph's first word long enough",
+   "result": "Holds, the strongest of the habits",
+   "why": "My count: book 1.27 to 1.41 times inner words, all 11 fakes 0.99 to 1.23, and gen_e 0.96 to 0.98. Only 4 of 704 single fake texts reach the book, all from Markelov's program or our repaired version. It also shows on scribe 1's jar pages (1.32) and scribe 2's pages. Much of it is the added tall sign: without it the book falls to 1.09 to 1.20, and our wheels get 1.02 to 1.18."
+  },
+  {
+   "claim": "Below the top line, last words almost never have p",
+   "result": "Likely on the star list, fails on the plant pages",
+   "why": "On plant pages it is only 2 of 508 and 3 of 534 words. In one plant match half of the skribe's texts are as low as the book."
+  },
+  {
+   "claim": "The second word of a line likes sh and avoids t (star list)",
+   "result": "Holds on the star list",
+   "why": "sh: 17% against 4 to 11% in fakes, also on scribe 2's pages and scribe 1's jar pages. It fails on one half of the plant pages (9%, most fakes 10 to 12%). t: 5 and 7% against 12 to 20%, weaker on other pages."
+  },
+  {
+   "claim": "No program gets it right that the next line resembles the line above, or that words two apart look alike",
+   "result": "Holds for the 11 ranked, not for all programs",
+   "why": "Bystroushaak's gen_e as published gets the next-line habit right on the star list, by the battle's measure and mine. Words two apart depend on the measure: gen_e passes mine and fails the battle's, and the skribe has 6 to 7% by mine, not 4%."
+  },
+  {
+   "claim": "The skribe has too few one-off words",
+   "result": "Holds",
+   "why": "61 to 63% of his different words, against 70 to 73% in the book."
+  }
+ ],
+ "safe_wording": "Quim Quadrada's skribe has the best score on our 34-test checklist: 84 of 100, against 67 for our best wheels and 96 for the real book's other half. It also came first on fresh texts, another reading and other pages. Most of its lead comes from paragraph openings, which our wheels do not try to copy. On other people's tests and with a trained detective the top places are too close to call. The detective spotted the best fakes about 75 to 97% of the time, depending on the pages, and always more often than real pages. No program we ranked makes the first word of a paragraph long enough. This does not show that the book is meaningless.",
+ "untested": [
+  "The skribe with its author's own slot file, which is still missing",
+  "The other people's lists on fresh texts, the IT2a reading or other sheets; I only re-weighed the saved numbers",
+  "The battle's second detective on new sheets",
+  "The scores of the finished texts (W10, Timm and Schinner, self-citation, Naibbe) and of gen_e",
+  "Our wheels with a paragraph rule, which would show how much of the skribe's lead is left",
+  "E3 and the syllable program with as much text as their authors used; on random deals and scribe 2's pages they kept settings found elsewhere",
+  "Random deal 2 covers only the skribe and three of our wheels, 8 texts per match",
+  "I did not read every outside file in full before running it: the main ones yes, the rest in part plus a search for network, system and file-writing calls, which found nothing that matters here"
+ ],
+ "picture_ok": "Not yet. The numbers match the tables, but four wordings should change. 1) 'On sheets no program had seen' should say that no program had learned words from them, since some settings had seen them. 2) 'What every fake still gets wrong' should say 'all 11 ranked fakes', and the plant-page row about p should go. 3) Add that most of the skribe's lead comes from paragraph tops. 4) Add that the detective's numbers hold only for this deal of sheets: the real half got 8 to 84% in others."
+}

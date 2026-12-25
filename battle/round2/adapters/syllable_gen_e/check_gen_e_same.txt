@@ -1,0 +1,19 @@
+pchedal chdy ykechypchy okey qokeey qokal chedy ychdal dain okal daldy / dain chek ch{cphh}dy daloky opchedy pechol chep ar okchy sal lkeey sar ain chedy / ychdain cheek cheoky eeokal chedy chckhy or orol okain eeal ok kar okar chal
+no glue, ours == his generate(): [True, True, True, True, True, True]
+real  0.027 0.007 3.103 0.122 0.182 0.158 0.245
+his   0.016 0.008 3.629 0.114 0.247 0.177 0.239
+ours  0.017 0.009 3.070 0.112 0.242 0.176 0.245
+@text 0
+@sheet T1
+@page f103r
+P pchey dain okchey qokdain okchey qoeedy okody qokeedy qokchedy qokody qopchlain
+L dain ain okody qokody okdain qokdain kechdy qokeedy qokedain okain chody chody qokain choain
+L qokechdy qokain qokechdy keey qokeey chody cheodain chody qoky okain olko lko ckheey qokeedy
+L olko lkedy okedy lkedy qoky dain okeechey dain chain
+P peedy okoeey qokedain okeedy qokain chody okalain chokar okeey qokeedy cheeedy
+L dcheeedy okeedy okeey qokalain cheockhey qoeol kal okeedy kchedy okeedy qokeedy ain
+L oldy qokeey lkedy qokain okody okeedy kal keedy lam
+P ploar chedy l keol lchey qokain chedy qokain qokeeody qolkeedy lkeedy
+L olkeey lkar olkeedy lkeedy qokain ched qokcheey lkeey lkain chedain chedain okeekdain okalam
+L ykeekdain chckhcheey okedy okleey ain ol olkey dol lk
+glyph loss 0 not short 0 44046 set()

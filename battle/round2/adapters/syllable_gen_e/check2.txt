@@ -1,0 +1,18 @@
+syllable_as_published A1 known 87 runs 1.21 slack 7.78
+syllable_refitted A1 known 76 runs 0.42 slack 6.45
+syllable_as_published A2 known 89 runs 1.14 slack 8.67
+syllable_refitted A2 known 70 runs 0.35 slack 6.58
+syllable_as_published B1 known 86 runs 1.11 slack 5.40
+syllable_refitted B1 known 74 runs 0.05 slack 3.09
+syllable_as_published B2 known 85 runs 0.82 slack 4.59
+syllable_refitted B2 known 75 runs 0.35 slack 3.18
+shorten B1.learn.txt shape kept True | different words 1705 -> 1424 | letters t f left outside rare signs: 0
+shorten syllable_refitted.B1.txt shape kept True | different words 25651 -> 20291 | letters t f left outside rare signs: 0
+B1 learning   {'runs': 0.027, 'same_first': 0.122, 'core_echo': 0.182, 'glued': 0.245, 'one_off': 0.205, 'types': 0.291}
+B1 gen_e_as_published {'runs': 0.016, 'same_first': 0.109, 'core_echo': 0.234, 'glued': 0.272, 'one_off': 0.102, 'types': 0.191}
+B1 gen_e_refitted {'runs': 0.01, 'same_first': 0.11, 'core_echo': 0.193, 'glued': 0.266, 'one_off': 0.173, 'types': 0.267}
+shorten B2.learn.txt shape kept True | different words 1918 -> 1558 | letters t f left outside rare signs: 0
+shorten syllable_refitted.B2.txt shape kept True | different words 23396 -> 18248 | letters t f left outside rare signs: 0
+B2 learning   {'runs': 0.02, 'same_first': 0.15, 'core_echo': 0.186, 'glued': 0.216, 'one_off': 0.19, 'types': 0.283}
+B2 gen_e_as_published {'runs': 0.011, 'same_first': 0.134, 'core_echo': 0.241, 'glued': 0.2, 'one_off': 0.113, 'types': 0.212}
+B2 gen_e_refitted {'runs': 0.012, 'same_first': 0.147, 'core_echo': 0.198, 'glued': 0.227, 'one_off': 0.131, 'types': 0.234}

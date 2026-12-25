@@ -1,0 +1,10 @@
+new    battle's detective   skribe minus drift +1.4 points; drift harder to spot in 70% of redraws
+new    my detective         skribe minus drift +5.3 points; drift harder to spot in 99% of redraws
+it     battle's detective   skribe minus drift +2.7 points; drift harder to spot in 82% of redraws
+it     my detective         skribe minus drift +6.9 points; drift harder to spot in 99% of redraws
+deal1  battle's detective   skribe minus drift -3.7 points; drift harder to spot in 15% of redraws
+deal1  my detective         skribe minus drift +2.2 points; drift harder to spot in 76% of redraws
+deal2  battle's detective   skribe minus drift -0.3 points; drift harder to spot in 33% of redraws
+deal2  my detective         skribe minus drift +0.2 points; drift harder to spot in 70% of redraws
+s2     battle's detective   skribe minus drift -8.3 points; drift harder to spot in 13% of redraws
+s2     my detective         skribe minus drift -1.4 points; drift harder to spot in 40% of redraws

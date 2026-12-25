@@ -1,0 +1,118 @@
+# JUDGE 1a: the 34 tests of round one
+                                     score    A    B  pass | Sign chains Stock of wo Look-alike  Joins acros Line starts Paragraph t Page to pag
+REAL other half                       95.9   97   95  33.0 |          96          99          93          95          91          99          98  [97, 97, 95, 95]
+Skribe (Quadrada)                     84.1   88   80  26.8 |          81          84          73          84          81          92          93  [90, 85, 80, 81]
+Drift wheel                           67.4   71   64  22.7 |          88          97          62          75          68           0          81  [70, 72, 64, 64]
+Echo wheel                            66.5   71   62  22.0 |          92          84          69          81          71           0          69  [73, 69, 62, 62]
+Big wheel                             62.0   64   60  21.5 |          94          98          62          75          70           0          34  [64, 64, 63, 57]
+Stream + position                     61.0   63   59  20.8 |          94          88          61          78          70           0          35  [65, 61, 61, 57]
+E3 (Beyer)                            61.0   67   56  19.8 |          73          84          73          69          57           0          71  [71, 62, 62, 49]
+Markelov                              57.9   62   53  18.1 |          56          76          61          40          46          30          95  [63, 62, 52, 55]
+Markelov + repairs (our change)       55.3   62   49  17.4 |          47          67          71          42          46          54          60  [64, 59, 54, 44]
+Letter chain                          54.2   56   53  17.9 |          79          86          57          66          58           0          34  [57, 54, 55, 51]
+Syllables (SachekDenis)               50.5   53   48  16.1 |          78          98          56          77          20           0          24  [54, 52, 47, 48]
+Shuffled words                        42.7   46   40  14.6 |          96          77          53          19          20           0          35  [46, 45, 41, 39]
+  not ranked
+Skribe, refitted                      83.5   87   80  26.4 |          79          83          73          83          81          93          93  [90, 84, 79, 81]
+Skribe, no slot check                 83.4   87   80  26.4 |          72          90          72          84          80          94          93  [88, 86, 80, 80]
+E3, as published                      61.6   67   57  19.6 |          58          86          67          79          65           0          76  [64, 69, 58, 55]
+Syllables, as published               48.6   49   48  15.7 |          93          67          55          81          19           0          26  [50, 47, 48, 49]
+Markelov, all sheets as memory (our change)  53.0   55   51  15.8 |          51          49          62          40          47          31          91  [54, 56, 46, 56]
+Big wheel, one sheet                  41.9   40   44  12.9 |          63          56          61          39          41           0          34  [42, 38, 44, 44]
+Letter chain, one sheet               38.3   37   40  12.0 |          62          35          57          33          46           0          35  [40, 34, 40, 40]
+CONTROL photocopier                   93.1   95   91  32.0 |          96          80          93          95          91          99          97  [94, 95, 92, 91]
+CONTROL line thief                    79.0   80   78  26.3 |          95          77          68          95          83          99          36  [82, 78, 79, 77]
+CONTROL snippet paster                60.7   64   58  19.4 |          94          36          53          61          79          69          33  [67, 60, 59, 56]
+CONTROL smudged photocopier           89.6   92   87  29.9 |          82          76          92          91          91          99          96  [90, 95, 85, 89]
+
+## 34 tests: order, 95% range, and how often it stays ahead of the next one / behind the leader
+ 1 Skribe (Quadrada)                 84.1  [79.7 to 87.9]  ahead of next  100%  leader ahead of it    0%  first in 100%
+ 2 Drift wheel                       67.4  [62.1 to 72.3]  ahead of next   62%  leader ahead of it  100%  first in 0%
+ 3 Echo wheel                        66.5  [60.7 to 71.9]  ahead of next   91%  leader ahead of it  100%  first in 0%
+ 4 Big wheel                         62.0  [55.4 to 67.7]  ahead of next   74%  leader ahead of it  100%  first in 0%
+ 5 Stream + position                 61.0  [55.2 to 66.6]  ahead of next   50%  leader ahead of it  100%  first in 0%
+ 6 E3 (Beyer)                        61.0  [55.1 to 66.3]  ahead of next   72%  leader ahead of it  100%  first in 0%
+ 7 Markelov                          57.9  [47.2 to 69.2]  ahead of next   74%  leader ahead of it  100%  first in 0%
+ 8 Markelov + repairs (our change)   55.3  [44.2 to 65.8]  ahead of next   57%  leader ahead of it  100%  first in 0%
+ 9 Letter chain                      54.2  [45.7 to 61.9]  ahead of next   83%  leader ahead of it  100%  first in 0%
+10 Syllables (SachekDenis)           50.5  [44.1 to 56.5]  ahead of next   98%  leader ahead of it  100%  first in 0%
+11 Shuffled words                    42.7  [34.0 to 50.8]  ahead of next  nan%  leader ahead of it  100%  first in 0%
+
+# JUDGE 1b: other people's lists only (score of 100 on each list; own author's list in brackets, not counted)
+tests used: {'Markelov': [19, 19, 19, 19], 'Quadrada': [77, 77, 79, 79], 'Beyer': [52, 52, 51, 51], 'SachekDenis': [25, 25, 25, 25]}
+REAL other half                                          | Markelov  95  Quadrada  93  Beyer  97  SachekDenis  93  | mean without own 94.4
+Big wheel                           average rank   2.2 | Markelov  81  Quadrada  79  Beyer  83  SachekDenis  88  | mean without own 83.0
+Drift wheel                         average rank   2.7 | Markelov  83  Quadrada  79  Beyer  85  SachekDenis  85  | mean without own 83.1
+Stream + position                   average rank   3.6 | Markelov  81  Quadrada  79  Beyer  82  SachekDenis  88  | mean without own 82.3
+Skribe (Quadrada)                   average rank   4.7 | Markelov  87  Quadrada (85) Beyer  82  SachekDenis  77  | mean without own 81.8
+Echo wheel                          average rank   5.0 | Markelov  78  Quadrada  78  Beyer  84  SachekDenis  80  | mean without own 79.8
+E3 (Beyer)                          average rank   6.4 | Markelov  77  Quadrada  73  Beyer (83) SachekDenis  83  | mean without own 77.5
+Letter chain                        average rank   6.8 | Markelov  73  Quadrada  71  Beyer  80  SachekDenis  84  | mean without own 77.2
+Shuffled words                      average rank   7.9 | Markelov  69  Quadrada  67  Beyer  75  SachekDenis  88  | mean without own 74.8
+Syllables (SachekDenis)             average rank   8.4 | Markelov  69  Quadrada  70  Beyer  77  SachekDenis (86) | mean without own 71.9
+Markelov                            average rank   9.9 | Markelov (83) Quadrada  63  Beyer  73  SachekDenis  69  | mean without own 68.2
+Markelov + repairs (our change)     average rank  11.0 | Markelov (78) Quadrada  58  Beyer  68  SachekDenis  60  | mean without own 62.0
+Skribe, refitted                                         | Markelov  87  Quadrada (85) Beyer  81  SachekDenis  77  | mean without own 81.5
+Skribe, no slot check                                    | Markelov  84  Quadrada (85) Beyer  84  SachekDenis  75  | mean without own 81.2
+E3, as published                                         | Markelov  74  Quadrada  72  Beyer (83) SachekDenis  79  | mean without own 75.2
+Syllables, as published                                  | Markelov  66  Quadrada  70  Beyer  76  SachekDenis (85) | mean without own 71.1
+Markelov, all sheets as memory (our change)                     | Markelov (80) Quadrada  62  Beyer  70  SachekDenis  65  | mean without own 65.7
+Big wheel, one sheet                                     | Markelov  67  Quadrada  66  Beyer  66  SachekDenis  69  | mean without own 67.2
+Letter chain, one sheet                                  | Markelov  68  Quadrada  62  Beyer  63  SachekDenis  64  | mean without own 63.9
+CONTROL photocopier                                      | Markelov  95  Quadrada  92  Beyer  97  SachekDenis  93  | mean without own 94.4
+CONTROL line thief                                       | Markelov  84  Quadrada  89  Beyer  81  SachekDenis  91  | mean without own 86.2
+CONTROL snippet paster                                   | Markelov  73  Quadrada  81  Beyer  68  SachekDenis  80  | mean without own 75.5
+CONTROL smudged photocopier                              | Markelov  93  Quadrada  90  Beyer  94  SachekDenis  91  | mean without own 92.1
+
+## average rank over other people's lists: order, 95% range, and how often it stays ahead of the next one / behind the leader
+ 1 Big wheel                         2.2  [1.6 to 4.2]  ahead of next   52%  leader ahead of it    0%  first in 41%
+ 2 Drift wheel                       2.7  [1.8 to 4.5]  ahead of next   69%  leader ahead of it   52%  first in 41%
+ 3 Stream + position                 3.6  [2.2 to 5.0]  ahead of next   87%  leader ahead of it   74%  first in 15%
+ 4 Skribe (Quadrada)                 4.7  [3.2 to 7.1]  ahead of next   52%  leader ahead of it   94%  first in 1%
+ 5 Echo wheel                        5.0  [3.3 to 6.8]  ahead of next   76%  leader ahead of it   95%  first in 1%
+ 6 E3 (Beyer)                        6.4  [3.7 to 8.0]  ahead of next   62%  leader ahead of it   99%  first in 0%
+ 7 Letter chain                      6.8  [5.0 to 7.9]  ahead of next   76%  leader ahead of it  100%  first in 0%
+ 8 Shuffled words                    7.9  [5.9 to 8.8]  ahead of next   83%  leader ahead of it  100%  first in 0%
+ 9 Syllables (SachekDenis)           8.4  [6.9 to 9.8]  ahead of next   89%  leader ahead of it  100%  first in 0%
+10 Markelov                          9.9  [8.8 to 10.3]  ahead of next   99%  leader ahead of it  100%  first in 0%
+11 Markelov + repairs (our change)   11.0  [10.3 to 11.0]  ahead of next  nan%  leader ahead of it  100%  first in 0%
+
+# JUDGE 2: the detective, right answers in % (50 = cannot tell)
+REAL other half                       39.7 [45, 45, 34, 34] hard   -   second detective  37.9 rare signs shown  38.9 | one family only: signs by place 50 pairs 39 triples 37 joins 50 line and paragraph place 48 neighbors 50 page sums 39
+Drift wheel                           84.3 [89, 92, 81, 75] hard  91.3 [93, 95, 91, 86] second detective  89.4 rare signs shown  85.3 | one family only: signs by place 71 pairs 74 triples 83 joins 74 line and paragraph place 93 neighbors 79 page sums 61
+Skribe (Quadrada)                     87.1 [90, 95, 85, 78] hard  91.4 [92, 97, 92, 85] second detective  79.7 rare signs shown  87.9 | one family only: signs by place 84 pairs 85 triples 89 joins 80 line and paragraph place 86 neighbors 71 page sums 68
+Echo wheel                            91.5 [92, 98, 80, 96] hard  92.9 [93, 99, 83, 97] second detective  93.8 rare signs shown  91.8 | one family only: signs by place 73 pairs 76 triples 84 joins 76 line and paragraph place 95 neighbors 83 page sums 78
+Stream + position                     95.7 [95, 93, 97, 97] hard  96.5 [96, 95, 99, 97] second detective  94.8 rare signs shown  96.2 | one family only: signs by place 74 pairs 76 triples 86 joins 78 line and paragraph place 94 neighbors 91 page sums 75
+Big wheel                             95.9 [96, 93, 97, 97] hard  96.7 [97, 95, 99, 97] second detective  95.9 rare signs shown  96.4 | one family only: signs by place 74 pairs 77 triples 87 joins 76 line and paragraph place 94 neighbors 92 page sums 76
+E3 (Beyer)                            97.6 [96, 98, 97, 100] hard  98.8 [98, 99, 99, 99] second detective  94.4 rare signs shown  97.9 | one family only: signs by place 89 pairs 93 triples 97 joins 90 line and paragraph place 97 neighbors 86 page sums 86
+Shuffled words                        98.0 [97, 97, 100, 99] hard  98.8 [98, 99, 100, 99] second detective  99.4 rare signs shown  98.3 | one family only: signs by place 68 pairs 65 triples 64 joins 97 line and paragraph place 99 neighbors 93 page sums 73
+Letter chain                          98.8 [99, 99, 99, 99] hard  99.2 [99, 99, 100, 99] second detective  97.5 rare signs shown  98.9 | one family only: signs by place 75 pairs 77 triples 87 joins 87 line and paragraph place 98 neighbors 90 page sums 93
+Syllables (SachekDenis)               99.3 [97, 100, 100, 100] hard  99.3 [98, 100, 100, 100] second detective  99.0 rare signs shown  99.3 | one family only: signs by place 96 pairs 96 triples 98 joins 89 line and paragraph place 100 neighbors 94 page sums 92
+Markelov                              99.7 [100, 100, 99, 100] hard  99.5 [100, 100, 99, 99] second detective  99.4 rare signs shown  99.7 | one family only: signs by place 100 pairs 100 triples 100 joins 100 line and paragraph place 100 neighbors 88 page sums 88
+Markelov + repairs (our change)       99.9 [100, 100, 100, 100] hard 100.0 [100, 100, 100, 100] second detective  99.7 rare signs shown  99.9 | one family only: signs by place 100 pairs 100 triples 100 joins 100 line and paragraph place 100 neighbors 89 page sums 95
+Skribe, refitted                      86.7 [91, 95, 84, 77] hard  91.7 [93, 97, 92, 85] second detective  79.4 | one family only: signs by place 82 pairs 83 triples 88 joins 79 line and paragraph place 85 neighbors 71 page sums 68
+Skribe, no slot check                 89.3 [93, 96, 85, 83] hard  94.4 [94, 98, 95, 91] second detective  81.5 | one family only: signs by place 83 pairs 84 triples 88 joins 80 line and paragraph place 85 neighbors 70 page sums 82
+E3, as published                      96.2 [96, 96, 98, 95] hard  97.9 [97, 98, 100, 96] second detective  94.6 | one family only: signs by place 84 pairs 88 triples 91 joins 82 line and paragraph place 96 neighbors 84 page sums 90
+Syllables, as published               98.7 [97, 98, 100, 100] hard  98.8 [97, 99, 100, 99] second detective  98.7 | one family only: signs by place 84 pairs 84 triples 89 joins 85 line and paragraph place 99 neighbors 92 page sums 84
+Markelov, all sheets as memory (our change)  99.9 [100, 100, 100, 100] hard  98.7 [99, 99, 100, 98] second detective  98.9 | one family only: signs by place 100 pairs 100 triples 100 joins 100 line and paragraph place 99 neighbors 94 page sums 89
+Big wheel, one sheet                  98.7 [100, 100, 95, 100] hard  98.8 [100, 100, 95, 100] second detective  98.6 | one family only: signs by place 99 pairs 100 triples 100 joins 100 line and paragraph place 99 neighbors 87 page sums 88
+Letter chain, one sheet               99.0 [100, 100, 96, 100] hard  99.1 [100, 100, 96, 100] second detective  99.4 | one family only: signs by place 99 pairs 100 triples 100 joins 100 line and paragraph place 100 neighbors 88 page sums 94
+CONTROL photocopier                   41.0 [43, 44, 38, 38] hard  86.3 [83, 95, 82, 85] second detective  37.2 | one family only: signs by place 46 pairs 39 triples 37 joins 45 line and paragraph place 45 neighbors 49 page sums 41
+CONTROL line thief                    85.9 [86, 86, 84, 87] hard  95.3 [94, 96, 98, 93] second detective  81.0 | one family only: signs by place 65 pairs 63 triples 63 joins 64 line and paragraph place 63 neighbors 84 page sums 68
+CONTROL snippet paster                93.8 [94, 92, 95, 94] hard  95.3 [95, 95, 98, 93] second detective  89.2 | one family only: signs by place 76 pairs 78 triples 89 joins 85 line and paragraph place 81 neighbors 85 page sums 70
+CONTROL smudged photocopier           66.8 [76, 70, 66, 55] hard  93.6 [92, 97, 99, 86] second detective  89.6 | one family only: signs by place 57 pairs 74 triples 71 joins 58 line and paragraph place 51 neighbors 58 page sums 60
+
+## detective: order, 95% range, and how often it stays ahead of the next one / behind the leader
+ 1 Drift wheel                       84.3  [77.8 to 91.7]  ahead of next   91%  leader ahead of it    0%  first in 91%
+ 2 Skribe (Quadrada)                 87.1  [81.7 to 92.5]  ahead of next   98%  leader ahead of it   91%  first in 9%
+ 3 Echo wheel                        91.5  [86.4 to 97.7]  ahead of next   85%  leader ahead of it  100%  first in 0%
+ 4 Stream + position                 95.7  [92.5 to 98.5]  ahead of next   77%  leader ahead of it  100%  first in 0%
+ 5 Big wheel                         95.9  [93.0 to 98.5]  ahead of next   96%  leader ahead of it  100%  first in 0%
+ 6 E3 (Beyer)                        97.6  [96.1 to 99.1]  ahead of next   68%  leader ahead of it  100%  first in 0%
+ 7 Shuffled words                    98.0  [96.2 to 99.5]  ahead of next   96%  leader ahead of it  100%  first in 0%
+ 8 Letter chain                      98.8  [98.0 to 99.6]  ahead of next   86%  leader ahead of it  100%  first in 0%
+ 9 Syllables (SachekDenis)           99.3  [98.1 to 100.0]  ahead of next   75%  leader ahead of it  100%  first in 0%
+10 Markelov                          99.7  [99.4 to 100.0]  ahead of next   99%  leader ahead of it  100%  first in 0%
+11 Markelov + repairs (our change)   99.9  [99.8 to 100.0]  ahead of next  nan%  leader ahead of it  100%  first in 0%
+
+agreement of judges (rank correlation): 34 tests and outside lists 0.74, 34 tests and detective 0.82, outside lists and detective 0.87, detective and second detective 0.94

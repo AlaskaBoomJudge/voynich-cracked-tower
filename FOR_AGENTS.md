@@ -28,6 +28,7 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Evidence:** roughly half of the local likeness between nearby lines is lost when the page turns. For scribes 2 and 3 only 4 in 1,000 shifted page borders do as well.
 - **Use:** shuffle within pages, not across them. Do not treat a section as one even block. A model with only smooth drift misses this.
 - **Limits:** the two checkers disagreed about scribe 1. The text also changes inside the page. New subject, new sitting and copying within a page all fit. It is not evidence of a key per page.
+- **Added after a question from Bystroushaak's project (one measure, not attacked):** the physical sheet matters too. Sign-pair likeness is +0.22 for two sides of a leaf, +0.19 for two leaves of one sheet, +0.02 for facing pages on different sheets. They found it in Currier B first; Layfield and Davis (2026) argue from sheet likeness that the binding order is wrong.
 - **Files:** [pixels/verdict_page_key.json](pixels/verdict_page_key.json), [pixels/FINDINGS.md](pixels/FINDINGS.md)
 
 ### A4. Scribe 2's bathing quire has its own spelling habits, and they do not simply follow the pictures
@@ -130,6 +131,13 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Evidence:** on 34 tests of seven kinds, judged on unseen sheets, our drift and echo wheels get 67 of 100, Markelov's program 58, shuffled real words 43, the book's other half 96. Same scores on fresh texts and on IT2a.
 - **Trap:** the order depends on who picks the tests. On Markelov's own 12 measures he wins 84 to 72. Without five sign-table tests he is about level on these pages. The copying check misses real pages with one sign changed in every fourth word.
 - **Not tested:** the skribe (quimqu), E3 (beyse), the syllable generator (SachekDenis), gen_e (Bystroushaak).
+
+### A19. Habits that no ranked fake reproduces
+- **Evidence:** 11 programs by six teams, four matches. A paragraph's first word is 1.3 to 1.4 times as long as inner words; all 11 fakes 1.0 to 1.2. Star list: the second word of a line starts with *sh* 17% of the time (fakes 4 to 11%) and rarely with *t* (5 to 7%, fakes 12 to 20%).
+- **Best fake so far:** the skribe (quimqu/voynich-scribe), 84 of 100 on our checklist. Most of its lead is paragraph tops.
+- **Use:** add these to any generator's test list.
+- **Limits:** found after a stricter search came back empty. Much of the long first word is the added tall sign. The *sh* habit fails on half of the plant pages.
+- **Files:** [battle/round2](battle/round2/FINDINGS.md)
 
 ## B. Leads that nobody has attacked yet
 

@@ -1,0 +1,69 @@
+A1 1 merges 30 7.72
+A1 1 p_pair 0.2 6.19
+A1 1 p_copy 0.03 6.19
+A1 1 recency_alpha 0.6 6.19
+A1 1 p_repeat 0.005 6.19
+A1 1 gallows_scale 0.85 6.19
+A1 1 fit_penalty 0.75 6.19
+A1 2 merges 30 6.19
+A1 2 p_pair 0.2 6.19
+A1 2 p_copy 0.03 6.19
+A1 2 recency_alpha 0.6 6.19
+A1 2 p_repeat 0.005 6.19
+A1 2 gallows_scale 0.85 6.19
+A1 2 fit_penalty 0.75 6.19
+{'settings': {'merges': 30, 'p_pair': 0.2, 'p_copy': 0.03, 'recency_alpha': 0.6, 'p_repeat': 0.005, 'gallows_scale': 0.85, 'fit_penalty': 0.75}, 'search_error': 6.185432369834481, 'frozen_search_error': 11.485584029720377, 'fresh_seeds_error': 7.125873305792737, 'frozen_fresh_seeds_error': 11.857407592642593}
+A2 1 merges 10 6.71
+A2 1 p_pair 0.28 6.71
+A2 1 p_copy 0.03 6.71
+A2 1 recency_alpha 0.6 6.71
+A2 1 p_repeat 0.005 6.71
+A2 1 gallows_scale 1.0 6.68
+A2 1 fit_penalty 0.75 6.68
+A2 2 merges 10 6.68
+A2 2 p_pair 0.2 6.35
+A2 2 p_copy 0.03 6.35
+A2 2 recency_alpha 0.6 6.35
+A2 2 p_repeat 0.005 6.35
+A2 2 gallows_scale 1.0 6.35
+A2 2 fit_penalty 0.75 6.35
+{'settings': {'merges': 10, 'p_pair': 0.2, 'p_copy': 0.03, 'recency_alpha': 0.6, 'p_repeat': 0.005, 'gallows_scale': 1.0, 'fit_penalty': 0.75}, 'search_error': 6.349940058357437, 'frozen_search_error': 12.052253693787337, 'fresh_seeds_error': 7.058802550128327, 'frozen_fresh_seeds_error': 11.941803979512589}
+B1 1 merges 20 7.85
+B1 1 p_pair 0.28 7.85
+B1 1 p_copy 0.03 7.85
+B1 1 recency_alpha 0.6 7.85
+B1 1 p_repeat 0.0 7.69
+B1 1 gallows_scale 0.7 7.47
+B1 1 fit_penalty 0.75 7.47
+B1 2 merges 30 7.36
+B1 2 p_pair 0.1 7.08
+B1 2 p_copy 0.03 7.08
+B1 2 recency_alpha 0.6 7.08
+B1 2 p_repeat 0.0 7.08
+B1 2 gallows_scale 0.7 7.08
+B1 2 fit_penalty 0.75 7.08
+{'settings': {'merges': 30, 'p_pair': 0.1, 'p_copy': 0.03, 'recency_alpha': 0.6, 'p_repeat': 0.0, 'gallows_scale': 0.7, 'fit_penalty': 0.75}, 'search_error': 7.080171836958779, 'frozen_search_error': 11.668384704357342, 'fresh_seeds_error': 7.4772166437057805, 'frozen_fresh_seeds_error': 11.411072968397754}
+B2 1 merges 30 7.87
+B2 1 p_pair 0.2 7.47
+B2 1 p_copy 0.03 7.47
+B2 1 recency_alpha 0.6 7.47
+B2 1 p_repeat 0.0 7.21
+B2 1 gallows_scale 0.85 7.21
+B2 1 fit_penalty 0.5 6.99
+B2 2 merges 30 6.99
+B2 2 p_pair 0.2 6.99
+B2 2 p_copy 0.03 6.99
+B2 2 recency_alpha 1.2 6.94
+B2 2 p_repeat 0.0 6.94
+B2 2 gallows_scale 0.85 6.94
+B2 2 fit_penalty 0.5 6.94
+{'settings': {'merges': 30, 'p_pair': 0.2, 'p_copy': 0.03, 'recency_alpha': 1.2, 'p_repeat': 0.0, 'gallows_scale': 0.85, 'fit_penalty': 0.5}, 'search_error': 6.94001516947591, 'frozen_search_error': 11.151517278302654, 'fresh_seeds_error': 7.569860339057525, 'frozen_fresh_seeds_error': 10.957025658522461}
+B2 1 (0.0, 0.012, 0.7, 0.35, 0.22, 0.2) 0.202
+B2 2 (0.05, 0.025, 0.7, 0.35, 0.22, 0.2) 0.169
+B2 3 (0.05, 0.025, 0.7, 0.35, 0.22, 0.2) 0.169
+{'settings': {'echo': 0.05, 'glue': 0.025, 'taste': 0.7, 'vertical': 0.35, 'reuse': 0.22, 'fresh': 0.2}, 'published_error': 0.24977814070832707, 'search_error': 0.1688544467171974, 'published_fresh_seeds_error': 0.22345364224549435, 'fresh_seeds_error': 0.18800048624899632}
+B1 1 (0.0, 0.035, 0.7, 0.35, 0.17, 0.3) 0.194
+B1 2 (0.1, 0.05, 0.9, 0.35, 0.0, 0.3) 0.139
+B1 3 (0.1, 0.05, 0.9, 0.35, 0.0, 0.3) 0.139
+{'settings': {'echo': 0.1, 'glue': 0.05, 'taste': 0.9, 'vertical': 0.35, 'reuse': 0.0, 'fresh': 0.3}, 'published_error': 0.29760958817779043, 'search_error': 0.13895465954035302, 'published_fresh_seeds_error': 0.2926592642452147, 'fresh_seeds_error': 0.14053477649194543}
+finished
