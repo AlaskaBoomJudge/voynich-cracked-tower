@@ -1,0 +1,321 @@
+
+===== f76r {'Q': 'M', 'P': 'C', 'F': 'b', 'B': '2', 'I': 'T', 'L': 'B', 'H': '2', 'C': '2', 'X': 'S'} compared with 2TC 6 pages; lines 47 words 560 {'breaks': 0, 'alt': 11, 'rare': 1, 'comma': 45, 'words': 561, 'bad': 1}
+  spell y$ 293 v 200.4; ok 106 v 56.0; dy 150 v 102.8; ke 67 v 31.4; she 77 v 34.6; ckhy 16 v 2.2; od 1 v 42.6; ii 32 v 98.3; ^y 13 v 53.8
+  words dain 10 v 0.3; qokey 9 v 0.3; lchedy 8 v 0.0; * 163 v 246.7; shedy 28 v 5.1; okeedy 4 v 0.0; qol 4 v 0.0; chedy 23 v 6.1; chckhy 8 v 0.7
+  length 3 115 v 71.7; 5 110 v 134.3
+  edges >l 9 v 0.8; >m 2 v 14.1; <ch 4 v 0.3; <q 12 v 4.1; <s 10 v 3.0; <y 2 v 9.5; >n 2 v 9.2
+  layout p14 29 v 7.7; w7 8 v 0.8; w6 24 v 8.8; w2 0 v 6.7; p9 0 v 5.7; w4 2 v 8.3
+  adj 32 of 513 (peers 0.040) distinct 256
+  only here 48 kinds, tokens share 0.09 v peers 0.12 ['potchokor', 'chcfhdy', 'opshdy', 'qolp', 'opshey', 'qofshy', 'qotddyar', 'sheals', 'chkorol', 'qotedshedy', 'raiiin', 'qctheed', 'qa', 'chorshedy', 'chckheed', 'qolair', 'chekair', 'qokaloro', 'otedyl', 'qokchsdy', 'oleeed', 'alolor', 'qoloin', 'lklchey', 'llaiir', 'qokalchey', 'lshcthy', 'darchey', 'qoolkal', 'shlches', 'okeolor', 'alshy', 'talor', 'polalchdy', 'chpsheedy', 'qokchdyl', 'lsh', 'otalam', 'sheeoldy', 'poleedaran', 'kolpy', 'olchdar', 'loral', 'rory', 'qkor', 'olsheed', 'chedyl', 'okedalor']
+  commonest [('shedy', 28, 424), ('chedy', 23, 494), ('chey', 12, 337), ('dain', 10, 211), ('shey', 10, 269), ('qokeey', 9, 303), ('qokey', 9, 108), ('ol', 9, 531), ('sain', 8, 64), ('ain', 8, 108), ('or', 8, 365), ('chckhy', 8, 135)]
+  words also in IT 0.90
+
+===== f76r {'Q': 'M', 'P': 'C', 'F': 'b', 'B': '2', 'I': 'T', 'L': 'B', 'H': '2', 'C': '2', 'X': 'S'} compared with 2B 19 pages; lines 47 words 560 {'breaks': 0, 'alt': 11, 'rare': 1, 'comma': 45, 'words': 561, 'bad': 1}
+  spell ^a 33 v 11.8; la 15 v 3.2; ^t 1 v 12.2; ^ch 92 v 62.3; oo 2 v 0.0; ol 80 v 109.6; le 2 v 0.1; chcph 3 v 0.3; te 15 v 27.5
+  words shdy 4 v 0.2; ain 8 v 1.3; qokain 3 v 14.4; sain 8 v 1.9; qo 5 v 0.9; al 6 v 1.4; ar 6 v 1.4; dain 10 v 3.6; shckhy 7 v 2.0
+  length 7 36 v 52.1; 3 115 v 92.8
+  edges 
+  layout w6 24 v 3.2; w7 8 v 0.6; p9 0 v 13.8; w4 2 v 16.2; p14 29 v 16.4; w3 2 v 9.1
+  adj 32 of 513 (peers 0.053) distinct 256
+  only here 48 kinds, tokens share 0.09 v peers 0.09 ['potchokor', 'chcfhdy', 'opshdy', 'qolp', 'opshey', 'qofshy', 'qotddyar', 'sheals', 'chkorol', 'qotedshedy', 'raiiin', 'qctheed', 'qa', 'chorshedy', 'chckheed', 'qolair', 'chekair', 'qokaloro', 'otedyl', 'qokchsdy', 'oleeed', 'alolor', 'qoloin', 'lklchey', 'llaiir', 'qokalchey', 'lshcthy', 'darchey', 'qoolkal', 'shlches', 'okeolor', 'alshy', 'talor', 'polalchdy', 'chpsheedy', 'qokchdyl', 'lsh', 'otalam', 'sheeoldy', 'poleedaran', 'kolpy', 'olchdar', 'loral', 'rory', 'qkor', 'olsheed', 'chedyl', 'okedalor']
+  commonest [('shedy', 28, 424), ('chedy', 23, 494), ('chey', 12, 337), ('dain', 10, 211), ('shey', 10, 269), ('qokeey', 9, 303), ('qokey', 9, 108), ('ol', 9, 531), ('sain', 8, 64), ('ain', 8, 108), ('or', 8, 365), ('chckhy', 8, 135)]
+  words also in IT 0.90
+
+===== f58r {'Q': 'H', 'P': 'C', 'F': 'b', 'B': '2', 'I': 'S', 'L': 'A', 'H': '3'} compared with 3x 31 pages; lines 41 words 377 {'breaks': 0, 'alt': 9, 'rare': 1, 'comma': 34, 'words': 378, 'bad': 1}
+  spell ol 72 v 36.2; al 136 v 33.9; ld 16 v 1.9; ly 32 v 2.9; ed 2 v 66.8; ee 20 v 70.3; ^l 1 v 25.7; ke 14 v 47.9; cha 23 v 4.8
+  words * 234 v 170.0; dal 8 v 1.0; chal 5 v 0.7; chedy 0 v 6.6; ar 13 v 5.1; s 5 v 1.1; qokeey 0 v 5.4; chy 3 v 0.4; qokeedy 0 v 4.4
+  length 
+  edges >n 0 v 5.5; <t 6 v 1.9
+  layout p14 31 v 4.0; p4 0 v 15.3; p9 10 v 1.4; p3 0 v 12.3; w4 16 v 6.6; p6 0 v 4.2
+  adj 17 of 336 (peers 0.045) distinct 287
+  only here 101 kinds, tokens share 0.27 v peers 0.14 ['cholfy', 'shofchy', 'otoralchy', 'chofchol', 'dshodal', 'olchear', 'olchokal', 'ykechod', 'dalaldam', 'sholar', 'shalom', 'shaly', 'oteom', 'dchair', 'ytalar', 'torchey', 'dalchor', 'choltam', 'cholkeey', 'sholteol', 'ytalody', 'toleeshal', 'oleeam', 'oteodchy', 'yteochy', 'sholaiin', 'arary', 'ote', 'qocphody', 'qokalam', 'chairal', 'qoctaiin', 'choldal', 'otalchal', 'okalys', 'airaldy', 'ytchaly', 'dalchal', 'qopaim', 'cholaly', 'typchey', 'ytashy', 'dshaly', 'pydaly', 'ysholshy', 'qotoly', 'darar', 'cholraly', 'ochaly', 'ysheockhy']
+  commonest [('ar', 13, 330), ('dal', 8, 214), ('s', 5, 310), ('aiin', 5, 459), ('chal', 5, 47), ('otar', 4, 126), ('otal', 4, 125), ('chol', 4, 378), ('or', 3, 365), ('char', 3, 76), ('tal', 3, 24), ('ytar', 3, 22)]
+  words also in IT 0.88
+
+===== f58r {'Q': 'H', 'P': 'C', 'F': 'b', 'B': '2', 'I': 'S', 'L': 'A', 'H': '3'} compared with 1H 95 pages; lines 41 words 377 {'breaks': 0, 'alt': 9, 'rare': 1, 'comma': 34, 'words': 378, 'bad': 1}
+  spell ar 69 v 19.6; la 22 v 0.4; o$ 1 v 25.9; kch 0 v 22.4; lk 9 v 0.5; ly 32 v 3.3; ^a 45 v 5.7; ^cth 0 v 18.1; ka 48 v 10.3
+  words ar 13 v 0.9; chal 5 v 0.3; daiin 3 v 18.3; otar 4 v 0.2; otey 3 v 0.1; * 234 v 188.3; air 2 v 0.0; dal 8 v 2.0; otal 4 v 0.5
+  length 6 68 v 38.1; 7 37 v 18.0; 3 58 v 89.6
+  edges >n 0 v 10.1; >m 12 v 4.0; <t 6 v 1.7
+  layout p14 31 v 6.2; p6 0 v 14.0; w2 0 v 10.7; w5 13 v 3.8; p4 0 v 8.3; w6 4 v 0.5
+  adj 17 of 336 (peers 0.070) distinct 287
+  only here 101 kinds, tokens share 0.27 v peers 0.16 ['cholfy', 'shofchy', 'otoralchy', 'chofchol', 'dshodal', 'olchear', 'olchokal', 'ykechod', 'dalaldam', 'sholar', 'shalom', 'shaly', 'oteom', 'dchair', 'ytalar', 'torchey', 'dalchor', 'choltam', 'cholkeey', 'sholteol', 'ytalody', 'toleeshal', 'oleeam', 'oteodchy', 'yteochy', 'sholaiin', 'arary', 'ote', 'qocphody', 'qokalam', 'chairal', 'qoctaiin', 'choldal', 'otalchal', 'okalys', 'airaldy', 'ytchaly', 'dalchal', 'qopaim', 'cholaly', 'typchey', 'ytashy', 'dshaly', 'pydaly', 'ysholshy', 'qotoly', 'darar', 'cholraly', 'ochaly', 'ysheockhy']
+  commonest [('ar', 13, 330), ('dal', 8, 214), ('s', 5, 310), ('aiin', 5, 459), ('chal', 5, 47), ('otar', 4, 126), ('otal', 4, 125), ('chol', 4, 378), ('or', 3, 365), ('char', 3, 76), ('tal', 3, 24), ('ytar', 3, 22)]
+  words also in IT 0.88
+
+===== f96v {'Q': 'Q', 'P': 'L', 'F': 'z', 'B': '1', 'I': 'H', 'L': 'A', 'H': '1', 'C': '4'} compared with 1H 94 pages; lines 13 words 56 {'breaks': 5, 'alt': 0, 'rare': 0, 'comma': 2, 'words': 56, 'bad': 0}
+  spell eo 22 v 4.5; te 8 v 0.9; ckhe 5 v 0.3; cho 1 v 12.4; ar 12 v 3.0; os 6 v 1.0; sa 5 v 0.7; ee 12 v 4.1; ys 2 v 0.1
+  words * 44 v 27.9
+  length 9 5 v 0.3; 3 5 v 13.4
+  edges other 2 v 0.1
+  layout p9 13 v 3.2; w1 5 v 1.2; p6 0 v 4.5
+  adj 1 of 43 (peers 0.070) distinct 56
+  only here 26 kinds, tokens share 0.46 v peers 0.16 ['psheessheeor', 'qoepsheody', 'ocpheeo', 'ysar', 'osoj', 'ytear', 'dteodoiin', 'saro', 'qoches', 'dcheoteos', 'cpheos', 'chcthory', 'dsheos', 'teocthey', 'cteeodody', 'ckheeody', 'eeeykey', 'choraryctol', 'ckheal', 'daiins', 'oeol', 'ckheor', 'socthh', 'sosar', 'cheekeo', 'soysar']
+  commonest [('psheessheeor', 1, 1), ('qoepsheody', 1, 1), ('odar', 1, 20), ('ocpheeo', 1, 1), ('opar', 1, 7), ('ysar', 1, 1), ('osoj', 1, 1), ('ytear', 1, 1), ('yteor', 1, 3), ('olcheey', 1, 11), ('dteodoiin', 1, 1), ('saro', 1, 1)]
+  words also in IT 0.70
+
+===== f70r2 {'Q': 'J', 'P': 'E', 'F': 'z', 'B': '1', 'I': 'C', 'H': '4'} compared with 4 9 pages; lines 14 words 101 {'breaks': 0, 'alt': 1, 'rare': 0, 'comma': 7, 'words': 101, 'bad': 0}
+  spell al 36 v 7.4; ta 12 v 1.4; l$ 37 v 11.8; shy 3 v 0.2; chcth 2 v 0.0; cthh 2 v 0.0; ka 9 v 2.6; od 1 v 8.0; ^o 10 v 20.7
+  words qokal 5 v 0.0; al 4 v 0.0; chdy 2 v 0.0; qotal 2 v 0.0; dal 4 v 0.5; y 3 v 0.2
+  length 7 1 v 9.0; 3 29 v 16.8
+  edges 
+  layout p14 14 v 0.0; w3 6 v 0.5; w1 0 v 5.7; p4 0 v 5.5; p3 0 v 4.9
+  adj 6 of 87 (peers 0.054) distinct 75
+  only here 17 kinds, tokens share 0.17 v peers 0.22 ['chly', 'sheteal', 'chchet', 'ykecy', 'oteog', 'ckhhey', 'shshy', 'cheeog', 'ddlar', 'aloees', 'ytaiir', 'cholckhhy', 'ytals', 'oparam', 'dolshol', 'chotals', 'shkal']
+  commonest [('qokal', 5, 191), ('al', 4, 216), ('daiin', 4, 816), ('dal', 4, 214), ('s', 3, 310), ('y', 3, 258), ('tal', 3, 24), ('ar', 2, 330), ('cheey', 2, 176), ('dam', 2, 84), ('qotal', 2, 59), ('shol', 2, 179)]
+  words also in IT 0.82
+
+===== f33v {'Q': 'E', 'P': 'B', 'F': 'a', 'B': '1', 'I': 'H', 'L': 'B', 'H': '2', 'C': '2'} compared with 2H 19 pages; lines 11 words 114 {'breaks': 21, 'alt': 1, 'rare': 0, 'comma': 11, 'words': 114, 'bad': 0}
+  spell ^d 27 v 9.4; ^q 1 v 9.2; qo 1 v 9.0; ed 6 v 15.8; ar 22 v 12.2; che 5 v 13.0; r$ 28 v 17.4
+  words dy 10 v 1.1; * 32 v 50.6; dain 2 v 0.2; tar 2 v 0.2
+  length 2 26 v 10.7; 6 6 v 16.9; 3 32 v 19.1
+  edges 
+  layout 
+  adj 11 of 103 (peers 0.051) distinct 75
+  only here 5 kinds, tokens share 0.04 v peers 0.13 ['dols', 'cs', 'dodl', 'chdyshdy', 'porar']
+  commonest [('dy', 10, 245), ('ar', 5, 330), ('or', 5, 365), ('aiin', 4, 459), ('chdy', 4, 139), ('dar', 4, 286), ('okar', 4, 123), ('daiin', 3, 816), ('oky', 3, 91), ('chckhy', 3, 135), ('tar', 2, 41), ('dam', 2, 84)]
+  words also in IT 0.89
+
+===== f116r {'Q': 'T', 'P': 'W', 'F': 'z', 'B': '1', 'I': 'S', 'L': 'B', 'H': '3'} compared with 3S 22 pages; lines 50 words 545 {'breaks': 0, 'alt': 9, 'rare': 0, 'comma': 34, 'words': 553, 'bad': 8}
+  spell eo 8 v 47.6; ii 27 v 70.1; od 5 v 27.2; ^sh 66 v 34.4; an 8 v 0.9; ey 99 v 62.3; she 57 v 32.7; ^r 23 v 9.1; ra 29 v 13.0
+  words shey 17 v 3.5; * 175 v 249.0; ain 13 v 2.3; qokain 18 v 4.3; dain 10 v 2.1; qol 7 v 1.1; shckhy 6 v 0.8; chl 5 v 0.6; ches 4 v 0.4
+  length 3 124 v 65.1; 6 67 v 105.9; 8 3 v 15.5; 7 32 v 56.1; 1 25 v 14.5
+  edges <y 1 v 8.7; >l 0 v 5.8; <p 2 v 0.2
+  layout p9 13 v 1.0; p14 15 v 3.8; p2 0 v 5.1; p6 0 v 4.7; p4 10 v 19.4; w6 20 v 11.8
+  adj 30 of 495 (peers 0.046) distinct 265
+  only here 61 kinds, tokens share 0.11 v peers 0.15 ['kchdpy', 'llory', 'ihearamom', 'ykanam', 'padar', 'osheeky', 'aralar', 'ykolain', 'pcholchdy', 'totol', 'rotydy', 'oteedar', 'okeeylkaiin', 'chcpham', 'okeolshy', 'cholches', 'shtchey', 'okeedam', 'cheychear', 'pchoetal', 'pcharalor', 'opain', 'porchey', 'sairol', 'dtal', 'orchcthdy', 'okalain', 'lg', 'salo', 'lm', 'chalkeey', 'lag', 'shechol', 'lshalshy', 'qotalshy', 'lkeeal', 'ollaiin', 'pchallarar', 'alolfchy', 'rpchey', 'shfy', 'opchekan', 'dlr', 'cheds', 'qorar', 'pairain', 'lkeal', 'chery', 'cphan', 'oqokaiin']
+  commonest [('qokain', 18, 279), ('shey', 17, 269), ('chedy', 15, 494), ('ain', 13, 108), ('dain', 10, 211), ('ar', 9, 330), ('qokeey', 9, 303), ('l', 9, 165), ('chey', 9, 337), ('ol', 8, 531), ('shedy', 8, 424), ('al', 8, 216)]
+  words also in IT 0.87
+
+===== f105v {'Q': 'T', 'P': 'F', 'F': 'c', 'B': '3', 'I': 'S', 'L': 'B', 'H': '3', 'C': 'Y'} compared with 3S 22 pages; lines 38 words 399 {'breaks': 0, 'alt': 5, 'rare': 0, 'comma': 26, 'words': 399, 'bad': 0}
+  spell ii 114 v 53.9; ir 42 v 10.5; y$ 99 v 166.3; ^q 31 v 70.7; qo 31 v 69.5; ke 23 v 55.9; ok 37 v 74.7; ai 153 v 88.7; ^sh 9 v 30.3
+  words otaiin 11 v 2.5; daiin 13 v 4.1; * 222 v 177.9; qokeey 0 v 6.1; shedy 0 v 4.4; dol 2 v 0.2
+  length 3 27 v 50.7; 2 40 v 25.0
+  edges <l 4 v 0.3
+  layout p6 13 v 3.1
+  adj 13 of 361 (peers 0.047) distinct 284
+  only here 83 kinds, tokens share 0.21 v peers 0.14 ['polairy', 'olpcheey', 'ypcheddy', 'keshed', 'oteodair', 'orchsey', 'okaildy', 'opcheo', 'sairom', 'fcheeody', 'daiiidy', 'okairody', 'lchedr', 'fodal', 'olpchesd', 'opcheddl', 'okairy', 'okairo', 'roees', 'chckhodu', 'ckhddl', 'kaiiihdy', 'ykedor', 'alkair', 'lkchdal', 'olord', 'tail', 'kard', 'kalchedy', 'opaiim', 'lklor', 'diiin', 'oltchdy', 'qopchsd', 'karaim', 'otleey', 'rokaix', 'porair', 'chopchdy', 'kairodl', 'lpaim', 'eeykeody', 'aiikam', 'tcholkaiin', 'qopdaiin', 'alkeey', 'paradam', 'alcheey', 'fchedypaiin', 'kchdaldy']
+  commonest [('daiin', 13, 816), ('aiin', 13, 459), ('otaiin', 11, 141), ('al', 7, 216), ('or', 6, 365), ('ar', 6, 330), ('okaiin', 6, 204), ('otair', 5, 22), ('l', 5, 165), ('otar', 5, 126), ('dar', 4, 286), ('ol', 3, 531)]
+  words also in IT 0.88
+
+===== f93r {'Q': 'Q', 'P': 'A', 'F': 'a', 'B': '1', 'I': 'H', 'L': 'A', 'H': '1', 'C': '4'} compared with 1H 94 pages; lines 32 words 152 {'breaks': 4, 'alt': 1, 'rare': 0, 'comma': 8, 'words': 152, 'bad': 0}
+  spell od 38 v 12.2; s$ 23 v 7.1; os 9 v 2.3; ^s 17 v 6.9; ctho 11 v 3.5; y$ 30 v 50.0; ii 10 v 23.1; eo 22 v 10.8; l$ 42 v 25.7
+  words s 12 v 2.6; shody 4 v 0.3; qokor 3 v 0.2; dol 4 v 0.8; sheo 2 v 0.2
+  length 9 4 v 0.7; 1 15 v 7.4; 2 8 v 17.5
+  edges >s 8 v 1.6; >n 2 v 8.4
+  layout p14 32 v 4.1; p6 0 v 11.2; p9 0 v 8.2; p4 0 v 6.6; w1 9 v 2.9; w4 2 v 8.6; w2 16 v 8.1
+  adj 8 of 120 (peers 0.070) distinct 117
+  only here 32 kinds, tokens share 0.21 v peers 0.16 ['kodshol', 'otolsheeos', 'octhodaly', 'opalepam', 'oepchksheey', 'qotodain', 'ycham', 'cthodar', 'ofchoshy', 'cthoshol', 'dalody', 'ytchchy', 'schodchy', 'qokchodal', 'ytchdg', 'sheoees', 'shodam', 'cthocthol', 'okcheor', 'sheodom', 'okcheod', 'chckhs', 'cholchecthody', 'ychockhy', 'osos', 'chakal', 'teols', 'ocheodaiin', 'ckcho', 'cthosg', 'olchod', 'schos']
+  commonest [('s', 12, 310), ('shody', 4, 53), ('dol', 4, 105), ('chol', 3, 378), ('ol', 3, 531), ('shol', 3, 179), ('qokor', 3, 32), ('shodaiin', 3, 24), ('cthol', 3, 56), ('sheo', 2, 43), ('dal', 2, 214), ('chody', 2, 87)]
+  words also in IT 0.88
+
+===== f90r1 {'Q': 'O', 'P': 'L', 'F': 'z', 'B': '1', 'I': 'H', 'L': 'A', 'H': '1'} compared with 1H 94 pages; lines 9 words 69 {'breaks': 1, 'alt': 2, 'rare': 0, 'comma': 1, 'words': 69, 'bad': 0}
+  spell n$ 1 v 12.7; in 1 v 12.2; ok 19 v 7.0; ii 1 v 11.3; ai 2 v 12.4; qo 17 v 6.7; ^q 17 v 6.8; a$ 3 v 0.2; ke 9 v 2.5
+  words 
+  length 6 19 v 6.9
+  edges 
+  layout p9 9 v 2.2
+  adj 0 of 60 (peers 0.070) distinct 66
+  only here 20 kinds, tokens share 0.29 v peers 0.16 ['poleeol', 'darala', 'shkeea', 'ykorshy', 'lkaldy', 'talchor', 'chocfhor', 'okchod', 'lpychol', 'okachey', 'dasady', 'shorydar', 'okeoschso', 'ytod', 'dolshy', 'qokcha', 'shko', 'chofy', 'ykodar', 'qoekchy']
+  commonest [('s', 2, 310), ('qokeos', 2, 6), ('qodar', 2, 12), ('poleeol', 1, 1), ('qokeol', 1, 50), ('qokchod', 1, 5), ('choly', 1, 13), ('cthog', 1, 2), ('yshol', 1, 2), ('tor', 1, 22), ('sheor', 1, 46), ('qotchor', 1, 11)]
+  words also in IT 0.81
+
+===== f24r {'Q': 'C', 'P': 'O', 'F': 'z', 'B': '1', 'I': 'H', 'L': 'A', 'H': '1', 'C': '1'} compared with 1H 94 pages; lines 20 words 108 {'breaks': 0, 'alt': 1, 'rare': 1, 'comma': 3, 'words': 110, 'bad': 2}
+  spell m$ 11 v 2.7; am 7 v 1.4; s$ 13 v 4.5; oe 5 v 0.8; ik 2 v 0.0; ctha 4 v 0.5; ta 7 v 1.7; ar 12 v 4.5; al 10 v 3.5
+  words dal 4 v 0.5; s 7 v 1.9
+  length 3 37 v 25.5
+  edges 
+  layout p14 20 v 2.8; p6 0 v 6.9; p9 0 v 5.1; w2 12 v 5.1; p4 0 v 4.1
+  adj 9 of 88 (peers 0.069) distinct 83
+  only here 14 kinds, tokens share 0.13 v peers 0.16 ['okaiikhal', 'ycthar', 'chckhaly', 'eeor', 'cthe', 'keom', 'qodol', 'qodaiikhy', 'cheoiees', 'okeem', 'ockhoees', 'cthoj', 'otacphy', 'chorly']
+  commonest [('s', 7, 310), ('dal', 4, 214), ('or', 3, 365), ('daiin', 3, 816), ('chol', 3, 378), ('chor', 2, 208), ('char', 2, 76), ('odaiin', 2, 58), ('oky', 2, 91), ('cthal', 2, 8), ('ckhy', 2, 35), ('chey', 2, 337)]
+  words also in IT 0.85
+
+# f76r
+   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y |P 
+   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey  
+   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny  
+   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam  
+   solchedy qokeedy qopchedy qokeeo rol shedy qokedy sheey okees al al chedain dar  
+   qoaiin ches okeedal qoked qokeey shedy chey lkeedy okey dar aiin chekain oldy  
+   shed al shckhy r ain chcphedy ain olkeey lkar ain otchy lkain chedy dar daly  
+   qotedshedy qorain oteedy chedy ol chdy raiiin chekain dain chckhy sal oty  
+   solshedy qool qctheed shdy qa ol keey dain saiin s ar shedy qokeor okeedy  
+   qokeedy checthy chckhey okal okaiin sheckhey okeedy otey dal y kal chedy sar  
+   chorshedy qoked okees al ar aiin ar ain chckheed lchedy shedy qolair chedy  
+   qotes chedy shckhy qokeey okeey kain checkhy qokeedy qotey qotain chekair  
+   chey chckh shey qeeey chol lkain shedy qokeedy okain chedy okeed qokaloro  
+   dcheedy qolchey qokeey qokeey chedy qokar shedy shedy lshedy qolchedy otedyl  
+
+# f76r
+   potchokor chcfhdy opshdy qolp chcphy chcphdy opshey qofshy opchdy sain as y |P 
+   dshedy qotddyar cthar chep dain okain qokeor shedy qol ain sheals qokeey  
+   yshey qokeey qokey qokeed okedy shky qotedy otedy shol qoty ol chedy aiiny  
+   qokedy qokeey or or or chkorol otey qokedy lkedy chdy qokchdy qokal chdam  
+   solchedy qokeedy qopchedy qokeeo rol shedy qokedy sheey okees al al chedain dar  
+   qoaiin ches okeedal qoked qokeey shedy chey lkeedy okey dar aiin chekain oldy  
+   shed al shckhy r ain chcphedy ain olkeey lkar ain otchy lkain chedy dar daly  
+   qotedshedy qorain oteedy chedy ol chdy raiiin chekain dain chckhy sal oty  
+   solshedy qool qctheed shdy qa ol keey dain saiin s ar shedy qokeor okeedy  
+   qokeedy checthy chckhey okal okaiin sheckhey okeedy otey dal y kal chedy sar  
+   chorshedy qoked okees al ar aiin ar ain chckheed lchedy shedy qolair chedy  
+   qotes chedy shckhy qokeey okeey kain checkhy qokeedy qotey qotain chekair  
+   chey chckh shey qeeey chol lkain shedy qokeedy okain chedy okeed qokaloro  
+   dcheedy qolchey qokeey qokeey chedy qokar shedy shedy lshedy qolchedy otedyl  
+
+# f58r
+   kor cholfy shofchy otoralchy chofchol sholy otaly dal m |P 
+   dshodal or ckhy olchear char tal ytal ytar olchokal  
+   ykechod dalaldam ytam choty otchy otaly shoty s  
+   dshor sholar aiin shalom shaly dalchy oteom dal sholala?  
+   qor dchair am otar otar char ar al char ar ary ytalar cham  
+   torchey otaiin chary oteor y otal dalchor ykeey choltam  
+   saiin cholkeey dal shom sholteol ytalody otey cheoly o tchy  
+   toleeshal oleeam dalor chy oteodchy yteochy otey kal dy alam  
+   sholaiin cheey yteodaiin qoar aiin arary sheey daiin e alam  
+   tal ar am shar chepchey otar aldy otal cheam qokaiin ote sy  
+   qocphody qokalam chairal qoctaiin otalal dalor orar  
+   shoar ar choldal otalchal dal choldy okalys airaldy shar  
+   ytar sheear cheoldy ykeol cheal cheody chal chaiin ol oly  
+   sharam okair chekaiin ytchaly dalchal ykal okalal oly chal  
+
+# f58r
+   kor cholfy shofchy otoralchy chofchol sholy otaly dal m |P 
+   dshodal or ckhy olchear char tal ytal ytar olchokal  
+   ykechod dalaldam ytam choty otchy otaly shoty s  
+   dshor sholar aiin shalom shaly dalchy oteom dal sholala?  
+   qor dchair am otar otar char ar al char ar ary ytalar cham  
+   torchey otaiin chary oteor y otal dalchor ykeey choltam  
+   saiin cholkeey dal shom sholteol ytalody otey cheoly o tchy  
+   toleeshal oleeam dalor chy oteodchy yteochy otey kal dy alam  
+   sholaiin cheey yteodaiin qoar aiin arary sheey daiin e alam  
+   tal ar am shar chepchey otar aldy otal cheam qokaiin ote sy  
+   qocphody qokalam chairal qoctaiin otalal dalor orar  
+   shoar ar choldal otalchal dal choldy okalys airaldy shar  
+   ytar sheear cheoldy ykeol cheal cheody chal chaiin ol oly  
+   sharam okair chekaiin ytchaly dalchal ykal okalal oly chal  
+
+# f96v
+   psheessheeor qoepsheody odar ocpheeo opar ysar osoj |P 
+   ytear yteor olcheey dteodoiin saro qoches y cheom  
+   dcheoteos cpheos sor chcthory cth ytchey daiin  
+   dsheos sheey teocthey cteeodody  
+   tockhy cthey ckheeody ar eeeykey  
+   yteeody teodar alchey sy  
+   sheodal choraryctol  
+   ycheey ckheal daiins  
+   oeol ckheor cheoraiin  
+   ctheor oral char ckhey  
+   sar os checkhey socthh  
+   sosar cheekeo dain  
+   soysar cheor  |E
+
+# f70r2
+   otchey sheol chkey shep al r ar chly sheteal aram |P 
+   dair cheey s cheotey dshy dam chchet al ykecy  
+   ykeeo y s ald shey cthy shekey qokal aiir oteog  
+   daiin okeey shoaiin ckhhey otal shshy tal dam  
+   tal cheeog dal chcthy qotal ddlar chal dal  
+   ytar ar al yol al aloees ytaiir otaldal  
+   daiin daiin she tal qokal cholckhhy dy  
+   ytals alal dalam dal cthol oparam  
+   dolshol shol shol shocthhy dalal y  
+   shokal chol kshody tol cheey okal  
+   daiin chotal qokal chol chotals  
+   qokal shkal dal shy qokal chdy  
+   qotal che y key okechy chdy cham  
+   okaiin chcthhy s or ary  |E
+
+# f33v
+   tar ar daiin ydain cthey dols sheky ar aiin cs |P 
+   kchdy dam dy oky otal dain chdy ytam otam cham  
+   dar chckhy dy dyky ckhdy oky dam okar dy kam dy  
+   tokar shdy dal qokar shd otody chedy ykedy dodl dain  
+   tchdy chody okaiin chckhy dor arl cthy dy ty dy ykar cheky dy  
+   ycheo dar olaiin okar chdy chdy oldy okar chdy  |E
+   tshdy shefchdy shckhdy oltedy daiin oky cheol orain chdyshdy porar |P 
+   dar ar sheey keedy okchy okar okedy chy daiin dy dy dar aiin okary  
+   sar or aiin chor or shkair shol or chckhy ar aiin okain dal dy  
+   lcho ar or chey lodaiin o or okeedy okaly  
+   tar al keey oram  |E
+
+# f116r
+   kchdpy shey qokain otalsh?dy qoteey shear ain or llory ihearamom |P 
+   shain cheor ain okeey okeey shy lar ar aiiin oky char ar okain ykanam  
+   dain chl lshey cthy lshedy oteor shey qo saly  |E
+   padar shey osheeky qol laiin chckhy okam chedy oteedy qotar aralar y |P 
+   dain sheed qokchdy otal chedy lkain oteedy otor aiin oty lol rol oly  
+   sain ol lchedy chedy otey chedy ykolain otedy oteey  |E
+   pcholchdy teody otey qo qokain qoteey tokain otedy totol rotydy |P 
+   dar yteedy chedy qokeey qokain qotody oteedar otedy ldy lchedy  
+   qokeey lchey qokeedy qokain okeeylkaiin  |E
+   chd?in checkhy dar shedy qokeedy shdy rain sheedy cphol r teol chcpham |P 
+   ol aiin shed qoteedy okeolshy qotain okedy chedy olchedy olkain als  
+   qo?in ar cholches okain dain cheey okeey otain olchdy otal dain olam  
+   sar ain tey chetain shtchey okey chedy qoteedy qokain shety okeedam  
+   sain cheychear ain chl l s oleedy  |E
+
+# f105v
+   polairy oair olpcheey ykaiin olpchedy opchedaiin dairody ypcheddy sairy |P 
+   ysheod ykeeedy keshed qodaiin oteodair or chkar otaiin chpor or otchy otor  
+   dshedy qoedaiin ytoiin okair qotol dol okoldy qokedy opched oteedy qotaiin  
+   olkeeol orchsey qokeedy chdor olar ol keeol chedaiin  |E
+   pchedal qopchdy daiin chedy daiin okaildy opchedaiin opcheo olkeedy sairom |P 
+   dcheo fcheeody ckheey dar aiin al dar ar daiiidy otedy oteody ykaiin g  
+   ycheeo lkaiin otair ol olkaiin okairody lchedr  |E
+   fodal kedar olpchesd araiin ksheeol opchedy pchedy opcheddl pchdar air odar |P 
+   lcheey qoeees y daiin okairy otchedy ockhedy otchey daiin or r ail l okam  
+   ykeey ky che oiiin dal kaiin okairo l kair chedy s odar air al oral odam  
+   roees aiiin ol okaiin os aiin chckhodu qoteedy ckhddl aiir ypar kaiiihdy  
+   ysheedy aiin okeol ykedor ar ar alkair otar otaiin otal tair am  
+   saiin opchedy qokchdy otar al kair okees lkchdal  |E
+   pchedaiin chckhdy qokaiir olpchedy olord aiiin tail odar kard chtchy |P 
+
+# f93r
+   kodshol otolsheeos octhodaly opalepam oepchksheey qotodain s oar |P 
+   ycham s chol chotom cthodar sheo s oteodal s ofchoshy cthoshol  
+   dsho dal dalody ytchchy dam chody dal ol schodchy qotchd  
+   sol shotol qokchodal shody chotol s otol ytchdg  
+   ol chody cfhol dol qokol otodar chodain  
+   tar otor s cho s chol sheoees  
+   shor shol ody cheodaiin s  
+   lor sheeody chodaiin s odar  
+   shodam okcheody cthocthol  
+   ychos chey keol cheol ckhody  
+   okeol oteol s odam sheo al sal  
+   qokor shey okcheor sheodom  
+   shodaiin qotchy kchol r  
+   ychey ckhos okcheod chr  
+
+# f90r1
+   poleeol qokeol qokchod choly cthog |P 
+   yshol tor sheor qotchor qoky darala  
+   dair shkeea s sary okar ykorshy lkaldy  
+   talchor chodaiin chocfhor qokchor chockhy okchod qofchol  
+   ytor ckhy lpychol sho ol okachey r sheom kchol dchy dasady  
+   tol otchol shorydar qokeos okeoschso chol ytod qokeos dolshy  
+   dar chos qocthy qokcha shko qokol oteey chofy ykeody qokod  
+   kor sheol qodar oko ykeey qokeey qodar qokeed s choky  
+   ykodar qoekchy shokol okam  |E
+
+# f24r
+   por or y chor opchar she cheol daiin or |P 
+   qotaiin char odaiin okaiikhal oky  
+   ycthar cthal okol qotar ckhy  
+   or chckhaly cthar eeor chees da  
+   qodar cho r chey cthy cthe keom  
+   oeeeos cthor otal qocthol qoky  
+   q?kar chtar s cheor cthol qodol  
+   ychor s om qoear daiin qokeol  
+   odaiin ckham qodaiikhy dol dal  
+   q?or cfhar chor s am chotaiin dy  
+   sar cheoiees okeem cheor qokain  
+   qokchy qotchy tol tod ckhy  
+   oees ol s chey chcth s ar  
+   qor cheey qod char cthal  
+   ockhoees oeees ol dal s  
+   sham okeal dal dam dal  
+   sshey otam sham cthoj oky  
+   ycheol chol daiin chol s  
+   yol kol chol shom otacphy  
+   sam chorly  |E

@@ -1,0 +1,60 @@
+ten ['f76r', 'f58r', 'f96v', 'f70r2', 'f33v', 'f116r', 'f105v', 'f93r', 'f90r1', 'f24r']
+own drift copies: share of all pages above all 12 own copies 0.45
+{'f76r': (np.float64(2.42), np.float64(2.6)), 'f58r': (np.float64(2.01), np.float64(2.36)), 'f96v': (np.float64(1.61), np.float64(1.73)), 'f70r2': (np.float64(1.52), np.float64(-0.03)), 'f33v': (np.float64(1.36), np.float64(0.68)), 'f116r': (np.float64(1.41), np.float64(-0.66)), 'f105v': (np.float64(1.23), np.float64(-0.66)), 'f93r': (np.float64(1.14), np.float64(1.25)), 'f90r1': (np.float64(0.95), np.float64(1.95)), 'f24r': (np.float64(1.02), np.float64(0.24)), 'f58v': (np.float64(0.94), np.float64(2.72))}
+  against bathing pages f76r score -0.22 rank if placed among all pages 140 [-1.3  0.8 -0.5 -0.4 -0.1 -1.2  1.3] {'adj': 1.2, 'rep': 0.2, 'uniq': 0.1}
+  against style A f58r score 3.69 rank if placed among all pages 2 [6.  3.1 2.9 3.3 1.1 6.  1.5] {'adj': -0.6, 'rep': -2.3, 'uniq': 4.6}
+  against style A f58v score 3.28 rank if placed among all pages 3 [ 6.   6.   1.9  2.4  0.8 -0.4  0.8] {'adj': -1.8, 'rep': 0.7, 'uniq': -0.6}
+  against late scribe 1 f87r score -0.13 rank if placed among all pages 134 [ 0.7 -1.  -1.4 -1.3  1.1  1.4 -0.1] {'adj': -1.3, 'rep': -1.5, 'uniq': 1.6}
+  against late scribe 1 f87v score 0.09 rank if placed among all pages 93 [ 0.4 -1.1 -1.7 -1.   1.1  4.  -0.2] {'adj': -0.6, 'rep': -2.3, 'uniq': 3.2}
+  against late scribe 1 f90r1 score 0.39 rank if placed among all pages 59 [ 1.1 -1.1 -0.  -0.1  1.2  2.   0.5] {'adj': -1.3, 'rep': -1.7, 'uniq': 2.0}
+  against late scribe 1 f90r2 score -0.31 rank if placed among all pages 150 [-0.5 -0.8  1.3  0.3 -0.8 -0.9 -0.1] {'adj': 0.2, 'rep': 0.4, 'uniq': -0.3}
+  against late scribe 1 f90v2 score -0.18 rank if placed among all pages 137 [ 0.5 -1.2 -0.8  1.2 -0.3 -0.1 -0.1] {'adj': -0.8, 'rep': -0.4, 'uniq': 0.7}
+  against late scribe 1 f90v1 score -0.85 rank if placed among all pages 201 [-1.  -1.1 -1.9  0.1 -0.3  0.  -1.4] {'adj': 0.3, 'rep': -1.0, 'uniq': 0.8}
+  against late scribe 1 f93r score 1.75 rank if placed among all pages 6 [ 2.9  1.7  1.1 -0.6 -0.3  0.5  6. ] {'adj': 1.2, 'rep': -0.0, 'uniq': 1.1}
+  against late scribe 1 f93v score -0.23 rank if placed among all pages 142 [ 0.2 -0.1 -0.4 -0.9 -0.8 -1.2  1. ] {'adj': 0.3, 'rep': -0.3, 'uniq': 0.1}
+  against late scribe 1 f96r score -0.59 rank if placed among all pages 189 [-0.4 -1.9 -1.7 -0.5  1.  -1.1  1.7] {'adj': 1.7, 'rep': -1.1, 'uniq': -0.1}
+  against late scribe 1 f96v score 1.14 rank if placed among all pages 18 [ 2.  -1.   1.7 -1.6  1.   6.   1.2] {'adj': -0.5, 'rep': -2.3, 'uniq': 5.2}
+  bathing, all f76r score -0.22 rank if placed among all pages 140 [-1.3  0.8 -0.5 -0.4 -0.1 -1.2  1.3] {'adj': 1.2, 'rep': 0.2, 'uniq': 0.1}
+  bathing, all f75r score -0.08 rank if placed among all pages 126 [-0.9  0.7 -0.6  0.3  1.3 -0.8 -0.6] {'adj': 2.6, 'rep': 0.6, 'uniq': -0.3}
+  bathing, all f75v score -0.72 rank if placed among all pages 199 [-2.  -0.9  1.4  0.3 -1.  -1.2 -0.1] {'adj': 0.1, 'rep': 0.4, 'uniq': 0.1}
+  bathing, all f76v score 0.39 rank if placed among all pages 63 [-0.6  1.4 -0.3  1.3 -0.2  1.  -0. ] {'adj': -0.3, 'rep': -1.1, 'uniq': 1.4}
+  bathing, all f77r score 0.62 rank if placed among all pages 42 [-0.3  1.9  3.8 -0.9  0.   0.1 -0.7] {'adj': 0.9, 'rep': 0.7, 'uniq': -0.9}
+  bathing, all f77v score -0.35 rank if placed among all pages 163 [-1.   0.4 -0.3 -0.6 -0.3  0.1 -0.9] {'adj': -0.4, 'rep': 0.9, 'uniq': 0.8}
+  bathing, all f78r score -0.46 rank if placed among all pages 175 [-0.9 -0.2 -0.3 -1.4 -0.4 -0.8  0.9] {'adj': 0.7, 'rep': 0.5, 'uniq': -0.3}
+  bathing, all f78v score -0.08 rank if placed among all pages 125 [-1.4 -0.1  1.3  1.1 -0.3  0.9 -0.6] {'adj': 0.6, 'rep': 0.7, 'uniq': -1.3}
+  bathing, all f79r score -0.19 rank if placed among all pages 138 [-0.6  1.  -1.5 -1.  -0.  -0.8  0.6] {'adj': -0.8, 'rep': -0.8, 'uniq': 0.3}
+  bathing, all f79v score 0.03 rank if placed among all pages 105 [-1.  -0.1  0.7  1.3  0.4  0.7 -0.6] {'adj': 1.3, 'rep': -0.7, 'uniq': 1.2}
+  bathing, all f80r score 0.27 rank if placed among all pages 74 [ 1.   0.8 -1.6  0.5  0.3 -0.3  0. ] {'adj': -1.5, 'rep': -0.4, 'uniq': 0.6}
+  bathing, all f80v score -0.18 rank if placed among all pages 137 [ 0.  -0.2 -0.7 -0.4 -0.2 -0.3  0.3] {'adj': -1.3, 'rep': -0.1, 'uniq': -0.6}
+  bathing, all f81r score -0.32 rank if placed among all pages 157 [-0.8  0.5  0.2 -2.  -1.  -0.7  1.1] {'adj': -0.3, 'rep': 0.2, 'uniq': -0.4}
+  bathing, all f81v score -0.51 rank if placed among all pages 182 [-1.2 -0.6  1.1 -1.   0.3 -0.8 -0.7] {'adj': 1.4, 'rep': -0.5, 'uniq': 0.3}
+  bathing, all f82r score 0.02 rank if placed among all pages 108 [-1.   1.   1.7  0.7 -0.8 -0.6 -0.9] {'adj': -0.5, 'rep': -0.1, 'uniq': 0.4}
+  bathing, all f82v score -1.09 rank if placed among all pages 207 [-2.  -1.4 -0.6 -1.3 -0.8 -0.8  0.4] {'adj': -0.2, 'rep': -0.5, 'uniq': 0.3}
+  bathing, all f83r score 0.38 rank if placed among all pages 66 [-0.2  0.8  0.2  2.1 -0.3  1.  -0.9] {'adj': 0.5, 'rep': -0.7, 'uniq': 1.4}
+  bathing, all f83v score 0.13 rank if placed among all pages 90 [-0.8  1.2  0.4 -0.1  0.4  0.2 -0.4] {'adj': -1.4, 'rep': 0.6, 'uniq': 0.9}
+  bathing, all f84r score -0.02 rank if placed among all pages 115 [-0.6  0.1 -0.2 -0.5 -0.1  0.2  1.4] {'adj': 0.9, 'rep': 0.6, 'uniq': -0.9}
+  bathing, all f84v score 0.36 rank if placed among all pages 69 [-0.8  1.8  0.3 -1.4  2.   0.3 -0.1] {'adj': 2.6, 'rep': 1.4, 'uniq': -1.0}
+  same scribe (largest count): 4.00, random tens 5.57, p 0.450
+  same style: 5.00, random tens 6.08, p 0.675
+  same picture kind: 5.00, random tens 6.21, p 0.638
+  same quire: 2.00, random tens 2.42, p 1.000
+  same sheet: 2.00, random tens 1.58, p 1.000
+  recto pages: 7.00, random tens 5.02, p 0.336
+  first or last page of a quire: 2.00, random tens 1.40, p 0.838
+  median length: 133.00, random tens 112.89, p 0.292
+  mean place in book: 136.10, random tens 103.05, p 0.079
+  neighbours' score: 0.12, random tens 0.16, p 0.750
+  mean number of paragraphs: 3.20, random tens 3.58, p 0.851
+  after looking: text-only pages (kind T or S) 4 random 1.48 p 0.087
+  after looking: late scribe 1 plant pages 3 random 0.48 p 0.013
+  after looking: one-paragraph pages 5 random 2.32 p 0.116
+
+ring and label text, pages 32
+  f57v 178 5.4 [5.8 6.  6.  1.6 6.  2.1 6. ]
+  f66r 51 4.05 [ 5.3  3.7  6.   1.3  2.6  1.8 -0. ]
+  f86v4 139 1.01 [ 2.8  1.9 -0.   6.  -1.  -1.2  6. ]
+  fRos 491 0.95 [ 1.5  1.8 -0.3 -0.8 -0.4  0.7 -0.2]
+  f75v 36 0.92 [ 2.5 -0.9  1.  -0.1  1.9  0.3 -0.2]
+  f68r3 104 0.57 [ 1.  -0.1 -0.3  1.  -0.3  2.8  0.7]
+  f69v 136 0.56 [ 0.3  0.9 -0.  -0.3 -0.2  1.8 -0.4]
+  f85r2 48 0.46 [ 1.3  1.   0.2  2.3 -0.7 -0.8  6. ]

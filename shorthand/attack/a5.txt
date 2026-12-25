@@ -1,0 +1,9 @@
+mix105 choosing main/eva 10 9 | new works main/eva 5 6 | each [7, 7, 6] entropy 3.17
+mix006 choosing main/eva 9 8 | new works main/eva 5 4 | each [8, 6, 6] entropy 2.71
+mix019 choosing main/eva 9 8 | new works main/eva 3 7 | each [7, 4, 4] entropy 3.29
+mix023 choosing main/eva 9 8 | new works main/eva 6 6 | each [8, 6, 7] entropy 2.95
+mix056 choosing main/eva 9 10 | new works main/eva 3 4 | each [4, 3, 2] entropy 3.21
+mix121 choosing main/eva 7 10 | new works main/eva 5 6 | each [5, 4, 4] entropy 2.65
+mix007 choosing main/eva 6 9 | new works main/eva 5 6 | each [4, 7, 4] entropy 2.64
+mix015 choosing main/eva 7 9 | new works main/eva 7 8 | each [6, 8, 2] entropy 2.71
+mix021 choosing main/eva 8 9 | new works main/eva 7 10 | each [5, 7, 7] entropy 2.44

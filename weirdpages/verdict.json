@@ -1,0 +1,62 @@
+{
+ "verdict": "holds with limits",
+ "claims": [
+  {
+   "claim": "Some pages stand out, and these are the ten strangest",
+   "result": "holds with limits",
+   "why": "The study's own code repeats: all ten are in the top 12 with a new random seed, and in the top 24 without line edges and layout. My own four text measures failed my mark: 4 of the ten in my top ten and 8 in my top 30 (marks 5 and 8), and 3 and 7 in IT2a. The link between the two rankings is 0.43. With three different choices of comparison pages, only f58r and f105v stay in the top 30 every time in both readings. The rank order is soft."
+  },
+  {
+   "claim": "f76r is odd only because it was compared with the wrong pages",
+   "result": "holds",
+   "why": "Its six comparison pages are all from f85-86. Shedy is 28 against 5 there, but 28 against 20 on bathing pages. My measure puts it 11th in the study's group, but 125th and 74th with two other groups."
+  },
+  {
+   "claim": "No more strangeness than in ordinary old books",
+   "result": "not shown",
+   "why": "The top-ten score divides by the book's own usual spread, so it hides general strangeness. Ten Voynich pages rewritten in a foreign spelling raise it only from 2.14 to 3.47, still inside the book range of 1.95 to 3.81. Plain drift fakes score 2.74 to 3.51, above the Voynich's 2.31, and the table in FINDINGS.md leaves that out."
+  },
+  {
+   "claim": "The ten share no trait",
+   "result": "not really tested",
+   "why": "To pass the mark, all ten would have to share a scribe. For style or picture kind even ten of ten would not pass. In the same-kind list, seven of ten are late scribe 1 plant pages or pages with few or no true peers, against 43 of 207 in the book (p 0.0008, noticed after looking). That points to badly fitting comparison groups, not to a property of the pages."
+  },
+  {
+   "claim": "The firmest odd pages are f70r2, f116r, f105v and f24r, because they beat all their own drift copies",
+   "result": "reason fails; pages hold partly",
+   "why": "94 of 207 pages beat all 12 of their copies, and so do 42% of the pages ranked below 30. The study's own file shows 45%, but FINDINGS.md does not say so. By other checks f105v is firm, f70r2 and f116r are fair, and f24r is borderline. f58r is also firm on its text, though it has no true peers."
+  },
+  {
+   "claim": "Nearly every page has some character of its own",
+   "result": "holds in weaker words",
+   "why": "Counted page by page, 79% stand out in spelling and 39% in word choice. One drift fake gives 21% for spelling. Say most pages, not nearly every page."
+  },
+  {
+   "claim": "The whole-book list is mostly bathing pages",
+   "result": "weak",
+   "why": "My version agrees only 0.30 with it, and bathing pages do not lead mine. f33v is 2nd in the study and 50th in mine, and rests mostly on short words. The study also reports a leftover link with page length of +0.29."
+  },
+  {
+   "claim": "The named words and signs for each page",
+   "result": "counts hold, meaning is weaker",
+   "why": "My recounts agree within small reading differences. But 103 of 154 checkable pages have some word at four or more times its expected count. For f58r, 'ed 2 against 67' only shows that it is style A; against style A it is 2 against 1. Its al is odd either way: 136 against 36 or 18."
+  },
+  {
+   "claim": "Scan descriptions",
+   "result": "holds",
+   "why": "I opened f58r, f96v, f33v, f116r, f93r, f24r, f90r and f105v, and the descriptions fit. The f90r scan shows the text of f90v2, so f90r1 was not seen, as the study says. I did not open f76r, and no scan of f70r2 is on disk."
+  }
+ ],
+ "safe_wording": "Some Voynich pages differ from the pages around them, but the exact order depends on how you measure. Two of the study's ten stay near the top however we compared them: f58r, which is full of 'al', and f105v, which is full of 'aiin' and 'air'. f70r2 and f116r are fair candidates. f96v is very short and its readings are uncertain. f76r only looked odd because it was compared with the wrong pages; next to the bathing pages it is ordinary. Several other pages on the list are there mainly because they have few good pages to be compared with. We saw no sign that the Voynich has more odd pages than other old books, but the test could have missed ten truly foreign pages. We also found no clear shared trait, but that test was nearly blind. Odd can mean subject, sitting, copy source or a bad reading, and nothing here is a reading of the text.",
+ "picture_ok": "Readable, but it claims a little too much. Remove the bottom line 'Real books have about as many odd pages', because that was not shown. Orange gives f24r, f33v, f93r and f96v the same standing as f58r and f105v; use a strong colour for firm pages (f58r, f105v), a lighter one for fair or borderline pages, and keep blue for the explained ones. f33v belongs with the partly explained pages. Change f24r to 'many words ending in -m', since 4 of its 11 end in -om or -em. Add a note that the rank order is rough and that bars below zero are cut off.",
+ "untested": [
+  "The five twin pairs and their cut-offs",
+  "The side table for ring and label text (f57v, f66r)",
+  "Real books compared using their own page breaks and sections",
+  "My own measure under other settings; in practice it was about as sensitive as the study's, so its disagreement shows soft ranks, not that the study is wrong",
+  "The planted foreign-page test was run only once per kind and size",
+  "The page-by-page spelling count was compared with only one drift fake",
+  "The scan of f76r was not opened; f70r2 and f90r1 have no scan on disk",
+  "I knew the study's results before writing my marks"
+ ]
+}

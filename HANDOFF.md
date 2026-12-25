@@ -80,7 +80,9 @@ These are suggested tests, all still open. The first would give the most useful 
 - Quick, unattacked and not published: path/ (no clock or ring; line and paragraph edges nested), branch/ (bits per word), common/ (common, uncommon and once-only words), openers/ (page openers are not titles or keys as far as tested), sound/.
 - **cycle/** (attacked): no calendar cycle, no ring; see cycle/FINDINGS.md.
 - nine/ (quick, not attacked): EVA y sits where the Latin 9-sign does, but ends 40 of 100 words against 6 to 7 for Latin -us.
-- Still running when this was written: choice/ (what decides the line-first sign), weirdpages/ (strangest pages), shorthand/ (shortened Latin against all facts).
+- **weirdpages/** and **shorthand/** (both attacked): see the box at the top of each FINDINGS.md. Theory 4 down to 2%.
+- Markelov's copying program was run and gives his 19 of 19; outside tests of it are in copying/.
+- Still running when this was written: choice/ (what decides the line-first sign), copying/.
 **Opus 5.6 — append here when handing back.** Keep a short entry even if the test failed.
 
 ### 2026-12-24, fifteenth entry (newest, read this first) · Claude Opus 5.6

@@ -1,0 +1,79 @@
+{
+ "verdict": "holds with limits",
+ "claims": [
+  {
+   "claim": "No shortening recipe matches the Voynich on all facts at once; the best of 44 gets 8 of 21, real scribes 13 to 16",
+   "result": "holds",
+   "why": "My recount gives the same counts, and my own fact code agrees on 11 facts in 6 texts. My 160 extra recipes (4 looser, 6 harsher, 150 random mixes of known habits) reach at most 10. The nine leading mixes fall to 3 to 7 on three Latin works the study did not use (Trotula, Torrella, Aegidius); one harsh recipe gets 9 there. The study's own 44 again top out at 8 on those works. With two-scribe ranges for both sides, recipes get at most 8 and scribes 13 to 16."
+  },
+  {
+   "claim": "A score of 8 counts against ordinary shortened Latin",
+   "result": "holds, and is better supported than the study showed",
+   "why": "The study had no known-answer test for the total score, so I ran one. Three Latin prose works shortened one way set the range, and a fourth shortened the same way is scored. It usually gets 17, 95% get 13 or more, and none got 8 or less. With verse, Italian and Castilian mixed in, 71 to 74% get 13 or more and 4 to 6% get 8 or less. Wrong recipes usually get 9 or 10."
+  },
+  {
+   "claim": "The best recipe is 'no better than luck' (dealt marks give 8 to 10)",
+   "result": "misleading, drop it",
+   "why": "The deal only shows that passes do not pile up in one recipe. It does not say how often a wrong text gets 8. Use the known-answer test instead."
+  },
+  {
+   "claim": "Real shortened Latin (Vienna 4135) gets 3 of 21",
+   "result": "holds with limits",
+   "why": "The count was recomputed: 3 with marks joined to letters, 6 with marks as own signs, 4 with marks removed. With short strokes merged it gets 5. It is one manuscript of church prose, not a herbal."
+  },
+  {
+   "claim": "Central clash: every recipe with 1,400 or more different words stays at 3.0 bits or above",
+   "result": "fails as a general statement; a weaker form holds",
+   "why": "Writing m, n and u as rows of short strokes, a known gothic habit the study left out, gives 2.5 to 3.0 bits with 1,400 or more different words. No recipe got inside the Voynich range (2.0 to 2.3) with a rich vocabulary: the four mixes that got inside keep only about 140 to 540 different words, against 1,450 to 1,820."
+  },
+  {
+   "claim": "Four facts are never reached by any recipe",
+   "result": "true of the 44 only",
+   "why": "Of my 150 mixes, 17 reached rare-near-common, 23 reached odd line ends by cutting some last words, and 1 reached identical neighbours. Odd line starts were never reached, but books poured into Voynich lines cannot show them."
+  },
+  {
+   "claim": "The shorteners are fair to the idea",
+   "result": "mostly holds",
+   "why": "Vienna 4135 with marks as own signs fits simple marks recipes on 13 of 21, against 5 for plain Latin. A true match usually gives 17, so they are not perfect copies. Left out: short strokes, steady clerks, small words joined to the next. Adding them did not change the main result."
+  },
+  {
+   "claim": "The pass rule of 19 of 21 is a fair bar",
+   "result": "too strict",
+   "why": "Real scribes judged by the other two get 13 to 16 and would fail it. The yardstick should be 13 to 16. The conclusion does not depend on this, since no recipe reaches 13."
+  },
+  {
+   "claim": "A high score would not show a message",
+   "result": "holds",
+   "why": "Texts without a message score 8 to 16 in the study's table, and wrong recipes reach 13 or more in 13 to 21% of my known-answer comparisons."
+  },
+  {
+   "claim": "What would have to be added (built-up signs, a source of copies, a line-start rule)",
+   "result": "exploratory only",
+   "why": "These steps were built to copy Voynich facts, and one round was added after scoring. Both are stated openly. The built-up-signs item should now mention short strokes as a partly known habit."
+  },
+  {
+   "claim": "Prior work is credited",
+   "result": "incomplete",
+   "why": "From front pages on disk, add coforfe test 29 (medieval Latin with abbreviations, explains part of the line effect), aregt V8.3 (shortening at the right margin), whitehatnetizen (script for next-sign surprise on CREMMA-Medieval-LAT, the collection the study asks for) and seismicgear (abbreviation solver). The 'seems new' line still fits what is on disk; no web search was made."
+  },
+  {
+   "claim": "Small errors",
+   "result": "to fix",
+   "why": "FINDINGS section 3 says shuffled or chained versions get 5 to 7; the table shows 4 to 6. The cut-endings planted test was 2.9 against 3 in one of two books; dropping that fact only lowers the syllable recipe from 8 to 7."
+  }
+ ],
+ "safe_wording": "We tried 44 ways of shortening Latin and Italian, and the attacker 160 more. None looked like the Voynich on enough facts: at most 10 of 21, and 9 on fresh Latin works, while real Voynich scribes get 13 to 16. In a test with known answers, Latin prose shortened the same way nearly always scored 13 or more. So ordinary word-by-word shortening, as we imitated it, is a poor match. One clash stands out: when shortening makes the signs as easy to guess as in the Voynich, too few different words are left. This does not rule out shortening followed by another system, a shorthand unlike ours, or spaces that are not word breaks. Text with no message can score as high as real scribes, so nothing here shows whether there is a message.",
+ "picture_ok": "Mostly. The counts match the score tables, it is legible, and the title is fair. Changes: (1) grey out the two line columns for books poured into Voynich lines, since red there looks like a real failure; (2) mark 13 to 16 as the level real scribes reach, because no row is dark all the way, not even the real scribes; (3) note that recipes are judged by three scribes but each scribe by two; (4) say the self-copying row is the middle of three runs; (5) write '60 common syllables' instead of 'one sign per syllable'; (6) make the slanted labels a little larger.",
+ "untested": [
+  "A real Latin herbal or medical text with its signs kept (none on disk)",
+  "Full Tironian notes or a complete medieval shorthand system",
+  "Shortening followed by a cipher or another system",
+  "Voynich spaces that are not word breaks",
+  "A real scribe's changing habits; all recipes, mine included, are imitations, and my merging of lookalike letters is a rough choice",
+  "Line starts in shortened Latin with its own lines, beyond Vienna 4135",
+  "Scribes 4 and 5, labels, page turns, room left at line ends",
+  "Whether the rules were really written first: file times fit but cannot prove it",
+  "Prior work on the web or forums; only the project's own lists and saved front pages were checked",
+  "My recount covered 11 of the 21 facts; the other ten rest on the study's code, which I read but did not rewrite"
+ ]
+}

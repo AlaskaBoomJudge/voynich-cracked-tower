@@ -1,0 +1,32 @@
+peer pages of f76r: ['f76r', 'f85r1', 'f85r2', 'f86v4', 'f86v6', 'f86v5', 'f86v3']
+true peers per group Counter({'1H': 95, '3S': 23, '2H': 20, '2B': 19, '1P': 16, '4': 10, '5': 7, '3H': 7, '2TC': 7, '3x': 2, '1x': 1})
+repeat with new seed: top ['f76r', 'f58r', 'f96v', 'f70r2', 'f33v', 'f116r', 'f77r', 'f105v', 'f93r', 'f27v', 'f90v2', 'f90r1']
+text only ranks {'f76r': 1, 'f58r': 2, 'f96v': 3, 'f70r2': 7, 'f33v': 4, 'f116r': 8, 'f105v': 10, 'f93r': 17, 'f90r1': 20, 'f24r': 24} top ['f76r', 'f58r', 'f96v', 'f33v', 'f77r', 'f27v', 'f70r2', 'f116r', 'f27r', 'f105v', 'f38v', 'f84v']
+pages above all 12 own drift copies 94 of 207 | among pages ranked 30-207: 0.42 | drift copy v the other 11: 0.083
+ same after matching the middle page of each fake to the Voynich's: 34 {'f76r': False, 'f58r': False, 'f96v': False, 'f70r2': True, 'f33v': True, 'f116r': True, 'f105v': True, 'f93r': False, 'f90r1': False, 'f24r': True}
+spelling above 95% of random pages (z>1.7): 0.79 z<1.7 pages ['f2v', 'f4v', 'f5v', 'f7r', 'f9r', 'f9v', 'f14r', 'f28r', 'f30v', 'f32r', 'f33r', 'f34v', 'f35v', 'f37r', 'f38r', 'f40v', 'f41v', 'f45v', 'f50r', 'f50v', 'f51v', 'f52v', 'f67r1', 'f68r1', 'f68r2', 'f68v3', 'f69r', 'f75v', 'f82v', 'f85r2', 'fRos', 'f89r2', 'f93v', 'f94r', 'f94v', 'f95r1', 'f95r2', 'f95v2', 'f99r', 'f100r']
+ same in a drift book 0.21
+ word choice 0.39
+as is: top ten (peers; both) 2.14 1.6
+10 pages, 100% swapped: top ten 3.61; 2.07; planted in top 10: 8
+40 pages, 100% swapped: top ten 2.55; 1.66; planted in top 40: 25
+10 pages, half the signs renamed: top ten 3.14; 2.75; planted in top 10: 7
+40 pages, half the signs renamed: top ten 2.72; 2.61; planted in top 40: 33
+10 pages, all signs renamed: top ten 3.47; 3.31; planted in top 10: 10
+40 pages, all signs renamed: top ten 3.05; 2.69; planted in top 40: 32
+shared trait: count needed
+  scribe needs 10 of 10 for p<0.005; usual 5.6
+  style needs None of 10 for p<0.005; usual 6.1
+  picture kind needs None of 10 for p<0.005; usual 6.2
+  quire needs 6 of 10 for p<0.005; usual 2.4
+ same-kind top ten: late scribe 1 plants 3 of 10; whole book 10 of 207 p 0.00823 | survivors 3 p 0.0082
+ same-kind top ten: groups with under 12 peers or no true peers 4 of 10; whole book 33 of 207 p 0.05602 | survivors 3 p 0.2009
+ same-kind top ten: either 7 of 10; whole book 43 of 207 p 0.00079 | survivors 6 p 0.0063
+f76r shedy (28, 5.1) v baths (28, 19.6) chedy (23, 6.1)
+f58r v scribe 3 al (136, 35.9) ed (2, 68.4) ly (32, 3.1)
+f58r v style A al (136, 18.4) ed (2, 1.0) ly (32, 4.1)
+f70r2 al (36, 8.5) f33v dy (10, 1.1) f116r ain (13, 2.3) ii (26, 75.6) f105v ii (107, 51.5) ir (42, 10.4) f93r s (12, 2.6) f90r1 n (1, 11.4) f24r m (11, 2.9)
+f24r m words ['keom', 'om', 'ckham', 'am', 'okeem', 'sham', 'dam', 'otam', 'sham', 'shom', 'sam']
+only-here share, tokens {'f58r': np.float64(0.27), 'f96v': np.float64(0.46)}
+pages with a word used 4+ times and at 4 times its expected count: 103 of 154
+examples among pages ranked below 60: [('f115r', ('qotchedy', 8, 0.4)), ('f46r', ('shee', 4, 0.1)), ('f113v', ('polaiin', 4, 0.1)), ('f2r', ('dan', 4, 0.1)), ('f111r', ('lkeedy', 12, 1.1)), ('f81v', ('ytedy', 4, 0.1)), ('f42r', ('shol', 13, 1.6)), ('f113r', ('lkchey', 4, 0.2)), ('f13v', ('otchy', 4, 0.2)), ('f103r', ('qokeey', 27, 6.7))]

@@ -4,22 +4,22 @@ Theories 1 to 7 come from a Reddit comment the user shared on 2026-12-23. Claude
 
 **How to read the odds.** Each figure is Claude's personal estimate that this theory is the *main* explanation of the running text. They add up to 100, with a share left for "none of these". They are judgement, not calculation. Theories can also overlap: a hoax could contain charms, and records could be enciphered.
 
-| # | Theory | 2026-12-23, start | 2026-12-23, after lists and GitHub recounts | 2026-12-23, after the look-up test | 2026-12-24, after the word map |
-|---|---|---:|---:|---:|---:|
-| 1 | Medieval hoax: made to pass as a foreign learned book, no content | 27% | 28% | 27% | 28% |
-| 2 | Lost or unrecorded language, written plainly | 5% | 3% | 3% | 2% |
-| 3 | Encrypted book | 18% | 20% | 21% | 20% |
-| 4 | Known language such as Latin, in shorthand or abbreviations | 4% | 3% | 3% | 3% |
-| 5 | Small group's secret or magical language: chants, spells, visions | 8% | 6% | 6% | 6% |
-| 6 | Bad copy of an older book that destroyed the details | 2% | 2% | 2% | 2% |
-| 7 | Not an alphabet: signs stand for syllables, words, gestures or something else | 7% | 7% | 7% | 7% |
-| 8 | Records, not prose: lists or tables in a private notation | 8% | 6% | 6% | 6% |
-| 9 | Thin message hidden in filler | 6% | 6% | 6% | 6% |
-| 10 | Dictation by scribes who did not know the language | 2% | 1% | 1% | 1% |
-| 11 | Constructed language: an invented vocabulary built by category, with meaning | 3% | 3% | 3% | 3% |
-| 12 | Fortune-telling or chance device: words drawn by wheels, lots or tables | 2% | 2% | 2% | 2% |
-| 13 | Sincere private writing: no code, no meaning, no wish to deceive | 3% | 4% | 4% | 5% |
-| – | None of these | 5% | 9% | 9% | 9% |
+| # | Theory | 2026-12-23, start | 2026-12-23, after lists and GitHub recounts | 2026-12-23, after the look-up test | 2026-12-24, after the word map | 2026-12-24, after shortened Latin |
+|---|---|---:|---:|---:|---:|---:|
+| 1 | Medieval hoax: made to pass as a foreign learned book, no content | 27% | 28% | 27% | 28% | 28% |
+| 2 | Lost or unrecorded language, written plainly | 5% | 3% | 3% | 2% | 2% |
+| 3 | Encrypted book | 18% | 20% | 21% | 20% | 20% |
+| 4 | Known language such as Latin, in shorthand or abbreviations | 4% | 3% | 3% | 3% | 2% |
+| 5 | Small group's secret or magical language: chants, spells, visions | 8% | 6% | 6% | 6% | 6% |
+| 6 | Bad copy of an older book that destroyed the details | 2% | 2% | 2% | 2% | 2% |
+| 7 | Not an alphabet: signs stand for syllables, words, gestures or something else | 7% | 7% | 7% | 7% | 7% |
+| 8 | Records, not prose: lists or tables in a private notation | 8% | 6% | 6% | 6% | 6% |
+| 9 | Thin message hidden in filler | 6% | 6% | 6% | 6% | 6% |
+| 10 | Dictation by scribes who did not know the language | 2% | 1% | 1% | 1% | 1% |
+| 11 | Constructed language: an invented vocabulary built by category, with meaning | 3% | 3% | 3% | 3% | 3% |
+| 12 | Fortune-telling or chance device: words drawn by wheels, lots or tables | 2% | 2% | 2% | 2% | 2% |
+| 13 | Sincere private writing: no code, no meaning, no wish to deceive | 3% | 4% | 4% | 5% | 5% |
+| – | None of these | 5% | 9% | 9% | 9% | 10% |
 
 ## Why these starting odds
 
@@ -64,3 +64,4 @@ Theories 1 to 7 come from a Reddit comment the user shared on 2026-12-23. Claude
 - **2026-12-24, word map without the joining habit, and fixed ciphers (map checked by agents): small move.** Named results: [joinfree/FINDINGS.md](joinfree/FINDINGS.md), [ciphers/FINDINGS.md](ciphers/FINDINGS.md). By the rule set beforehand: 1 up one, 13 up one; 2 and 3 down one each. Not more, because changing tables, much filler and wrong spaces stay open, and because weak word order was already in the starting odds. Groups that survived every control would have moved the theories with content up 3 to 5 points in all.
 - **2026-12-24, poem test (quick look, not attacked): no move.** Named result: [poem/FINDINGS.md](poem/FINDINGS.md). The tie between words and its stop at the line end also occur in a Latin verse herbal, so the 2026-12-23 reason for lowering 2 and 4 holds only against ordinary prose. No move yet, because verse fails on word order and layout. A poem that also matched the weak word order would have moved 2 and 4 clearly up.
 - **2026-12-24, rhyme, vowels, line key and first words (attacked by three agents): no move.** Named result: [poem/FINDINGS.md](poem/FINDINGS.md), second round. No regular rhyme or verse beat, no strong line key, no plain message in the first words, no vowels readable. Weaker keys, several spellings per word and filler stay open, so no cipher theory is lowered. A line key found in both transliterations would have moved the changing-cipher theory clearly up.
+- **2026-12-24, shortened Latin and Italian (attacked, holds with limits): small move.** Named result: [shorthand/FINDINGS.md](shorthand/FINDINGS.md). 204 ways of shortening reach at most 10 of 21 Voynich facts (9 on Latin works not used before); real scribes reach 13 to 16. Theory 4 down one to 2%, 'none of these' up one. Not lower, because shorthand unlike ours, a further system on top, or spaces that are not word breaks stay open. Judgement, not calculation.

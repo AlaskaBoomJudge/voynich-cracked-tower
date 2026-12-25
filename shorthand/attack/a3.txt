@@ -1,0 +1,45 @@
+named
+steady, light marks                        main 4 eva 6 | entropy 3.32 kinds 1699 length 5.04 rare-near 0.09 identical -3.37 | facts in [np.int64(5), np.int64(14), np.int64(20), np.int64(21)] | new works main 4 eva 4
+steady, full marks                         main 5 eva 4 | entropy 3.27 kinds 1656 length 4.60 rare-near 0.13 identical -3.38 | facts in [np.int64(3), np.int64(5), np.int64(14), np.int64(20), np.int64(21)] | new works main 3 eva 4
+steady, marks + 30 short words             main 6 eva 5 | entropy 3.33 kinds 1666 length 4.31 rare-near 0.11 identical -2.39 | facts in [np.int64(3), np.int64(5), np.int64(15), np.int64(16), np.int64(20), np.int64(21)] | new works main 5 eva 6
+steady, marks, joined small words          main 3 eva 3 | entropy 3.40 kinds 2281 length 5.69 rare-near 0.07 identical -2.03 | facts in [np.int64(6), np.int64(20), np.int64(21)] | new works main 3 eva 3
+harsh: marks, minims                       main 4 eva 7 | entropy 2.88 kinds 1647 length 5.35 rare-near 0.13 identical -3.39 | facts in [np.int64(5), np.int64(14), np.int64(20), np.int64(21)] | new works main 2 eva 4
+harsh: marks, minims, cut 4                main 5 eva 4 | entropy 2.73 kinds 935 length 4.11 rare-near 0.54 identical -2.20 | facts in [np.int64(3), np.int64(4), np.int64(14), np.int64(20), np.int64(21)] | new works main 3 eva 4
+harsh: marks, minims, cut 3                main 4 eva 4 | entropy 2.61 kinds 555 length 3.37 rare-near 0.93 identical -1.59 | facts in [np.int64(14), np.int64(17), np.int64(20), np.int64(21)] | new works main 6 eva 6
+harsh: marks, few shapes, minims, place    main 5 eva 8 | entropy 2.68 kinds 1602 length 5.35 rare-near 0.14 identical -2.90 | facts in [np.int64(5), np.int64(10), np.int64(11), np.int64(14), np.int64(20)] | new works main 5 eva 6
+harsh: no vowels, few shapes, minims       main 6 eva 9 | entropy 2.74 kinds 1379 length 3.82 rare-near 0.40 identical -2.79 | facts in [np.int64(5), np.int64(10), np.int64(11), np.int64(14), np.int64(17), np.int64(20)] | new works main 9 eva 10
+harsh: all, some cut                       main 9 eva 10 | entropy 2.80 kinds 1739 length 4.74 rare-near 0.24 identical -1.91 | facts in [np.int64(3), np.int64(5), np.int64(10), np.int64(11), np.int64(14), np.int64(16), np.int64(17), np.int64(19), np.int64(20)] | new works main 5 eva 7
+150 mixes
+best by main counts top: [10, 9, 9, 9, 9, 9, 9, 9, 8, 8] median 6.0
+mix105                                     main 10 eva 9 | entropy 3.12 kinds 1423 length 3.09 rare-near 0.44 identical -1.38 | facts in [np.int64(5), np.int64(7), np.int64(11), np.int64(12), np.int64(14), np.int64(15), np.int64(16), np.int64(17), np.int64(20), np.int64(21)] 
+     {'marks': 0.8, 'words': 10, 'cut': 0.6, 'k': 3, 'con': 0.7, 'vow': 0, 'merge': 1, 'few': 0, 'minim': 0, 'place': 1, 'lend': 0.6, 'glue': 0.4, 'loose': 1, 'sign': ''}
+mix006                                     main 9 eva 8 | entropy 2.71 kinds 1760 length 4.05 rare-near 0.32 identical -1.10 | facts in [np.int64(2), np.int64(3), np.int64(5), np.int64(7), np.int64(8), np.int64(10), np.int64(11), np.int64(17), np.int64(20)] 
+     {'marks': 0.8, 'words': 30, 'cut': 0, 'k': 2, 'con': 0.3, 'vow': 1, 'merge': 1, 'few': 1, 'minim': 1, 'place': 1, 'lend': 0, 'glue': 0.8, 'loose': 0, 'sign': ''}
+mix019                                     main 9 eva 8 | entropy 3.26 kinds 1761 length 4.66 rare-near 0.07 identical -1.91 | facts in [np.int64(3), np.int64(5), np.int64(10), np.int64(11), np.int64(15), np.int64(16), np.int64(19), np.int64(20), np.int64(21)] 
+     {'marks': 0, 'words': 60, 'cut': 0, 'k': 5, 'con': 0, 'vow': 0, 'merge': 0, 'few': 1, 'minim': 0, 'place': 1, 'lend': 0.6, 'glue': 0, 'loose': 1, 'sign': ''}
+mix023                                     main 9 eva 8 | entropy 2.93 kinds 1617 length 4.14 rare-near 0.16 identical -1.81 | facts in [np.int64(3), np.int64(5), np.int64(10), np.int64(11), np.int64(15), np.int64(16), np.int64(17), np.int64(20), np.int64(21)] 
+     {'marks': 0.8, 'words': 60, 'cut': 0, 'k': 5, 'con': 0, 'vow': 0.6, 'merge': 0, 'few': 1, 'minim': 1, 'place': 1, 'lend': 0, 'glue': 0, 'loose': 0, 'sign': ''}
+mix056                                     main 9 eva 10 | entropy 3.16 kinds 1901 length 4.88 rare-near 0.13 identical -1.12 | facts in [np.int64(3), np.int64(5), np.int64(6), np.int64(7), np.int64(10), np.int64(11), np.int64(17), np.int64(20), np.int64(21)] 
+     {'marks': 0, 'words': 30, 'cut': 0.3, 'k': 2, 'con': 0, 'vow': 0, 'merge': 1, 'few': 1, 'minim': 0, 'place': 1, 'lend': 0, 'glue': 0.8, 'loose': 0, 'sign': ''}
+best by eva counts top: [10, 10, 9, 9, 9, 9, 9, 9, 9, 9] median 7.0
+mix056                                     main 9 eva 10 | entropy 3.16 kinds 1901 length 4.88 rare-near 0.13 identical -1.12 | facts in [np.int64(3), np.int64(5), np.int64(6), np.int64(7), np.int64(10), np.int64(11), np.int64(17), np.int64(20), np.int64(21)] 
+     {'marks': 0, 'words': 30, 'cut': 0.3, 'k': 2, 'con': 0, 'vow': 0, 'merge': 1, 'few': 1, 'minim': 0, 'place': 1, 'lend': 0, 'glue': 0.8, 'loose': 0, 'sign': ''}
+mix121                                     main 7 eva 10 | entropy 2.70 kinds 1660 length 4.74 rare-near 0.39 identical -1.02 | facts in [np.int64(3), np.int64(5), np.int64(7), np.int64(8), np.int64(10), np.int64(11), np.int64(20)] 
+     {'marks': 0, 'words': 60, 'cut': 0, 'k': 4, 'con': 0.7, 'vow': 0, 'merge': 0, 'few': 1, 'minim': 1, 'place': 0, 'lend': 0.3, 'glue': 0.8, 'loose': 0, 'sign': '~'}
+mix007                                     main 6 eva 9 | entropy 2.67 kinds 1509 length 5.35 rare-near 0.18 identical -2.39 | facts in [np.int64(5), np.int64(10), np.int64(11), np.int64(15), np.int64(16), np.int64(20)] 
+     {'marks': 0, 'words': 30, 'cut': 0, 'k': 3, 'con': 0.3, 'vow': 0, 'merge': 0, 'few': 1, 'minim': 1, 'place': 1, 'lend': 0, 'glue': 0, 'loose': 0, 'sign': ''}
+mix015                                     main 7 eva 9 | entropy 2.70 kinds 1671 length 4.94 rare-near 0.27 identical -1.27 | facts in [np.int64(5), np.int64(10), np.int64(11), np.int64(14), np.int64(16), np.int64(19), np.int64(20)] 
+     {'marks': 0.5, 'words': 60, 'cut': 0.6, 'k': 4, 'con': 0, 'vow': 0, 'merge': 1, 'few': 1, 'minim': 1, 'place': 0, 'lend': 0.6, 'glue': 0.4, 'loose': 0, 'sign': '~'}
+mix021                                     main 8 eva 9 | entropy 2.43 kinds 872 length 3.44 rare-near 0.43 identical -1.94 | facts in [np.int64(8), np.int64(10), np.int64(12), np.int64(14), np.int64(15), np.int64(17), np.int64(20), np.int64(21)] 
+     {'marks': 0, 'words': 0, 'cut': 0, 'k': 3, 'con': 0.7, 'vow': 1, 'merge': 0, 'few': 0, 'minim': 1, 'place': 1, 'lend': 0, 'glue': 0, 'loose': 0, 'sign': ''}
+kinds>=1400: 91 lowest entropy [2.52602811 2.54337347 2.59886749 2.62155513 2.63029893]
+mix018                                     main 5 eva 6 | entropy 2.53 kinds 1712 length 6.94 rare-near 0.07 identical -3.29 | facts in [np.int64(5), np.int64(10), np.int64(11), np.int64(14), np.int64(20)] 
+     {'marks': 0, 'words': 0, 'cut': 0, 'k': 3, 'con': 0, 'vow': 0, 'merge': 1, 'few': 0, 'minim': 1, 'place': 1, 'lend': 0, 'glue': 0, 'loose': 0, 'sign': ''}
+mix128                                     main 6 eva 6 | entropy 2.54 kinds 1741 length 6.81 rare-near 0.08 identical -3.28 | facts in [np.int64(5), np.int64(10), np.int64(11), np.int64(14), np.int64(19), np.int64(20)] 
+     {'marks': 0, 'words': 0, 'cut': 0, 'k': 5, 'con': 0, 'vow': 0, 'merge': 1, 'few': 0, 'minim': 1, 'place': 1, 'lend': 0.3, 'glue': 0, 'loose': 0, 'sign': ''}
+mix131                                     main 5 eva 5 | entropy 2.60 kinds 1735 length 6.81 rare-near 0.09 identical -3.06 | facts in [np.int64(5), np.int64(10), np.int64(11), np.int64(14), np.int64(20)] 
+     {'marks': 0, 'words': 0, 'cut': 0, 'k': 3, 'con': 0, 'vow': 0, 'merge': 1, 'few': 0, 'minim': 1, 'place': 0, 'lend': 0.3, 'glue': 0, 'loose': 0, 'sign': ''}
+mixes inside per fact main {1: 4, 2: 11, 3: 46, 4: 21, 5: 65, 6: 23, 7: 24, 8: 17, 9: 1, 10: 80, 11: 101, 12: 17, 13: 0, 14: 47, 15: 60, 16: 65, 17: 112, 18: 0, 19: 23, 20: 146, 21: 86}
+eva {1: 1, 2: 11, 3: 25, 4: 15, 5: 65, 6: 23, 7: 24, 8: 21, 9: 1, 10: 80, 11: 98, 12: 29, 13: 0, 14: 47, 15: 61, 16: 65, 17: 135, 18: 0, 19: 23, 20: 146, 21: 118}
+entropy range eva 1.9241724732184402 2.1103780609436136
+their recipes on 3 new Latin works: 45 [(8, 'Note-taker, 3 shapes'), (8, 'No vowels'), (8, 'Marks + 30 words + cuts'), (7, 'Cut to 3, no mark'), (7, '60 syllable signs'), (7, '100 word signs')] [(8, 'Marks + 30 words + cuts'), (7, '60 syllable signs'), (7, '100 word signs'), (3, 'Unshortened')]

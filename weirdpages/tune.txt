@@ -1,0 +1,12 @@
+cap6 mean [0.07, 0.27, 0.63] length -0.15
+cap6 top4 [0.03, 0.23, 0.7] length -0.13
+cap6 weighted [0.03, 0.3, 0.77] length -0.13
+cap12 mean [0.03, 0.27, 0.57] length -0.15
+cap12 top4 [0.03, 0.23, 0.63] length -0.13
+cap12 weighted [0.03, 0.27, 0.77] length -0.13
+log mean [0.07, 0.27, 0.57] length -0.15
+log top4 [0.03, 0.23, 0.63] length -0.14
+log weighted [0.07, 0.3, 0.7] length -0.13
+nocap mean [0.03, 0.23, 0.57] length -0.15
+nocap top4 [0.03, 0.23, 0.63] length -0.13
+nocap weighted [0.03, 0.27, 0.77] length -0.13

@@ -1,0 +1,38 @@
+    on the Voynich scale, peers text measures: median 0.01, 90% point 1.44, top ten 2.27
+page character 0                           excess spell/words/len 0.044 0.08 0.009 | spread adj/rep/uniq 0.034 0.089 0.052 | top10 peers 2.28 max 2.83 n>2 8 | both rankings top10 1.84
+    on the Voynich scale, peers text measures: median 0.02, 90% point 1.21, top ten 2.56
+page character 1                           excess spell/words/len 0.046 0.084 0.01 | spread adj/rep/uniq 0.033 0.083 0.051 | top10 peers 2.54 max 3.47 n>2 11 | both rankings top10 2.06
+    on the Voynich scale, peers text measures: median 0.03, 90% point 1.37, top ten 2.87
+page character 2                           excess spell/words/len 0.05 0.089 0.011 | spread adj/rep/uniq 0.032 0.087 0.055 | top10 peers 2.63 max 3.67 n>2 8 | both rankings top10 2.06
+    on the Voynich scale, peers text measures: median 0.03, 90% point 1.19, top ten 2.29
+page character 3                           excess spell/words/len 0.053 0.078 0.013 | spread adj/rep/uniq 0.033 0.086 0.049 | top10 peers 2.28 max 3.43 n>2 6 | both rankings top10 1.59
+    on the Voynich scale, peers text measures: median -0.08, 90% point 1.04, top ten 2.01
+castilian_chirino_espejo_menor_dano_medi   excess spell/words/len 0.05 0.083 0.009 | spread adj/rep/uniq 0.012 0.063 0.041 | top10 peers 2.39 max 2.87 n>2 9 | both rankings top10 2.42
+    on the Voynich scale, peers text measures: median 0.38, 90% point 2.56, top ten 4.47
+castilian_compendio_medicina_gomez_salam   excess spell/words/len 0.071 0.143 0.013 | spread adj/rep/uniq 0.013 0.084 0.071 | top10 peers 3.81 max 5.32 n>2 14 | both rankings top10 3.52
+    on the Voynich scale, peers text measures: median -0.61, 90% point 0.36, top ten 0.98
+castilian_lapidario_alfonso_x              excess spell/words/len 0.014 0.02 0.003 | spread adj/rep/uniq 0.015 0.044 0.033 | top10 peers 2.04 max 3.09 n>2 4 | both rankings top10 2.02
+    on the Voynich scale, peers text measures: median 0.69, 90% point 4.09, top ten 5.19
+castilian_libros_saber_astronomia          excess spell/words/len 0.092 0.175 0.023 | spread adj/rep/uniq 0.019 0.109 0.051 | top10 peers 3.03 max 4.35 n>2 13 | both rankings top10 2.84
+    on the Voynich scale, peers text measures: median 0.40, 90% point 1.93, top ten 3.52
+castilian_lilio_medicina_gordonio          excess spell/words/len 0.073 0.149 0.014 | spread adj/rep/uniq 0.011 0.073 0.047 | top10 peers 2.71 max 3.66 n>2 11 | both rankings top10 3.26
+    on the Voynich scale, peers text measures: median -0.05, 90% point 1.11, top ten 3.20
+castilian_medicina_tratados_menores        excess spell/words/len 0.048 0.081 0.014 | spread adj/rep/uniq 0.019 0.065 0.073 | top10 peers 3.3 max 5.08 n>2 14 | both rankings top10 2.87
+    on the Voynich scale, peers text measures: median 0.29, 90% point 1.95, top ten 2.73
+castilian_sevillana_medicina               excess spell/words/len 0.068 0.125 0.012 | spread adj/rep/uniq 0.009 0.069 0.051 | top10 peers 2.17 max 3.51 n>2 6 | both rankings top10 2.0
+    on the Voynich scale, peers text measures: median 0.24, 90% point 1.61, top ten 3.54
+latin_bacon_secretum_secretorum            excess spell/words/len 0.061 0.084 0.011 | spread adj/rep/uniq 0.006 0.081 0.066 | top10 peers 3.2 max 4.52 n>2 14 | both rankings top10 3.19
+    on the Voynich scale, peers text measures: median -0.12, 90% point 1.25, top ten 2.74
+latin_herbarium_egerton747                 excess spell/words/len 0.044 0.06 0.004 | spread adj/rep/uniq 0.01 0.059 0.056 | top10 peers 2.76 max 4.04 n>2 11 | both rankings top10 2.79
+    on the Voynich scale, peers text measures: median 0.03, 90% point 1.04, top ten 1.79
+latin_michael_scot_liber_introductorius    excess spell/words/len 0.053 0.076 0.01 | spread adj/rep/uniq 0.01 0.064 0.066 | top10 peers 1.95 max 2.75 n>2 3 | both rankings top10 2.04
+    on the Voynich scale, peers text measures: median 0.01, 90% point 1.06, top ten 2.01
+latin_platearius_practica                  excess spell/words/len 0.051 0.068 0.009 | spread adj/rep/uniq 0.009 0.061 0.056 | top10 peers 2.14 max 3.74 n>2 3 | both rankings top10 2.19
+    on the Voynich scale, peers text measures: median -0.14, 90% point 1.25, top ten 2.81
+latin_torrella_imaginibus_astrologicis     excess spell/words/len 0.04 0.063 0.006 | spread adj/rep/uniq 0.006 0.061 0.076 | top10 peers 2.85 max 4.44 n>2 10 | both rankings top10 2.7
+    on the Voynich scale, peers text measures: median 0.17, 90% point 2.69, top ten 3.75
+Italian booklets, 4500 words each          excess spell/words/len 0.06 0.102 0.016 | spread adj/rep/uniq 0.015 0.058 0.055 | top10 peers 2.83 max 4.22 n>2 16 | both rankings top10 2.01
+latin_clean 21700
+german_clean 21700
+naibbe 21700
+selfcopy_1 21700

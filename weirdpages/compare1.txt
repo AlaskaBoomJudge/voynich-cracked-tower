@@ -1,0 +1,26 @@
+    on the Voynich scale, peers text measures: median 0.04, 90% point 1.14, top ten 2.32
+VOYNICH                                    excess spell/words/len 0.076 0.07 0.012 | spread adj/rep/uniq 0.029 0.064 0.053 | top10 peers 2.31 max 3.92 n>2 6 | both rankings top10 1.66
+    on the Voynich scale, peers text measures: median -0.72, 90% point 0.48, top ten 2.25
+drift 0                                    excess spell/words/len 0.009 0.007 0.0 | spread adj/rep/uniq 0.028 0.063 0.04 | top10 peers 3.51 max 5.01 n>2 10 | both rankings top10 2.34
+    on the Voynich scale, peers text measures: median -0.75, 90% point 0.17, top ten 2.04
+drift 1                                    excess spell/words/len 0.005 0.003 -0.001 | spread adj/rep/uniq 0.032 0.065 0.039 | top10 peers 3.34 max 4.71 n>2 13 | both rankings top10 2.28
+    on the Voynich scale, peers text measures: median -0.69, 90% point 0.37, top ten 2.17
+drift 2                                    excess spell/words/len 0.008 0.009 0.0 | spread adj/rep/uniq 0.029 0.07 0.043 | top10 peers 3.49 max 5.26 n>2 11 | both rankings top10 2.32
+    on the Voynich scale, peers text measures: median -0.76, 90% point 0.42, top ten 1.77
+drift 3                                    excess spell/words/len 0.01 0.01 0.002 | spread adj/rep/uniq 0.031 0.062 0.04 | top10 peers 3.01 max 4.1 n>2 12 | both rankings top10 2.01
+    on the Voynich scale, peers text measures: median -0.75, 90% point 0.17, top ten 1.89
+drift 4                                    excess spell/words/len 0.004 0.005 -0.001 | spread adj/rep/uniq 0.031 0.058 0.037 | top10 peers 3.19 max 4.22 n>2 12 | both rankings top10 1.99
+    on the Voynich scale, peers text measures: median -0.78, 90% point 0.27, top ten 1.94
+drift 5                                    excess spell/words/len 0.009 0.003 -0.0 | spread adj/rep/uniq 0.027 0.07 0.042 | top10 peers 3.1 max 4.58 n>2 11 | both rankings top10 2.17
+    on the Voynich scale, peers text measures: median -0.72, 90% point 0.34, top ten 1.83
+drift 6                                    excess spell/words/len 0.007 0.009 0.001 | spread adj/rep/uniq 0.028 0.061 0.04 | top10 peers 3.18 max 3.88 n>2 11 | both rankings top10 1.98
+    on the Voynich scale, peers text measures: median -0.63, 90% point 0.23, top ten 2.24
+drift 7                                    excess spell/words/len 0.01 0.007 0.001 | spread adj/rep/uniq 0.033 0.063 0.037 | top10 peers 3.47 max 4.78 n>2 12 | both rankings top10 2.26
+    on the Voynich scale, peers text measures: median -0.70, 90% point 0.31, top ten 1.48
+drift 8                                    excess spell/words/len 0.006 0.006 -0.001 | spread adj/rep/uniq 0.029 0.061 0.04 | top10 peers 2.95 max 3.98 n>2 12 | both rankings top10 1.86
+    on the Voynich scale, peers text measures: median -0.70, 90% point 0.27, top ten 1.96
+drift 9                                    excess spell/words/len 0.006 0.013 -0.001 | spread adj/rep/uniq 0.029 0.061 0.036 | top10 peers 3.08 max 4.06 n>2 11 | both rankings top10 2.13
+    on the Voynich scale, peers text measures: median -0.70, 90% point 0.13, top ten 1.96
+drift 10                                   excess spell/words/len 0.007 0.009 -0.0 | spread adj/rep/uniq 0.027 0.059 0.042 | top10 peers 3.42 max 4.66 n>2 12 | both rankings top10 2.15
+    on the Voynich scale, peers text measures: median -0.70, 90% point 0.26, top ten 1.51
+drift 11                                   excess spell/words/len 0.009 0.012 -0.002 | spread adj/rep/uniq 0.03 0.063 0.036 | top10 peers 2.74 max 4.64 n>2 9 | both rankings top10 1.76

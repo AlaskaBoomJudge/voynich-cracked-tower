@@ -1,0 +1,142 @@
+alphabet group
+fact                           low    high   noise   ZL1    IT1    ZL2    IT2    ZL3    IT3
+ 1 next-sign entropy         2.309   2.635   0.026   2.635   2.622   2.309   2.310   2.359   2.339
+ 2 signs locked to place     0.724   0.880   0.009   0.724   0.729   0.879   0.880   0.846   0.857
+ 3 word length               3.256   3.742   0.089   3.256   3.294   3.529   3.573   3.682   3.742
+ 4 length spread             1.275   1.381   0.059   1.303   1.275   1.350   1.293   1.381   1.324
+ 5 kinds of word          1429.0001776.500  85.444 1758.500 1758.500 1429.000 1453.000 1769.500 1776.500
+ 6 used once                 0.674   0.707   0.015   0.702   0.707   0.682   0.674   0.703   0.699
+ 7 ten commonest             0.139   0.186   0.009   0.177   0.176   0.186   0.185   0.139   0.139
+ 8 lookalike neighbours      0.195   0.547   0.196   0.542   0.547   0.228   0.195   0.336   0.369
+ 9 identical neighbours      0.101   0.613   0.485   0.462   0.613   0.101   0.169   0.410   0.443
+10 start x end pairs used    0.969   0.995   0.024   0.990   0.995   0.969   0.975   0.985   0.981
+11 start-end tie            -0.023  -0.006   0.009  -0.014  -0.023  -0.013  -0.019  -0.013  -0.006
+12 rare near common          0.484   0.554   0.016   0.484   0.508   0.543   0.554   0.498   0.514
+13 join tie                  0.135   0.279   0.010   0.159   0.135   0.279   0.259   0.270   0.249
+14 word pairs repeat         0.847   1.257   0.243   0.912   0.847   1.133   0.964   1.242   1.257
+15 pairs repeat, join held   0.212   0.317   0.144   0.212   0.216   0.222   0.253   0.256   0.317
+16 pairs two apart           0.046   0.290   0.213   0.290   0.257   0.173   0.270   0.046   0.122
+17 ending families          -0.097   0.211   0.300   0.211   0.135   0.092   0.188   0.038  -0.097
+18 odd line starts           0.275   0.504   0.016   0.282   0.275   0.368   0.360   0.496   0.504
+19 odd line ends             0.110   0.215   0.017   0.215   0.210   0.110   0.118   0.195   0.197
+20 word drift                0.060   0.135   0.021   0.060   0.065   0.127   0.135   0.089   0.097
+21 sign drift                0.130   0.191   0.022   0.131   0.130   0.189   0.191   0.156   0.161
+
+columns: facts 1-21; I inside, n near, X outside, + above, - below. Counts inside/near/outside/cannot say
+                                               1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21
+Voynich scribe 1 v other two      14/4/3/0    X+ X- n- I  I  I  I  I  I  I  I  I  X- I  I  I  I  n- I  n- n-
+Voynich scribe 2 v other two      13/6/2/0    n- n+ I  I  X- n- I  I  I  I  I  n+ I  I  I  I  I  I  X- n+ n+
+Voynich scribe 3 v other two      18/1/2/0    I  I  n+ I  I  I  X- I  I  I  I  I  I  I  I  I  I  X+ I  I  I 
+Letter chain 1 1                  7/9/5/0     n- n- n+ X+ n+ X+ X+ n- I  I  I  X- n- n- I  I  I  I  n- n- X-
+Letter chain 2 1                  11/7/3/0    n- I  n+ X+ I  I  I  I  n- I  I  X- I  n- n- I  I  I  n- n- X-
+Letter chain 3 1                  12/6/3/0    n- I  n+ X+ I  n- I  I  I  I  I  X- I  n- I  I  I  I  n- n- X-
+Parts fake 1                      13/7/1/0    I  I  n+ n+ I  I  I  n- I  I  I  n- I  n- n- I  I  I  I  n- X-
+Copy-and-change 1                 11/9/1/0    I  I  n+ n+ n+ n- I  n+ X+ I  I  I  n- I  I  n+ I  n- n- I  I 
+Letter chain 1 2                  9/5/7/0     n- I  X+ X+ I  X+ X+ I  I  I  I  X- n- X- n- I  I  I  n- n- X-
+Letter chain 2 2                  10/7/4/0    n- I  X+ X+ I  I  n+ n- I  I  I  X- I  n- n- I  I  I  n- n- X-
+Letter chain 3 2                  7/10/4/0    n- I  X+ X+ n- X- I  n- I  I  I  n- n+ n- n- n- I  I  n- n- X-
+Parts fake 2                      12/7/2/0    n- I  X+ n+ I  X- I  n- I  I  I  I  n+ n- I  I  I  I  I  n- n-
+Copy-and-change 2                 14/5/2/0    I  I  X+ n+ I  n- I  I  X+ I  I  I  n- I  I  I  I  n- n- I  I 
+Letter chain 1 3                  6/9/6/0     n- I  X+ X+ n+ X+ n+ n- I  I  I  X- n- X- n- I  I  n+ n- n- X-
+Letter chain 2 3                  10/7/4/0    n- I  X+ X+ I  I  I  I  I  I  I  X- n+ n- n- I  I  n+ n- n- X-
+Letter chain 3 3                  12/5/4/0    n- I  X+ X+ I  n- I  n- I  I  I  X- I  I  I  I  I  I  n- n- X-
+Parts fake 3                      9/9/3/0     n- I  X+ X+ I  n- I  n- I  I  I  n- I  n- n- I  I  n+ n+ n- X-
+Copy-and-change 3                 12/6/3/0    I  I  X+ X+ n+ I  n- n+ X+ I  I  n- n- I  n+ I  I  I  I  I  I 
+Self-copying program 1            8/8/5/0     n- X- X+ X+ n+ n- I  n+ I  I  X+ X- n- I  n+ n- I  n- I  I  I 
+Self-copying program 2            9/9/3/0     n- n- X+ X+ I  n- I  I  n- I  X+ n- n- I  n+ I  I  n- I  I  n-
+Self-copying program 3            10/7/4/0    n- n- X+ X+ n+ I  I  n+ I  I  n+ X- n- I  X+ I  I  n- I  I  I 
+Naibbe cipher (Latin) 1           6/9/6/0     n- n- X+ n+ n+ I  I  n- X- I  I  X- n- n- n+ I  I  X- X- n- X-
+Vienna 4135 (Latin, real marks)   3/9/9/0     X+ X- n+ X+ X+ X+ I  n- X- X- X+ X- n- n+ n+ n+ n+ n- n- I  I 
+  same, mark = own sign           3/8/10/0    X+ X- X+ X+ X+ X+ I  n- X- X- X+ X- n- n+ n+ n+ n+ n- n- I  I 
+  same, marks removed             3/9/9/0     X+ X- n+ X+ X+ n+ I  X- X- X- X+ X- n- n+ n+ n+ n+ n- n- I  I 
+Salamanca 2709 (Castilian)        5/8/8/0     X+ X- n+ X+ I  n- X+ X- X- n- X+ X- n- I  n+ n+ n+ n- I  I  I 
+Paris fr. 412 (French)            4/8/9/0     X+ X- X+ X+ n+ I  I  n- X- I  n+ X- n- X+ X+ X+ I  n- n- n- n-
+Brussels 3093 (Dutch)             7/7/7/0     X+ X- n+ X+ I  I  I  X- X- X- n+ X- n- n+ n+ n+ I  n- I  I  I 
+Formulary 463 (German)            4/6/11/0    X+ X- X+ X+ I  n- n+ n- X- X- X+ X- n- I  X+ n+ X+ X- n- I  I 
+Klosterneuburg 48 (German)        3/9/9/0     X+ X- n+ X+ n- n- n+ X- X- X- X+ X- n- n+ n+ n+ I  X- n- I  I 
+Vienna 2875 (German)              6/6/9/0     X+ X- X+ X+ I  I  I  X- X- X- n+ X- n- n+ n+ n+ X+ n- I  I  I 
+Unshortened                       4/5/12/0    X+ X- X+ X+ I  n- n+ X- X- n- X+ X- n- I  X+ X+ X+ X- n- I  I 
+Marks 35%                         4/4/13/0    X+ X- X+ X+ n+ I  n+ X- X- X- X+ X- n- I  X+ X+ X+ X- n- I  I 
+Marks 70%                         4/4/13/0    X+ X- X+ X+ n+ I  n+ X- X- X- X+ X- n- I  X+ X+ X+ X- n- I  I 
+Marks 100%                        4/4/13/0    X+ X- X+ X+ I  n- n+ X- X- X- X+ X- n- I  X+ X+ X+ X- n- I  I 
+Cut to 4 letters                  4/7/10/0    X+ X- n+ n- n- X- n+ X- X- X- n+ X- n- I  X+ X+ I  X- n- I  I 
+Cut to 3 letters                  5/5/11/0    n+ X- I  X- X- X- n+ X- X- X- I  X+ n- I  X+ X+ I  X- n- I  n-
+Cut to 2 letters                  6/8/7/0     I  I  n- X- X- X- X+ n- n- X- n- X+ n- I  n+ I  I  X- n- I  n-
+Cut to 3, half the time           3/8/10/0    X+ X- X+ X+ I  X- n+ X- X- n- n+ X- n- I  X+ n+ n+ X- n- I  n-
+Cut to 3, no mark                 5/5/11/0    X+ X- n- X- X- X- X+ n- X- X- I  X+ n- I  n+ X+ I  X- n- I  I 
+First 2 + last 2                  5/8/8/0     X+ X- n+ n- I  X- n+ X- X- n- n+ n- n- I  X+ X+ I  X- n- I  I 
+First 2 + last                    5/7/9/0     n+ X- I  X- X- X- n+ n- X- n- n- X+ n- I  X+ X+ I  X- n- I  I 
+First + last                      8/6/7/0     I  I  n- X- X- X- X+ I  n- n- X- X+ n- I  I  n+ I  X- n- I  I 
+First 2 + last, half              4/6/11/0    X+ X- X+ X+ I  X- n+ n- X- n- X+ X- n- I  X+ n+ X+ X- n- I  I 
+Half the vowels                   3/7/11/0    X+ X- X+ X+ X+ X+ n+ X- X- n- X+ X- n- n- n+ n+ I  X- n- I  I 
+No inner vowels                   6/6/9/0     X+ X- I  n+ I  X- n+ X- X- n- n+ X- n- I  X+ X+ I  X- n- I  I 
+No vowels                         7/7/7/0     X+ X- I  n+ I  X- n+ n- X- I  n+ X- n- I  X+ n+ I  X- n- I  I 
+10 word signs                     6/3/12/0    X+ X- X+ X+ I  n- n+ X- X- I  X+ X- I  I  X+ X+ X+ X- n- I  I 
+30 word signs                     6/4/11/0    X+ X- X+ X+ I  n- n+ X- X- I  X+ X- I  I  n+ X+ X+ X- n- I  I 
+100 word signs                    6/5/10/0    X+ X- X+ X+ I  n- n+ n- X- I  X+ X- n+ I  I  X+ X+ X- n- I  I 
+20 syllable signs                 4/5/12/0    X+ X- X+ X+ I  n- n+ X- X- X- X+ X- n- I  X+ X+ n+ X- n- I  I 
+60 syllable signs                 6/5/10/0    X+ X- I  X+ I  n- n+ X- X- X- X+ X- I  I  n+ X+ n+ X- n- I  I 
+Marks, 3 shapes only              4/5/12/0    X+ X- X+ X+ I  n- n+ X- X- X- n+ X- n- I  X+ X+ X+ X- n- I  I 
+Marks, 16 signs in all            4/7/10/0    X+ X- X+ X+ I  n- n+ X- X- n- n+ X- n- I  X+ X+ n+ X- n- I  I 
+Letter shapes by place            4/6/11/0    X+ n- X+ X+ I  n- n+ X- X- n- X+ X- n- I  X+ X+ X+ X- n- I  I 
+Marks + shapes by place           4/6/11/0    X+ n- X+ X+ n+ I  n+ X- X- X- X+ X- n- I  X+ X+ n+ X- n- I  I 
+Marks + 2 free shapes             3/5/13/0    X+ X- X+ X+ X+ X+ I  X- X- X- X+ X- n- I  n+ n+ X+ X- n- n- I 
+Marks + 4 free shapes             2/6/13/0    X+ X- X+ X+ X+ X+ X- X- X- X- X+ X- n- I  I  n+ n+ X- n- n- n-
+Marks + some cut to 3             3/8/10/0    X+ X- X+ X+ n+ I  n+ X- X- n- X+ X- n- I  X+ n+ n+ X- n- I  n-
+Marks + some first/last           4/5/12/0    X+ X- X+ X+ n+ I  n+ X- X- X- X+ X- n- I  X+ n+ X+ X- n- I  I 
+Marks + half vowels               2/8/11/0    X+ X- n+ X+ X+ X+ n+ X- X- X- X+ X- n- n- n+ n+ n+ X- n- I  I 
+Marks + no vowels                 6/7/8/0     X+ n- I  n+ I  X- n+ n- X- X- n+ X- n- I  X+ X+ I  X- n- I  I 
+Marks + 30 words                  6/4/11/0    X+ X- X+ X+ n+ I  n+ X- X- I  X+ X- I  I  n+ X+ X+ X- n- I  I 
+Marks + 30 words + cuts           7/6/8/0     X+ X- n+ X+ n+ I  n+ X- X- I  X+ X- I  I  I  n+ n+ X- n- I  I 
+Note-taker (all, half)            7/5/9/0     X+ X- I  X+ X+ n+ n+ X- X- I  X+ X- I  I  I  n+ n+ X- n- I  I 
+Note-taker, 3 shapes              8/5/8/0     X+ X- I  X+ n+ I  n+ X- X- I  X+ X- I  I  I  n+ n+ X- n- I  I 
+Notary (100 words, cut 4)         6/7/8/0     X+ X- I  X+ n- X- n+ n- X- n- n+ X- n+ I  I  X+ I  X- n- I  I 
+Marks + 20 syllables              4/6/11/0    X+ X- n+ X+ n+ I  n+ X- X- X- X+ X- n- I  n+ X+ X+ X- n- I  I 
+Marks + 60 syllables              7/4/10/0    X+ X- I  X+ n+ I  n+ X- X- X- X+ X- I  I  I  X+ n+ X- n- I  I 
+Marks, vowels, 16 signs           4/8/9/0     X+ X- n+ X+ X+ n+ n+ X- X- n- X+ X- n- I  n+ n+ I  X- n- I  I 
+Marks, words, place               6/5/10/0    X+ n- X+ X+ n+ I  n+ X- X- I  X+ X- I  I  n+ X+ X+ X- n- I  I 
+Marks, vowels, place              3/8/10/0    X+ I  n+ X+ X+ X+ n+ X- X- X- X+ X- n- n- n+ n+ n+ X- n- I  I 
+Marks 3 shapes, place             4/6/11/0    X+ n- X+ X+ I  n- n+ X- X- X- n+ X- n- I  X+ X+ X+ X- n- I  I 
+Cut to 3 + place                  5/6/10/0    n+ n+ I  X- X- X- n+ X- X- X- I  X+ n- I  X+ X+ I  X- n- I  n-
+First/last + place                6/7/8/0     I  n+ I  X- X- X- n+ n- X- n- n- X+ n- I  X+ X+ I  X- n- I  I 
+Everything at once                7/5/9/0     X+ I  I  X+ X+ X+ n+ X- X- I  X+ X- I  n- I  n+ n+ X- n- I  I 
+
+shortening recipes: 44 | best three: [('First + last', 8, 7), ('Note-taker, 3 shapes', 8, 8), ('No vowels', 7, 7)] | unshortened inside: 4
+best count if marks are dealt at random: [ 7.  8. 10.] share >= winner 0.822
+
+fact: recipes inside / near / outside; unshortened mark; recipe-medians low..high
+ 1 next-sign entropy           3   3  38  plain OUTSIDE     2.31..  4.12
+ 2 signs locked to place       4   7  33  plain OUTSIDE     0.19..  1.02
+ 3 word length                13  10  21  plain OUTSIDE     2.82..  5.49
+ 4 length spread               0   5  39  plain OUTSIDE     0.40..  3.42
+ 5 kinds of word              16  13  15  plain inside    255.25..3463.25
+ 6 used once                  11  12  21  plain near        0.20..  0.89
+ 7 ten commonest               1  39   4  plain near        0.08..  0.30
+ 8 lookalike neighbours        1   9  34  plain OUTSIDE    -1.70..  0.20
+ 9 identical neighbours        0   2  42  plain OUTSIDE    -4.02.. -1.00
+10 start x end pairs used     10  13  21  plain near        0.43..  0.99
+11 start-end tie               3  13  28  plain OUTSIDE    -0.31..  0.13
+12 rare near common            0   1  43  plain OUTSIDE     0.03..  0.94
+13 join tie                   10  34   0  plain near        0.04..  0.36
+14 word pairs repeat          40   4   0  plain inside      0.49..  1.40
+15 pairs repeat, join held     9  12  23  plain OUTSIDE     0.16..  1.13
+16 pairs two apart             1  16  27  plain OUTSIDE     0.49..  1.05
+17 ending families            15  14  15  plain OUTSIDE     0.00..  1.80
+18 odd line starts             0   0  44  plain OUTSIDE    -0.01..  0.01
+19 odd line ends               0  44   0  plain near       -0.01..  0.01
+20 word drift                 42   2   0  plain inside      0.02..  0.10
+21 sign drift                 38   6   0  plain inside      0.07..  0.20
+
+kept-back works, best three:
+First + last Bacon                8/5/8/0     I  I  n- X- X- X- X+ I  X- I  X- X+ n- n- I  I  I  X- n- I  n+
+First + last Macer                5/8/7/1     I  n+ n- X- X- X- n+ n- n- I  X- X+ n- I  ?  I  I  X- n- n- X-
+First + last Lapidary             7/3/11/0    I  I  X- X- X- X- X+ I  X- n- X- X+ I  I  I  X+ I  X- n- n- X-
+First + last kept median          8/4/9/0     I  I  n- X- X- X- X+ I  X- I  X- X+ n- I  I  I  I  X- n- n- X-
+Note-taker, 3 shapes Bacon        7/5/9/0     X+ X- I  X+ n+ I  n+ X- X- I  X+ X- I  X- I  I  n+ X- n- I  n+
+Note-taker, 3 shapes Macer        6/5/10/0    X+ X- I  X+ X+ I  n- I  X- I  X+ X- I  X+ I  n+ n+ X- n- n- X-
+Note-taker, 3 shapes Lapidary     3/6/12/0    X+ X- X- X+ n- n- X+ n- X- n- X+ X- X+ I  I  X+ I  X- n- n- X-
+Note-taker, 3 shapes kept median  6/7/8/0     X+ X- I  X+ n+ I  n+ n- X- I  X+ X- I  I  I  n+ n+ X- n- n- X-
+No vowels Bacon                   5/6/10/0    X+ X- I  X+ I  X- X+ X- X- I  n+ X- n- X- n+ n+ I  X- n- I  n+
+No vowels Macer                   6/6/9/0     X+ X- I  I  I  X- I  n- X- I  n+ n- n- X+ X+ X+ I  X- n- n- X-
+No vowels Lapidary                7/5/9/0     n+ X- X- I  X- X- X+ n- X- I  I  I  I  I  n+ X+ I  X- n- n- X-
+No vowels kept median             6/7/8/0     X+ X- I  I  I  X- X+ n- X- I  n+ n- n- I  n+ X+ I  X- n- n- X-

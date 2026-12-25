@@ -84,6 +84,19 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** nearly blind if the sheets are bound out of order. Uneven turning, weak effects and changes inside a page stay open. The zodiac could not be judged.
 - **Files:** [cycle](cycle/FINDINGS.md)
 
+### A12. Word-by-word shortened Latin does not look like the Voynich
+- **Evidence:** 44 shortening recipes, and 160 more from the attacker, were scored on 21 fixed facts. Best 10; best on Latin works not used before 9; real Voynich scribes judged by the other two 13 to 16. In a known-answer test, Latin prose shortened the same way nearly always scored 13 or more.
+- **Main clash:** when shortening makes the next sign as easy to guess as in the Voynich (2.0 to 2.3 bits), too few different words are left (about 140 to 540 in 5,000, against 1,450 to 1,820).
+- **Trap:** a high score is not a sign of a message. Text without any reaches 8 to 16.
+- **Limits:** full Tironian notes, shortening plus a cipher, and spaces that are not word breaks were not tested. Only one real shortened Latin manuscript was on disk.
+- **Files:** [shorthand](shorthand/FINDINGS.md)
+
+### A13. Two firmly odd pages, and a warning about odd-page lists
+- **Evidence:** of 207 pages, only f58r and f105v stay in the top 30 under three choices of comparison pages and in both readings. f70r2 and f116r are fair candidates.
+- **Trap:** f76r tops a naive list only because it has no drawing and so gets compared with the wrong pages. Most pages have some word at four times its expected count or more.
+- **Limits:** the exact order is soft. No link with the drawings was found, but that test was nearly blind.
+- **Files:** [weirdpages](weirdpages/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

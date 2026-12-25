@@ -1,0 +1,39 @@
+ZL f33v
+   <%>tar,ar.daiin<->ydain.cthey.dols<->sheky.ar,aiin.{cs}
+   kchdy.dam.dy<->oky<->otal.dain.chdy<->ytam.otam.cham
+   dar.chckhy.dy<->dyky<->ckhdy.oky.d[a:ch]m<->okar,dy.kam,dy
+   tokar.shdy.dal<->qokar.shd<->otody.chedy<->ykedy.dodl.dain
+   tchdy.chody.okaiin<->chckhy.dor.arl<->cthy.dy,ty,dy<->ykar.cheky.dy
+   ycheo.dar.olaiin.okar.chdy.chdy.oldy<->okar.chdy<$>
+   <%>tshdy.shefchdy.shckhdy.oltedy.daiin.oky<->cheol.orain<->chdyshdy.porar
+   dar,ar.sheey.keedy.okchy.okar.okedy.chy<->daiin.dy'.dy<->dar.aiin.okary
+   sar.or,aiin.chor.or.shkair.shol.or.chckhy<->ar,aiin<->okain.dal.dy
+   lcho,ar.or.chey.lodaiin.o,or.okeedy.okaly
+   tar.al.keey.oram<$>
+IT f33v
+   <%>tar.ar.daiin<->ydain.cthey.dolr<->sheky.ar.aiin.cs
+   kchdy.dam.dy<->oky<->otal.dain.chdy<->ytam.otam.cham
+   dar.chckhy.dy<->dyky<->ckhdy.oky.dam<->okardy.komdy
+   tokar.shdy.dal<->qokor.shd<->otody.chedy<->ykedy.dodl.dain
+   tchdy.chody.okaiin<->chckhy.dor.arl<->cthy.dy.ty.dy<->ykar.cheky.dy
+   ycheo.dor.olaiin.okar.chdy.chdy.oldy<->okar.chdy<$>
+   <%>tshdy.shefchdy.shckhdy.oltedy.daiin.oky<->cheol.orain<->chdyshdy.porar
+   darar.sheey.keedy.okchy.okar.okedy.chy<->daiin.dy.dy<->dar.aiin.okary
+   sar.or.aiin.chor.or.shkair.shol.or.chckhy<->ar.aiin<->okain.dal.dy
+   lchoar.or.chey.lodaiin.oor.okeedy.okaly
+   tar.al.keey.oram<$>
+f24r words ending in m : at line end 1 of 20 (peers would give 1.9); elsewhere 10 of 90 (1.3)
+f24r words ending in s : at line end 2 of 20 (peers would give 1.0); elsewhere 11 of 90 (4.1)
+f93r words ending in s : at line end 8 of 32 (peers would give 1.5); elsewhere 15 of 120 (5.4)
+f54r words ending in m : at line end 5 of 12 (peers would give 1.1); elsewhere 6 of 98 (1.5)
+f54r words ending in s : at line end 0 of 12 (peers would give 0.6); elsewhere 7 of 98 (4.5)
+f93r words ending in m : at line end 2 of 32 (peers would give 3.1); elsewhere 6 of 120 (1.9)
+f96v words ending in s : at line end 1 of 13 (peers would give 0.7); elsewhere 5 of 43 (2.0)
+uncertain spaces joined {'f76r': (1, np.float64(2.3)), 'f58r': (2, np.float64(1.97)), 'f96v': (3, np.float64(1.6)), 'f70r2': (8, np.float64(1.23)), 'f33v': (46, np.float64(0.48)), 'f116r': (6, np.float64(1.38)), 'f105v': (10, np.float64(1.08)), 'f93r': (15, np.float64(0.92)), 'f90r1': (17, np.float64(0.9)), 'f24r': (4, np.float64(1.5))} top ten: ['f76r', 'f58r', 'f96v', 'f24r', 'f77r', 'f116r', 'f54r', 'f70r2', 'f15v', 'f105v']
+last word of every line dropped {'f76r': (1, np.float64(2.12)), 'f58r': (2, np.float64(2.01)), 'f96v': (4, np.float64(1.49)), 'f70r2': (3, np.float64(1.72)), 'f33v': (5, np.float64(1.39)), 'f116r': (9, np.float64(1.18)), 'f105v': (19, np.float64(0.89)), 'f93r': (55, np.float64(0.48)), 'f90r1': (36, np.float64(0.65)), 'f24r': (18, np.float64(0.89))} top ten: ['f76r', 'f58r', 'f70r2', 'f96v', 'f33v', 'f77r', 'f84v', 'f27r', 'f116r', 'f54r']
+late pages grouped with jars: ('f87r', 'f96v') 8.07 rank 1 cos 0.45 0.36
+late pages grouped with jars: ('f40v', 'f107v') 6.79 rank 9 cos 0.41 0.22
+late pages grouped with jars: ('f22v', 'f36v') 6.98 rank 8 cos 0.39 0.22
+late pages grouped with jars: ('f80r', 'f111v') 7.67 rank 2 cos 0.41 0.31
+late pages grouped with jars: ('f54r', 'f93r') 5.03 rank 79 cos 0.11 0.09
+late pages grouped with jars: ('f14v', 'f36v') 6.59 rank 11 cos 0.27 0.23

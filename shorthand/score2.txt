@@ -1,0 +1,173 @@
+                                                     1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21
+
+GRID 2: three best (and unshortened) + extra steps, median of four works
+Marks + 30 words + cuts + line-start sign           X+ X- I  X+ n+ I  n+ n- X- n- X+ X- I  I  I  n+ n+ I  X- I  I   8/6/7/0
+Marks + 30 words + cuts + line-end flourish         X+ X- I  X+ n+ I  n+ n- X- n- n+ X- I  I  I  n+ n+ X- I  I  I   8/7/6/0
+Marks + 30 words + cuts + last word cut to fit      X+ X- n- X+ I  n- n+ n- X- n- n+ X- I  I  I  n+ n+ X- X+ I  I   6/8/7/0
+Marks + 30 words + cuts + 15% copied words          X+ X- I  X+ n+ I  I  n- n- n- X+ X- n- I  I  n+ n+ X- X- I  I   7/7/7/0
+Marks + 30 words + cuts + 30% copied words          X+ X- I  X+ n+ I  I  I  I  n- X+ X- n- I  I  n+ n+ X- X- I  X+  8/5/8/0
+Marks + 30 words + cuts + join rule                 X+ X- I  X+ X+ I  I  n- X- X- n- X- X+ n+ I  n+ n+ I  X- I  n-  6/6/9/0
+Marks + 30 words + cuts + build-up spelling         I  X- X+ X+ I  I  n+ n- X- I  I  X- n- I  X+ n+ X+ X- X- I  X-  7/4/10/0
+Marks + 30 words + cuts + order shuffled            X+ X- I  X+ I  I  n+ I  I  n- n+ X- n- X- n- I  n+ X- X- I  I   8/6/7/0
+Marks + 30 words + cuts + copy, join, both edges    X+ X- I  X+ X+ X+ n- I  I  X- n+ X- n+ I  I  n+ n+ n- I  n- I   7/7/7/0
+Marks + 30 words + cuts + build-up, copy, join, ed  I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ I  I  n+ n+ n- I  n- X-  9/5/7/0
+Marks + 30 words + cuts + all of these, shuffled    I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ n- n- I  n+ n- I  n- X-  8/6/7/0
+100 word signs + line-start sign                    X+ X- I  X+ I  I  n+ I  X- I  X+ X- n+ I  I  X+ n+ n- X- I  I   9/4/8/0
+100 word signs + line-end flourish                  X+ X- I  X+ I  n- n+ I  X- I  n+ X- n+ I  I  X+ n+ X- n- I  I   8/6/7/0
+100 word signs + last word cut to fit               X+ X- I  X+ I  n- n+ I  X- I  n+ X- n+ I  I  X+ n+ X- X+ I  I   8/5/8/0
+100 word signs + 15% copied words                   X+ X- I  X+ I  I  I  I  n- I  X+ X- I  I  I  n+ n+ X- X- I  n+  10/4/7/0
+100 word signs + 30% copied words                   X+ X- I  X+ n+ I  I  I  I  I  X+ X- I  I  I  n+ I  X- X- I  X+  11/2/8/0
+100 word signs + join rule                          X+ X- I  X+ n+ I  I  I  X- X- X- X- X+ X+ I  X+ n+ n- X- I  I   7/3/11/0
+100 word signs + build-up spelling                  I  X- X+ X+ I  I  X+ I  X- I  I  X- n- I  I  n+ X+ X- X- I  n-  9/3/9/0
+100 word signs + order shuffled                     X+ X- I  X+ I  n- n+ I  I  I  n+ X- n- X- n- I  n+ X- X- I  I   8/6/7/0
+100 word signs + copy, join, both edges             X+ X- I  X+ X+ n+ I  I  I  X- n- X- X+ I  I  n+ I  n- n- n- I   8/6/7/0
+100 word signs + build-up, copy, join, edges        I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ I  I  I  n+ n- I  n- n-  10/5/6/0
+100 word signs + all of these, shuffled             I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ n- n- I  n+ n- I  n- n-  8/7/6/0
+60 syllable signs + line-start sign                 X+ X- n- I  I  I  n+ n- X- X- X+ X- I  I  I  X+ I  I  X- I  I   10/3/8/0
+60 syllable signs + line-end flourish               X+ X- n- I  I  n- n+ n- X- X- X+ X- I  I  I  X+ I  X- I  I  I   9/4/8/0
+60 syllable signs + last word cut to fit            X+ X- n- I  I  n- n+ n- X- X- X+ X- I  I  I  X+ I  X- X+ I  I   8/4/9/0
+60 syllable signs + 15% copied words                X+ X- n- I  n+ I  n+ n+ n- X- X+ X- n- I  I  n+ I  X- X- I  n+  6/8/7/0
+60 syllable signs + 30% copied words                X+ X- n- I  X+ I  I  X+ I  X- X+ X- n- I  I  n+ I  X- X- I  X+  8/3/10/0
+60 syllable signs + join rule                       X+ X- I  I  n+ I  I  X- X- X- n+ X- X+ n+ I  X+ n+ n- X- I  I   7/5/9/0
+60 syllable signs + build-up spelling               n+ X- X+ X+ I  n- n+ X- X- I  I  X- n- I  X+ X+ n+ X- X- I  X-  5/5/11/0
+60 syllable signs + order shuffled                  X+ X- n- I  I  n- n+ I  I  X- X+ X- n- X- n- I  n+ X- X- I  I   7/6/8/0
+60 syllable signs + copy, join, both edges          X+ X- I  n+ X+ X+ n- n+ I  X- X+ X- n+ I  I  n+ I  n- I  I  n+  7/7/7/0
+60 syllable signs + build-up, copy, join, edges     n+ X- X+ X+ X+ X+ n- n+ I  I  I  X- n+ I  n+ n+ X+ n- I  n- n-  5/9/7/0
+60 syllable signs + all of these, shuffled          n+ X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ n- n- I  n+ n- I  I  n-  6/8/7/0
+Unshortened + line-start sign                       X+ X- n+ X+ I  I  n+ X- X- n- n+ X- n- I  X+ X+ X+ I  X- I  I   6/5/10/0
+Unshortened + line-end flourish                     X+ X- n+ X+ I  n- n+ X- X- X- n+ X- n- I  X+ X+ X+ X- I  I  I   5/5/11/0
+Unshortened + last word cut to fit                  X+ X- n+ X+ I  n- n+ X- X- n- n+ X- n- I  n+ X+ X+ X- X+ I  I   4/7/10/0
+Unshortened + 15% copied words                      X+ X- n+ X+ n+ I  I  n+ I  n- X+ X- n- I  n+ n+ n+ X- X- I  I   6/8/7/0
+Unshortened + 30% copied words                      X+ X- n+ X+ X+ I  I  X+ I  I  X+ X- n- I  n+ n+ n+ X- X- I  X+  6/5/10/0
+Unshortened + join rule                             X+ X- X+ X+ n+ I  I  X- X- n- n+ X- n+ n+ X+ X+ X+ n- X- I  n-  3/7/11/0
+Unshortened + build-up spelling                     I  X- X+ X+ I  n- n+ X- X- I  I  X- n- I  X+ X+ X+ X- X- I  X-  6/3/12/0
+Unshortened + order shuffled                        X+ X- n+ X+ I  n- n+ n- I  n- n+ X- n- X- n- I  n+ X- X- I  I   5/9/7/0
+Unshortened + copy, join, both edges                X+ X- X+ X+ X+ X+ n- X+ I  n- n+ X- n+ I  n+ n+ n+ n- I  I  I   5/8/8/0
+Unshortened + build-up, copy, join, edges           I  X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ I  X+ n+ X+ n- I  I  X-  7/4/10/0
+Unshortened + all of these, shuffled                I  X- X+ X+ X+ X+ n- X+ n+ I  I  X- n+ n- n- I  X+ n- I  n- X-  5/7/9/0
+
+WINNERS WITHOUT CONTENT
+Marks + 30 words + cuts: letter chain 2             X+ X- I  X+ X+ X+ n+ n- X- I  I  X- n+ n- n- I  I  X- X- n- X-  5/6/10/0
+Marks + 30 words + cuts: letter chain 3             X+ X- I  X+ n+ n+ n+ n- X- I  I  X- n+ I  n- I  I  X- X- n- X-  6/7/8/0
+Marks + 30 words + cuts: words shuffled             X+ X- I  X+ I  I  n+ I  I  n- n+ X- n- n- n- I  n+ X- X- n- X-  6/8/7/0
+100 word signs: letter chain 2                      X+ X- I  X+ X+ X+ n+ I  X- I  I  X- X+ I  n- n+ I  X- X- n- X-  6/4/11/0
+100 word signs: letter chain 3                      X+ X- I  X+ X+ X+ n+ I  X- I  I  X- X+ I  n- n+ I  X- X- n- X-  6/4/11/0
+100 word signs: words shuffled                      X+ X- I  X+ I  n- n+ I  I  I  n+ X- n- X- n- I  n+ X- X- n- X-  6/7/8/0
+60 syllable signs: letter chain 2                   X+ X- n- n+ n+ I  n+ n- n- X- I  X- n+ X- n- I  I  X- X- n- X-  4/9/8/0
+60 syllable signs: letter chain 3                   X+ X- n- I  I  X- n+ n- X- X- X+ X- n+ I  I  I  I  n- X- n- X-  6/6/9/0
+60 syllable signs: words shuffled                   X+ X- n- I  I  n- n+ I  I  X- X+ X- n- X- n- I  I  X- X- n- X-  6/6/9/0
+
+GRID 3 (exploratory): the package build-up + 30% copied + join + edges on every recipe
+Unshortened + package                               I  X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ I  X+ n+ X+ n- I  I  X-  7/4/10/0
+Marks 35% + package                                 I  X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ I  n+ n+ X+ n- I  n- X-  6/6/9/0
+Marks 70% + package                                 I  X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ I  n+ X+ X+ n- I  n- X-  6/5/10/0
+Marks 100% + package                                I  X- X+ X+ X+ X+ n- n+ I  I  I  X- n+ I  X+ X+ X+ n- I  n- X-  6/5/10/0
+Cut to 4 letters + package                          I  X- X+ X+ X+ I  n- X+ I  I  I  X- I  I  n+ n+ X+ I  I  I  X-  10/3/8/0
+Cut to 3 letters + package                          I  X- X+ I  n+ I  I  n+ I  I  I  X- I  I  n+ n+ X+ I  n+ I  X-  11/5/5/0
+Cut to 2 letters + package                          n- X- X+ X- n- X- I  I  I  I  n+ X+ I  I  I  I  X+ I  I  I  X-  11/3/7/0
+Cut to 3, half the time + package                   I  X- X+ X+ X+ n+ n- n+ I  I  I  X- n+ I  n+ n+ X+ n- I  n- X-  6/8/7/0
+Cut to 3, no mark + package                         I  X- X+ X- I  X- I  n+ I  I  I  I  n+ I  X+ n+ I  n- I  I  X-  11/4/6/0
+First 2 + last 2 + package                          I  X- X+ X+ X+ n+ n- X+ I  I  I  X- n+ I  X+ n+ X+ n- I  I  X-  7/5/9/0
+First 2 + last + package                            I  X- X+ I  n+ n- n- n+ I  I  I  n- n+ I  X+ n+ n+ n- I  I  X-  8/9/4/0
+First + last + package                              I  X- X+ X- n- X- I  I  I  I  I  X+ n+ I  I  n+ I  n- I  I  X-  11/4/6/0
+First 2 + last, half + package                      I  X- X+ X+ X+ n+ I  n+ I  I  I  X- n+ I  I  n+ X+ n- I  n- X-  8/6/7/0
+Half the vowels + package                           I  X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ n- n- n+ X+ n- I  n- X-  5/7/9/0
+No inner vowels + package                           I  X- X+ X+ X+ n+ I  n+ I  I  I  X- n+ I  n+ X+ X+ n- I  I  X-  8/5/8/0
+No vowels + package                                 I  X- X+ X+ X+ I  I  n+ I  I  I  X- n+ I  n+ n+ n+ n- I  I  X-  9/6/6/0
+10 word signs + package                             I  X- X+ X+ X+ X+ n- I  I  I  I  X- n+ I  X+ n+ X+ n- I  n- X-  7/5/9/0
+30 word signs + package                             I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ I  n+ n+ n+ n- I  n- X-  8/6/7/0
+100 word signs + package                            I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ I  I  I  n+ n- I  n- n-  10/5/6/0
+20 syllable signs + package                         n+ X- X+ X+ X+ X+ n- n+ I  I  I  X- n+ I  n+ n+ X+ n- I  I  n-  6/8/7/0
+60 syllable signs + package                         n+ X- X+ X+ X+ X+ n- n+ I  I  I  X- n+ I  n+ n+ X+ n- I  n- n-  5/9/7/0
+Marks, 3 shapes only + package                      I  X- X+ X+ X+ X+ I  n+ I  I  I  X- n+ I  n+ n+ X+ n- I  I  X-  8/5/8/0
+Marks, 16 signs in all + package                    I  X- X+ X+ X+ X+ I  n+ I  I  I  X- n+ I  n+ n+ X+ n- I  I  X-  8/5/8/0
+Letter shapes by place + package                    I  X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ I  X+ n+ X+ n- I  n- n-  6/6/9/0
+Marks + shapes by place + package                   n+ X- X+ X+ X+ X+ n- n+ I  I  I  X- n+ I  n+ n+ X+ n- I  n- n-  5/9/7/0
+Marks + 2 free shapes + package                     n+ X- X+ X+ X+ X+ n- X+ n+ I  I  X- n+ I  I  n+ X+ n- I  n- X-  5/7/9/0
+Marks + 4 free shapes + package                     n+ X- X+ X+ X+ X+ X- X+ X+ I  I  X- n+ I  I  n+ X+ n- I  n- X-  5/5/11/0
+Marks + some cut to 3 + package                     I  X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ I  I  n+ X+ n- I  n- X-  7/5/9/0
+Marks + some first/last + package                   I  X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ I  I  n+ X+ n- I  n- X-  7/5/9/0
+Marks + half vowels + package                       I  X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ n- I  n+ X+ n- I  n- X-  6/6/9/0
+Marks + no vowels + package                         I  X- X+ X+ X+ n+ n- n+ I  I  I  X- n+ I  n+ n+ X+ n- I  I  X-  7/7/7/0
+Marks + 30 words + package                          I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ I  I  n+ n+ n- I  n- X-  9/5/7/0
+Marks + 30 words + cuts + package                   I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ I  I  n+ n+ n- I  n- X-  9/5/7/0
+Note-taker (all, half) + package                    n+ X- X+ X+ X+ X+ I  I  I  I  I  X- n+ n- I  n+ n+ n- I  n- X-  7/7/7/0
+Note-taker, 3 shapes + package                      I  X- X+ X+ X+ X+ n- I  I  I  I  X- n+ I  I  n+ n+ n- I  n- X-  8/6/7/0
+Notary (100 words, cut 4) + package                 I  X- X+ X+ n+ I  I  I  I  I  I  X- n+ I  I  I  n+ n- I  n- X-  11/5/5/0
+Marks + 20 syllables + package                      n+ X- X+ X+ X+ X+ n- X+ I  I  I  X- n+ I  n+ n+ X+ n- I  n- n-  5/8/8/0
+Marks + 60 syllables + package                      n+ X- X+ X+ X+ X+ I  n+ I  I  I  X- n+ I  n+ n+ X+ n- I  n- n-  6/8/7/0
+Marks, vowels, 16 signs + package                   I  X- X+ X+ X+ X+ I  n+ I  I  I  X- n+ I  I  I  X+ n- n+ n- X-  8/5/8/0
+Marks, words, place + package                       n+ X- X+ X+ X+ X+ I  I  I  I  I  X- n+ I  I  n+ n+ n- I  n- n-  8/7/6/0
+Marks, vowels, place + package                      n+ X- X+ X+ X+ X+ n- n+ I  I  I  X- n+ n- I  n+ X+ n- I  n- X-  5/8/8/0
+Marks 3 shapes, place + package                     n+ X- X+ X+ X+ X+ I  n+ I  I  I  X- n+ I  n+ n+ X+ n- I  I  X-  7/6/8/0
+Cut to 3 + place + package                          I  X- X+ I  n+ I  n- n+ I  I  I  X- I  I  n+ n+ X+ I  n+ I  X-  10/6/5/0
+First/last + place + package                        I  X- X+ I  n+ I  n- n+ I  I  I  X- n+ I  X+ n+ n+ n- I  I  X-  9/7/5/0
+Everything at once + package                        n+ X- X+ X+ X+ X+ I  I  I  I  I  X- n+ n- n- n+ X+ n- I  n- X-  6/7/8/0
+
+best in X 44 tried: [('100 word signs + 30% copied words', '11/2/8/0'), ('100 word signs + build-up, copy, join, edges', '10/5/6/0'), ('100 word signs + 15% copied words', '10/4/7/0'), ('60 syllable signs + line-start sign', '10/3/8/0'), ('Marks + 30 words + cuts + build-up, copy, join, edges', '9/5/7/0'), ('100 word signs + line-start sign', '9/4/8/0')]
+  kept-back: 100 word signs + 30% copied words      X+ X- I  X+ n+ I  I  I  I  I  X+ X- n- I  I  n+ n+ X- X- n- n+  8/6/7/0
+    Egerton: 100 word signs + 30% copied words      X+ X- I  X+ n+ I  I  I  I  I  X+ X- I  n- n- n+ I  X- X- I  X+  9/4/8/0
+    Platearius: 100 word signs + 30% copied words   X+ X- I  X+ n+ I  I  I  I  I  X+ X- n- I  I  n+ I  X- X- I  X+  10/3/8/0
+    Scot: 100 word signs + 30% copied words         X+ X- I  X+ n+ n+ I  I  I  I  X+ X- n- I  I  n+ n+ X- X- I  X+  8/5/8/0
+    Colours: 100 word signs + 30% copied words      X+ X- X- X+ I  I  n+ I  I  n- X+ X- I  I  n- n+ I  X- X- I  X+  8/4/9/0
+    Bacon: 100 word signs + 30% copied words        X+ X- I  X+ n+ I  I  I  I  I  X+ X- n- X- I  I  n+ X- X- I  X+  9/3/9/0
+    Macer: 100 word signs + 30% copied words        X+ X- I  X+ X+ I  n- I  n+ I  X+ X- n- X+ I  X+ n+ X- X- n- n+  5/6/10/0
+    Lapidary: 100 word signs + 30% copied words     X+ X- X- X+ n- n- X+ I  I  n- X+ X- n+ I  n- n+ n+ X- X- n- I   4/8/9/0
+  kept-back: 100 word signs + build-up, copy, join  I  X- X+ X+ X+ X+ I  I  I  I  n+ X- n+ I  I  n+ n+ n- I  n- X-  8/6/7/0
+    Egerton: 100 word signs + build-up, copy, join  I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ I  n- I  n+ n- I  n- n-  9/6/6/0
+    Platearius: 100 word signs + build-up, copy, j  I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ I  n+ I  n+ n- I  n- n-  9/6/6/0
+    Scot: 100 word signs + build-up, copy, join, e  I  X- X+ X+ X+ X+ I  I  I  I  I  X- n+ I  I  I  n+ n- I  n- n-  10/5/6/0
+    Colours: 100 word signs + build-up, copy, join  I  X- X+ X+ I  X+ I  I  I  I  n+ X- n+ I  I  I  n+ n- I  I  n-  11/5/5/0
+    Bacon: 100 word signs + build-up, copy, join,   I  X- X+ X+ X+ X+ I  I  I  I  n+ X- n+ X- n- n+ n+ n- I  I  n-  7/7/7/0
+    Macer: 100 word signs + build-up, copy, join,   I  X- X+ X+ X+ X+ n- I  n+ I  I  X- n+ I  n+ I  n+ n- I  n- X-  7/7/7/0
+    Lapidary: 100 word signs + build-up, copy, joi  I  X- X+ X+ I  n+ n+ I  I  I  n+ X- n+ I  I  n+ I  n- I  n- X-  9/7/5/0
+  kept-back: 100 word signs + 15% copied words      X+ X- I  X+ n+ I  n+ I  n- I  X+ X- I  I  I  X+ n+ X- n- n- I   8/6/7/0
+    Egerton: 100 word signs + 15% copied words      X+ X- I  X+ I  I  I  I  n- I  X+ X- I  n- I  n+ I  X- X- I  n+  10/4/7/0
+    Platearius: 100 word signs + 15% copied words   X+ X- I  X+ I  n- I  I  I  I  X+ X- I  n+ I  X+ X+ X- X- I  n+  9/3/9/0
+    Scot: 100 word signs + 15% copied words         X+ X- I  X+ n+ I  I  I  I  I  X+ X- I  I  I  n+ X+ X- X- I  n+  10/3/8/0
+    Colours: 100 word signs + 15% copied words      X+ X- X- X+ I  I  n+ I  n- I  n+ X- n+ I  n- n+ I  X- n- I  n+  7/8/6/0
+    Bacon: 100 word signs + 15% copied words        X+ X- I  X+ n+ I  n+ n- n- I  X+ X- I  X- I  n+ X+ X- n- I  X+  6/6/9/0
+    Macer: 100 word signs + 15% copied words        X+ X- I  X+ n+ I  n- I  n+ I  X+ X- I  X+ I  X+ n+ X- n- n- I   7/6/8/0
+    Lapidary: 100 word signs + 15% copied words     X+ X- X- X+ n- X- X+ I  n- I  X+ X- X+ I  ?  X+ n+ X- X- n- n-  3/5/12/1
+  kept-back: 60 syllable signs + line-start sign    X+ X- n- I  n+ I  n+ n- X- X- X+ X- I  n+ I  X+ I  I  X- n- n-  6/7/8/0
+    Egerton: 60 syllable signs + line-start sign    X+ X- n- I  I  I  n+ n- X- X- X+ X- I  I  I  X+ n+ I  X- I  I   9/4/8/0
+    Platearius: 60 syllable signs + line-start sig  X+ X- n- n+ I  n- n+ n- X- X- X+ X- I  n+ I  X+ I  I  X- I  I   7/6/8/0
+    Scot: 60 syllable signs + line-start sign       X+ X- n- I  n+ n+ n+ X- X- X- n+ X- n- I  I  n+ I  I  X- I  I   7/7/7/0
+    Colours: 60 syllable signs + line-start sign    X+ X- X- I  I  I  X+ X- X- X- X+ X- n+ n+ ?  X+ n+ I  X- I  n+  5/4/11/1
+    Bacon: 60 syllable signs + line-start sign      X+ X- n- n+ n+ I  n+ X- X- X- X+ X- n- X- I  n+ I  I  X- I  X+  5/6/10/0
+    Macer: 60 syllable signs + line-start sign      X+ X- n- I  n+ I  n- I  X- X- X+ X- I  X+ I  X+ I  I  n- n- n-  7/6/8/0
+    Lapidary: 60 syllable signs + line-start sign   X+ X- X- I  n- X- X+ n- X- X- I  X- n+ n+ I  X+ X+ I  X- n- X-  4/5/12/0
+
+best in Y 45 tried: [('Cut to 3 letters + package', '11/5/5/0'), ('Notary (100 words, cut 4) + package', '11/5/5/0'), ('Cut to 3, no mark + package', '11/4/6/0'), ('First + last + package', '11/4/6/0'), ('Cut to 2 letters + package', '11/3/7/0'), ('Cut to 3 + place + package', '10/6/5/0')]
+  kept-back: Cut to 3 letters + package             I  X- X+ I  n+ I  I  I  I  I  I  n- n+ n+ X+ n+ X+ I  I  n- X-  10/6/5/0
+    Egerton: Cut to 3 letters + package             I  X- X+ I  n+ n- I  n+ I  I  I  X- I  I  I  n+ X+ I  n+ I  X-  11/5/5/0
+    Platearius: Cut to 3 letters + package          I  X- X+ I  n+ I  n- n+ I  I  I  n- I  I  X+ n+ X+ I  n+ I  X-  10/6/5/0
+    Scot: Cut to 3 letters + package                I  X- X+ I  n+ I  n- X+ I  I  I  X- I  I  n+ n+ X+ I  n+ n- X-  9/6/6/0
+    Colours: Cut to 3 letters + package             I  X- X+ X+ I  I  I  I  I  I  I  X- n+ n+ X+ n+ X+ n- I  I  X-  10/4/7/0
+    Bacon: Cut to 3 letters + package               I  X- X+ I  n+ n- I  I  I  I  I  n- n+ n- I  n+ X+ I  I  I  X-  11/6/4/0
+    Macer: Cut to 3 letters + package               I  X- X+ n- n+ I  X- X+ n+ I  I  n- I  X+ X+ I  X+ I  n+ n- X-  7/6/8/0
+    Lapidary: Cut to 3 letters + package            I  X- X+ X+ I  I  I  I  I  I  I  n- n+ n+ X+ X+ X+ n- I  n- X-  9/5/7/0
+  kept-back: Notary (100 words, cut 4) + package    I  X- X+ X+ n+ I  I  I  I  I  I  X- n+ I  I  n+ n+ I  I  n- X-  11/5/5/0
+    Egerton: Notary (100 words, cut 4) + package    I  X- X+ X+ n+ I  I  I  I  I  I  X- n+ n- I  n+ n+ n- I  n- X-  9/7/5/0
+    Platearius: Notary (100 words, cut 4) + packag  I  X- X+ X+ n+ I  I  I  I  I  I  X- n+ I  I  I  n+ I  I  n- X-  12/4/5/0
+    Scot: Notary (100 words, cut 4) + package       I  X- X+ X+ n+ n+ I  I  I  I  I  X- n+ I  I  I  I  n- I  n- X-  11/5/5/0
+    Colours: Notary (100 words, cut 4) + package    I  X- n+ X+ I  n+ n+ I  I  I  n+ X- n+ I  I  I  X+ n- I  I  X-  10/6/5/0
+    Bacon: Notary (100 words, cut 4) + package      I  X- X+ X+ n+ I  I  I  I  I  I  X- I  n- I  n+ n+ I  I  I  n-  12/5/4/0
+    Macer: Notary (100 words, cut 4) + package      I  X- X+ X+ X+ I  n- I  n+ I  I  X- n+ n+ I  I  I  I  I  n- X-  10/5/6/0
+    Lapidary: Notary (100 words, cut 4) + package   n+ X- I  X+ n- I  n+ I  I  I  n+ X- n+ I  I  n+ n+ n- I  n- X-  8/9/4/0
+  kept-back: Cut to 3, no mark + package            I  X- X+ X- I  X- I  n+ I  I  I  I  n+ I  n+ n+ I  n- I  n- X-  10/6/5/0
+    Egerton: Cut to 3, no mark + package            I  X- X+ X- I  X- I  n+ I  I  I  I  n+ I  n+ n+ I  n- I  I  X-  11/5/5/0
+    Platearius: Cut to 3, no mark + package         I  X- X+ X- I  X- I  n+ I  I  I  I  n+ n+ X+ n+ I  n- I  I  X-  10/5/6/0
+    Scot: Cut to 3, no mark + package               I  X- X+ X- I  X- I  n+ I  I  I  I  n+ I  I  n+ I  n- n+ I  X-  11/5/5/0
+    Colours: Cut to 3, no mark + package            I  X- n+ I  I  X- I  I  I  I  I  I  n+ I  X+ n+ I  n- I  I  X-  13/4/4/0
+    Bacon: Cut to 3, no mark + package              I  X- X+ X- I  X- I  I  I  I  I  I  n+ n- I  n+ I  n- I  I  n-  12/5/4/0
+    Macer: Cut to 3, no mark + package              I  X- X+ X- I  X- n- X+ n+ I  I  n+ n+ n+ X+ I  I  n- I  n- X-  7/7/7/0
+    Lapidary: Cut to 3, no mark + package           I  X- X+ X- I  X- n+ n+ I  I  I  I  n+ I  n+ X+ I  n- I  n- X-  9/6/6/0
+  kept-back: First + last + package                 n- X- X+ X- n- X- I  I  I  I  I  X+ n+ I  n+ n+ I  n- I  n- X-  8/7/6/0
+    Egerton: First + last + package                 I  X- X+ X- n- X- I  I  I  I  I  X+ n+ I  I  n+ I  n- I  I  n-  11/5/5/0
+    Platearius: First + last + package              I  X- X+ X- n- X- I  I  I  I  I  X+ n+ I  I  I  I  n- I  I  X-  12/3/6/0
+    Scot: First + last + package                    I  X- X+ X- n- X- I  I  I  I  I  X+ n+ I  I  I  I  n- I  I  X-  12/3/6/0
+    Colours: First + last + package                 n- X- n+ I  n- X- I  I  I  I  I  X+ n+ I  n+ n+ I  n- I  I  X-  10/7/4/0
+    Bacon: First + last + package                   n- X- X+ X- n- X- I  I  I  I  I  X+ n+ n- I  n+ I  n- I  I  X-  9/6/6/0
+    Macer: First + last + package                   n- X- X+ X- n- X- n- I  I  I  I  X+ n+ I  n+ I  I  n- n+ n- X-  7/8/6/0
+    Lapidary: First + last + package                I  X- X+ X- n- X- n+ I  I  I  I  X+ n+ I  X+ X+ I  n- I  n- X-  8/5/8/0

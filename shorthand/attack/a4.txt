@@ -1,0 +1,5 @@
+Vienna 4135 (Latin, real marks) closest recipes (range of 4 Latin prose works): [(11, 'Marks + 20 syllables'), (10, 'Note-taker (all, half)'), (10, 'Half the vowels'), (10, '60 syllable signs')] plain [(6, 'Unshortened')]
+  same, mark = own sign closest recipes (range of 4 Latin prose works): [(13, 'Marks, 3 shapes only'), (13, 'Marks + half vowels'), (12, 'Marks 3 shapes, place'), (12, 'Marks 100%')] plain [(5, 'Unshortened')]
+  same, marks removed closest recipes (range of 4 Latin prose works): [(12, 'Note-taker (all, half)'), (11, 'Marks, vowels, 16 signs'), (11, 'Marks + some first/last'), (11, 'Marks + some cut to 3')] plain [(6, 'Unshortened')]
+Vienna, marks off, minims main 5 eva 4 [3.05, 0.22, 4.6, 2.65, 2294.0, 0.73, 0.16, -0.44, -1.69, 0.84, 0.07, 0.16, 0.05, 1.52, 0.99, 0.62, 0.49, 0.04, 0.04, 0.05, 0.15]
+Vienna, marks off, minims, lookalikes merged main 5 eva 5 [2.95, 0.2, 4.6, 2.65, 2259.0, 0.73, 0.16, -0.4, -1.61, 0.9, 0.06, 0.16, 0.05, 1.46, 0.98, 0.59, 0.61, 0.04, 0.04, 0.06, 0.14]
