@@ -1,0 +1,63 @@
+measures 74 other star pages in the comparison 22
+p line = lines shuffled; p5 = 5-line blocks shuffled; adj = corrected for all measures; pages = share of other star pages with some mid-page cut as large
+  sign t                         68/1432=0.047 -> 6/871=0.007 G -35.6 p 0.0002 adj 0.000 | p5 0.0062 adj 0.197 | pages 0.00
+  has ot                         53/337=0.157 -> 4/216=0.019 G -33.8 p 0.0002 adj 0.000 | p5 0.0062 adj 0.197 | pages 0.00
+  end -dy                        70/337=0.208 -> 10/216=0.046 G -31.8 p 0.0002 adj 0.000 | p5 0.0062 adj 0.197 | pages 0.00
+  end -edy                       58/337=0.172 -> 9/216=0.042 G -24.0 p 0.0002 adj 0.000 | p5 0.0062 adj 0.197 | pages 0.00
+  sign d                         96/1432=0.067 -> 22/871=0.025 G -21.5 p 0.0002 adj 0.000 | p5 0.0062 adj 0.197 | pages 0.09
+  has te                         30/337=0.089 -> 2/216=0.009 G -19.4 p 0.0002 adj 0.000 | p5 0.0096 adj 0.288 | pages 0.00
+  has qot                        15/337=0.045 -> 0/216=0.000 G -15.1 p 0.0012 adj 0.062 | p5 0.0062 adj 0.197 | pages 0.05
+  has ta                         24/337=0.071 -> 3/216=0.014 G -11.0 p 0.0024 adj 0.125 | p5 0.0532 adj 0.909 | pages 0.05
+  end -ey                        45/337=0.134 -> 51/216=0.236 G +9.4 p 0.0028 adj 0.145 | p5 0.0210 adj 0.599 | pages 0.32
+  end -eedy                      21/337=0.062 -> 3/216=0.014 G -8.7 p 0.0026 adj 0.136 | p5 0.0112 adj 0.366 | pages 0.14
+  sign k                         70/1432=0.049 -> 66/871=0.076 G +6.9 p 0.0096 adj 0.405 | p5 0.0236 adj 0.633 | pages 0.09
+  start S                        31/337=0.092 -> 36/216=0.167 G +6.7 p 0.0106 adj 0.435 | p5 0.1214 adj 0.996 | pages 0.27
+  has ka                         29/337=0.086 -> 33/216=0.153 G +5.7 p 0.0262 adj 0.738 | p5 0.0398 adj 0.822 | pages 0.41
+  has qok                        25/337=0.074 -> 29/216=0.134 G +5.3 p 0.0162 adj 0.573 | p5 0.0976 adj 0.988 | pages 0.27
+  sign S                         43/1432=0.030 -> 42/871=0.048 G +4.9 p 0.0332 adj 0.814 | p5 0.1504 adj 1.000 | pages 0.55
+  length 4                       89/337=0.264 -> 41/216=0.190 G -4.1 p 0.0586 adj 0.944 | p5 0.0444 adj 0.867 | pages 0.09
+  sign K                         6/1432=0.004 -> 10/871=0.011 G +4.0 p 0.0134 adj 0.509 | p5 0.0140 adj 0.437 | pages 0.27
+  length 3                       66/337=0.196 -> 58/216=0.269 G +3.9 p 0.0510 adj 0.921 | p5 0.1280 adj 0.996 | pages 0.32
+  has ra                         12/337=0.036 -> 16/216=0.074 G +3.9 p 0.0254 adj 0.728 | p5 0.1482 adj 1.000 | pages 0.23
+  start o                        83/337=0.246 -> 39/216=0.181 G -3.4 p 0.1310 adj 0.998 | p5 0.2358 adj 1.000 | pages 0.36
+  has Se                         29/337=0.086 -> 29/216=0.134 G +3.2 p 0.0870 adj 0.984 | p5 0.1930 adj 1.000 | pages 0.59
+  start r                        10/337=0.030 -> 13/216=0.060 G +3.0 p 0.0656 adj 0.958 | p5 0.3305 adj 1.000 | pages 0.32
+  sign r                         61/1432=0.043 -> 51/871=0.059 G +2.9 p 0.1456 adj 0.999 | p5 0.3623 adj 1.000 | pages 0.41
+  has sa                         7/337=0.021 -> 1/216=0.005 G -2.8 p 0.1114 adj 0.994 | p5 0.1032 adj 0.988 | pages 0.45
+  sign q                         46/1432=0.032 -> 40/871=0.046 G +2.8 p 0.0296 adj 0.777 | p5 0.0150 adj 0.455 | pages 0.45
+  end -Ky                        5/337=0.015 -> 8/216=0.037 G +2.7 p 0.0550 adj 0.935 | p5 0.0548 adj 0.913 | pages 0.41
+  has ok                         49/337=0.145 -> 43/216=0.199 G +2.7 p 0.1818 adj 1.000 | p5 0.0952 adj 0.988 | pages 0.55
+  start q                        46/337=0.136 -> 39/216=0.181 G +1.9 p 0.1264 adj 0.997 | p5 0.1008 adj 0.988 | pages 0.82
+  has da                         19/337=0.056 -> 7/216=0.032 G -1.8 p 0.2150 adj 1.000 | p5 0.2643 adj 1.000 | pages 0.64
+  end -eey                       21/337=0.062 -> 20/216=0.093 G +1.7 p 0.1680 adj 1.000 | p5 0.2372 adj 1.000 | pages 0.73
+  sign n                         71/1432=0.050 -> 53/871=0.061 G +1.3 p 0.1426 adj 0.999 | p5 0.0346 adj 0.780 | pages 0.64
+  start k                        7/337=0.021 -> 2/216=0.009 G -1.2 p 0.3483 adj 1.000 | p5 0.1926 adj 1.000 | pages 0.68
+  end -ol                        19/337=0.056 -> 8/216=0.037 G -1.1 p 0.3545 adj 1.000 | p5 0.1888 adj 1.000 | pages 0.86
+  start d                        17/337=0.050 -> 7/216=0.032 G -1.1 p 0.3037 adj 1.000 | p5 0.1974 adj 1.000 | pages 0.68
+  start C                        51/337=0.151 -> 26/216=0.120 G -1.1 p 0.1988 adj 1.000 | p5 0.3015 adj 1.000 | pages 0.73
+  same last sign as word before  89/337=0.264 -> 49/216=0.227 G -1.0 p 0.3949 adj 1.000 | p5 0.3351 adj 1.000 | pages 0.86
+  sign l                         102/1432=0.071 -> 53/871=0.061 G -0.9 p 0.4041 adj 1.000 | p5 0.4957 adj 1.000 | pages 0.77
+  has lk                         9/337=0.027 -> 9/216=0.042 G +0.9 p 0.3189 adj 1.000 | p5 0.4267 adj 1.000 | pages 0.73
+  end l                          45/337=0.134 -> 23/216=0.106 G -0.9 p 0.4403 adj 1.000 | p5 0.3835 adj 1.000 | pages 0.91
+  sign o                         161/1432=0.112 -> 87/871=0.100 G -0.9 p 0.3345 adj 1.000 | p5 0.4377 adj 1.000 | pages 0.73
+  sign T                         9/1432=0.006 -> 3/871=0.003 G -0.9 p 0.3177 adj 1.000 | p5 0.3915 adj 1.000 | pages 0.68
+  length 7                       22/337=0.065 -> 10/216=0.046 G -0.9 p 0.3015 adj 1.000 | p5 0.4925 adj 1.000 | pages 0.59
+  length 1                       13/337=0.039 -> 12/216=0.056 G +0.9 p 0.3699 adj 1.000 | p5 0.4457 adj 1.000 | pages 0.82
+  has ee                         48/337=0.142 -> 25/216=0.116 G -0.8 p 0.2901 adj 1.000 | p5 0.3511 adj 1.000 | pages 0.91
+  end n                          70/337=0.208 -> 52/216=0.241 G +0.8 p 0.2633 adj 1.000 | p5 0.1182 adj 0.996 | pages 0.86
+p<.05 lines: 18 of 74 ; adjusted <.05: ['sign d', 'sign t', 'end -edy', 'end -dy', 'has ot', 'has te'] ; block adjusted <.05: []
+other measures (value, shuffled mean, p two-sided) {'length': (-0.217, -0.001, 0.149), 'types': (133.0, 141.622, 0.156), 'shared_words': (101.0, 110.809, 0.147), 'max_repeat_below': (13.0, 8.481, 0.007), 'words_per_line': (-0.433, -0.0, 0.539), 'adjacent_repeats': (1.0, 1.19, 1.0), 'new_in_lower': (0.417, 0.409, 0.807)}
+single words with G>5: [('Sey', 4, 13, 10.2)]
+whole-text change (letter pairs), z against shuffled lines, best cut with 15+ lines each side; 116r at 30
+   as is 116r at 30: z 6.7 p 0.0003 rank 4 of 41 top [('f83r', 7.3), ('f78r', 7.2), ('f75r', 6.2), ('f116r', 5.8), ('f76v', 5.7), ('f114r', 5.0), ('f107v', 5.0), ('f106r', 4.0)] median z 2.5
+   k=t 116r at 30: z 4.0 p 0.0007 rank 18 of 41 top [('f83r', 8.3), ('f78r', 7.3), ('f75r', 6.8), ('f107v', 5.7), ('f76v', 5.6), ('f114r', 4.9), ('f114v', 4.2), ('f115r', 3.8)] median z 2.3
+   k=t and -edy=-ey 116r at 30: z 1.7 p 0.0493 rank 19 of 41 top [('f115r', 6.1), ('f83r', 6.0), ('f78r', 5.9), ('f75r', 5.9), ('f114r', 5.0), ('f108v', 4.5), ('f76v', 4.4), ('f107v', 4.3)] median z 2.4
+nearest 20-line pieces 0 LOW [('f111v:21', 0.163), ('f111v:31', 0.169), ('f111v:11', 0.17), ('UP', 0.171), ('f103v:21', 0.172), ('f76r:21', 0.172), ('f111v:1', 0.179), ('f103r:11', 0.181)] other half place 4 of 135
+nearest 20-line pieces 0 UP [('f103v:11', 0.092), ('f103v:21', 0.097), ('f76r:21', 0.099), ('f108v:21', 0.11), ('f103v:1', 0.113), ('f108v:11', 0.115), ('f112r:21', 0.118), ('f107r:1', 0.121)] other half place 70 of 135
+   distance from the rest of the star section (times size), LOW is place 2 of 72 pieces; farthest [('f108v:31', 221.8), ('LOW', 193.7), ('f105v:1', 186.9), ('f105v:11', 182.0), ('f111v:11', 180.0), ('f114v:1', 172.8)] LOW 193.7 median 124.5
+nearest 20-line pieces 1 LOW [('UP', 0.126), ('f103v:21', 0.139), ('f111v:21', 0.15), ('f111v:11', 0.15), ('f111v:31', 0.152), ('f111v:1', 0.158), ('f76r:21', 0.159), ('f103v:11', 0.16)] other half place 1 of 135
+nearest 20-line pieces 1 UP [('f76r:21', 0.082), ('f103v:11', 0.087), ('f103v:21', 0.09), ('f108v:21', 0.093), ('f108v:11', 0.096), ('f103v:1', 0.1), ('f76r:1', 0.102), ('f76r:11', 0.103)] other half place 25 of 135
+   distance from the rest of the star section (times size), LOW is place 4 of 72 pieces; farthest [('f108v:31', 213.7), ('f105v:1', 176.8), ('f105v:11', 172.2), ('LOW', 171.8), ('f111v:11', 169.9), ('f114r:1', 164.4)] LOW 171.8 median 114.7
+nearest 20-line pieces 2 LOW [('UP', 0.119), ('f103v:21', 0.153), ('f76r:21', 0.157), ('f111v:11', 0.161), ('f103v:11', 0.162), ('f82v:11', 0.162), ('f111v:21', 0.164), ('f111v:31', 0.166)] other half place 1 of 135
+nearest 20-line pieces 2 UP [('f103v:21', 0.093), ('f76r:21', 0.093), ('f103v:11', 0.1), ('f111v:31', 0.115), ('f103v:1', 0.117), ('LOW', 0.119), ('f76r:11', 0.121), ('f112r:21', 0.121)] other half place 6 of 135
+   distance from the rest of the star section (times size), LOW is place 6 of 72 pieces; farthest [('f108v:31', 206.9), ('f105v:1', 179.5), ('f111v:11', 176.0), ('f105v:11', 172.6), ('f114r:1', 167.7), ('LOW', 165.6)] LOW 165.6 median 119.8

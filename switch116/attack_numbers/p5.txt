@@ -1,0 +1,7 @@
+real G k/t + G edy/ey at one cut, top [('f116r', 73.3, 28), ('f114v', 43.5, 25), ('f75r', 27.8, 24), ('f83v', 25.4, 6), ('f52v', 24.6, 8)] ; smaller of the two at one cut, top [('f116r', 30.3), ('f75r', 11.0), ('f115r', 9.8), ('f107v', 8.8), ('f104r', 8.2)]
+drift link of the two hidden rates 0 | this page: sum p 0.0000, both p 0.0000; at the star edge k/t p 0.0000 edy/ey p 0.0030 both 0.00000 | any page: sum p 0.0020, both p 0.0012
+drift link of the two hidden rates 0.4 | this page: sum p 0.0000, both p 0.0002; at the star edge k/t p 0.0000 edy/ey p 0.0028 both 0.00000 | any page: sum p 0.0065, both p 0.0052
+drift link of the two hidden rates 0.8 | this page: sum p 0.0008, both p 0.0007; at the star edge k/t p 0.0000 edy/ey p 0.0042 both 0.00000 | any page: sum p 0.0207, both p 0.0195
+strongest k/t model (all) link of the two hidden rates 0 | this page: sum p 0.0000, both p 0.0000; at the star edge k/t p 0.0007 edy/ey p 0.0047 both 0.00000 | any page: sum p 0.0037, both p 0.0015
+strongest k/t model (all) link of the two hidden rates 0.4 | this page: sum p 0.0002, both p 0.0002; at the star edge k/t p 0.0005 edy/ey p 0.0050 both 0.00000 | any page: sum p 0.0092, both p 0.0065
+strongest k/t model (all) link of the two hidden rates 0.8 | this page: sum p 0.0010, both p 0.0008; at the star edge k/t p 0.0003 edy/ey p 0.0047 both 0.00000 | any page: sum p 0.0255, both p 0.0258

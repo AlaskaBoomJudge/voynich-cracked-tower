@@ -177,6 +177,12 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** sheet share .1 to .75; leaf-to-leaf drift explains the leaf part as well; no page order follows from the rates.
 - **Files:** [sheetend](sheetend)
 
+### A26. f116r switches two habits near line 30
+- **Evidence:** k:t 76:77 to 76:9, -edy:-ey 58:45 to 9:51. First of 134 pages for k/t. Nothing else of 74 measures changes. Layout gap 2.5 times normal.
+- **Use:** page averages hide this. Split f116r before using its rates, and check f114v (endings only) too.
+- **Limits:** some page in 0.5 to 6 of 100 clumpy books would do it; the exact line is not fixed; no sign of a new hand.
+- **Files:** [switch116](switch116)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

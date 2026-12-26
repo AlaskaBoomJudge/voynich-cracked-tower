@@ -1,0 +1,49 @@
+-- looked at after the scan --
+par1-6 words 337 k,t (76, 77) edy,ey (58, 45)  k,t in words not -edy (65, 62) in -ey (16, 13)  edy,ey without k/t words (32, 16) edy,ey in k words (11, 16)
+star part, long par words 160 k,t (38, 33) edy,ey (26, 21)  k,t in words not -edy (32, 27) in -ey (7, 5)  edy,ey without k/t words (14, 9) edy,ey in k words (6, 7)
+lower par 7 words 167 k,t (56, 5) edy,ey (9, 39)  k,t in words not -edy (53, 5) in -ey (13, 1)  edy,ey without k/t words (6, 25) edy,ey in k words (3, 13)
+last par 8 words 49 k,t (20, 4) edy,ey (0, 12)  k,t in words not -edy (20, 4) in -ey (5, 1)  edy,ey without k/t words (0, 6) edy,ey in k words (0, 5)
+above [('Cedy', 13), ('qokain', 9), ('ain', 8), ('dain', 8), ('Sedy', 6), ('okeey', 5), ('ar', 5), ('okain', 5), ('Cl', 5), ('otal', 5), ('otedy', 5), ('dar', 5), ('qokeey', 5), ('l', 5), ('Sey', 4), ('oteedy', 4), ('y', 4), ('ol', 4), ('otar', 4), ('lSedy', 3), ('qol', 3), ('lkain', 3)]
+below [('Sey', 13), ('qokain', 9), ('Cey', 6), ('al', 5), ('ain', 5), ('rain', 4), ('ar', 4), ('ol', 4), ('qol', 4), ('raiin', 4), ('SKy', 4), ('qokeey', 4), ('l', 4), ('olkeey', 3), ('r', 3), ('y', 3), ('qokey', 3), ('qokar', 3), ('qor', 2), ('qokeedy', 2), ('oly', 2), ('okain', 2)]
+k share by page, top [('f99v', 0.87, '1'), ('f89r2', 0.86, '1'), ('f102v2', 0.86, '1'), ('f102r2', 0.85, '1'), ('f39v', 0.85, '2'), ('f41r', 0.82, '5'), ('f50v', 0.82, '2'), ('f99r', 0.8, '1'), ('f77v', 0.8, '2'), ('f84v', 0.79, '2'), ('f75r', 0.79, '2'), ('f75v', 0.77, '2')] middle 0.67
+stars [('f103r', 0.68), ('f103v', 0.62), ('f104r', 0.61), ('f104v', 0.55), ('f105r', 0.6), ('f105v', 0.63), ('f106r', 0.69), ('f106v', 0.59), ('f107r', 0.66), ('f107v', 0.76), ('f108r', 0.77), ('f108v', 0.75), ('f111r', 0.72), ('f111v', 0.71), ('f112r', 0.63), ('f112v', 0.7), ('f113r', 0.71), ('f113v', 0.57), ('f114r', 0.55), ('f114v', 0.38), ('f115r', 0.62), ('f115v', 0.59), ('f116r', 0.64)]
+20-line windows 1071 at least as k-rich as the lower part (.894): pages Counter({'f83v': 3, 'f116r': 2})
+
+ f84v
+   37 | CKy qokaiin Sey dain qokeey daiin okaiin qokal dys
+   38 | qokCey qokeedy okedy dolor ol Cedy oteol olol
+   39 | lSedy qol aiin okey olCey lCey olSedy SKy soly
+   40 | yteedar olkeey olCey qokey lkeoldy daiin olkedy ykaiin
+   41 | sor otes doltedy otol Cedy
+   42 | okar
+   43 > ydairol
+   44 > yCKy
+   45 > dSedy
+   46 > okCdy
+   47 > solCey
+
+ f114v
+   20 | tSedain qotCody qokol Sedy qokCedy daiin qofCdar Cdor Cdy dary
+   21 | dair Ceeo Cy Cdaiin qokedy otCeodaiin qokCdy otedal dain aral
+   22 | yCedar Sod qokaiin qotCey CoKy olkedy oteCy ykedKy
+   23 | pSedy qopCeos okaiin qotCedy qotCdar Ceeos olteody otoydy
+   24 | olkaiin Ceotaiin qoteody qokod Seoeed qodeedy yteedy aiin am
+   25 | sor aiin otCedy otaiin alkain okeedy
+   26 > pCeodal CopCeod qoto s araiin qota l Ceo pCdal qoeedy CTey
+   27 > o Seeo l kCee okeey qoteor Cokaiin Cdy qokaiin Cokeey tainary
+   28 > tCedy Sdo qotCed Cees ar aiin Cetam
+   29 > pCdair So qopCey otCeed Cedy qopCeo r oPeody opCdy qopairam
+   30 > y Ceey qooeey qolCeey qoteey qotaiin otal otaiin oteeo teey rain
+
+ f114r
+   33 | daiin oteed aiin saiin yteey aiin al odaiin Cedal odaiis aiin Ceo dal Cedy
+   34 | ytain o l kaiin y kar Cdar alkam
+   35 | pCeos air oy Seo qokohey Seekas oar ytCed lked o kCdar otal kar
+   36 | yCedar aikhdy otar ain ykeodaiin qoeedaiin qokal sain otCedy qokar
+   37 | odar or aiin otSedy okaiin yky ols ol kaiin Cees air qotaiin Cedaiiin
+   38 | qoeedy qokCedy Ceey raiin ar ain aiin al Col?
+   39 > todaiin CeoltCedaiin daiin okar qoeedain qCo oeda? opCedy qetCar
+   40 > yteedy qotey qoedaiin qokCedy teedy qoteeedy qotar otees Cos otCdy
+   41 > oSey daiin Seody qoty Ceey taiin qokaiin qokeeedy oqotaiiin o qoeeosain
+   42 > poedair qotol qodaiin otaiin qotar qotCey qotaiin Ceopy qopaiin Ceody
+   43 > yCeedy qoodaiin daiiral Cedal Cos oral tedy qotCdy qotar Ceo dain

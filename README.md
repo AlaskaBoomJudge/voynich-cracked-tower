@@ -51,6 +51,7 @@ The house rules: practise a test on texts with a known answer before trying it o
 | Lines rich in *t* bunch together, but so do most sign choices, about three times as strongly as in normal books | own attack only ([tlines](tlines/FINDINGS.md)) |
 | Which of two near-copies came first? Our test is blind: programs known to copy don't show the arrow either | not scored on the Voynich ([direction](direction/FINDINGS.md)) |
 | Each style B page has its own rate of -ain versus -aiin. The other half of the same sheet is probably alike too, about half as strongly, but this is close to chance (about 1 in 20) and other letter choices do the same. It does not give a page order | attacked, page part holds, sheet part with limits ([sheetend](sheetend/FINDINGS.md)) |
+| The last star page, f116r: under the stars, t nearly vanishes (76 k and 77 t, then 76 k and 9 t) and -edy gives way to -ey. The largest k/t change inside any page, at a wide gap in the layout. A closing text or just another day's habit; the numbers do not choose | attacked, counts hold, meaning open ([switch116](switch116/FINDINGS.md)) |
 | Voynich words fill most of the possible start and end combinations (87 to 94%), real books 43 to 62% | not attacked ([cube](cube/FINDINGS.md)) |
 | The Voynich has two to seven times more one-off words that look perfectly valid than the real books tried | not attacked ([benford](benford/FINDINGS.md)) |
 | Styles A and B pair up by wiring alone about as well as two books in one language | not attacked ([parts](parts/FINDINGS.md)) |

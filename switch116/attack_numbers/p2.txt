@@ -1,0 +1,28 @@
+== k/t best cut 28 G 42.95
+  G by cut [(14, 10.2), (15, 12.5), (16, 19.3), (17, 16.4), (18, 21.3), (19, 31.8), (20, 34.1), (21, 36.6), (22, 39.4), (23, 41.5), (24, 38.8), (25, 35.3), (26, 41.7), (27, 37.0), (28, 42.9), (29, 42.3), (30, 41.9), (31, 39.5), (32, 40.4), (33, 37.0), (34, 30.6), (35, 28.5), (36, 26.5), (37, 22.7), (38, 18.3), (39, 14.2), (40, 11.9)]
+  95% likelihood set (within 3.84) [22, 23, 26, 28, 29, 30, 31, 32]
+  flat-prior 95% set [22, 23, 24, 26, 28, 29, 30, 31, 32] P(cut before 30) 0.74 at 30 0.14 after 0.12
+  if the true cut were 30: best cut <=28 in 0.10, <=23 in 0.00; real shortfall of cut 30 is 1.1, that or more in 0.35
+  smooth slide (width w, G, middle): [(0.05, np.float64(43.5), 29.0), (0.5, np.float64(43.7), 29.3), (1, np.float64(44.2), 29.1), (2, np.float64(46.1), 27.6), (3, np.float64(46.4), 27.8), (4, np.float64(45.6), 28.3), (6, np.float64(43.2), 29.3), (8, np.float64(41.1), 30.6), (12, np.float64(38.7), 34.1), (20, np.float64(36.8), 45.8)]
+  straight line on logit G 34.2
+  trend inside lines 1-30: p two-sided 0.319 direction +138.9
+  trend inside lines 31-50: p two-sided 0.393 direction -151.3
+  trend inside lines 18-30: p two-sided 0.028 direction +87.7
+  largest cut inside 1-30: after 23 G 7.2 p 0.226 [50. 65.] [26. 12.]
+  best two cuts G 49.2 after 23 and 32 [[50, 65], [30, 13], [72, 8]]
+  par 6 v 7 [38. 33.] [56.  5.] G 25.8 par 7 v 8 [56.  5.] [20.  4.] Fisher p 0.263 par 1-5 v 6 [38. 44.] [38. 33.] p 0.419
+  lines 18-22 [10. 19.] 23-30 [28. 14.] 31-35 [18.  2.] 36-45 [38.  3.] 46-50 [20.  4.] Fisher 23-30 v 31-50 p 0.0029
+== edy/ey best cut 28 G 30.34
+  G by cut [(14, 6.1), (15, 9.2), (16, 11.8), (17, 9.0), (18, 10.4), (19, 9.7), (20, 12.5), (21, 11.5), (22, 14.5), (23, 18.0), (24, 18.3), (25, 20.7), (26, 22.0), (27, 25.8), (28, 30.3), (29, 30.3), (30, 28.9), (31, 27.6), (32, 27.8), (33, 25.3), (34, 22.9), (35, 20.8), (36, 16.5), (37, 14.8), (38, 17.1), (39, 12.9), (40, 10.7)]
+  95% likelihood set (within 3.84) [28, 29, 30, 31, 32]
+  flat-prior 95% set [27, 28, 29, 30, 31, 32] P(cut before 30) 0.65 at 30 0.15 after 0.20
+  if the true cut were 30: best cut <=28 in 0.19, <=23 in 0.01; real shortfall of cut 30 is 1.4, that or more in 0.43
+  smooth slide (width w, G, middle): [(0.05, np.float64(31.0), 29.0), (0.5, np.float64(30.7), 29.1), (1, np.float64(30.5), 29.6), (2, np.float64(30.2), 30.6), (3, np.float64(29.8), 31.5), (4, np.float64(29.6), 32.8), (6, np.float64(29.2), 36.6), (8, np.float64(28.9), 42.4), (12, np.float64(28.5), 72.1), (20, np.float64(27.4), 272.2)]
+  straight line on logit G 21.5
+  trend inside lines 1-30: p two-sided 0.974 direction -3.3
+  trend inside lines 31-50: p two-sided 0.257 direction -19.5
+  trend inside lines 18-30: p two-sided 0.368 direction -17.1
+  largest cut inside 1-30: after 5 G 1.2 p 0.887 [5. 7.] [53. 38.]
+  best two cuts G 36.4 after 3 and 28 [[1, 6], [56, 36], [10, 54]]
+  par 6 v 7 [26. 21.] [ 9. 39.] G 14.1 par 7 v 8 [ 9. 39.] [ 0. 12.] Fisher p 0.182 par 1-5 v 6 [32. 24.] [26. 21.] p 1.000
+  lines 18-22 [9. 6.] 23-30 [17. 15.] 31-35 [ 3. 13.] 36-45 [ 6. 26.] 46-50 [ 0. 12.] Fisher 23-30 v 31-50 p 0.0002

@@ -1,0 +1,2 @@
+k/t paragraph orders p 0.0423 ; orders with 7 and 8 together at one end 0.0714, of these at least as large 0.558; others at least as large 96
+edy/ey paragraph orders p 0.0503 ; orders with 7 and 8 together at one end 0.0714, of these at least as large 0.338; others at least as large 1056
