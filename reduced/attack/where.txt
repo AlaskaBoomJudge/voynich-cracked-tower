@@ -1,0 +1,40 @@
+ZL all: first-line words 5052, new words with p, f, cph, cfh 929
+    k words       expected  1494 seen  1152: missing  +342 [+224,+480] =   37% of the new words | beyond an even thinning   +67 [-36,+173]
+    t words       expected   693 seen   813: missing  -120 [-255,+9] =  -13% of the new words | beyond an even thinning  -248 [-399,-115]
+    cth, ckh      expected   287 seen   153: missing  +134 [+92,+182] =   14% of the new words | beyond an even thinning   +81 [+42,+124]
+    no tall sign  expected  2579 seen  1996: missing  +583 [+331,+883] =   63% of the new words | beyond an even thinning  +108 [-66,+321]
+ZL 1A: first-line words 1400, new words with p, f, cph, cfh 272
+    k words       expected   316 seen   149: missing  +167 [+131,+210] =   61% of the new words | beyond an even thinning  +105 [+78,+137]
+    t words       expected   156 seen   193: missing   -37 [-66,-12] =  -14% of the new words | beyond an even thinning   -67 [-98,-44]
+    cth, ckh      expected   132 seen    79: missing   +53 [+29,+75] =   19% of the new words | beyond an even thinning   +27 [+5,+49]
+    no tall sign  expected   797 seen   702: missing   +95 [+42,+147] =   35% of the new words | beyond an even thinning   -60 [-96,-21]
+ZL 2B: first-line words 1143, new words with p, f, cph, cfh 248
+    k words       expected   343 seen   277: missing   +66 [+4,+121] =   27% of the new words | beyond an even thinning    -8 [-65,+35]
+    t words       expected   165 seen   141: missing   +24 [-15,+65] =   10% of the new words | beyond an even thinning   -12 [-43,+18]
+    cth, ckh      expected    64 seen    23: missing   +41 [+25,+57] =   17% of the new words | beyond an even thinning   +27 [+13,+40]
+    no tall sign  expected   571 seen   454: missing  +117 [+56,+195] =   47% of the new words | beyond an even thinning    -7 [-78,+79]
+ZL 3B: first-line words 2449, new words with p, f, cph, cfh 385
+    k words       expected   811 seen   716: missing   +95 [+11,+178] =   25% of the new words | beyond an even thinning   -32 [-109,+49]
+    t words       expected   364 seen   471: missing  -107 [-198,-14] =  -28% of the new words | beyond an even thinning  -164 [-263,-72]
+    cth, ckh      expected    88 seen    48: missing   +40 [+22,+59] =   10% of the new words | beyond an even thinning   +27 [+11,+43]
+    no tall sign  expected  1185 seen   825: missing  +360 [+220,+499] =   94% of the new words | beyond an even thinning  +174 [+71,+290]
+IT all: first-line words 5120, new words with p, f, cph, cfh 944
+    k words       expected  1550 seen  1171: missing  +379 [+260,+521] =   40% of the new words | beyond an even thinning   +93 [-20,+203]
+    t words       expected   716 seen   839: missing  -123 [-258,+7] =  -13% of the new words | beyond an even thinning  -255 [-408,-128]
+    cth, ckh      expected   300 seen   173: missing  +127 [+83,+179] =   13% of the new words | beyond an even thinning   +71 [+30,+113]
+    no tall sign  expected  2554 seen  1983: missing  +571 [+332,+855] =   61% of the new words | beyond an even thinning  +100 [-66,+309]
+IT 1A: first-line words 1428, new words with p, f, cph, cfh 277
+    k words       expected   330 seen   147: missing  +183 [+145,+230] =   66% of the new words | beyond an even thinning  +119 [+87,+154]
+    t words       expected   160 seen   198: missing   -38 [-64,-18] =  -14% of the new words | beyond an even thinning   -69 [-95,-49]
+    cth, ckh      expected   137 seen    94: missing   +43 [+21,+65] =   16% of the new words | beyond an even thinning   +16 [-5,+38]
+    no tall sign  expected   801 seen   707: missing   +94 [+44,+145] =   34% of the new words | beyond an even thinning   -61 [-96,-24]
+IT 2B: first-line words 1182, new words with p, f, cph, cfh 259
+    k words       expected   363 seen   279: missing   +84 [+20,+139] =   33% of the new words | beyond an even thinning    +5 [-52,+49]
+    t words       expected   172 seen   159: missing   +13 [-25,+53] =    5% of the new words | beyond an even thinning   -25 [-56,+5]
+    cth, ckh      expected    66 seen    29: missing   +37 [+22,+52] =   14% of the new words | beyond an even thinning   +23 [+11,+34]
+    no tall sign  expected   580 seen   455: missing  +125 [+67,+207] =   48% of the new words | beyond an even thinning    -2 [-67,+84]
+IT 3B: first-line words 2444, new words with p, f, cph, cfh 384
+    k words       expected   833 seen   728: missing  +105 [+17,+190] =   27% of the new words | beyond an even thinning   -26 [-103,+55]
+    t words       expected   373 seen   474: missing  -101 [-195,-8] =  -26% of the new words | beyond an even thinning  -159 [-259,-69]
+    cth, ckh      expected    93 seen    47: missing   +46 [+28,+65] =   12% of the new words | beyond an even thinning   +31 [+16,+49]
+    no tall sign  expected  1144 seen   807: missing  +337 [+201,+471] =   88% of the new words | beyond an even thinning  +157 [+47,+275]

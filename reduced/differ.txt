@@ -1,0 +1,9 @@
+left after merging                      usual (bits)        R1 twins          random    R2 + p is a           random     R3 + r is l          random
+style A v B                                   0.0943             98%       91% (85-96)             96%       91% (84-94)             95%       85% (73-91)
+scribe 2 v 3 (both B)                         0.0224             88%       90% (80-95)             86%       87% (79-91)             85%       84% (74-93)
+paragraph top line v other lines              0.0349             89%       91% (78-98)             30%       77% (49-92)             29%       79% (59-93)
+paragraph last line v middle lines            0.0045             74%       90% (76-101)             74%       93% (83-103)             74%       83% (77-95)
+first word of line v inner                    0.0697             91%       92% (83-96)             91%       89% (80-93)             88%       87% (77-94)
+last word of line v inner                     0.0867             96%       90% (78-98)             96%       91% (83-97)             95%       84% (72-93)
+sh share of ch+sh: A 26 B 31; t of t+k: A 41 B 34 top 44 other 34
+tall signs per 100: top 12.4 other 9.7; p+f top 4.1 other 0.2

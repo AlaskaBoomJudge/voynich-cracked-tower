@@ -1,0 +1,91 @@
+
+== ZL: p before ch/sh, 533 words, 58 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  whole front p/op/qop added   rank  1  look  -9.16 | -11.46  shortfall    +5.5 [-57,+65]  behind     0 [-0,+0]  sites   4961, p words with no plain word left to come from 10  chosen on 53/60 halves
+  ke [p+ch]                    rank  2  look  -8.36 | -10.50  shortfall  -756.8 [-1271,-344]  behind   336 [-208,+976]  sites   1216, p words with no plain word left to come from 28  chosen on 7/60 halves
+  k [p+ch]                     rank  3  look -10.71 | -12.90  shortfall  -109.5 [-243,+8]  behind   942 [+287,+1742]  sites   3009, p words with no plain word left to come from 0  chosen on 0/60 halves
+  kee [p+ch]                   rank  4  look -10.51 | -12.19  shortfall  -510.9 [-881,-193]  behind  1238 [+441,+2191]  sites    736, p words with no plain word left to come from 172  chosen on 0/60 halves
+  kch [p+ch]                   rank  5  look -10.33 | -10.95  shortfall  -615.9 [-994,-338]  behind  1244 [+653,+1952]  sites    173, p words with no plain word left to come from 360  chosen on 0/60 halves
+  te [p+ch]                    rank  6  look  -9.97 | -11.09  shortfall  -958.3 [-1562,-467]  behind  1395 [+694,+2292]  sites    445, p words with no plain word left to come from 272  chosen on 0/60 halves
+  ch [p+ch]                    rank  7  look -12.21 | -15.54  shortfall   -46.7 [-101,+0]  behind  1677 [+1050,+2523]  sites   2968, p words with no plain word left to come from 269  chosen on 0/60 halves
+  tch [p+ch]                   rank  8  look -11.13 | -11.32  shortfall  -668.9 [-974,-428]  behind  1726 [+1046,+2568]  sites    116, p words with no plain word left to come from 417  chosen on 0/60 halves
+  p added before ch            rank  9  look -12.71 | -15.95  shortfall   -89.9 [-155,-40]  behind  1987 [+1267,+2938]  sites   2018, p words with no plain word left to come from 279  chosen on 0/60 halves
+  t [p+ch]                     rank 11  look -11.73 | -13.88  shortfall -1227.5 [-1779,-813]  behind  2604 [+1482,+4178]  sites   1410, p words with no plain word left to come from 25  chosen on 0/60 halves
+  nothing (p, ch both added)   rank 16  look -17.03 | -20.23  shortfall   -35.2 [-69,-8]  behind  4235 [+2820,+6200]  sites  54306, p words with no plain word left to come from 0  chosen on 0/60 halves
+  ckh [p+ch]                   rank 14  look -15.35 | -16.84  shortfall  -150.3 [-251,-60]  behind  3455 [+2103,+5413]  sites    298, p words with no plain word left to come from 353  chosen on 0/60 halves
+  cth [p+ch]                   rank 15  look -16.55 | -17.46  shortfall  -170.9 [-265,-101]  behind  4115 [+2617,+6366]  sites    274, p words with no plain word left to come from 372  chosen on 0/60 halves
+     best three by shortfall: n [p+ch] +28 ey [p+ch] +24 whole front p/op/qop added +6 | by look: ke [p+ch] -8.36 whole front p/op/qop added -9.16 te [p+ch] -9.97 | by strict look: ke [p+ch] -10.50 kch [p+ch] -10.95 te [p+ch] -11.09 tch [p+ch] -11.32
+
+== ZL: p before anything else, 261 words, 36 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  k                            rank  1  look -11.09 | -16.08  shortfall  -168.1 [-268,-81]  behind     0 [-0,+0]  sites   1332, p words with no plain word left to come from 19  chosen on 60/60 halves
+  t                            rank  2  look -11.84 | -16.50  shortfall  -405.9 [-599,-269]  behind   433 [+194,+787]  sites    589, p words with no plain word left to come from 41  chosen on 0/60 halves
+  whole front p/op/qop added   rank  3  look -14.49 | -19.61  shortfall   -51.9 [-87,-21]  behind   771 [+418,+1193]  sites  30387, p words with no plain word left to come from 13  chosen on 0/60 halves
+  d                            rank  4  look -14.22 | -20.19  shortfall  -256.2 [-381,-174]  behind   904 [+547,+1395]  sites   1460, p words with no plain word left to come from 80  chosen on 0/60 halves
+  kee                          rank  5  look -15.00 | -19.38  shortfall  -145.9 [-271,-44]  behind   997 [+557,+1602]  sites    360, p words with no plain word left to come from 134  chosen on 0/60 halves
+  ke                           rank  6  look -15.37 | -20.25  shortfall  -106.9 [-213,-22]  behind  1055 [+631,+1599]  sites    594, p words with no plain word left to come from 119  chosen on 0/60 halves
+  nothing (p added)            rank  7  look -15.88 | -22.62  shortfall  -105.1 [-160,-56]  behind  1186 [+799,+1700]  sites  25135, p words with no plain word left to come from 66  chosen on 0/60 halves
+  kch                          rank  8  look -16.17 | -19.74  shortfall  -146.4 [-244,-73]  behind  1304 [+806,+1976]  sites    152, p words with no plain word left to come from 151  chosen on 0/60 halves
+  l                            rank  9  look -15.80 | -21.85  shortfall  -272.6 [-396,-172]  behind  1333 [+895,+1870]  sites   1193, p words with no plain word left to come from 80  chosen on 0/60 halves
+     best three by shortfall: n +3 m +1 qok -32 | by look: k -11.09 t -11.84 d -14.22 | by strict look: k -16.08 t -16.50 tch -19.23 kee -19.38
+
+rates by what stands before (p words / places offered). A plain dressed letter should have about one rate:
+   ke [p+ch] ^:92/138 ^o:173/297 qo:107/474 o:16/38 x:145/269
+   k [p+ch] ^:92/380 ^o:173/745 qo:107/1022 o:16/125 x:145/737
+   kch [p+ch] ^:92/42 ^o:173/38 qo:107/44 o:16/9 x:145/40
+   te [p+ch] ^:92/55 ^o:173/226 qo:107/98 o:16/8 x:145/57
+   p added before ch ^:92/1477 ^o:173/6 qo:107/6 o:16/6 x:145/524
+   k ^:40/148 ^o:75/335 qo:43/467 o:21/54 x:82/328
+   t ^:40/62 ^o:75/285 qo:43/122 o:21/28 x:82/93
+
+== ZL scribe+style 1A: p before ch/sh, 123 words, 58 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  k [p+ch]                     rank  1  look  -8.75 | -10.94  shortfall   +21.5 [+0,+44]  behind     0 [-0,+0]  sites    642, p words with no plain word left to come from 0  chosen on 19/20 halves
+  ke [p+ch]                    rank  2  look  -8.90 | -10.83  shortfall   -23.1 [-106,+35]  behind    62 [-26,+162]  sites    223, p words with no plain word left to come from 19  chosen on 1/20 halves
+  kch [p+ch]                   rank  3  look  -9.17 | -10.44  shortfall   -60.0 [-104,-19]  behind   132 [+51,+207]  sites     74, p words with no plain word left to come from 54  chosen on 0/20 halves
+  whole front p/op/qop added   rank  4  look -10.10 | -12.56  shortfall    +5.1 [-9,+19]  behind   182 [+62,+292]  sites   1564, p words with no plain word left to come from 4  chosen on 0/20 halves
+  kee [p+ch]                   rank  5  look -10.04 | -11.10  shortfall   -29.8 [-101,+19]  behind   210 [+92,+328]  sites    102, p words with no plain word left to come from 62  chosen on 0/20 halves
+  p added before ch            rank 11  look -12.83 | -15.80  shortfall   -13.2 [-32,+2]  behind   536 [+380,+704]  sites    644, p words with no plain word left to come from 54  chosen on 0/20 halves
+  tch [p+ch]                   rank  7  look  -9.68 | -10.59  shortfall  -240.9 [-299,-180]  behind   376 [+268,+484]  sites     55, p words with no plain word left to come from 69  chosen on 0/20 halves
+     best three by shortfall: ok [p+ch] +32 k [p+ch] +21 qok [p+ch] +8 | by look: k [p+ch] -8.75 ke [p+ch] -8.90 kch [p+ch] -9.17 | by strict look: kch [p+ch] -10.44 tch [p+ch] -10.59 ke [p+ch] -10.83 te [p+ch] -10.88
+
+== ZL scribe+style 1A: p before anything else, 75 words, 36 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  k                            rank  1  look -11.44 | -15.90  shortfall    -2.3 [-29,+24]  behind     0 [-0,+0]  sites    247, p words with no plain word left to come from 5  chosen on 20/20 halves
+  kch                          rank  2  look -13.04 | -16.55  shortfall   -11.9 [-38,+13]  behind   130 [+4,+265]  sites     65, p words with no plain word left to come from 26  chosen on 0/20 halves
+  t                            rank  3  look -11.45 | -15.51  shortfall  -157.2 [-224,-105]  behind   156 [+46,+328]  sites    104, p words with no plain word left to come from 7  chosen on 0/20 halves
+  whole front p/op/qop added   rank  4  look -14.57 | -19.29  shortfall    -6.5 [-26,+5]  behind   239 [+94,+415]  sites   7793, p words with no plain word left to come from 5  chosen on 0/20 halves
+  nothing (p added)            rank 11  look -16.80 | -22.68  shortfall   -41.2 [-80,-12]  behind   441 [+245,+659]  sites   6272, p words with no plain word left to come from 16  chosen on 0/20 halves
+     best three by shortfall: ok +14 ke +8 qok +3 | by look: k -11.44 t -11.45 kch -13.04 | by strict look: t -15.51 k -15.90 kch -16.55 tch -16.80
+
+== ZL scribe+style 2B: p before ch/sh, 151 words, 56 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  whole front p/op/qop added   rank  1  look  -8.51 | -10.87  shortfall   -40.0 [-69,-8]  behind     0 [-0,+0]  sites   1051, p words with no plain word left to come from 1  chosen on 6/20 halves
+  ke [p+ch]                    rank  2  look  -7.71 |  -9.52  shortfall  -193.4 [-283,-123]  behind    32 [-199,+272]  sites    268, p words with no plain word left to come from 35  chosen on 14/20 halves
+  te [p+ch]                    rank  3  look  -8.98 |  -9.97  shortfall  -188.9 [-294,-90]  behind   219 [+16,+441]  sites    120, p words with no plain word left to come from 70  chosen on 0/20 halves
+  k [p+ch]                     rank  4  look -10.60 | -12.78  shortfall  -113.6 [-220,-38]  behind   388 [+196,+632]  sites    690, p words with no plain word left to come from 0  chosen on 0/20 halves
+  kee [p+ch]                   rank  5  look -10.72 | -11.94  shortfall  -104.0 [-190,-26]  behind   397 [+100,+757]  sites    137, p words with no plain word left to come from 70  chosen on 0/20 halves
+  p added before ch            rank 12  look -12.79 | -15.79  shortfall   -62.7 [-104,-27]  behind   668 [+374,+1002]  sites    425, p words with no plain word left to come from 78  chosen on 0/20 halves
+  kch [p+ch]                   rank  7  look -11.14 | -10.80  shortfall  -153.0 [-219,-92]  behind   510 [+293,+761]  sites     23, p words with no plain word left to come from 128  chosen on 0/20 halves
+  tch [p+ch]                   rank  6  look -10.98 | -10.26  shortfall   -82.8 [-150,-27]  behind   415 [+229,+635]  sites     21, p words with no plain word left to come from 130  chosen on 0/20 halves
+     best three by shortfall: n [p+ch] +6 sch [p+ch] +2 ey [p+ch] +1 | by look: ke [p+ch] -7.71 whole front p/op/qop added -8.51 te [p+ch] -8.98 | by strict look: ke [p+ch] -9.52 te [p+ch] -9.97 tch [p+ch] -10.26 kch [p+ch] -10.80
+
+== ZL scribe+style 2B: p before anything else, 67 words, 35 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  k                            rank  1  look -11.05 | -16.05  shortfall   -68.3 [-155,-11]  behind     0 [-0,+0]  sites    321, p words with no plain word left to come from 14  chosen on 17/20 halves
+  t                            rank  2  look -11.52 | -15.91  shortfall   -68.0 [-115,-26]  behind    31 [-46,+96]  sites    147, p words with no plain word left to come from 18  chosen on 0/20 halves
+  whole front p/op/qop added   rank  3  look -13.75 | -18.86  shortfall    -7.4 [-11,-3]  behind   120 [-83,+346]  sites   6863, p words with no plain word left to come from 5  chosen on 2/20 halves
+  l                            rank  4  look -13.98 | -19.56  shortfall   -54.0 [-96,-17]  behind   182 [+4,+366]  sites    258, p words with no plain word left to come from 26  chosen on 1/20 halves
+  nothing (p added)            rank  8  look -15.93 | -22.48  shortfall    +1.4 [-1,+4]  behind   258 [+88,+418]  sites   5698, p words with no plain word left to come from 22  chosen on 0/20 halves
+     best three by shortfall: nothing (p added) +1 n +1 cth +1 | by look: k -11.05 t -11.52 whole front p/op/qop added -13.75 | by strict look: t -15.91 k -16.05 tee -17.99 tch -18.80
+
+== ZL scribe+style 3B: p before ch/sh, 252 words, 54 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  whole front p/op/qop added   rank  1  look  -9.02 | -11.20  shortfall   +24.2 [-30,+76]  behind     0 [-0,-0]  sites   2291, p words with no plain word left to come from 4  chosen on 18/20 halves
+  ke [p+ch]                    rank  2  look  -8.66 | -10.84  shortfall  -384.2 [-637,-160]  behind   317 [+5,+728]  sites    713, p words with no plain word left to come from 11  chosen on 2/20 halves
+  k [p+ch]                     rank  3  look -11.71 | -13.89  shortfall  -100.1 [-168,-36]  behind   801 [+472,+1136]  sites   1635, p words with no plain word left to come from 0  chosen on 0/20 halves
+  kch [p+ch]                   rank  4  look -10.83 | -11.18  shortfall  -333.2 [-546,-171]  behind   814 [+430,+1269]  sites     74, p words with no plain word left to come from 179  chosen on 0/20 halves
+  kee [p+ch]                   rank  5  look -10.81 | -12.77  shortfall  -352.6 [-580,-171]  behind   827 [+422,+1265]  sites    494, p words with no plain word left to come from 41  chosen on 0/20 halves
+  p added before ch            rank  7  look -12.57 | -15.91  shortfall   -31.9 [-69,+1]  behind   951 [+569,+1362]  sites    928, p words with no plain word left to come from 141  chosen on 0/20 halves
+  tch [p+ch]                   rank 10  look -12.43 | -12.16  shortfall  -306.5 [-500,-127]  behind  1189 [+745,+1678]  sites     39, p words with no plain word left to come from 213  chosen on 0/20 halves
+     best three by shortfall: whole front p/op/qop added +24 ey [p+ch] +19 n [p+ch] +16 | by look: ke [p+ch] -8.66 whole front p/op/qop added -9.02 te [p+ch] -10.33 | by strict look: ke [p+ch] -10.84 kch [p+ch] -11.18 whole front p/op/qop added -11.20 te [p+ch] -11.74
+
+== ZL scribe+style 3B: p before anything else, 103 words, 34 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  k                            rank  1  look -10.96 | -15.73  shortfall   -48.1 [-78,-23]  behind     0 [-0,+0]  sites    743, p words with no plain word left to come from 17  chosen on 20/20 halves
+  t                            rank  2  look -12.54 | -17.09  shortfall  -170.3 [-229,-99]  behind   285 [+151,+454]  sites    330, p words with no plain word left to come from 22  chosen on 0/20 halves
+  whole front p/op/qop added   rank  3  look -14.29 | -19.57  shortfall   -17.6 [-47,+2]  behind   313 [+130,+494]  sites  15369, p words with no plain word left to come from 4  chosen on 0/20 halves
+  nothing (p added)            rank  4  look -14.55 | -21.66  shortfall   -34.3 [-68,-7]  behind   357 [+160,+564]  sites  12866, p words with no plain word left to come from 26  chosen on 0/20 halves
+     best three by shortfall: ckh -0 n -1 q -5 | by look: k -10.96 t -12.54 d -14.24 | by strict look: k -15.73 t -17.09 whole front p/op/qop added -19.57 d -20.03

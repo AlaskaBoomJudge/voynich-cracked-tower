@@ -1,0 +1,8 @@
+zl 2 words in a row said again on the page: 491 ; words shuffled inside lines 234.3 z 19.0
+zl 3 words in a row said again on the page: 14 ; words shuffled inside lines 2.6 z 7.1
+latin 2 words in a row said again on the page: 1359 ; words shuffled inside lines 457.4 z 53.7
+latin 3 words in a row said again on the page: 270 ; words shuffled inside lines 17.4 z 54.7
+heavy 2 words in a row said again on the page: 9934 ; words shuffled inside lines 1508.9 z 260.7
+heavy 3 words in a row said again on the page: 7273 ; words shuffled inside lines 103.0 z 698.3
+light 2 words in a row said again on the page: 607 ; words shuffled inside lines 463.8 z 7.6
+light 3 words in a row said again on the page: 18 ; words shuffled inside lines 6.9 z 4.7

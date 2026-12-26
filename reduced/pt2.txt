@@ -1,0 +1,9 @@
+word still known after deleting this sign (first lines, not first word | other lines):
+  p 63% 65%;  f 55% 78%;  t 62% 70%;  k 65% 71%;  ch 43% 61%;  sh 53% 55%;  d 72% 85%;  l 58% 76%;  r 49% 63%;  o 47% 60%;  q 80% 91%;  cth 70% 84%;  ckh 70% 86%;
+p 1094 after: ch 53 o 18 a 12 sh 6 y 5 d 3 end 2 | before: start 41 o 40 y 6 e 5 l 3 ch 2
+f 283 after: ch 50 o 17 a 13 y 8 sh 6 end 4 h 1 | before: o 37 start 29 e 11 l 11 y 7 c 1
+t 1203 after: e 28 a 20 ch 20 o 14 y 8 sh 7 d 1 | before: o 61 start 24 y 7 l 3 e 2 ch 1
+k 1528 after: e 37 a 25 ch 13 o 9 y 8 sh 5 end 1 | before: o 53 start 19 l 15 y 4 e 4 ch 1
+left: mix t,k,nothing 39% | mix half t/k, half nothing 40% | p,f=k 41% | p,f=nothing 45% | mix te,ke,t,k 45% | mix te,ke,nothing 49% | p,f=l 53% | p,f=ke 54% | p,f=kee 57% | mix te,ke 58% | p,f=t 59% | p,f=ok 60% | p,f=d 61% | p,f=ka 63% | p,f=C 70% | p,f=lk 70% | p,f=kC 71% | p,f=e 71% | p,f=ko 75% | p,f=ky 75% | p,f=o 76% | p,f=te 78% | p,f=ot 80% | p,f=tee 82% | p,f=Ck 83% | p,f=kS 84% | p,f=ta 86% | p,f=tC 86% | p,f=to 91% | p,f=Ct 91% | p,f=tS 97% | p,f=dy  108%
+words without p/f only: 34%
+te/ke only before o,d,y: 41%

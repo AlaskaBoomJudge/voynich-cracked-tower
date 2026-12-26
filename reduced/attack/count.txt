@@ -1,0 +1,85 @@
+
+#### ZL: 189 pages, 46 sheets; first-line inner words 5052, with p/f 794, with cph/cfh 135; p+ch 494, p+sh 39, p+other 261
+  what stands before p (p+ch/sh | p+other): {'x': 145, '^': 92, 'qo': 107, '^o': 173, 'o': 16} {'^': 40, 'qo': 43, 'x': 82, 'o': 21, '^o': 75}
+  k+ch/sh                      expected    172 seen   193  missing    -21 [-80,+21]  seen/expected 1.12 
+  t+ch/sh                      expected    116 seen   187  missing    -71 [-119,-27]  seen/expected 1.61 
+  k+e                          expected    606 seen   467  missing   +139 [+82,+208]  seen/expected 0.77 
+    k+one e                    expected    238 seen   208  missing    +30 [-3,+62]  seen/expected 0.87 
+    k+ee..                     expected    368 seen   260  missing   +108 [+62,+162]  seen/expected 0.71 
+    qok+e                      expected    236 seen   178  missing    +58 [+27,+97]  seen/expected 0.75 
+    ok+e                       expected    148 seen   106  missing    +42 [+10,+80]  seen/expected 0.71 
+    k+e at start               expected     69 seen    56  missing    +13 [-3,+28]  seen/expected 0.81 
+  t+e                          expected    222 seen   281  missing    -59 [-144,+19]  seen/expected 1.27 
+  k+a,o,other                  expected    722 seen   495  missing   +227 [+136,+349]  seen/expected 0.69 
+    qok+a,o,other              expected    229 seen   166  missing    +63 [+28,+106]  seen/expected 0.72 
+    ok+a,o,other               expected    186 seen    91  missing    +95 [+51,+161]  seen/expected 0.49 
+    k.. at start               expected     79 seen    61  missing    +18 [-0,+35]  seen/expected 0.77 
+    lk                         expected    169 seen   169  missing     +0 [-42,+47]  seen/expected 1.00 
+  t+a,o,other                  expected    366 seen   359  missing     +7 [-43,+68]  seen/expected 0.98 
+  cth, ckh                     expected    286 seen   153  missing   +133 [+91,+182]  seen/expected 0.54 
+  no tall, starts ch/sh        expected   1118 seen   892  missing   +226 [+95,+385]  seen/expected 0.80 
+  no tall, starts och/osh      expected      6 seen     4  missing     +2 [-2,+5]  seen/expected 0.71 
+  no tall, other ch/sh         expected    176 seen   119  missing    +57 [+29,+94]  seen/expected 0.68 
+  no tall, starts a            expected    302 seen   235  missing    +67 [+28,+113]  seen/expected 0.78 
+  no tall, starts o + a,l,r,d  expected    334 seen   235  missing    +99 [+50,+155]  seen/expected 0.70 
+  no tall, rest                expected    685 seen   536  missing   +149 [+99,+205]  seen/expected 0.78 
+  -- by scribe+style: seen/expected (expected)
+    1A 1400 p share 0.14 k+ch/sh 0.54 (74) | t+ch/sh 1.37 (55) | k+e 0.37 (111) | t+e 1.15 (26) | k+a,o,other 0.51 (134) | t+a,o,other 1.14 (78) | no tall, starts ch/sh 0.97 (366) | no tall, starts och/osh 1.08 (1) | no tall, starts a 0.67 (27) | no tall, starts o + a,l,r,d 0.97 (86) | no tall, rest 0.76 (288)
+    2B 1143 p share 0.19 k+ch/sh 1.88 (23) | t+ch/sh 1.21 (21) | k+e 0.85 (134) | t+e 0.99 (60) | k+a,o,other 0.64 (187) | t+a,o,other 0.69 (86) | no tall, starts ch/sh 0.79 (221) | no tall, starts och/osh 0.98 (1) | no tall, starts a 0.93 (58) | no tall, starts o + a,l,r,d 0.66 (103) | no tall, rest 0.87 (151)
+    3B 2449 p share 0.14 k+ch/sh 1.45 (74) | t+ch/sh 2.21 (39) | k+e 0.87 (355) | t+e 1.42 (134) | k+a,o,other 0.78 (387) | t+a,o,other 1.05 (195) | no tall, starts ch/sh 0.68 (522) | no tall, starts och/osh 0.54 (4) | no tall, starts a 0.76 (210) | no tall, starts o + a,l,r,d 0.58 (141) | no tall, rest 0.76 (240)
+  -- families: surplus of the p words, and what is missing among candidate plain words (missing beyond an even thinning)
+    pchedy   surplus   19 | drop p chedy 152/131 (-7 [-27,+11]) | k+ch kchedy 6/6 (-1 [-6,+2]) | t+ch tchedy 1/3 (-2 [-7,+1]) | k+e keedy 8/16 (-9 [-20,-2]) | k+ee keeedy 2/1 (+0 [-2,+3]) | k alone kedy 8/5 (+1 [-4,+7]) | t+e teedy 3/3 (-1 [-5,+3]) | t alone tedy 7/2 (+4 [+0,+7])
+    pchdy    surplus    8 | drop p chdy 29/32 (-9 [-21,+0]) | k+ch kchdy 2/7 (-5 [-11,-1]) | t+ch tchdy 2/3 (-1 [-5,+2]) | k+e kedy 8/5 (+1 [-4,+7]) | k+ee keedy 8/16 (-9 [-20,-2]) | k alone kdy 0/0 (+0 [+0,+0]) | t+e tedy 7/2 (+4 [+0,+7]) | t alone tdy 0/0 (+0 [+0,+0])
+    opchedy  surplus   43 | drop p ochedy 2/1 (+0 [-2,+2]) | k+ch okchedy 6/7 (-2 [-7,+2]) | t+ch otchedy 7/10 (-4 [-16,+5]) | k+e okeedy 18/17 (-2 [-10,+6]) | k+ee okeeedy 2/1 (+1 [-2,+3]) | k alone okedy 18/14 (+0 [-9,+10]) | t+e oteedy 18/14 (+1 [-9,+9]) | t alone otedy 26/26 (-5 [-17,+6])
+    opchey   surplus   22 | drop p ochey 1/1 (+0 [-2,+3]) | k+ch okchey 7/5 (+1 [-5,+7]) | t+ch otchey 5/9 (-5 [-12,+1]) | k+e okeey 36/22 (+7 [-6,+21]) | k+ee okeeey 6/1 (+4 [+1,+7]) | k alone okey 9/4 (+4 [-4,+8]) | t+e oteey 23/18 (+1 [-6,+8]) | t alone otey 6/10 (-5 [-15,+2])
+    opchdy   surplus   14 | drop p ochdy 0/0 (+0 [+0,+0]) | k+ch okchdy 2/6 (-4 [-9,-0]) | t+ch otchdy 4/8 (-5 [-10,-1]) | k+e okedy 18/14 (+0 [-9,+10]) | k+ee okeedy 18/17 (-2 [-10,+6]) | k alone okdy 0/0 (+0 [+0,+0]) | t+e otedy 26/26 (-5 [-17,+6]) | t alone otdy 0/1 (-1 [-3,+0])
+    pchor    surplus    6 | drop p chor 47/59 (-20 [-36,-7]) | k+ch kchor 2/1 (+1 [-1,+2]) | t+ch tchor 2/2 (-1 [-3,+1]) | k+e keor 1/0 (+1 [+0,+1]) | k+ee keeor 1/2 (-1 [-5,+1]) | k alone kor 4/3 (+0 [-3,+4]) | t+e teor 1/0 (+1 [+0,+1]) | t alone tor 2/2 (-1 [-4,+2])
+    opchor   surplus    5 | drop p ochor 1/0 (+0 [+0,+1]) | k+ch okchor 2/0 (+2 [+1,+2]) | t+ch otchor 1/4 (-3 [-7,+0]) | k+e okeor 2/3 (-1 [-5,+1]) | k+ee okeeor 2/2 (-1 [-3,+2]) | k alone okor 5/3 (+1 [-2,+4]) | t+e oteor 1/3 (-2 [-8,+2]) | t alone otor 4/8 (-5 [-12,+1])
+    opchol   surplus    7 | drop p ochol 0/0 (+0 [+0,+0]) | k+ch okchol 3/1 (+1 [-1,+3]) | t+ch otchol 3/7 (-4 [-10,+0]) | k+e okeol 13/5 (+5 [-2,+12]) | k+ee okeeol 2/1 (+1 [-1,+2]) | k alone okol 13/3 (+7 [+2,+12]) | t+e oteol 5/6 (-2 [-8,+3]) | t alone otol 10/13 (-5 [-11,+1])
+    opar     surplus    5 | drop p oar 0/2 (-2 [-5,+1]) | k okar 24/13 (+7 [-1,+15]) | t otar 27/17 (+5 [-2,+14]) | k+e okear 1/1 (-0 [-2,+1])
+    opaiin   surplus    7 | drop p oaiin 2/4 (-3 [-6,+0]) | k okaiin 47/18 (+21 [+4,+45]) | t otaiin 34/20 (+8 [-1,+19]) | k+e okeaiin 0/0 (+0 [+0,+1])
+    opal     surplus    7 | drop p oal 1/0 (+0 [+0,+1]) | k okal 24/13 (+7 [-1,+13]) | t otal 26/12 (+9 [-0,+20]) | k+e okeal 1/3 (-2 [-5,+1])
+    pol      surplus    5 | drop p ol 92/45 (+30 [+11,+50]) | k kol 6/4 (+1 [-3,+4]) | t tol 2/2 (-0 [-4,+2]) | k+e keol 3/2 (+1 [-4,+4])
+
+#### IT: 189 pages, 46 sheets; first-line inner words 5120, with p/f 802, with cph/cfh 142; p+ch 503, p+sh 36, p+other 263
+  what stands before p (p+ch/sh | p+other): {'x': 137, '^': 101, 'qo': 107, '^o': 177, 'o': 17} {'^': 39, 'qo': 43, 'x': 81, 'o': 20, '^o': 80}
+  k+ch/sh                      expected    185 seen   188  missing     -3 [-59,+37]  seen/expected 1.02 
+  t+ch/sh                      expected    122 seen   182  missing    -60 [-105,-17]  seen/expected 1.49 
+  k+e                          expected    632 seen   487  missing   +145 [+72,+228]  seen/expected 0.77 
+    k+one e                    expected    253 seen   216  missing    +37 [-6,+74]  seen/expected 0.86 
+    k+ee..                     expected    380 seen   272  missing   +108 [+56,+167]  seen/expected 0.72 
+    qok+e                      expected    249 seen   185  missing    +64 [+26,+110]  seen/expected 0.74 
+    ok+e                       expected    157 seen   105  missing    +52 [+18,+93]  seen/expected 0.67 
+    k+e at start               expected     61 seen    56  missing     +5 [-16,+25]  seen/expected 0.91 
+  t+e                          expected    231 seen   291  missing    -60 [-145,+18]  seen/expected 1.26 
+  k+a,o,other                  expected    742 seen   498  missing   +244 [+156,+359]  seen/expected 0.67 
+    qok+a,o,other              expected    235 seen   167  missing    +68 [+30,+114]  seen/expected 0.71 
+    ok+a,o,other               expected    195 seen    97  missing    +98 [+56,+161]  seen/expected 0.50 
+    k.. at start               expected     72 seen    60  missing    +12 [-11,+29]  seen/expected 0.84 
+    lk                         expected    183 seen   180  missing     +3 [-40,+49]  seen/expected 0.99 
+  t+a,o,other                  expected    376 seen   381  missing     -5 [-58,+57]  seen/expected 1.01 
+  cth, ckh                     expected    300 seen   173  missing   +127 [+83,+179]  seen/expected 0.58 
+  no tall, starts ch/sh        expected   1135 seen   901  missing   +234 [+102,+381]  seen/expected 0.79 
+  no tall, starts och/osh      expected      5 seen     8  missing     -3 [-6,+1]  seen/expected 1.46 
+  no tall, other ch/sh         expected    190 seen   129  missing    +61 [+31,+101]  seen/expected 0.68 
+  no tall, starts a            expected    288 seen   215  missing    +73 [+37,+117]  seen/expected 0.75 
+  no tall, starts o + a,l,r,d  expected    325 seen   235  missing    +90 [+45,+145]  seen/expected 0.72 
+  no tall, rest                expected    651 seen   519  missing   +132 [+96,+180]  seen/expected 0.80 
+  -- by scribe+style: seen/expected (expected)
+    1A 1428 p share 0.14 k+ch/sh 0.48 (78) | t+ch/sh 1.31 (58) | k+e 0.38 (118) | t+e 1.12 (28) | k+a,o,other 0.47 (137) | t+a,o,other 1.16 (80) | no tall, starts ch/sh 0.97 (375) | no tall, starts och/osh 3.12 (1) | no tall, starts a 0.57 (26) | no tall, starts o + a,l,r,d 1.00 (81) | no tall, rest 0.77 (280)
+    2B 1182 p share 0.19 k+ch/sh 1.57 (27) | t+ch/sh 1.01 (23) | k+e 0.80 (141) | t+e 1.12 (60) | k+a,o,other 0.63 (196) | t+a,o,other 0.76 (92) | no tall, starts ch/sh 0.79 (231) | no tall, starts och/osh 1.39 (1) | no tall, starts a 0.91 (53) | no tall, starts o + a,l,r,d 0.66 (106) | no tall, rest 0.86 (150)
+    3B 2444 p share 0.14 k+ch/sh 1.35 (79) | t+ch/sh 2.06 (40) | k+e 0.88 (366) | t+e 1.36 (140) | k+a,o,other 0.77 (393) | t+a,o,other 1.08 (196) | no tall, starts ch/sh 0.68 (518) | no tall, starts och/osh 1.22 (4) | no tall, starts a 0.74 (202) | no tall, starts o + a,l,r,d 0.62 (135) | no tall, rest 0.80 (213)
+  -- families: surplus of the p words, and what is missing among candidate plain words (missing beyond an even thinning)
+    pchedy   surplus   20 | drop p chedy 155/132 (-6 [-22,+11]) | k+ch kchedy 7/6 (-1 [-6,+4]) | t+ch tchedy 2/3 (-2 [-7,+2]) | k+e keedy 7/16 (-11 [-24,-3]) | k+ee keeedy 0/1 (-1 [-3,+0]) | k alone kedy 8/4 (+2 [-2,+7]) | t+e teedy 3/3 (-1 [-5,+3]) | t alone tedy 7/2 (+3 [+1,+7])
+    pchdy    surplus   10 | drop p chdy 30/34 (-10 [-23,-1]) | k+ch kchdy 2/7 (-5 [-11,-1]) | t+ch tchdy 2/2 (-1 [-4,+2]) | k+e kedy 8/4 (+2 [-2,+7]) | k+ee keedy 7/16 (-11 [-24,-3]) | k alone kdy 0/0 (+0 [+0,+0]) | t+e tedy 7/2 (+3 [+1,+7]) | t alone tdy 0/0 (+0 [+0,+0])
+    opchedy  surplus   45 | drop p ochedy 2/2 (-0 [-3,+2]) | k+ch okchedy 6/5 (-0 [-4,+4]) | t+ch otchedy 7/10 (-4 [-16,+5]) | k+e okeedy 19/16 (-0 [-6,+6]) | k+ee okeeedy 3/1 (+1 [-2,+4]) | k alone okedy 19/14 (+2 [-9,+14]) | t+e oteedy 19/15 (+0 [-11,+10]) | t alone otedy 27/28 (-6 [-18,+6])
+    opchey   surplus   22 | drop p ochey 1/2 (-1 [-4,+2]) | k+ch okchey 7/5 (+1 [-5,+6]) | t+ch otchey 6/8 (-3 [-8,+1]) | k+e okeey 37/22 (+8 [-5,+23]) | k+ee okeeey 7/1 (+5 [+1,+8]) | k alone okey 10/5 (+3 [-6,+9]) | t+e oteey 24/21 (-2 [-10,+7]) | t alone otey 6/10 (-5 [-15,+2])
+    opchdy   surplus   16 | drop p ochdy 0/0 (+0 [+0,+0]) | k+ch okchdy 2/6 (-4 [-9,-0]) | t+ch otchdy 4/7 (-4 [-8,+0]) | k+e okedy 19/14 (+2 [-9,+14]) | k+ee okeedy 19/16 (-0 [-6,+6]) | k alone okdy 0/0 (+0 [+0,+0]) | t+e otedy 27/28 (-6 [-18,+6]) | t alone otdy 0/1 (-1 [-3,+0])
+    pchor    surplus    6 | drop p chor 52/61 (-18 [-35,-5]) | k+ch kchor 3/0 (+2 [+1,+3]) | t+ch tchor 1/2 (-1 [-4,+1]) | k+e keor 2/0 (+2 [+1,+2]) | k+ee keeor 1/2 (-1 [-4,+1]) | k alone kor 4/3 (+0 [-4,+4]) | t+e teor 1/0 (+1 [+0,+1]) | t alone tor 2/2 (-1 [-4,+1])
+    pchol    surplus    5 | drop p chol 110/71 (+19 [-6,+43]) | k+ch kchol 4/4 (-1 [-4,+3]) | t+ch tchol 2/2 (-1 [-4,+1]) | k+e keol 3/2 (+1 [-4,+3]) | k+ee keeol 2/2 (-0 [-3,+2]) | k alone kol 7/5 (+0 [-5,+5]) | t+e teol 2/2 (+0 [-3,+2]) | t alone tol 3/2 (+0 [-3,+2])
+    opchor   surplus    6 | drop p ochor 1/0 (+0 [+0,+1]) | k+ch okchor 3/0 (+2 [+1,+3]) | t+ch otchor 2/4 (-3 [-6,+1]) | k+e okeor 3/2 (+1 [-3,+3]) | k+ee okeeor 2/2 (-0 [-3,+2]) | k alone okor 6/3 (+2 [-1,+5]) | t+e oteor 2/3 (-2 [-8,+2]) | t alone otor 5/10 (-6 [-14,-0])
+    opchol   surplus    7 | drop p ochol 0/0 (+0 [+0,+0]) | k+ch okchol 3/1 (+1 [-1,+3]) | t+ch otchol 3/7 (-4 [-10,+1]) | k+e okeol 13/5 (+6 [-1,+12]) | k+ee okeeol 4/1 (+2 [+0,+4]) | k alone okol 13/5 (+6 [-0,+11]) | t+e oteol 6/6 (-1 [-8,+4]) | t alone otol 11/16 (-7 [-15,+0])
+    opar     surplus    5 | drop p oar 1/2 (-1 [-4,+1]) | k okar 23/15 (+4 [-3,+11]) | t otar 25/17 (+4 [-3,+11]) | k+e okear 0/1 (-1 [-3,+0])
+    opaiin   surplus    8 | drop p oaiin 2/5 (-3 [-8,-0]) | k okaiin 48/17 (+22 [+7,+47]) | t otaiin 34/21 (+7 [-6,+20]) | k+e okeaiin 0/0 (+0 [+0,+1])
+    opal     surplus    7 | drop p oal 1/0 (+1 [+0,+1]) | k okal 23/13 (+6 [-0,+11]) | t otal 29/12 (+11 [+1,+25]) | k+e okeal 1/3 (-2 [-5,+1])
+    pol      surplus    5 | drop p ol 92/47 (+28 [+9,+49]) | k kol 7/5 (+0 [-5,+5]) | t tol 3/2 (+0 [-3,+2]) | k+e keol 3/2 (+1 [-4,+3])

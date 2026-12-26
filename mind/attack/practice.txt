@@ -1,0 +1,21 @@
+== heavy bits per sign on untouched words 1.92, on planted copies 1.94 
+heavy-taught, real pages: 10 words, 0 n  192 | nothing 2.14 other 2.07 shuffled 1.94 same 1.91 | same easier by 0.156 +-0.015 bits = 7.5% ; second half of passage 5.9%
+heavy-taught, real pages: 30 words, 0 n  171 | nothing 2.05 other 2.02 shuffled 1.98 same 1.98 | same easier by 0.045 +-0.006 bits = 2.2% ; second half of passage 1.9%
+heavy-taught, real pages: 10 words, 20 n  191 | nothing 2.14 other 2.04 shuffled 1.99 same 2.00 | same easier by 0.046 +-0.006 bits = 2.2% ; second half of passage 2.2%
+== light bits per sign on untouched words 1.94, on planted copies 2.05 
+light-taught, real pages: 10 words, 0 n  192 | nothing 2.16 other 2.09 shuffled 1.95 same 1.91 | same easier by 0.174 +-0.016 bits = 8.3% ; second half of passage 6.6%
+light-taught, real pages: 30 words, 0 n  171 | nothing 2.07 other 2.03 shuffled 2.00 same 1.99 | same easier by 0.044 +-0.008 bits = 2.2% ; second half of passage 2.0%
+light-taught, real pages: 10 words, 20 n  191 | nothing 2.16 other 2.06 shuffled 2.01 same 2.01 | same easier by 0.050 +-0.007 bits = 2.4% ; second half of passage 2.3%
+== Latin with a planted first-line habit
+   ('as is', 'first line') [0.841 0.91  0.932]
+   ('as is', 'first line plain') [0.905 0.811]
+   ('as is', 'first line word 5 on') [0.864]
+   ('as is', 'word no') [0.214 0.206 0.214]
+   ('as is', 'word no plain') [0.216 0.191]
+   ('as is', 'word no mean miss') [1.97 2.5 ]
+   ('= hidden', 'first line') [0.656 0.674 0.66 ]
+   ('= hidden', 'first line plain') [0.746 0.811]
+   ('= hidden', 'first line word 5 on') [0.698]
+   ('= hidden', 'word no') [0.214 0.214 0.221]
+   ('= hidden', 'word no plain') [0.224 0.191]
+   ('= hidden', 'word no mean miss') [1.878 2.5  ]

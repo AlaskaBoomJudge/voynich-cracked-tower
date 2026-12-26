@@ -1,0 +1,22 @@
+(a) front planted: true story 'whole front added', p+ch
+   n 475 wins whole front p/op/qop added | shortfall of the truth +86, of ke -787, of k -530 | look of the truth -7.9, ke -10.3
+   n 479 wins whole front p/op/qop added | shortfall of the truth +136, of ke -638, of k -656 | look of the truth -7.5, ke -10.1
+   n 468 wins whole front p/op/qop added | shortfall of the truth +133, of ke -766, of k -579 | look of the truth -8.4, ke -10.9
+   n 462 wins whole front p/op/qop added | shortfall of the truth +104, of ke -696, of k -758 | look of the truth -8.1, ke -10.6
+   n 466 wins whole front p/op/qop added | shortfall of the truth +109, of ke -676, of k -438 | look of the truth -8.1, ke -10.9
+(b, c) fakes
+  skribe_as_published: first-line inner words 6720, with p/f 16% (other lines 0.9%); p+ch/sh 591
+     missing as % of the new words: k words 71% | k+e 37% | t words 2% | no tall sign 15%
+     pch as ke known 78%     pch as k known 71%     pch as kch known 66%     pch as front dropped known 81%     pch as te known 66%
+  skribe_refitted: first-line inner words 6720, with p/f 14% (other lines 0.9%); p+ch/sh 491
+     missing as % of the new words: k words 73% | k+e 38% | t words -3% | no tall sign 19%
+     pch as ke known 79%     pch as k known 75%     pch as kch known 72%     pch as front dropped known 80%     pch as te known 70%
+  syllable_as_published: first-line inner words 6720, with p/f 6% (other lines 5.2%); p+ch/sh 199
+     missing as % of the new words: k words 31% | k+e 3% | t words 15% | no tall sign 55%
+     pch as ke known 73%     pch as k known 73%     pch as kch known 72%     pch as front dropped known 86%     pch as te known 67%
+  e3_published: first-line inner words 6720, with p/f 6% (other lines 5.0%); p+ch/sh 198
+     missing as % of the new words: k words -1% | k+e 4% | t words 8% | no tall sign 79%
+     pch as ke known 66%     pch as k known 66%     pch as kch known 61%     pch as front dropped known 78%     pch as te known 56%
+  BOOK: first-line inner words 5052, with p/f 18% (other lines 1.2%); p+ch/sh 533
+     missing as % of the new words: k words 37% | k+e 15% | t words -13% | no tall sign 62%
+     pch as ke known 77%     pch as k known 74%     pch as kch known 68%     pch as front dropped known 81%     pch as te known 68%

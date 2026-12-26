@@ -1,0 +1,8 @@
+all only cph>ckh: 92% | k 42% l 55% t 61% d 63% ch 71% e 73% r 73% s 76% cth 77% o 77% y 80% ckh 82% a 82% sh 84% q 85% i 88% m 89% n 90% c 91% h 91% g 92%
+   words without p/f only: 34%
+style A only cph>ckh: 92% | k 35% t 60% d 62% l 67% ch 73% r 75% cth 76% e 76% s 76% o 79% ckh 83% y 83% a 84% q 85% sh 86% i 88% m 88% h 90% n 90% c 91% g 92%
+   words without p/f only: 44%
+style B only cph>ckh: 94% | k 51% l 54% t 66% d 71% ch 76% e 76% r 77% o 80% s 80% y 82% a 83% sh 85% cth 85% ckh 86% q 87% i 91% n 91% m 92% c 93% h 93% g 94%
+   words without p/f only: 35%
+top {'k': 23.9, 'none': 39.9, 't': 17.5, 'p/f': 18.6} starts q 18.0%
+other {'k': 32.0, 'none': 50.5, 't': 16.2, 'p/f': 1.2} starts q 16.2%

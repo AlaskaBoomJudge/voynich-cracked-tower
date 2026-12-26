@@ -1,0 +1,30 @@
+
+#### ZL
+  after the sign, first-line inner words, all : p (n 814): ch/sh 66%, e 0.2% | t (n 839): ch/sh 22%, e 33.6% | k (n 1191): ch/sh 17%, e 40.1%
+  after the sign, first-line inner words, 1A : p (n 208): ch/sh 61%, e 0.0% | t (n 195): ch/sh 38%, e 15.4% | k (n 156): ch/sh 27%, e 28.2%
+  after the sign, first-line inner words, 2B : p (n 219): ch/sh 69%, e 0.5% | t (n 147): ch/sh 17%, e 40.1% | k (n 285): ch/sh 15%, e 39.6%
+  after the sign, first-line inner words, 3B : p (n 363): ch/sh 70%, e 0.3% | t (n 489): ch/sh 18%, e 39.1% | k (n 740): ch/sh 15%, e 42.6%
+  CLAIM 1, 2. p (all) put back as: k 64% t 59% nothing 58% l 47% d 24% r 23% s 13%
+     k minus nothing: +6.0 points [+0.2,+11.4]
+     k minus t: +4.5 points [+2.3,+7.2]
+     t minus nothing: +1.5 points [-3.1,+6.1]
+     real words on first lines known: t 76% k 79%
+  CLAIM 4. sign-pair difference left; share of p+ch words known. Words without p, f only: 35%
+     p+other put back as k throughout. Smallest difference: whole front p/op/qop added 28%, known 80% | ke [p+ch] 34%, known 76% | k [p+ch] 37%, known 74% | ch [p+ch] 39%, known 59% | p added before ch 39%, known 57% | kee [p+ch] 40%, known 65% | kch [p+ch] 42%, known 66% | lch [p+ch] 44%, known 50% | e [p+ch] 46%, known 47% | oke [p+ch] 47%, known 18% | t [p+ch] 48%, known 66% | te [p+ch] 49%, known 68%
+     most known: whole front p/op/qop added 80%, left 28% | ke [p+ch] 76%, left 34% | k [p+ch] 74%, left 37% | te [p+ch] 68%, left 49% | kch [p+ch] 66%, left 42% | t [p+ch] 66%, left 48% | kee [p+ch] 65%, left 40% | tch [p+ch] 62%, left 50%
+     chosen on half by known share: {'whole front p/op/qop added': 194, 'k [p+ch]': 3, 'ke [p+ch]': 3} judged on the other half 80%
+
+#### IT
+  after the sign, first-line inner words, all : p (n 826): ch/sh 67%, e 0.6% | t (n 865): ch/sh 21%, e 33.8% | k (n 1212): ch/sh 16%, e 41.0%
+  after the sign, first-line inner words, 1A : p (n 210): ch/sh 63%, e 0.5% | t (n 201): ch/sh 38%, e 15.4% | k (n 155): ch/sh 26%, e 31.0%
+  after the sign, first-line inner words, 2B : p (n 230): ch/sh 67%, e 1.3% | t (n 162): ch/sh 14%, e 41.4% | k (n 288): ch/sh 15%, e 39.6%
+  after the sign, first-line inner words, 3B : p (n 362): ch/sh 70%, e 0.3% | t (n 494): ch/sh 17%, e 38.9% | k (n 752): ch/sh 14%, e 43.6%
+  CLAIM 1, 2. p (all) put back as: k 63% t 60% nothing 58% l 48% d 24% r 24% s 16%
+     k minus nothing: +5.4 points [+0.4,+10.2]
+     k minus t: +3.6 points [+1.7,+5.8]
+     t minus nothing: +1.7 points [-2.4,+5.9]
+     real words on first lines known: t 77% k 80%
+  CLAIM 4. sign-pair difference left; share of p+ch words known. Words without p, f only: 35%
+     p+other put back as k throughout. Smallest difference: whole front p/op/qop added 27%, known 82% | ke [p+ch] 35%, known 77% | k [p+ch] 37%, known 73% | ch [p+ch] 38%, known 60% | p added before ch 38%, known 59% | kee [p+ch] 40%, known 67% | kch [p+ch] 41%, known 67% | lch [p+ch] 43%, known 51% | e [p+ch] 46%, known 48% | oke [p+ch] 47%, known 19% | t [p+ch] 48%, known 67% | ok [p+ch] 49%, known 18%
+     most known: whole front p/op/qop added 82%, left 27% | ke [p+ch] 77%, left 35% | k [p+ch] 73%, left 37% | te [p+ch] 69%, left 49% | kch [p+ch] 67%, left 41% | t [p+ch] 67%, left 48% | kee [p+ch] 67%, left 40% | tch [p+ch] 64%, left 49%
+     chosen on half by known share: {'whole front p/op/qop added': 197, 'ke [p+ch]': 2, 'k [p+ch]': 1} judged on the other half 82%

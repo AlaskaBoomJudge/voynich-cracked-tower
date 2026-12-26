@@ -1,0 +1,55 @@
+
+== LATIN planted letter: t -> p: p before ch/sh, 63 words, 82 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  tch [p+ch]                   rank  1  look  -7.14 |  -7.77  shortfall   +13.6 [-2,+29]  behind     0 [+0,+0]  sites    196, p words with no plain word left to come from 0  chosen on 20/20 halves
+  t [p+ch]                     rank  2  look -22.96 | -23.51  shortfall   +22.6 [+15,+31]  behind   988 [+583,+1511]  sites   2845, p words with no plain word left to come from 0  chosen on 0/20 halves
+  it [p+ch]                    rank  3  look -23.20 | -23.79  shortfall   +14.7 [+3,+27]  behind  1011 [+593,+1515]  sites    365, p words with no plain word left to come from 0  chosen on 0/20 halves
+  ti [p+ch]                    rank  4  look -23.59 | -24.43  shortfall   +13.6 [+3,+26]  behind  1036 [+609,+1587]  sites    468, p words with no plain word left to come from 2  chosen on 0/20 halves
+  te [p+ch]                    rank 22  look -27.39 | -27.95  shortfall   +19.5 [+12,+30]  behind  1270 [+764,+1928]  sites    382, p words with no plain word left to come from 0  chosen on 0/20 halves
+  p added before ch            rank 61  look -37.76 | -38.41  shortfall    +2.0 [-2,+7]  behind  1941 [+1169,+2981]  sites   1945, p words with no plain word left to come from 0  chosen on 0/20 halves
+  nothing (p, ch both added)   rank 12  look -24.70 | -25.28  shortfall    +2.0 [+1,+4]  behind  1118 [+670,+1705]  sites  36399, p words with no plain word left to come from 0  chosen on 0/20 halves
+     best three by shortfall: t [p+ch] +23 te [p+ch] +19 at [p+ch] +15 | by look: tch [p+ch] -7.14 t [p+ch] -22.96 it [p+ch] -23.20 | by strict look: tch [p+ch] -7.77 t [p+ch] -23.51 it [p+ch] -23.79 ach [p+ch] -24.14
+
+== LATIN planted letter: t -> p: p before anything else, 1068 words, 51 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  t                            rank  1  look -11.14 | -13.07  shortfall  +106.2 [+30,+180]  behind     0 [-0,+0]  sites   2648, p words with no plain word left to come from 0  chosen on 20/20 halves
+  st                           rank  2  look -25.94 | -25.98  shortfall  -296.4 [-441,-168]  behind 16203 [+11648,+21868]  sites    260, p words with no plain word left to come from 837  chosen on 0/20 halves
+  ti                           rank  3  look -26.26 | -27.08  shortfall  -440.1 [-586,-311]  behind 16690 [+11922,+22685]  sites    466, p words with no plain word left to come from 632  chosen on 0/20 halves
+  s                            rank  4  look -26.13 | -28.45  shortfall -1052.6 [-1402,-771]  behind 17171 [+12360,+23061]  sites   1942, p words with no plain word left to come from 69  chosen on 0/20 halves
+  nothing (p added)            rank  5  look -27.25 | -29.52  shortfall    +5.5 [-16,+27]  behind 17307 [+12449,+23405]  sites  34454, p words with no plain word left to come from 3  chosen on 0/20 halves
+  c                            rank  6  look -27.32 | -29.54  shortfall  -732.8 [-974,-538]  behind 18120 [+13189,+24274]  sites   1590, p words with no plain word left to come from 373  chosen on 0/20 halves
+     best three by shortfall: t +106 nothing (p added) +5 h -129 | by look: t -11.14 st -25.94 s -26.13 | by strict look: t -13.07 st -25.98 ti -27.08 s -28.45
+
+== LATIN planted pair: te -> pr, other t -> p: p before ch/sh, 180 words, 82 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  te [p+ch]                    rank  1  look -16.71 | -17.39  shortfall    -2.4 [-30,+26]  behind     0 [-0,+0]  sites    382, p words with no plain word left to come from 0  chosen on 20/20 halves
+  tu [p+ch]                    rank  2  look -25.63 | -26.36  shortfall    +6.9 [-25,+37]  behind  1596 [+1001,+2353]  sites    434, p words with no plain word left to come from 5  chosen on 0/20 halves
+  ti [p+ch]                    rank  3  look -26.43 | -27.18  shortfall   +19.5 [-9,+54]  behind  1728 [+1127,+2517]  sites    468, p words with no plain word left to come from 12  chosen on 0/20 halves
+  nothing (p, ch both added)   rank  4  look -30.03 | -30.68  shortfall    +6.2 [+2,+11]  behind  2389 [+1586,+3582]  sites  36399, p words with no plain word left to come from 0  chosen on 0/20 halves
+  tch [p+ch]                   rank  5  look -29.29 | -29.95  shortfall  -166.9 [-246,-92]  behind  2430 [+1424,+3632]  sites    196, p words with no plain word left to come from 4  chosen on 0/20 halves
+  p added before ch            rank 52  look -39.40 | -40.13  shortfall    +2.1 [-7,+12]  behind  4081 [+2787,+6027]  sites   1945, p words with no plain word left to come from 0  chosen on 0/20 halves
+     best three by shortfall: t [p+ch] +61 nt [p+ch] +32 ti [p+ch] +19 | by look: te [p+ch] -16.71 tu [p+ch] -25.63 ti [p+ch] -26.43 | by strict look: te [p+ch] -17.39 tu [p+ch] -26.36 ti [p+ch] -27.18 tch [p+ch] -29.95
+
+== LATIN planted pair: te -> pr, other t -> p: p before anything else, 907 words, 51 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  t                            rank  1  look -11.26 | -13.19  shortfall  +146.1 [+55,+233]  behind     0 [-0,+0]  sites   2648, p words with no plain word left to come from 1  chosen on 20/20 halves
+  st                           rank  2  look -25.44 | -25.64  shortfall  -324.5 [-465,-205]  behind 13329 [+9726,+17974]  sites    260, p words with no plain word left to come from 681  chosen on 0/20 halves
+  s                            rank  3  look -25.77 | -28.14  shortfall  -743.8 [-1005,-521]  behind 14052 [+10216,+19070]  sites   1942, p words with no plain word left to come from 57  chosen on 0/20 halves
+  ti                           rank  4  look -26.26 | -27.28  shortfall  -387.3 [-528,-270]  behind 14142 [+10283,+18917]  sites    466, p words with no plain word left to come from 483  chosen on 0/20 halves
+  nothing (p added)            rank  5  look -26.84 | -29.25  shortfall    +9.6 [-4,+26]  behind 14266 [+10460,+19081]  sites  34454, p words with no plain word left to come from 5  chosen on 0/20 halves
+  c                            rank  6  look -27.26 | -29.52  shortfall  -541.1 [-711,-404]  behind 15202 [+11191,+20308]  sites   1590, p words with no plain word left to come from 359  chosen on 0/20 halves
+     best three by shortfall: t +146 nothing (p added) +10 h -114 | by look: t -11.26 st -25.44 s -25.77 | by strict look: t -13.19 st -25.64 ti -27.28 s -28.14
+
+== LATIN planted mark: p added in front: p before ch/sh, 15 words, 82 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  r [p+ch]                     rank  1  look -12.70 | -16.69  shortfall    -2.9 [-7,+1]  behind     0 [-0,-0]  sites   1945, p words with no plain word left to come from 0  chosen on 20/20 halves
+  p added before ch            rank  2  look -12.70 | -16.69  shortfall    -2.9 [-7,+1]  behind     0 [-0,-0]  sites   1945, p words with no plain word left to come from 0  chosen on 0/20 halves
+  tch [p+ch]                   rank  3  look -23.02 | -27.79  shortfall   -20.8 [-47,-0]  behind   173 [+72,+284]  sites    196, p words with no plain word left to come from 0  chosen on 0/20 halves
+  gch [p+ch]                   rank  4  look -23.53 | -24.86  shortfall   -17.3 [-30,-4]  behind   177 [+77,+291]  sites     51, p words with no plain word left to come from 0  chosen on 0/20 halves
+  te [p+ch]                    rank 55  look -34.59 | -37.89  shortfall    +5.0 [-1,+11]  behind   320 [+137,+541]  sites    382, p words with no plain word left to come from 0  chosen on 0/20 halves
+  nothing (p, ch both added)   rank 13  look -26.84 | -29.59  shortfall    -0.0 [-0,+0]  behind   209 [+87,+346]  sites  36399, p words with no plain word left to come from 0  chosen on 0/20 halves
+     best three by shortfall: te [p+ch] +5 b [p+ch] +2 ich [p+ch] +2 | by look: r [p+ch] -12.70 p added before ch -12.70 tch [p+ch] -23.02 | by strict look: r [p+ch] -16.69 p added before ch -16.69 dch [p+ch] -24.36 gch [p+ch] -24.86
+
+== LATIN planted mark: p added in front: p before anything else, 885 words, 51 stories. look (one rate per setting | one rate for all), bits a p word; shortfall, bits in all [95% by sheets]; behind the best in total, bits [95%]; sites offered on first lines
+  nothing (p added)            rank  1  look -12.38 | -15.60  shortfall    -0.7 [-6,+5]  behind     0 [-0,+0]  sites  34454, p words with no plain word left to come from 0  chosen on 20/20 halves
+  in                           rank  2  look -29.08 | -28.73  shortfall  -181.3 [-276,-102]  behind 14956 [+10610,+20493]  sites    480, p words with no plain word left to come from 798  chosen on 0/20 halves
+  a                            rank  3  look -28.39 | -30.47  shortfall -1166.6 [-1494,-880]  behind 15327 [+11041,+20391]  sites   2671, p words with no plain word left to come from 418  chosen on 0/20 halves
+  al                           rank  4  look -29.72 | -28.62  shortfall  -306.3 [-412,-213]  behind 15646 [+11003,+21204]  sites    266, p words with no plain word left to come from 787  chosen on 0/20 halves
+  t                            rank 39  look -37.50 | -39.75  shortfall  -216.7 [-352,-116]  behind 22441 [+15719,+30472]  sites   2648, p words with no plain word left to come from 774  chosen on 0/20 halves
+  c                            rank 32  look -35.57 | -36.79  shortfall  -467.1 [-616,-346]  behind 20987 [+14651,+28904]  sites   1590, p words with no plain word left to come from 601  chosen on 0/20 halves
+     best three by shortfall: ia +1 on +0 nt -0 | by look: nothing (p added) -12.38 a -28.39 in -29.08 | by strict look: nothing (p added) -15.60 al -28.62 in -28.73 de -28.91

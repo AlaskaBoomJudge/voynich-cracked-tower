@@ -1,0 +1,17 @@
+signs, different words, words used once, repeated 3-word runs
+usual                  [  24 7205 4946  177]
+R1 twins               [  19 5829 3904  402]
+   random merges       60 [  19 6908 4699  184]  5-95% [[19, 6610, 4475, 177], [19, 7121, 4869, 198]]
+R2 + p is a fancy k    [  17 5432 3597  416]
+   random merges       60 [  17 6768 4580  190]  5-95% [[17, 6461, 4328, 179], [17, 6979, 4764, 200]]
+R3 + r is l            [  16 4947 3253  595]
+   random merges       60 [  16 6581 4434  198]  5-95% [[16, 6271, 4170, 181], [16, 6900, 4696, 219]]
+usual | pchedal shdy ytechypchy otey ?lshey qoteey qotal shedy yshdal dain okal daldy
+R1 twi | pchedal chdy ykechypchy okey ?lchey qokeey qokal chedy ychdal dain okal daldy
+R2 + p | kchedal chdy ykechykchy okey ?lchey qokeey qokal chedy ychdal dain okal daldy
+usual | dain shek chcphhdy daloky opchedy peshol chep ar otchy sal lkeey sar ain ok?? chedy
+R1 twi | dain chek chcphhdy daloky opchedy pechol chep ar okchy sal lkeey sar ain ok?? chedy
+R2 + p | dain chek chckhhdy daloky okchedy kechol chek ar okchy sal lkeey sar ain ok?? chedy
+usual | yshdain sheek cheoty eeokal chedy chckhy or orol okaiin eeal ot kar otar chal
+R1 twi | ychdain cheek cheoky eeokal chedy chckhy or orol okaiin eeal ok kar okar chal
+R2 + p | ychdain cheek cheoky eeokal chedy chckhy or orol okaiin eeal ok kar okar chal

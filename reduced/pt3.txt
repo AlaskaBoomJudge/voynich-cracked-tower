@@ -1,0 +1,16 @@
+first-line difference left (%), and share of p/f words that become a word known from lower lines of other sheets
+  k,t; ch stays              43%  words before ch: 67%  (n 577)
+  k,t; ch=ee                 42%  words before ch: 60%  (n 577)
+  k,t; ch=e                  37%  words before ch: 74%  (n 577)
+  k,t; ch=ee or e            40%  words before ch: 65%  (n 577)
+  k; ch=ee                   38%  words before ch: 64%  (n 577)
+  k; ch=e                    33%  words before ch: 77%  (n 577)
+  t; ch=ee                   63%  words before ch: 54%  (n 577)
+  t; ch=e                    58%  words before ch: 69%  (n 577)
+  k,t; ch=ee, sh stays       43%  words before ch: 59%  (n 577)
+  nothing; ch stays          44%  words before ch: 66%  (n 577)
+  k,t; ch=a                  56%  words before ch: 6%  (n 577)
+  k,t; ch=o                  61%  words before ch: 16%  (n 577)
+  k,t; ch=d                  67%  words before ch: 1%  (n 577)
+  ordinary words with tch, kch: {'C': 79, 'ee': 75, 'e': 83, 'a': 9, 'o': 20, 'd': 5} 1130
+shares on first lines v others: e [10.8, 11.8] ch [6.6, 6.5]

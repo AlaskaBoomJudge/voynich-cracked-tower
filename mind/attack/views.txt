@@ -1,0 +1,30 @@
+group 0 {'full s1': 1.887, 'full s2': 1.886, 'full s3': 1.877, 'full s6': 1.884, 'shut itself': 2.448, 'shut word': 2.165, 'trained word': 2.086, 'shut line': 2.033, 'trained line': 1.958}
+group 3 {'full s1': 1.809, 'full s3': 1.813, 'full s6': 1.808, 'shut itself': 2.413, 'shut word': 2.117, 'trained word': 2.032, 'shut line': 1.947, 'trained line': 1.896}
+group 5 {'full s1': 2.019, 'full s2': 2.019, 'full s3': 2.014, 'full s6': 2.103, 'shut itself': 2.635, 'shut word': 2.329, 'shut line': 2.162}
+
+earlier lines' worth per sign, groups [0, 3] (sign: uses, by shutters, by a model trained on lines only [95% over pages])
+  line end: 828.0, shutters +0.78, fair +0.87 [+0.64, +1.13], 19% of the whole gain
+  par. end: 178.0, shutters +0.48, fair +0.77 [+0.51, +1.00], 4% of the whole gain
+  m: 259.0, shutters +0.45, fair +0.31 [+0.02, +0.67], 2% of the whole gain
+  e: 5308.0, shutters +0.15, fair +0.28 [+0.19, +0.33], 38% of the whole gain
+  h: 68.0, shutters +0.26, fair +0.27 [-0.12, +0.62], 0% of the whole gain
+  f: 81.0, shutters -0.30, fair +0.26 [-0.01, +0.48], 1% of the whole gain
+  q: 1446.0, shutters +0.17, fair +0.20 [+0.05, +0.31], 7% of the whole gain
+  l: 2492.0, shutters +0.32, fair +0.18 [+0.08, +0.26], 12% of the whole gain
+  s: 490.0, shutters +0.30, fair +0.15 [+0.02, +0.28], 2% of the whole gain
+  r: 1534.0, shutters +0.14, fair +0.10 [+0.05, +0.16], 4% of the whole gain
+  d: 2886.0, shutters +0.24, fair +0.10 [+0.02, +0.17], 7% of the whole gain
+  k: 2574.0, shutters +0.17, fair +0.09 [+0.05, +0.13], 6% of the whole gain
+  cth: 217.0, shutters +0.48, fair +0.08 [-0.15, +0.30], 0% of the whole gain
+  sh: 944.0, shutters +0.17, fair +0.05 [-0.07, +0.16], 1% of the whole gain
+  n: 1553.0, shutters +0.06, fair +0.05 [-0.03, +0.15], 2% of the whole gain
+  a: 3353.0, shutters +0.24, fair +0.04 [-0.04, +0.11], 3% of the whole gain
+  o: 5433.0, shutters +0.12, fair +0.02 [-0.03, +0.09], 3% of the whole gain
+  i: 2895.0, shutters +0.08, fair +0.02 [-0.04, +0.07], 1% of the whole gain
+  ch: 2527.0, shutters -0.07, fair -0.02 [-0.09, +0.06], -1% of the whole gain
+  space: 7821.0, shutters +0.02, fair -0.03 [-0.05, -0.01], -6% of the whole gain
+  y: 4005.0, shutters +0.12, fair -0.04 [-0.08, +0.01], -4% of the whole gain
+  ckh: 209.0, shutters +0.41, fair -0.05 [-0.26, +0.18], -0% of the whole gain
+  t: 1211.0, shutters +0.12, fair -0.07 [-0.15, +0.01], -2% of the whole gain
+  p: 291.0, shutters -0.14, fair -0.08 [-0.25, +0.06], -1% of the whole gain
+  ?: 84.0, shutters -0.30, fair -0.34 [-0.85, +0.56], -1% of the whole gain
