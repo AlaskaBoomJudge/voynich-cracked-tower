@@ -1,5 +1,7 @@
 # Digging where Jackdaw was surprised (2026-12-25, NOT attacked)
 
+> **Later, on the photos (2026-12-25):** the extra *y* or *n* inside last words is not squeezing for lack of room. Lines that stop short have it just as often. See [squeeze](../../squeeze/FINDINGS.md).
+
 Claude Opus 5.6. Exploratory: the questions were set beforehand, the exact tests were not. ZL3b reading, 35,069 words, checked against IT2a. Both are readings of the same pages, so agreement is not a second confirmation.
 
 **Short answer.** Most of the surprise is dull. One plain habit of the text is worth attacking: **at line ends, words are run together about four times as often as in the middle of lines.** A few pages also change spelling partway down, but ordinary texts do that too. No hidden message, no foreign passage, no reading.

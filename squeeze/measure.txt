@@ -1,0 +1,38 @@
+blind X and named-sheet bad agree: 0.9633333333333334 only blind 0 only named 11
+places dropped {'a': (27, 145), 'd': (13, 183), 'd2': (8, 40), 'b': (6, 90), 'c': (6, 90)}
+e not touching 75409 median 0.17 mean 0.2
+group  n pages  median  mean [range over pages]  touching  10-90%
+a    118   70  0.25  0.25 [0.22 0.28]  0.02  0.08-0.38
+      after y 0.23 93 after n (np.float64(0.31), 25)
+d    170   87  0.25  0.28 [0.26 0.31]  0.02  0.12-0.42
+      after y 0.28 161 after n (np.float64(0.37), 9)
+d2    32   30  0.25  0.27 [0.22 0.35]  0.03  0.17-0.41
+      after y 0.27 32 after n None
+c     84   55  0.71  0.70 [0.64 0.77]  0.02  0.42-1.08
+      after y 0.71 58 after n (np.float64(0.7), 26)
+b     84   51  0.92  0.93 [0.87 0.98]  0.04  0.62-1.29
+      after y 0.92 59 after n (np.float64(0.96), 25)
+QUESTION 1: scale 0 = inside mid-line words, 1 = last spaces: -0.13 [-0.49 -0.01]
+  y only -0.11 [-0.21 -0.03]
+  same next sign held equal: scale, a-d, c-d [-0.09 -0.03  0.39] [[-0.21, -0.08, 0.32], [0.02, 0.01, 0.47]]
+  next signs {'a': [('d', 35), ('oth', 27), ('kt', 24), ('rs', 14), ('o', 11), ('ch', 7)], 'd': [('kt', 103), ('d', 26), ('oth', 16), ('ch', 13), ('o', 6), ('rs', 6)], 'c': [('oth', 24), ('o', 20), ('ch', 18), ('rs', 8), ('d', 8), ('kt', 6)]}
+eye a 91 tight 0.65 in between 0.34 space 0.01
+eye d 76 tight 0.82 in between 0.18 space 0.00
+eye c 50 tight 0.00 in between 0.30 space 0.70
+eye b 52 tight 0.00 in between 0.04 space 0.96
+eye: not tight, a minus d 0.17 [0.04 0.3 ]
+eye scale 0.12 [0.03 0.2 ]
+eye against code rank link 0.8
+  eye a after y not tight 0.32 73 after n 0.5 18
+     tail 1 sign not tight 0.29 24 code gap 0.25
+     tail 2+ signs not tight 0.37 67 code gap 0.25
+  eye d after y not tight 0.19 74 after n 0.0 2
+     tail 1 sign not tight 0.0 6 code gap 0.21
+     tail 2+ signs not tight 0.2 70 code gap 0.29
+a by page (3 or more): {'f111r': (4, np.float64(0.41)), 'f112r': (8, np.float64(0.32)), 'f103v': (4, np.float64(0.24)), 'f106v': (4, np.float64(0.27)), 'f76r': (4, np.float64(0.41)), 'f116r': (4, np.float64(0.19)), 'f58v': (3, np.float64(0.19)), 'f82v': (4, np.float64(0.2)), 'f80v': (3, np.float64(0.24))}
+other way of reading (glo, ghi in regap.py) glo -0.11 means {'a': np.float64(0.21), 'd': np.float64(0.24), 'c': np.float64(0.67), 'b': np.float64(0.89)}
+other way of reading (glo, ghi in regap.py) ghi -0.17 means {'a': np.float64(0.21), 'd': np.float64(0.27), 'c': np.float64(0.66), 'b': np.float64(0.86)}
+full-size photos only -0.14 88
+scribe 1 {'a': (33, np.float64(0.23)), 'd': (64, np.float64(0.24)), 'c': (21, np.float64(0.56)), 'b': (14, np.float64(0.83))}
+scribe 2 {'a': (36, np.float64(0.25)), 'd': (52, np.float64(0.31)), 'c': (26, np.float64(0.67)), 'b': (28, np.float64(0.93))}
+scribe 3 {'a': (45, np.float64(0.26)), 'd': (50, np.float64(0.32)), 'c': (34, np.float64(0.82)), 'b': (39, np.float64(0.96))}

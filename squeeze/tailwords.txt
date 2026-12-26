@@ -1,0 +1,34 @@
+== ZL line-end words with inner y/n 157 mid-line 222 ; true last words after y/n 2276
+  tail, line end   n 157  length 1..5+: [0.31, 0.41, 0.14, 0.08, 0.05]  free-standing word on 2+ other sheets' places 0.95; by length [np.float64(1.0), np.float64(1.0), np.float64(0.91), np.float64(0.62), np.float64(0.88)]; front part is a word 0.83; median uses elsewhere 132
+        [('dy', 26), ('d', 12), ('y', 10), ('s', 9), ('r', 6), ('al', 6), ('ty', 5), ('ky', 5), ('ol', 5), ('l', 5), ('o', 3), ('ly', 3), ('or', 3), ('tam', 2), ('ry', 2), ('dar', 2)]
+        first sign [('d', 0.27), ('o', 0.11), ('t', 0.09), ('l', 0.08), ('a', 0.08), ('k', 0.07), ('y', 0.06)] ends in m or g 0.108
+  tail, mid-line   n 222  length 1..5+: [0.09, 0.21, 0.25, 0.23, 0.21]  free-standing word on 2+ other sheets' places 0.90; by length [np.float64(1.0), np.float64(0.98), np.float64(0.95), np.float64(0.87), np.float64(0.76)]; front part is a word 0.92; median uses elsewhere 29
+        [('dy', 13), ('ty', 11), ('ky', 10), ('kaiin', 8), ('daiin', 7), ('d', 5), ('tchy', 5), ('key', 5), ('kain', 5), ('kedy', 5), ('kchy', 4), ('l', 4), ('r', 4), ('ol', 4), ('dar', 3), ('pchy', 3)]
+        first sign [('k', 0.32), ('t', 0.2), ('d', 0.14), ('o', 0.05), ('p', 0.04), ('sh', 0.04), ('ch', 0.04)] ends in m or g 0.018
+  true last words  n 2276  length 1..5+: [0.03, 0.11, 0.2, 0.21, 0.46]  free-standing word on 2+ other sheets' places 0.73; by length [np.float64(1.0), np.float64(0.92), np.float64(0.92), np.float64(0.8), np.float64(0.55)]; front part is a word 0.84; median uses elsewhere 15
+        [('daiin', 62), ('dy', 60), ('dam', 34), ('dal', 28), ('ol', 27), ('dar', 24), ('qoky', 22), ('oly', 21), ('am', 20), ('qokam', 18), ('s', 17), ('y', 17), ('ldy', 17), ('chedy', 17), ('al', 16), ('lchedy', 16)]
+        first sign [('o', 0.22), ('d', 0.17), ('ch', 0.13), ('q', 0.12), ('l', 0.08), ('s', 0.05), ('a', 0.04)] ends in m or g 0.167
+  true mid words   n 14517  length 1..5+: [0.02, 0.06, 0.15, 0.21, 0.55]  free-standing word on 2+ other sheets' places 0.85; by length [np.float64(0.99), np.float64(0.97), np.float64(0.96), np.float64(0.9), np.float64(0.78)]; front part is a word 0.84; median uses elsewhere 44
+        [('daiin', 284), ('qokeedy', 242), ('qokeey', 226), ('chedy', 224), ('ol', 214), ('qokain', 213), ('qokedy', 211), ('qokaiin', 183), ('shedy', 174), ('chey', 171), ('chol', 138), ('qokal', 133), ('shey', 123), ('or', 116), ('dar', 113), ('qokar', 112)]
+        first sign [('q', 0.24), ('o', 0.22), ('ch', 0.17), ('sh', 0.09), ('d', 0.07), ('l', 0.04), ('k', 0.03)] ends in m or g 0.007
+  both pieces words: cut after the inner y/n, line end 0.79, mid-line 0.84; cut elsewhere in the same words 0.09 and 0.13
+  mean log chance of the tails: under true last words -6.02, under true mid words -6.85, under mid-line tails -4.87
+  one-sign: tails [('d', 12), ('y', 10), ('s', 9), ('r', 6), ('l', 5), ('o', 3), ('m', 2), ('g', 1), ('S', 1)] ; last words after y/n [('s', 17), ('y', 17), ('d', 10), ('g', 5), ('m', 3), ('r', 3), ('?', 2), ('n', 1), ('l', 1)] of 2276
+  if all joined ends were missed spaces, one-sign last words would go from 0.026 to 0.044 of all; mid-line 0.024
+== IT2a line-end words with inner y/n 124 mid-line 219 ; true last words after y/n 2317
+  tail, line end   n 124  length 1..5+: [0.35, 0.43, 0.14, 0.06, 0.02]  free-standing word on 2+ other sheets' places 0.94; by length [np.float64(1.0), np.float64(0.96), np.float64(0.94), np.float64(0.43), np.float64(0.67)]; front part is a word 0.86; median uses elsewhere 48
+        [('dy', 24), ('d', 11), ('s', 8), ('y', 8), ('ty', 5), ('ky', 5), ('l', 5), ('r', 5), ('o', 3), ('or', 3), ('m', 3), ('al', 3), ('ds', 2), ('ol', 2), ('tam', 2), ('ly', 2)]
+        first sign [('d', 0.33), ('t', 0.12), ('k', 0.07), ('o', 0.07), ('l', 0.07), ('s', 0.06), ('y', 0.06)] ends in m or g 0.089
+  tail, mid-line   n 219  length 1..5+: [0.14, 0.22, 0.23, 0.22, 0.19]  free-standing word on 2+ other sheets' places 0.90; by length [np.float64(0.9), np.float64(0.98), np.float64(0.94), np.float64(0.9), np.float64(0.79)]; front part is a word 0.91; median uses elsewhere 28
+        [('dy', 16), ('ky', 12), ('ty', 9), ('kaiin', 9), ('d', 8), ('tchy', 6), ('r', 6), ('kchy', 6), ('daiin', 6), ('key', 5), ('l', 5), ('s', 4), ('kain', 4), ('keedy', 4), ('aiin', 3), ('pchy', 3)]
+        first sign [('k', 0.3), ('d', 0.18), ('t', 0.18), ('p', 0.05), ('l', 0.04), ('ch', 0.04), ('o', 0.04)] ends in m or g 0.018
+  true last words  n 2317  length 1..5+: [0.03, 0.11, 0.2, 0.21, 0.45]  free-standing word on 2+ other sheets' places 0.74; by length [np.float64(1.0), np.float64(0.95), np.float64(0.92), np.float64(0.82), np.float64(0.55)]; front part is a word 0.84; median uses elsewhere 16
+        [('daiin', 60), ('dy', 60), ('dam', 33), ('ol', 29), ('dal', 28), ('dar', 25), ('qoky', 22), ('oly', 21), ('al', 20), ('chedy', 19), ('am', 19), ('qokam', 18), ('s', 17), ('ldy', 17), ('y', 16), ('otam', 16)]
+        first sign [('o', 0.22), ('d', 0.16), ('ch', 0.13), ('q', 0.12), ('l', 0.08), ('s', 0.05), ('a', 0.04)] ends in m or g 0.17
+  true mid words   n 14365  length 1..5+: [0.01, 0.06, 0.16, 0.21, 0.56]  free-standing word on 2+ other sheets' places 0.85; by length [np.float64(0.99), np.float64(0.98), np.float64(0.96), np.float64(0.9), np.float64(0.78)]; front part is a word 0.84; median uses elsewhere 42
+        [('daiin', 291), ('qokeedy', 239), ('qokeey', 226), ('chedy', 224), ('qokain', 213), ('ol', 209), ('qokedy', 207), ('qokaiin', 181), ('chey', 171), ('shedy', 167), ('chol', 146), ('qokal', 130), ('shey', 125), ('dar', 112), ('qokar', 109), ('or', 108)]
+        first sign [('q', 0.24), ('o', 0.22), ('ch', 0.17), ('sh', 0.09), ('d', 0.07), ('l', 0.04), ('k', 0.03)] ends in m or g 0.007
+  both pieces words: cut after the inner y/n, line end 0.81, mid-line 0.84; cut elsewhere in the same words 0.10 and 0.13
+  mean log chance of the tails: under true last words -6.03, under true mid words -7.12, under mid-line tails -4.53
+  one-sign: tails [('d', 11), ('s', 8), ('y', 8), ('l', 5), ('r', 5), ('o', 3), ('m', 3), ('g', 1)] ; last words after y/n [('s', 17), ('y', 16), ('d', 12), ('m', 6), ('r', 5), ('g', 3), ('T', 1), ('n', 1), ('l', 1), ('S', 1), ('o', 1)] of 2317
+  if all joined ends were missed spaces, one-sign last words would go from 0.028 to 0.044 of all; mid-line 0.010

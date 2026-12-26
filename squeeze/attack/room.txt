@@ -1,0 +1,14 @@
+lines 2818
+reaches the edge (room under 1 sign)   lines 1461 last space against own middle -0.225 [-0.26, -0.19] | joined 60/912 = 6.6% [0.052, 0.081]
+1 to 4 signs of room                   lines  549 last space against own middle -0.179 [-0.206, -0.151] | joined 28/340 = 8.2% [0.055, 0.112]
+4 to 10                                lines  282 last space against own middle -0.090 [-0.14, -0.04] | joined 10/169 = 5.9% [0.031, 0.091]
+10 or more                             lines  526 last space against own middle -0.105 [-0.148, -0.061] | joined 21/320 = 6.6% [0.038, 0.101]
+10+, paragraph's last line             lines  383 last space against own middle -0.098 [-0.147, -0.057] | joined 14/230 = 6.1% [0.029, 0.094]
+difference in tightening, 10+ minus at the edge 0.12 [0.057, 0.175]
+difference in joined share -0.0 [-0.028, 0.032]
+ALL PLACES after y/n before the last 1-2 signs (joined, doubtful, clear), gap bins of 0.1 from 0
+   joined [16 21 34 11  3  1  0  1  3  0  0  0  1  0  1]
+   doubtful [ 7  2 10 14 11  5  4  1  1  0  0  1  0  0  0]
+   clear [ 6  7  9 11 16 47 16 22  9  2  4  3  1  3  2]
+   total [29 30 53 36 30 53 20 24 13  2  4  4  2  3  3]
+odd checked line-end gaps (touching or over .6): [('f84r', '34', 'aryly', np.float64(0.0)), ('f76r', '3', 'aiiny', np.float64(0.88)), ('f113v', '2', 'cheyor', np.float64(0.0)), ('f111r', '24', 'ainai?', np.float64(0.67)), ('f47r', '11', 'daiiny', np.float64(0.83)), ('f76v', '2', 'qoyky', np.float64(0.96))]

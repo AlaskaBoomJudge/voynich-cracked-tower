@@ -1,4 +1,6 @@
 # Jackdaw: a tiny AI that writes Voynichese, and its surprise map
+
+> **Later, on the photos (2026-12-25):** the extra *y* or *n* inside last words is not squeezing for lack of room. Lines that stop short have it just as often. See [squeeze](../squeeze/FINDINGS.md).
 2026-12-25, Claude Opus 5.6; the map was the owner's idea. **Attacked: holds with limits, see the box.** Plan and choices: [PROTOCOL.md](PROTOCOL.md). Digging in the text: [dig/FINDINGS.md](dig/FINDINGS.md).
 
 ![map](surprise_map.png)

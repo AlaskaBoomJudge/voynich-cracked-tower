@@ -1,0 +1,74 @@
+lines used 964 pages 132 of 3549
+ALL spaces, doubtful ones included by spaces from the right end
+   0  n   662 mean gap 0.70  against the line's middle -0.195 [-0.216 -0.173]
+   1  n   658 mean gap 0.82  against the line's middle -0.070 [-0.093 -0.047]
+   2  n   648 mean gap 0.89  against the line's middle -0.002 [-0.018 +0.015]
+   3  n   642 mean gap 0.88  against the line's middle -0.016 [-0.033 +0.001]
+   4  n   644 mean gap 0.91  against the line's middle +0.015 [-0.003 +0.031]
+   5  n   648 mean gap 0.89  against the line's middle +0.002 [-0.017 +0.020]
+   6  n   581 mean gap 0.88  against the line's middle -0.019 [-0.039 +0.000]
+   7+ n  1215 mean gap 0.86  against the line's middle -0.020 [-0.037 -0.003]
+ALL spaces by spaces from the left end
+   0  n   518 mean gap 0.82  against the line's middle -0.068 [-0.097 -0.034]
+   1  n   652 mean gap 0.89  against the line's middle -0.001 [-0.019 +0.017]
+   2  n   657 mean gap 0.90  against the line's middle +0.006 [-0.012 +0.024]
+   3  n   649 mean gap 0.89  against the line's middle +0.002 [-0.019 +0.025]
+   4  n   647 mean gap 0.89  against the line's middle +0.001 [-0.019 +0.017]
+   5  n   645 mean gap 0.89  against the line's middle -0.009 [-0.031 +0.011]
+   6  n   595 mean gap 0.86  against the line's middle -0.034 [-0.053 -0.017]
+   7+ n  1335 mean gap 0.76  against the line's middle -0.115 [-0.135 -0.100]
+clear spaces only by spaces from the right end
+   0  n   580 mean gap 0.72  against the line's middle -0.189 [-0.211 -0.165]
+   1  n   596 mean gap 0.84  against the line's middle -0.066 [-0.088 -0.043]
+   2  n   595 mean gap 0.91  against the line's middle -0.003 [-0.021 +0.014]
+   3  n   588 mean gap 0.90  against the line's middle -0.005 [-0.021 +0.012]
+   4  n   603 mean gap 0.92  against the line's middle +0.009 [-0.010 +0.028]
+   5  n   601 mean gap 0.91  against the line's middle +0.004 [-0.012 +0.024]
+   6  n   552 mean gap 0.89  against the line's middle -0.018 [-0.039 +0.001]
+   7+ n  1148 mean gap 0.88  against the line's middle -0.017 [-0.034 -0.001]
+scribe 3, all spaces by spaces from the right end
+   0  n   276 mean gap 0.73  against the line's middle -0.193 [-0.242 -0.149]
+   1  n   272 mean gap 0.85  against the line's middle -0.075 [-0.117 -0.042]
+   2  n   266 mean gap 0.92  against the line's middle +0.001 [-0.027 +0.028]
+   3  n   261 mean gap 0.90  against the line's middle -0.021 [-0.052 +0.009]
+   4  n   264 mean gap 0.93  against the line's middle +0.013 [-0.020 +0.043]
+   5  n   269 mean gap 0.92  against the line's middle +0.003 [-0.024 +0.034]
+   6  n   254 mean gap 0.93  against the line's middle +0.005 [-0.020 +0.030]
+   7+ n   561 mean gap 0.88  against the line's middle -0.022 [-0.050 -0.000]
+scribe 2, all spaces by spaces from the right end
+   0  n   264 mean gap 0.70  against the line's middle -0.196 [-0.223 -0.168]
+   1  n   263 mean gap 0.83  against the line's middle -0.066 [-0.105 -0.028]
+   2  n   259 mean gap 0.90  against the line's middle +0.002 [-0.018 +0.027]
+   3  n   258 mean gap 0.88  against the line's middle -0.020 [-0.045 +0.005]
+   4  n   259 mean gap 0.92  against the line's middle +0.017 [-0.011 +0.042]
+   5  n   259 mean gap 0.90  against the line's middle +0.002 [-0.024 +0.031]
+   6  n   231 mean gap 0.86  against the line's middle -0.027 [-0.058 +0.000]
+   7+ n   501 mean gap 0.84  against the line's middle -0.018 [-0.046 +0.013]
+scribe 1, all spaces by spaces from the right end
+   0  n    83 mean gap 0.60  against the line's middle -0.178 [-0.226 -0.120]
+   1  n    84 mean gap 0.72  against the line's middle -0.053 [-0.128 +0.013]
+   2  n    85 mean gap 0.77  against the line's middle -0.008 [-0.049 +0.044]
+   3  n    85 mean gap 0.78  against the line's middle -0.005 [-0.053 +0.052]
+   4  n    84 mean gap 0.79  against the line's middle +0.010 [-0.034 +0.048]
+   5  n    83 mean gap 0.78  against the line's middle +0.006 [-0.050 +0.055]
+   6  n    62 mean gap 0.73  against the line's middle -0.048 [-0.106 +0.007]
+   7+ n    69 mean gap 0.76  against the line's middle -0.013 [-0.097 +0.051]
+same two signs either side: gap against mid-line average {0: (np.float64(-0.185), 697), 1: (np.float64(-0.06), 712), 2: (np.float64(0.001), 714), 3: (np.float64(-0.013), 689), 4: (np.float64(0.013), 642), 5: (np.float64(-0.0), 1825)}
+inside words, same two signs: first word 0.023 [0.013 0.032] 2800
+inside words, same two signs: middle -0.0 [-0.005  0.006] 18520
+inside words, same two signs: word before 0.002 [-0.003  0.007] 3295
+inside words, same two signs: last word 0.004 [-0.003  0.01 ] 2941
+after y/n: joined share, middle 0.0136 last 0.0451 3846
+gap size | middle: places, joined % | last: places, joined %
+  0.00-0.12 |    26   7.7 |   12  33.3
+  0.12-0.20 |    15  46.7 |    8  37.5
+  0.20-0.30 |    51  33.3 |   32  46.9
+  0.30-0.40 |    60  20.0 |   22   9.1
+  0.40-0.50 |    80   5.0 |   50   4.0
+  0.50-0.60 |   240   0.4 |   81   0.0
+  0.60-0.80 |   748   0.1 |  191   0.0
+  0.80-9.00 |  2027   0.0 |  203   0.5
+joined per 100 places: middle 1.36, last expected from gap size alone 3.81, last seen 4.51  ranges [[0.94, 1.79], [2.54, 4.96], [2.58, 6.67]]
+part of the excess that gap size alone gives 0.78 [0.4  1.99]
+excess: seen x3.3, from gap size x2.8
+written spaces after y/n: middle mean 0.90, last 0.73, ratio 0.81 share under 0.3: 0.021 0.052

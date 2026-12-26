@@ -1,0 +1,11 @@
+seen joined after y/n: middle 1.59%, end 6.6% (same lines)
+normal     expected below 0.35: middle 3.2% [2.5 4. ], end 18.2% [12.2 26. ]; mean size of those 0.25, 0.22
+gamma      expected below 0.35: middle 0.3% [0.2 0.4], end 3.3% [2.3 5.1]; mean size of those 0.31, 0.30
+lognormal  expected below 0.35: middle 0.1% [0.  0.1], end 1.2% [0.8 1.8]; mean size of those 0.33, 0.32
+checked places, share below .35 / .45: {'a': (118, np.float64(0.89), np.float64(0.94)), 'd': (170, np.float64(0.74), np.float64(0.91)), 'd2': (32, np.float64(0.84), np.float64(0.94)), 'c': (84, np.float64(0.07), np.float64(0.13)), 'b': (84, np.float64(0.04), np.float64(0.04))}
+length of the piece | middle: joined seen %, expected | end: joined seen %, expected (normal, gamma)
+   1 [(5.7, 21, [np.float64(20.3), np.float64(3.9)], 378), (45.4, 49, [np.float64(100.0), np.float64(93.9)], 56)]
+   2 [(4.9, 47, [np.float64(16.4), np.float64(3.0)], 1040), (20.8, 65, [np.float64(20.6), np.float64(5.5)], 252)]
+   3 [(2.4, 56, [np.float64(8.4), np.float64(1.0)], 2076), (4.7, 22, [np.float64(33.7), np.float64(8.0)], 511)]
+   4 [(1.7, 52, [np.float64(5.8), np.float64(0.8)], 2836), (2.7, 13, [np.float64(17.9), np.float64(3.5)], 564)]
+   5 [(0.6, 46, [np.float64(3.2), np.float64(0.3)], 6175), (0.8, 8, [np.float64(12.5), np.float64(1.8)], 1130)]

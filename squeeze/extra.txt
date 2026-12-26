@@ -1,0 +1,10 @@
+eye, not tight, a minus d, same kind of next sign: 0.08 [-0.06  0.22]
+a IT2a has a space: 30 no space: 85 unclear 3 mean gap [np.float64(0.33), np.float64(0.22)]
+d IT2a has a space: 26 no space: 138 unclear 6 mean gap [np.float64(0.39), np.float64(0.27)]
+c IT2a has a space: 81 no space: 0 unclear 3 mean gap [np.float64(0.71), None]
+b IT2a has a space: 82 no space: 0 unclear 2 mean gap [np.float64(0.93), None]
+doubtful spaces after y/n, middle 243 median 0.42 mean 0.45 10-90% [0.25 0.62]
+doubtful, last 157 median 0.38 mean 0.37 10-90% [0.11 0.54]
+pages with checked a 70 sheets 39
+same page: a minus d 51 -0.088 a below d on 36 ; a minus c 31 -0.5 a below c on 29
+page means of a [0.   0.12 0.22 0.34 0.96]

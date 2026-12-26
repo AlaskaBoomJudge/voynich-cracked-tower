@@ -1,0 +1,19 @@
+places 10762 pages 167 lines 3034 Counter({(False, False): 9054, (True, False): 1500, (False, True): 145, (True, True): 63})
+joined mid-line                            1.58% [1.30 1.90]
+joined at the end, seen                    4.03% [2.99 5.17]
+expected from shrinking: fixed amount      4.37% [3.32 5.22]
+by a factor                                2.97% [2.30 3.55]
+mean and spread matched                    3.85% [2.99 4.89]
+  part of the excess explained 1.14 [0.62 2.23]
+  part of the excess explained 0.57 [0.31 1.15]
+  part of the excess explained 0.93 [0.51 1.95]
+text-wide shares in the same lines without any placing filter: {False: np.float64(1.59), True: np.float64(6.6)}
+chance of joining by gap {np.float64(0.0): np.float64(0.35), np.float64(0.1): np.float64(0.35), np.float64(0.2): np.float64(0.29), np.float64(0.3): np.float64(0.17), np.float64(0.4): np.float64(0.04), np.float64(0.5): np.float64(0.0), np.float64(0.6): np.float64(0.0), np.float64(0.8): np.float64(0.0)}
+gap sizes, share of places: bins [0.  0.1 0.2 0.3 0.4 0.5 0.6 0.8]
+   middle joined 145 [ 7 27 56 36 11  3  2  3]
+   middle space  9054 [ 148   50  137  170  270  687 2062 5530]
+   last joined 63 [ 6 13 31  9  2  1  0  1]
+   last space  1500 [ 50  22  47  71 129 223 465 493]
+space before a word of 1,2,3,4,5+ signs (all left signs): mean gap, n, share doubtful
+   middle [(np.float64(0.76), 378, np.float64(0.15)), (np.float64(0.79), 1040, np.float64(0.1)), (np.float64(0.82), 2076, np.float64(0.05)), (np.float64(0.86), 2836, np.float64(0.07)), (np.float64(0.9), 6175, np.float64(0.03))]
+   last [(np.float64(0.56), 56, np.float64(0.21)), (np.float64(0.55), 252, np.float64(0.22)), (np.float64(0.6), 511, np.float64(0.13)), (np.float64(0.67), 564, np.float64(0.1)), (np.float64(0.76), 1130, np.float64(0.05))]

@@ -139,11 +139,12 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** found after a stricter search came back empty. Much of the long first word is the added tall sign. The *sh* habit fails on half of the plant pages.
 - **Files:** [battle/round2](battle/round2/FINDINGS.md)
 
-### A20. Words look run together at line ends
+### A20. Extra y or n inside the last word of a line, and not for lack of room
 - **Evidence:** a *y* or *n* inside the last word of a line: ZL 155 against 38 expected from middle words of the same length, IT2a 124 against 32. Seen with scribes 1, 2 and 3. After *y* or *n*, ZL doubts the space before a one-sign last word in 34% of cases (mid-line 6%).
 - **Use:** split or drop last words before counting rare words or word shapes. About a fifth of the odd line-end words come from this.
-- **Limits:** counted in transcriptions, not measured on photographs. Signs added on purpose are not excluded.
-- **Files:** [tinyai](tinyai/FINDINGS.md), [tinyai/dig](tinyai/dig/FINDINGS.md)
+- **On the photos (attacked):** the gap after that *y* or *n* is about a quarter of a sign, as inside words, so no normal space was overlooked. The joined endings are as common in lines with ten or more signs of room left (6.6%) as in full lines (6.6%). A line-ending habit fits better than squeezing.
+- **Limits:** one- or two-sign endings; short words written close or signs added on purpose cannot be told apart. A modest edge effect (3 points) is not excluded.
+- **Files:** [tinyai](tinyai/FINDINGS.md), [tinyai/dig](tinyai/dig/FINDINGS.md), [squeeze](squeeze/FINDINGS.md)
 
 ## B. Leads that nobody has attacked yet
 
