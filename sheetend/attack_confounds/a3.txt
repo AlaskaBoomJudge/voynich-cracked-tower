@@ -1,0 +1,29 @@
+== 11 page fullness and the rate
+S [('f103r', np.float64(0.43), 54, 18, 0.14), ('f103v', np.float64(0.48), 46, 13, 0.15), ('f104r', np.float64(0.79), 45, 13, 0.18), ('f104v', np.float64(0.72), 44, 13, 0.17), ('f105r', np.float64(0.98), 37, 10, 0.12), ('f105v', np.float64(0.95), 38, 10, 0.22), ('f106r', np.float64(0.73), 47, 15, 0.19), ('f106v', np.float64(0.76), 47, 15, 0.2), ('f107r', np.float64(0.74), 51, 14, 0.24), ('f107v', np.float64(0.66), 49, 15, 0.27), ('f108r', np.float64(0.63), 50, 14, 0.12), ('f108v', np.float64(0.57), 53, 7, 0.16), ('f111r', np.float64(0.48), 54, 6, 0.15), ('f111v', np.float64(0.26), 51, 8, 0.26), ('f112r', np.float64(0.62), 45, 11, 0.12), ('f112v', np.float64(0.64), 47, 13, 0.21), ('f113r', np.float64(0.79), 51, 16, 0.18), ('f113v', np.float64(0.8), 49, 15, 0.2), ('f114r', np.float64(0.79), 45, 13, 0.24), ('f114v', np.float64(0.76), 41, 12, 0.24), ('f115r', np.float64(0.64), 45, 13, 0.13), ('f115v', np.float64(0.48), 45, 13, 0.15), ('f116r', np.float64(0.21), 50, 8, 0.2)]
+  S rate v lines: rank corr -0.47 p both ways 0.0302
+  S rate v words: rank corr -0.45 p both ways 0.0362
+  S rate v wpl: rank corr -0.04 p both ways 0.8410
+  S rate v paras: rank corr +0.30 p both ways 0.1716
+  S rate v lpp: rank corr -0.35 p both ways 0.1014
+  S rate v ainshare: rank corr +0.25 p both ways 0.2545
+M [('f75r', np.float64(0.08), 53, 4, 0.11), ('f75v', np.float64(0.2), 37, 5, 0.11), ('f76v', np.float64(0.81), 41, 6, 0.11), ('f77r', np.float64(0.73), 40, 3, 0.18), ('f77v', np.float64(0.68), 37, 3, 0.12), ('f78r', np.float64(0.43), 41, 2, 0.15), ('f78v', np.float64(0.39), 32, 2, 0.08), ('f79r', np.float64(0.38), 44, 8, 0.12), ('f79v', np.float64(0.23), 42, 7, 0.16), ('f80r', np.float64(0.27), 43, 5, 0.18), ('f80v', np.float64(0.34), 44, 8, 0.17), ('f81r', np.float64(0.35), 31, 2, 0.08), ('f81v', np.float64(0.58), 27, 2, 0.12), ('f82r', np.float64(0.79), 32, 3, 0.14), ('f82v', np.float64(0.37), 34, 6, 0.14), ('f83r', np.float64(0.68), 51, 7, 0.12), ('f83v', np.float64(0.65), 31, 3, 0.12), ('f84r', np.float64(0.56), 34, 6, 0.08), ('f84v', np.float64(0.56), 51, 4, 0.09)]
+  M rate v lines: rank corr -0.24 p both ways 0.3163
+  M rate v words: rank corr -0.32 p both ways 0.1664
+  M rate v wpl: rank corr -0.01 p both ways 0.9788
+  M rate v paras: rank corr -0.25 p both ways 0.2949
+  M rate v lpp: rank corr +0.15 p both ways 0.5295
+  M rate v ainshare: rank corr -0.07 p both ways 0.7948
+  P rate v lines: rank corr -0.03 p both ways 0.8852
+  P rate v words: rank corr -0.25 p both ways 0.2959
+  P rate v wpl: rank corr -0.06 p both ways 0.8036
+  P rate v paras: rank corr -0.14 p both ways 0.5653
+  P rate v lpp: rank corr -0.06 p both ways 0.8058
+  P rate v ainshare: rank corr -0.32 p both ways 0.1734
+minus lines                                    n 3126 line +0.154 page +0.136 leaf +0.056 sheet +0.035 facing +0.077 nextleaf_notfacing +0.024 | sheet p 0.1777 z 1.00 | share 0.26
+minus words                                    n 3126 line +0.138 page +0.110 leaf +0.037 sheet +0.022 facing +0.063 nextleaf_notfacing +0.003 | sheet p 0.2355 z 0.78 | share 0.19
+minus wpl                                      n 3126 line +0.187 page +0.156 leaf +0.088 sheet +0.069 facing +0.089 nextleaf_notfacing +0.026 | sheet p 0.0662 z 1.56 | share 0.44
+minus paras                                    n 3126 line +0.174 page +0.141 leaf +0.075 sheet +0.076 facing +0.051 nextleaf_notfacing +0.022 | sheet p 0.0143 z 2.01 | share 0.54
+minus lpp                                      n 3126 line +0.154 page +0.120 leaf +0.037 sheet +0.055 facing +0.050 nextleaf_notfacing +0.015 | sheet p 0.0161 z 2.07 | share 0.46
+minus ainshare                                 n 3126 line +0.218 page +0.203 leaf +0.129 sheet +0.107 facing +0.098 nextleaf_notfacing +0.046 | sheet p 0.0467 z 1.80 | share 0.53
+stars minus lines                              n 2002 line +0.176 page +0.133 leaf +0.049 sheet +0.029 facing +0.076 nextleaf_notfacing +0.024 | sheet p 0.2660 z 0.71 | share 0.22
+stars minus lines per paragraph                n 2002 line +0.172 page +0.109 leaf +0.020 sheet +0.049 facing +0.040 nextleaf_notfacing +0.016 | sheet p 0.0420 z 1.70 | share 0.45

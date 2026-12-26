@@ -1,0 +1,70 @@
+== 1 rebuild
+three B groups                                 n 3126 line +0.219 page +0.204 leaf +0.130 sheet +0.108 facing +0.096 nextleaf_notfacing +0.048 | sheet p 0.0447 z 1.82 | share 0.53
+P                                              n  329 line -0.059 page +0.021 leaf +0.021 sheet +0.014 facing -0.042 nextleaf_notfacing +0.016 | sheet p 0.2899 z 0.68 | share 0.68
+M                                              n  795 line +0.209 page +0.203 leaf +0.145 sheet +0.109 facing +0.142 nextleaf_notfacing +0.011 | sheet p 0.1344 z 1.27 | share 0.54
+S                                              n 2002 line +0.254 page +0.210 leaf +0.131 sheet +0.111 facing +0.091 nextleaf_notfacing +0.054 | sheet p 0.0793 z 1.58 | share 0.53
+M+S only                                       n 2797 line +0.245 page +0.209 leaf +0.133 sheet +0.110 facing +0.098 nextleaf_notfacing +0.048 | sheet p 0.0450 z 1.82 | share 0.53
+with f76r in bathing                           n 3208 line +0.214 page +0.199 leaf +0.120 sheet +0.102 facing +0.098 nextleaf_notfacing +0.045 | sheet p 0.0497 z 1.77 | share 0.51
+ M with f76r                                   n  877 line +0.182 page +0.172 leaf +0.086 sheet +0.074 facing +0.142 nextleaf_notfacing +0.004 | sheet p 0.1704 z 1.15 | share 0.43
+== 2 who writes -aiin? rate by place, stars / bathing / plants
+place in line
+   S 0first:0.64(262) 1second:0.66(183) 5mid:0.63(1204) 8next to last:0.69(232) 9last:0.53(121)
+   M 0first:0.50(108) 1second:0.47(75) 5mid:0.43(460) 8next to last:0.50(101) 9last:0.57(51)
+   P 0first:0.82(51) 1second:0.83(30) 5mid:0.82(160) 8next to last:0.86(51) 9last:0.62(37)
+line of paragraph
+   S first:0.69(411) last:0.63(421) mid:0.62(1170)
+   M first:0.50(56) last:0.44(71) mid:0.46(668)
+   P first:0.70(46) last:0.87(39) mid:0.82(244)
+words in line
+   S 12:0.60(620) 15:0.38(34) 3:0.62(80) 6:0.67(233) 9:0.66(1034)
+   M 12:0.38(74) 3:0.44(43) 6:0.47(256) 9:0.48(420)
+   P 12:0.84(85) 3:0.89(35) 6:0.76(37) 9:0.79(172)
+line width / page's 90% width
+   S 0.2:0.89(9) 0.4:0.60(94) 0.6:0.65(205) 0.8:0.64(666) 1.0:0.63(1026)
+   M 0.4:0.45(29) 0.6:0.39(120) 0.8:0.53(299) 1.0:0.43(337)
+   P 0.4:0.88(26) 0.6:0.79(29) 0.8:0.80(90) 1.0:0.80(183)
+last word: line width
+   S 0.4:0.67(24) 0.6:0.54(24) 0.8:0.43(35) 1.0:0.51(35) other:0.64(1881)
+   M 0.8:0.54(24) 1.0:0.62(16) other:0.45(744)
+   P 0.8:0.62(8) 1.0:0.55(20) other:0.83(292)
+stem
+   S :0.79(261) Ced:0.62(34) d:0.71(169) k:0.64(56) lk:0.58(67) od:0.71(24) ok:0.59(165) ol:0.76(17) olk:0.72(18) or:0.62(16) ot:0.60(129) qod:0.72(25) qok:0.55(220) qot:0.54(74) r:0.73(56) s:0.59(59) t:0.74(23) yk:0.80(10) ~rest:0.59(579)
+   M :0.70(50) d:0.67(121) k:0.33(21) lk:0.56(9) ok:0.44(68) ol:0.62(8) olk:0.21(33) ot:0.35(34) qok:0.34(241) qot:0.39(33) r:0.75(16) s:0.59(51) ~rest:0.41(87)
+   P :0.85(71) d:0.90(60) k:0.78(9) ok:0.76(33) qok:0.80(15) s:1.00(10) yk:0.64(11) ~rest:0.78(87)
+== 3 take each confound out
+minus position                                 n 3126 line +0.218 page +0.204 leaf +0.129 sheet +0.107 facing +0.097 nextleaf_notfacing +0.048 | sheet p 0.0470 z 1.80 | share 0.52
+minus paragraph                                n 3126 line +0.191 page +0.153 leaf +0.095 sheet +0.083 facing +0.078 nextleaf_notfacing +0.035 | sheet p 0.0298 z 1.89 | share 0.54
+minus width                                    n 3126 line +0.204 page +0.184 leaf +0.127 sheet +0.098 facing +0.077 nextleaf_notfacing +0.043 | sheet p 0.0464 z 1.77 | share 0.53
+minus crowding                                 n 3126 line +0.220 page +0.205 leaf +0.129 sheet +0.108 facing +0.097 nextleaf_notfacing +0.047 | sheet p 0.0449 z 1.82 | share 0.53
+minus stem                                     n 3126 line +0.194 page +0.181 leaf +0.114 sheet +0.100 facing +0.087 nextleaf_notfacing +0.044 | sheet p 0.0474 z 1.84 | share 0.55
+minus height_on_page                           n 3126 line +0.218 page +0.205 leaf +0.130 sheet +0.109 facing +0.096 nextleaf_notfacing +0.048 | sheet p 0.0433 z 1.82 | share 0.53
+minus everything                               n 3126 line +0.145 page +0.115 leaf +0.078 sheet +0.067 facing +0.053 nextleaf_notfacing +0.031 | sheet p 0.0347 z 1.84 | share 0.58
+minus lines_on_page                            n 3126 line +0.154 page +0.136 leaf +0.056 sheet +0.035 facing +0.077 nextleaf_notfacing +0.024 | sheet p 0.1777 z 1.00 | share 0.26
+minus everything, M                            n  795 line +0.086 page +0.111 leaf +0.067 sheet +0.063 facing +0.067 nextleaf_notfacing +0.004 | sheet p 0.1153 z 1.41 | share 0.57
+minus everything, S                            n 2002 line +0.188 page +0.119 leaf +0.083 sheet +0.070 facing +0.052 nextleaf_notfacing +0.036 | sheet p 0.0654 z 1.61 | share 0.59
+== subsets
+no first/last word of line                     n 2496 line +0.255 page +0.235 leaf +0.150 sheet +0.121 facing +0.108 nextleaf_notfacing +0.048 | sheet p 0.0620 z 1.70 | share 0.51
+only not-last-2 words                          n 2532 line +0.254 page +0.243 leaf +0.164 sheet +0.133 facing +0.121 nextleaf_notfacing +0.052 | sheet p 0.0488 z 1.78 | share 0.55
+no first line of paragraph                     n 2613 line +0.219 page +0.205 leaf +0.123 sheet +0.114 facing +0.104 nextleaf_notfacing +0.042 | sheet p 0.0324 z 2.01 | share 0.55
+full lines (.85+)                              n 2063 line +0.253 page +0.248 leaf +0.155 sheet +0.125 facing +0.148 nextleaf_notfacing +0.055 | sheet p 0.0666 z 1.63 | share 0.50
+only qok-ain                                   n  476 line +0.307 page +0.287 leaf +0.162 sheet +0.141 facing +0.116 nextleaf_notfacing +0.085 | sheet p 0.0798 z 1.45 | share 0.49
+only other stems                               n 2650 line +0.200 page +0.180 leaf +0.127 sheet +0.106 facing +0.096 nextleaf_notfacing +0.047 | sheet p 0.0366 z 1.83 | share 0.59
+only bare/d stem                               n  732 line +0.278 page +0.199 leaf +0.066 sheet +0.094 facing +0.115 nextleaf_notfacing +0.021 | sheet p 0.0363 z 1.81 | share 0.47
+== 4 copying
+same word seen in line/3 lines above: drop     n 2353 line +0.150 page +0.138 leaf +0.113 sheet +0.102 facing +0.073 nextleaf_notfacing +0.047 | sheet p 0.0099 z 2.12 | share 0.74
+same stem in line/3 lines above: drop          n 2069 line +0.211 page +0.198 leaf +0.154 sheet +0.140 facing +0.085 nextleaf_notfacing +0.066 | sheet p 0.0112 z 2.09 | share 0.71
+each word once per page                        n 1534 line +0.127 page +0.091 leaf +0.100 sheet +0.066 facing +0.055 nextleaf_notfacing +0.043 | sheet p 0.0540 z 1.62 | share 0.72
+one choice word per line                       n 1565 page +0.189 leaf +0.132 sheet +0.114 facing +0.078 nextleaf_notfacing +0.040 | sheet p 0.0117 z 2.20 | share 0.60
+...from every third line                       n  557 page +0.245 leaf +0.208 sheet +0.143 facing +0.166 nextleaf_notfacing +0.068 | sheet p 0.0355 z 1.83 | share 0.59
+== 5 doubt
+ZL x -> IT2a {(0, 0): 1122, (1, 1): 1712, (1, 'unmatched'): 157, (0, 'unmatched'): 82, (0, 1): 18, (1, 0): 32, (1, 'other i-count'): 3}
+only words both readers read alike             n 2834 line +0.230 page +0.228 leaf +0.136 sheet +0.119 facing +0.117 nextleaf_notfacing +0.051 | sheet p 0.0442 z 1.80 | share 0.52
+disagreeing pages {'f55v': {'(0, 1)': 3}, 'f80r': {'(1, 0)': 3, '(0, 1)': 2}, 'f103r': {'(1, 0)': 5}, 'f103v': {'(1, 0)': 4}, 'f106v': {'(0, 1)': 1, '(1, 0)': 2}, 'f114v': {'(1, 0)': 2, "(1, 'other i-count')": 1}, 'f115r': {'(1, 0)': 4, "(1, 'other i-count')": 1}, 'f116r': {'(0, 1)': 2, '(1, 0)': 5}}
+no '?' in word                                 n 3115 line +0.218 page +0.203 leaf +0.127 sheet +0.107 facing +0.095 nextleaf_notfacing +0.047 | sheet p 0.0450 z 1.82 | share 0.53
+== 6 leave one out
+PMS without one sheet p lowest [(0.0054, 'T6', np.float64(0.109)), (0.0176, 'T1', np.float64(0.084)), (0.0357, 'M1', np.float64(0.115))] highest [(0.0549, 'T5', np.float64(0.135)), (0.056, 'M2', np.float64(0.103)), (0.0602, 'T4', np.float64(0.111)), (0.0608, 'M3', np.float64(0.104)), (0.0669, 'M5', np.float64(0.103)), (0.0922, 'T3', np.float64(0.084))] n p<.05: 10 / 16
+PMS without one page p lowest [(0.002, 'f111v', np.float64(0.103)), (0.0247, 'f111r', np.float64(0.112)), (0.036, 'f104r', np.float64(0.116))] highest [(0.0626, 'f108v', np.float64(0.109)), (0.0638, 'f114v', np.float64(0.102)), (0.0668, 'f105v', np.float64(0.093)), (0.0689, 'f103v', np.float64(0.1)), (0.0784, 'f114r', np.float64(0.095)), (0.0789, 'f103r', np.float64(0.095))] n p<.05: 45 / 62
+S without one sheet p lowest [(0.018, 'T6', np.float64(0.113)), (0.0571, 'T1', np.float64(0.082)), (0.0762, 'T2', np.float64(0.138))] highest [(0.018, 'T6', np.float64(0.113)), (0.0571, 'T1', np.float64(0.082)), (0.0762, 'T2', np.float64(0.138)), (0.0942, 'T5', np.float64(0.146)), (0.1069, 'T4', np.float64(0.115)), (0.1661, 'T3', np.float64(0.081))] n p<.05: 1 / 6
+S without one page p lowest [(0.0047, 'f111v', np.float64(0.105)), (0.0553, 'f111r', np.float64(0.116)), (0.0668, 'f104r', np.float64(0.122))] highest [(0.1076, 'f103v', np.float64(0.101)), (0.1091, 'f114v', np.float64(0.104)), (0.1142, 'f103r', np.float64(0.095)), (0.116, 'f116r', np.float64(0.078)), (0.1218, 'f105v', np.float64(0.093)), (0.1304, 'f114r', np.float64(0.095))] n p<.05: 1 / 23
+without f75r f75v f116r                        n 2934 line +0.189 page +0.170 leaf +0.125 sheet +0.088 facing +0.060 nextleaf_notfacing +0.044 | sheet p 0.0464 z 1.72 | share 0.52
+without sheets M1 T1                           n 2736 line +0.183 page +0.178 leaf +0.127 sheet +0.091 facing +0.069 nextleaf_notfacing +0.051 | sheet p 0.0070 z 1.99 | share 0.51

@@ -1,0 +1,88 @@
+
+ZL B: page +0.204 leaf +0.130 sheet +0.108 share 0.53 | page chi2 173 v 49 dealt, z 12.4 p 0.0005
+   by words               sheet any pairing +0.108 p 0.0452 1M draws; low with high +0.108 p 0.0120 exact; leaf p 0.199
+   pages equal            sheet any pairing +0.067 p 0.0177 exact; low with high +0.067 p 0.0142 exact; leaf p 0.087
+   log odds, pages equal  sheet any pairing +0.343 p 0.0289 exact; low with high +0.343 p 0.0239 exact; leaf p 0.036
+
+ZL plantsB: page +0.021 leaf +0.021 sheet +0.014 share 0.68 | page chi2 17 v 14 dealt, z 0.6 p 0.2574
+   by words               sheet any pairing +0.014 p 0.2899 exact; low with high +0.014 p 0.2000 exact; leaf p 0.386
+   pages equal            sheet any pairing +0.020 p 0.3238 exact; low with high +0.020 p 0.2750 exact; leaf p 0.268
+   log odds, pages equal  sheet any pairing +0.048 p 0.3926 exact; low with high +0.048 p 0.3000 exact; leaf p 0.288
+
+ZL bathing: page +0.203 leaf +0.145 sheet +0.109 share 0.54 | page chi2 60 v 15 dealt, z 7.8 p 0.0005
+   by words               sheet any pairing +0.109 p 0.1344 exact; low with high +0.109 p 0.2000 exact; leaf p 0.275
+   pages equal            sheet any pairing +0.075 p 0.1661 exact; low with high +0.075 p 0.2000 exact; leaf p 0.333
+   log odds, pages equal  sheet any pairing +0.336 p 0.2021 exact; low with high +0.336 p 0.2500 exact; leaf p 0.333
+
+ZL stars: page +0.210 leaf +0.131 sheet +0.111 share 0.53 | page chi2 96 v 20 dealt, z 11.3 p 0.0005
+   by words               sheet any pairing +0.111 p 0.0793 exact; low with high +0.111 p 0.0264 exact; leaf p 0.246
+   pages equal            sheet any pairing +0.101 p 0.0406 exact; low with high +0.101 p 0.0333 exact; leaf p 0.122
+   log odds, pages equal  sheet any pairing +0.608 p 0.0350 exact; low with high +0.608 p 0.0417 exact; leaf p 0.121
+
+ZL A: page +0.002 leaf -0.001 sheet +0.012 share 6.82 | page chi2 93 v 91 dealt, z 0.1 p 0.4268
+
+ZL plantsA: page +0.009 leaf -0.002 sheet +0.017 share 1.95 | page chi2 77 v 74 dealt, z 0.2 p 0.3748
+
+ZL jarsA: page -0.014 leaf +0.003 sheet +0.004 share -0.24 | page chi2 16 v 17 dealt, z -0.1 p 0.4938
+
+IT2a B: page +0.217 leaf +0.139 sheet +0.109 share 0.50 | page chi2 195 v 49 dealt, z 14.9 p 0.0005
+   by words               sheet any pairing +0.109 p 0.0645 1M draws; low with high +0.109 p 0.0204 exact; leaf p 0.158
+   pages equal            sheet any pairing +0.055 p 0.0538 exact; low with high +0.055 p 0.0432 exact; leaf p 0.039
+   log odds, pages equal  sheet any pairing +0.293 p 0.0669 exact; low with high +0.293 p 0.0507 exact; leaf p 0.024
+
+IT2a plantsB: page +0.019 leaf +0.018 sheet -0.014 share -0.71 | page chi2 19 v 14 dealt, z 1.2 p 0.1289
+   by words               sheet any pairing -0.014 p 0.7016 exact; low with high -0.014 p 0.4750 exact; leaf p 0.169
+   pages equal            sheet any pairing +0.003 p 0.4571 exact; low with high +0.003 p 0.3833 exact; leaf p 0.145
+   log odds, pages equal  sheet any pairing -0.034 p 0.5270 exact; low with high -0.034 p 0.3583 exact; leaf p 0.169
+
+IT2a bathing: page +0.194 leaf +0.138 sheet +0.086 share 0.44 | page chi2 64 v 15 dealt, z 8.6 p 0.0005
+   by words               sheet any pairing +0.086 p 0.1862 exact; low with high +0.086 p 0.3000 exact; leaf p 0.230
+   pages equal            sheet any pairing +0.049 p 0.2561 exact; low with high +0.049 p 0.3250 exact; leaf p 0.333
+   log odds, pages equal  sheet any pairing +0.218 p 0.2772 exact; low with high +0.218 p 0.3500 exact; leaf p 0.333
+
+IT2a stars: page +0.227 leaf +0.144 sheet +0.118 share 0.52 | page chi2 112 v 20 dealt, z 13.2 p 0.0005
+   by words               sheet any pairing +0.118 p 0.0885 exact; low with high +0.118 p 0.0264 exact; leaf p 0.227
+   pages equal            sheet any pairing +0.107 p 0.0622 exact; low with high +0.107 p 0.0444 exact; leaf p 0.099
+   log odds, pages equal  sheet any pairing +0.639 p 0.0578 exact; low with high +0.639 p 0.0597 exact; leaf p 0.101
+
+IT2a A: page -0.000 leaf -0.005 sheet +0.016 share -75.95 | page chi2 90 v 90 dealt, z -0.0 p 0.4853
+
+IT2a plantsA: page +0.011 leaf -0.009 sheet +0.021 share 1.93 | page chi2 80 v 74 dealt, z 0.5 p 0.2929
+
+IT2a jarsA: page -0.028 leaf +0.003 sheet +0.008 share -0.29 | page chi2 11 v 17 dealt, z -1.0 p 0.8566
+
+leave one sheet out, by words
+  without ('bathing', 'M1') share 0.57 any p 0.037 low-high p 0.007
+  without ('bathing', 'M2') share 0.52 any p 0.057 low-high p 0.017
+  without ('bathing', 'M3') share 0.52 any p 0.062 low-high p 0.016
+  without ('bathing', 'M4') share 0.53 any p 0.044 low-high p 0.014
+  without ('bathing', 'M5') share 0.50 any p 0.068 low-high p 0.020
+  without ('plantsB', 'D2') share 0.53 any p 0.047 low-high p 0.012
+  without ('plantsB', 'E1') share 0.53 any p 0.046 low-high p 0.012
+  without ('plantsB', 'E2') share 0.53 any p 0.046 low-high p 0.012
+  without ('plantsB', 'F3') share 0.53 any p 0.046 low-high p 0.012
+  without ('plantsB', 'G2') share 0.53 any p 0.047 low-high p 0.013
+  without ('stars', 'T1') share 0.47 any p 0.018 low-high p 0.019
+  without ('stars', 'T2') share 0.58 any p 0.044 low-high p 0.020
+  without ('stars', 'T3') share 0.46 any p 0.093 low-high p 0.027
+  without ('stars', 'T4') share 0.52 any p 0.062 low-high p 0.011
+  without ('stars', 'T5') share 0.55 any p 0.056 low-high p 0.024
+  without ('stars', 'T6') share 0.64 any p 0.006 low-high p 0.019
+
+leave one sheet out, log odds
+  without ('bathing', 'M1') share 0.57 any p 0.007 low-high p 0.007
+  without ('bathing', 'M2') share 0.52 any p 0.049 low-high p 0.041
+  without ('bathing', 'M3') share 0.52 any p 0.048 low-high p 0.035
+  without ('bathing', 'M4') share 0.53 any p 0.034 low-high p 0.031
+  without ('bathing', 'M5') share 0.50 any p 0.034 low-high p 0.023
+  without ('plantsB', 'D2') share 0.53 any p 0.043 low-high p 0.042
+  without ('plantsB', 'E1') share 0.53 any p 0.030 low-high p 0.024
+  without ('plantsB', 'E2') share 0.53 any p 0.031 low-high p 0.021
+  without ('plantsB', 'F3') share 0.53 any p 0.006 low-high p 0.009
+  without ('plantsB', 'G2') share 0.53 any p 0.045 low-high p 0.042
+  without ('stars', 'T1') share 0.47 any p 0.057 low-high p 0.045
+  without ('stars', 'T2') share 0.58 any p 0.024 low-high p 0.029
+  without ('stars', 'T3') share 0.46 any p 0.070 low-high p 0.050
+  without ('stars', 'T4') share 0.52 any p 0.033 low-high p 0.020
+  without ('stars', 'T5') share 0.55 any p 0.034 low-high p 0.033
+  without ('stars', 'T6') share 0.64 any p 0.038 low-high p 0.038

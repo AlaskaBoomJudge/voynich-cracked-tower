@@ -1,0 +1,7 @@
+share .5, rest leaf .5                   true share inside 0.93, mean width 0.55, best share 10/50/90% [0.2  0.5  0.65] | sheet gain >2.71 0.65, >6.1 0.353 | leaf gain >2.71 0.55, >10 0.093 | leaf redealing p<.05 0.31
+share .5, no leaf                        true share inside 0.97, mean width 0.51, best share 10/50/90% [0.34 0.5  0.65] | sheet gain >2.71 0.81, >6.1 0.500 | leaf gain >2.71 0.03, >10 0.007 | leaf redealing p<.05 0.03
+share 0, leaf .5                         true share inside 0.95, mean width 0.39, best share 10/50/90% [0.   0.   0.35] | sheet gain >2.71 0.06, >6.1 0.000 | leaf gain >2.71 0.53, >10 0.093 | leaf redealing p<.05 0.40
+share .2 leaf .7                         true share inside 0.97, mean width 0.52, best share 10/50/90% [0.  0.2 0.5] | sheet gain >2.71 0.19, >6.1 0.040 | leaf gain >2.71 0.88, >10 0.447 | leaf redealing p<.05 0.68
+share .8 leaf .5                         true share inside 0.95, mean width 0.32, best share 10/50/90% [0.65 0.8  0.9 ] | sheet gain >2.71 0.97, >6.1 0.913 | leaf gain >2.71 0.30, >10 0.040 | leaf redealing p<.05 0.17
+drift 4 leaves .5, leaf .5, no sheet     true share inside 0.35, mean width 0.37, best share 10/50/90% [0.  0.  0.2] | sheet gain >2.71 0.02, >6.1 0.000 | leaf gain >2.71 0.84, >10 0.340 | leaf redealing p<.05 0.76
+drift 4 leaves .7, no leaf no sheet      true share inside 0.01, mean width 0.36, best share 10/50/90% [0.   0.   0.21] | sheet gain >2.71 0.03, >6.1 0.007 | leaf gain >2.71 0.74, >10 0.307 | leaf redealing p<.05 0.60

@@ -1,0 +1,42 @@
+MAIN three B groups                n  3126 | line +0.219 page +0.204 leaf +0.130 sheet +0.108 facing +0.096 | sheet p 0.0463 z 1.8; leaf p 0.1930 z 1.0; page p 0.0005 z 17.7 | share 0.53
+plants B, scribe 2                 n   329 | line -0.059 page +0.021 leaf +0.021 sheet +0.014 facing -0.042 | sheet p 0.2919 z 0.7; leaf p 0.3873 z 0.3; page p 0.3593 z 0.2 | share 0.68
+bathing, scribe 2                  n   795 | line +0.209 page +0.203 leaf +0.145 sheet +0.109 facing +0.142 | sheet p 0.1326 z 1.3; leaf p 0.2781 z 0.7; page p 0.0005 z 7.3 | share 0.54
+stars, scribe 3                    n  2002 | line +0.254 page +0.210 leaf +0.131 sheet +0.111 facing +0.091 | sheet p 0.0784 z 1.6; leaf p 0.2515 z 0.7; page p 0.0005 z 15.9 | share 0.53
+plants A, scribe 1                 n  1130 | line +0.056 page +0.009 leaf -0.002 sheet +0.017 facing -0.010 | sheet p 0.0408 z 1.8; leaf p 0.8990 z -1.3; page p 0.4678 z -0.0 | share 1.95
+jars, scribe 1                     n   284 | line +0.250 page -0.014 leaf +0.003 sheet +0.004 facing +0.007 | sheet p 0.3347 z 0.2; leaf p 0.4583 z -0.0; page p 0.6767 z -0.6 | share -0.24
+A together                         n  1414 | line +0.114 page +0.002 leaf -0.001 sheet +0.012 facing -0.007 | sheet p 0.0560 z 1.6; leaf p 0.8610 z -1.1; page p 0.6207 z -0.4 | share 6.82
+stem check, B                      n  3126 | line +0.207 page +0.194 leaf +0.121 sheet +0.105 facing +0.089 | sheet p 0.0492 z 1.8; leaf p 0.2394 z 0.7; page p 0.0005 z 16.1 | share 0.54
+-ar/-al, B                         n  2609 | line +0.067 page +0.050 leaf +0.037 sheet +0.038 facing +0.002 | sheet p 0.0050 z 2.4; leaf p 0.5271 z -0.1; page p 0.0115 z 2.7 | share 0.76
+-ar/-al, B, stem                   n  2609 | line +0.075 page +0.049 leaf +0.035 sheet +0.033 facing +0.005 | sheet p 0.0114 z 2.1; leaf p 0.4503 z 0.1; page p 0.0055 z 3.3 | share 0.68
+-or/-ol, B                         n  2119 | line +0.022 page +0.023 leaf +0.019 sheet +0.002 facing -0.008 | sheet p 0.4363 z 0.2; leaf p 0.0684 z 1.6; page p 0.0095 z 2.8 | share 0.08
+-or/-ol, B, stem                   n  2119 | line +0.014 page +0.022 leaf +0.018 sheet +0.003 facing -0.007 | sheet p 0.3957 z 0.3; leaf p 0.0922 z 1.4; page p 0.0165 z 2.4 | share 0.14
+k/t, B                             n  8629 | line +0.116 page +0.027 leaf +0.016 sheet +0.018 facing +0.021 | sheet p 0.0004 z 2.5; leaf p 0.6437 z -0.5; page p 0.0005 z 5.6 | share 0.66
+k/t, B, stem                       n  8629 | line +0.101 page +0.025 leaf +0.012 sheet +0.015 facing +0.022 | sheet p 0.0010 z 2.6; leaf p 0.8238 z -0.9; page p 0.0005 z 6.3 | share 0.61
+ch/sh, B                           n  7569 | line +0.117 page +0.058 leaf +0.046 sheet +0.039 facing +0.007 | sheet p 0.0092 z 2.1; leaf p 0.1462 z 1.1; page p 0.0005 z 4.8 | share 0.67
+ch/sh, B, stem                     n  7569 | line +0.110 page +0.044 leaf +0.036 sheet +0.029 facing +0.011 | sheet p 0.0156 z 2.1; leaf p 0.1528 z 1.1; page p 0.0005 z 4.3 | share 0.66
+
+plants B, scribe 2
+  D2 f26r 9/10=0.90 f26v 4/4=1.00 f31r 11/11=1.00 f31v 10/11=0.91
+  E1 f33r 16/17=0.94 f33v 10/15=0.67 f40r 15/17=0.88 f40v 19/23=0.83
+  E2 f34r 9/10=0.90 f34v 13/17=0.76 f39r 25/29=0.86 f39v 19/26=0.73
+  F3 f43r 10/14=0.71 f43v 9/13=0.69 f46r 15/16=0.94 f46v 10/10=1.00
+  G2 f50r 10/16=0.62 f50v 14/20=0.70 f55r 18/22=0.82 f55v 20/28=0.71
+
+bathing, scribe 2
+  M1 f75r 4/48=0.08 f75v 7/35=0.20 f84r 15/27=0.56 f84v 18/32=0.56
+  M2 f76v 35/43=0.81 f83r 27/40=0.68 f83v 20/31=0.65
+  M3 f77r 43/59=0.73 f77v 26/38=0.68 f82r 30/38=0.79 f82v 16/43=0.37
+  M4 f78r 19/44=0.43 f78v 9/23=0.39 f81r 6/17=0.35 f81v 18/31=0.58
+  M5 f79r 18/47=0.38 f79v 13/56=0.23 f80r 21/78=0.27 f80v 22/65=0.34
+
+stars, scribe 3
+  T1 f103r 31/72=0.43 f103v 32/67=0.48 f116r 23/109=0.21
+  T2 f104r 63/80=0.79 f104v 58/81=0.72 f115r 37/58=0.64 f115v 29/61=0.48
+  T3 f105r 45/46=0.98 f105v 84/88=0.95 f114r 89/112=0.79 f114v 68/90=0.76
+  T4 f106r 61/83=0.73 f106v 67/88=0.76 f113r 77/97=0.79 f113v 81/101=0.80
+  T5 f107r 85/115=0.74 f107v 82/125=0.66 f112r 30/48=0.62 f112v 56/88=0.64
+  T6 f108r 38/60=0.63 f108v 52/91=0.57 f111r 44/92=0.48 f111v 39/150=0.26
+planted sheet share 1 found 1.0 measured share 10/50/90% [0.4  0.84 1.62]
+planted sheet share 0.5 found 0.586 measured share 10/50/90% [0.11 0.39 0.82]
+planted sheet share 0.2 found 0.194 measured share 10/50/90% [-0.09  0.15  0.48]
+planted sheet share 0 found 0.044 measured share 10/50/90% [-0.23 -0.01  0.22]

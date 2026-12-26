@@ -1,0 +1,2 @@
+no leaf effect (sheet .55) gain from leaf reaches the ZL value 10.51 : 0 of 500; the IT2a value 13.19 : 0 ; 95th percentile 2.76
+no sheet effect (leaf .8) gain from sheet reaches the ZL value 6.18 : 8 of 500; the IT2a value 5.37 : 10 ; 95th percentile 3.60

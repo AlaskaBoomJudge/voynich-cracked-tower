@@ -1,0 +1,36 @@
+
+ZL B + f76r pages 63 f76r [(28, 82)]: page +0.199 leaf +0.120 sheet +0.102 share 0.51
+   by words any 0.0504 low-high 0.0137 leaf 0.237
+   pages equal any 0.0217 low-high 0.0167 leaf 0.106
+   log odds any 0.0332 low-high 0.0265 leaf 0.042
+ZL B + f76r: best line 0.6 total 1.00 share 0.50 u 0.6 | share 95% likelihood range 0.00-0.75 | flat prior on the three shares: middle 0.40, 95% 0.05-0.75, P(<.2) 0.12 P(>.8) 0.00 | total 95% 0.85-1.30
+    2 x gain: from sheet 3.62; from leaf 5.41; from page 19.67; from line 3.24
+
+ZL bathing + f76r pages 20 f76r [(28, 82)]: page +0.172 leaf +0.086 sheet +0.074 share 0.43
+   by words any 0.1704 low-high 0.2583 leaf 0.374
+   pages equal any 0.2000 low-high 0.2417 leaf 0.332
+   log odds any 0.2434 low-high 0.2750 leaf 0.332
+ZL bathing + f76r: best line 0.3 total 1.00 share 0.30 u 0.4 | share 95% likelihood range 0.00-0.85 | flat prior on the three shares: middle 0.30, 95% 0.00-0.75, P(<.2) 0.31 P(>.8) 0.00 | total 95% 0.70-1.90
+    2 x gain: from sheet 0.70; from leaf 0.43; from page 23.35; from line 0.48
+   leaf+page logL -1892.37 0 [0.83 0.42]
+   sheet+leaf+page logL -1890.59 0 [0.64 0.55 0.42]
+   drift+page logL -1891.24 1 [0.86 0.41]
+   drift+sheet+page logL -1889.81 1 [0.57 0.63 0.41]
+
+IT2a B + f76r pages 63 f76r [(26, 80)]: page +0.212 leaf +0.128 sheet +0.102 share 0.48
+   by words any 0.0717 low-high 0.0242 leaf 0.189
+   pages equal any 0.0669 low-high 0.0509 leaf 0.054
+   log odds any 0.0792 low-high 0.0577 leaf 0.030
+IT2a B + f76r: best line 0.3 total 1.00 share 0.45 u 0.6 | share 95% likelihood range 0.00-0.75 | flat prior on the three shares: middle 0.35, 95% 0.05-0.70, P(<.2) 0.17 P(>.8) 0.00 | total 95% 0.85-1.30
+    2 x gain: from sheet 2.35; from leaf 7.37; from page 20.55; from line 1.99
+
+IT2a bathing + f76r pages 20 f76r [(26, 80)]: page +0.168 leaf +0.076 sheet +0.052 share 0.31
+   by words any 0.2307 low-high 0.3333 leaf 0.308
+   pages equal any 0.3291 low-high 0.3750 leaf 0.332
+   log odds any 0.3333 low-high 0.3667 leaf 0.332
+IT2a bathing + f76r: best line 0.3 total 0.85 share 0.10 u 0.4 | share 95% likelihood range 0.00-0.80 | flat prior on the three shares: middle 0.25, 95% 0.00-0.70, P(<.2) 0.37 P(>.8) 0.00 | total 95% 0.70-1.75
+    2 x gain: from sheet 0.20; from leaf 0.71; from page 23.41; from line 0.42
+   leaf+page logL -1890.69 0 [0.86 0.42]
+   sheet+leaf+page logL -1889.42 0 [0.61 0.63 0.42]
+   drift+page logL -1889.36 1 [0.88 0.41]
+   drift+sheet+page logL -1888.47 1 [0.65 0.59 0.41]

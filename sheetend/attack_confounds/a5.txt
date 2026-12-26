@@ -1,0 +1,29 @@
+== 17 the -ain ~ ch/sh link
+  S pages: +0.59 p 0.0032
+  S -ain even lines, ch/sh odd lines: +0.47 p 0.0230
+  S -ain odd, ch/sh even: +0.69 p 0.0004
+  S word-first ch/sh only: +0.56 p 0.0076
+  S ch/sh inside words only: +0.51 p 0.0168
+  S words on page held fixed: +0.44 p 0.0366
+  S inside sheets (sheet mean off; p rough): +0.00 p 0.9874
+  S line by line inside pages: -0.047 p 0.158
+  M pages: +0.70 p 0.0008
+  M -ain even lines, ch/sh odd lines: +0.44 p 0.0616
+  M -ain odd, ch/sh even: +0.51 p 0.0298
+  M word-first ch/sh only: +0.60 p 0.0080
+  M ch/sh inside words only: +0.54 p 0.0144
+  M words on page held fixed: +0.68 p 0.0012
+  M inside sheets (sheet mean off; p rough): +0.43 p 0.0712
+  M line by line inside pages: -0.057 p 0.245
+  P pages: -0.10 p 0.6847
+  P -ain even lines, ch/sh odd lines: -0.12 p 0.5949
+  P -ain odd, ch/sh even: -0.06 p 0.8198
+  P word-first ch/sh only: +0.02 p 0.9384
+  P ch/sh inside words only: -0.16 p 0.4937
+  P words on page held fixed: -0.18 p 0.4521
+  P inside sheets (sheet mean off; p rough): +0.15 p 0.5201
+  P line by line inside pages: +0.053 p 0.541
+the reverse: ch/sh with -ain taken out (page level), placebo not run
+ch/sh minus -ain PMS                           n 7569 line +0.097 page +0.036 leaf +0.029 sheet +0.014 facing +0.004 nextleaf_notfacing +0.002 | sheet p 0.1487 z 1.09 | share 0.39
+ch/sh minus -ain S                             n 4357 line +0.111 page +0.048 leaf +0.038 sheet +0.018 facing +0.005 nextleaf_notfacing +0.002 | sheet p 0.1584 z 1.03 | share 0.39
+ch/sh minus -ain M                             n 2330 line +0.071 page -0.004 leaf +0.001 sheet +0.001 facing +0.001 nextleaf_notfacing +0.001 | sheet p 0.3344 z 0.54 | share -0.23

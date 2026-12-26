@@ -1,0 +1,36 @@
+ZL B: best line 0.6 total 1.00 share 0.55 u 0.8 | share 95% likelihood range 0.15-0.80 | flat prior on the three shares: middle 0.50, 95% 0.10-0.75, P(<.2) 0.06 P(>.8) 0.01 | total 95% 0.85-1.45
+    2 x gain: from sheet 6.18; from leaf 10.51; from page 5.62; from line 3.90
+    2 x gain of all page/leaf/sheet spread over none (lines free) 329.97; 4 s
+ZL plantsB: best line 0 total 0.40 share 0.60 u 1.0 | share 95% likelihood range 0.00-1.00 | flat prior on the three shares: middle 0.35, 95% 0.00-0.85, P(<.2) 0.27 P(>.8) 0.04 | total 95% 0.10-1.45
+    2 x gain: from sheet 0.29; from leaf 0.20; from page 0.00; from line 0.00
+    2 x gain of all page/leaf/sheet spread over none (lines free) 1.90; 2 s
+ZL bathing: best line 0.6 total 1.00 share 0.45 u 0.6 | share 95% likelihood range 0.00-0.90 | flat prior on the three shares: middle 0.35, 95% 0.05-0.80, P(<.2) 0.21 P(>.8) 0.01 | total 95% 0.70-2.20
+    2 x gain: from sheet 1.09; from leaf 2.01; from page 4.92; from line 0.63
+    2 x gain of all page/leaf/sheet spread over none (lines free) 95.39; 2 s
+ZL stars: best line 0.6 total 1.15 share 0.65 u 0.8 | share 95% likelihood range 0.05-0.90 | flat prior on the three shares: middle 0.50, 95% 0.05-0.85, P(<.2) 0.09 P(>.8) 0.04 | total 95% 0.85-2.20
+    2 x gain: from sheet 3.97; from leaf 8.44; from page 1.57; from line 5.15
+    2 x gain of all page/leaf/sheet spread over none (lines free) 233.46; 2 s
+ZL A: best line 0.9 total 0.25 share 1.00 u 0.0 | share 95% likelihood range 0.00-1.00 | flat prior on the three shares: middle 0.35, 95% 0.00-0.85, P(<.2) 0.25 P(>.8) 0.04 | total 95% 0.10-0.55
+    2 x gain: from sheet 1.22; from leaf 0.00; from page 0.00; from line 4.89
+    2 x gain of all page/leaf/sheet spread over none (lines free) 1.24; 5 s
+ZL plantsA: best line 0.6 total 0.25 share 1.00 u 0.0 | share 95% likelihood range 0.00-1.00 | flat prior on the three shares: middle 0.35, 95% 0.00-0.90, P(<.2) 0.24 P(>.8) 0.05 | total 95% 0.10-0.55
+    2 x gain: from sheet 1.58; from leaf 0.00; from page 0.00; from line 0.62
+    2 x gain of all page/leaf/sheet spread over none (lines free) 1.84; 5 s
+IT2a B: best line 0.3 total 1.00 share 0.50 u 0.8 | share 95% likelihood range 0.10-0.75 | flat prior on the three shares: middle 0.45, 95% 0.10-0.75, P(<.2) 0.09 P(>.8) 0.00 | total 95% 0.85-1.45
+    2 x gain: from sheet 5.37; from leaf 13.19; from page 5.43; from line 2.17
+    2 x gain of all page/leaf/sheet spread over none (lines free) 360.56; 4 s
+IT2a plantsB: best line 0 total 0.40 share 0.00 u 1.0 | share 95% likelihood range 0.00-1.00 | flat prior on the three shares: middle 0.30, 95% 0.00-0.80, P(<.2) 0.33 P(>.8) 0.02 | total 95% 0.10-1.15
+    2 x gain: from sheet 0.00; from leaf 1.03; from page 0.00; from line 0.00
+    2 x gain of all page/leaf/sheet spread over none (lines free) 1.51; 2 s
+IT2a bathing: best line 0.6 total 1.00 share 0.40 u 0.6 | share 95% likelihood range 0.00-0.85 | flat prior on the three shares: middle 0.35, 95% 0.00-0.80, P(<.2) 0.24 P(>.8) 0.01 | total 95% 0.70-2.20
+    2 x gain: from sheet 0.54; from leaf 2.62; from page 4.39; from line 0.97
+    2 x gain of all page/leaf/sheet spread over none (lines free) 90.61; 2 s
+IT2a stars: best line 0.6 total 1.30 share 0.70 u 0.8 | share 95% likelihood range 0.00-0.90 | flat prior on the three shares: middle 0.50, 95% 0.05-0.85, P(<.2) 0.11 P(>.8) 0.03 | total 95% 0.85-2.20
+    2 x gain: from sheet 2.89; from leaf 9.86; from page 0.66; from line 2.74
+    2 x gain of all page/leaf/sheet spread over none (lines free) 268.98; 2 s
+IT2a A: best line 0.9 total 0.25 share 1.00 u 0.0 | share 95% likelihood range 0.00-1.00 | flat prior on the three shares: middle 0.35, 95% 0.00-0.90, P(<.2) 0.24 P(>.8) 0.05 | total 95% 0.10-0.55
+    2 x gain: from sheet 1.20; from leaf 0.00; from page 0.00; from line 3.61
+    2 x gain of all page/leaf/sheet spread over none (lines free) 1.16; 5 s
+IT2a plantsA: best line 0.3 total 0.25 share 1.00 u 0.0 | share 95% likelihood range 0.00-1.00 | flat prior on the three shares: middle 0.35, 95% 0.00-0.90, P(<.2) 0.24 P(>.8) 0.05 | total 95% 0.10-0.55
+    2 x gain: from sheet 1.39; from leaf 0.00; from page 0.00; from line 0.15
+    2 x gain of all page/leaf/sheet spread over none (lines free) 2.06; 5 s

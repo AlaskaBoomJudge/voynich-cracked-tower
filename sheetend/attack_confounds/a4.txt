@@ -1,0 +1,85 @@
+== 12 does the sheet likeness of -ain live in the other choices? placebo = same covariates moved between leaves inside the group (r/v kept)
+  ZL PMS  minus ar/al     +0.108 -> +0.089 (p of the rest 0.085); placebo median +0.099, 5% +0.055, falls this low 0.317
+  ZL PMS  minus or/ol     +0.108 -> +0.070 (p of the rest 0.120); placebo median +0.096, 5% +0.044, falls this low 0.160
+  ZL PMS  minus k/t       +0.108 -> +0.059 (p of the rest 0.129); placebo median +0.098, 5% +0.058, falls this low 0.056
+  ZL PMS  minus ch/sh     +0.108 -> +0.017 (p of the rest 0.330); placebo median +0.096, 5% +0.041, falls this low 0.022
+  ZL PMS  minus all four  +0.108 -> -0.008 (p of the rest 0.603); placebo median +0.056, 5% +0.012, falls this low 0.010
+  ZL PMS  minus lines     +0.108 -> +0.035 (p of the rest 0.176); placebo median +0.100, 5% +0.050, falls this low 0.020
+  ZL PMS  minus words     +0.108 -> +0.021 (p of the rest 0.233); placebo median +0.096, 5% +0.045, falls this low 0.010
+  ZL S    minus ar/al     +0.111 -> +0.107 (p of the rest 0.088); placebo median +0.106, 5% +0.053, falls this low 0.515
+  ZL S    minus or/ol     +0.111 -> +0.065 (p of the rest 0.181); placebo median +0.106, 5% +0.044, falls this low 0.118
+  ZL S    minus k/t       +0.111 -> +0.049 (p of the rest 0.218); placebo median +0.105, 5% +0.053, falls this low 0.040
+  ZL S    minus ch/sh     +0.111 -> +0.023 (p of the rest 0.316); placebo median +0.103, 5% +0.025, falls this low 0.046
+  ZL S    minus all four  +0.111 -> -0.008 (p of the rest 0.583); placebo median +0.062, 5% +0.004, falls this low 0.018
+  ZL S    minus lines     +0.111 -> +0.029 (p of the rest 0.266); placebo median +0.104, 5% +0.040, falls this low 0.022
+  ZL S    minus words     +0.111 -> +0.017 (p of the rest 0.325); placebo median +0.104, 5% +0.040, falls this low 0.020
+  ZL M    minus ar/al     +0.109 -> +0.012 (p of the rest 0.364); placebo median +0.103, 5% +0.039, falls this low 0.012
+  ZL M    minus or/ol     +0.109 -> +0.101 (p of the rest 0.147); placebo median +0.097, 5% +0.023, falls this low 0.563
+  ZL M    minus k/t       +0.109 -> +0.123 (p of the rest 0.103); placebo median +0.099, 5% +0.045, falls this low 0.992
+  ZL M    minus ch/sh     +0.109 -> -0.007 (p of the rest 0.606); placebo median +0.097, 5% +0.019, falls this low 0.012
+  ZL M    minus all four  +0.109 -> -0.013 (p of the rest 0.637); placebo median +0.045, 5% -0.008, falls this low 0.030
+  ZL M    minus lines     +0.109 -> +0.072 (p of the rest 0.185); placebo median +0.104, 5% +0.050, falls this low 0.142
+  ZL M    minus words     +0.109 -> +0.048 (p of the rest 0.237); placebo median +0.095, 5% +0.025, falls this low 0.142
+  IT2a PMS  minus ar/al     +0.109 -> +0.095 (p of the rest 0.095); placebo median +0.100, 5% +0.045, falls this low 0.388
+  IT2a PMS  minus or/ol     +0.109 -> +0.072 (p of the rest 0.145); placebo median +0.102, 5% +0.060, falls this low 0.144
+  IT2a PMS  minus k/t       +0.109 -> +0.065 (p of the rest 0.138); placebo median +0.102, 5% +0.054, falls this low 0.095
+  IT2a PMS  minus ch/sh     +0.109 -> +0.013 (p of the rest 0.382); placebo median +0.100, 5% +0.033, falls this low 0.020
+  IT2a PMS  minus all four  +0.109 -> -0.004 (p of the rest 0.537); placebo median +0.060, 5% +0.009, falls this low 0.020
+  IT2a PMS  minus lines     +0.109 -> +0.038 (p of the rest 0.208); placebo median +0.101, 5% +0.057, falls this low 0.020
+  IT2a PMS  minus words     +0.109 -> +0.024 (p of the rest 0.257); placebo median +0.100, 5% +0.041, falls this low 0.035
+  IT2a S    minus ar/al     +0.118 -> +0.115 (p of the rest 0.093); placebo median +0.113, 5% +0.061, falls this low 0.542
+  IT2a S    minus or/ol     +0.118 -> +0.073 (p of the rest 0.189); placebo median +0.109, 5% +0.043, falls this low 0.134
+  IT2a S    minus k/t       +0.118 -> +0.061 (p of the rest 0.203); placebo median +0.111, 5% +0.073, falls this low 0.040
+  IT2a S    minus ch/sh     +0.118 -> +0.018 (p of the rest 0.371); placebo median +0.111, 5% +0.027, falls this low 0.040
+  IT2a S    minus all four  +0.118 -> -0.003 (p of the rest 0.523); placebo median +0.056, 5% -0.001, falls this low 0.030
+  IT2a S    minus lines     +0.118 -> +0.036 (p of the rest 0.266); placebo median +0.109, 5% +0.057, falls this low 0.025
+  IT2a S    minus words     +0.118 -> +0.023 (p of the rest 0.297); placebo median +0.103, 5% +0.030, falls this low 0.045
+  IT2a M    minus ar/al     +0.086 -> +0.006 (p of the rest 0.448); placebo median +0.079, 5% +0.021, falls this low 0.035
+  IT2a M    minus or/ol     +0.086 -> +0.084 (p of the rest 0.193); placebo median +0.077, 5% +0.005, falls this low 0.652
+  IT2a M    minus k/t       +0.086 -> +0.099 (p of the rest 0.157); placebo median +0.079, 5% +0.024, falls this low 0.970
+  IT2a M    minus ch/sh     +0.086 -> -0.008 (p of the rest 0.587); placebo median +0.081, 5% +0.033, falls this low 0.005
+  IT2a M    minus all four  +0.086 -> -0.008 (p of the rest 0.546); placebo median +0.035, 5% -0.011, falls this low 0.070
+  IT2a M    minus lines     +0.086 -> +0.058 (p of the rest 0.226); placebo median +0.079, 5% +0.028, falls this low 0.209
+  IT2a M    minus words     +0.086 -> +0.033 (p of the rest 0.315); placebo median +0.076, 5% -0.008, falls this low 0.209
+== 13 pages in bathing/stars: raw page-rate correlations -ain with others (Pearson, group mean off), one lead page out
+  S ain~ar/al: pages +0.07 p 0.7558, one page out +0.02..+0.15; leaves -0.01; sheets +0.16
+  S ain~or/ol: pages +0.31 p 0.1474, one page out +0.20..+0.41; leaves +0.35; sheets +0.59
+  S ain~k/t: pages -0.34 p 0.1124, one page out -0.38..-0.29; leaves -0.38; sheets -0.62
+  S ain~ch/sh: pages +0.59 p 0.0044, one page out +0.51..+0.63; leaves +0.68; sheets +0.80
+  M ain~ar/al: pages -0.61 p 0.0072, one page out -0.70..-0.51; leaves -0.71; sheets -0.91
+  M ain~or/ol: pages -0.05 p 0.8438, one page out -0.30..+0.11; leaves +0.09; sheets -0.30
+  M ain~k/t: pages -0.11 p 0.6677, one page out -0.19..+0.04; leaves -0.42; sheets -0.08
+  M ain~ch/sh: pages +0.70 p 0.0004, one page out +0.63..+0.79; leaves +0.77; sheets +0.87
+== 14 inside pages only: does place matter? x on each feature, page mean taken off, x shuffled inside pages
+  first              change per unit +0.031 p both ways 0.2027
+  last               change per unit -0.097 p both ways 0.0025
+  last_in_full_line  change per unit -0.151 p both ways 0.0005
+  par_first          change per unit +0.013 p both ways 0.5406
+  par_last           change per unit -0.030 p both ways 0.1542
+  par_line           change per unit +0.001 p both ways 0.7733
+  width              change per unit +0.059 p both ways 0.2414
+  words              change per unit -0.000 p both ways 0.9123
+  xpos               change per unit -0.018 p both ways 0.5669
+== 15 is the page rate a step or a slide? planted slide along the lines in today's page order (OU, length fitted to page/leaf likeness) v planted step per page
+  S real: near lines minus far +0.012, bottom->top minus mean +0.001 | slide 70 lines: near [0.011 0.037 0.067] bottom->top [-0.009  0.033  0.089]; runs with near this low 0.053
+  S real: near lines minus far +0.012, bottom->top minus mean +0.001 | slide 150 lines: near [-0.001  0.018  0.046] bottom->top [-0.014  0.022  0.06 ]; runs with near this low 0.290
+  S real: near lines minus far +0.012, bottom->top minus mean +0.001 | step: near [-0.017 -0.001  0.016] bottom->top [-0.031 -0.001  0.034]; runs with near this low 0.873
+  M real: near lines minus far +0.033, bottom->top minus mean -0.052 | slide 70 lines: near [-0.018  0.033  0.087] bottom->top [-0.034  0.029  0.105]; runs with near this low 0.487
+  M real: near lines minus far +0.033, bottom->top minus mean -0.052 | slide 150 lines: near [-0.023  0.016  0.065] bottom->top [-0.031  0.016  0.08 ]; runs with near this low 0.730
+  M real: near lines minus far +0.033, bottom->top minus mean -0.052 | step: near [-0.043 -0.001  0.057] bottom->top [-0.053 -0.     0.054]; runs with near this low 0.843
+== 16 second leaf, all groups; other choices; recto v verso
+  ain   S second minus first leaf -0.149 lower 5/6 p both 0.062 | verso minus recto -0.052 p 0.052
+  ain   M second minus first leaf +0.043 lower 3/5 p both 0.875 | verso minus recto -0.029 p 0.680
+  ain   P second minus first leaf +0.080 lower 1/5 p both 0.125 | verso minus recto -0.058 p 0.151
+  ar/al S second minus first leaf +0.059 lower 0/6 p both 0.031 | verso minus recto +0.005 p 0.886
+  ar/al M second minus first leaf -0.030 lower 3/5 p both 0.562 | verso minus recto -0.098 p 0.102
+  ar/al P second minus first leaf -0.074 lower 4/5 p both 0.188 | verso minus recto +0.055 p 0.377
+  or/ol S second minus first leaf +0.002 lower 2/6 p both 0.969 | verso minus recto -0.007 p 0.823
+  or/ol M second minus first leaf -0.065 lower 2/5 p both 0.500 | verso minus recto -0.074 p 0.022
+  or/ol P second minus first leaf -0.126 lower 4/5 p both 0.125 | verso minus recto +0.146 p 0.103
+  k/t   S second minus first leaf -0.032 lower 3/6 p both 0.250 | verso minus recto -0.040 p 0.151
+  k/t   M second minus first leaf +0.020 lower 2/5 p both 0.625 | verso minus recto +0.066 p 0.096
+  k/t   P second minus first leaf +0.127 lower 0/5 p both 0.062 | verso minus recto -0.012 p 0.756
+  ch/sh S second minus first leaf +0.033 lower 1/6 p both 0.156 | verso minus recto -0.020 p 0.489
+  ch/sh M second minus first leaf +0.027 lower 0/5 p both 0.062 | verso minus recto -0.042 p 0.032
+  ch/sh P second minus first leaf -0.003 lower 3/5 p both 1.000 | verso minus recto +0.090 p 0.051

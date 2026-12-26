@@ -1,0 +1,31 @@
+without ('bathing', 'M1') gain from sheet 7.68 leaf 5.97 best share 0.6
+without ('bathing', 'M2') gain from sheet 4.83 leaf 10.25 best share 0.5
+without ('bathing', 'M3') gain from sheet 4.90 leaf 13.77 best share 0.6
+without ('bathing', 'M4') gain from sheet 5.82 leaf 10.58 best share 0.6
+without ('bathing', 'M5') gain from sheet 5.00 leaf 10.61 best share 0.5
+without ('plantsB', 'D2') gain from sheet 5.61 leaf 10.64 best share 0.5
+without ('plantsB', 'E1') gain from sheet 6.28 leaf 11.45 best share 0.5
+without ('plantsB', 'E2') gain from sheet 6.00 leaf 10.89 best share 0.5
+without ('plantsB', 'F3') gain from sheet 7.02 leaf 9.03 best share 0.6
+without ('plantsB', 'G2') gain from sheet 5.31 leaf 10.25 best share 0.5
+without ('stars', 'T1') gain from sheet 3.24 leaf 9.50 best share 0.4
+without ('stars', 'T2') gain from sheet 6.18 leaf 9.49 best share 0.5
+without ('stars', 'T3') gain from sheet 3.59 leaf 6.14 best share 0.4
+without ('stars', 'T4') gain from sheet 4.83 leaf 9.41 best share 0.5
+without ('stars', 'T5') gain from sheet 5.40 leaf 9.70 best share 0.6
+without ('stars', 'T6') gain from sheet 5.10 leaf 10.35 best share 0.6
+ZL A total SD (sheet+leaf+page) best 0.30, 95% 0.00-0.55; not counting sheet-only: share=0 best 0.10
+ZL plantsA total SD (sheet+leaf+page) best 0.30, 95% 0.00-0.60; not counting sheet-only: share=0 best 0.25
+ZL B total SD (sheet+leaf+page) best 0.95, 95% 0.75-1.45; not counting sheet-only: share=0 best 1.00
+IT2a A total SD (sheet+leaf+page) best 0.25, 95% 0.00-0.55; not counting sheet-only: share=0 best 0.00
+IT2a plantsA total SD (sheet+leaf+page) best 0.30, 95% 0.00-0.60; not counting sheet-only: share=0 best 0.30
+IT2a B total SD (sheet+leaf+page) best 0.95, 95% 0.75-1.40; not counting sheet-only: share=0 best 1.05
+
+other style B pages
+   ('5', 'H', 'F1') f41r 1/2 f41v 7/8 f48r 9/13 f48v 3/8
+   ('5', 'H', 'H1') f57r 5/6 f66v 8/8
+   ('5', 'T', 'H1') f66r 18/18
+   ('2', 'T', 'M2') f76r 28/82
+   ('2', 'T', 'N1') f85r1 41/43 f86v6 76/89 f86v5 66/78
+   ('2', 'C', 'N1') f85r2 14/21 f86v4 5/6 f86v3 47/57
+   ('3', 'H', 'Q2') f94r 13/16 f94v 11/14 f95r1 21/27 f95r2 8/12 f95v2 11/22 f95v1 16/28

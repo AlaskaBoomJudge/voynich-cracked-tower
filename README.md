@@ -50,6 +50,7 @@ The house rules: practise a test on texts with a known answer before trying it o
 | *p* is not a plain dressed-up *k* in scribe 1's pages either, though *k* is truly short on paragraph top lines | own attack only ([pk](pk/FINDINGS.md)) |
 | Lines rich in *t* bunch together, but so do most sign choices, about three times as strongly as in normal books | own attack only ([tlines](tlines/FINDINGS.md)) |
 | Which of two near-copies came first? Our test is blind: programs known to copy don't show the arrow either | not scored on the Voynich ([direction](direction/FINDINGS.md)) |
+| Each style B page has its own rate of -ain versus -aiin. The other half of the same sheet is probably alike too, about half as strongly, but this is close to chance (about 1 in 20) and other letter choices do the same. It does not give a page order | attacked, page part holds, sheet part with limits ([sheetend](sheetend/FINDINGS.md)) |
 | Voynich words fill most of the possible start and end combinations (87 to 94%), real books 43 to 62% | not attacked ([cube](cube/FINDINGS.md)) |
 | The Voynich has two to seven times more one-off words that look perfectly valid than the real books tried | not attacked ([benford](benford/FINDINGS.md)) |
 | Styles A and B pair up by wiring alone about as well as two books in one language | not attacked ([parts](parts/FINDINGS.md)) |

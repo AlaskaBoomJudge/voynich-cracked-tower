@@ -171,6 +171,12 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** about 1,300 list entries and 40 draws a word; 21 to 28% of the words come from a list of short whole words. A trained detective catches it 95% of the time.
 - **Files:** [pen](pen)
 
+### A25. Endings -ain/-aiin: a page flavor, probably a sheet flavor
+- **Evidence:** style B, agreement above other sheets: same page .204, other side of the leaf .130, other leaf of the sheet .108 (chance .046 ZL, .065 IT2a). Style A flat.
+- **Use:** a generator of style B needs a rate per page that partly carries over to the sheet, and that moves with ch/sh.
+- **Limits:** sheet share .1 to .75; leaf-to-leaf drift explains the leaf part as well; no page order follows from the rates.
+- **Files:** [sheetend](sheetend)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.
