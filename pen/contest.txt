@@ -1,0 +1,11 @@
+  A1: 79.6 kinds [87, 96, 71, 46, 86, 84, 88] | handbook 929 entries | in copied runs 0.0% / one sign slack 6.3% (real pages 0.0 / 6.8) | one page supplies 28% (real 29%)
+  A2: 81.0 kinds [87, 80, 76, 71, 77, 98, 79] | handbook 809 entries | in copied runs 0.0% / one sign slack 8.0% (real pages 0.0 / 6.6) | one page supplies 29% (real 28%)
+  B1: 72.1 kinds [66, 91, 66, 33, 71, 94, 83] | handbook 1004 entries | in copied runs 0.0% / one sign slack 3.1% (real pages 0.0 / 5.4) | one page supplies 35% (real 35%)
+  B2: 76.6 kinds [58, 97, 60, 70, 84, 94, 73] | handbook 961 entries | in copied runs 0.0% / one sign slack 3.0% (real pages 0.0 / 5.9) | one page supplies 36% (real 39%)
+full                 77.3 [80, 81, 72, 77] | Sign chains 74; Stock of words 91; Look-alike neighbors 68; Joins across spaces 55; Line starts, ends 80; Paragraph tops 93; Page to page 81;
+no_stack             74.7 [78, 80, 70, 71] | Sign chains 77; Stock of words 94; Look-alike neighbors 66; Joins across spaces 56; Line starts, ends 80; Paragraph tops 93; Page to page 57;
+no_look_back         75.5 [79, 76, 70, 77] | Sign chains 81; Stock of words 88; Look-alike neighbors 62; Joins across spaces 53; Line starts, ends 82; Paragraph tops 93; Page to page 69;
+no_join_rule         72.7 [74, 77, 71, 69] | Sign chains 74; Stock of words 91; Look-alike neighbors 67; Joins across spaces 22; Line starts, ends 78; Paragraph tops 92; Page to page 84;
+no_line_rules        62.9 [66, 62, 60, 65] | Sign chains 72; Stock of words 79; Look-alike neighbors 52; Joins across spaces 54; Line starts, ends 17; Paragraph tops 92; Page to page 74;
+no_paragraph_rules   62.8 [66, 65, 58, 62] | Sign chains 75; Stock of words 80; Look-alike neighbors 69; Joins across spaces 54; Line starts, ends 79; Paragraph tops 0; Page to page 83;
+common_parts_only    73.0 [78, 72, 67, 76] | Sign chains 71; Stock of words 60; Look-alike neighbors 71; Joins across spaces 58; Line starts, ends 77; Paragraph tops 92; Page to page 82;

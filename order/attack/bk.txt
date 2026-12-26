@@ -1,0 +1,6 @@
+bathing, scribe 2 normal books n 102: threes agrees exactly with another measure 0.34 (also when the order is wrong 0.34), shared neighbors 0.76 | true order exact 0.05, true neighbors 0.63, by text from 0.46 to 0.83
+bathing, scribe 2 copied text n 75: threes agrees exactly with another measure 0.29 (also when the order is wrong 0.30), shared neighbors 0.69 | true order exact 0.07, true neighbors 0.47, by text from 0.34 to 0.55
+stars, scribe 3 normal books n 102: threes agrees exactly with another measure 0.28 (also when the order is wrong 0.24), shared neighbors 0.74 | true order exact 0.13, true neighbors 0.69, by text from 0.50 to 0.87
+stars, scribe 3 copied text n 75: threes agrees exactly with another measure 0.15 (also when the order is wrong 0.15), shared neighbors 0.59 | true order exact 0.01, true neighbors 0.41, by text from 0.34 to 0.49
+plants B, scribe 2 copied text n 75 exact 0.43 neighbors 0.76 chance neighbors 0.40
+plants A, scribe 1 copied text n 12 exact 0.00 neighbors 0.53 chance neighbors 0.08

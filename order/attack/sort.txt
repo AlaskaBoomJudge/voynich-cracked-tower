@@ -1,0 +1,76 @@
+
+== stars, scribe 3 ZL; words per sheet {'103|116': 1539, '104|115': 1796, '105|114': 1614, '106|113': 1907, '107|112': 1770, '108|111': 2267}
+  words                   103|116 108|111 107|112 105|114 104|115 106|113 | neighbors shared with published [0.8] | size against place r +0.06
+  pairs                   103|116 108|111 107|112 106|113 104|115 105|114 | neighbors shared with published [1.0] | size against place r -0.19
+  threes                  103|116 108|111 107|112 106|113 104|115 105|114 | neighbors shared with published [1.0] | size against place r -0.19
+  words plain cosine      103|116 108|111 107|112 106|113 105|114 104|115 | neighbors shared with published [0.8] | size against place r -0.11
+  words tf-idf            105|114 104|115 106|113 103|116 108|111 107|112 | neighbors shared with published [0.8] | size against place r +0.38
+  words JS                103|116 108|111 107|112 106|113 104|115 105|114 | neighbors shared with published [1.0] | size against place r -0.19
+  words shared (Jaccard)  103|116 108|111 107|112 104|115 106|113 105|114 | neighbors shared with published [0.6] | size against place r -0.14
+  top 50 words, Delta     103|116 108|111 107|112 106|113 104|115 105|114 | neighbors shared with published [1.0] | size against place r -0.19
+  threes plain cosine     103|116 108|111 107|112 106|113 105|114 104|115 | neighbors shared with published [0.8] | size against place r -0.11
+  threes JS               103|116 108|111 107|112 106|113 104|115 105|114 | neighbors shared with published [1.0] | size against place r -0.19
+  pairs of measures giving the very same order 0.24 (chance 0.003)
+  one page left out: exact [0.78] neighbors [0.96] of 23
+  without each page's first line: 103|116 108|111 107|112 106|113 104|115 105|114
+  threes, every sheet cut to 1385 words, 300 draws: exact [np.float64(0.72)] neighbors [np.float64(0.94)] commonest 0.7166666666666667
+  threes, lines redrawn: exact [np.float64(0.61)] neighbors [np.float64(0.92)]
+  words, every sheet cut to 1385 words, 300 draws: exact [np.float64(0.01)] neighbors [np.float64(0.79)] commonest 0.9033333333333333
+  words, lines redrawn: exact [np.float64(0.13)] neighbors [np.float64(0.79)]
+
+== stars, scribe 3 IT2a; words per sheet {'103|116': 1513, '104|115': 1739, '105|114': 1569, '106|113': 1870, '107|112': 1754, '108|111': 2237}
+  words                   103|116 108|111 107|112 105|114 104|115 106|113 | neighbors shared with published [0.8] | size against place r +0.02
+  pairs                   103|116 108|111 107|112 106|113 104|115 105|114 | neighbors shared with published [1.0] | size against place r -0.23
+  threes                  103|116 108|111 107|112 106|113 104|115 105|114 | neighbors shared with published [1.0] | size against place r -0.23
+  words plain cosine      103|116 108|111 107|112 106|113 105|114 104|115 | neighbors shared with published [0.8] | size against place r -0.16
+  words tf-idf            105|114 104|115 106|113 103|116 108|111 107|112 | neighbors shared with published [0.8] | size against place r +0.43
+  words JS                103|116 108|111 107|112 106|113 104|115 105|114 | neighbors shared with published [1.0] | size against place r -0.23
+  words shared (Jaccard)  103|116 108|111 107|112 104|115 106|113 105|114 | neighbors shared with published [0.6] | size against place r -0.17
+  top 50 words, Delta     103|116 108|111 107|112 106|113 105|114 104|115 | neighbors shared with published [0.8] | size against place r -0.16
+  threes plain cosine     103|116 108|111 107|112 106|113 105|114 104|115 | neighbors shared with published [0.8] | size against place r -0.16
+  threes JS               103|116 108|111 107|112 106|113 104|115 105|114 | neighbors shared with published [1.0] | size against place r -0.23
+  pairs of measures giving the very same order 0.20 (chance 0.003)
+  one page left out: exact [0.7] neighbors [0.94] of 23
+  without each page's first line: 103|116 108|111 107|112 106|113 104|115 105|114
+  threes, every sheet cut to 1361 words, 300 draws: exact [np.float64(0.46)] neighbors [np.float64(0.89)] commonest 0.5133333333333333
+  threes, lines redrawn: exact [np.float64(0.53)] neighbors [np.float64(0.9)]
+  words, every sheet cut to 1361 words, 300 draws: exact [np.float64(0.0)] neighbors [np.float64(0.78)] commonest 0.8766666666666667
+  words, lines redrawn: exact [np.float64(0.05)] neighbors [np.float64(0.76)]
+
+== bathing, scribe 2 ZL; words per sheet {'75|84': 1437, '76|83': 998, '77|82': 1226, '78|81': 1048, '79|80': 1551}
+  words                   76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  pairs                   76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  threes                  76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  words plain cosine      76|83 77|82 75|84 78|81 79|80 | neighbors shared with published [0.5, 0.25] | size against place r +0.61
+  words tf-idf            76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  words JS                76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  words shared (Jaccard)  76|83 78|81 75|84 79|80 77|82 | neighbors shared with published [0.75, 0.25] | size against place r +0.63
+  top 50 words, Delta     76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  threes plain cosine     75|84 78|81 76|83 77|82 79|80 | neighbors shared with published [0.75, 0.25] | size against place r +0.27
+  threes JS               76|83 77|82 78|81 75|84 79|80 | neighbors shared with published [0.75, 0.5] | size against place r +0.87
+  pairs of measures giving the very same order 0.33 (chance 0.017)
+  one page left out: exact [0.95 0.  ] neighbors [0.99 0.25] of 19
+  without each page's first line: 76|83 77|82 79|80 75|84 78|81
+  threes, every sheet cut to 898 words, 300 draws: exact [np.float64(0.71), np.float64(0.0)] neighbors [np.float64(0.93), np.float64(0.25)] commonest 0.7133333333333334
+  threes, lines redrawn: exact [np.float64(0.87), np.float64(0.0)] neighbors [np.float64(0.97), np.float64(0.26)]
+  words, every sheet cut to 898 words, 300 draws: exact [np.float64(0.9), np.float64(0.0)] neighbors [np.float64(0.97), np.float64(0.26)] commonest 0.8966666666666666
+  words, lines redrawn: exact [np.float64(0.9), np.float64(0.0)] neighbors [np.float64(0.97), np.float64(0.26)]
+
+== bathing, scribe 2 IT2a; words per sheet {'75|84': 1427, '76|83': 995, '77|82': 1213, '78|81': 1042, '79|80': 1553}
+  words                   76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  pairs                   76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  threes                  76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  words plain cosine      76|83 77|82 75|84 78|81 79|80 | neighbors shared with published [0.5, 0.25] | size against place r +0.62
+  words tf-idf            76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  words JS                76|83 77|82 79|80 75|84 78|81 | neighbors shared with published [1.0, 0.25] | size against place r +0.20
+  words shared (Jaccard)  76|83 78|81 75|84 79|80 77|82 | neighbors shared with published [0.75, 0.25] | size against place r +0.62
+  top 50 words, Delta     75|84 78|81 76|83 77|82 79|80 | neighbors shared with published [0.75, 0.25] | size against place r +0.28
+  threes plain cosine     75|84 78|81 76|83 77|82 79|80 | neighbors shared with published [0.75, 0.25] | size against place r +0.28
+  threes JS               76|83 77|82 78|81 75|84 79|80 | neighbors shared with published [0.75, 0.5] | size against place r +0.87
+  pairs of measures giving the very same order 0.24 (chance 0.017)
+  one page left out: exact [0.95 0.  ] neighbors [0.99 0.25] of 19
+  without each page's first line: 76|83 77|82 79|80 75|84 78|81
+  threes, every sheet cut to 895 words, 300 draws: exact [np.float64(0.71), np.float64(0.0)] neighbors [np.float64(0.93), np.float64(0.25)] commonest 0.7066666666666667
+  threes, lines redrawn: exact [np.float64(0.92), np.float64(0.0)] neighbors [np.float64(0.98), np.float64(0.25)]
+  words, every sheet cut to 895 words, 300 draws: exact [np.float64(0.96), np.float64(0.0)] neighbors [np.float64(0.99), np.float64(0.25)] commonest 0.9633333333333334
+  words, lines redrawn: exact [np.float64(0.95), np.float64(0.0)] neighbors [np.float64(0.99), np.float64(0.26)]

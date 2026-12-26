@@ -1,0 +1,3 @@
+words: same quire minus other quires +0.020, chance 0.1379 | quire 2 pair with quire 5 pair +0.023, chance 0.0554; all four cells [[-0.09, 0.1], [0.01, 0.08]] ranks of each partner [15, 3, 6, 2] of 23
+pairs: same quire minus other quires +0.060, chance 0.0979 | quire 2 pair with quire 5 pair +0.221, chance 0.0081; all four cells [[-0.1, 0.37], [0.2, 0.41]] ranks of each partner [12, 1, 4, 1] of 23
+threes: same quire minus other quires +0.041, chance 0.0941 | quire 2 pair with quire 5 pair +0.122, chance 0.0140; all four cells [[-0.11, 0.24], [0.09, 0.27]] ranks of each partner [15, 1, 6, 1] of 23

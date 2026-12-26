@@ -1,0 +1,16 @@
+page | all words | t/k +0.0438 z +6.6 p 0.0005; o/a +0.0188 z +8.6 p 0.0005; r/l +0.0251 z +4.7 p 0.0005; d/l +0.0355 z +9.5 p 0.0005; ch/sh +0.0201 z +3.0 p 0.0015
+page | same word out | t/k +0.0456 z +6.5 p 0.0005; o/a +0.0195 z +8.4 p 0.0005; r/l +0.0253 z +4.6 p 0.0005; d/l +0.0369 z +9.4 p 0.0005; ch/sh +0.0205 z +2.9 p 0.0015
+page | same but for t/k out | t/k +0.0519 z +7.4 p 0.0005; o/a +0.0190 z +8.1 p 0.0005; r/l +0.0253 z +4.5 p 0.0005; d/l +0.0359 z +9.1 p 0.0005; ch/sh +0.0200 z +2.9 p 0.0015
+page | near words out | t/k +0.0478 z +5.5 p 0.0005; o/a +0.0221 z +7.3 p 0.0005; r/l +0.0283 z +4.2 p 0.0005; d/l +0.0352 z +6.9 p 0.0005; ch/sh +0.0212 z +2.3 p 0.0110
+par | all words | t/k +0.0184 z +3.5 p 0.0005; o/a +0.0059 z +3.8 p 0.0005; r/l +0.0089 z +2.2 p 0.0165; d/l +0.0137 z +5.0 p 0.0005; ch/sh +0.0073 z +1.3 p 0.0990
+par | same word out | t/k +0.0194 z +3.5 p 0.0005; o/a +0.0064 z +3.8 p 0.0005; r/l +0.0096 z +2.2 p 0.0115; d/l +0.0142 z +4.9 p 0.0005; ch/sh +0.0098 z +1.6 p 0.0565
+par | same but for t/k out | t/k +0.0243 z +4.4 p 0.0005; o/a +0.0061 z +3.5 p 0.0005; r/l +0.0096 z +2.2 p 0.0120; d/l +0.0134 z +4.6 p 0.0005; ch/sh +0.0095 z +1.5 p 0.0610
+par | near words out | t/k +0.0203 z +2.8 p 0.0030; o/a +0.0076 z +3.3 p 0.0010; r/l +0.0114 z +2.1 p 0.0195; d/l +0.0127 z +3.4 p 0.0005; ch/sh +0.0147 z +1.8 p 0.0405
+compared with what the frame takes elsewhere | page | t/k +0.0373 z +6.1 p 0.0005
+compared with what the frame takes elsewhere | par | t/k +0.0144 z +3.0 p 0.0020
+compared with what the frame, no q takes elsewhere | page | t/k +0.0408 z +6.4 p 0.0005
+compared with what the frame, no q takes elsewhere | par | t/k +0.0169 z +3.4 p 0.0005
+
+real	0m16.670s
+user	0m0.000s
+sys	0m0.015s

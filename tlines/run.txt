@@ -1,0 +1,165 @@
+lines 4130 t 5163 k 9221
+
+== shuffle page, neighbor pairs 2650; corrected p = largest z of its family (choices 13, signs 19)
+t/k                  link +0.0251 shuffled -0.0186 | +0.0436 z +6.6 p 0.0005 | corrected 0.0000
+T/K (benched)        link -0.0581 shuffled -0.1005 | +0.0424 z +1.1 p 0.1359 | corrected 0.8145
+p/f                  link -0.3716 shuffled -0.2491 | -0.1225 z -1.0 p 0.8421 | corrected 1.0000
+benched/plain tall   link +0.0040 shuffled -0.0176 | +0.0216 z +4.5 p 0.0005 | corrected 0.0000
+o/a                  link +0.0128 shuffled -0.0061 | +0.0189 z +8.6 p 0.0005 | corrected 0.0000
+ch/sh                link +0.0002 shuffled -0.0201 | +0.0203 z +3.0 p 0.0015 | corrected 0.0160
+r/l                  link +0.0105 shuffled -0.0147 | +0.0252 z +4.7 p 0.0005 | corrected 0.0000
+iin/in               link +0.0004 shuffled -0.0311 | +0.0315 z +2.3 p 0.0135 | corrected 0.1455
+ee/e                 link +0.0113 shuffled -0.0127 | +0.0240 z +3.8 p 0.0005 | corrected 0.0010
+qo/o start           link +0.0184 shuffled -0.0164 | +0.0348 z +4.8 p 0.0005 | corrected 0.0000
+y/other end          link +0.0099 shuffled -0.0081 | +0.0180 z +6.5 p 0.0005 | corrected 0.0000
+d/l                  link +0.0260 shuffled -0.0096 | +0.0356 z +9.5 p 0.0005 | corrected 0.0000
+s/r                  link +0.0009 shuffled -0.0289 | +0.0298 z +3.4 p 0.0005 | corrected 0.0035
+sign o               link +0.0009 shuffled -0.0011 | +0.0020 z +6.4 p 0.0005 | corrected 0.0000
+sign e               link +0.0049 shuffled -0.0016 | +0.0065 z +10.6 p 0.0005 | corrected 0.0000
+sign y               link +0.0003 shuffled -0.0013 | +0.0015 z +4.0 p 0.0005 | corrected 0.0015
+sign a               link +0.0033 shuffled -0.0011 | +0.0044 z +9.5 p 0.0005 | corrected 0.0000
+sign d               link +0.0032 shuffled -0.0012 | +0.0045 z +9.8 p 0.0005 | corrected 0.0000
+sign i               link +0.0033 shuffled -0.0022 | +0.0055 z +7.5 p 0.0005 | corrected 0.0000
+sign C               link +0.0005 shuffled -0.0014 | +0.0019 z +4.4 p 0.0005 | corrected 0.0010
+sign l               link +0.0026 shuffled -0.0014 | +0.0040 z +7.4 p 0.0005 | corrected 0.0000
+sign k               link -0.0000 shuffled -0.0011 | +0.0010 z +2.7 p 0.0050 | corrected 0.0715
+sign r               link +0.0008 shuffled -0.0017 | +0.0026 z +4.4 p 0.0010 | corrected 0.0010
+sign n               link +0.0015 shuffled -0.0012 | +0.0026 z +6.3 p 0.0005 | corrected 0.0000
+sign q               link +0.0007 shuffled -0.0010 | +0.0018 z +4.2 p 0.0005 | corrected 0.0015
+sign t               link +0.0030 shuffled -0.0016 | +0.0046 z +8.2 p 0.0005 | corrected 0.0000
+sign S               link +0.0011 shuffled -0.0015 | +0.0026 z +4.8 p 0.0005 | corrected 0.0000
+sign s               link -0.0006 shuffled -0.0018 | +0.0012 z +2.3 p 0.0140 | corrected 0.2115
+sign p               link -0.0017 shuffled -0.0014 | -0.0003 z -0.4 p 0.6312 | corrected 1.0000
+sign m               link -0.0005 shuffled -0.0017 | +0.0012 z +1.8 p 0.0335 | corrected 0.4555
+sign T               link +0.0002 shuffled -0.0021 | +0.0024 z +3.6 p 0.0010 | corrected 0.0050
+sign K               link -0.0005 shuffled -0.0017 | +0.0012 z +2.1 p 0.0185 | corrected 0.2700
+rate link t minus k 0.0035 p 0.0004997501249375312
+
+== shuffle par, neighbor pairs 2650; corrected p = largest z of its family (choices 13, signs 19)
+t/k                  link +0.0251 shuffled +0.0066 | +0.0184 z +3.5 p 0.0005 | corrected 0.0020
+T/K (benched)        link -0.0581 shuffled -0.0503 | -0.0078 z -0.3 p 0.5942 | corrected 1.0000
+p/f                  link -0.3716 shuffled -0.1972 | -0.1744 z -1.8 p 0.9575 | corrected 1.0000
+benched/plain tall   link +0.0040 shuffled -0.0096 | +0.0136 z +3.4 p 0.0005 | corrected 0.0035
+o/a                  link +0.0128 shuffled +0.0069 | +0.0059 z +3.8 p 0.0005 | corrected 0.0005
+ch/sh                link +0.0002 shuffled -0.0071 | +0.0073 z +1.3 p 0.0990 | corrected 0.7485
+r/l                  link +0.0105 shuffled +0.0016 | +0.0089 z +2.2 p 0.0165 | corrected 0.1830
+iin/in               link +0.0004 shuffled -0.0168 | +0.0172 z +1.6 p 0.0575 | corrected 0.5230
+ee/e                 link +0.0113 shuffled +0.0016 | +0.0096 z +1.9 p 0.0290 | corrected 0.2885
+qo/o start           link +0.0184 shuffled +0.0113 | +0.0071 z +1.3 p 0.1084 | corrected 0.7400
+y/other end          link +0.0099 shuffled +0.0052 | +0.0047 z +2.2 p 0.0140 | corrected 0.1670
+d/l                  link +0.0260 shuffled +0.0123 | +0.0137 z +5.0 p 0.0005 | corrected 0.0000
+s/r                  link +0.0009 shuffled -0.0080 | +0.0089 z +1.3 p 0.1014 | corrected 0.7165
+sign o               link +0.0009 shuffled +0.0003 | +0.0006 z +2.5 p 0.0085 | corrected 0.1185
+sign e               link +0.0049 shuffled +0.0026 | +0.0023 z +5.1 p 0.0005 | corrected 0.0000
+sign y               link +0.0003 shuffled +0.0001 | +0.0002 z +0.6 p 0.2549 | corrected 0.9905
+sign a               link +0.0033 shuffled +0.0019 | +0.0014 z +4.0 p 0.0005 | corrected 0.0010
+sign d               link +0.0032 shuffled +0.0019 | +0.0013 z +4.1 p 0.0005 | corrected 0.0010
+sign i               link +0.0033 shuffled +0.0018 | +0.0016 z +2.9 p 0.0020 | corrected 0.0350
+sign C               link +0.0005 shuffled -0.0003 | +0.0008 z +2.4 p 0.0095 | corrected 0.1550
+sign l               link +0.0026 shuffled +0.0008 | +0.0019 z +4.6 p 0.0005 | corrected 0.0000
+sign k               link -0.0000 shuffled -0.0005 | +0.0005 z +1.6 p 0.0625 | corrected 0.6550
+sign r               link +0.0008 shuffled +0.0005 | +0.0004 z +0.8 p 0.2039 | corrected 0.9825
+sign n               link +0.0015 shuffled +0.0005 | +0.0009 z +3.1 p 0.0020 | corrected 0.0215
+sign q               link +0.0007 shuffled +0.0002 | +0.0006 z +1.7 p 0.0445 | corrected 0.5845
+sign t               link +0.0030 shuffled +0.0007 | +0.0022 z +5.2 p 0.0005 | corrected 0.0000
+sign S               link +0.0011 shuffled -0.0000 | +0.0011 z +2.5 p 0.0055 | corrected 0.1185
+sign s               link -0.0006 shuffled -0.0009 | +0.0003 z +0.8 p 0.2184 | corrected 0.9850
+sign p               link -0.0017 shuffled -0.0011 | -0.0006 z -0.9 p 0.7966 | corrected 1.0000
+sign m               link -0.0005 shuffled -0.0011 | +0.0006 z +1.1 p 0.1244 | corrected 0.8975
+sign T               link +0.0002 shuffled -0.0010 | +0.0013 z +2.3 p 0.0125 | corrected 0.1850
+sign K               link -0.0005 shuffled -0.0009 | +0.0004 z +0.9 p 0.1924 | corrected 0.9765
+rate link t minus k 0.0018 p 0.0004997501249375312
+
+== shuffle block, neighbor pairs 2650; corrected p = largest z of its family (choices 13, signs 19)
+t/k                  link +0.0251 shuffled +0.0149 | +0.0101 z +2.3 p 0.0155 | corrected 0.1430
+T/K (benched)        link -0.0581 shuffled -0.0442 | -0.0139 z -0.5 p 0.6917 | corrected 1.0000
+p/f                  link -0.3716 shuffled -0.2421 | -0.1295 z -1.4 p 0.9210 | corrected 1.0000
+benched/plain tall   link +0.0040 shuffled -0.0055 | +0.0095 z +2.7 p 0.0035 | corrected 0.0425
+o/a                  link +0.0128 shuffled +0.0086 | +0.0042 z +3.2 p 0.0025 | corrected 0.0105
+ch/sh                link +0.0002 shuffled -0.0061 | +0.0063 z +1.2 p 0.1139 | corrected 0.7570
+r/l                  link +0.0105 shuffled +0.0071 | +0.0034 z +0.9 p 0.1724 | corrected 0.8985
+iin/in               link +0.0004 shuffled -0.0104 | +0.0108 z +1.1 p 0.1259 | corrected 0.8085
+ee/e                 link +0.0113 shuffled +0.0036 | +0.0077 z +1.7 p 0.0435 | corrected 0.4140
+qo/o start           link +0.0184 shuffled +0.0178 | +0.0006 z +0.1 p 0.4418 | corrected 0.9995
+y/other end          link +0.0099 shuffled +0.0078 | +0.0021 z +1.2 p 0.1169 | corrected 0.7955
+d/l                  link +0.0260 shuffled +0.0216 | +0.0044 z +2.0 p 0.0215 | corrected 0.2335
+s/r                  link +0.0009 shuffled -0.0028 | +0.0037 z +0.6 p 0.2764 | corrected 0.9790
+sign o               link +0.0009 shuffled +0.0005 | +0.0004 z +2.0 p 0.0205 | corrected 0.3235
+sign e               link +0.0049 shuffled +0.0037 | +0.0013 z +3.5 p 0.0005 | corrected 0.0055
+sign y               link +0.0003 shuffled +0.0003 | +0.0000 z +0.1 p 0.4728 | corrected 0.9995
+sign a               link +0.0033 shuffled +0.0024 | +0.0009 z +3.2 p 0.0010 | corrected 0.0180
+sign d               link +0.0032 shuffled +0.0027 | +0.0005 z +1.8 p 0.0315 | corrected 0.4335
+sign i               link +0.0033 shuffled +0.0022 | +0.0011 z +2.3 p 0.0110 | corrected 0.1935
+sign C               link +0.0005 shuffled -0.0001 | +0.0006 z +2.1 p 0.0150 | corrected 0.2690
+sign l               link +0.0026 shuffled +0.0020 | +0.0006 z +2.0 p 0.0255 | corrected 0.3450
+sign k               link -0.0000 shuffled -0.0001 | +0.0001 z +0.3 p 0.3848 | corrected 0.9995
+sign r               link +0.0008 shuffled +0.0010 | -0.0002 z -0.5 p 0.6912 | corrected 1.0000
+sign n               link +0.0015 shuffled +0.0011 | +0.0004 z +1.7 p 0.0420 | corrected 0.5530
+sign q               link +0.0007 shuffled +0.0007 | +0.0001 z +0.2 p 0.4358 | corrected 0.9995
+sign t               link +0.0030 shuffled +0.0017 | +0.0012 z +3.4 p 0.0005 | corrected 0.0070
+sign S               link +0.0011 shuffled +0.0004 | +0.0006 z +1.6 p 0.0465 | corrected 0.5890
+sign s               link -0.0006 shuffled -0.0006 | -0.0000 z -0.1 p 0.5272 | corrected 1.0000
+sign p               link -0.0017 shuffled -0.0011 | -0.0006 z -1.1 p 0.8676 | corrected 1.0000
+sign m               link -0.0005 shuffled -0.0011 | +0.0006 z +1.3 p 0.0905 | corrected 0.7905
+sign T               link +0.0002 shuffled -0.0006 | +0.0008 z +1.7 p 0.0410 | corrected 0.5345
+sign K               link -0.0005 shuffled -0.0006 | +0.0001 z +0.2 p 0.4113 | corrected 0.9995
+rate link t minus k 0.0012 p 0.0024987506246876563
+
+plain words, page shuffle: after richer/poorer (array([0.37587624, 0.297669  ]), array([0.34721634, 0.33011635]), np.float64(0.0004997501249375312))
+paragraph shuffle (array([0.37587624, 0.297669  ]), array([0.36622689, 0.3146982 ]), np.float64(0.001999000499750125))
+
+== reach, t/k (page shuffle)
+distance 1                         pairs  2650 | t/k +0.0436 z +6.6 p 0.0005 | t rate +0.0046 z +8.2 p 0.0005 | k rate +0.0010 z +2.7 p 0.0050
+distance 2                         pairs  1983 | t/k +0.0283 z +3.7 p 0.0005 | t rate +0.0025 z +3.8 p 0.0005 | k rate +0.0010 z +2.2 p 0.0180
+distance 3                         pairs  1484 | t/k +0.0227 z +2.5 p 0.0060 | t rate +0.0011 z +1.5 p 0.0675 | k rate +0.0010 z +2.0 p 0.0290
+distance 4                         pairs  1128 | t/k +0.0070 z +0.7 p 0.2534 | t rate +0.0004 z +0.5 p 0.3208 | k rate +0.0006 z +1.1 p 0.1414
+distance 5                         pairs   869 | t/k +0.0153 z +1.2 p 0.1074 | t rate +0.0009 z +0.8 p 0.2044 | k rate +0.0010 z +1.5 p 0.0760
+distance 6                         pairs   690 | t/k +0.0041 z +0.3 p 0.3748 | t rate -0.0010 z -0.9 p 0.8111 | k rate +0.0018 z +2.3 p 0.0100
+distance 5 to 12                   pairs  3712 | t/k +0.0104 z +2.0 p 0.0210 | t rate +0.0003 z +0.7 p 0.2384 | k rate +0.0008 z +2.9 p 0.0015
+over a border, last line + top     pairs   533 | t/k +0.0270 z +2.0 p 0.0205 | t rate +0.0024 z +2.2 p 0.0175 | k rate +0.0010 z +1.3 p 0.1019
+top + second line                  pairs   740 | t/k +0.0329 z +2.8 p 0.0025 | t rate +0.0026 z +3.0 p 0.0020 | k rate +0.0012 z +1.8 p 0.0375
+body to body over a border, 2      pairs   533 | t/k -0.0073 z -0.5 p 0.7001 | t rate -0.0006 z -0.5 p 0.7196 | k rate -0.0002 z -0.3 p 0.5897
+body to body over a border, 3      pairs   927 | t/k +0.0261 z +2.3 p 0.0080 | t rate +0.0025 z +2.8 p 0.0030 | k rate +0.0007 z +1.2 p 0.1129
+
+== parts
+odd sheets                         pairs  1267 | t/k +0.0474 z +5.2 p 0.0005 | t rate +0.0042 z +5.5 p 0.0005 | k rate +0.0016 z +3.1 p 0.0010
+   paragraph shuffle               pairs  1267 | t/k +0.0236 z +3.2 p 0.0010 | t rate +0.0024 z +3.7 p 0.0005 | k rate +0.0007 z +1.7 p 0.0475
+even sheets                        pairs  1383 | t/k +0.0393 z +4.0 p 0.0005 | t rate +0.0051 z +6.2 p 0.0005 | k rate +0.0004 z +0.8 p 0.2324
+   paragraph shuffle               pairs  1383 | t/k +0.0125 z +1.7 p 0.0385 | t rate +0.0021 z +3.6 p 0.0005 | k rate +0.0002 z +0.5 p 0.3248
+style A                            pairs  1089 | t/k +0.0455 z +3.5 p 0.0005 | t rate +0.0046 z +4.5 p 0.0005 | k rate +0.0020 z +2.6 p 0.0085
+   paragraph shuffle               pairs  1089 | t/k +0.0189 z +1.7 p 0.0445 | t rate +0.0035 z +3.9 p 0.0005 | k rate +0.0007 z +1.2 p 0.1199
+style B                            pairs  1520 | t/k +0.0428 z +5.5 p 0.0005 | t rate +0.0046 z +6.8 p 0.0005 | k rate +0.0007 z +1.7 p 0.0505
+   paragraph shuffle               pairs  1520 | t/k +0.0186 z +3.1 p 0.0010 | t rate +0.0018 z +3.6 p 0.0005 | k rate +0.0003 z +1.0 p 0.1609
+scribe 1                           pairs  1023 | t/k +0.0373 z +2.8 p 0.0045 | t rate +0.0048 z +4.5 p 0.0005 | k rate +0.0015 z +2.0 p 0.0305
+scribe 2                           pairs   906 | t/k +0.0446 z +4.2 p 0.0005 | t rate +0.0051 z +5.6 p 0.0005 | k rate +0.0007 z +1.3 p 0.1009
+scribe 3                           pairs   598 | t/k +0.0450 z +3.7 p 0.0005 | t rate +0.0041 z +4.0 p 0.0005 | k rate +0.0013 z +2.0 p 0.0225
+scribe 4                           pairs    42 | t/k +0.0467 z +0.9 p 0.1944 | t rate +0.0007 z +0.2 p 0.4113 | k rate +0.0060 z +1.6 p 0.0565
+scribe 5                           pairs    62 | t/k +0.0467 z +1.4 p 0.0805 | t rate +0.0023 z +0.9 p 0.1864 | k rate +0.0003 z +0.1 p 0.4688
+style A scribe 1                   pairs  1023 | t/k +0.0373 z +2.8 p 0.0045 | t rate +0.0048 z +4.5 p 0.0005 | k rate +0.0015 z +2.0 p 0.0305
+   paragraph shuffle               pairs  1023 | t/k +0.0202 z +1.7 p 0.0495 | t rate +0.0039 z +4.1 p 0.0005 | k rate +0.0008 z +1.3 p 0.1019
+pictures H                         pairs  1114 | t/k +0.0257 z +2.4 p 0.0095 | t rate +0.0036 z +3.9 p 0.0005 | k rate +0.0011 z +1.6 p 0.0530
+pictures S                         pairs   580 | t/k +0.0500 z +4.0 p 0.0005 | t rate +0.0047 z +4.4 p 0.0005 | k rate +0.0013 z +1.9 p 0.0335
+pictures B                         pairs   573 | t/k +0.0468 z +3.3 p 0.0015 | t rate +0.0061 z +5.0 p 0.0005 | k rate +0.0003 z +0.3 p 0.3608
+pictures P                         pairs   136 | t/k +0.0228 z +1.0 p 0.1614 | t rate +0.0035 z +2.0 p 0.0315 | k rate +0.0007 z +0.6 p 0.2904
+page redraws: all ([np.float64(0.04310854792186187)], array([0.02905464, 0.05677497]))
+scribe 3 minus others ([np.float64(0.044792227954237734), np.float64(0.04223464538514812)], array([-0.02747989,  0.03117825]))
+style A minus B ([np.float64(0.04462492227779967), np.float64(0.04243789512000371)], array([-0.03065205,  0.0341705 ]))
+
+== breaking tests
+each word once per line            pairs  2650 | t/k +0.0440 z +6.7 p 0.0005 | t rate +0.0046 z +8.2 p 0.0005 | k rate +0.0010 z +2.6 p 0.0045
+first and last word dropped        pairs  2650 | t/k +0.0521 z +6.3 p 0.0005 | t rate +0.0055 z +7.5 p 0.0005 | k rate +0.0014 z +3.0 p 0.0015
+last word dropped                  pairs  2650 | t/k +0.0477 z +6.6 p 0.0005 | t rate +0.0048 z +7.8 p 0.0005 | k rate +0.0012 z +2.9 p 0.0020
+first word dropped                 pairs  2650 | t/k +0.0465 z +6.2 p 0.0005 | t rate +0.0052 z +7.9 p 0.0005 | k rate +0.0011 z +2.7 p 0.0030
+words with q dropped               pairs  2650 | t/k +0.0441 z +5.0 p 0.0005 | t rate +0.0048 z +7.1 p 0.0005 | k rate +0.0009 z +1.7 p 0.0445
+only words with q                  pairs  2650 | t/k +0.0237 z +1.3 p 0.0965 | t rate +0.0038 z +1.8 p 0.0380 | k rate -0.0000 z -0.0 p 0.5152
+words with ? dropped               pairs  2650 | t/k +0.0436 z +6.5 p 0.0005 | t rate +0.0047 z +8.2 p 0.0005 | k rate +0.0010 z +2.6 p 0.0050
+ten pages that carry most: ['f111r', 'f58r', 'f76v', 'f86v5', 'f80v', 'f34r', 'f116r', 'f112r', 'f107r', 'f66r']
+without them (unfair, one-sided)   pairs  2374 | t/k +0.0273 z +3.8 p 0.0005 | t rate +0.0038 z +6.3 p 0.0005 | k rate +0.0005 z +1.4 p 0.0750
+only pages with 2+ paragraphs      pairs  2241 | t/k +0.0451 z +6.1 p 0.0005 | t rate +0.0046 z +7.6 p 0.0005 | k rate +0.0011 z +2.7 p 0.0050
+line-place habits taken out +0.0444 z +6.7 p 0.0005
+
+== second reading, IT2a
+IT2a page                          pairs  2484 | t/k +0.0411 z +6.0 p 0.0005 | t rate +0.0046 z +7.8 p 0.0005 | k rate +0.0012 z +3.2 p 0.0010
+IT2a paragraph                     pairs  2484 | t/k +0.0160 z +3.1 p 0.0015 | t rate +0.0022 z +5.0 p 0.0005 | k rate +0.0005 z +1.7 p 0.0535
+(array([0.37618048, 0.29314132]), array([0.34770324, 0.32901486]), np.float64(0.0004997501249375312))
+ZL same pages                      pairs  2527 | t/k +0.0433 z +6.3 p 0.0005 | t rate +0.0047 z +8.1 p 0.0005 | k rate +0.0011 z +3.0 p 0.0020

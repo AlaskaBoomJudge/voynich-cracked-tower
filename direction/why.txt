@@ -1,0 +1,2 @@
+skribe: mean excess 0.91, error per 18,410-word book 0.68; words for z>2.6 in 80%: 121,662
+{'all': 90981, 'one sign': 44836, 'commoner copy': 17031, 'same': 26140, 'rarer copy': 23621, 'tie': 4184} copy rarer share of non-ties 0.5810538226901506

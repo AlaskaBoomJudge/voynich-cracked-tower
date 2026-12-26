@@ -28,7 +28,7 @@ The pictures here are the corrected ones: colors now compare each word with word
 - A GPT with 267,600 parameters that reads one sign at a time (39 kinds, counting spaces, line ends and page starts) and guesses the next one. Eight copies; each page is rated by a copy that never studied its sheet.
 - **Size hardly matters:** 0.13 to 4 million parameters all end near 1.94 to 1.96 bits per sign on the choosing pages. The best simple letter chain gets 2.18 there.
 - **Memory matters more:** 12 signs of memory 2.13, 48 signs 2.05, 384 signs 1.95, then no more gain.
-- **Not finished:** a Latin twin for comparison (the first one was too weak to use), and the test of page flavor against word order.
+- **Latin twin (done, not attacked):** remembering 384 signs and not just 48 saves 4.7% on the Voynich and 0.8% on a Latin book. With words shuffled inside the page the Voynich still saves 3.2%, so about two thirds is page flavor. One Latin book; see [PROTOCOL.md](PROTOCOL.md) and context.png.
 
 Close-ups: [f77v](close_f77v.png), [f105v](close_f105v.png). To rerun you need PyTorch and the ZL3b text; the trained copies and the word-by-word numbers are not in this repository.
 

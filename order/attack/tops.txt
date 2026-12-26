@@ -1,0 +1,13 @@
+('H', 'page top') p,f among tall signs after the first word 50% of 508
+('H', 'line') p,f among tall signs after the first word 3% of 3936
+('H', 'other top') p,f among tall signs after the first word 34% of 401
+('S', 'page top') p,f among tall signs after the first word 32% of 153
+('S', 'line') p,f among tall signs after the first word 2% of 3918
+('S', 'other top') p,f among tall signs after the first word 24% of 1736
+('B', 'page top') p,f among tall signs after the first word 40% of 97
+('B', 'line') p,f among tall signs after the first word 2% of 2358
+('B', 'other top') p,f among tall signs after the first word 20% of 329
+H 128 pages; top not tall: ['f8v', 'f30r', 'f30v', 'f35r', 'f38v', 'f42r', 'f42v', 'f47r', 'f56r', 'f65v', 'f66v', 'f87v', 'f90v2', 'f95v1'] | last line at least .9 full: 10 | marked paragraph end at bottom 128
+S 25 pages; top not tall: ['f105r'] | last line at least .9 full: 6 | marked paragraph end at bottom 25
+B 19 pages; top not tall: ['f77v', 'f78v', 'f82r', 'f84v'] | last line at least .9 full: 2 | marked paragraph end at bottom 18
+page tops without tall sign whose page before ends in a line at least .9 full: [('f38r', 'f38v'), ('f55v', 'f56r')]

@@ -1,0 +1,30 @@
+real A1 pages 46 46 pairs 428 t/k +0.0544 z +2.5 p 0.0110; o/a +0.0114 z +1.7 p 0.0490; r/l +0.0297 z +1.3 p 0.0969; d/l +0.0304 z +2.5 p 0.0040; ch/sh +0.0152 z +0.9 p 0.1738; qo/o start -0.0456 z -1.7 p 0.9500
+real A2 pages 49 49 pairs 439 t/k +0.0240 z +1.1 p 0.1389; o/a +0.0234 z +3.4 p 0.0010; r/l +0.0359 z +1.8 p 0.0450; d/l +0.0434 z +3.4 p 0.0010; ch/sh -0.0004 z -0.1 p 0.5245; qo/o start -0.0082 z -0.3 p 0.6144
+real B1 pages 11 11 pairs 266 t/k +0.0318 z +1.8 p 0.0410; o/a +0.0186 z +3.2 p 0.0010; r/l +0.0019 z +0.1 p 0.4276; d/l +0.0407 z +3.4 p 0.0020; ch/sh +0.0331 z +1.6 p 0.0519; qo/o start +0.0254 z +1.3 p 0.0879
+real B2 pages 11 11 pairs 229 t/k +0.0610 z +2.5 p 0.0050; o/a +0.0157 z +3.2 p 0.0010; r/l +0.0230 z +1.4 p 0.0779; d/l +0.0442 z +3.2 p 0.0020; ch/sh +0.0836 z +3.6 p 0.0010; qo/o start +0.0658 z +3.3 p 0.0020
+order: ['t/k', 'o/a', 'r/l', 'd/l', 'ch/sh', 'qo/o start'] t/k two lines away
+REAL mean of four [0.0428 0.0173 0.0226 0.0397 0.0329 0.0093 0.0349]
+e3_published                                 texts 40 t/k +0.0072 +- 0.0012 | whole sets at or above the book 0.00 | others +0.0031 +0.0084 +0.0053 +0.0067 +0.0104 +0.0006
+e3_refitted                                  texts 40 t/k +0.0123 +- 0.0015 | whole sets at or above the book 0.00 | others +0.0074 +0.0138 +0.0095 +0.0124 +0.0160 +0.0069
+jackdaw                                      texts 40 t/k +0.0072 +- 0.0013 | whole sets at or above the book 0.00 | others +0.0081 +0.0035 +0.0163 +0.0084 +0.0147 +0.0045
+jackdaw_open                                 texts 40 t/k +0.0263 +- 0.0017 | whole sets at or above the book 0.05 | others +0.0209 +0.0225 +0.0306 +0.0173 +0.0343 +0.0142
+skribe_as_published                          texts 40 t/k +0.0159 +- 0.0017 | whole sets at or above the book 0.03 | others +0.0039 +0.0094 +0.0073 +0.0115 -0.0033 +0.0068
+skribe_refitted                              texts 40 t/k +0.0141 +- 0.0017 | whole sets at or above the book 0.00 | others +0.0039 +0.0105 +0.0105 +0.0135 -0.0009 +0.0099
+skribe_slots_off                             texts 40 t/k +0.0150 +- 0.0015 | whole sets at or above the book 0.00 | others +0.0037 +0.0061 +0.0075 +0.0088 -0.0060 +0.0071
+syllable_as_published                        texts 40 t/k -0.0010 +- 0.0013 | whole sets at or above the book 0.00 | others +0.0001 -0.0007 -0.0006 -0.0001 +0.0004 +0.0011
+syllable_refitted                            texts 40 t/k +0.0011 +- 0.0012 | whole sets at or above the book 0.00 | others +0.0001 -0.0006 -0.0003 -0.0021 -0.0002 -0.0026
+big_wheel                                    texts  1 t/k -0.0154 +- nan | whole sets at or above the book 0.00 | others +0.0027 -0.0038 +0.0085 +0.0027 +0.0118 -0.0062
+big_wheel_one_sheet                          texts  1 t/k +0.0085 +- nan | whole sets at or above the book 0.00 | others +0.0002 +0.0073 -0.0001 +0.0034 +0.0012 +0.0209
+control_line_thief                           texts  1 t/k -0.0104 +- nan | whole sets at or above the book 0.00 | others -0.0017 -0.0183 -0.0001 -0.0105 +0.0132 +0.0132
+control_photocopier                          texts  1 t/k +0.0428 +- nan | whole sets at or above the book 1.00 | others +0.0172 +0.0222 +0.0394 +0.0327 +0.0103 +0.0343
+drift_wheel                                  texts  1 t/k -0.0030 +- nan | whole sets at or above the book 0.00 | others -0.0016 +0.0033 +0.0066 -0.0041 +0.0082 +0.0058
+echo_wheel                                   texts  1 t/k +0.0094 +- nan | whole sets at or above the book 0.00 | others +0.0076 +0.0204 +0.0030 -0.0063 +0.0010 -0.0029
+letter_chain                                 texts  1 t/k -0.0013 +- nan | whole sets at or above the book 0.00 | others -0.0014 -0.0068 -0.0030 -0.0019 +0.0035 +0.0040
+letter_chain_one_sheet                       texts  1 t/k -0.0092 +- nan | whole sets at or above the book 0.00 | others +0.0035 -0.0083 -0.0048 +0.0072 +0.0150 +0.0135
+markelov                                     texts  1 t/k +0.0058 +- nan | whole sets at or above the book 0.00 | others -0.0000 -0.0036 +0.0039 +0.0077 +0.0010 +0.0085
+markelov_all_sheets_as_memory_our_change     texts  1 t/k +0.0053 +- nan | whole sets at or above the book 0.00 | others +0.0024 -0.0024 -0.0006 +0.0117 -0.0180 +0.0034
+markelov_repairs_our_change                  texts  1 t/k +0.0149 +- nan | whole sets at or above the book 0.00 | others +0.0182 +0.0065 +0.0208 +0.0186 +0.0181 +0.0285
+naibbe_cipher_text                           texts  1 t/k -0.0046 +- nan | whole sets at or above the book 0.00 | others +0.0004 -0.0018 -0.0007 -0.0124 -0.0120 -0.0011
+self_citation_text                           texts  1 t/k +0.0283 +- nan | whole sets at or above the book 0.00 | others +0.0354 +0.0732 +0.0339 +0.0573 +0.0446 +0.0274
+shuffled_words                               texts  1 t/k +0.0010 +- nan | whole sets at or above the book 0.00 | others -0.0023 +0.0061 +0.0051 +0.0026 -0.0006 -0.0056
+stream_position                              texts  1 t/k +0.0067 +- nan | whole sets at or above the book 0.00 | others -0.0001 +0.0008 +0.0071 +0.0038 -0.0033 +0.0132

@@ -1,0 +1,4 @@
+A1 no stack 28, shuffled words 30, real 29
+A2 no stack 29, shuffled words 33, real 28
+B1 no stack 37, shuffled words 42, real 35
+B2 no stack 37, shuffled words 44, real 39

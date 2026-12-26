@@ -1,0 +1,3 @@
+5a0dbe40cb513eda936dbee98e8d8ea92fda23c6620c804d0078681ee9e5e35c *pen/pen.py
+Fri Dec 25 22:39:11 PST 2026
+Settings: page stack 80 cards out of a sheet stack of 250, used 85% of the time; look back at the last 10 words 40% of the time, change 85% of those; 6 tries for a good join; avoid the first sign of the line above half the time.

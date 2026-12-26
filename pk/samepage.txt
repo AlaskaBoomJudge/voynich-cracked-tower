@@ -1,0 +1,40 @@
+ZL
+  p read as k                own page 24  other pages 7.6  z 5.9  chance 0.0000
+  p read as t                own page 13  other pages 6.8  z 2.2  chance 0.0296
+  p read as nothing          own page 15  other pages 11.2  z 1.5  chance 0.0960
+  p read as d                own page 5  other pages 3.1  z 1.2  chance 0.1916
+  p read as l                own page 3  other pages 2.3  z 0.7  chance 0.3726
+  p read as r                own page 3  other pages 1.7  z 1.5  chance 0.1442
+  p read as s                own page 2  other pages 0.8  z 1.5  chance 0.1654
+  p read as C                own page 3  other pages 2.8  z 0.2  chance 0.6032
+  p read as K                own page 1  other pages 1.1  z -0.1  chance 0.6872
+  p read as T                own page 2  other pages 1.7  z 0.3  chance 0.5240
+  p: k minus t               own page 11  other pages 0.9  z 2.7  chance 0.0050
+  true t read as k           own page 30  other pages 13.3  z 4.7  chance 0.0000
+  true k read as t           own page 6  other pages 4.0  z 1.0  chance 0.2068
+  before ch/sh (123) as k    own page 15  other pages 4.3  z 4.9  chance 0.0000
+  before ch/sh as t          own page 7  other pages 4.6  z 1.0  chance 0.2092
+  elsewhere (75) as k        own page 9  other pages 3.3  z 3.4  chance 0.0024
+  elsewhere as t             own page 6  other pages 2.2  z 2.8  chance 0.0162
+  hits as k: [('o[p]Cy', 6), ('qo[p]Cy', 3), ('qo[p]ol', 2), ('o[p]Cey', 2), ('qo[p]Cor', 1), ('o[p]y', 1), ('o[p]Cor', 1), ('Co[p]y', 1), ('y[p]Cy', 1), ('o[p]Col', 1), ('[p]y', 1), ('qo[p]y', 1), ('o[p]aiin', 1), ('[p]ol', 1), ('o[p]or', 1)]
+  by sheet [('B1', 4), ('B4', 4), ('F4', 4), ('A3', 2), ('C3', 2), ('C2', 2), ('O2', 2), ('C4', 1)] of 27
+IT
+  p read as k                own page 23  other pages 8.0  z 5.2  chance 0.0000
+  p read as t                own page 11  other pages 7.0  z 1.4  chance 0.1164
+  p read as nothing          own page 14  other pages 11.4  z 1.1  chance 0.1820
+  p read as d                own page 6  other pages 3.4  z 1.6  chance 0.1002
+  p read as l                own page 3  other pages 2.5  z 0.4  chance 0.4594
+  p read as r                own page 3  other pages 1.8  z 1.3  chance 0.1914
+  p read as s                own page 3  other pages 0.9  z 2.2  chance 0.0622
+  p read as C                own page 2  other pages 2.7  z -0.7  chance 0.8852
+  p read as K                own page 1  other pages 1.0  z 0.0  chance 0.6454
+  p read as T                own page 1  other pages 1.6  z -0.6  chance 0.8550
+  p: k minus t               own page 12  other pages 0.9  z 2.9  chance 0.0028
+  true t read as k           own page 27  other pages 13.3  z 3.9  chance 0.0004
+  true k read as t           own page 5  other pages 4.0  z 0.5  chance 0.3700
+  before ch/sh (129) as k    own page 15  other pages 4.8  z 4.4  chance 0.0004
+  before ch/sh as t          own page 6  other pages 4.9  z 0.5  chance 0.3614
+  elsewhere (71) as k        own page 8  other pages 3.2  z 2.9  chance 0.0088
+  elsewhere as t             own page 5  other pages 2.2  z 2.0  chance 0.0570
+  hits as k: [('o[p]Cy', 6), ('qo[p]Cy', 3), ('qo[p]ol', 2), ('o[p]Cey', 2), ('qo[p]Cor', 1), ('o[p]y', 1), ('o[p]Cor', 1), ('Co[p]y', 1), ('y[p]Cy', 1), ('o[p]Col', 1), ('[p]y', 1), ('o[p]aiin', 1), ('[p]ol', 1), ('o[p]or', 1)]
+  by sheet [('B1', 4), ('B4', 4), ('F4', 4), ('A3', 2), ('C3', 2), ('C2', 2), ('O2', 2), ('C4', 1)] of 27

@@ -1,0 +1,43 @@
+('plants', 'page top') tall first sign 89% of 128
+('plants', 'ordinary line') tall first sign 10% of 1361
+('plants', 'other paragraph top') tall first sign 87% of 119
+('stars', 'page top') tall first sign 96% of 25
+('stars', 'ordinary line') tall first sign 7% of 872
+('stars', 'other paragraph top') tall first sign 88% of 267
+('bathing', 'page top') tall first sign 79% of 19
+('bathing', 'ordinary line') tall first sign 8% of 659
+('bathing', 'other paragraph top') tall first sign 76% of 67
+('plants', 'ordinary line') words against a usual line 1.07
+('plants', 'other paragraph end') words against a usual line 0.68
+('plants', 'page bottom') words against a usual line 0.60
+('stars', 'ordinary line') words against a usual line 1.06
+('stars', 'other paragraph end') words against a usual line 0.66
+('stars', 'page bottom') words against a usual line 0.71
+('bathing', 'ordinary line') words against a usual line 1.02
+('bathing', 'other paragraph end') words against a usual line 0.75
+('bathing', 'page bottom') words against a usual line 0.58
+
+words sheets 36
+   1r 1v (one leaf)                     +0.083
+   2r 2v (one leaf)                     +0.093
+   1v 2r (inside, flat side by side)    +0.076
+   1r 2v (outside, flat side by side)   +0.039
+   1r 2r                                +0.068
+   1v 2v                                +0.045
+   flat pairs minus crossed pairs +0.002, chance 0.4318 | inside minus outside +0.037, chance (two-sided) 0.0510
+pairs sheets 36
+   1r 1v (one leaf)                     +0.213
+   2r 2v (one leaf)                     +0.241
+   1v 2r (inside, flat side by side)    +0.236
+   1r 2v (outside, flat side by side)   +0.173
+   1r 2r                                +0.174
+   1v 2v                                +0.172
+   flat pairs minus crossed pairs +0.032, chance 0.0242 | inside minus outside +0.063, chance (two-sided) 0.1141
+threes sheets 36
+   1r 1v (one leaf)                     +0.146
+   2r 2v (one leaf)                     +0.168
+   1v 2r (inside, flat side by side)    +0.162
+   1r 2v (outside, flat side by side)   +0.108
+   1r 2r                                +0.115
+   1v 2v                                +0.122
+   flat pairs minus crossed pairs +0.017, chance 0.0689 | inside minus outside +0.054, chance (two-sided) 0.0631

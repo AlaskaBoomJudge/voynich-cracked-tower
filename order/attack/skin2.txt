@@ -1,0 +1,51 @@
+
+== ZL: words per sheet [('9|16', 331, 'B'), ('10|15', 315, 'B'), ('35|38', 297, 'E'), ('36|37', 306, 'E')], all sheets [146, 250, 259, 272, 281, 295, 297, 306, 306, 315, 317, 331, 337, 344, 348, 358, 361, 374, 381, 401, 408, 418, 451, 474]; sheets by quire Counter({'A': 4, 'B': 4, 'C': 4, 'D': 3, 'G': 3, 'E': 2, 'F': 2, 'O': 1, 'Q': 1})
+columns: all six links against any four | against two+two from two quires | only the four cross-quire links, against the same | leaving out 9|16, 10|15, 35|38, 36|37 (threes of sheets)
+  words                   0.0440 | 0.0438 | 0.0438 | [0.156, 0.305, 0.013, 0.153]  best partner of 9|16 11|14, of 10|15 9|16; sheets whose best partner is 36|37: 1
+  pairs                   0.0099 | 0.0146 | 0.0036 | [0.025, 0.09, 0.009, 0.115]  best partner of 9|16 36|37, of 10|15 36|37; sheets whose best partner is 36|37: 3
+  threes                  0.0202 | 0.0292 | 0.0146 | [0.041, 0.136, 0.009, 0.185]  best partner of 9|16 36|37, of 10|15 36|37; sheets whose best partner is 36|37: 3
+  words plain cosine      0.0216 | 0.0182 | 0.0438 | [0.039, 0.112, 0.015, 0.061]  best partner of 9|16 10|15, of 10|15 9|16; sheets whose best partner is 36|37: 3
+  words tf-idf            0.0085 | 0.0109 | 0.0036 | [0.014, 0.262, 0.003, 0.043]  best partner of 9|16 44|45, of 10|15 36|37; sheets whose best partner is 36|37: 1
+  words JS                0.0139 | 0.0219 | 0.0146 | [0.037, 0.2, 0.002, 0.031]  best partner of 9|16 10|15, of 10|15 9|16; sheets whose best partner is 36|37: 1
+  words shared (Jaccard)  0.0076 | 0.0182 | 0.0146 | [0.031, 0.139, 0.004, 0.013]  best partner of 9|16 44|45, of 10|15 9|16; sheets whose best partner is 36|37: 1
+  top 50 words, Delta     0.2219 | 0.1971 | 0.2993 | [0.474, 0.448, 0.017, 0.366]  best partner of 9|16 10|15, of 10|15 9|16; sheets whose best partner is 36|37: 1
+  threes plain cosine     0.0059 | 0.0073 | 0.0182 | [0.012, 0.051, 0.006, 0.047]  best partner of 9|16 19|22, of 10|15 36|37; sheets whose best partner is 36|37: 2
+  threes JS               0.0235 | 0.0219 | 0.0073 | [0.049, 0.15, 0.011, 0.102]  best partner of 9|16 19|22, of 10|15 28|29; sheets whose best partner is 36|37: 0
+  three measures used: best of them corrected for picking 0.0141; average rank 0.0213
+  all ten: best of them corrected for picking 0.0297; average rank 0.0056
+  words, sheets cut to 246 words (median of 60 draws), 23 sheets: [0.051 0.061 0.072]
+     length taken out by regression [np.float64(0.0908), 0.0839, 0.1095]
+     without first lines [np.float64(0.0536), 0.0547, 0.0803]
+  pairs, sheets cut to 246 words (median of 60 draws), 23 sheets: [0.007 0.014 0.005]
+     length taken out by regression [np.float64(0.0222), 0.0219, 0.0146]
+     without first lines [np.float64(0.011), 0.0146, 0.0036]
+  threes, sheets cut to 246 words (median of 60 draws), 23 sheets: [0.013 0.019 0.014]
+     length taken out by regression [np.float64(0.0405), 0.0365, 0.0255]
+     without first lines [np.float64(0.0201), 0.0292, 0.0219]
+
+== IT2a: words per sheet [('9|16', 318, 'B'), ('10|15', 308, 'B'), ('35|38', 286, 'E'), ('36|37', 298, 'E')], all sheets [145, 248, 250, 267, 274, 286, 295, 295, 298, 307, 308, 318, 325, 334, 344, 349, 355, 367, 387, 396, 398, 418, 442, 471]; sheets by quire Counter({'A': 4, 'B': 4, 'C': 4, 'D': 3, 'G': 3, 'E': 2, 'F': 2, 'O': 1, 'Q': 1})
+columns: all six links against any four | against two+two from two quires | only the four cross-quire links, against the same | leaving out 9|16, 10|15, 35|38, 36|37 (threes of sheets)
+  words                   0.0365 | 0.0401 | 0.0255 | [0.096, 0.322, 0.014, 0.14]  best partner of 9|16 36|37, of 10|15 9|16; sheets whose best partner is 36|37: 2
+  pairs                   0.0083 | 0.0146 | 0.0036 | [0.019, 0.107, 0.008, 0.111]  best partner of 9|16 19|22, of 10|15 36|37; sheets whose best partner is 36|37: 2
+  threes                  0.0134 | 0.0219 | 0.0146 | [0.026, 0.147, 0.008, 0.145]  best partner of 9|16 19|22, of 10|15 36|37; sheets whose best partner is 36|37: 2
+  words plain cosine      0.0091 | 0.0109 | 0.0328 | [0.005, 0.068, 0.016, 0.044]  best partner of 9|16 10|15, of 10|15 9|16; sheets whose best partner is 36|37: 4
+  words tf-idf            0.0256 | 0.0073 | 0.0036 | [0.021, 0.475, 0.015, 0.095]  best partner of 9|16 36|37, of 10|15 36|37; sheets whose best partner is 36|37: 3
+  words JS                0.0113 | 0.0073 | 0.0073 | [0.018, 0.209, 0.001, 0.033]  best partner of 9|16 10|15, of 10|15 35|38; sheets whose best partner is 36|37: 1
+  words shared (Jaccard)  0.0088 | 0.0109 | 0.0109 | [0.037, 0.164, 0.001, 0.03]  best partner of 9|16 44|45, of 10|15 9|16; sheets whose best partner is 36|37: 1
+  top 50 words, Delta     0.0479 | 0.0365 | 0.0766 | [0.162, 0.143, 0.012, 0.205]  best partner of 9|16 36|37, of 10|15 9|16; sheets whose best partner is 36|37: 3
+  threes plain cosine     0.0041 | 0.0036 | 0.0219 | [0.007, 0.046, 0.006, 0.042]  best partner of 9|16 19|22, of 10|15 36|37; sheets whose best partner is 36|37: 2
+  threes JS               0.0184 | 0.0073 | 0.0073 | [0.022, 0.164, 0.007, 0.097]  best partner of 9|16 19|22, of 10|15 36|37; sheets whose best partner is 36|37: 1
+  three measures used: best of them corrected for picking 0.0118; average rank 0.0160
+  all ten: best of them corrected for picking 0.0227; average rank 0.0016
+  words, sheets cut to 237 words (median of 60 draws), 23 sheets: [0.037 0.051 0.04 ]
+     length taken out by regression [np.float64(0.076), 0.062, 0.073]
+     without first lines [np.float64(0.051), 0.0547, 0.0912]
+  pairs, sheets cut to 237 words (median of 60 draws), 23 sheets: [0.007 0.009 0.005]
+     length taken out by regression [np.float64(0.0229), 0.0219, 0.0146]
+     without first lines [np.float64(0.0092), 0.0109, 0.0036]
+  threes, sheets cut to 237 words (median of 60 draws), 23 sheets: [0.009 0.019 0.009]
+     length taken out by regression [np.float64(0.032), 0.0292, 0.0255]
+     without first lines [np.float64(0.0157), 0.0292, 0.0182]
+
+three of the four sheets side by side in a random order of 24 sheets:
+0.040925

@@ -159,6 +159,18 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** does not show that a pair is one letter. Different letters in slot words or a letter chain score 0 too. 5% wrong labels already lower a true score a lot. m/g and cph/cfh are too few.
 - **Files:** [twins/text](twins/text/FINDINGS.md), [twins/ai](twins/ai/FINDINGS.md), [twins/attack/REPORT.md](twins/attack/REPORT.md)
 
+### A23. No text runs over from page to page; likeness finds neighbors, not the order
+- **Evidence:** page tops open with a tall sign as often as other paragraph tops (79 to 96%, ordinary lines 7 to 10%). On normal books cut to the same shape, sorting sheets by letter triples finds 62 to 76% of true neighbors (chance 33 to 40%), the exact order in 7 to 25%.
+- **Use:** treat a published "best order" from likeness as a list of likely neighbors. Test your sorter on a shuffled normal book first. Two measures agreeing is weak support, since both read the same text.
+- **Lead:** Pelling's skin-flaw sheets 9|16, 10|15, 35|38, 36|37 are more alike in spelling than chance (.01 to .04, two readings), 35|38 excepted. f84v and f78r, paired by drawings, are also closest by words (not attacked).
+- **Files:** [order](order)
+
+### A24. Place on the page carries much of what makes a fake look right
+- **Evidence:** a frozen set of six rules scores 77.3 on the 34 tests. Without paragraph rules 62.8, without line-start and line-end lists 62.9, without look-back 75.5, without page stacks 74.7.
+- **Use:** give any generator separate lists for first words, last words and paragraph openers before adding anything clever.
+- **Limits:** about 1,300 list entries and 40 draws a word; 21 to 28% of the words come from a list of short whole words. A trained detective catches it 95% of the time.
+- **Files:** [pen](pen)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

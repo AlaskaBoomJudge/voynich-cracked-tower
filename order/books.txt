@@ -1,0 +1,71 @@
+sheets per group {'plants A, scribe 1': 24, 'plants B, scribe 2': 5, 'bathing, scribe 2': 5, 'stars, scribe 3': 6, 'jars, scribe 1': 3}
+
+plants A, scribe 1: 24 sheets. By chance: tau 0.12, neighbors 0.08
+   words  path      normal books  true order: tau 0.31 neighbors 0.43 | halves agree: tau 0.23 neighbors 0.32 | link 0.16  n 68
+   words  path      copied text   true order: tau 0.19 neighbors 0.58 | halves agree: tau 0.19 neighbors 0.35 | link 0.01  n 4
+   words  main line normal books  true order: tau 0.32 neighbors 0.17 | halves agree: tau 0.53 neighbors 0.17 | link 0.17  n 68
+   words  main line copied text   true order: tau 0.06 neighbors 0.13 | halves agree: tau 0.49 neighbors 0.15 | link -0.15  n 4
+   pairs  path      normal books  true order: tau 0.28 neighbors 0.41 | halves agree: tau 0.23 neighbors 0.29 | link 0.41  n 68
+   pairs  path      copied text   true order: tau 0.07 neighbors 0.50 | halves agree: tau 0.27 neighbors 0.37 | link 0.58  n 4
+   pairs  main line normal books  true order: tau 0.33 neighbors 0.17 | halves agree: tau 0.48 neighbors 0.15 | link -0.03  n 68
+   pairs  main line copied text   true order: tau 0.14 neighbors 0.21 | halves agree: tau 0.72 neighbors 0.28 | link -0.94  n 4
+   threes path      normal books  true order: tau 0.32 neighbors 0.44 | halves agree: tau 0.26 neighbors 0.33 | link 0.30  n 68
+   threes path      copied text   true order: tau 0.20 neighbors 0.61 | halves agree: tau 0.23 neighbors 0.53 | link 0.39  n 4
+   threes main line normal books  true order: tau 0.33 neighbors 0.18 | halves agree: tau 0.58 neighbors 0.18 | link 0.07  n 68
+   threes main line copied text   true order: tau 0.13 neighbors 0.14 | halves agree: tau 0.62 neighbors 0.21 | link -0.72  n 4
+
+plants B, scribe 2: 5 sheets. By chance: tau 0.33, neighbors 0.40
+   words  path      normal books  true order: tau 0.59 neighbors 0.72 | halves agree: tau 0.57 neighbors 0.65 | link 0.09  n 68
+   words  path      copied text   true order: tau 0.50 neighbors 0.56 | halves agree: tau 0.40 neighbors 0.62 | link -0.30  n 4
+   words  main line normal books  true order: tau 0.56 neighbors 0.56 | halves agree: tau 0.59 neighbors 0.58 | link 0.19  n 68
+   words  main line copied text   true order: tau 0.40 neighbors 0.62 | halves agree: tau 0.50 neighbors 0.38 | link 0.91  n 4
+   pairs  path      normal books  true order: tau 0.59 neighbors 0.73 | halves agree: tau 0.58 neighbors 0.61 | link 0.10  n 68
+   pairs  path      copied text   true order: tau 0.35 neighbors 0.44 | halves agree: tau 0.55 neighbors 0.81 | link -0.73  n 4
+   pairs  main line normal books  true order: tau 0.59 neighbors 0.56 | halves agree: tau 0.62 neighbors 0.63 | link 0.19  n 68
+   pairs  main line copied text   true order: tau 0.35 neighbors 0.50 | halves agree: tau 0.45 neighbors 0.31 | link -0.10  n 4
+   threes path      normal books  true order: tau 0.70 neighbors 0.76 | halves agree: tau 0.61 neighbors 0.69 | link 0.20  n 68
+   threes path      copied text   true order: tau 0.45 neighbors 0.50 | halves agree: tau 0.20 neighbors 0.50 | link -0.13  n 4
+   threes main line normal books  true order: tau 0.60 neighbors 0.56 | halves agree: tau 0.65 neighbors 0.63 | link -0.14  n 68
+   threes main line copied text   true order: tau 0.45 neighbors 0.50 | halves agree: tau 0.55 neighbors 0.38 | link -0.41  n 4
+
+bathing, scribe 2: 5 sheets. By chance: tau 0.32, neighbors 0.40
+   words  path      normal books  true order: tau 0.48 neighbors 0.64 | halves agree: tau 0.61 neighbors 0.68 | link 0.30  n 68
+   words  path      copied text   true order: tau 0.25 neighbors 0.38 | halves agree: tau 0.55 neighbors 0.56 | link -0.78  n 4
+   words  main line normal books  true order: tau 0.53 neighbors 0.54 | halves agree: tau 0.69 neighbors 0.64 | link 0.14  n 68
+   words  main line copied text   true order: tau 0.25 neighbors 0.38 | halves agree: tau 0.60 neighbors 0.50 | link -0.73  n 4
+   pairs  path      normal books  true order: tau 0.49 neighbors 0.63 | halves agree: tau 0.62 neighbors 0.66 | link 0.04  n 68
+   pairs  path      copied text   true order: tau 0.25 neighbors 0.38 | halves agree: tau 0.80 neighbors 0.69 | link -0.00  n 4
+   pairs  main line normal books  true order: tau 0.52 neighbors 0.51 | halves agree: tau 0.59 neighbors 0.58 | link 0.20  n 68
+   pairs  main line copied text   true order: tau 0.25 neighbors 0.44 | halves agree: tau 0.90 neighbors 0.88 | link 0.13  n 4
+   threes path      normal books  true order: tau 0.46 neighbors 0.62 | halves agree: tau 0.65 neighbors 0.72 | link 0.39  n 68
+   threes path      copied text   true order: tau 0.20 neighbors 0.25 | halves agree: tau 0.45 neighbors 0.62 | link 0.00  n 4
+   threes main line normal books  true order: tau 0.54 neighbors 0.55 | halves agree: tau 0.62 neighbors 0.58 | link 0.47  n 68
+   threes main line copied text   true order: tau 0.20 neighbors 0.44 | halves agree: tau 0.65 neighbors 0.56 | link 0.55  n 4
+
+stars, scribe 3: 6 sheets. By chance: tau 0.29, neighbors 0.33
+   words  path      normal books  true order: tau 0.47 neighbors 0.66 | halves agree: tau 0.62 neighbors 0.70 | link 0.20  n 68
+   words  path      copied text   true order: tau 0.20 neighbors 0.35 | halves agree: tau 0.43 neighbors 0.55 | link 0.37  n 4
+   words  main line normal books  true order: tau 0.49 neighbors 0.54 | halves agree: tau 0.78 neighbors 0.62 | link 0.30  n 68
+   words  main line copied text   true order: tau 0.10 neighbors 0.35 | halves agree: tau 0.77 neighbors 0.55 | link 0.52  n 4
+   pairs  path      normal books  true order: tau 0.50 neighbors 0.64 | halves agree: tau 0.58 neighbors 0.68 | link 0.07  n 68
+   pairs  path      copied text   true order: tau 0.17 neighbors 0.25 | halves agree: tau 0.83 neighbors 0.70 | link 0.52  n 4
+   pairs  main line normal books  true order: tau 0.46 neighbors 0.51 | halves agree: tau 0.69 neighbors 0.58 | link 0.38  n 68
+   pairs  main line copied text   true order: tau 0.13 neighbors 0.20 | halves agree: tau 0.83 neighbors 0.85 | link 0.19  n 4
+   threes path      normal books  true order: tau 0.48 neighbors 0.67 | halves agree: tau 0.63 neighbors 0.71 | link 0.21  n 68
+   threes path      copied text   true order: tau 0.13 neighbors 0.30 | halves agree: tau 0.53 neighbors 0.55 | link 0.83  n 4
+   threes main line normal books  true order: tau 0.51 neighbors 0.54 | halves agree: tau 0.75 neighbors 0.67 | link 0.03  n 68
+   threes main line copied text   true order: tau 0.07 neighbors 0.20 | halves agree: tau 0.83 neighbors 0.70 | link nan  n 4
+
+jars, scribe 1: 3 sheets. By chance: tau 0.56, neighbors 0.67
+   words  path      normal books  true order: tau 0.74 neighbors 0.80 | halves agree: tau 0.76 neighbors 0.82 | link -0.03  n 68
+   words  path      copied text   true order: tau 0.83 neighbors 0.88 | halves agree: tau 0.83 neighbors 0.88 | link 1.00  n 4
+   words  main line normal books  true order: tau 0.74 neighbors 0.80 | halves agree: tau 0.76 neighbors 0.82 | link -0.03  n 68
+   words  main line copied text   true order: tau 0.83 neighbors 0.88 | halves agree: tau 0.83 neighbors 0.88 | link 1.00  n 4
+   pairs  path      normal books  true order: tau 0.75 neighbors 0.81 | halves agree: tau 0.80 neighbors 0.85 | link -0.11  n 68
+   pairs  path      copied text   true order: tau 0.83 neighbors 0.88 | halves agree: tau 1.00 neighbors 1.00 | link nan  n 4
+   pairs  main line normal books  true order: tau 0.75 neighbors 0.81 | halves agree: tau 0.80 neighbors 0.85 | link -0.11  n 68
+   pairs  main line copied text   true order: tau 0.83 neighbors 0.88 | halves agree: tau 1.00 neighbors 1.00 | link nan  n 4
+   threes path      normal books  true order: tau 0.75 neighbors 0.81 | halves agree: tau 0.77 neighbors 0.83 | link -0.18  n 68
+   threes path      copied text   true order: tau 0.83 neighbors 0.88 | halves agree: tau 0.83 neighbors 0.88 | link 1.00  n 4
+   threes main line normal books  true order: tau 0.75 neighbors 0.81 | halves agree: tau 0.77 neighbors 0.83 | link -0.18  n 68
+   threes main line copied text   true order: tau 0.83 neighbors 0.88 | halves agree: tau 0.83 neighbors 0.88 | link 1.00  n 4

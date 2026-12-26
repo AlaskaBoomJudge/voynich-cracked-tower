@@ -1,0 +1,12 @@
+words
+  f84v|f78r +0.081; best rectos on other sheets for f84v: rank 1 of 7; share of all back-front pairs across sheets as alike 0.04
+  f81v|f75r -0.006; best rectos on other sheets for f81v: rank 2 of 7; share of all back-front pairs across sheets as alike 0.26
+  f78v|f81r +0.028; best rectos on other sheets for f78v: rank 2 of 7; share of all back-front pairs across sheets as alike 0.11
+pairs
+  f84v|f78r +0.260; best rectos on other sheets for f84v: rank 1 of 7; share of all back-front pairs across sheets as alike 0.01
+  f81v|f75r +0.005; best rectos on other sheets for f81v: rank 2 of 7; share of all back-front pairs across sheets as alike 0.28
+  f78v|f81r +0.265; best rectos on other sheets for f78v: rank 1 of 7; share of all back-front pairs across sheets as alike 0.00
+threes
+  f84v|f78r +0.167; best rectos on other sheets for f84v: rank 1 of 7; share of all back-front pairs across sheets as alike 0.03
+  f81v|f75r +0.043; best rectos on other sheets for f81v: rank 2 of 7; share of all back-front pairs across sheets as alike 0.17
+  f78v|f81r +0.114; best rectos on other sheets for f78v: rank 1 of 7; share of all back-front pairs across sheets as alike 0.06

@@ -1,0 +1,208 @@
+
+== ZL scribe 1: sheets 27 pages 112 top words 1400 p/f 208  k seen 156 expected 318  t seen 195 expected 159
+  room_k   71[59,74]  room_t   56[42,64]  as_k   56[46,64]  hid_k   70[52,80]  as_t   53[44,60]  hid_t   69[56,79]  as_nothing   41[34,48]  k_lead    3[-2,8]  miss_k   78[60,102]  thin_k   23[20,26]  miss_t  -17[-34,1]  missC_k   28[11,46]  missX_k  156[105,234]  cover_k   98
+  known as: [('k', 56), ('t', 53), ('-', 41), ('l', 22), ('d', 20), ('s', 12), ('r', 10), ('K', 10), ('C', 9), ('T', 9), ('S', 5), ('o', 5), ('e', 5), ('y', 5), ('n', 1), ('a', 0)]
+  redraws: k ahead of all 0.868  k>t 0.870  as_k>=hidden k 0.080  miss_k>thinning 1.000 miss_k>=100% 0.035
+  right sign: p | expected k, seen k | expected t, seen t
+    C 116 | 68 31 | 49 57 |
+    S 11 | 9 11 | 5 18 |
+    e 0 | 104 44 | 25 30 |
+    a 12 | 37 13 | 17 18 |
+    o 32 | 57 39 | 29 42 |
+    y 24 | 32 11 | 26 26 |
+    x 6 | 5 4 | 2 4 |
+    $ 7 | 5 3 | 5 0 |
+    left ^ 37 | 71 31 | 27 30 |
+    left ^o 62 | 85 28 | 45 73 |
+    left qo 23 | 70 34 | 32 45 |
+    left x 86 | 93 63 | 55 47 |
+   page test p>k [198.0, 24.0, 7.72, 5.64]
+   page test p>t [198.0, 13.0, 6.79, 2.28]
+   page test true k [151.0, 16.0, 7.27, 3.38]
+   page test true t [194.0, 17.0, 9.84, 2.35]
+   page test rate k [-57.95, -59.45, 0.22, 0.41]
+   page test rate t [-83.19, -76.55, -0.63, 0.73]
+
+== ZL scribe 1 odd sheets: sheets 14 pages 58 top words 741 p/f 111  k seen 68 expected 165  t seen 101 expected 90
+  room_k   67[52,73]  room_t   56[39,62]  as_k   48[38,56]  hid_k   37[25,59]  as_t   49[37,58]  hid_t   62[48,81]  as_nothing   28[18,37]  k_lead   -1[-7,5]  miss_k   88[62,120]  thin_k   22[19,25]  miss_t  -10[-32,10]  missC_k   36[10,63]  missX_k  176[94,264]  cover_k   96
+  known as: [('t', 49), ('k', 48), ('-', 28), ('l', 19), ('d', 14), ('s', 8), ('C', 8), ('T', 8), ('K', 7), ('y', 6), ('r', 4), ('S', 3), ('o', 3), ('e', 2), ('n', 1), ('a', 0)]
+  redraws: k ahead of all 0.318  k>t 0.319  as_k>=hidden k 0.831  miss_k>thinning 1.000 miss_k>=100% 0.200
+
+== ZL scribe 1 even sheets: sheets 13 pages 54 top words 659 p/f 97  k seen 88 expected 153  t seen 94 expected 69
+  room_k   69[50,74]  room_t   51[32,64]  as_k   45[31,63]  hid_k   57[35,77]  as_t   45[34,58]  hid_t   52[32,69]  as_nothing   39[30,47]  k_lead    0[-9,8]  miss_k   67[45,94]  thin_k   23[17,28]  miss_t  -26[-49,-1]  missC_k   18[-4,44]  missX_k  137[87,271]  cover_k   78
+  known as: [('k', 45), ('t', 45), ('-', 39), ('d', 20), ('l', 13), ('r', 8), ('s', 8), ('T', 6), ('K', 6), ('C', 5), ('S', 4), ('e', 3), ('y', 2), ('o', 0), ('a', 0), ('n', 0)]
+  redraws: k ahead of all 0.405  k>t 0.418  as_k>=hidden k 0.212  miss_k>thinning 1.000 miss_k>=100% 0.008
+
+== ZL scribe 1, p only: sheets 27 pages 112 top words 1400 p/f 156  k seen 156 expected 318  t seen 195 expected 159
+  room_k   72[61,78]  room_t   64[48,70]  as_k   58[48,65]  hid_k   71[50,81]  as_t   55[45,63]  hid_t   69[55,80]  as_nothing   39[32,48]  k_lead    3[-2,9]  miss_k  104[80,135]  thin_k   23[20,26]  miss_t  -23[-45,1]  missC_k   35[13,60]  missX_k  235[156,355]  cover_k   98
+  known as: [('k', 58), ('t', 55), ('-', 39), ('l', 22), ('d', 21), ('s', 13), ('T', 10), ('r', 9), ('C', 9), ('K', 9), ('o', 7), ('S', 5), ('e', 5), ('y', 5), ('n', 1), ('a', 0)]
+  redraws: k ahead of all 0.860  k>t 0.860  as_k>=hidden k 0.121  miss_k>thinning 1.000 miss_k>=100% 0.626
+
+== ZL scribe 1, f only: sheets 27 pages 112 top words 1400 p/f 52  k seen 156 expected 318  t seen 195 expected 159
+  room_k  100[92,100]  room_t   97[80,100]  as_k   44[33,57]  hid_k   65[49,78]  as_t   42[33,52]  hid_t   66[53,77]  as_nothing   44[31,58]  k_lead    0[-14,8]  miss_k  312[208,510]  thin_k   23[20,26]  miss_t  -69[-157,3]  missC_k  142[51,279]  missX_k  469[285,807]  cover_k   98
+  known as: [('k', 44), ('-', 44), ('t', 42), ('l', 21), ('d', 17), ('r', 12), ('K', 10), ('s', 8), ('C', 6), ('T', 6), ('S', 4), ('e', 4), ('y', 4), ('n', 2), ('o', 0), ('a', 0)]
+  redraws: k ahead of all 0.369  k>t 0.586  as_k>=hidden k 0.011  miss_k>thinning 1.000 miss_k>=100% 1.000
+
+== ZL scribe 1, herbal only: sheets 24 pages 95 top words 992 p/f 157  k seen 89 expected 201  t seen 147 expected 140
+  room_k   67[58,72]  room_t   62[47,68]  as_k   58[50,65]  hid_k   67[41,82]  as_t   56[48,63]  hid_t   70[57,82]  as_nothing   36[28,45]  k_lead    2[-2,5]  miss_k   71[52,93]  thin_k   20[18,23]  miss_t   -4[-21,9]  missC_k   37[19,53]  missX_k  142[93,233]  cover_k   99
+  known as: [('k', 58), ('t', 56), ('-', 36), ('d', 18), ('l', 13), ('s', 11), ('T', 8), ('r', 7), ('C', 7), ('K', 7), ('y', 4), ('S', 3), ('o', 3), ('e', 3), ('n', 1), ('a', 0)]
+  redraws: k ahead of all 0.763  k>t 0.763  as_k>=hidden k 0.231  miss_k>thinning 1.000 miss_k>=100% 0.005
+
+== ZL scribe 2: sheets 11 pages 46 top words 1143 p/f 219  k seen 285 expected 339  t seen 147 expected 164
+  room_k   34[23,40]  room_t   30[17,37]  as_k   50[44,55]  hid_k   58[47,68]  as_t   49[42,54]  hid_t   42[32,72]  as_nothing   43[37,51]  k_lead    0[-3,3]  miss_k   24[1,43]  thin_k   30[27,33]  miss_t    8[-15,28]  missC_k  -13[-22,-7]  missX_k  108[47,142]  cover_k   96
+  known as: [('k', 50), ('t', 49), ('l', 47), ('-', 43), ('d', 14), ('r', 10), ('e', 6), ('s', 5), ('o', 4), ('y', 4), ('T', 3), ('C', 2), ('K', 2), ('S', 1), ('a', 0), ('n', 0)]
+  redraws: k ahead of all 0.436  k>t 0.546  as_k>=hidden k 0.046  miss_k>thinning 0.320 miss_k>=100% 0.000
+  right sign: p | expected k, seen k | expected t, seen t
+    C 130 | 19 30 | 17 16 |
+    S 21 | 5 14 | 5 9 |
+    e 1 | 130 113 | 60 59 |
+    a 22 | 135 79 | 54 28 |
+    o 21 | 13 17 | 12 16 |
+    y 10 | 30 22 | 15 15 |
+    x 7 | 4 4 | 1 2 |
+    $ 7 | 3 6 | 2 2 |
+    left ^ 25 | 34 37 | 22 15 |
+    left ^o 65 | 70 52 | 66 45 |
+    left qo 48 | 140 114 | 39 49 |
+    left x 81 | 95 82 | 37 38 |
+   page test p>k [219.0, 19.0, 15.93, 0.88]
+   page test p>t [219.0, 24.0, 13.38, 2.81]
+   page test true k [278.0, 132.0, 82.16, 6.05]
+   page test true t [143.0, 50.0, 25.42, 5.63]
+   page test rate k [141.41, 143.31, -0.36, 0.65]
+   page test rate t [123.31, 106.15, 1.19, 0.11]
+
+== ZL scribe 3: sheets 8 pages 31 top words 2509 p/f 387  k seen 750 expected 824  t seen 497 expected 381
+  room_k   45[35,55]  room_t   33[27,38]  as_k   53[47,60]  hid_k   60[51,71]  as_t   45[39,49]  hid_t   49[41,66]  as_nothing   50[44,56]  k_lead    3[-5,10]  miss_k   19[-5,42]  thin_k   33[28,37]  miss_t  -30[-56,1]  missC_k  -13[-23,-3]  missX_k   87[10,170]  cover_k  100
+  known as: [('k', 53), ('-', 50), ('t', 45), ('l', 35), ('d', 16), ('r', 16), ('o', 9), ('s', 8), ('C', 7), ('y', 6), ('S', 5), ('T', 3), ('e', 3), ('K', 3), ('a', 1), ('n', 0)]
+  redraws: k ahead of all 0.749  k>t 1.000  as_k>=hidden k 0.053  miss_k>thinning 0.124 miss_k>=100% 0.000
+  right sign: p | expected k, seen k | expected t, seen t
+    C 255 | 70 84 | 38 77 |
+    S 8 | 7 27 | 3 11 |
+    e 1 | 343 320 | 133 193 |
+    a 57 | 331 231 | 165 139 |
+    o 29 | 23 30 | 15 45 |
+    y 14 | 30 44 | 18 24 |
+    x 15 | 12 8 | 4 7 |
+    $ 8 | 6 6 | 5 1 |
+    left ^ 74 | 85 106 | 35 60 |
+    left ^o 124 | 215 147 | 214 209 |
+    left qo 79 | 283 257 | 77 160 |
+    left x 110 | 242 240 | 56 68 |
+   page test p>k [379.0, 61.0, 46.39, 2.46]
+   page test p>t [379.0, 46.0, 29.31, 3.45]
+   page test true k [716.0, 298.0, 197.07, 5.78]
+   page test true t [488.0, 150.0, 101.06, 4.7]
+   page test rate k [609.72, 618.59, -1.22, 0.88]
+   page test rate t [622.2, 606.52, 1.46, 0.08]
+
+PLANTS, scribe 1: middle [2.5,97.5] of 40 draws
+  K p 186 room_k   96[92,99]  room_t   61[57,66]  as_k   73[65,77]  hid_k   74[64,80]  as_t   66[59,71]  hid_t   67[56,77]  as_nothing   42[35,49]  k_lead    7[1,13]  miss_k  101[80,120]  thin_k   23[23,24]  miss_t   -0[-14,9]  missC_k  102[60,138]  missX_k  100[85,121]
+     z page p>k, p>t, true k, rate k, rate t [ 5.3  1.6  3.8  2.6 -3.1] sd [0.8 1.2 1.2 0.5 1. ]
+  Ks p 186 room_k   87[80,93]  room_t   63[60,69]  as_k   72[66,77]  hid_k   76[43,96]  as_t   70[65,74]  hid_t   71[60,79]  as_nothing   46[40,52]  k_lead    2[-3,6]  miss_k  101[80,120]  thin_k   23[23,24]  miss_t   -0[-14,9]  missC_k  101[75,127]  missX_k  100[81,127]
+     z page p>k, p>t, true k, rate k, rate t [3.2 1.  5.7 1.8 0.1] sd [1.  1.  1.1 0.8 0.8]
+  M p 186 room_k   94[88,98]  room_t   66[62,72]  as_k   74[66,79]  hid_k   74[69,79]  as_t   67[61,73]  hid_t   68[55,86]  as_nothing   43[36,50]  k_lead    6[1,11]  miss_k   51[29,70]  thin_k   23[23,24]  miss_t   50[36,59]  missC_k   41[10,69]  missX_k   55[37,74]
+     z page p>k, p>t, true k, rate k, rate t [3.6 2.  5.4 0.1 0.4] sd [1.4 1.3 1.  0.7 1. ]
+  Ms p 186 room_k   79[73,86]  room_t   60[55,66]  as_k   72[67,79]  hid_k   75[61,86]  as_t   69[63,76]  hid_t   76[54,93]  as_nothing   45[38,51]  k_lead    2[-3,10]  miss_k   51[29,70]  thin_k   23[23,24]  miss_t   50[36,59]  missC_k   53[30,66]  missX_k   50[24,79]
+     z page p>k, p>t, true k, rate k, rate t [ 2.5  1.3  5.7 -1.   3.2] sd [1.2 0.7 0.9 0.6 0.6]
+  T p 143 room_k   95[90,98]  room_t   79[72,86]  as_k   73[68,79]  hid_k   74[68,79]  as_t   69[61,75]  hid_t    0[0,0]  as_nothing   43[34,49]  k_lead    5[-1,11]  miss_k    2[-26,26]  thin_k   23[23,24]  miss_t  100[84,113]  missC_k    1[-40,29]  missX_k    0[-25,29]
+     z page p>k, p>t, true k, rate k, rate t [ 2.   2.1  6.  -2.   3.1] sd [1.3 1.3 1.  0.8 0.7]
+  N p 186 room_k   65[60,71]  room_t   52[47,57]  as_k   53[46,58]  hid_k   70[63,83]  as_t   50[45,55]  hid_t   68[56,74]  as_nothing   39[33,47]  k_lead    3[-2,9]  miss_k   21[1,39]  thin_k   23[23,24]  miss_t   10[1,17]  missC_k    8[-9,20]  missX_k   44[1,82]
+     z page p>k, p>t, true k, rate k, rate t [ 0.1 -0.5  5.6  0.3 -1.9] sd [0.9 0.8 0.8 0.9 1.1]
+
+== IT scribe 1: sheets 27 pages 112 top words 1428 p/f 210  k seen 155 expected 334  t seen 201 expected 166
+  room_k   68[57,75]  room_t   56[43,63]  as_k   54[44,62]  hid_k   70[52,78]  as_t   54[44,61]  hid_t   72[59,82]  as_nothing   40[33,47]  k_lead    1[-3,5]  miss_k   85[65,111]  thin_k   23[20,26]  miss_t  -16[-34,1]  missC_k   32[16,50]  missX_k  177[118,268]  cover_k   94
+  known as: [('k', 54), ('t', 54), ('-', 40), ('l', 24), ('d', 21), ('s', 16), ('r', 14), ('C', 8), ('T', 8), ('K', 8), ('o', 6), ('y', 6), ('S', 4), ('e', 4), ('n', 1), ('a', 0)]
+  redraws: k ahead of all 0.571  k>t 0.571  as_k>=hidden k 0.070  miss_k>thinning 1.000 miss_k>=100% 0.129
+  right sign: p | expected k, seen k | expected t, seen t
+    C 123 | 73 30 | 52 57 |
+    S 10 | 9 10 | 6 19 |
+    e 1 | 112 48 | 27 31 |
+    a 10 | 39 14 | 19 18 |
+    o 33 | 58 39 | 31 46 |
+    y 24 | 35 11 | 27 28 |
+    x 3 | 5 2 | 2 2 |
+    $ 6 | 3 1 | 3 0 |
+    left ^ 40 | 66 25 | 25 28 |
+    left ^o 64 | 94 28 | 49 77 |
+    left qo 23 | 74 38 | 34 45 |
+    left x 83 | 101 64 | 58 51 |
+   page test p>k [200.0, 23.0, 8.04, 5.04]
+   page test p>t [200.0, 11.0, 7.1, 1.38]
+   page test true k [150.0, 20.0, 7.2, 5.04]
+   page test true t [200.0, 18.0, 9.85, 2.68]
+   page test rate k [-67.07, -65.12, -0.26, 0.62]
+   page test rate t [-84.58, -83.08, -0.13, 0.57]
+
+== IT scribe 1 odd sheets: sheets 14 pages 58 top words 748 p/f 113  k seen 65 expected 170  t seen 107 expected 95
+  room_k   66[52,74]  room_t   54[36,62]  as_k   50[40,61]  hid_k   35[20,49]  as_t   49[39,58]  hid_t   64[47,82]  as_nothing   28[20,37]  k_lead    2[-4,8]  miss_k   93[65,127]  thin_k   23[19,25]  miss_t  -11[-36,10]  missC_k   38[14,64]  missX_k  197[104,302]  cover_k   91
+  known as: [('k', 50), ('t', 49), ('-', 28), ('l', 19), ('d', 17), ('s', 14), ('C', 7), ('T', 7), ('y', 7), ('K', 7), ('r', 6), ('S', 3), ('o', 3), ('e', 2), ('n', 1), ('a', 0)]
+  redraws: k ahead of all 0.683  k>t 0.683  as_k>=hidden k 0.946  miss_k>thinning 1.000 miss_k>=100% 0.326
+
+== IT scribe 1 even sheets: sheets 13 pages 54 top words 680 p/f 97  k seen 90 expected 164  t seen 94 expected 72
+  room_k   68[49,76]  room_t   54[36,65]  as_k   44[30,62]  hid_k   52[27,74]  as_t   44[32,58]  hid_t   55[35,74]  as_nothing   37[27,48]  k_lead    0[-10,9]  miss_k   77[51,110]  thin_k   24[18,29]  miss_t  -23[-44,-1]  missC_k   25[3,52]  missX_k  157[94,321]  cover_k   78
+  known as: [('k', 44), ('t', 44), ('-', 37), ('d', 19), ('l', 15), ('r', 10), ('s', 10), ('T', 5), ('C', 4), ('S', 4), ('K', 4), ('e', 2), ('y', 2), ('o', 0), ('a', 0), ('n', 0)]
+  redraws: k ahead of all 0.452  k>t 0.463  as_k>=hidden k 0.374  miss_k>thinning 1.000 miss_k>=100% 0.089
+
+== IT scribe 1, p only: sheets 27 pages 112 top words 1428 p/f 153  k seen 155 expected 334  t seen 201 expected 166
+  room_k   74[62,82]  room_t   64[50,71]  as_k   58[49,66]  hid_k   70[47,79]  as_t   56[47,64]  hid_t   73[60,84]  as_nothing   40[31,48]  k_lead    2[-3,7]  miss_k  117[90,152]  thin_k   23[20,26]  miss_t  -23[-46,1]  missC_k   42[21,68]  missX_k  268[178,425]  cover_k   94
+  known as: [('k', 58), ('t', 56), ('-', 40), ('l', 24), ('d', 21), ('s', 16), ('r', 13), ('C', 9), ('T', 9), ('K', 9), ('o', 7), ('S', 5), ('y', 5), ('e', 4), ('a', 1), ('n', 1)]
+  redraws: k ahead of all 0.750  k>t 0.750  as_k>=hidden k 0.180  miss_k>thinning 1.000 miss_k>=100% 0.882
+
+== IT scribe 1, f only: sheets 27 pages 112 top words 1428 p/f 57  k seen 155 expected 334  t seen 201 expected 166
+  room_k   99[90,100]  room_t   99[80,100]  as_k   37[27,49]  hid_k   69[55,79]  as_t   40[32,50]  hid_t   68[55,80]  as_nothing   37[25,48]  k_lead   -4[-12,0]  miss_k  314[206,525]  thin_k   23[20,26]  miss_t  -61[-142,4]  missC_k  138[62,258]  missX_k  525[317,889]  cover_k   95
+  known as: [('t', 40), ('k', 37), ('-', 37), ('l', 23), ('d', 18), ('r', 16), ('s', 16), ('C', 5), ('y', 5), ('K', 5), ('S', 4), ('T', 4), ('o', 2), ('e', 2), ('n', 2), ('a', 0)]
+  redraws: k ahead of all 0.000  k>t 0.000  as_k>=hidden k 0.000  miss_k>thinning 1.000 miss_k>=100% 1.000
+
+== IT scribe 1, herbal only: sheets 24 pages 95 top words 992 p/f 159  k seen 84 expected 206  t seen 153 expected 145
+  room_k   69[57,74]  room_t   60[47,68]  as_k   57[50,63]  hid_k   70[42,84]  as_t   58[51,64]  hid_t   73[59,85]  as_nothing   35[28,44]  k_lead   -1[-5,3]  miss_k   77[56,100]  thin_k   21[18,23]  miss_t   -5[-21,8]  missC_k   41[23,58]  missX_k  158[99,258]  cover_k   95
+  known as: [('t', 58), ('k', 57), ('-', 35), ('d', 19), ('l', 18), ('r', 12), ('s', 12), ('T', 7), ('K', 7), ('C', 5), ('y', 5), ('S', 3), ('o', 3), ('a', 1), ('e', 1), ('n', 1)]
+  redraws: k ahead of all 0.324  k>t 0.324  as_k>=hidden k 0.218  miss_k>thinning 1.000 miss_k>=100% 0.026
+
+== IT scribe 2: sheets 11 pages 46 top words 1182 p/f 230  k seen 288 expected 360  t seen 162 expected 170
+  room_k   38[26,44]  room_t   33[19,39]  as_k   54[49,61]  hid_k   66[52,83]  as_t   51[45,59]  hid_t   46[37,68]  as_nothing   46[39,55]  k_lead    3[-3,5]  miss_k   31[7,50]  thin_k   30[28,33]  miss_t    4[-19,22]  missC_k   -9[-19,-2]  missX_k  114[58,146]  cover_k   96
+  known as: [('k', 54), ('t', 51), ('l', 49), ('-', 46), ('d', 16), ('r', 14), ('s', 6), ('e', 6), ('y', 6), ('o', 5), ('C', 3), ('T', 3), ('S', 2), ('K', 2), ('a', 0), ('n', 0)]
+  redraws: k ahead of all 0.865  k>t 0.956  as_k>=hidden k 0.093  miss_k>thinning 0.537 miss_k>=100% 0.000
+  right sign: p | expected k, seen k | expected t, seen t
+    C 135 | 21 31 | 18 14 |
+    S 19 | 7 12 | 5 9 |
+    e 3 | 141 114 | 60 67 |
+    a 26 | 139 81 | 56 36 |
+    o 21 | 15 21 | 12 17 |
+    y 10 | 31 23 | 17 14 |
+    x 12 | 3 3 | 2 2 |
+    $ 4 | 2 3 | 1 3 |
+    left ^ 30 | 36 40 | 22 15 |
+    left ^o 72 | 75 51 | 68 50 |
+    left qo 48 | 147 117 | 42 51 |
+    left x 80 | 102 80 | 38 46 |
+   page test p>k [228.0, 23.0, 18.34, 1.28]
+   page test p>t [228.0, 24.0, 14.69, 2.31]
+   page test true k [280.0, 121.0, 80.54, 5.06]
+   page test true t [160.0, 54.0, 29.82, 4.87]
+   page test rate k [164.36, 163.11, 0.23, 0.42]
+   page test rate t [139.33, 118.58, 1.11, 0.12]
+
+== IT scribe 3: sheets 8 pages 31 top words 2510 p/f 386  k seen 769 expected 849  t seen 502 expected 390
+  room_k   46[37,56]  room_t   33[26,38]  as_k   52[48,57]  hid_k   63[56,73]  as_t   44[39,48]  hid_t   46[36,59]  as_nothing   50[45,55]  k_lead    2[-5,9]  miss_k   21[-3,43]  thin_k   34[29,38]  miss_t  -29[-55,3]  missC_k  -11[-22,1]  missX_k   88[10,176]  cover_k  100
+  known as: [('k', 52), ('-', 50), ('t', 44), ('l', 33), ('r', 17), ('d', 14), ('o', 9), ('s', 7), ('C', 6), ('y', 6), ('S', 5), ('T', 3), ('e', 3), ('K', 3), ('a', 0), ('n', 0)]
+  redraws: k ahead of all 0.716  k>t 1.000  as_k>=hidden k 0.017  miss_k>thinning 0.133 miss_k>=100% 0.000
+  right sign: p | expected k, seen k | expected t, seen t
+    C 255 | 74 81 | 37 74 |
+    S 8 | 8 29 | 5 11 |
+    e 1 | 356 335 | 140 194 |
+    a 58 | 337 229 | 164 143 |
+    o 30 | 26 36 | 18 46 |
+    y 15 | 31 43 | 18 26 |
+    x 15 | 12 11 | 5 7 |
+    $ 4 | 5 5 | 3 1 |
+    left ^ 75 | 75 103 | 37 54 |
+    left ^o 124 | 225 151 | 214 213 |
+    left qo 78 | 292 260 | 81 160 |
+    left x 109 | 257 255 | 59 75 |
+   page test p>k [378.0, 59.0, 43.49, 2.71]
+   page test p>t [378.0, 44.0, 28.11, 3.29]
+   page test true k [735.0, 301.0, 199.39, 5.67]
+   page test true t [490.0, 162.0, 103.02, 5.26]
+   page test rate k [603.33, 614.33, -1.51, 0.94]
+   page test rate t [622.38, 600.47, 1.97, 0.03]

@@ -1,0 +1,6 @@
+bathing, scribe 2   books        n 204: true order exactly found 0.07; halves agree fully in 0.29; then exactly right 0.07, true neighbors 0.62
+bathing, scribe 2   copied text  n 12: true order exactly found 0.00; halves agree fully in 0.25; then exactly right 0.00, true neighbors 0.50
+stars, scribe 3     books        n 204: true order exactly found 0.19; halves agree fully in 0.19; then exactly right 0.38, true neighbors 0.81
+stars, scribe 3     copied text  n 12: true order exactly found 0.00; halves agree fully in 0.17; then exactly right 0.00, true neighbors 0.30
+plants B, scribe 2  books        n 204: true order exactly found 0.25; halves agree fully in 0.19; then exactly right 0.29, true neighbors 0.73
+plants B, scribe 2  copied text  n 12: true order exactly found 0.50; halves agree fully in 0.33; then exactly right 0.75, true neighbors 0.94
