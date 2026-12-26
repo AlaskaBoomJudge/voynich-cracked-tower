@@ -31,3 +31,7 @@ The pictures here are the corrected ones: colors now compare each word with word
 - **Not finished:** a Latin twin for comparison (the first one was too weak to use), and the test of page flavor against word order.
 
 Close-ups: [f77v](close_f77v.png), [f105v](close_f105v.png). To rerun you need PyTorch and the ZL3b text; the trained copies and the word-by-word numbers are not in this repository.
+
+## Does it help to tell Jackdaw the page's style (A or B)? No (2026-12-25, NOT attacked)
+Two sets of 8 copies each, pages not studied: untold 1.907 and 1.902 bits per sign, told 1.907 and 1.903. (A third set lacks two untold copies, which ran out of graphics memory; its other six pairs agree.)
+Looked at afterwards, by place on the page (48 sheets, range from redrawing sheets): the hint saves 0.021 bits per sign on the first 10 signs [0.004 to 0.039], about 0.006 up to sign 100, and nothing after that. So whatever the A/B label is worth for guessing spelling, Jackdaw picks it up from roughly the first 100 signs, two or three lines. This does not say the labels are wrong, nor what the styles are.

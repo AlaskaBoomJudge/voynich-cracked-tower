@@ -1,0 +1,83 @@
+ZL words 35069 different 7205 lost: {'ch/sh': 596, 'k/t': 577, 'l/r': 556, 'p/f': 95, 'cth/ckh': 97, 'm/g': 26, 'cph/cfh': 19} d/t 308
+IT words 34491 different 7142 lost: {'ch/sh': 584, 'k/t': 572, 'l/r': 566, 'p/f': 92, 'cth/ckh': 98, 'm/g': 11, 'cph/cfh': 21} d/t 308
+ZL all ch/sh n  14454 share 0.30 S   0.2 left   91 R 0.97
+ZL all k/t n  14384 share 0.36 S   0.3 left   88 R 1.01
+ZL all l/r n  16086 share 0.41 S   0.4 left   77 R 0.95
+ZL all p/f n   1658 share 0.21 S  -0.5 left   88 R 0.98
+ZL all cth/ckh n   1752 share 0.49 S   0.0 left   87 R 1.08
+ZL all m/g n   1061 share 0.11 S  -3.8 left   61 R 1.11
+ZL all cph/cfh n    264 share 0.25 S   0.0 left  112 R 0.93
+ZL 1 ch/sh n   4974 share 0.26 S   0.1 left   93 R 0.91
+ZL 1 k/t n   3575 share 0.41 S  -0.0 left   92 R 1.00
+ZL 1 l/r n   4556 share 0.44 S  -0.0 left   90 R 0.94
+ZL 1 p/f n    367 share 0.24 S  -0.8 left  128 R 1.05
+ZL 1 cth/ckh n    855 share 0.36 S  -0.0 left   87 R 1.11
+ZL 1 m/g n    358 share 0.18 S  -4.2 left   74 R 1.26
+ZL 1 cph/cfh n    145 share 0.24 S  -0.4 left  117 R 1.05
+ZL 2 ch/sh n   4030 share 0.38 S  -0.5 left   96 R 0.98
+ZL 2 k/t n   4556 share 0.33 S   0.5 left   86 R 1.05
+ZL 2 l/r n   5010 share 0.37 S   0.1 left   76 R 0.98
+ZL 2 p/f n    477 share 0.23 S  -2.0 left   82 R 0.89
+ZL 2 cth/ckh n    471 share 0.63 S  -0.0 left   99 R 1.05
+ZL 2 m/g n    238 share 0.09 S   5.1 left   75 R 0.87
+ZL 2 cph/cfh too few
+ZL 3 ch/sh n   4600 share 0.27 S  -0.1 left   94 R 0.95
+ZL 3 k/t n   5456 share 0.35 S  -0.0 left   88 R 0.95
+ZL 3 l/r n   5710 share 0.41 S   0.0 left   74 R 0.94
+ZL 3 p/f n    697 share 0.18 S  -0.7 left   97 R 0.98
+ZL 3 cth/ckh n    349 share 0.64 S  -0.0 left  102 R 1.10
+ZL 3 m/g n    395 share 0.06 S  -2.7 left   69 R 1.57
+ZL 3 cph/cfh too few
+IT all ch/sh n  14424 share 0.30 S   0.2 left   91 R 0.96
+IT all k/t n  14354 share 0.36 S   0.3 left   88 R 0.98
+IT all l/r n  16064 share 0.41 S   0.4 left   78 R 0.94
+IT all p/f n   1663 share 0.22 S  -0.3 left   87 R 0.97
+IT all cth/ckh n   1794 share 0.49 S   0.0 left   88 R 1.10
+IT all m/g n   1073 share 0.07 S  -1.1 left   46 R 0.87
+IT all cph/cfh n    272 share 0.25 S  -1.9 left  116 R 1.01
+IT 1 ch/sh n   4970 share 0.26 S   0.1 left   93 R 0.91
+IT 1 k/t n   3567 share 0.41 S   0.0 left   91 R 0.96
+IT 1 l/r n   4565 share 0.45 S   0.1 left   89 R 0.95
+IT 1 p/f n    371 share 0.27 S  -3.4 left  121 R 1.02
+IT 1 cth/ckh n    887 share 0.36 S  -0.0 left   89 R 1.10
+IT 1 m/g n    362 share 0.10 S -11.4 left   52 R 0.79
+IT 1 cph/cfh n    152 share 0.24 S   0.7 left  124 R 1.17
+IT 2 ch/sh n   4014 share 0.38 S  -0.5 left   96 R 0.98
+IT 2 k/t n   4556 share 0.33 S   0.3 left   87 R 1.02
+IT 2 l/r n   5026 share 0.37 S  -0.2 left   77 R 0.98
+IT 2 p/f n    481 share 0.24 S  -0.0 left   90 R 0.94
+IT 2 cth/ckh n    479 share 0.62 S  -0.0 left   98 R 0.93
+IT 2 m/g too few
+IT 2 cph/cfh too few
+IT 3 ch/sh n   4591 share 0.27 S  -0.1 left   95 R 0.94
+IT 3 k/t n   5449 share 0.35 S   0.1 left   89 R 0.94
+IT 3 l/r n   5679 share 0.41 S  -0.9 left   76 R 0.97
+IT 3 p/f n    701 share 0.18 S  -0.1 left   91 R 0.95
+IT 3 cth/ckh n    352 share 0.64 S  -1.8 left  110 R 1.12
+IT 3 m/g too few
+IT 3 cph/cfh too few
+latin all e/i n  44149 share 0.51 S  81.5 left    8 R 0.09
+latin all a/o n  30372 share 0.38 S  77.4 left   11 R 0.10
+latin all u/o n  29654 share 0.39 S  87.3 left    3 R 0.03
+latin all m/n n  22625 share 0.51 S  91.4 left    3 R 0.02
+latin all b/p n   8620 share 0.66 S  90.1 left    4 R 0.01
+latin all t/c n  28620 share 0.36 S  90.1 left    4 R 0.01
+latin all r/s n  25134 share 0.50 S  91.9 left    4 R 0.01
+latin all l/r n  20251 share 0.61 S  91.8 left    4 R 0.01
+latin all g/q n   3915 share 0.45 S  89.5 left    1 R 0.00
+bacon all e/i n  47977 share 0.49 S  68.9 left   13 R 0.12
+bacon all m/n n  22684 share 0.57 S  88.3 left    4 R 0.02
+bacon all b/p n   8356 share 0.65 S  88.4 left    4 R 0.01
+ZL all d/k n  21132 share 0.44 S  12.1 left   37 R 0.70
+ZL all a/o n  35394 share 0.63 S   0.0 left   34 R 0.92
+ZL all o/y n  38631 share 0.42 S   0.9 left   25 R 0.86
+ZL all d/l n  21428 share 0.44 S   1.2 left   20 R 0.89
+ZL all r/s n   8846 share 0.26 S   0.0 left   49 R 1.07
+ZL all ch/e n  28354 share 0.64 S   0.2 left   26 R 0.90
+ZL all l/o n  31976 share 0.70 S   7.8 left   17 R 0.72
+ZL all s/d n  14188 share 0.84 S   1.2 left   52 R 0.92
+ZL all ch/cth n  11077 share 0.08 S   4.4 left   57 R 0.64
+ZL all p/t n   6466 share 0.80 S  -0.1 left   49 R 0.97
+ZL all k/l n  18738 share 0.51 S  12.8 left   20 R 0.74
+ZL all e/k n  27386 share 0.34 S  14.9 left   14 R 0.67
+ZL all n/r n  12399 share 0.53 S  12.2 left   23 R 0.76

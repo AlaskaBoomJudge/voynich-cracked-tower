@@ -1,0 +1,89 @@
+{'C/S all': [np.float64(5.0), np.float64(21.5), np.float64(64.5)], 'C/S scribe1': [np.float64(3.9), np.float64(23.5), np.float64(62.4)], 'C/S scribe2': [np.float64(4.9), np.float64(39.3), np.float64(51.4)], 'C/S scribe3': [np.float64(2.9), np.float64(27.3), np.float64(45.7)], 'P/F all': [np.float64(7.1), np.float64(59.0), None], 'P/F scribe1': [np.float64(21.0), np.float64(59.2), None], 'P/F scribe2': [np.float64(24.9), np.float64(67.5), None], 'P/F scribe3': [np.float64(56.8), np.float64(80.4), np.float64(0.0)], 'T/K all': [np.float64(4.0), np.float64(28.3), np.float64(37.3)], 'T/K scribe1': [np.float64(1.8), np.float64(42.8), np.float64(2.7)], 'T/K scribe2': [np.float64(0.8), np.float64(43.1), np.float64(0.0)], 'T/K scribe3': [np.float64(0.4), np.float64(38.1), np.float64(0.0)], 'k/t all': [np.float64(5.8), np.float64(18.8), np.float64(63.3)], 'k/t scribe1': [np.float64(3.3), np.float64(26.9), np.float64(59.2)], 'k/t scribe2': [np.float64(5.1), np.float64(27.3), np.float64(49.4)], 'k/t scribe3': [np.float64(4.6), np.float64(22.2), np.float64(60.2)], 'l/r all': [np.float64(7.4), np.float64(15.0), np.float64(75.2)], 'l/r scribe1': [np.float64(5.7), np.float64(23.9), np.float64(59.7)], 'l/r scribe2': [np.float64(4.5), np.float64(24.3), np.float64(47.6)], 'l/r scribe3': [np.float64(4.1), np.float64(29.6), np.float64(60.6)], 'm/g all': [np.float64(2.0), np.float64(37.5), np.float64(13.0)], 'm/g scribe1': [np.float64(5.0), np.float64(41.8), np.float64(0.0)], 'm/g scribe2': [np.float64(4.1), np.float64(53.3), None], 'm/g scribe3': [np.float64(5.3), np.float64(30.7), None], 'p/f all': [np.float64(3.5), np.float64(33.5), np.float64(28.5)], 'p/f scribe1': [np.float64(2.1), np.float64(36.5), np.float64(0.4)], 'p/f scribe2': [np.float64(0.9), np.float64(28.9), np.float64(0.0)], 'p/f scribe3': [np.float64(1.2), np.float64(37.2), np.float64(1.7)]}
+accuracy at each pair's numbers, whole book, three texts together
+C/S all one {'one': 95, 'one+habit': 5} 162
+C/S all habits {'one': 50, 'one+habit': 47, 'in between': 3} 36
+C/S all two {'two': 81, 'cannot tell': 18, 'in between': 1} 176
+P/F all one {'cannot tell': 100} 162
+P/F all habits {'cannot tell': 100} 36
+P/F all two {'cannot tell': 100} 180
+T/K all one {'one': 96, 'one+habit': 4} 162
+T/K all habits {'one': 47, 'one+habit': 50, 'in between': 3} 36
+T/K all two {'two': 76, 'cannot tell': 22, 'in between': 1, 'one+habit': 1} 180
+k/t all one {'one': 97, 'one+habit': 3} 162
+k/t all habits {'one': 50, 'one+habit': 47, 'in between': 3} 36
+k/t all two {'two': 81, 'cannot tell': 18, 'in between': 1} 173
+l/r all one {'one': 96, 'one+habit': 4} 162
+l/r all habits {'one': 58, 'one+habit': 39, 'in between': 3} 36
+l/r all two {'two': 84, 'cannot tell': 13, 'in between': 3} 171
+m/g all one {'one': 95, 'one+habit': 4, 'cannot tell': 1} 162
+m/g all habits {'cannot tell': 47, 'one': 42, 'one+habit': 8, 'two': 3} 36
+m/g all two {'two': 43, 'cannot tell': 56, 'one': 1} 180
+p/f all one {'one': 97, 'one+habit': 3} 162
+p/f all habits {'one': 36, 'one+habit': 50, 'cannot tell': 11, 'two': 3} 36
+p/f all two {'two': 69, 'cannot tell': 29, 'one+habit': 2} 180
+manuscripts, k/t cuts:
+frederick letters {'two': 153, 'in between': 11} real twins [('v/u', 18.0, 0.05, 4, 'cannot tell'), ('ſ/s', 7.4, 0.05, 5, 'cannot tell'), ('ꝛ/r', 6.9, 0.77, 72, 'one+habit')]
+salamanca letters {'two': 122, 'in between': 26} real twins [('s/ſ', 14.4, 0.14, 12, 'cannot tell'), ('i/y', 1.5, 0.16, 20, 'one'), ('u/v', 5.1, 0.07, 11, 'cannot tell'), ('i/j', -0.0, 0.13, 17, 'cannot tell'), ('r/ꝛ', 0.2, 0.39, 41, 'one')]
+vienna letters {'two': 105, 'in between': 18} real twins [('u/v', -8.0, 0.19, 21, 'one'), ('i/y', 42.8, 0.23, 27, 'in between'), ('ſ/s', -0.4, 0.14, 20, 'cannot tell')]
+chirino letters {'two': 125, 'in between': 1} real twins [('i/j', 15.0, 0.14, 16, 'cannot tell'), ('i/y', 19.4, 0.15, 20, 'in between'), ('u/v', 0.2, 0.03, 6, 'cannot tell')]
+Voynich
+ZL all ch/sh 10189 4265 S 0.2 strict 0.1 null95 0.0 | open 0.78 left 89 | R 0.98 null [0.97 1.03] -> one
+ZL all k/t 9221 5163 S 0.4 strict 0.3 null95 0.0 | open 0.83 left 87 | R 1.01 null [0.96 1.04] -> one
+ZL all p/f 1303 355 S -0.1 strict -0.2 null95 0.1 | open 0.64 left 85 | R 0.97 null [0.94 1.11] -> one
+ZL all cth/ckh 888 864 S 0.0 strict 0.0 null95 0.0 | open 0.86 left 86 | R 1.07 null [0.93 1.05] -> one
+ZL all cph/cfh 198 66 S -5.2 strict -6.2 null95 0.0 | open 0.89 left 116 | R 0.92 null [0.86 1.27] -> cannot tell
+ZL all m/g 939 122 S -0.7 strict -0.8 null95 0.0 | open 0.29 left 56 | R 1.00 null [0.74 1.09] -> one
+ZL all l/r 9517 6569 S 0.5 strict 0.2 null95 0.0 | open 0.75 left 77 | R 0.95 null [0.97 1.02] -> one
+ZL scribe1 ch/sh 3700 1274 S -0.1 strict -0.2 null95 0.0 | open 0.74 left 90 | R 0.91 null [0.97 1.07] -> one
+ZL scribe1 k/t 2104 1471 S -0.0 strict 0.0 null95 0.0 | open 0.88 left 90 | R 0.98 null [0.95 1.04] -> one
+ZL scribe1 p/f 278 89 S -4.1 strict -4.0 null95 0.2 | open 0.85 left 110 | R 1.09 null [0.78 1.22] -> cannot tell
+ZL scribe1 cth/ckh 549 306 S 0.0 strict 0.0 null95 0.0 | open 0.80 left 85 | R 1.12 null [0.93 1.12] -> one
+ZL scribe1 cph/cfh 110 35 S -9.6 strict -9.4 null95 0.0 | open 0.98 left 134 | R 0.97 null [0.53 1.22] -> cannot tell
+ZL scribe1 m/g 294 64 S -1.5 strict -2.5 null95 0.2 | open 0.42 left 63 | R 0.97 null [0.49 1.04] -> cannot tell
+ZL scribe1 l/r 2535 2021 S -0.2 strict -0.3 null95 0.0 | open 0.88 left 89 | R 0.94 null [0.94 1.04] -> one
+ZL scribe2 ch/sh 2504 1526 S -0.1 strict -0.1 null95 0.0 | open 0.90 left 94 | R 0.97 null [0.95 1.06] -> one
+ZL scribe2 k/t 3071 1485 S 0.3 strict 0.2 null95 0.0 | open 0.77 left 84 | R 1.05 null [0.95 1.05] -> one
+ZL scribe2 p/f 365 112 S -5.2 strict -6.0 null95 0.0 | open 0.65 left 87 | R 0.94 null [0.74 1.16] -> cannot tell
+ZL scribe2 cth/ckh 175 296 S 0.0 strict 0.0 null95 0.0 | open 0.94 left 98 | R 1.04 null [0.87 1.16] -> cannot tell
+ZL scribe2 cph/cfh 38 14 S 16.1 strict 16.1 null95 61.8 | open 0.24 left 24 | R 1.11 null [0.50 1.48] -> cannot tell
+ZL scribe2 m/g 216 22 S -2.5 strict -0.6 null95 2.7 | open 0.32 left 75 | R 0.62 null [0.67 1.42] -> cannot tell
+ZL scribe2 l/r 3151 1859 S 0.0 strict -0.2 null95 0.0 | open 0.71 left 75 | R 0.96 null [0.95 1.04] -> one
+ZL scribe3 ch/sh 3367 1233 S 0.0 strict 0.0 null95 0.0 | open 0.76 left 90 | R 0.95 null [0.96 1.06] -> one
+ZL scribe3 k/t 3547 1909 S 0.0 strict -0.0 null95 0.0 | open 0.81 left 87 | R 0.94 null [0.95 1.05] -> one
+ZL scribe3 p/f 575 122 S -0.7 strict -1.4 null95 0.3 | open 0.64 left 96 | R 0.99 null [0.83 1.18] -> one
+ZL scribe3 cth/ckh 124 225 S -3.0 strict -1.3 null95 0.0 | open 0.96 left 105 | R 1.07 null [0.90 1.18] -> cannot tell
+ZL scribe3 cph/cfh 41 12 S -27.2 strict -27.2 null95 0.2 | open 0.69 left 114 | R 1.27 null [0.37 1.57] -> cannot tell
+ZL scribe3 m/g 371 24 S 0.0 strict 0.0 null95 3.2 | open 0.18 left 54 | R 0.90 null [0.52 1.18] -> cannot tell
+ZL scribe3 l/r 3371 2339 S -0.4 strict -0.4 null95 0.0 | open 0.72 left 74 | R 0.91 null [0.94 1.03] -> one
+IT all ch/sh 10164 4260 S 0.2 strict 0.1 null95 0.0 | open 0.78 left 89 | R 0.97 null [0.97 1.04] -> one
+IT all k/t 9185 5169 S 0.4 strict 0.3 null95 0.0 | open 0.83 left 87 | R 0.99 null [0.97 1.03] -> one
+IT all p/f 1295 368 S 0.0 strict 0.0 null95 0.0 | open 0.65 left 86 | R 0.95 null [0.91 1.10] -> one
+IT all cth/ckh 913 881 S 0.0 strict 0.0 null95 0.0 | open 0.86 left 86 | R 1.09 null [0.92 1.05] -> one
+IT all cph/cfh 203 69 S -3.6 strict -4.8 null95 0.0 | open 0.84 left 106 | R 1.00 null [0.80 1.19] -> cannot tell
+IT all m/g 999 74 S -0.5 strict -3.7 null95 0.2 | open 0.11 left 31 | R 0.70 null [0.65 1.11] -> cannot tell
+IT all l/r 9492 6572 S 0.5 strict 0.2 null95 0.0 | open 0.76 left 77 | R 0.94 null [0.95 1.03] -> one
+IT scribe1 ch/sh 3695 1275 S -0.1 strict -0.1 null95 0.0 | open 0.74 left 90 | R 0.91 null [0.94 1.07] -> one
+IT scribe1 k/t 2092 1475 S -0.0 strict 0.0 null95 0.0 | open 0.88 left 90 | R 0.95 null [0.94 1.06] -> one
+IT scribe1 p/f 272 99 S -2.3 strict -2.0 null95 1.2 | open 0.77 left 95 | R 1.03 null [0.78 1.19] -> cannot tell
+IT scribe1 cth/ckh 569 318 S 0.0 strict 0.0 null95 0.0 | open 0.79 left 84 | R 1.10 null [0.93 1.12] -> one
+IT scribe1 cph/cfh 116 36 S -1.2 strict -1.1 null95 0.0 | open 0.87 left 111 | R 1.19 null [0.68 1.22] -> cannot tell
+IT scribe1 m/g 324 38 S 0.6 strict -0.3 null95 5.3 | open 0.15 left 30 | R 0.52 null [0.34 1.10] -> cannot tell
+IT scribe1 l/r 2526 2039 S 0.1 strict 0.0 null95 0.0 | open 0.87 left 88 | R 0.95 null [0.93 1.05] -> one
+IT scribe2 ch/sh 2496 1518 S -0.1 strict -0.1 null95 0.0 | open 0.89 left 94 | R 0.97 null [0.95 1.06] -> one
+IT scribe2 k/t 3068 1488 S 0.2 strict 0.1 null95 0.0 | open 0.77 left 85 | R 1.02 null [0.95 1.08] -> one
+IT scribe2 p/f 367 114 S -4.3 strict -5.2 null95 0.0 | open 0.71 left 94 | R 1.00 null [0.73 1.17] -> cannot tell
+IT scribe2 cth/ckh 180 299 S 0.0 strict 0.0 null95 0.0 | open 0.92 left 97 | R 0.90 null [0.87 1.11] -> cannot tell
+IT scribe2 cph/cfh 40 14 S -28.4 strict -28.4 null95 66.8 | open 0.30 left 47 | R 0.65 null [0.22 1.57] -> cannot tell
+IT scribe2 m/g 230 14 S -7.1 strict -7.4 null95 5.9 | open 0.15 left 50 | R 0.34 null [0.38 1.40] -> cannot tell
+IT scribe2 l/r 3149 1877 S -0.0 strict -0.2 null95 0.0 | open 0.73 left 76 | R 0.96 null [0.93 1.06] -> one
+IT scribe3 ch/sh 3354 1237 S -0.1 strict -0.2 null95 0.0 | open 0.76 left 90 | R 0.94 null [0.97 1.04] -> one
+IT scribe3 k/t 3536 1913 S 0.1 strict 0.0 null95 0.0 | open 0.82 left 88 | R 0.93 null [0.95 1.04] -> one
+IT scribe3 p/f 577 124 S -0.4 strict -0.4 null95 0.0 | open 0.61 left 90 | R 0.97 null [0.81 1.21] -> one
+IT scribe3 cth/ckh 126 226 S -3.0 strict -1.3 null95 0.0 | open 0.99 left 108 | R 1.11 null [0.91 1.14] -> cannot tell
+IT scribe3 cph/cfh 41 11 S -16.4 strict -16.4 null95 3.3 | open 0.62 left 97 | R 1.46 null [0.37 1.77] -> cannot tell
+IT scribe3 m/g 382 15 S -0.0 strict 0.0 null95 1.9 | open 0.10 left 45 | R 0.68 null [0.42 1.52] -> cannot tell
+IT scribe3 l/r 3370 2309 S -0.7 strict -0.4 null95 0.0 | open 0.72 left 75 | R 0.94 null [0.94 1.04] -> one
+ZL other pairs 167 leftover top [(57, 'ckh/e'), (57, 'ch/cth'), (56, 'm/r'), (54, 'cth/d'), (54, 'ckh/d'), (53, 'l/m'), (52, 'sh/cth'), (52, 'd/s'), (50, 'p/t'), (48, 'ckh/k'), (47, 'r/s'), (44, 'cth/t'), (43, 'cth/k'), (41, 'l/s')]
+IT other pairs 167 leftover top [(57, 'm/r'), (57, 'ch/cth'), (55, 'cth/d'), (55, 'ckh/e'), (54, 'd/s'), (54, 'ckh/d'), (53, 'sh/cth'), (53, 'l/m'), (50, 'p/t'), (49, 'r/s'), (48, 'ckh/k'), (43, 'cth/t'), (42, 'cth/k'), (41, 'ckh/t')]
+leftover, real letters 50/95/max [ 4.1 12.4 35.9] planted twins 5/50 [55.9 84.4]
+leftover manuscripts letters 95/max [16.2 40.6]

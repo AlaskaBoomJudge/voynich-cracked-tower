@@ -1,0 +1,33 @@
+ZL all p on top, n 745 as is    t:83 k:89 l:94 d:95 s:96 T:97 K:98 | yard t top/t 56 t top/k 67 k top/k 58
+ZL all p on top, n 745 rewritten t:65 k:72 K:91 C:92 S:92 T:92 l:94 | yard t top/t 56 t top/k 65 k top/k 58
+ZL all f on top, n 244 as is    t:84 k:87 d:92 s:94 l:95 K:97 T:97 | yard t top/t 60 t top/k 66 k top/k 58
+ZL all f on top, n 244 rewritten k:72 t:73 S:87 C:89 K:89 T:91 d:92 | yard t top/t 59 t top/k 64 k top/k 58
+ZL scribe 1 p on top, n 169 as is    t:70 k:80 d:93 s:95 K:95 T:97 l:97 | yard t top/t 57 t top/k 61 k top/k 61
+ZL scribe 1 p on top, n 169 rewritten k:62 t:63 K:84 d:92 T:93 C:93 S:93 | yard t top/t 54 t top/k 55 k top/k 59
+ZL scribe 1 f too few 57
+ZL scribe 2 p on top, n 173 as is    t:85 k:91 l:92 s:97 d:97 r:98 T:98 | yard t top/t 59 t top/k 67 k top/k 62
+ZL scribe 2 p on top, n 173 rewritten t:66 k:75 T:90 l:91 C:92 S:92 K:94 | yard t top/t 58 t top/k 64 k top/k 61
+ZL scribe 2 f on top, n 78 as is    t:86 k:91 l:93 s:95 d:96 T:98 K:98 | yard t top/t 58 t top/k 69 k top/k 63
+ZL scribe 2 f on top, n 78 rewritten t:74 k:75 C:84 S:88 T:89 l:92 K:94 | yard t top/t 58 t top/k 66 k top/k 61
+ZL scribe 3 p on top, n 350 as is    t:86 k:90 l:95 d:96 s:96 T:97 r:98 | yard t top/t 61 t top/k 69 k top/k 61
+ZL scribe 3 p on top, n 350 rewritten t:70 k:73 C:88 T:89 S:89 K:91 l:94 | yard t top/t 61 t top/k 66 k top/k 59
+ZL scribe 3 f on top, n 89 as is    t:86 k:89 d:92 l:93 s:94 T:95 K:96 | yard t top/t 61 t top/k 67 k top/k 60
+ZL scribe 3 f on top, n 89 rewritten k:72 t:75 C:78 S:82 T:87 K:89 d:92 | yard t top/t 61 t top/k 66 k top/k 59
+   ZL p top 745 {'e': 0, 'C': 61, 'S': 4, 'a': 14, 'o': 9, 'd': 2, 'y': 6, '$': 3}
+   ZL f top 244 {'e': 0, 'C': 52, 'S': 5, 'a': 13, 'o': 16, 'd': 0, 'y': 9, '$': 3}
+   ZL t top 1002 {'e': 32, 'C': 18, 'S': 4, 'a': 23, 'o': 12, 'd': 0, 'y': 9, '$': 1}
+   ZL k top 1375 {'e': 39, 'C': 13, 'S': 4, 'a': 27, 'o': 8, 'd': 0, 'y': 7, '$': 1}
+   ZL t low 3960 {'e': 28, 'C': 17, 'S': 2, 'a': 30, 'o': 11, 'd': 0, 'y': 9, '$': 1}
+   ZL k low 7693 {'e': 39, 'C': 10, 'S': 2, 'a': 32, 'o': 7, 'd': 0, 'y': 8, '$': 1}
+   ZL p low 209 {'e': 1, 'C': 56, 'S': 3, 'a': 17, 'o': 14, 'd': 0, 'y': 3, '$': 2}
+IT all p on top, n 740 as is    t:83 k:89 l:94 s:95 d:96 T:97 K:98 | yard t top/t 57 t top/k 65 k top/k 56
+IT all p on top, n 740 rewritten t:69 k:72 K:91 S:92 T:92 C:93 l:94 | yard t top/t 58 t top/k 63 k top/k 57
+IT all f on top, n 253 as is    t:84 k:88 d:93 s:94 l:95 T:97 K:97 | yard t top/t 58 t top/k 62 k top/k 57
+IT all f on top, n 253 rewritten k:73 t:75 S:87 C:89 K:90 T:91 s:93 | yard t top/t 59 t top/k 61 k top/k 57
+   IT p top 740 {'e': 0, 'C': 62, 'S': 4, 'a': 14, 'o': 9, 'd': 2, 'y': 6, '$': 2}
+   IT f top 253 {'e': 2, 'C': 52, 'S': 5, 'a': 13, 'o': 15, 'd': 0, 'y': 9, '$': 2}
+   IT t top 1026 {'e': 32, 'C': 17, 'S': 4, 'a': 24, 'o': 13, 'd': 0, 'y': 9, '$': 1}
+   IT k top 1408 {'e': 39, 'C': 12, 'S': 4, 'a': 26, 'o': 9, 'd': 0, 'y': 7, '$': 1}
+   IT t low 3924 {'e': 28, 'C': 18, 'S': 2, 'a': 30, 'o': 12, 'd': 0, 'y': 9, '$': 1}
+   IT k low 7622 {'e': 39, 'C': 10, 'S': 2, 'a': 32, 'o': 7, 'd': 0, 'y': 8, '$': 1}
+   IT p low 204 {'e': 1, 'C': 53, 'S': 4, 'a': 17, 'o': 17, 'd': 0, 'y': 3, '$': 2}

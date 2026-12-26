@@ -1,0 +1,133 @@
+{'C/S all': (4.8, 14.4, 81.2), 'k/t all': (5.8, 16.3, 82.0), 'p/f all': (1.6, 25.6, 43.3), 'T/K all': (4.0, 20.5, 54.7), 'P/F all': (0.9, 38.7, 1.7), 'm/g all': (2.0, 25.4, 52.4), 'l/r all': (5.3, 15.0, 83.8), 'C/S scribe1': (3.9, 21.0, 76.6), 'k/t scribe1': (3.3, 23.4, 69.6), 'p/f scribe1': (0.0, 34.1, 1.7), 'T/K scribe1': (0.4, 31.1, 29.0), 'P/F scribe1': (5.6, 26.4, 17.7), 'm/g scribe1': (0.0, 41.8, 4.9), 'l/r scribe1': (5.7, 16.7, 73.2), 'C/S scribe2': (4.9, 19.6, 72.0), 'k/t scribe2': (4.0, 17.0, 72.6), 'p/f scribe2': (0.2, 25.6, 17.4), 'T/K scribe2': (0.4, 36.6, 5.4), 'P/F scribe2': (19.9, 45.8, 0.0), 'm/g scribe2': (1.7, 41.2, 10.1), 'l/r scribe2': (4.5, 17.3, 74.6), 'C/S scribe3': (2.8, 20.2, 71.5), 'k/t scribe3': (4.6, 17.1, 76.4), 'p/f scribe3': (0.0, 26.0, 27.0), 'T/K scribe3': (0.4, 30.6, 2.1), 'P/F scribe3': (56.8, 66.1, 13.3), 'm/g scribe3': (0.8, 30.7, 14.0), 'l/r scribe3': (3.6, 18.0, 74.7)}
+bacon C/S all habit planted {'one': 50, 'habit': 50} 12
+bacon C/S all one {'one': 94, 'habit': 6} 54
+bacon C/S all two {'habit': 24, 'two': 69, 'cannot': 7} 59
+bacon P/F all habit planted {'one': 67, 'cannot': 25, 'two': 8} 12
+bacon P/F all one {'one': 81, 'cannot': 17, 'habit': 2} 54
+bacon P/F all two {'two': 42, 'cannot': 47, 'one': 12} 60
+bacon T/K all habit planted {'one': 50, 'habit': 50} 12
+bacon T/K all one {'one': 98, 'habit': 2} 54
+bacon T/K all two {'two': 67, 'habit': 22, 'cannot': 12} 60
+bacon k/t all habit planted {'one': 50, 'habit': 50} 12
+bacon k/t all one {'one': 98, 'habit': 2} 54
+bacon k/t all two {'habit': 38, 'two': 52, 'cannot': 10} 58
+bacon l/r all habit planted {'one': 50, 'habit': 50} 12
+bacon l/r all one {'one': 94, 'habit': 6} 54
+bacon l/r all two {'habit': 46, 'two': 54} 57
+bacon m/g all habit planted {'one': 42, 'habit': 58} 12
+bacon m/g all one {'one': 96, 'habit': 4} 54
+bacon m/g all two {'two': 30, 'cannot': 48, 'habit': 18, 'one': 3} 60
+bacon p/f all habit planted {'one': 25, 'habit': 75} 12
+bacon p/f all one {'one': 96, 'habit': 4} 54
+bacon p/f all two {'two': 68, 'habit': 13, 'cannot': 18} 60
+chirino C/S all habit planted {'one': 50, 'habit': 50} 12
+chirino C/S all one {'one': 93, 'habit': 7} 54
+chirino C/S all two {'habit': 18, 'two': 40, 'cannot': 42} 57
+chirino P/F all habit planted {'one': 50, 'cannot': 50} 12
+chirino P/F all one {'one': 96, 'habit': 2, 'cannot': 2} 54
+chirino P/F all two {'cannot': 52, 'two': 45, 'one': 3} 60
+chirino T/K all habit planted {'one': 50, 'habit': 50} 12
+chirino T/K all one {'one': 96, 'habit': 4} 54
+chirino T/K all two {'habit': 5, 'two': 50, 'cannot': 45} 60
+chirino k/t all habit planted {'one': 50, 'habit': 50} 12
+chirino k/t all one {'one': 98, 'habit': 2} 54
+chirino k/t all two {'habit': 16, 'two': 44, 'cannot': 40} 57
+chirino l/r all habit planted {'habit': 67, 'one': 33} 12
+chirino l/r all one {'one': 89, 'habit': 11} 54
+chirino l/r all two {'habit': 21, 'two': 44, 'cannot': 35} 57
+chirino m/g all habit planted {'one': 50, 'habit': 50} 12
+chirino m/g all one {'one': 94, 'habit': 6} 54
+chirino m/g all two {'cannot': 68, 'habit': 7, 'two': 25} 60
+chirino p/f all habit planted {'habit': 75, 'one': 25} 12
+chirino p/f all one {'one': 93, 'habit': 7} 54
+chirino p/f all two {'two': 48, 'habit': 3, 'cannot': 48} 60
+latin C/S all habit planted {'one': 50, 'habit': 50} 12
+latin C/S all one {'one': 94, 'habit': 6} 54
+latin C/S all two {'two': 90, 'cannot': 5, 'habit': 5} 60
+latin C/S scribe1 habit planted {'one': 33, 'habit': 67} 12
+latin C/S scribe1 one {'one': 94, 'habit': 6} 54
+latin C/S scribe1 two {'two': 83, 'habit': 5, 'cannot': 12} 60
+latin C/S scribe2 habit planted {'one': 42, 'habit': 58} 12
+latin C/S scribe2 one {'one': 94, 'habit': 6} 54
+latin C/S scribe2 two {'two': 78, 'cannot': 17, 'habit': 5} 60
+latin C/S scribe3 habit planted {'habit': 83, 'one': 17} 12
+latin C/S scribe3 one {'one': 94, 'habit': 6} 54
+latin C/S scribe3 two {'two': 88, 'habit': 5, 'cannot': 7} 60
+latin P/F all habit planted {'one': 75, 'cannot': 17, 'two': 8} 12
+latin P/F all one {'one': 94, 'habit': 2, 'cannot': 4} 54
+latin P/F all two {'two': 55, 'cannot': 40, 'one': 5} 60
+latin P/F scribe1 habit planted {'one': 75, 'habit': 8, 'two': 8, 'cannot': 8} 12
+latin P/F scribe1 one {'one': 94, 'two': 2, 'habit': 2, 'cannot': 2} 54
+latin P/F scribe1 two {'two': 73, 'cannot': 22, 'one': 3, 'habit': 2} 60
+latin P/F scribe2 habit planted {'cannot': 100} 12
+latin P/F scribe2 one {'cannot': 100} 54
+latin P/F scribe2 two {'cannot': 100} 60
+latin P/F scribe3 habit planted {'cannot': 100} 12
+latin P/F scribe3 one {'cannot': 100} 54
+latin P/F scribe3 two {'cannot': 100} 60
+latin T/K all habit planted {'one': 42, 'habit': 58} 12
+latin T/K all one {'one': 94, 'habit': 6} 54
+latin T/K all two {'two': 85, 'cannot': 10, 'habit': 5} 60
+latin T/K scribe1 habit planted {'one': 33, 'habit': 50, 'two': 8, 'cannot': 8} 12
+latin T/K scribe1 one {'one': 94, 'habit': 6} 54
+latin T/K scribe1 two {'two': 83, 'cannot': 12, 'habit': 5} 60
+latin T/K scribe2 habit planted {'habit': 17, 'one': 33, 'cannot': 42, 'two': 8} 12
+latin T/K scribe2 one {'one': 94, 'habit': 4, 'cannot': 2} 54
+latin T/K scribe2 two {'two': 75, 'habit': 2, 'cannot': 20, 'one': 3} 60
+latin T/K scribe3 habit planted {'one': 50, 'cannot': 42, 'two': 8} 12
+latin T/K scribe3 one {'one': 94, 'cannot': 2, 'habit': 4} 54
+latin T/K scribe3 two {'two': 68, 'cannot': 27, 'one': 5} 60
+latin k/t all habit planted {'one': 50, 'habit': 50} 12
+latin k/t all one {'one': 94, 'habit': 6} 54
+latin k/t all two {'two': 91, 'cannot': 3, 'habit': 5} 58
+latin k/t scribe1 habit planted {'habit': 58, 'one': 42} 12
+latin k/t scribe1 one {'one': 94, 'habit': 6} 54
+latin k/t scribe1 two {'two': 77, 'cannot': 18, 'habit': 5} 60
+latin k/t scribe2 habit planted {'one': 50, 'habit': 50} 12
+latin k/t scribe2 one {'one': 94, 'habit': 6} 54
+latin k/t scribe2 two {'two': 80, 'cannot': 15, 'habit': 5} 60
+latin k/t scribe3 habit planted {'one': 50, 'habit': 50} 12
+latin k/t scribe3 one {'one': 94, 'habit': 6} 54
+latin k/t scribe3 two {'two': 80, 'cannot': 15, 'habit': 5} 60
+latin l/r all habit planted {'one': 50, 'habit': 50} 12
+latin l/r all one {'one': 94, 'habit': 6} 54
+latin l/r all two {'two': 91, 'habit': 5, 'cannot': 4} 57
+latin l/r scribe1 habit planted {'one': 50, 'habit': 50} 12
+latin l/r scribe1 one {'one': 94, 'habit': 6} 54
+latin l/r scribe1 two {'two': 88, 'cannot': 7, 'habit': 5} 60
+latin l/r scribe2 habit planted {'one': 50, 'habit': 50} 12
+latin l/r scribe2 one {'one': 94, 'habit': 6} 54
+latin l/r scribe2 two {'two': 83, 'cannot': 12, 'habit': 5} 60
+latin l/r scribe3 habit planted {'one': 42, 'habit': 58} 12
+latin l/r scribe3 one {'one': 94, 'habit': 6} 54
+latin l/r scribe3 two {'two': 90, 'habit': 5, 'cannot': 5} 60
+latin m/g all habit planted {'habit': 67, 'one': 33} 12
+latin m/g all one {'one': 94, 'habit': 6} 54
+latin m/g all two {'two': 57, 'cannot': 40, 'habit': 3} 60
+latin m/g scribe1 habit planted {'habit': 17, 'cannot': 50, 'one': 25, 'two': 8} 12
+latin m/g scribe1 one {'one': 96, 'habit': 4} 54
+latin m/g scribe1 two {'two': 50, 'cannot': 45, 'habit': 5} 60
+latin m/g scribe2 habit planted {'one': 58, 'habit': 17, 'two': 8, 'cannot': 17} 12
+latin m/g scribe2 one {'one': 94, 'cannot': 4, 'habit': 2} 54
+latin m/g scribe2 two {'cannot': 72, 'two': 25, 'habit': 3} 60
+latin m/g scribe3 habit planted {'one': 58, 'cannot': 17, 'two': 8, 'habit': 17} 12
+latin m/g scribe3 one {'one': 94, 'cannot': 2, 'habit': 4} 54
+latin m/g scribe3 two {'cannot': 67, 'two': 30, 'habit': 2, 'one': 2} 60
+latin p/f all habit planted {'one': 25, 'habit': 75} 12
+latin p/f all one {'one': 94, 'habit': 6} 54
+latin p/f all two {'two': 78, 'habit': 5, 'cannot': 17} 60
+latin p/f scribe1 habit planted {'one': 50, 'habit': 8, 'two': 8, 'cannot': 33} 12
+latin p/f scribe1 one {'one': 98, 'cannot': 2} 54
+latin p/f scribe1 two {'two': 57, 'cannot': 38, 'habit': 5} 60
+latin p/f scribe2 habit planted {'one': 50, 'habit': 33, 'cannot': 8, 'two': 8} 12
+latin p/f scribe2 one {'one': 94, 'habit': 6} 54
+latin p/f scribe2 two {'two': 75, 'habit': 2, 'cannot': 20, 'one': 3} 60
+latin p/f scribe3 habit planted {'habit': 58, 'one': 33, 'two': 8} 12
+latin p/f scribe3 one {'one': 96, 'habit': 4} 54
+latin p/f scribe3 two {'two': 72, 'cannot': 23, 'habit': 5} 60
+letters called one or habit [('latin', 'i/g', 43, 0.2), ('latin', 's/g', 40, 0.15), ('latin', 's/o', 37, 0.17), ('latin', 'o/b', 46, 0.17), ('latin', 'a/m', 51, 0.28), ('latin', 'a/l', 48, 0.21), ('latin', 'a/b', 81, 0.16), ('latin', 'i/m', 81, 0.21), ('latin', 'a/d', 77, 0.2), ('latin', 's/m', 81, 0.59), ('latin', 'a/d', 78, 0.18), ('latin', 'i/g', 80, 0.16), ('latin', 'a/d', 79, 0.2), ('latin', 'e/c', 83, 0.16), ('latin', 'i/m', 82, 0.22), ('bacon', 'u/n', 42, 0.19), ('bacon', 'a/l', 30, 0.19), ('bacon', 'i/b', 42, 0.24), ('bacon', 'a/x', 12, 0.24), ('bacon', 'i/r', 40, 0.21), ('bacon', 'i/x', 23, 0.21), ('bacon', 'p/x', 37, 0.26), ('bacon', 'o/m', 28, 0.23), ('bacon', 'u/n', 42, 0.28), ('bacon', 'e/x', 44, 0.19), ('bacon', 'n/f', 48, 0.16), ('bacon', 'e/u', 44, 0.45), ('bacon', 'a/l', 38, 0.26), ('bacon', 'o/c', 30, 0.18), ('bacon', 'i/s', 53, 0.46), ('bacon', 'u/c', 49, 0.25), ('bacon', 'o/x', 11, 0.26), ('bacon', 'e/l', 49, 0.24), ('bacon', 's/g', 53, 0.23), ('bacon', 'e/m', 40, 0.25), ('bacon', 'a/b', 36, 0.17), ('bacon', 't/s', 78, 0.42), ('bacon', 'e/i', 79, 0.61), ('bacon', 'e/a', 74, 0.63), ('bacon', 'a/o', 73, 0.74), ('bacon', 'u/n', 78, 0.26), ('bacon', 't/o', 70, 0.18), ('bacon', 'a/m', 81, 0.27), ('bacon', 'a/s', 80, 0.39), ('bacon', 'i/o', 71, 0.61), ('bacon', 't/a', 76, 0.29), ('bacon', 's/m', 69, 0.6), ('bacon', 'a/d', 77, 0.17), ('bacon', 'e/t', 72, 0.33), ('bacon', 's/g', 80, 0.18), ('bacon', 't/s', 79, 0.49), ('bacon', 'e/i', 79, 0.68), ('bacon', 'e/a', 79, 0.69), ('bacon', 'a/o', 75, 0.81), ('bacon', 'u/n', 78, 0.29), ('bacon', 't/a', 74, 0.32), ('bacon', 'e/m', 75, 0.21), ('bacon', 'e/d', 80, 0.21), ('bacon', 'u/a', 81, 0.53), ('bacon', 's/q', 73, 0.27), ('bacon', 'e/c', 77, 0.22), ('bacon', 'e/o', 82, 0.68), ('bacon', 'i/b', 74, 0.23), ('bacon', 'a/c', 80, 0.22), ('bacon', 't/o', 69, 0.19), ('bacon', 'i/a', 77, 0.72), ('bacon', 't/q', 70, 0.2), ('bacon', 'i/o', 72, 0.63), ('bacon', 'i/t', 80, 0.37), ('bacon', 'a/b', 73, 0.19), ('bacon', 'u/t', 75, 0.27), ('bacon', 'a/r', 80, 0.28), ('chirino', 'u/i', 80, 0.27), ('chirino', 'a/o', 57, 0.74), ('chirino', 's/t', 77, 0.3), ('chirino', 'l/m', 79, 0.36), ('chirino', 's/c', 80, 0.28), ('chirino', 'n/c', 73, 0.32), ('chirino', 'e/s', 56, 0.19), ('chirino', 'n/l', 70, 0.48), ('chirino', 'e/u', 79, 0.23), ('chirino', 's/l', 75, 0.55), ('chirino', 'u/i', 81, 0.28), ('chirino', 'e/i', 82, 0.35), ('chirino', 'a/o', 58, 0.81), ('chirino', 's/t', 76, 0.31), ('chirino', 's/c', 81, 0.29), ('chirino', 'e/s', 60, 0.21), ('chirino', 'o/r', 75, 0.15), ('chirino', 's/d', 79, 0.51), ('chirino', 'a/l', 65, 0.21), ('bacon', 't/s', 80, 0.5), ('bacon', 'e/i', 79, 0.72), ('bacon', 'e/a', 79, 0.75), ('bacon', 'a/o', 75, 0.83), ('bacon', 'u/n', 81, 0.29), ('bacon', 's/d', 83, 0.59), ('bacon', 's/m', 72, 0.67), ('bacon', 'i/c', 82, 0.31), ('bacon', 'a/s', 81, 0.42), ('bacon', 'u/t', 75, 0.26), ('bacon', 'e/l', 82, 0.17), ('bacon', 'i/t', 80, 0.38), ('bacon', 'u/a', 82, 0.57), ('bacon', 'u/r', 78, 0.29), ('bacon', 's/o', 77, 0.23), ('bacon', 'o/c', 80, 0.15), ('bacon', 'u/c', 83, 0.27), ('bacon', 'a/p', 75, 0.29), ('bacon', 't/a', 81, 0.36), ('bacon', 'o/m', 79, 0.21), ('bacon', 'e/d', 83, 0.19), ('bacon', 'i/p', 81, 0.29), ('bacon', 'e/s', 69, 0.43), ('bacon', 'e/m', 75, 0.21), ('bacon', 'i/l', 83, 0.33), ('bacon', 'e/t', 76, 0.36), ('chirino', 'a/o', 41, 0.65), ('chirino', 'e/s', 33, 0.22), ('chirino', 'u/i', 47, 0.28), ('chirino', 'a/o', 42, 0.84), ('chirino', 'e/s', 25, 0.26), ('chirino', 'u/i', 82, 0.3), ('chirino', 'e/i', 83, 0.36), ('chirino', 'a/o', 59, 0.83), ('chirino', 'e/a', 83, 0.74), ('chirino', 's/t', 78, 0.32), ('chirino', 's/d', 80, 0.52), ('chirino', 'n/c', 73, 0.33), ('chirino', 's/c', 80, 0.29), ('chirino', 'o/r', 82, 0.17), ('chirino', 'e/u', 80, 0.24), ('chirino', 'l/c', 82, 0.32), ('chirino', 's/n', 78, 0.71)]
+latin R twins 5/95 [0.87 1.03] R letters 5/50/95 [0.   0.01 0.07]
+bacon R twins 5/95 [0.86 1.03] R letters 5/50/95 [0.   0.02 0.11]
+chirino R twins 5/95 [0.89 1.03] R letters 5/50/95 [0.01 0.03 0.08]
+{'neighbors': np.float64(-0.0), 'scribe': np.float64(-0.0), 'mild habit': np.float64(2.3), 'para top': np.float64(-0.0), 'neighbor pair': np.float64(4.9), 'line start': np.float64(-0.0), 'all+mild habit': np.float64(1.9), 'page': np.float64(-0.0), 'word end': np.float64(-0.0), 'strong habit': np.float64(12.5), 'free': np.float64(-0.0)}
+most alike pairs [('e/a', 83), ('a/o', 87), ('i/u', 88), ('t/s', 89), ('u/n', 89), ('n/m', 90), ('i/e', 91), ('u/o', 91), ('t/d', 95), ('t/c', 95), ('r/l', 96), ('p/b', 96)]

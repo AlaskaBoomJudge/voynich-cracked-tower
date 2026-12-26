@@ -1,0 +1,6 @@
+hit rate, 8 page groups averaged
+C S 14454 AI 0.7 near 0.654 near+word 0.652 habit 0.615 back 0.567 near+word+habit 0.697 near+word+back 0.666 near+word+habit+back 0.699
+t k 14384 AI 0.73 near 0.664 near+word 0.664 habit 0.633 back 0.580 near+word+habit 0.705 near+word+back 0.681 near+word+habit+back 0.710
+p f 1658 AI 0.67 near 0.657 near+word 0.655 habit 0.532 back 0.527 near+word+habit 0.653 near+word+back 0.642 near+word+habit+back 0.639
+T K 1752 AI 0.72 near 0.679 near+word 0.677 habit 0.650 back 0.529 near+word+habit 0.710 near+word+back 0.671 near+word+habit+back 0.702
+l r 16086 AI 0.71 near 0.674 near+word 0.675 habit 0.599 back 0.548 near+word+habit 0.700 near+word+back 0.682 near+word+habit+back 0.701

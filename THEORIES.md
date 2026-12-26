@@ -25,14 +25,16 @@ Theories 1 to 7 come from a Reddit comment the user shared on 2026-12-23. Claude
 
 Suggested by the user, 2026-12-25, after seeing the letter maps. It can be true together with any theory above, so it has its own odds and does not count toward the 100. Pairs: ch/sh, t/k, p/f, cth/ckh (and cph/cfh), m/g, l/r.
 
-| Claim | 2026-12-25, before the planted-twin test |
-|---|---:|
-| At least one of these pairs is the same letter in two shapes | 45% |
-| Most of them are | 15% |
+| Claim | 2026-12-25, before the planted-twin test | 2026-12-25, after it and the attack |
+|---|---:|---:|
+| At least one of these pairs is the same letter in two shapes | 45% | 48% |
+| Most of them are | 15% | 15% |
 
 - **For:** the tiny AI treats these pairs as more alike than any two Latin letters (.53 to .75 against .39), and each pair also looks alike on the page.
 - **Against:** two different letters can share a job, as Latin e and i do. Earlier tests here found no merge that brings word order back. The loop of t and p depends on the sign before it in the same way (FOR_AGENTS A6).
 - **What would move it:** in Latin with one letter written two ways, the choice of shape does not depend on the rest of the word, or follows place or page only. If a Voynich pair behaves like that, up. If the choice depends strongly on the word, as with two real letters, down.
+
+- **Result ([twins/text](twins/text/FINDINGS.md), [twins/ai](twins/ai/FINDINGS.md), attacked):** the rest of the word says almost nothing about which of the two signs stands there (ch/sh, k/t, p/f, cth/ckh, l/r). Letters of plain Latin and Castilian never do that; one letter in two shapes does, and so do two different letters in words built by simple rules. Best candidates: p/f and cth/ckh. What fell: that these are ordinary separate letters of a plainly written language.
 
 ## Side theory: o, a, y and e are vowels
 

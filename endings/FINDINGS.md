@@ -19,7 +19,7 @@ Score: how much a word's ending helps predict a *different* ending on the next w
 - **What would hide grammar this well** (all six practice texts fall to the Voynich level): half filler words, free word order inside the line, heavy copying (60% or more), or a cipher like Naibbe. **What would not, alone:** endings cut to short marks, 10 to 30% wrong spaces.
 - **Limits:** see Astra's challenge below for texts with few endings and for lists. Filler, marks and copying were simulated.
 
-## Astra's challenge: few endings, real lists, clipped notes (2026-12-25, NOT attacked)
+## Astra's challenge: few endings, real lists, clipped notes (2026-12-25, repeated independently by Astra)
 Astra kept 12% for ordinary language with little agreement, or compressed lists. Rules written first: [CHALLENGE.md](CHALLENGE.md). Code: challenge.py, challenge2.py, challenge3.py. Everything cut to 8,900 words, mean of six cuts (spread).
 
 | Text | Score | 60 commonest words taken out |
@@ -37,3 +37,4 @@ Astra kept 12% for ordinary language with little agreement, or compressed lists.
 - **Clipped notes do fit this test.** English falls to the Voynich's 12 once its 40 commonest words are gone (47% of all words), German already at 20 (26%). Which words to drop was simply "the commonest". Italian, Latin and French stay well above.
 - **Against clipped notes, seen after the run:** after the cut, the 60 commonest words left cover 23% of the English and 15% of the German. In the Voynich they cover 36%. Such a note-taker would need stock words of their own. This test also says nothing about look-alike neighbors or line-edge habits, which notes would have to explain too.
 - **Not tested:** a medieval list (the one here is from 1753), bare plant names (only 502 words), Hebrew (the file has no usable spaces).
+- **Astra 6.3 repeated it with its own code** and got nearly the same scores (English 108, then 12 without its 40 commonest words; German 44, then 16 without 20). Two things pull the score down. Dropping the same number of words at random already brings English to 29, since many words then get new neighbors. Dropping the common ones takes it to 12. So part of the fall comes from tearing neighbors apart, not from clipping as such. A fair next test needs real notes, written short by their author.

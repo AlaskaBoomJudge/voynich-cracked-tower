@@ -1,0 +1,213 @@
+Naibbe key: swapping ch/sh gives another glyph group in 27 cases; plain letter changes in 27 [('Cey', {'c'}, {'i'}), ('Ceey', {'d'}, {'t'}), ('Cedy', {'e'}, {'i'})]
+Naibbe key: swapping k/t gives another glyph group in 48 cases; plain letter changes in 15 [('qokCdy', {'b'}, {'b'}), ('qokCey', {'f'}, {'f'}), ('qokCy', {'g'}, {'g'})]
+Naibbe key: swapping l/r gives another glyph group in 48 cases; plain letter changes in 44 [('ol', {'a'}, {'a'}), ('qokal', {'l'}, {'m'}), ('qokol', {'q'}, {'x'})]
+
+chain1 of Latin 35069 words 18942 different
+    e/i      n  37121 share 0.49 S   0.0 left   86 R 1.02  | their score S   0.0 left  81 R 1.01
+    a/o      n  25708 share 0.38 S   0.0 left   87 R 0.96  | their score S   0.0 left  80 R 0.96
+    m/n      n  19605 share 0.48 S  -0.2 left   61 R 0.94  | their score S   0.0 left  58 R 0.92
+    b/p      n   7285 share 0.68 S  -0.7 left   75 R 0.91  | their score S   0.2 left  71 R 0.90
+    t/c      n  24401 share 0.37 S   0.0 left   47 R 1.01  | their score S  -0.0 left  44 R 1.00
+    r/s      n  21547 share 0.53 S   0.0 left   68 R 0.98  | their score S   0.0 left  65 R 0.95
+
+chain2 of Latin 35069 words 17433 different
+    e/i      n  40873 share 0.49 S   4.8 left   42 R 0.83  | their score S  37.5 left  44 R 0.60
+    a/o      n  27859 share 0.38 S   9.1 left   59 R 0.75  | their score S  22.2 left  61 R 0.59
+    m/n      n  20955 share 0.51 S  15.3 left   25 R 0.57  | their score S  32.2 left  27 R 0.44
+    b/p      n   7729 share 0.66 S  29.0 left   47 R 0.50  | their score S  30.7 left  51 R 0.41
+    t/c      n  26154 share 0.36 S  21.3 left   27 R 0.62  | their score S  36.1 left  29 R 0.52
+    r/s      n  23236 share 0.52 S  23.1 left   41 R 0.59  | their score S  30.1 left  44 R 0.46
+
+chain3 of Latin 35069 words 13820 different
+    e/i      n  42990 share 0.50 S  54.5 left   17 R 0.33  | their score S  75.2 left  19 R 0.23
+    a/o      n  29425 share 0.39 S  53.3 left   24 R 0.35  | their score S  67.6 left  27 R 0.24
+    m/n      n  21670 share 0.51 S  77.6 left    6 R 0.13  | their score S  78.4 left   8 R 0.11
+    b/p      n   8388 share 0.66 S  66.1 left   15 R 0.19  | their score S  72.5 left  18 R 0.14
+    t/c      n  27791 share 0.37 S  67.8 left   11 R 0.21  | their score S  74.7 left  13 R 0.18
+    r/s      n  24303 share 0.50 S  74.5 left   11 R 0.15  | their score S  74.8 left  15 R 0.12
+
+slots, free 35069 words 2686 different
+    t/k      n  22007 share 0.45 S  -0.0 left  100 R 1.00  | their score S   0.0 left 100 R 1.00
+    p/f      n  13062 share 0.55 S  -0.0 left  101 R 1.01  | their score S   0.0 left 100 R 1.00
+    ch/sh    n  12278 share 0.36 S  -0.0 left  101 R 1.00  | their score S   0.0 left 100 R 1.00
+    l/r      n  10966 share 0.17 S  -0.0 left  101 R 0.99  | their score S   0.0 left 101 R 0.99
+    d/n      n  24103 share 0.27 S  -0.0 left  100 R 1.00  | their score S   0.0 left 100 R 1.00
+    t/ch     n  19920 share 0.39 S  12.8 left    0 R 0.00  | their score S   0.0 left   0 R 0.00
+
+slots, leaning 35069 words 2378 different
+    t/k      n  20146 share 0.59 S   0.1 left   91 R 0.98  | their score S   0.1 left  91 R 0.99
+    p/f      n  14923 share 0.71 S   0.3 left   89 R 1.00  | their score S   0.3 left  88 R 1.00
+    ch/sh    n  16414 share 0.55 S  -0.1 left   91 R 0.96  | their score S  -0.0 left  91 R 0.96
+    l/r      n  14250 share 0.41 S   0.0 left   98 R 1.01  | their score S  -0.0 left  98 R 1.00
+    d/n      n  20819 share 0.24 S  -0.0 left   95 R 1.00  | their score S   0.0 left  95 R 1.00
+
+slots, leaning hard 35069 words 1597 different
+    t/k      n  20379 share 0.82 S  -0.0 left   91 R 0.99  | their score S  -0.0 left  90 R 1.00
+    p/f      n  14690 share 0.18 S   0.0 left   61 R 1.00  | their score S  -0.0 left  60 R 1.00
+    ch/sh    n  16995 share 0.72 S   4.6 left   57 R 1.03  | their score S   1.8 left  57 R 1.02
+    l/r      n  16475 share 0.19 S  11.3 left   69 R 0.90  | their score S  10.3 left  69 R 0.92
+    d/n      n  18594 share 0.27 S  -0.1 left   98 R 1.01  | their score S   0.0 left  97 R 1.01
+
+code of Latin 35069 words 344 different
+    t/k      n  13888 share 0.42 S  91.0 left    8 R 0.07  | their score S  92.0 left   7 R 0.07
+    ch/sh    n  17940 share 0.53 S  78.8 left   12 R 0.20  | their score S  85.1 left  12 R 0.17
+    t/p      n  19984 share 0.60 S  85.1 left   13 R 0.13  | their score S  87.2 left  12 R 0.12
+    l/r      n  17849 share 0.59 S  82.7 left   15 R 0.16  | their score S  83.8 left  15 R 0.17
+
+random numbers 35069 words 26801 different
+    1/2      n  35274 share 0.50 S  -0.0 left  102 R 0.99  | their score S   0.0 left 100 R 0.98
+    3/7      n  35204 share 0.50 S  -0.0 left  102 R 1.01  | their score S  -0.0 left 100 R 1.01
+
+Naibbe 21670 words 4521 different
+    ch/sh    n   7573 share 0.35 S   5.9 left   84 R 0.79  | their score S   8.0 left  84 R 0.78
+    k/t      n   8570 share 0.35 S   7.0 left   81 R 0.80  | their score S   8.1 left  81 R 0.79
+    l/r      n  11154 share 0.41 S  10.6 left   71 R 0.80  | their score S  11.2 left  72 R 0.77
+    p/f      n   1312 share 0.17 S  10.9 left   81 R 0.74  | their score S  13.7 left  84 R 0.70
+    cth/ckh  n    889 share 0.58 S  13.7 left   70 R 0.66  | their score S  14.9 left  64 R 0.64
+    d/k      n  14576 share 0.38 S  28.7 left   16 R 0.49  | their score S  36.5 left  16 R 0.48
+    a/o      n  22543 share 0.60 S  10.4 left   30 R 0.71  | their score S  16.8 left  30 R 0.72
+    r/s      n   6708 share 0.32 S  16.4 left   40 R 0.70  | their score S  19.4 left  39 R 0.65
+    d/l      n  15548 share 0.42 S  20.4 left   18 R 0.70  | their score S  26.7 left  19 R 0.63
+
+selfcopy 21670 words 5251 different
+    ch/sh    n  12953 share 0.36 S   1.4 left   90 R 0.82  | their score S   1.8 left  89 R 0.81
+    k/t      n   6324 share 0.41 S  -0.0 left  103 R 0.94  | their score S   0.0 left 101 R 0.93
+    l/r      n  18119 share 0.38 S   0.6 left   84 R 0.84  | their score S   0.4 left  84 R 0.82
+    p/f      n    856 share 0.18 S  -0.0 left  118 R 1.05  | their score S  -0.0 left 111 R 1.00
+    cth/ckh  n   1058 share 0.60 S  -0.5 left  113 R 0.99  | their score S  -1.6 left 104 R 0.97
+    d/k      n  11710 share 0.32 S   8.9 left   39 R 0.61  | their score S  14.4 left  40 R 0.52
+    a/o      n  27950 share 0.53 S   0.0 left   63 R 0.83  | their score S   0.4 left  63 R 0.81
+    r/s      n   7628 share 0.09 S   1.1 left   21 R 0.49  | their score S   1.3 left  21 R 0.50
+    d/l      n  19155 share 0.58 S  22.4 left    3 R 0.29  | their score S  10.7 left   4 R 0.25
+
+contest letter_chain 18410 words 4764 different
+    ch/sh    n   8099 share 0.25 S   0.0 left   99 R 0.97  | their score S  -0.1 left  98 R 0.94
+    k/t      n   7595 share 0.39 S  -0.0 left   94 R 0.95  | their score S   0.3 left  93 R 0.93
+    l/r      n   8175 share 0.43 S  -0.1 left   84 R 0.97  | their score S  -0.1 left  82 R 0.95
+    p/f      n    912 share 0.14 S  -1.3 left   97 R 0.95  | their score S  -3.9 left 103 R 0.95
+    cth/ckh  n   1038 share 0.39 S  -2.2 left   87 R 0.86  | their score S  -2.2 left  82 R 0.85
+    d/k      n  10300 share 0.45 S  11.0 left   41 R 0.70  | their score S   9.2 left  41 R 0.73
+    a/o      n  19200 share 0.64 S  -0.0 left   35 R 0.83  | their score S   1.0 left  34 R 0.79
+    r/s      n   4678 share 0.24 S   1.3 left   45 R 0.89  | their score S   1.1 left  44 R 0.81
+    d/l      n  10283 share 0.45 S   2.1 left   26 R 0.87  | their score S   3.4 left  26 R 0.82
+
+contest big_wheel 18410 words 4916 different
+    ch/sh    n   8126 share 0.26 S  -0.0 left  101 R 0.97  | their score S   0.0 left  99 R 0.96
+    k/t      n   7463 share 0.40 S   0.1 left   94 R 0.96  | their score S   0.0 left  93 R 0.95
+    l/r      n   8211 share 0.43 S  -0.1 left   81 R 0.96  | their score S  -0.1 left  81 R 0.94
+    p/f      n    880 share 0.18 S  -0.3 left   93 R 0.88  | their score S  -1.2 left  88 R 0.87
+    cth/ckh  n    950 share 0.38 S  -0.4 left   82 R 0.86  | their score S  -2.1 left  85 R 0.86
+    d/k      n  10277 share 0.44 S   9.7 left   41 R 0.81  | their score S   5.3 left  41 R 0.85
+    a/o      n  19068 share 0.64 S   0.0 left   31 R 0.87  | their score S   0.5 left  31 R 0.83
+    r/s      n   4708 share 0.25 S   0.7 left   48 R 0.93  | their score S  -0.2 left  49 R 0.89
+    d/l      n  10433 share 0.45 S   2.2 left   22 R 0.88  | their score S   1.6 left  22 R 0.82
+
+contest echo_wheel 18410 words 4207 different
+    ch/sh    n   8173 share 0.24 S   0.2 left   99 R 0.74  | their score S  -1.9 left 100 R 0.72
+    k/t      n   7743 share 0.41 S  -0.0 left   94 R 0.69  | their score S  -2.0 left  95 R 0.68
+    l/r      n   8169 share 0.44 S  -0.1 left   82 R 0.70  | their score S  -0.8 left  82 R 0.69
+    p/f      n    859 share 0.19 S  -0.1 left  107 R 0.72  | their score S -10.9 left 109 R 0.74
+    cth/ckh  n    902 share 0.40 S  -0.1 left   90 R 0.76  | their score S  -4.3 left  90 R 0.76
+    d/k      n  10151 share 0.45 S  10.4 left   40 R 0.56  | their score S   5.7 left  41 R 0.61
+    a/o      n  19651 share 0.64 S  -0.0 left   28 R 0.65  | their score S   0.3 left  28 R 0.60
+    r/s      n   4666 share 0.23 S  -0.0 left   48 R 0.75  | their score S  -1.8 left  49 R 0.71
+    d/l      n  10159 share 0.45 S   2.7 left   24 R 0.67  | their score S   2.6 left  24 R 0.65
+
+contest markelov 18410 words 5382 different
+    ch/sh    n   8397 share 0.30 S  -0.2 left   98 R 0.80  | their score S  -2.2 left  97 R 0.78
+    k/t      n   7865 share 0.30 S   0.1 left   95 R 0.82  | their score S  -4.6 left  97 R 0.79
+    l/r      n   7564 share 0.48 S   0.6 left   96 R 0.82  | their score S  -5.2 left 101 R 0.80
+    p/f      n    937 share 0.24 S   8.2 left   58 R 0.72  | their score S  17.7 left  52 R 0.70
+    cth/ckh  n    798 share 0.44 S  -1.0 left   78 R 0.82  | their score S  -5.3 left  79 R 0.72
+    d/k      n  11984 share 0.46 S   9.3 left   46 R 0.65  | their score S   7.0 left  47 R 0.61
+    a/o      n  17637 share 0.64 S   0.0 left   47 R 0.77  | their score S  -3.3 left  47 R 0.74
+    r/s      n   4934 share 0.27 S  -1.6 left   50 R 0.79  | their score S  -7.1 left  45 R 0.73
+    d/l      n  10455 share 0.38 S   4.0 left   17 R 0.55  | their score S   6.4 left  18 R 0.50
+
+contest self_citation_text 18421 words 1940 different
+    ch/sh    n  10363 share 0.36 S  25.5 left   60 R 0.33  | their score S  27.5 left  61 R 0.31
+    k/t      n   6215 share 0.40 S  25.1 left   71 R 0.37  | their score S  27.5 left  71 R 0.35
+    l/r      n  14891 share 0.39 S  29.1 left   54 R 0.27  | their score S  29.9 left  54 R 0.26
+    p/f      n    909 share 0.20 S  34.8 left   52 R 0.31  | their score S  27.4 left  61 R 0.30
+    cth/ckh  n    877 share 0.53 S  35.3 left   44 R 0.29  | their score S  47.3 left  46 R 0.23
+    d/k      n  11189 share 0.33 S  35.7 left   21 R 0.23  | their score S  43.6 left  22 R 0.19
+    a/o      n  23735 share 0.54 S  27.0 left   40 R 0.27  | their score S  30.9 left  41 R 0.25
+    r/s      n   6156 share 0.06 S  31.6 left    8 R 0.13  | their score S  22.3 left  11 R 0.12
+    d/l      n  16564 share 0.55 S  55.1 left    2 R 0.09  | their score S  43.2 left   3 R 0.08
+
+contest naibbe_cipher_text 18410 words 2051 different
+    ch/sh    n   6419 share 0.34 S  33.8 left   53 R 0.26  | their score S  37.0 left  54 R 0.24
+    k/t      n   7451 share 0.34 S  25.7 left   65 R 0.33  | their score S  27.3 left  66 R 0.32
+    l/r      n   9632 share 0.41 S  42.3 left   40 R 0.26  | their score S  44.2 left  42 R 0.24
+    p/f      n   1187 share 0.15 S  60.3 left   31 R 0.19  | their score S  61.7 left  34 R 0.17
+    cth/ckh  n    782 share 0.55 S  52.9 left   31 R 0.24  | their score S  54.3 left  33 R 0.22
+    d/k      n  12503 share 0.39 S  48.7 left   10 R 0.17  | their score S  51.8 left  11 R 0.15
+    a/o      n  19118 share 0.60 S  43.9 left   17 R 0.22  | their score S  49.9 left  18 R 0.21
+    r/s      n   5873 share 0.32 S  60.5 left   15 R 0.17  | their score S  61.1 left  17 R 0.15
+    d/l      n  13275 share 0.43 S  51.9 left   10 R 0.24  | their score S  56.2 left  11 R 0.20
+
+contest shuffled_words 18410 words 4617 different
+    ch/sh    n   8101 share 0.25 S   0.0 left  101 R 0.89  | their score S  -0.0 left  98 R 0.88
+    k/t      n   7562 share 0.39 S   0.1 left   94 R 0.92  | their score S   0.4 left  93 R 0.91
+    l/r      n   8121 share 0.43 S   0.3 left   89 R 0.88  | their score S   0.2 left  87 R 0.86
+    p/f      n    905 share 0.18 S  -2.0 left  112 R 0.85  | their score S  -0.9 left  99 R 0.85
+    cth/ckh  n    949 share 0.40 S  -0.1 left   93 R 1.02  | their score S   0.0 left  91 R 1.02
+    d/k      n  10209 share 0.45 S   9.4 left   44 R 0.66  | their score S   6.2 left  42 R 0.71
+    a/o      n  19123 share 0.64 S   0.2 left   36 R 0.80  | their score S   0.8 left  35 R 0.77
+    r/s      n   4694 share 0.25 S   1.7 left   59 R 0.88  | their score S   0.3 left  56 R 0.83
+    d/l      n  10220 share 0.45 S   4.2 left   25 R 0.82  | their score S   2.8 left  25 R 0.78
+
+contest jackdaw 18410 words 6193 different
+    ch/sh    n   8397 share 0.26 S  -0.0 left  100 R 0.98  | their score S  -0.1 left  98 R 0.98
+    k/t      n   7672 share 0.41 S  -0.0 left   95 R 0.99  | their score S   0.2 left  94 R 0.98
+    l/r      n   8257 share 0.46 S  -0.9 left   87 R 1.01  | their score S   0.0 left  85 R 0.99
+    p/f      n   1259 share 0.22 S  -1.8 left   98 R 1.04  | their score S  -1.1 left 102 R 1.01
+    cth/ckh  n   1119 share 0.40 S  -0.0 left   92 R 1.00  | their score S  -0.1 left  91 R 1.00
+    d/k      n  10640 share 0.43 S   8.8 left   43 R 0.82  | their score S   4.4 left  43 R 0.88
+    a/o      n  19602 share 0.65 S   0.0 left   34 R 0.97  | their score S   0.0 left  33 R 0.92
+    r/s      n   4929 share 0.23 S  -0.3 left   52 R 0.92  | their score S  -0.7 left  51 R 0.92
+    d/l      n  10583 share 0.42 S   1.3 left   28 R 0.92  | their score S   1.2 left  28 R 0.85
+
+contest e3_published 18410 words 5825 different
+    ch/sh    n   8005 share 0.23 S   0.1 left   97 R 0.88  | their score S   0.3 left  96 R 0.86
+    k/t      n   7933 share 0.39 S   0.3 left   89 R 0.82  | their score S   0.7 left  87 R 0.80
+    l/r      n   8258 share 0.42 S  -0.1 left   83 R 0.83  | their score S   0.5 left  83 R 0.79
+    p/f      n    878 share 0.19 S  -8.6 left  100 R 0.77  | their score S  -1.8 left 101 R 0.73
+    cth/ckh  n   1162 share 0.41 S  -0.5 left   82 R 0.98  | their score S  -1.8 left  84 R 0.93
+    d/k      n  11061 share 0.44 S   7.2 left   42 R 0.68  | their score S   7.2 left  41 R 0.69
+    a/o      n  20556 share 0.63 S   0.2 left   37 R 0.72  | their score S   1.5 left  36 R 0.69
+    r/s      n   4616 share 0.26 S   0.5 left   52 R 0.82  | their score S   1.5 left  52 R 0.77
+    d/l      n  11067 share 0.44 S   1.4 left   24 R 0.77  | their score S   2.2 left  24 R 0.72
+
+contest skribe_as_published 18410 words 4430 different
+    ch/sh    n   8813 share 0.31 S   0.1 left   94 R 0.87  | their score S  -0.2 left  93 R 0.84
+    k/t      n   7207 share 0.42 S   0.3 left   92 R 0.88  | their score S   0.8 left  91 R 0.87
+    l/r      n   7588 share 0.42 S  -0.0 left   85 R 0.85  | their score S  -0.5 left  84 R 0.85
+    p/f      n    879 share 0.18 S  -0.6 left  100 R 0.89  | their score S  -1.6 left  97 R 0.85
+    cth/ckh  n    876 share 0.38 S   0.6 left   93 R 0.90  | their score S  -1.7 left  89 R 0.88
+    d/k      n   9848 share 0.42 S  10.8 left   43 R 0.61  | their score S   6.7 left  42 R 0.67
+    a/o      n  18477 share 0.65 S   0.1 left   37 R 0.79  | their score S   0.4 left  36 R 0.77
+    r/s      n   4395 share 0.27 S   1.0 left   55 R 0.80  | their score S   1.1 left  55 R 0.74
+    d/l      n  10056 share 0.43 S   1.4 left   27 R 0.72  | their score S   2.7 left  27 R 0.66
+
+contest skribe_slots_off 18410 words 4958 different
+    ch/sh    n   9110 share 0.31 S   0.0 left   94 R 0.83  | their score S  -0.8 left  93 R 0.81
+    k/t      n   7434 share 0.43 S  -0.0 left   92 R 0.82  | their score S  -0.1 left  92 R 0.81
+    l/r      n   8042 share 0.43 S  -0.1 left   84 R 0.83  | their score S  -0.5 left  84 R 0.82
+    p/f      n    884 share 0.20 S  -0.4 left  112 R 0.93  | their score S   1.0 left 110 R 0.93
+    cth/ckh  n    838 share 0.44 S  -0.2 left   86 R 0.79  | their score S  -2.5 left  88 R 0.75
+    d/k      n   9998 share 0.43 S   8.9 left   44 R 0.62  | their score S   4.1 left  44 R 0.67
+    a/o      n  19239 share 0.65 S   0.0 left   35 R 0.77  | their score S  -0.1 left  35 R 0.75
+    r/s      n   4699 share 0.27 S   0.4 left   57 R 0.78  | their score S   0.5 left  56 R 0.71
+    d/l      n  10326 share 0.44 S   0.4 left   28 R 0.72  | their score S   1.1 left  28 R 0.69
+
+contest syllable_as_published 18410 words 4303 different
+    ch/sh    n   8064 share 0.24 S   0.7 left   98 R 0.73  | their score S   1.4 left  96 R 0.71
+    k/t      n   7374 share 0.39 S   0.5 left   94 R 0.74  | their score S   0.8 left  93 R 0.73
+    l/r      n   8411 share 0.45 S   0.7 left   84 R 0.76  | their score S   1.6 left  82 R 0.75
+    p/f      n    907 share 0.23 S  -4.6 left   91 R 0.68  | their score S   0.5 left  83 R 0.66
+    cth/ckh  n    970 share 0.38 S   0.7 left   93 R 0.91  | their score S   0.5 left  90 R 0.89
+    d/k      n  10168 share 0.44 S  13.1 left   43 R 0.53  | their score S   9.4 left  43 R 0.56
+    a/o      n  18966 share 0.64 S   0.9 left   35 R 0.73  | their score S   2.9 left  34 R 0.69
+    r/s      n   4924 share 0.23 S   1.2 left   58 R 0.71  | their score S   0.5 left  54 R 0.68
+    d/l      n  10253 share 0.45 S   2.0 left   25 R 0.73  | their score S   3.8 left  25 R 0.68

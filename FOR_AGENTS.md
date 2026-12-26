@@ -153,6 +153,12 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** languages without agreement were not tested. A small rest, mostly style B, goes with word joins, doubtful spaces and common words.
 - **Files:** [endings](endings/FINDINGS.md)
 
+### A22. ch/sh, k/t, p/f, cth/ckh and l/r trade places almost freely inside words
+- **Evidence:** on unseen sheets the rest of the word removes 0 to 0.5% of the doubt about which one stands there, after place, neighbor signs, page and scribe. Two different letters in Latin and Castilian books: 52 to 97%. One letter split in two by us: mostly 0 to 7%. A second program with another formula agrees; scribes 1 to 3 agree for ch/sh, k/t and l/r.
+- **Use:** plain writing with these as ordinary separate letters does not fit. A cipher or generator should let these pairs swap this freely.
+- **Limits:** does not show that a pair is one letter. Different letters in slot words or a letter chain score 0 too. 5% wrong labels already lower a true score a lot. m/g and cph/cfh are too few.
+- **Files:** [twins/text](twins/text/FINDINGS.md), [twins/ai](twins/ai/FINDINGS.md), [twins/attack/REPORT.md](twins/attack/REPORT.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.
