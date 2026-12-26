@@ -1,0 +1,9 @@
+all cut to 8,900 words: mean of 6 cuts (spread)
+  English       all words 108 (7)    no common words 9 (2)      n 8900
+  Turkish       all words 34 (17)    no common words 27 (3)     n 8900
+  Old French    all words 62 (8)     no common words 25 (2)     n 8900
+  Latin herbal  all words 75 (10)    no common words 35 (5)     n 8900
+  Linnaeus      all words 265 (45)   no common words 46 (4)     n 8900
+  Italian       all words 76 (10)    no common words 23 (5)     n 8900
+  German        all words 44 (4)     no common words 6 (1)      n 8900
+  Voynich       all words 12 (3)   no common words 3 (2)

@@ -29,6 +29,7 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Use:** shuffle within pages, not across them. Do not treat a section as one even block. A model with only smooth drift misses this.
 - **Limits:** the two checkers disagreed about scribe 1. The text also changes inside the page. New subject, new sitting and copying within a page all fit. It is not evidence of a key per page.
 - **Added after a question from Bystroushaak's project (one measure, not attacked):** the physical sheet matters too. Sign-pair likeness is +0.22 for two sides of a leaf, +0.19 for two leaves of one sheet, +0.02 for facing pages on different sheets. They found it in Currier B first; Layfield and Davis (2026) argue from sheet likeness that the binding order is wrong.
+- **Second pair of eyes (Astra 6.3, whole words, without reading our attack):** two leaves of one sheet share 7.86 word matches per 1,000 against 6.73 for comparable leaves, about 17% more. *daiin* alone gives 42% of the extra. Softer than our line above: against the page facing it, the partner leaf wins in only 5 of 8 quires; against the neighboring sheet, 6 of 11 by whole words, 9 of 11 by letter triples. Slow change through the quire may explain part of it.
 - **Files:** [pixels/verdict_page_key.json](pixels/verdict_page_key.json), [pixels/FINDINGS.md](pixels/FINDINGS.md)
 
 ### A4. Scribe 2's bathing quire has its own spelling habits, and they do not simply follow the pictures

@@ -1,0 +1,17 @@
+how many common words must go? (cut to 8,900 words, mean of 6)
+  English  top 10 out: 29% of the words gone, score 38 (4), n 8900
+  English  top 20 out: 38% of the words gone, score 19 (2), n 8900
+  English  top 40 out: 47% of the words gone, score 11 (2), n 8900
+  English  top 60 out: 54% of the words gone, score 9 (2), n 8900
+  German   top 10 out: 18% of the words gone, score 23 (3), n 8900
+  German   top 20 out: 26% of the words gone, score 13 (2), n 8900
+  German   top 40 out: 35% of the words gone, score 7 (2), n 8900
+  German   top 60 out: 40% of the words gone, score 6 (1), n 8900
+  Italian  top 10 out: 26% of the words gone, score 36 (6), n 8900
+  Italian  top 20 out: 33% of the words gone, score 26 (6), n 8900
+  Italian  top 40 out: 41% of the words gone, score 26 (5), n 8900
+  Italian  top 60 out: 47% of the words gone, score 23 (5), n 8900
+  share of the 60 commonest words: Voynich 36% {'English': 54, 'German': 40, 'Italian': 47, 'Latin': 38}
+   English after the cut, its own 60 commonest cover 23%
+   German after the cut, its own 60 commonest cover 15%
+   Italian after the cut, its own 60 commonest cover 20%
