@@ -4,22 +4,48 @@ Theories 1 to 7 come from a Reddit comment the user shared on 2026-12-23. Claude
 
 **How to read the odds.** Each figure is Claude's personal estimate that this theory is the *main* explanation of the running text. They add up to 100, with a share left for "none of these". They are judgement, not calculation. Theories can also overlap: a hoax could contain charms, and records could be enciphered.
 
-| # | Theory | 2026-12-23, start | 2026-12-23, after lists and GitHub recounts | 2026-12-23, after the look-up test | 2026-12-24, after the word map | 2026-12-24, after shortened Latin |
-|---|---|---:|---:|---:|---:|---:|
-| 1 | Medieval hoax: made to pass as a foreign learned book, no content | 27% | 28% | 27% | 28% | 28% |
-| 2 | Lost or unrecorded language, written plainly | 5% | 3% | 3% | 2% | 2% |
-| 3 | Encrypted book | 18% | 20% | 21% | 20% | 20% |
-| 4 | Known language such as Latin, in shorthand or abbreviations | 4% | 3% | 3% | 3% | 2% |
-| 5 | Small group's secret or magical language: chants, spells, visions | 8% | 6% | 6% | 6% | 6% |
-| 6 | Bad copy of an older book that destroyed the details | 2% | 2% | 2% | 2% | 2% |
-| 7 | Not an alphabet: signs stand for syllables, words, gestures or something else | 7% | 7% | 7% | 7% | 7% |
-| 8 | Records, not prose: lists or tables in a private notation | 8% | 6% | 6% | 6% | 6% |
-| 9 | Thin message hidden in filler | 6% | 6% | 6% | 6% | 6% |
-| 10 | Dictation by scribes who did not know the language | 2% | 1% | 1% | 1% | 1% |
-| 11 | Constructed language: an invented vocabulary built by category, with meaning | 3% | 3% | 3% | 3% | 3% |
-| 12 | Fortune-telling or chance device: words drawn by wheels, lots or tables | 2% | 2% | 2% | 2% | 2% |
-| 13 | Sincere private writing: no code, no meaning, no wish to deceive | 3% | 4% | 4% | 5% | 5% |
-| – | None of these | 5% | 9% | 9% | 9% | 10% |
+| # | Theory | 2026-12-23, start | 2026-12-23, after lists and GitHub recounts | 2026-12-23, after the look-up test | 2026-12-24, after the word map | 2026-12-24, after shortened Latin | 2026-12-25, after the matching-endings test |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 1 | Medieval hoax: made to pass as a foreign learned book, no content | 27% | 28% | 27% | 28% | 28% | 28% |
+| 2 | Lost or unrecorded language, written plainly | 5% | 3% | 3% | 2% | 2% | 1% |
+| 3 | Encrypted book | 18% | 20% | 21% | 20% | 20% | 21% |
+| 4 | Known language such as Latin, in shorthand or abbreviations | 4% | 3% | 3% | 3% | 2% | 1% |
+| 5 | Small group's secret or magical language: chants, spells, visions | 8% | 6% | 6% | 6% | 6% | 6% |
+| 6 | Bad copy of an older book that destroyed the details | 2% | 2% | 2% | 2% | 2% | 2% |
+| 7 | Not an alphabet: signs stand for syllables, words, gestures or something else | 7% | 7% | 7% | 7% | 7% | 7% |
+| 8 | Records, not prose: lists or tables in a private notation | 8% | 6% | 6% | 6% | 6% | 6% |
+| 9 | Thin message hidden in filler | 6% | 6% | 6% | 6% | 6% | 6% |
+| 10 | Dictation by scribes who did not know the language | 2% | 1% | 1% | 1% | 1% | 1% |
+| 11 | Constructed language: an invented vocabulary built by category, with meaning | 3% | 3% | 3% | 3% | 3% | 3% |
+| 12 | Fortune-telling or chance device: words drawn by wheels, lots or tables | 2% | 2% | 2% | 2% | 2% | 2% |
+| 13 | Sincere private writing: no code, no meaning, no wish to deceive | 3% | 4% | 4% | 5% | 5% | 5% |
+| – | None of these | 5% | 9% | 9% | 9% | 10% | 11% |
+
+## Side theory: near-twin letters are one letter drawn two ways
+
+Suggested by the user, 2026-12-25, after seeing the letter maps. It can be true together with any theory above, so it has its own odds and does not count toward the 100. Pairs: ch/sh, t/k, p/f, cth/ckh (and cph/cfh), m/g, l/r.
+
+| Claim | 2026-12-25, before the planted-twin test |
+|---|---:|
+| At least one of these pairs is the same letter in two shapes | 45% |
+| Most of them are | 15% |
+
+- **For:** the tiny AI treats these pairs as more alike than any two Latin letters (.53 to .75 against .39), and each pair also looks alike on the page.
+- **Against:** two different letters can share a job, as Latin e and i do. Earlier tests here found no merge that brings word order back. The loop of t and p depends on the sign before it in the same way (FOR_AGENTS A6).
+- **What would move it:** in Latin with one letter written two ways, the choice of shape does not depend on the rest of the word, or follows place or page only. If a Voynich pair behaves like that, up. If the choice depends strongly on the word, as with two real letters, down.
+
+## Side theory: o, a, y and e are vowels
+
+Added at the user's request, 2026-12-25. Its odds also stand apart from the 100.
+
+| Claim | 2026-12-25, start | 2026-12-25, after the finder on ciphers and fakes |
+|---|---:|---:|
+| These four share one job in building words, as vowels do | 70% | 70% |
+| They stand for real vowels of a language | 15% | 12% |
+
+- **For:** the tiny AI groups o, a and y, with e close by, much as its Latin twin groups a e i o u. They are 45% of all signs; the Latin vowels are 46%. Jacques Guy got the same four from two pages in 1991, with an old counting method.
+- **Against:** the group was named after seeing the map, and ch sits about as close to o and a. Guy's sample was tiny and his split weak, and it is the same book, so the agreement is not independent proof. Larger tests by others gave unclear results, and our own test could not settle it (poem/FINDINGS.md). A made-up system with filler signs in fixed places would show the same thing: Latin in the Naibbe cipher gives the same "vowels".
+- **Result ([vowels/FINDINGS.md](vowels/FINDINGS.md)):** ciphers of Latin and people's gibberish show such a group about as strongly, and nearly every text puts 43 to 59% of its signs in it. So the 45% match above is worth nothing, and the group cannot show that there is a language. In Latin, Italian and Castilian the vowels also resemble each other more closely than the Voynich group does (bunch .98 to 1.00 against .78 to .83; German .78).
 
 ## Why these starting odds
 
@@ -66,3 +92,4 @@ Theories 1 to 7 come from a Reddit comment the user shared on 2026-12-23. Claude
 - **2026-12-24, rhyme, vowels, line key and first words (attacked by three agents): no move.** Named result: [poem/FINDINGS.md](poem/FINDINGS.md), second round. No regular rhyme or verse beat, no strong line key, no plain message in the first words, no vowels readable. Weaker keys, several spellings per word and filler stay open, so no cipher theory is lowered. A line key found in both transliterations would have moved the changing-cipher theory clearly up.
 - **2026-12-24, shortened Latin and Italian (attacked, holds with limits): small move.** Named result: [shorthand/FINDINGS.md](shorthand/FINDINGS.md). 204 ways of shortening reach at most 10 of 21 Voynich facts (9 on Latin works not used before); real scribes reach 13 to 16. Theory 4 down one to 2%, 'none of these' up one. Not lower, because shorthand unlike ours, a further system on top, or spaces that are not word breaks stay open. Judgement, not calculation.
 - **2026-12-25, Markelov's copying program on outside tests (attacked, holds with limits): no move.** Named result: [copying/FINDINGS.md](copying/FINDINGS.md). Copying with small changes accounts for the stock of words, which fits 1 and 13, but not for the arrangement of words and lines. The result says nothing about meaning.
+- **2026-12-25.** Named result: [endings/FINDINGS.md](endings/FINDINGS.md) (attacked). Neighboring endings hardly go together, 4 to 15 times less than in Latin, Italian, Castilian or German, and short marks for endings alone would not hide it. 2 and 4 down one each; 3 up one, because a cipher does hide it; "none of these" up one. A clear match would have moved 2 and 4 up. Two side theories (twin letters, vowels) were added the same day at the user's request.

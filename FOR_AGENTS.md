@@ -146,6 +146,12 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** one- or two-sign endings; short words written close or signs added on purpose cannot be told apart. A modest edge effect (3 points) is not excluded.
 - **Files:** [tinyai](tinyai/FINDINGS.md), [tinyai/dig](tinyai/dig/FINDINGS.md), [squeeze](squeeze/FINDINGS.md)
 
+### A21. Neighboring endings hardly go together
+- **Evidence:** bits by which a word's ending predicts a different ending on the next word, page flavor and the end-to-start join held fixed: Voynich 0.014 (IT2a 0.011), Latin, Italian, Castilian, German 0.063 to 0.221. Strict form 0.005 against 0.017 to 0.047; fakes 0 to 0.001.
+- **Use:** a proposed plain-text reading in a language with agreeing endings must explain this. Half filler words, free word order in the line, 60% copying, or a cipher like Naibbe bring Latin down to the same level.
+- **Limits:** languages without agreement were not tested. A small rest, mostly style B, goes with word joins, doubtful spaces and common words.
+- **Files:** [endings](endings/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

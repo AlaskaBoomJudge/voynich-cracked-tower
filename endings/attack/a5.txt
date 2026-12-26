@@ -1,0 +1,141 @@
+CONTROLS: same | different ; chance that a trade changes the ending
+Voynich
+   start1                                            4.0 |   14.7 +-  1.2 (z 15.8)  free 0.72
+   start1 + exact place                              2.3 |    9.3 +-  0.9 (z 12.2)  free 0.54
+   start1 + 5-line blocks                            1.7 |    6.0 +-  0.7 (z 11.3)  free 0.54
+   start1 + length                                   2.1 |    5.1 +-  0.7 (z 12.7)  free 0.44
+   start1 + first word's start                       1.7 |    5.9 +-  0.6 (z 10.5)  free 0.45
+   start2                                            2.0 |    5.4 +-  0.7 (z  9.9)  free 0.50
+   start2 + exact place                              0.7 |    3.2 +-  0.4 (z  7.4)  free 0.36
+   start2 + 5-line blocks                            0.2 |    1.8 +-  0.4 (z  5.9)  free 0.32
+   start2 + length                                   1.0 |    2.0 +-  0.4 (z  6.4)  free 0.27
+   start2 + first word's start                       0.6 |    2.3 +-  0.3 (z  9.3)  free 0.27
+   start2 + first word's kind (qo/ch,sh/other)       1.3 |    3.9 +-  0.5 (z  8.3)  free 0.41
+   start2 + first word's length                      1.3 |    2.3 +-  0.4 (z  7.2)  free 0.34
+   start3                                            0.6 |    1.3 +-  0.3 (z  4.5)  free 0.26
+   start3 + length                                   0.3 |    0.4 +-  0.1 (z  3.0)  free 0.12
+A
+   start1                                            3.1 |    7.2 +-  2.1 (z  3.8)  free 0.65
+   start1 + exact place                              1.0 |    1.7 +-  1.1 (z  1.5)  free 0.38
+   start1 + 5-line blocks                            2.3 |    1.8 +-  1.5 (z  1.3)  free 0.50
+   start1 + length                                   1.4 |    3.2 +-  1.1 (z  3.7)  free 0.34
+   start1 + first word's start                       0.3 |   -0.5 +-  0.7 (z -0.7)  free 0.31
+   start2                                            1.0 |    3.0 +-  1.1 (z  2.3)  free 0.40
+   start2 + exact place                              0.3 |    0.7 +-  0.6 (z  1.1)  free 0.22
+   start2 + 5-line blocks                            0.8 |    1.3 +-  0.7 (z  1.8)  free 0.27
+   start2 + length                                   0.2 |    1.0 +-  0.6 (z  2.5)  free 0.18
+   start2 + first word's start                      -0.1 |   -0.6 +-  0.3 (z -1.6)  free 0.15
+   start2 + first word's kind (qo/ch,sh/other)       0.4 |    1.1 +-  0.9 (z  1.7)  free 0.29
+   start2 + first word's length                      0.3 |   -0.6 +-  0.4 (z -1.1)  free 0.21
+   start3                                            0.0 |    0.1 +-  0.4 (z  0.2)  free 0.15
+   start3 + length                                   0.0 |   -0.0 +-  0.2 (z -0.3)  free 0.06
+B
+   start1                                            4.7 |   23.6 +-  1.7 (z 18.9)  free 0.75
+   start1 + exact place                              2.6 |   15.7 +-  1.1 (z 14.5)  free 0.62
+   start1 + 5-line blocks                            1.3 |   10.4 +-  0.9 (z 13.1)  free 0.56
+   start1 + length                                   2.9 |    9.3 +-  1.0 (z 11.0)  free 0.49
+   start1 + first word's start                       2.2 |   11.2 +-  0.8 (z 11.9)  free 0.52
+   start2                                            2.8 |    8.6 +-  1.0 (z 10.0)  free 0.56
+   start2 + exact place                              1.1 |    5.9 +-  0.6 (z 10.3)  free 0.43
+   start2 + 5-line blocks                            0.1 |    2.7 +-  0.5 (z  6.3)  free 0.35
+   start2 + length                                   1.4 |    3.7 +-  0.5 (z  9.0)  free 0.32
+   start2 + first word's start                       1.1 |    3.9 +-  0.5 (z  7.8)  free 0.33
+   start2 + first word's kind (qo/ch,sh/other)       2.1 |    6.2 +-  0.8 (z  9.5)  free 0.47
+   start2 + first word's length                      2.0 |    4.4 +-  0.7 (z  8.4)  free 0.41
+   start3                                            1.2 |    2.8 +-  0.5 (z  6.3)  free 0.31
+   start3 + length                                   0.5 |    1.3 +-  0.2 (z  5.8)  free 0.15
+IT2a
+   start1                                            3.5 |   10.6 +-  1.0 (z 11.3)  free 0.72
+   start1 + exact place                              1.8 |    6.6 +-  0.8 (z 10.2)  free 0.54
+   start1 + 5-line blocks                            1.2 |    4.7 +-  0.6 (z  8.3)  free 0.54
+   start1 + length                                   1.8 |    5.4 +-  0.7 (z 10.6)  free 0.45
+   start1 + first word's start                       1.5 |    5.0 +-  0.6 (z 10.4)  free 0.45
+   start2                                            1.9 |    4.5 +-  0.7 (z  8.2)  free 0.51
+   start2 + exact place                              0.7 |    2.4 +-  0.4 (z  5.4)  free 0.37
+   start2 + 5-line blocks                            0.4 |    1.5 +-  0.4 (z  4.2)  free 0.33
+   start2 + length                                   0.8 |    1.6 +-  0.4 (z  5.1)  free 0.28
+   start2 + first word's start                       0.5 |    2.1 +-  0.4 (z  7.6)  free 0.28
+   start2 + first word's kind (qo/ch,sh/other)       1.1 |    3.2 +-  0.5 (z  7.2)  free 0.42
+   start2 + first word's length                      1.2 |    2.1 +-  0.4 (z  7.6)  free 0.35
+   start3                                            0.7 |    1.1 +-  0.3 (z  3.4)  free 0.26
+   start3 + length                                   0.3 |    0.5 +-  0.1 (z  3.7)  free 0.13
+skribe
+   start1                                            0.3 |   13.9 +-  1.2 (z 14.7)  free 0.78
+   start1 + exact place                              0.1 |    8.8 +-  0.9 (z 11.5)  free 0.68
+   start1 + 5-line blocks                            3.5 |    5.9 +-  0.7 (z  9.2)  free 0.58
+   start1 + length                                   0.2 |    1.8 +-  0.7 (z  3.3)  free 0.55
+   start1 + first word's start                       0.3 |    8.5 +-  0.8 (z 12.2)  free 0.59
+   start2                                            0.3 |    0.2 +-  0.5 (z  0.3)  free 0.58
+   start2 + exact place                              0.1 |    0.3 +-  0.4 (z  0.7)  free 0.48
+   start2 + 5-line blocks                            1.2 |    0.2 +-  0.3 (z  0.9)  free 0.36
+   start2 + length                                   0.1 |   -0.8 +-  0.3 (z -2.4)  free 0.36
+   start2 + first word's start                       0.2 |   -0.2 +-  0.3 (z -0.6)  free 0.38
+   start2 + first word's kind (qo/ch,sh/other)       0.3 |    0.4 +-  0.4 (z  0.9)  free 0.51
+   start2 + first word's length                      0.1 |   -0.3 +-  0.3 (z -1.1)  free 0.45
+   start3                                            0.1 |   -0.3 +-  0.3 (z -0.8)  free 0.35
+   start3 + length                                   0.1 |   -0.3 +-  0.2 (z -1.5)  free 0.18
+Naibbe
+   start1                                            2.7 |    7.7 +-  0.8 (z  9.9)  free 0.74
+   start1 + exact place                              1.1 |    4.1 +-  0.5 (z  6.3)  free 0.52
+   start1 + 5-line blocks                            5.5 |    4.9 +-  0.6 (z 10.8)  free 0.53
+   start1 + length                                   0.8 |    5.1 +-  0.5 (z  8.2)  free 0.47
+   start1 + first word's start                       1.4 |    2.6 +-  0.4 (z  6.2)  free 0.41
+   start2                                            1.1 |    4.8 +-  0.6 (z  8.5)  free 0.52
+   start2 + exact place                              0.5 |    3.1 +-  0.4 (z  7.7)  free 0.34
+   start2 + 5-line blocks                            1.4 |    2.7 +-  0.3 (z 10.6)  free 0.29
+   start2 + length                                   0.2 |    3.0 +-  0.4 (z  8.7)  free 0.27
+   start2 + first word's start                       0.5 |    1.2 +-  0.3 (z  6.1)  free 0.23
+   start2 + first word's kind (qo/ch,sh/other)       0.5 |    3.1 +-  0.4 (z  7.4)  free 0.40
+   start2 + first word's length                      0.2 |    2.7 +-  0.3 (z  7.4)  free 0.32
+   start3                                            0.1 |    2.2 +-  0.3 (z  6.6)  free 0.26
+   start3 + length                                   0.0 |    1.3 +-  0.2 (z  7.5)  free 0.13
+Latin herbal
+   start1                                           17.0 |  139.2 +-  4.0 (z 67.3)  free 0.63
+   start1 + exact place                              8.9 |   64.6 +-  2.9 (z 58.2)  free 0.42
+   start1 + 5-line blocks                           15.9 |   60.4 +-  2.1 (z 44.9)  free 0.40
+   start1 + length                                   3.8 |   51.0 +-  2.3 (z 43.5)  free 0.33
+   start1 + first word's start                       3.9 |   22.9 +-  1.4 (z 35.5)  free 0.25
+   start2                                            5.6 |   38.8 +-  1.6 (z 38.1)  free 0.31
+   start2 + exact place                              3.0 |   12.8 +-  0.7 (z 28.5)  free 0.17
+   start2 + 5-line blocks                            3.2 |    8.4 +-  0.4 (z 22.3)  free 0.13
+   start2 + length                                   1.1 |   12.6 +-  0.7 (z 29.0)  free 0.14
+   start2 + first word's start                       0.8 |    2.1 +-  0.2 (z 15.4)  free 0.07
+   start2 + first word's kind (qo/ch,sh/other)       5.6 |   37.3 +-  1.5 (z 33.9)  free 0.30
+   start2 + first word's length                      1.7 |    8.5 +-  0.5 (z 27.1)  free 0.16
+   start3                                            1.0 |   10.4 +-  0.6 (z 26.3)  free 0.13
+   start3 + length                                   0.4 |    3.6 +-  0.3 (z 17.8)  free 0.07
+
+FILTERS on the Voynich, strict control
+   all                                pairs  30939 normal    4.0 |   14.7 +-  1.2 (z 15.8) | strict    2.0 |    5.4 +-  0.7 (z  9.9)
+   doubtful spaces joined             pairs  28476 normal    3.8 |    8.2 +-  1.0 (z  9.1) | strict    2.1 |    3.3 +-  0.7 (z  8.0)
+   cut at doubtful spaces             pairs  28476 normal    3.9 |    9.5 +-  1.0 (z 11.1) | strict    2.3 |    3.9 +-  0.7 (z  7.2)
+   cut at drawings                    pairs  30193 normal    4.3 |   15.0 +-  1.2 (z 16.6) | strict    2.1 |    5.5 +-  0.7 (z  9.8)
+   no near-twin neighbors             pairs  29314 normal    3.0 |   13.1 +-  1.2 (z 14.1) | strict    1.2 |    4.7 +-  0.7 (z  8.3)
+   no first paragraph line on page    pairs  29307 normal    3.7 |   15.2 +-  1.2 (z 17.1) | strict    2.1 |    5.8 +-  0.7 (z 10.5)
+   both 3+ signs                      pairs  24227 normal    5.0 |   11.1 +-  1.2 (z 12.9) | strict    2.6 |    6.3 +-  0.9 (z  8.0)
+   both 4+, no near twins             pairs  15388 normal    1.3 |    4.8 +-  1.3 (z  3.9) | strict    0.7 |    4.4 +-  1.0 (z  5.2)
+   neither in 10 commonest            pairs  23343 normal    4.4 |   11.9 +-  1.3 (z 10.3) | strict    2.4 |    4.2 +-  0.7 (z  6.7)
+   neither in 50 commonest            pairs  13474 normal    2.2 |    4.3 +-  1.3 (z  3.7) | strict    0.5 |    0.6 +-  0.8 (z  0.7)
+   neither in 100 commonest           pairs   9357 normal    1.7 |    4.7 +-  1.9 (z  3.6) | strict    0.5 |    1.0 +-  1.0 (z  1.2)
+   both in 100 commonest              pairs   7192 normal    2.8 |   31.2 +-  1.9 (z 14.7) | strict    1.6 |    8.7 +-  1.5 (z  7.9)
+   random same-size cuts of all pairs, strict:
+     about 20000: 4.7 3.8 4.3 6.7
+     about 12000: 3.7 2.6 3.8 6.0
+
+WHICH PAIRS CARRY IT (learned on half, paid on other half; part of the score, different endings)
+   Voynich start1: sum 15.1; -ey -dy +1.30 (565 v 699), -al -ey +1.21 (101 v 160), -dy -y +1.15 (3 v 22), -in -al +0.73 (355 v 282), -in -dy +0.58 (793 v 898), -eo -l +0.53 (32 v 14), -in -Ky +0.47 (135 v 99), -al -dy +0.41 (386 v 327), -ol -rest +0.41 (215 v 263), -ir -in +0.37 (57 v 81), -ey -in +0.36 (626 v 556), -l -ar +0.31 (3 v 12)
+       by first ending: -in 2.3, -al 2.3, -ey 2.3, -dy 2.2, -ol 1.5 | by second: -dy 3.2, -in 2.0, -ey 1.6, -y 1.5, -al 1.4
+   Voynich start2: sum 5.3; -ey -dy +0.83 (565 v 672), -al -ey +0.77 (101 v 147), -in -dy +0.35 (793 v 875), -al -dy +0.33 (386 v 334), -in -al +0.28 (355 v 309), -dy -ey +0.25 (579 v 638), -ol -al +0.20 (107 v 131), -ol -rest +0.19 (215 v 247), -ey -in +0.19 (626 v 574), -ey -ar +0.17 (197 v 225), -od -or +0.16 (3 v 9), -Ky -al +0.16 (36 v 24)
+       by first ending: -ey 1.4, -al 1.3, -ol 0.8, -in 0.7, -dy 0.6 | by second: -dy 1.7, -ey 1.1, -al 0.6, -ky 0.6, -in 0.5
+   B start1: sum 22.0; -ey -dy +2.25 (479 v 615), -al -ey +1.40 (85 v 133), -dy -y +1.37 (2 v 18), -in -dy +0.95 (697 v 800), -rest -l +0.77 (37 v 18), -eo -l +0.76 (29 v 12), -ey -in +0.73 (498 v 426), -in -al +0.69 (279 v 226), -ol -rest +0.68 (57 v 84), -in -Ky +0.65 (113 v 81), -ir -in +0.50 (43 v 64), -dy -in +0.50 (682 v 757)
+       by first ending: -ey 3.4, -dy 3.3, -in 3.2, -ol 2.6, -al 2.2 | by second: -dy 5.1, -in 3.0, -l 2.2, -al 1.9, -ey 1.7
+   B start2: sum 8.5; -ey -dy +1.45 (479 v 586), -al -ey +1.06 (85 v 127), -in -dy +0.37 (697 v 762), -ol -rest +0.36 (57 v 76), -al -dy +0.36 (342 v 299), -ey -in +0.34 (498 v 448), -dy -ey +0.32 (522 v 575), -ey -ar +0.29 (164 v 192), -ol -al +0.27 (57 v 74), -dy -in +0.24 (682 v 735), -ol -dy +0.24 (471 v 430), -ol -eo +0.23 (8 v 15)
+       by first ending: -ey 2.2, -al 1.8, -ol 1.3, -dy 0.9, -in 0.7 | by second: -dy 2.8, -ey 1.4, -in 0.9, -al 0.7, -ar 0.5
+   A start1: sum 7.7; -al -ey +0.98 (13 v 25), -in -al +0.84 (73 v 53), -al -dy +0.75 (42 v 27), -al -in +0.66 (35 v 50), -ar -ky +0.59 (15 v 7), -ol -ar +0.56 (48 v 64), -od -rest +0.56 (19 v 10), -Ky -in +0.55 (8 v 16), -ol -ey +0.46 (120 v 141), -rest -al +0.41 (20 v 30), -ir -am +0.36 (11 v 5), -od -or +0.34 (2 v 6)
+       by first ending: -al 2.1, -ol 1.6, -od 0.8, -in 0.8, -rest 0.8 | by second: -ey 1.7, -in 1.5, -dy 1.1, -am 0.8, -ar 0.8
+   A start2: sum 3.4; -in -al +0.41 (73 v 58), -ol -ar +0.41 (48 v 61), -al -dy +0.38 (42 v 31), -om -or +0.36 (11 v 5), -al -ey +0.35 (13 v 21), -ol -Co +0.33 (9 v 15), -ar -ky +0.29 (15 v 9), -od -or +0.28 (2 v 6), -dy -ky +0.26 (11 v 17), -ol -in +0.25 (269 v 247), -rest -al +0.25 (20 v 27), -ey -ty +0.24 (14 v 9)
+       by first ending: -al 0.9, -in 0.7, -ol 0.7, -od 0.5, -ty 0.5 | by second: -ky 0.8, -Co 0.7, -ar 0.6, -am 0.6, -al 0.5
+   IT2a start1: sum 11.9; -ey -dy +1.41 (569 v 708), -al -ey +1.28 (101 v 161), -in -al +0.79 (358 v 284), -in -dy +0.53 (802 v 903), -al -dy +0.51 (392 v 325), -in -Ky +0.48 (136 v 100), -ol -Ky +0.44 (30 v 51), -ey -in +0.36 (650 v 579), -al -in +0.33 (198 v 238), -dy -or +0.29 (186 v 223), -dy -in +0.26 (770 v 840), -ky -ey +0.23 (38 v 54)
+       by first ending: -ey 2.3, -al 2.2, -in 2.0, -ol 1.4, -dy 0.8 | by second: -dy 3.3, -in 1.7, -ey 1.7, -al 1.4, -Ky 1.0
+   IT2a start2: sum 4.9; -ey -dy +0.90 (569 v 679), -al -ey +0.88 (101 v 151), -al -dy +0.44 (392 v 332), -in -al +0.34 (358 v 308), -in -dy +0.32 (802 v 880), -dy -ey +0.20 (575 v 628), -ar -in +0.17 (338 v 376), -ey -in +0.16 (650 v 601), -or -dy +0.16 (216 v 246), -ey -am +0.14 (44 v 57), -Ky -al +0.14 (37 v 26), -ol -al +0.12 (116 v 135)
+       by first ending: -ey 1.4, -al 1.4, -ol 0.6, -in 0.5, -dy 0.4 | by second: -dy 1.9, -ey 1.1, -al 0.7, -ky 0.5, -in 0.5

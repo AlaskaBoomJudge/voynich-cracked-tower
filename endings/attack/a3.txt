@@ -1,0 +1,113 @@
+same | different. all pairs ; both words 4+ signs ; both 4+ and neither among the 100 commonest words ; both 5+
+Latin herbal
+   all            pairs  30939   17.0 |  139.2 +-  4.0 (z 67.3) | strict    5.6 |   38.8 +-  1.6 (z 38.1)
+   4+             pairs  16443   17.8 |  112.5 +-  4.0 (z 49.3) | strict    4.4 |   31.3 +-  1.4 (z 31.0)
+        -ra -am 140 v 77, -ra -em 143 v 76, -is -us 216 v 132, -re -at 37 v 12, -em -am 103 v 60, -es -et 25 v 7, -os -os 27 v 10, -um -um 272 v 189
+   4+, no common  pairs   8065   16.2 |   58.0 +-  3.3 (z 21.8) | strict    3.1 |   14.5 +-  1.4 (z 14.4)
+        -em -am 81 v 43, -am -am 71 v 39, -um -um 234 v 175, -os -os 27 v 9, -us -is 83 v 57, -am -em 65 v 41, -as -es 24 v 11, -us -us 100 v 65
+   5+             pairs  11759   15.9 |   97.5 +-  4.4 (z 33.9) | strict    4.6 |   26.1 +-  1.6 (z 22.1)
+        -ra -em 141 v 86, -ra -am 140 v 86, -um -um 268 v 194, -es -et 24 v 7, -at -ra 30 v 13, -to -re 13 v 3, -ia -ia 30 v 12, -us -us 103 v 64
+Latin medicine
+   all            pairs  30939    9.7 |  113.4 +-  2.9 (z 54.6) | strict    2.8 |   41.9 +-  1.6 (z 43.8)
+   4+             pairs  15312    8.9 |   55.2 +-  2.7 (z 21.6) | strict    2.5 |   18.9 +-  1.3 (z 27.5)
+        -is -is 225 v 147, -um -um 234 v 149, -at -io 45 v 20, -ra -em 24 v 9, -ur -ra 32 v 15, -er -am 34 v 18, -to -re 20 v 8, -ur -us 86 v 57
+   4+, no common  pairs   9384   10.3 |   39.6 +-  2.3 (z 23.8) | strict    1.9 |   10.0 +-  1.2 (z 11.5)
+        -is -is 191 v 126, -um -um 199 v 135, -er -am 23 v 11, -ur -us 65 v 43, -am -am 26 v 14, -ia -ia 24 v 15, -er -as 12 v 5, -it -re 13 v 6
+   5+             pairs  11408    9.5 |   51.9 +-  3.1 (z 28.0) | strict    2.3 |   17.2 +-  1.5 (z 15.3)
+        -is -is 219 v 144, -um -um 228 v 159, -er -am 33 v 15, -ra -em 24 v 9, -et -ri 19 v 8, -na -ta 21 v 11, -ur -ra 25 v 12, -is -io 37 v 21
+Latin verse
+   all            pairs  12243    7.7 |   61.2 +-  3.0 (z 27.1) | strict    2.3 |   17.0 +-  1.4 (z 17.6)
+   4+             pairs   8388    4.9 |   41.4 +-  3.3 (z 17.5) | strict    1.0 |    7.8 +-  1.2 (z  7.4)
+        -re -em 52 v 25, -ue -do 37 v 18, -ae -es 16 v 7, -os -at 22 v 13, -at -ue 34 v 21, -se -ri 8 v 3, -at -os 18 v 10, -is -re 45 v 31
+   4+, no common  pairs   4967    3.6 |   21.0 +-  3.0 (z  8.2) | strict    0.9 |    1.5 +-  1.0 (z  1.7)
+        -re -em 29 v 16, -at -um 23 v 14, -is -ur 23 v 16, -na -ta 5 v 2, -um -it 28 v 20, -um -at 23 v 17, -as -es 11 v 6, -os -at 13 v 9
+   5+             pairs   6218    5.1 |   38.3 +-  3.8 (z 18.7) | strict    0.9 |    5.9 +-  1.2 (z  6.7)
+        -re -em 50 v 24, -io -ta 18 v 9, -os -at 22 v 12, -nt -re 19 v 11, -is -re 44 v 30, -ae -es 16 v 7, -re -am 20 v 11, -at -os 16 v 9
+Italian
+   all            pairs  28728    7.1 |  167.4 +-  5.1 (z 62.1) | strict    2.1 |   56.4 +-  2.3 (z 50.9)
+   4+             pairs   7216    1.9 |   69.3 +-  4.4 (z 24.4) | strict    0.2 |   16.1 +-  1.3 (z 17.1)
+        -la -ia 71 v 36, -ro -la 49 v 28, -ra -ta 52 v 31, -do -do 33 v 24, -to -do 38 v 22, -de -me 10 v 2, -li -ri 15 v 8, -la -na 37 v 24
+   4+, no common  pairs   3518    2.4 |   24.2 +-  2.6 (z 10.6) | strict    0.2 |    4.5 +-  0.8 (z  5.9)
+        -po -to 12 v 5, -hi -hi 10 v 4, -li -ri 15 v 9, -li -hi 16 v 10, -ri -li 10 v 6, -li -ti 24 v 18, -ro -to 16 v 10, -ne -no 19 v 13
+   5+             pairs   4503    3.3 |   34.4 +-  2.9 (z 14.3) | strict    0.9 |    6.0 +-  1.0 (z  5.1)
+        -la -ia 33 v 20, -la -za 23 v 14, -hi -hi 10 v 4, -da -ne 12 v 4, -li -ri 10 v 4, -la -ca 20 v 12, -no -re 30 v 21, -do -do 32 v 24
+Castilian
+   all            pairs  13840   29.3 |  219.8 +-  7.4 (z 47.4) | strict    4.6 |   38.1 +-  2.3 (z 25.3)
+   4+             pairs   3151   10.3 |   46.1 +-  3.5 (z 12.5) | strict    2.5 |    6.1 +-  1.2 (z  5.0)
+        -as -as 85 v 53, -os -os 58 v 38, -ta -re 23 v 10, -ha -ho 42 v 26, -as -es 35 v 23, -te -ca 9 v 4, -ze -er 11 v 6, -el -mo 7 v 2
+   4+, no common  pairs   1233    6.6 |   19.7 +-  3.8 (z  6.1) | strict    1.0 |    1.0 +-  1.5 (z  0.9)
+        -as -as 69 v 54, -os -os 46 v 37, -es -as 25 v 20, -ro -do 9 v 6, -ra -la 5 v 3, -as -es 17 v 14, -ue -er 4 v 2, -ia -ca 4 v 2
+   5+             pairs   1810    8.2 |   33.3 +-  3.7 (z  9.7) | strict    1.5 |    4.5 +-  1.5 (z  3.5)
+        -as -as 84 v 60, -ta -re 23 v 13, -ha -ho 42 v 30, -os -os 49 v 38, -go -ra 13 v 8, -as -es 32 v 24, -la -la 16 v 12, -da -ta 17 v 14
+German
+   all            pairs  30939    4.0 |   72.1 +-  2.2 (z 43.7) | strict    1.3 |   23.1 +-  1.2 (z 23.0)
+   4+             pairs  11468    2.8 |   31.0 +-  2.2 (z 16.7) | strict    0.6 |    6.7 +-  0.8 (z  9.6)
+        -te -ch 130 v 83, -en -en 866 v 753, -ht -hr 17 v 7, -ne -he 23 v 10, -es -es 21 v 11, -rn -en 50 v 34, -ne -de 14 v 6, -in -er 62 v 44
+   4+, no common  pairs   6815    1.2 |    8.1 +-  1.3 (z  5.1) | strict    0.2 |    1.8 +-  0.5 (z  3.1)
+        -en -en 672 v 617, -te -el 28 v 18, -re -in 9 v 3, -er -it 34 v 23, -ch -rt 8 v 3, -rn -en 36 v 28, -es -es 20 v 13, -en -rn 48 v 40
+   5+             pairs   6901    1.6 |   19.8 +-  1.7 (z 12.4) | strict    0.2 |    2.4 +-  0.6 (z  3.8)
+        -en -en 855 v 801, -te -el 28 v 19, -te -ne 16 v 9, -er -it 23 v 16, -es -es 21 v 14, -ne -de 10 v 5, -rn -en 46 v 35, -ne -re 7 v 3
+Voynich
+   all            pairs  30939    4.0 |   14.7 +-  1.2 (z 15.8) | strict    2.0 |    5.4 +-  0.7 (z  9.9)
+   4+             pairs  16201    4.4 |    6.1 +-  1.1 (z  7.2) | strict    2.6 |    4.2 +-  0.9 (z  5.4)
+        -ey -ey 473 v 362, -dy -dy 1584 v 1454, -ol -ol 147 v 117, -al -dy 239 v 200, -in -al 233 v 197, -ey -in 481 v 445, -am -am 11 v 6, -os -in 47 v 39
+   4+, no common  pairs   6766    2.1 |    0.8 +-  2.1 (z  0.4) | strict    1.1 |    0.3 +-  1.3 (z  0.3)
+        -ey -ey 196 v 164, -dy -dy 481 v 437, -am -am 11 v 6, -om -or 4 v 1, -Sy -ey 8 v 3, -or -ar 32 v 22, -al -am 14 v 9, -ey -eo 23 v 17
+   5+             pairs   8009    5.3 |    3.5 +-  1.2 (z  2.9) | strict    3.5 |    2.3 +-  1.1 (z  2.2)
+        -ey -ey 269 v 196, -dy -dy 1034 v 959, -ly -al 9 v 4, -in -in 550 v 517, -ol -ol 54 v 43, -ey -eo 18 v 11, -ir -dy 40 v 31, -in -al 88 v 75
+A
+   all            pairs   9780    3.1 |    7.2 +-  2.1 (z  3.8) | strict    1.0 |    3.0 +-  1.1 (z  2.3)
+   4+             pairs   3920    0.4 |    3.1 +-  3.2 (z  1.3) | strict    0.0 |    1.9 +-  2.4 (z  1.2)
+        -al -eo 6 v 2, -in -al 49 v 38, -ey -ey 105 v 90, -am -ir 3 v 0, -ey -ty 10 v 6, -or -ar 20 v 15, -os -Ky 3 v 1, -od -eo 3 v 1
+   4+, no common  pairs   1959    1.1 |   -0.7 +-  3.6 (z -0.2) | strict    0.3 |   -0.9 +-  1.9 (z -0.6)
+        -am -ir 3 v 0, -ey -dy 31 v 26, -om -or 4 v 1, -al -dy 14 v 10, -Ky -ey 4 v 2, -al -eo 5 v 2, -oy -Cy 3 v 1, -ly -ar 8 v 5
+   5+             pairs   1759    1.2 |   -1.0 +-  3.1 (z -0.4) | strict    0.9 |   -0.1 +-  2.5 (z -0.0)
+        -ey -ey 48 v 38, -ly -al 6 v 2, -al -in 19 v 14, -dy -ol 36 v 30, -am -ir 2 v 0, -ly -in 15 v 12, -ol -od 3 v 1, -ar -in 17 v 14
+B
+   all            pairs  20704    4.7 |   23.6 +-  1.7 (z 18.9) | strict    2.8 |    8.6 +-  1.0 (z 10.0)
+   4+             pairs  12074    6.2 |    9.2 +-  1.7 (z  6.9) | strict    4.0 |    7.4 +-  1.3 (z  6.3)
+        -ey -ey 359 v 264, -dy -dy 1536 v 1405, -ey -eo 23 v 13, -os -in 32 v 22, -ol -ol 44 v 28, -al -dy 219 v 185, -Cy -ky 9 v 3, -in -al 182 v 154
+   4+, no common  pairs   4033    4.2 |    8.9 +-  3.0 (z  3.1) | strict    2.5 |    3.3 +-  1.8 (z  1.6)
+        -ey -ey 115 v 91, -dy -dy 343 v 308, -ol -ol 24 v 15, -os -in 8 v 4, -in -hy 15 v 8, -am -am 6 v 3, -ey -eo 17 v 10, -ey -or 28 v 19
+   5+             pairs   6158    7.3 |    6.3 +-  1.6 (z  3.6) | strict    5.1 |    3.7 +-  1.6 (z  3.1)
+        -ey -ey 215 v 151, -dy -dy 1002 v 924, -in -in 393 v 358, -ol -or 11 v 5, -in -al 63 v 52, -ir -dy 38 v 29, -ey -eo 16 v 9, -ol -ol 16 v 11
+IT2a
+   all            pairs  30373    3.5 |   10.6 +-  1.0 (z 11.3) | strict    1.9 |    4.5 +-  0.7 (z  8.2)
+   4+             pairs  16644    3.6 |    4.8 +-  1.2 (z  5.0) | strict    2.2 |    3.5 +-  0.8 (z  4.5)
+        -dy -dy 1591 v 1465, -ey -ey 463 v 359, -in -al 233 v 200, -os -in 45 v 35, -am -am 12 v 7, -al -dy 238 v 202, -Cy -ky 18 v 11, -ol -ol 143 v 122
+   4+, no common  pairs   7030    2.3 |    5.0 +-  2.3 (z  3.4) | strict    1.2 |    2.7 +-  1.4 (z  2.1)
+        -dy -dy 500 v 453, -ey -ey 198 v 167, -am -am 12 v 6, -or -ar 33 v 22, -eo -eo 12 v 8, -al -am 16 v 11, -ky -ar 10 v 5, -ey -Cy 28 v 21
+   5+             pairs   8251    4.7 |    3.9 +-  1.4 (z  3.2) | strict    3.2 |    3.5 +-  1.1 (z  3.8)
+        -ey -ey 268 v 203, -dy -dy 1040 v 959, -in -in 564 v 529, -or -ar 15 v 9, -eo -eo 6 v 2, -Cy -ol 21 v 16, -ir -dy 41 v 31, -es -ar 5 v 2
+skribe
+   all            pairs  31738    0.3 |   13.9 +-  1.2 (z 14.7) | strict    0.3 |    0.2 +-  0.5 (z  0.3)
+   4+             pairs  18442    0.7 |   -0.7 +-  1.0 (z -0.9) | strict    0.2 |   -1.3 +-  0.7 (z -1.6)
+        -ey -ey 894 v 844, -ed -ed 7 v 2, -al -Ky 8 v 3, -ir -in 234 v 214, -ar -in 325 v 299, -in -sy 20 v 13, -an -ey 12 v 7, -al -ky 11 v 5
+   4+, no common  pairs   6035    0.6 |   -2.8 +-  2.6 (z -1.3) | strict    0.3 |   -3.8 +-  1.6 (z -3.4)
+        -al -dy 80 v 66, -or -dy 42 v 28, -ey -ey 169 v 150, -es -ir 9 v 5, -al -do 3 v 1, -od -or 5 v 2, -eo -Cy 6 v 2, -ky -es 3 v 1
+   5+             pairs  10142    0.1 |   -0.3 +-  1.4 (z -0.3) | strict    0.1 |   -0.4 +-  1.0 (z -0.4)
+        -or -dy 48 v 35, -or -al 12 v 7, -ir -eo 7 v 2, -dy -il 18 v 12, -in -sy 13 v 8, -eo -in 49 v 41, -ir -or 11 v 6, -ar -Cy 6 v 3
+skribeA
+   all            pairs  29727    1.1 |    8.5 +-  0.8 (z  9.5) | strict    0.3 |    0.3 +-  0.4 (z  0.8)
+   4+             pairs  10850    0.8 |    0.4 +-  1.1 (z  0.5) | strict    0.1 |   -1.0 +-  0.6 (z -1.8)
+        -es -ey 34 v 22, -Cy -Sy 7 v 2, -ir -Ky 6 v 2, -dy -al 30 v 23, -od -Cy 10 v 6, -ol -in 485 v 463, -or -ol 125 v 110, -Sy -in 21 v 16
+   4+, no common  pairs   5534    1.2 |    0.6 +-  1.5 (z  0.4) | strict    0.0 |    0.1 +-  0.8 (z  0.1)
+        -es -ey 26 v 18, -es -dy 16 v 11, -dy -Ky 6 v 2, -or -ol 73 v 64, -ey -Cy 15 v 10, -ey -od 14 v 9, -Sy -in 9 v 5, -ar -ty 6 v 3
+   5+             pairs   5085    0.4 |   -1.7 +-  1.1 (z -1.7) | strict    0.1 |   -0.8 +-  0.7 (z -1.3)
+        -or -ar 32 v 23, -al -or 16 v 10, -Sy -in 8 v 4, -os -in 25 v 20, -oy -Cy 3 v 1, -ol -Cy 18 v 13, -es -ey 11 v 8, -ky -al 2 v 0
+Naibbe
+   all            pairs  30661    2.7 |    7.7 +-  0.8 (z  9.9) | strict    1.1 |    4.8 +-  0.6 (z  8.5)
+   4+             pairs  19223    1.9 |    9.2 +-  1.0 (z  8.5) | strict    1.2 |    8.0 +-  0.8 (z 10.3)
+        -ls -in 46 v 24, -dy -ey 583 v 504, -oy -ed 6 v 1, -ry -dy 47 v 33, -ar -es 32 v 20, -al -oy 10 v 5, -Cy -al 18 v 10, -od -ed 12 v 6
+   4+, no common  pairs   6421    0.9 |    5.2 +-  2.3 (z  3.1) | strict   -0.2 |    2.1 +-  1.3 (z  1.9)
+        -oy -ed 6 v 1, -ol -om 7 v 3, -dy -ey 108 v 85, -ey -sy 9 v 5, -ey -Cy 13 v 8, -al -ol 30 v 22, -dy -ls 13 v 8, -ir -dy 52 v 41
+   5+             pairs   9948    1.5 |    9.7 +-  1.5 (z  7.3) | strict    0.3 |    5.7 +-  1.1 (z  6.2)
+        -ls -in 36 v 21, -ed -ey 26 v 15, -oy -ed 5 v 1, -ey -ar 90 v 71, -is -dy 14 v 8, -Cy -al 7 v 3, -ar -dy 173 v 151, -ee -ey 7 v 3
+Timm
+   all            pairs   9458    1.8 |    5.1 +-  1.6 (z  3.2) | strict   -0.1 |    0.5 +-  1.0 (z  0.6)
+   4+             pairs   4507    1.2 |    4.4 +-  2.0 (z  1.9) | strict    0.6 |    2.1 +-  1.1 (z  1.4)
+        -ol -in 100 v 85, -eo -dy 11 v 5, -al -ir 26 v 18, -ry -or 5 v 2, -or -al 42 v 30, -dy -ed 15 v 10, -Cy -ol 8 v 4, -in -an 26 v 19
+   4+, no common  pairs   1758    0.8 |    0.9 +-  2.9 (z  0.3) | strict   -0.3 |    0.1 +-  1.1 (z  0.1)
+        -ol -in 23 v 17, -al -om 10 v 6, -or -al 26 v 20, -ir -ol 10 v 7, -ry -or 4 v 2, -ol -ey 9 v 6, -al -ol 35 v 30, -al -ir 8 v 5
+   5+             pairs   1616    1.3 |   -8.3 +-  2.1 (z -4.5) | strict    2.0 |   -0.8 +-  1.4 (z -0.6)
+        -od -ph 6 v 3, -or -al 20 v 16, -ed -or 3 v 1, -dy -or 33 v 28, -ir -ir 10 v 7, -al -Sy 2 v 0, -om -in 6 v 4, -ty -od 4 v 2
