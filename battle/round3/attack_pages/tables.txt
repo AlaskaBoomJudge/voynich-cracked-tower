@@ -1,0 +1,62 @@
+# 34 tests, 12 texts per program and match (bat = battle's settings, fit = short refit on the set-up's own learning sheets, pub = published)
+           deal1  deal2  deal3  deal4  deal5     it     s2    s2p   mean  | worst to best single match
+REAL        95.0   84.7   95.1   92.0   97.8   97.0   87.4   98.2    93.4
+kestrel     86.6   80.3   87.0   84.9   90.4   89.1   79.6   91.1    86.1  | 70 to 94
+skribe      82.3   80.3   84.7   81.7   87.0   84.3   76.2   83.1    82.4  | 68 to 94
+drift       65.0   59.9   67.5   65.3   66.9   69.6   68.3   76.9    67.4  | 51 to 78
+echo        65.5   60.3   67.9   63.6   68.5   66.0   71.0   75.5    67.3  | 55 to 76
+line2_bat   61.1   62.7   65.0   60.5   63.7   63.1   50.8   77.4    63.0  | 44 to 85
+line2_pub   59.7   62.6   65.7   58.0   65.0   64.9   54.4   79.4    63.7  | 49 to 85
+line3_bat   57.3   57.4   61.6   59.5   61.9   64.3   63.5   75.3    62.6  | 51 to 76
+grille_pub  35.9   34.1   37.5   34.9   37.5   36.6   34.3   56.1    38.4  | 29 to 57
+
+# detective, right answers in %, 6 texts
+           deal1  deal2  deal3  deal4  deal5     it     s2    s2p   mean  | lowest to highest match
+REAL        16.3   83.9   38.3   39.0   35.6   38.3    8.0   12.5    34.0  | 5 to 96
+kestrel     69.0   93.6   74.8   78.7   82.5   68.5   88.0   68.3    77.9  | 42 to 98
+skribe      79.5   97.0   86.7   87.2   86.9   86.9   75.1   78.6    84.8  | 55 to 99
+drift       81.4   97.2   87.3   89.2   89.4   83.4   84.7   74.0    85.8  | 58 to 100
+line2_bat   99.6  100.0   99.7   99.9   99.7   99.8  100.0   99.3    99.7  | 99 to 100
+line2_pub   98.5   99.8   99.2   99.8   99.4   98.7   99.7   98.1    99.2  | 95 to 100
+line3_bat   95.7   99.6   95.7   92.7   97.8   97.6   93.1   81.8    94.2  | 69 to 100
+grille_pub 100.0  100.0  100.0  100.0  100.0  100.0  100.0  100.0   100.0  | 100 to 100
+
+# single matches out of 28 in which the newcomer beats: Kestrel, skribe, drift, echo (34 tests) | Kestrel, skribe, drift (detective); set-ups out of 8 the same way
+line2_bat  [1, 1, 8, 9] | [0, 0, 0]  set-ups [np.int64(0), np.int64(0), np.int64(2), np.int64(2)] | [np.int64(0), np.int64(0), np.int64(0)]
+line2_pub  [0, 1, 4, 8] | [0, 0, 0]  set-ups [np.int64(0), np.int64(0), np.int64(2), np.int64(2)] | [np.int64(0), np.int64(0), np.int64(0)]
+line3_bat  [0, 0, 10, 10] | [1, 0, 0]  set-ups [np.int64(0), np.int64(0), np.int64(0), np.int64(0)] | [np.int64(0), np.int64(0), np.int64(0)]
+grille_pub [0, 0, 0, 0] | [0, 0, 0]  set-ups [np.int64(0), np.int64(0), np.int64(0), np.int64(0)] | [np.int64(0), np.int64(0), np.int64(0)]
+
+# lead over the newcomer, 34 tests, mean of set-ups [95% of redraws], share above 0; smallest lead in one set-up and its share
+kestrel  over line2_bat   +23.1 [+17.8 to +27.7] 100.0%   smallest +13.7 in s2p (100%)
+skribe   over line2_bat   +19.4 [+14.6 to +23.2] 100.0%   smallest  +5.7 in s2p (96%)
+drift    over line2_bat    +4.4 [-1.2 to +10.0]  93.3%   smallest  -2.8 in deal2 (19%)
+echo     over line2_bat    +4.3 [-1.5 to +9.6]  92.0%   smallest  -2.3 in deal2 (21%)
+kestrel  over line2_pub   +22.4 [+17.1 to +27.1] 100.0%   smallest +11.7 in s2p (100%)
+skribe   over line2_pub   +18.7 [+14.0 to +23.0] 100.0%   smallest  +3.7 in s2p (89%)
+drift    over line2_pub    +3.7 [-1.7 to +8.6]  90.6%   smallest  -2.8 in deal2 (19%)
+echo     over line2_pub    +3.6 [-2.8 to +9.7]  85.2%   smallest  -3.9 in s2p (11%)
+kestrel  over line3_bat   +23.5 [+17.1 to +30.1] 100.0%   smallest +15.7 in s2p (100%)
+skribe   over line3_bat   +19.8 [+15.1 to +25.2] 100.0%   smallest  +7.7 in s2p (99%)
+drift    over line3_bat    +4.8 [-1.0 to +11.0]  94.2%   smallest  +1.5 in s2p (68%)
+echo     over line3_bat    +4.7 [-1.3 to +10.8]  93.3%   smallest  +0.1 in s2p (52%)
+kestrel  over grille_pub  +47.8 [+39.5 to +56.6] 100.0%   smallest +35.0 in s2p (100%)
+skribe   over grille_pub  +44.1 [+35.8 to +52.2] 100.0%   smallest +27.0 in s2p (100%)
+drift    over grille_pub  +29.0 [+20.6 to +38.1] 100.0%   smallest +20.8 in s2p (100%)
+echo     over grille_pub  +28.9 [+19.4 to +38.8] 100.0%   smallest +19.3 in s2p (100%)
+
+# points per kind, mean of set-ups: Sign chains, Stock of words, Look-alike neighbors, Joins across spaces, Line starts, ends, Paragraph tops, Page to page
+kestrel      92    91    71    86    82    89    91
+skribe       81    77    77    82    84    87    89
+drift        87    89    65    77    72     4    78
+echo         89    81    74    81    74     4    68
+line2_bat    43    75    77    71    34    84    56
+line2_pub    54    78    77    72    35    84    46
+line3_bat    70    62    84    78    33    63    49
+grille_pub   43    57    63    40    23     4    39
+
+# tests Kestrel misses by 2 or more in at least half of the matches: mean miss (matches missed) per program
+near2_5                     kestrel -3.3 (24) | skribe -1.3 (3) | line2_bat +0.5 (7) | line2_pub -1.4 (9) | line3_bat -1.3 (10) | grille_pub -3.8 (26)
+next_line                   kestrel -3.7 (25) | skribe -2.2 (14) | line2_bat -2.7 (15) | line2_pub -3.9 (26) | line3_bat -1.7 (14) | grille_pub -3.8 (27)
+above                       kestrel +2.1 (14) | skribe +0.2 (0) | line2_bat +2.2 (14) | line2_pub +2.1 (14) | line3_bat +2.3 (14) | grille_pub +2.1 (14)
+order                       kestrel -2.3 (17) | skribe -2.4 (18) | line2_bat -2.1 (17) | line2_pub -2.3 (16) | line3_bat -2.3 (17) | grille_pub -2.2 (18)

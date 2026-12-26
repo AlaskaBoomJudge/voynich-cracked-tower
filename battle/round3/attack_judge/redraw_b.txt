@@ -1,0 +1,156 @@
+34 tests: texts only                                           lead +4.64 [+4.1 to +5.2] ahead 100.0%, seeds 100.0 to 100.0
+34 tests: tests only                                           lead +4.64 [+0.5 to +8.6] ahead 98.6%, seeds 98.2 to 98.8
+34 tests: sheets only, as the battle (x1)                      lead +4.63 [+1.7 to +7.9] ahead 100.0%, seeds 100.0 to 100.0
+34 tests: tests + texts                                        lead +4.64 [+0.4 to +8.7] ahead 98.4%, seeds 98.1 to 98.7
+34 tests: all three, as the battle (x1)                        lead +4.64 [-0.9 to +10.1] ahead 95.1%, seeds 94.7 to 95.8
+34 tests: all three, sheet swings at textbook size (x1.41)     lead +4.64 [-1.9 to +11.3] ahead 91.6%, seeds 90.9 to 92.7
+   A1 lead per sheet draw [-2.5  2.8 -0.9  0.9  2.9 -2.9]
+   A2 lead per sheet draw [6.9 8.  5.2 6.9 5.9 7.7]
+   B1 lead per sheet draw [-5.6 -0.8  7.8]
+   B2 lead per sheet draw [1.4 4.6 7.5]
+spread of lead over sheet draws 1.65, of which text luck 1.39 -> scale 0.76
+34 tests: all three, textbook size, text luck taken out (x0.76) lead +4.64 [-0.4 to +9.5] ahead 96.5%, seeds 96.1 to 97.1
+draws in the earlier attack: {'A1': 20, 'A2': 20, 'B1': 3, 'B2': 3}
+34 tests: earlier attack's 20+20+3+3 sheet draws (x1)          lead +4.64 [-1.1 to +10.5] ahead 94.2%, seeds 93.8 to 94.8
+34 tests: earlier attack's sheet draws (x1.41)                 lead +4.64 [-2.3 to +11.8] ahead 89.8%, seeds 89.1 to 90.3
+
+# ALL BOARDS, sheet swings x1.00, 60000 redraws
+lists, average place (minus = Kestrel better)                  lead -4.69 [-6.9 to -2.4] ahead 0.0%, seeds 0.0 to 0.0
+detective right %, (minus = Kestrel better)                    lead -14.96 [-20.0 to -9.5] ahead 0.0%, seeds 0.0 to 0.0
+
+## 34 tests: place | first in % | keeps exactly this place in % | 95% range of places | cannot be told from (under 95%)
+ 1 kestrel        88.73 |  95.0 |   95 | 1 to 2 | 
+ 2 skribe         84.09 |   4.9 |   92 | 1 to 3 | 
+ 3 pen            77.33 |   0.1 |   96 | 2 to 3 | 
+ 4 drift          67.30 |   0.0 |   36 | 4 to 8 | echo 60, jackdaw 63, line 85, markelov 94
+ 5 echo           66.53 |   0.0 |   30 | 4 to 9 | drift 60, jackdaw 56, line 79, big 91, markelov 92, markelov_rep 95
+ 6 jackdaw        65.74 |   0.0 |   21 | 4 to 11 | drift 63, echo 56, line 75, big 81, stream 85, e3 85, markelov 89, markelov_rep 95
+ 7 line           63.11 |   0.0 |   22 | 4 to 12 | drift 85, echo 79, jackdaw 75, big 62, stream 70, e3 72, markelov 82, markelov_rep 92
+ 8 big            61.97 |   0.0 |   23 | 6 to 12 | echo 91, jackdaw 81, line 62, stream 71, e3 60, markelov 74, markelov_rep 85
+ 9 stream         61.03 |   0.0 |   25 | 6 to 12 | jackdaw 85, line 70, big 71, e3 50, markelov 71, markelov_rep 83
+10 e3             61.02 |   0.0 |   26 | 6 to 12 | jackdaw 85, line 72, big 60, stream 50, markelov 72, markelov_rep 84
+11 markelov       57.93 |   0.0 |   23 | 5 to 14 | drift 94, echo 92, jackdaw 89, line 82, big 74, stream 71, e3 72, markelov_rep 74, chain 71, syll 90
+12 markelov_rep   55.27 |   0.0 |   28 | 6 to 14 | echo 95, jackdaw 95, line 92, big 85, stream 83, e3 84, markelov 74, chain 57, syll 80
+13 chain          54.16 |   0.0 |   38 | 10 to 14 | markelov 71, markelov_rep 57, syll 82
+14 syll           50.49 |   0.0 |   61 | 12 to 15 | markelov 90, markelov_rep 80, chain 82
+15 shuffled       42.75 |   0.0 |   96 | 14 to 15 | 
+16 grille         32.65 |   0.0 |  100 | 16 to 16 | 
+   whole order of places 4 to 11 holds in 0.7% of redraws; the same eight programs fill 4 to 11 in 40%
+
+## lists: place | first in % | keeps exactly this place in % | 95% range of places | cannot be told from (under 95%)
+ 1 kestrel         1.00 |  99.9 |  100 | 1 to 1 | 
+ 2 drift           3.35 |   0.1 |   77 | 2 to 5 | big 86, echo 94, skribe 94, stream 94
+ 3 big             3.90 |   0.0 |   46 | 2 to 7 | drift 86, echo 76, skribe 75, stream 77, pen 85
+ 4 echo            5.37 |   0.0 |   16 | 2 to 8 | drift 94, big 76, skribe 54, stream 60, pen 71, e3 87
+ 5 skribe          5.52 |   0.0 |   19 | 2 to 8 | drift 94, big 75, echo 54, stream 60, pen 68, e3 88
+ 6 stream          5.88 |   0.0 |   17 | 3 to 8 | drift 94, big 77, echo 60, skribe 60, pen 75, e3 92
+ 7 pen             6.96 |   0.0 |   33 | 3 to 9 | big 85, echo 71, skribe 68, stream 75, e3 74, chain 91
+ 8 e3              8.40 |   0.0 |   46 | 4 to 10 | echo 87, skribe 88, stream 92, pen 74, chain 78, jackdaw 94
+ 9 chain           8.98 |   0.0 |   51 | 7 to 11 | pen 91, e3 78, jackdaw 79
+10 jackdaw        10.57 |   0.0 |   44 | 8 to 12 | e3 94, chain 79, syll 73, shuffled 79
+11 syll           10.81 |   0.0 |   35 | 9 to 13 | jackdaw 73, shuffled 55, markelov 92, line 93
+12 shuffled       11.69 |   0.0 |   39 | 10 to 13 | jackdaw 79, syll 55, markelov 93, line 91
+13 markelov       13.00 |   0.0 |   54 | 11 to 14 | syll 92, shuffled 93, line 63
+14 line           13.63 |   0.0 |   56 | 11 to 15 | syll 93, shuffled 91, markelov 63
+15 markelov_rep   14.71 |   0.0 |   95 | 14 to 15 | 
+16 grille         16.00 |   0.0 |  100 | 16 to 16 | 
+   whole order of places 4 to 11 holds in 1.9% of redraws; the same eight programs fill 4 to 11 in 26%
+
+## detective: place | first in % | keeps exactly this place in % | 95% range of places | cannot be told from (under 95%)
+ 1 kestrel        71.72 | 100.0 |  100 | 1 to 1 | 
+ 2 drift          84.29 |   0.0 |   90 | 2 to 3 | skribe 90
+ 3 skribe         87.08 |   0.0 |   88 | 2 to 3 | drift 90
+ 4 echo           91.45 |   0.0 |   82 | 4 to 7 | stream 86, big 87, jackdaw 87
+ 5 pen            95.22 |   0.0 |   57 | 5 to 9 | stream 60, big 65, jackdaw 72
+ 6 stream         95.65 |   0.0 |   52 | 4 to 8 | echo 86, pen 60, big 77, jackdaw 83
+ 7 big            95.94 |   0.0 |   48 | 4 to 8 | echo 87, pen 65, stream 77, jackdaw 76
+ 8 jackdaw        96.51 |   0.0 |   50 | 4 to 9 | echo 87, pen 72, stream 83, big 76, e3 88
+ 9 e3             97.61 |   0.0 |   54 | 7 to 10 | jackdaw 88, shuffled 69
+10 shuffled       98.02 |   0.0 |   65 | 8 to 11 | e3 69
+11 chain          98.84 |   0.0 |   81 | 10 to 12 | syll 85
+12 syll           99.32 |   0.0 |   57 | 11 to 15 | chain 85, markelov 76, line 84, markelov_rep 90
+13 markelov       99.72 |   0.0 |   40 | 12 to 14 | syll 76, line 60
+14 line           99.80 |   0.0 |   37 | 12 to 15 | syll 84, markelov 60, markelov_rep 81
+15 markelov_rep   99.91 |   0.0 |   71 | 13 to 16 | syll 90, line 81, grille 85
+16 grille        100.00 |   0.0 |   94 | 15 to 16 | markelov_rep 85
+   whole order of places 4 to 11 holds in 22.6% of redraws; the same eight programs fill 4 to 11 in 83%
+list Markelov first place: {'big': 0.6, 'drift': 0.5, 'skribe': 1.9, 'kestrel': 96.4}
+list Quadrada first place: {'kestrel': 100.0}
+list Beyer first place: {'big': 0.9, 'echo': 2.6, 'drift': 1.1, 'skribe': 0.5, 'kestrel': 92.3, 'pen': 2.5}
+list SachekDenis first place: {'big': 3.1, 'stream': 5.5, 'drift': 1.4, 'chain': 0.5, 'shuffled': 12.2, 'e3': 3.5, 'kestrel': 73.7}
+list adourish first place: {'big': 2.1, 'echo': 4.6, 'drift': 31.8, 'skribe': 6.7, 'e3': 3.5, 'kestrel': 42.3, 'pen': 8.1}
+list lingengyuan first place: {'echo': 16.5, 'drift': 5.7, 'skribe': 5.6, 'kestrel': 65.0, 'pen': 7.0}
+
+# ALL BOARDS, sheet swings x1.41, 60000 redraws
+lists, average place (minus = Kestrel better)                  lead -4.59 [-7.2 to -2.0] ahead 0.0%, seeds 0.0 to 0.1
+detective right %, (minus = Kestrel better)                    lead -14.77 [-20.6 to -8.3] ahead 0.0%, seeds 0.0 to 0.0
+
+## 34 tests: place | first in % | keeps exactly this place in % | 95% range of places | cannot be told from (under 95%)
+ 1 kestrel        88.73 |  91.4 |   91 | 1 to 2 | skribe 92
+ 2 skribe         84.09 |   8.4 |   87 | 1 to 3 | kestrel 92
+ 3 pen            77.33 |   0.2 |   93 | 2 to 4 | 
+ 4 drift          67.30 |   0.0 |   33 | 4 to 8 | echo 59, jackdaw 61, line 79, e3 93, markelov 94
+ 5 echo           66.53 |   0.0 |   29 | 4 to 10 | drift 59, jackdaw 55, line 74, big 89, stream 94, e3 93, markelov 91, markelov_rep 93
+ 6 jackdaw        65.74 |   0.0 |   18 | 4 to 11 | drift 61, echo 55, line 73, big 77, stream 81, e3 82, markelov 87, markelov_rep 94
+ 7 line           63.11 |   0.0 |   19 | 4 to 12 | drift 79, echo 74, jackdaw 73, big 61, stream 68, e3 69, markelov 79, markelov_rep 90, chain 94
+ 8 big            61.97 |   0.0 |   22 | 5 to 12 | echo 89, jackdaw 77, line 61, stream 68, e3 59, markelov 74, markelov_rep 83
+ 9 stream         61.03 |   0.0 |   24 | 6 to 12 | echo 94, jackdaw 81, line 68, big 68, e3 50, markelov 70, markelov_rep 82
+10 e3             61.02 |   0.0 |   24 | 5 to 12 | drift 93, echo 93, jackdaw 82, line 69, big 59, stream 50, markelov 71, markelov_rep 83
+11 markelov       57.93 |   0.0 |   21 | 5 to 14 | drift 94, echo 91, jackdaw 87, line 79, big 74, stream 70, e3 71, markelov_rep 72, chain 70, syll 89
+12 markelov_rep   55.27 |   0.0 |   25 | 6 to 14 | echo 93, jackdaw 94, line 90, big 83, stream 82, e3 83, markelov 72, chain 56, syll 79
+13 chain          54.16 |   0.0 |   36 | 10 to 14 | line 94, markelov 70, markelov_rep 56, syll 80
+14 syll           50.49 |   0.0 |   58 | 12 to 15 | markelov 89, markelov_rep 79, chain 80
+15 shuffled       42.75 |   0.0 |   94 | 14 to 15 | 
+16 grille         32.65 |   0.0 |  100 | 16 to 16 | 
+   whole order of places 4 to 11 holds in 0.5% of redraws; the same eight programs fill 4 to 11 in 36%
+
+## lists: place | first in % | keeps exactly this place in % | 95% range of places | cannot be told from (under 95%)
+ 1 kestrel         1.00 |  99.3 |   99 | 1 to 1 | 
+ 2 drift           3.35 |   0.6 |   71 | 2 to 5 | big 83, echo 91, skribe 92, stream 92
+ 3 big             3.90 |   0.0 |   40 | 2 to 7 | drift 83, echo 73, skribe 72, stream 73, pen 83
+ 4 echo            5.37 |   0.0 |   16 | 2 to 9 | drift 91, big 73, skribe 54, stream 58, pen 71, e3 84
+ 5 skribe          5.52 |   0.0 |   17 | 2 to 9 | drift 92, big 72, echo 54, stream 59, pen 67, e3 85, chain 94
+ 6 stream          5.88 |   0.0 |   17 | 2 to 8 | drift 92, big 73, echo 58, skribe 59, pen 74, e3 88
+ 7 pen             6.96 |   0.0 |   30 | 3 to 9 | big 83, echo 71, skribe 67, stream 74, e3 71, chain 89
+ 8 e3              8.40 |   0.0 |   39 | 4 to 10 | echo 84, skribe 85, stream 88, pen 71, chain 74, jackdaw 92
+ 9 chain           8.98 |   0.0 |   44 | 6 to 11 | skribe 94, pen 89, e3 74, jackdaw 75, syll 94
+10 jackdaw        10.57 |   0.0 |   38 | 7 to 12 | e3 92, chain 75, syll 71, shuffled 77
+11 syll           10.81 |   0.0 |   33 | 9 to 14 | chain 94, jackdaw 71, shuffled 55, markelov 90, line 92
+12 shuffled       11.69 |   0.0 |   38 | 9 to 13 | jackdaw 77, syll 55, markelov 91, line 90
+13 markelov       13.00 |   0.0 |   49 | 11 to 14 | syll 90, shuffled 91, line 61
+14 line           13.63 |   0.0 |   51 | 11 to 15 | syll 92, shuffled 90, markelov 61, markelov_rep 92
+15 markelov_rep   14.71 |   0.0 |   91 | 14 to 15 | line 92
+16 grille         16.00 |   0.0 |  100 | 16 to 16 | 
+   whole order of places 4 to 11 holds in 1.5% of redraws; the same eight programs fill 4 to 11 in 23%
+
+## detective: place | first in % | keeps exactly this place in % | 95% range of places | cannot be told from (under 95%)
+ 1 kestrel        71.72 | 100.0 |  100 | 1 to 1 | 
+ 2 drift          84.29 |   0.0 |   86 | 2 to 3 | skribe 86
+ 3 skribe         87.08 |   0.0 |   82 | 2 to 4 | drift 86
+ 4 echo           91.45 |   0.0 |   71 | 3 to 8 | stream 79, big 80, jackdaw 81
+ 5 pen            95.22 |   0.0 |   52 | 5 to 10 | stream 56, big 60, jackdaw 66, e3 95, shuffled 95
+ 6 stream         95.65 |   0.0 |   49 | 4 to 8 | echo 79, pen 56, big 74, jackdaw 77
+ 7 big            95.94 |   0.0 |   43 | 4 to 8 | echo 80, pen 60, stream 74, jackdaw 71, e3 94
+ 8 jackdaw        96.51 |   0.0 |   42 | 4 to 9 | echo 81, pen 66, stream 77, big 71, e3 87
+ 9 e3             97.61 |   0.0 |   47 | 7 to 11 | pen 95, big 94, jackdaw 87, shuffled 65
+10 shuffled       98.02 |   0.0 |   59 | 8 to 11 | pen 95, e3 65
+11 chain          98.84 |   0.0 |   77 | 10 to 12 | syll 83
+12 syll           99.32 |   0.0 |   54 | 10 to 15 | chain 83, markelov 78, line 83, markelov_rep 90
+13 markelov       99.72 |   0.0 |   34 | 12 to 14 | syll 78, line 53
+14 line           99.80 |   0.0 |   31 | 12 to 15 | syll 83, markelov 53, markelov_rep 81
+15 markelov_rep   99.91 |   0.0 |   67 | 13 to 16 | syll 90, line 81, grille 77
+16 grille        100.00 |   0.0 |   90 | 15 to 16 | markelov_rep 77
+   whole order of places 4 to 11 holds in 18.8% of redraws; the same eight programs fill 4 to 11 in 78%
+list Markelov first place: {'big': 0.9, 'stream': 0.6, 'drift': 1.3, 'skribe': 4.3, 'kestrel': 92.4}
+list Quadrada first place: {'kestrel': 100.0}
+list Beyer first place: {'big': 1.9, 'echo': 2.9, 'drift': 3.5, 'skribe': 1.3, 'kestrel': 86.5, 'pen': 3.5}
+list SachekDenis first place: {'big': 4.8, 'stream': 7.0, 'drift': 4.5, 'chain': 0.8, 'shuffled': 12.7, 'e3': 4.4, 'kestrel': 65.8}
+list adourish first place: {'big': 2.7, 'echo': 5.2, 'drift': 31.9, 'skribe': 6.5, 'e3': 4.0, 'syll': 0.6, 'kestrel': 40.1, 'pen': 8.4}
+list lingengyuan first place: {'echo': 19.3, 'drift': 8.0, 'skribe': 7.8, 'e3': 0.6, 'kestrel': 56.6, 'pen': 7.6}
+lists, one copy of each number (.9999): Kestrel first in 99.0%, 95% range of its average place 1.0 to 3.1
+lists, one copy (.99): Kestrel first in 99.1%, 95% range of its average place 1.0 to 3.1
+lists, one copy (.95): Kestrel first in 99.2%, 95% range of its average place 1.2 to 3.2
+
+real	2m40.483s
+user	0m0.000s
+sys	0m0.030s

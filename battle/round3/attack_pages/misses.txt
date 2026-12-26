@@ -1,0 +1,52 @@
+tests in all: 263 Counter({'Quadrada': 80, 'Beyer': 52, 'Round one': 46, 'lingengyuan': 30, 'SachekDenis': 25, 'Markelov': 19, 'adourish': 11})
+tests missed by this rule: {'kestrel': 6, 'markelov': 30, 'markelov_rep': 30, 'big': 32, 'stream': 36, 'echo': 29, 'drift': 24, 'chain': 51, 'shuffled': 60, 'skribe': 15, 'e3': 30, 'syll': 51, 'pen': 28, 'jackdaw': 47, 'line': 55, 'line1': 60, 'line3': 49, 'line4': 48, 'line2_pub': 53, 'grille': 80, 'grille_pub': 92}
+
+KESTREL'S MISSES (mean miss in error widths, A1 A2 B1 B2) | real | who gets it right (within 2 in 3 of 4)
+Quadrada: Same first glyph as line n-1 / null               +3.7  +3.5  +2.2  +0.8 | real  +0.3  -0.3  +1.3  -1.3 | newcomers: none | others: skribe, pen
+Round one: near2_5                                          -2.0  -2.6  -3.8  -4.0 | real  +0.7  -0.7  +0.4  -0.4 | newcomers: line2_pub | others: skribe, jackdaw
+Round one: near6_20                                         -1.7  -2.1  -4.5  -5.6 | real  +0.1  -0.1  +1.0  -1.0 | newcomers: none | others: echo, e3, pen
+Round one: next_line                                        -2.1  -2.7  -4.8  -5.2 | real  +0.3  -0.3  +0.5  -0.5 | newcomers: none | others: pen
+SachekDenis: line chars sd                                  +2.6  +2.5  +2.4  +2.9 | real  +1.1  -1.1  -0.8  +0.8 | newcomers: line4, grille_pub | others: e3
+adourish: M10                                               -3.8  -3.1  -2.3  -3.2 | real  -0.4  +0.4  +0.9  -0.9 | newcomers: line, line1, line3, line4 | others: e3, pen
+
+rights among Kestrel's misses, against rights among all tests (%)
+line           1 of 6   all tests 54%
+line1          1 of 6   all tests 50%
+line3          1 of 6   all tests 58%
+line4          2 of 6   all tests 56%
+line2_pub      1 of 6   all tests 57%
+grille         0 of 6   all tests 37%
+grille_pub     1 of 6   all tests 38%
+markelov       0 of 6   all tests 60%
+markelov_rep   0 of 6   all tests 48%
+big            0 of 6   all tests 71%
+stream         0 of 6   all tests 71%
+echo           1 of 6   all tests 73%
+drift          0 of 6   all tests 75%
+chain          0 of 6   all tests 63%
+shuffled       0 of 6   all tests 58%
+skribe         2 of 6   all tests 81%
+e3             3 of 6   all tests 68%
+syll           0 of 6   all tests 61%
+pen            4 of 6   all tests 72%
+jackdaw        1 of 6   all tests 65%
+
+NEWCOMERS on Kestrel's misses
+Same first glyph as line n-1 / null          line  +4.0  +4.0  +2.1  +0.8 | line2_pub  +3.6  +3.5  +2.2  +0.6 | line3  +4.4  +4.1  +2.3  +0.8 | grille  +4.0  +3.7  +2.0  +0.8
+near2_5                                      line  +2.2  +2.9  +0.3  -2.3 | line2_pub  -0.1  -1.4  -1.8  -2.4 | line3  +0.7  -1.1  -2.2  -2.2 | grille  -1.6  -2.5  -4.0  -4.7
+near6_20                                     line  -2.0  -2.1  -3.5  -5.5 | line2_pub  -2.6  -2.1  -4.5  -5.8 | line3  -0.3  -1.0  -2.6  -3.9 | grille  -2.2  -2.1  -4.4  -5.4
+next_line                                    line  -1.1  -0.4  -3.3  -5.0 | line2_pub  -2.6  -2.6  -4.9  -5.5 | line3  +0.2  -0.9  -2.3  -3.2 | grille  -1.9  -2.4  -4.6  -5.0
+line chars sd                                line  +2.9  +3.1  +2.0  +2.9 | line2_pub  +3.3  +3.3  +2.3  +3.0 | line3  +2.1  +1.8  +1.8  +2.5 | grille  +4.2  +1.7  +1.7  +2.2
+M10                                          line  -1.1  -0.9  +0.8  -1.7 | line2_pub  -2.9  -2.6  -0.5  -1.7 | line3  -0.1  -0.7  +0.8  -0.9 | grille  -3.3  -2.5  -3.0  -4.1
+
+missed in both matches of style A only: [('Round one', 'above', [3.0, 3.3])]
+
+missed in both matches of style B only: [('Beyer', 'T2a last sign, para', [2.3, 2.3]), ('Beyer', 'T2b room left at line ends', [8.9, 7.2]), ('Beyer', 'T4c likeness falls with distance', [3.9, 3.9]), ('Beyer', 'T4c next line alike', [-2.4, -2.9]), ('Quadrada', 'Spearman correlation of neighbour word lengths', [-3.3, -2.3]), ('Quadrada', '[last line] ch- words, last line / other lines', [-2.5, -3.3]), ('lingengyuan', 'len_AC_lag1', [-2.8, -2.0])]
+
+DETECTIVE: gap fake minus real in spreads between chunks. features in all four: 2407 | same side in all four, smallest gap 0.3 or more: 6  | for the real other half the same count: 0 | newcomers: {'line': np.int64(85), 'line1': np.int64(92), 'line3': np.int64(60), 'line4': np.int64(92), 'line2_pub': np.int64(93), 'grille': np.int64(592), 'grille_pub': np.int64(694), 'markelov': np.int64(109), 'markelov_rep': np.int64(125), 'big': np.int64(48), 'stream': np.int64(42), 'echo': np.int64(27), 'drift': np.int64(21), 'chain': np.int64(60), 'shuffled': np.int64(76), 'skribe': np.int64(4), 'e3': np.int64(51), 'syll': np.int64(87), 'pen': np.int64(22), 'jackdaw': np.int64(32)}
+page sums ('words one sign from another',)                                  -0.8  -0.6  -0.5  -0.9 | real  -0.1  +0.1  +0.0  -0.0 | line  -0.2  -0.1  -0.4  -1.3 | line3  +0.4  +0.9  +1.3  +0.5 | grille  -2.1  -1.1  -2.3  -2.0
+triples (('o', 'e', 'y'),)                                                  +0.4  +0.5  +0.5  +0.4 | real  +0.0  +0.0  +0.0  +0.0 | line  +0.5  +0.4  +0.9  +0.6 | line3  +0.3  +0.3  +0.7  +0.5 | grille  +1.3  +1.7  +2.4  +2.0
+neighbors ('length goes with next length',)                                 -0.8  -0.3  -1.2  -0.6 | real  -0.2  +0.2  -0.7  +0.7 | line  -0.4  -0.1  -1.3  -0.7 | line3  -0.6  -0.3  -1.5  -0.4 | grille  -0.6  -0.4  -2.2  -1.1
+neighbors (('likeness, right below', 1),)                                   -1.1  -0.3  -0.4  -0.8 | real  -0.5  +0.5  +0.2  -0.2 | line  -2.5  -0.9  -1.7  -2.4 | line3  -1.5  -0.5  -0.4  -1.0 | grille  -2.4  -1.4  -1.1  -1.8
+pairs (('y', 'y'),)                                                         +0.4  +0.3  +0.3  +0.4 | real  +0.0  +0.0  +0.0  +0.0 | line  +0.6  +0.5  +0.4  +0.4 | line3  +0.0  +0.0  +0.0  +0.0 | grille  +0.0  +0.0  +0.0  +0.0
+triples (('y', 'y', '#'),)                                                  +0.4  +0.3  +0.3  +0.4 | real  +0.0  +0.0  +0.0  +0.0 | line  +0.4  +0.3  +0.3  +0.3 | line3  +0.0  +0.0  +0.0  +0.0 | grille  +0.0  +0.0  +0.0  +0.0

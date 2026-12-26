@@ -1,0 +1,28 @@
+style B pages: first half 36 words 9416 | second half 30 words 9298
+fit target, ours   {'M1': 1.9964, 'length': 4.6474, 'M8': 0.6823, 'M3': 0.2613, 'M6': 0.1225, 'M10': 0.061}
+fit target, author {'M1': 1.9964, 'length': 4.6474, 'M8': 0.6823, 'M3': 0.2613, 'M6': 0.1225, 'M10': 0.061}
+same words through our reader (rare signs renamed back): [True, True, True, True, True]
+second half, version 2, five texts: low to high, ours | author's file
+M1       2.1850  2.2136 |  2.1850  2.2136
+M2      -0.0052 -0.0005 | -0.0052 -0.0005
+M3       0.2438  0.2765 |  0.2438  0.2765
+M4      -0.2125 -0.0461 | -0.2125 -0.0461
+M5       0.7226  0.7344 |  0.7226  0.7344
+M6       0.1018  0.1511 |  0.1018  0.1511
+M7       0.0041  0.0119 |  0.0041  0.0119
+M8       0.6850  0.7036 |  0.6850  0.7036
+M9      -0.0380  0.0152 | -0.0380  0.0152
+M10      0.0401  0.0473 |  0.0401  0.0473
+length   4.6573  4.6940 |  4.6573  4.6940
+A1 {'our lines': 635, 'his lines': 635, 'gaps at drawings': 265, 'uncertain spaces': 267, 'our words': 4170, 'his words': 4173, 'start flag differs': 0, 'line differs': 7, 'words with a joined sign in braces': 72} pages with other line counts {}
+   fit target ours {'M1': 2.1649, 'length': 4.0022, 'M8': 0.7264, 'M3': 0.1259, 'M6': 0.1309, 'M10': 0.0655} his loader, gaps kept {'M1': 2.1671, 'length': 4.0314, 'M8': 0.7272, 'M3': 0.1305, 'M6': 0.1202, 'M10': 0.0631} | difference in his loss units 0.184
+   refit: reported loss 4.59, same setting with 20 new seeds 11.97 (spread 4.09); published setting 13.99 (3.18)
+A2 {'our lines': 590, 'his lines': 590, 'gaps at drawings': 232, 'uncertain spaces': 291, 'our words': 3850, 'his words': 3857, 'start flag differs': 0, 'line differs': 16, 'words with a joined sign in braces': 62} pages with other line counts {}
+   fit target ours {'M1': 2.0572, 'length': 4.0278, 'M8': 0.721, 'M3': 0.1333, 'M6': 0.1278, 'M10': 0.0683} his loader, gaps kept {'M1': 2.0653, 'length': 4.0563, 'M8': 0.7233, 'M3': 0.1494, 'M6': 0.1024, 'M10': 0.0645} | difference in his loss units 1.082
+   refit: reported loss 4.92, same setting with 20 new seeds 12.81 (spread 4.85); published setting 13.88 (4.32)
+B1 {'our lines': 503, 'his lines': 503, 'gaps at drawings': 0, 'uncertain spaces': 344, 'our words': 4894, 'his words': 4923, 'start flag differs': 0, 'line differs': 27, 'words with a joined sign in braces': 34} pages with other line counts {}
+   fit target ours {'M1': 1.9986, 'length': 4.7156, 'M8': 0.7062, 'M3': 0.232, 'M6': 0.0733, 'M10': 0.0596} his loader, gaps kept {'M1': 2.0137, 'length': 4.729, 'M8': 0.7111, 'M3': 0.2376, 'M6': 0.0718, 'M10': 0.0578} | difference in his loss units 0.079
+   refit: reported loss 6.07, same setting with 20 new seeds 8.74 (spread 1.23); published setting 6.60 (1.42)
+B2 {'our lines': 536, 'his lines': 536, 'gaps at drawings': 0, 'uncertain spaces': 427, 'our words': 5496, 'his words': 5509, 'start flag differs': 0, 'line differs': 13, 'words with a joined sign in braces': 37} pages with other line counts {}
+   fit target ours {'M1': 1.983, 'length': 4.7986, 'M8': 0.695, 'M3': 0.2732, 'M6': 0.1038, 'M10': 0.0475} his loader, gaps kept {'M1': 1.9905, 'length': 4.8105, 'M8': 0.6964, 'M3': 0.2697, 'M6': 0.1087, 'M10': 0.0478} | difference in his loss units 0.048
+   refit: reported loss 3.92, same setting with 20 new seeds 5.20 (spread 0.89); published setting 5.11 (0.79)

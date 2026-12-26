@@ -183,6 +183,12 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** some page in 0.5 to 6 of 100 clumpy books would do it; the exact line is not fixed; no sign of a new hand.
 - **Files:** [switch116](switch116)
 
+### A27. A top-scoring fake can be built by reusing page word lists
+- **Evidence:** Kestrel first on three boards of round three (88.7 on 34 tests). One learned page supplies 62% of its page's words, real pages 33%. A detective that looks for this is right 96.5% of the time (one checker's number).
+- **Use:** add this check to any contest of generators. Copying single lines or phrases does not catch it.
+- **Limits:** lead over the skribe on the 34 tests about 95%, not firmly settled. Places 4 to 11 are ties. Kestrel's files are not here.
+- **Files:** [battle/round3](battle/round3)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

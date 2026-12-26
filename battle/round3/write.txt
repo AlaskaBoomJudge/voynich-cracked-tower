@@ -1,0 +1,28 @@
+line2 A1 40 pcho chd chor chdr chd ytcheoraiin / o qotchy okaiin or qokchy ar / yqokchy o kol koo o chaiin kchy
+line2 A2 40 fchor {ck}chol dan dan chody dan cthoshol oky chky / qokchy dain dair cphodol chy kshdal chk dk / ydaiin tchy oky daiin chos qoekor chor octhody
+line2 B1 40 tychety qotedy qotcheo pchdaiin cheedy qotaiin oeedy dolor okeeey sheo / dcheal char aix rchedy qoky fcheo chcheo cheedy qotaiin tolkol ol daiin qoteey ol / qo ky otealy tey cheedy otedy cheqdy qol ol cheqdy cheeody ol olkechdam
+line2 B2 40 pshedy qopkain kedar ar okedar opteea rsheetey qokeey oflkedy otshedy qokoey / lkal psholy okcheey qokaiin chedy qotar shor chtshedy qokor chckhey chey qok dchey l / otshy olkedy qokeedar cheeky otedy qokedy qota shdy lpchdy qotain saiin air tar shdam
+line1 A1 40 shaior ch pcheokchokol pcheokchokol cthekodosshol chkaiin / chkaiin qokcheeeod s ytaiin ory pcheokchokol / d chotar ykshon ytaiin chotaiiiin ches y
+line1 A2 40 pdair shokchoko dair qoky qokotchochan okeeesaiin cho chor daiin / kchkches g choky chokol oaiin qokchod podairol chor / kchkches g qoky qoeoley shodaly totar in chokchokokey
+line1 B1 40 fy qokar y paiin okar ochckhy qokar ol qor checkhy / y qokar yshesy qeey shcphedy qotl qokar ol chey qokam fshdsar aiin sheey qokar / dol qokar y okaiin shcphedd qotl otedaiin aiin cheq qokam oteckhy l ldy
+line1 B2 40 shedy taiin taiin shedy okaiin shedy taiin or or chechey cheos / dshedy qokaiin okaiin oin shedy chey qokaiin oin chedy shaiin olalkedy qol qol shedy / qopor shedy ol okaiin shedy oin chedy chokar cheos aiin okolkeody key qol keeam
+line3 A1 40 fchy s fchor daiin opl dam / ochy {c'ha} chol dcholchy qokol dcholchy / cthaiiin ycthody otaiiol dol dcholchy qoaiin tshor
+line3 A2 40 choro os saiin ckheody qokeey dain oky iiin cthody / daiin cthl l ctheor cheor cheor cheey keey / l sholshy l chkchy key ckhol daiiny key
+line3 B1 40 pshedol teos okair shedy qokchedy qopey shedy qokeey okaiin shky / ysheey lchalshy chedy l okcheody lkchdy okchedy lor or ar aiiin cthy okedy lchetam / ssheedy olteol cheeey okshey qokalchey cpheor chl al chcthy chol okey qoksheey chedal
+line3 B2 40 pchee chol qokey shedy qoteey ltaiin pchl par otedain okeodalkey ykeey / dchol cheety qo teedy sheedy okedy l chey shd l chedy okeodalkey lkedy otaiin / taiin cheokedy qokeey lkal @206; r ain chedy lkey cheal lcheey cheedy oky shedam
+line4 A1 40 pcho dsheo pdaiin d aiin cthy / tchey qokey y ch yky chol / chear daiin chor chy qodaim eor choal
+line4 A2 40 dy pd d or choraiin chol ol chol daiin / chor lor ar otey cheo{ikh}y kchol s chorain / chor cpheodar daiin lodan d cheos ety or
+line4 B1 40 qoteey okey ol kaiin cheody okeey qoteed pal l cheey / doeey kaiii loeey lokey qoiin oteeey qopchedy qoteeed qotal okees okair qopchedy qoteeedy olfshaiin / shedy okdy chdar aiin saiin qoiil kar ain chkl shetaiin yteey qotaiin ykeedaiin
+line4 B2 40 pchee lchey opeedy qokedyr air otol lty ly pl pl lcheeoda / qotey d lchey l chey okey oair air ety okeshshy qokaiin cheeo ar le / kar cheedy eey qotedy olaiiin okar ety lkedlkeey pshedey qckhedy qoteedy ytey shckhedey qokedam
+line2_pub A1 40 pshoty daldy dy chol fdaiin qokol / chy eoiin cphal aiin cthar choko / chocphy locphy ckhol ytody tsholdaiin cthy ol
+line2_pub A2 40 fchor chtoldy qokchy y om otchy chokshol okaiiin sheam / ykor ar cthey ychey s yky ksho am / chshol chokoldy s or qoeolchy dain g pydaiin
+line2_pub B1 40 okar chedy olor qokedy fchedypaiin qotshedy qokey fchedypchiin aiin chdal / sheopy qokal yog saiin chdy daiin oloiin oloiin shedy fshoiin olpchedy qokalcheedy dam taiin / chedy qoddy okal cpheesy otaiin chkaiin ol chol okairay okaiin oky pchedy chedam
+line2_pub B2 40 pshedy qokain opaiiral okey keshy pkeeo rsheetey qokeey oflkedy otshedy qokoey / lkal psholy okcheey qokaiin chedy shekaiin chear okaiin dain sheeool okan ycheo al choam / slkeey ral chokedy okey lkedy qotchedy chol kchedy qotar saiin tary qoeey kshey sheey
+grille A1 40 dool deeeshr chcholy dokaiiin otoeiin chaaiy / deoshiin deoshiin chechr qoal shin oeeiin / chteor okaol dchair aool cthoshy qoaeey dtey
+grille A2 40 shchr aaiin oko shar chaolail ctheeshy do shchay aol / oto okoeeal dory qott otoy qokk qotaeeay cthoay / cther okkr cthotr chol deeol deeol oshol deedy
+grille B1 40 okeey oteoaeedy oteoy ein sheel shay shay eeolin chl otem / poker aol okey ain shain shsholr chal ashol oeaieeiin ot otteein qoksheein aiiady dees / shshody okaishy eein okeo okeo okail qkail eey eey okam chtdy qokeaeer dakdy
+grille B2 40 okekdy chaiey chker shkel otochr oteshl ocholin shaeeshy qoketm okar qotoshr / ody qotaool ootaool otedy sheeey qokee shos char chady qooal qoteey qotay qoeeashin okeeal / okady qoteeaie qoteeaie sheechoy chas ar okedy qokaaish aeedy qokeer otay doiin chee chaeeoin
+grille_pub A1 40 dky qoain qokety qokoy dky qoom / qokeaain otteey qoain dkin oon chkolin / al dl shey qoaeein dor chory dkin
+grille_pub A2 40 dky qoain qokety qokoy dky qool chein chaiy chon / okkr oon chkolin chaal okeol dkin oteey chon / shky dky oel chkeiin oktr cho okeey r
+grille_pub B1 40 qoors okashol oaiis qoors qoteeal sas ste okeey qoeaikol qoain / stal doy qotts shkn shedy seekdy qotkey chtol dory qokel qoors ok ste tte / pkdey qool okshs ches aeedy qoky qoady qokorolar shchs qokoaady oaiier shaiiolay chchl
+grille_pub B2 40 qoors okashol oaiis qoors qoteeal sas ste okeey qoeaikol qoain qokeoy / qoktl ste chchl dtedy qoes qoaies okts aaiitdy qotkey chtol dory qokel qoors ok / pte sheais ch oh okshs ches aaiin sheain sas qoktkaiy chashr shaiiolay qotedy qokel

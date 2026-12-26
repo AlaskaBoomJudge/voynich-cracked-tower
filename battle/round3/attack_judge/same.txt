@@ -1,0 +1,64 @@
+ruler A1 219 old tests, changed 0 []
+ruler A2 219 old tests, changed 0 []
+ruler B1 220 old tests, changed 0 []
+ruler B2 220 old tests, changed 0 []
+('markelov', 'A1') texts 40 40 with any different number: 10 
+('markelov', 'A2') texts 40 40 with any different number: 40 
+('markelov', 'B1') texts 40 40 with any different number: 40 
+('markelov', 'B2') texts 40 40 with any different number: 40 
+('markelov_rep', 'A1') texts 40 40 with any different number: 40 
+('markelov_rep', 'A2') texts 40 40 with any different number: 37 
+('markelov_rep', 'B1') texts 40 40 with any different number: 35 
+('markelov_rep', 'B2') texts 40 40 with any different number: 40 
+('big', 'A1') texts 40 40 with any different number: 40 
+('big', 'A2') texts 40 40 with any different number: 40 
+('big', 'B1') texts 40 40 with any different number: 40 
+('big', 'B2') texts 40 40 with any different number: 40 
+('stream', 'A1') texts 40 40 with any different number: 40 
+('stream', 'A2') texts 40 40 with any different number: 39 
+('stream', 'B1') texts 40 40 with any different number: 37 
+('stream', 'B2') texts 40 40 with any different number: 40 
+('echo', 'A1') texts 40 40 with any different number: 32 
+('echo', 'A2') texts 40 40 with any different number: 35 
+('echo', 'B1') texts 40 40 with any different number: 35 
+('echo', 'B2') texts 40 40 with any different number: 34 
+('drift', 'A1') texts 40 40 with any different number: 40 
+('drift', 'A2') texts 40 40 with any different number: 40 
+('drift', 'B1') texts 40 40 with any different number: 40 
+('drift', 'B2') texts 40 40 with any different number: 40 
+('chain', 'A1') texts 40 40 with any different number: 40 
+('chain', 'A2') texts 40 40 with any different number: 35 
+('chain', 'B1') texts 40 40 with any different number: 37 
+('chain', 'B2') texts 40 40 with any different number: 40 
+('shuffled', 'A1') texts 40 40 with any different number: 34 
+('shuffled', 'A2') texts 40 40 with any different number: 38 
+('shuffled', 'B1') texts 40 40 with any different number: 40 
+('shuffled', 'B2') texts 40 40 with any different number: 35 
+('skribe', 'A1') texts 40 40 with any different number: 40 
+('skribe', 'A2') texts 40 40 with any different number: 40 
+('skribe', 'B1') texts 40 40 with any different number: 40 
+('skribe', 'B2') texts 40 40 with any different number: 37 
+('e3', 'A1') texts 40 40 with any different number: 40 
+('e3', 'A2') texts 40 40 with any different number: 35 
+('e3', 'B1') texts 40 40 with any different number: 32 
+('e3', 'B2') texts 40 40 with any different number: 40 
+('syll', 'A1') texts 40 40 with any different number: 39 
+('syll', 'A2') texts 40 40 with any different number: 38 
+('syll', 'B1') texts 40 40 with any different number: 40 
+('syll', 'B2') texts 40 40 with any different number: 39 
+not in round three: ('skribe_refit', 'A1')
+not in round three: ('skribe_noslot', 'A1')
+not in round three: ('e3_pub', 'A1')
+not in round three: ('syll_pub', 'A1')
+not in round three: ('markelov_all', 'A1')
+not in round three: ('big_one', 'A1')
+not in round three: ('chain_one', 'A1')
+not in round three: ('copier', 'A1')
+not in round three: ('thief', 'A1')
+not in round three: ('snip', 'A1')
+not in round three: ('smudge', 'A1')
+('REAL', 'A1') texts 1 1 with any different number: 0 
+sheet redraw keys 198 288
+redraw texts that differ: {'markelov': 47, 'markelov_rep': 48, 'big': 48, 'stream': 48, 'echo': 51, 'drift': 54, 'chain': 50, 'shuffled': 51, 'skribe': 50, 'e3': 51, 'syll': 53}
+zero points of redraws same: False
+detective: old rows copied unchanged: True real rows [True, True, True, True]

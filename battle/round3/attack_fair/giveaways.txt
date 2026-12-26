@@ -1,0 +1,71 @@
+a top-line words (not first) that START with p or f %
+b top-line words with p or f anywhere %
+c line starts with y, d or s put before q, ch-words' own y/d/s or a tall sign %
+d words holding a sign pair never seen in the known text %
+e words one sign off from one of the ten before %
+f ending aiin %
+g other word ending in n, not after i %
+h words starting with k or t %
+i vowel strings oo, aa, ao, ay, oy, oe, eeee, aiiii %
+j words with lk or lch, lsh %
+
+ A1
+real judged pages                                 2.7    16.8     0.8     0.8    32.4    12.1     0.9     8.5     2.5     0.8
+real other half (known = judged)                  2.0    21.1     2.4     2.1    30.3    11.8     0.7     7.8     3.4     0.9
+line                                             15.9    24.3     8.9     5.0    31.3    10.0     0.9     8.6     4.0     0.8
+line1                                            15.8    24.3    10.2     5.2    31.7     9.8     0.9     6.8     4.7     0.7
+line3                                            15.9    21.6     2.7     1.3    35.7    10.7     0.5     8.7     2.8     0.6
+line4                                            15.3    21.4     2.4     1.4    33.8     9.2     0.6     9.2     4.4     0.6
+line2_pub                                        17.3    26.3     8.8     4.0    25.3    10.7     0.9     8.4     3.8     0.8
+grille                                            0.4     0.4     0.3    27.7    15.7     2.2     1.5     1.7    25.6     0.8
+grille_pub                                        0.5     0.5     0.7    30.8    15.9     1.0    11.6     0.5    20.6     0.4
+kestrel                                           1.9    20.8     2.6     1.3    25.5    11.3     0.8     7.8     4.3     0.8
+
+ A2
+real judged pages                                 2.0    21.1     2.4     2.1    30.3    11.8     0.7     7.8     3.4     0.9
+real other half (known = judged)                  2.7    16.8     0.8     0.8    32.4    12.1     0.9     8.5     2.5     0.8
+line                                             13.4    19.3     4.7     4.5    30.8    10.7     1.1     8.6     3.1     0.8
+line1                                            12.3    18.3     5.6     4.9    33.7    10.0     1.2     8.2     4.1     0.7
+line3                                            12.7    16.5     1.1     1.2    38.7    10.4     0.6    10.1     1.7     0.7
+line4                                            12.5    16.4     1.5     1.3    37.0     8.4     0.8    10.8     2.8     1.1
+line2_pub                                        14.4    20.5     5.1     3.4    26.9    11.4     1.1     9.1     3.1     0.8
+grille                                            0.5     0.5     0.8    28.8    22.7     1.2     2.4     2.5    22.2     0.6
+grille_pub                                        0.4     0.4     0.7    36.3    16.0     1.0    11.5     0.4    20.5     0.4
+kestrel                                           2.8    16.5     0.9     1.2    27.3    11.7     1.1     8.6     3.4     1.0
+
+ B1
+real judged pages                                 2.8    15.7     0.2     1.0    22.7    11.0     0.2     5.9     3.3     9.7
+real other half (known = judged)                  2.7    16.1     1.9     1.3    25.3    12.8     0.3     5.5     2.9     7.3
+line                                             11.0    20.3    12.1     6.3    24.7    10.1     0.6     7.7     4.7     4.6
+line1                                            11.0    20.7    13.5     6.7    20.3    10.3     0.7     5.6     5.8     5.1
+line3                                             8.3    15.6     0.3     1.3    29.4    13.3     0.4     6.1     3.0     5.7
+line4                                             9.4    16.3     0.2     1.4    24.2    11.3     0.7     7.7     5.4     4.9
+line2_pub                                        12.7    22.0    12.4     5.2    20.2    11.8     0.6     6.5     3.9     5.5
+grille                                            1.9     1.9     0.5    21.0    14.3     1.6     0.8     2.3    24.8     0.7
+grille_pub                                        0.3     0.3     0.2    24.4    16.6     0.2     9.6     0.6    24.9     0.2
+kestrel                                           2.8    16.1     1.9     1.3    21.2    12.6     0.3     5.5     3.6     7.1
+
+ B2
+real judged pages                                 2.7    16.1     1.9     1.3    25.3    12.8     0.3     5.5     2.9     7.3
+real other half (known = judged)                  2.8    15.7     0.2     1.0    22.7    11.0     0.2     5.9     3.3     9.7
+line                                             12.9    21.5    14.7     5.9    17.8    10.2     0.4     7.1     4.3     7.3
+line1                                            11.8    20.8    14.8     5.5    18.2     9.5     0.3     6.0     4.6     7.1
+line3                                             9.0    15.4     0.0     2.1    26.2    12.1     0.2     6.1     3.5     8.1
+line4                                             9.7    15.3     0.2     2.3    21.9    10.9     0.4     7.3     5.2     7.2
+line2_pub                                        13.3    22.0    14.6     5.9    18.1    10.6     0.4     6.9     4.2     7.4
+grille                                            0.9     0.9     0.6    25.0    12.2     1.3     0.4     0.9    28.6     0.6
+grille_pub                                        0.3     0.3     0.4    29.9    16.4     0.2     9.7     0.6    24.9     0.2
+kestrel                                           2.7    14.6     0.7     0.9    18.8    11.1     0.2     5.9     3.7     9.8
+
+ line maker v2 as its author runs it, second half of style B
+real                                              2.8    16.2     0.4     1.1    28.0     9.9     0.2     5.3     1.7     8.6
+made, his setting                                14.0    23.8    13.3     4.9    19.9     9.1     0.3     7.1     3.4     6.3
+made, no built words (p_chain 0)                 14.1    24.2    14.1     4.8    19.7     9.7     0.3     6.7     3.4     6.5
+made, no changed copies (p_above, p_recent 0)    13.2    22.7    14.4     3.3    16.8     9.9     0.2     7.0     2.7     6.5
+made, no split words                             13.7    23.2    14.3     4.7    20.1     9.8     0.4     6.7     3.4     6.4
+made, all three off                              13.4    23.0    13.2     3.3    16.4    10.5     0.2     6.5     2.7     6.8
+
+ grille as its author runs it, whole book
+real (known = every other line)                   0.0     0.0     0.8     0.3    26.2    10.1     0.3     6.0     3.0     5.6
+made, unedited program                            0.0     0.0     0.9    11.9    15.3     0.5    11.5     0.3    23.1     0.2
+running words of the unedited grille that are words anywhere in the book: 41%; its ten commonest: [[('ch', 1172), ('oen', 804), ('chon', 671), ('ol', 592), ('solr', 478), ('deaiey', 416), ('oeeedy', 375), ('ar', 347), ('okkol', 346), ('sair', 341)], [('oktshy', 813), ('okeoll', 764), ('qoteoin', 746), ('ch', 635), ('r', 591), ('otel', 473), ('oeoy', 440), ('s', 394), ('don', 386), ('sh', 381)]] book: [('daiin', 849), ('ol', 563), ('aiin', 509), ('chedy', 508), ('shedy', 435), ('ar', 406), ('chol', 398), ('or', 393), ('s', 354), ('chey', 354)]

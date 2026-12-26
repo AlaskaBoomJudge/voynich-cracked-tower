@@ -1,0 +1,226 @@
+{
+ "B2.big.2": {
+  "author": {
+   "p_chain": 0.453,
+   "p_reuse": 0.013,
+   "p_above": 0.146,
+   "p_recent": 0.077,
+   "p_change": 0.416,
+   "p_split": 0.09,
+   "gamma": 1.44,
+   "k": 4
+  },
+  "author_loss": 8.969182246444076,
+  "author_true": 10.597317706720627,
+  "careful": {
+   "p_chain": 0.362,
+   "p_reuse": 0.001,
+   "p_above": 0.146,
+   "p_recent": 0.103,
+   "p_change": 0.416,
+   "p_split": 0.09,
+   "gamma": 1.44,
+   "k": 4
+  },
+  "careful_true": 9.949769378164671,
+  "words": 18265,
+  "pages": 72,
+  "seconds": 3717
+ },
+ "B1.big.2": {
+  "author": {
+   "p_chain": 0.351,
+   "p_reuse": 0.0,
+   "p_above": 0.136,
+   "p_recent": 0.076,
+   "p_change": 0.355,
+   "p_split": 0.016,
+   "gamma": 1.96,
+   "k": 4
+  },
+  "author_loss": 7.406082402510278,
+  "author_true": 8.830331335334199,
+  "careful": {
+   "p_chain": 0.032,
+   "p_reuse": 0.0,
+   "p_above": 0.118,
+   "p_recent": 0.076,
+   "p_change": 0.438,
+   "p_split": 0.016,
+   "gamma": 1.96,
+   "k": 4
+  },
+  "careful_true": 8.173011015194565,
+  "words": 17218,
+  "pages": 71,
+  "seconds": 3975
+ },
+ "A1.big.2": {
+  "author": {
+   "p_chain": 0.058,
+   "p_reuse": 0.01,
+   "p_above": 0.136,
+   "p_recent": 0.076,
+   "p_change": 0.502,
+   "p_split": 0.054,
+   "gamma": 1.634,
+   "k": 4
+  },
+  "author_loss": 7.154632689966208,
+  "author_true": 10.856333782660633,
+  "careful": {
+   "p_chain": 0.058,
+   "p_reuse": 0.01,
+   "p_above": 0.136,
+   "p_recent": 0.076,
+   "p_change": 0.502,
+   "p_split": 0.054,
+   "gamma": 1.634,
+   "k": 4
+  },
+  "careful_true": 10.856333782660633,
+  "words": 7480,
+  "pages": 68,
+  "seconds": 1242
+ },
+ "A2.big.2": {
+  "author": {
+   "p_chain": 0.75,
+   "p_reuse": 0.0,
+   "p_above": 0.002,
+   "p_recent": 0.117,
+   "p_change": 0.804,
+   "p_split": 0.104,
+   "gamma": 2.116,
+   "k": 2
+  },
+  "author_loss": 6.68389201686691,
+  "author_true": 13.359805578676099,
+  "careful": {
+   "p_chain": 0.659,
+   "p_reuse": 0.0,
+   "p_above": 0.002,
+   "p_recent": 0.143,
+   "p_change": 0.904,
+   "p_split": 0.104,
+   "gamma": 2.116,
+   "k": 2
+  },
+  "careful_true": 12.395748069697008,
+  "words": 6949,
+  "pages": 64,
+  "seconds": 929
+ },
+ "B2.small.2": {
+  "author": {
+   "p_chain": 0.223,
+   "p_reuse": 0.0,
+   "p_above": 0.007,
+   "p_recent": 0.062,
+   "p_change": 0.939,
+   "p_split": 0.028,
+   "gamma": 2.001,
+   "k": 4
+  },
+  "author_loss": 3.9164329926022585,
+  "author_true": 5.541302008021207,
+  "careful": {
+   "p_chain": 0.129,
+   "p_reuse": 0.0,
+   "p_above": 0.0,
+   "p_recent": 0.062,
+   "p_change": 0.939,
+   "p_split": 0.028,
+   "gamma": 1.956,
+   "k": 4
+  },
+  "careful_true": 4.804047022671331,
+  "words": 5496,
+  "pages": 11,
+  "seconds": 807
+ },
+ "B1.small.2": {
+  "author": {
+   "p_chain": 0.75,
+   "p_reuse": 0.0,
+   "p_above": 0.046,
+   "p_recent": 0.107,
+   "p_change": 0.79,
+   "p_split": 0.142,
+   "gamma": 2.38,
+   "k": 2
+  },
+  "author_loss": 6.068256106201205,
+  "author_true": 9.319717864826114,
+  "careful": {
+   "p_chain": 0.736,
+   "p_reuse": 0.002,
+   "p_above": 0.002,
+   "p_recent": 0.117,
+   "p_change": 0.79,
+   "p_split": 0.142,
+   "gamma": 2.72,
+   "k": 2
+  },
+  "careful_true": 7.340603553213953,
+  "words": 4894,
+  "pages": 11,
+  "seconds": 434
+ },
+ "A1.small.2": {
+  "author": {
+   "p_chain": 0.95,
+   "p_reuse": 0.002,
+   "p_above": 0.037,
+   "p_recent": 0.117,
+   "p_change": 0.795,
+   "p_split": 0.124,
+   "gamma": 2.288,
+   "k": 2
+  },
+  "author_loss": 4.594342180503638,
+  "author_true": 12.50567088149323,
+  "careful": {
+   "p_chain": 0.343,
+   "p_reuse": 0.002,
+   "p_above": 0.064,
+   "p_recent": 0.132,
+   "p_change": 0.375,
+   "p_split": 0.073,
+   "gamma": 2.646,
+   "k": 2
+  },
+  "careful_true": 10.001811163052128,
+  "words": 4170,
+  "pages": 49,
+  "seconds": 362
+ },
+ "A2.small.2": {
+  "author": {
+   "p_chain": 0.343,
+   "p_reuse": 0.0,
+   "p_above": 0.064,
+   "p_recent": 0.132,
+   "p_change": 0.546,
+   "p_split": 0.073,
+   "gamma": 2.66,
+   "k": 2
+  },
+  "author_loss": 4.91740396702335,
+  "author_true": 11.449181669441902,
+  "careful": {
+   "p_chain": 0.27,
+   "p_reuse": 0.002,
+   "p_above": 0.064,
+   "p_recent": 0.132,
+   "p_change": 0.551,
+   "p_split": 0.073,
+   "gamma": 2.66,
+   "k": 2
+  },
+  "careful_true": 8.94814006904931,
+  "words": 3850,
+  "pages": 46,
+  "seconds": 333
+ }
+}

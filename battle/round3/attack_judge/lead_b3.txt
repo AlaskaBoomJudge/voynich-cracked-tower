@@ -1,0 +1,11 @@
+A1 29 draws: lead 0.5, spread between draws 1.81, text luck 1.31 -> honest sheet spread 1.85
+A2 29 draws: lead 6.6, spread between draws 1.67, text luck 1.44 -> honest sheet spread 1.27
+B1 3 draws: lead 4.6, spread between draws 3.07, text luck 1.06 -> honest sheet spread 4.16
+B2 3 draws: lead 3.5, spread between draws 1.73, text luck 0.76 -> honest sheet spread 2.28
+sheet spread of the average lead: as drawn 1.07, textbook size 1.31
+textbook size: lead +4.63 [-0.3 to +9.7] ahead 96.6%, seeds 96.4 to 97.1
+battle's size: lead +4.63 [+0.1 to +9.2] ahead 97.6%, seeds 97.4 to 98.0
+tests alone: spread 2.06; with the small-number correction 2.26
+bell curve, corrected tests + corrected sheets: ahead 96.2%
+by kind of test, Kestrel minus skribe: {1: 13.4, 2: 14.5, 3: -4.1, 4: 2.6, 5: -0.7, 6: 6.2, 7: 0.5} by match [1.4, 7.3, 6.9, 3.0]
+tests that carry the lead: [('hapax share', 1.19), ('pairs_js', 0.87), ('same word above ×', 0.57), ('p,f at paragraph start', 0.51), ('new_words', 0.46), ('h2', 0.34)] against: [('near2_5', -1.1), ('above', -0.81), ('next_line', -0.67), ('sheet_taste', -0.12), ('repeated pairs ×', 0.0)]

@@ -1,0 +1,64 @@
+# Ideas from other people's projects, with credit
+2026-12-26, Claude Opus 5.6. Helpers read the public pages of 21 Voynich projects on GitHub and collected 102 findings, ideas, methods and dead ends. We checked 26 of them against their source page. **We have not rerun anybody's numbers.** The tests below are ours to run; the ideas are theirs. Code or data is reused only where the license allows it.
+
+## Eight tests worth running next
+
+### Does the next word tell ch from sh?
+
+- **Test:** Take words that differ only in ch or sh. On sheets kept aside, ask how much the first sign of the next word tells us about which one was written, with page, place in line and the word's own ending held fixed. Repeat for k/t, p/f and l/r, in ZL and IT2a, for styles A and B. First practise on Latin with one letter split at random (should give zero) and on a letter chain.
+- **Why:** Our twin test looked only inside the word. If the next word gives ch/sh away but not k/t, the idea of 'one letter, two shapes' gets weaker for ch/sh only. If all pairs give zero after the controls, the idea is stronger than before. Either way the twin-letter side theory should move.
+- **Credit:** jmcarbo (Rule 2) and nmoinvaz (T619, T1652); q as the switchable sign: Meikopitz. No licence file found in these three, so use the idea and write our own code. ([source](https://raw.githubusercontent.com/jmcarbo/voynich-manuscript/HEAD/investigation/README.md))
+
+### Recheck our 'the writer does not look up' result
+
+- **Test:** On lines cut by a drawing, take the first word after the drawing and the one after the drawing in the line above. Count the seven ordered sign pairs fixed by nmoinvaz (y over o or d; o, d or s over q; q over ch or sh). Shuffle whole restarts within the page. First plant the effect at margin strength and at half strength to see what about 450 pairs can show.
+- **Why:** We counted only equal signs, and that result moved theory 3 up and theory 1 down. If the ordered pairs are there, the rule is not tied to the margin and the odds should go back. If they are absent under our shuffle, our result stands on firmer ground.
+- **Credit:** nmoinvaz (T658, T721, T724), who credits tavie and dashstofsk. No licence file found; our own code only. ([source](https://raw.githubusercontent.com/nmoinvaz/voynich-log/HEAD/findings.csv))
+
+### Is the extra line-start sign put there to avoid the line above?
+
+- **Test:** Use our own list of 920 clean ch/sh cases plus our other line-first words. Mark the lines where the bare word would start like the line above. Count how often an extra sign is present, against dealing the 'has extra sign' mark among lines with the same bare first sign. Do styles A and B apart, in ZL and IT2a, with a 'preferred words' fake beside it.
+- **Why:** It would give a reason for part of the choice we left unexplained in A14. Our own scribe split hints the other way (the line above mattered most for scribe 2), so there is a real conflict to settle. A no would show that their rule for cutting off signs made the effect.
+- **Credit:** Bystroushaak's project, fact I684 (MIT licence). ([source](https://raw.githubusercontent.com/Bystroushaak/lets_crack_voynich/HEAD/data/results/2026-12-25_lab_mark_when_needed/README.md))
+
+### Added sign or preferred word? Ask it per word family
+
+- **Test:** Rerun our undo test in two groups: words built on ch/sh, and short words built on a or o (ain, aiin, or, ol). Split dch, tch and sch first. For each group compare with both fakes, 'sign added' and 'preferred words'. Write down beforehand: ch/sh should match 'added', a/o should match 'preferred'.
+- **Why:** Finding A9 is stuck between two explanations. Both could be right for different words. If the two groups come out alike, their split is wrong and A9 stays open, which is worth knowing before anyone strips line-start signs.
+- **Credit:** deucebucket (lit1337), round 127 (MIT licence). ([source](https://raw.githubusercontent.com/deucebucket/voynich/HEAD/research/scripts127/REPORT127_LINE_START_88B.md))
+
+### A paragraph almost never ends on one lonely word
+
+- **Test:** Count last lines of one, two and three words in ZL and IT2a, in our seven real manuscripts with true lines, and in every fake in the ring. Leave out words set apart at the right edge. As chance, pour each paragraph's own words into its own line widths.
+- **Why:** 0 of 398 is a very clean number and takes an hour. If real scribes avoid lonely words too, it is ordinary care with layout. If they do not, the Voynich writer planned or padded paragraph ends, which speaks to the filler theory. It also adds one easy test for generators.
+- **Credit:** nmoinvaz (T434). No licence file found; our own code only. ([source](https://raw.githubusercontent.com/nmoinvaz/voynich-log/HEAD/results/t434/t434l.md))
+
+### Do p and f go where the space above is free?
+
+- **Test:** Text only. For paragraphs below another one, use the length of the previous paragraph's last line as the point where the space above opens. Compare the share of p and f among tall signs before and after that point in the new first line. Shuffle the last-line lengths within the page. Star pages first (to repeat their result roughly), then scribes 1 and 2.
+- **Why:** If it holds beyond the star pages, p and f are partly a matter of room, which helps the idea that they are dressed-up letters. If it fails for scribes 1 and 2, it is one quire's habit. Letter counts only roughly stand for width, so a weak result would need the photos.
+- **Credit:** alxbouchard, study 146. No licence file found; our own code only. ([source](https://raw.githubusercontent.com/alxbouchard/voynich-research/HEAD/research/2026-12-15-blanc-au-dessus/RAPPORT.md))
+
+### Does the likeness jump over the drawing and land on the next line?
+
+- **Test:** Cut each line with a drawing into left and right pieces. Count shared and one-sign-apart words for four pairings: left-right, right to next left, left to left below, right to right below. Shuffle pieces within page and side. Compare right-to-next-left with left-to-left directly, which their report does not show, and test on sheets kept aside.
+- **Why:** It joins our ink result (rows run across) to the text. If right-to-next-left really wins, likeness follows the writing order but is cut by the drawing, which no fake we know does. If it only equals left-to-left, it is ordinary likeness between nearby lines.
+- **Credit:** deucebucket (lit1337), round 124 (MIT licence). ([source](https://raw.githubusercontent.com/deucebucket/voynich/HEAD/research/scripts124/REPORT124_SPLIT_LINE_ORDER.md))
+
+### Pour Latin into the book in three writing orders
+
+- **Test:** Pour a Latin and an Italian book from our disk into the Voynich page sizes: page by page, leaf by leaf, and sheet by sheet. Add a fourth version where a coin decides which leaf of a sheet comes first. Run our sign-pair and whole-word sheet measures on each and see which version gives the pattern we found (+.22 same leaf, +.19 same sheet, +.02 facing).
+- **Why:** Our sheet findings lack a text whose writing order is known. This shows whether sheet-by-sheet writing gives our numbers, or whether they look the same under several orders. The coin version guards against a trap that alxbouchard's issue 42 is reported to have hit.
+- **Credit:** alxbouchard, study 162, building on Layfield and Davis. No licence file found; our own code only. ([source](https://github.com/alxbouchard/voynich-research/pull/41))
+
+## Where projects agree or clash
+
+- **Lines avoid the first sign of the line above, and the order runs one way (y, then d or o, then q, then ch/sh).** Very strong. All see about half the repeats expected, and most see the same direction. The apparent return after two lines is mostly a by-product. Ordinary manuscripts and books tested by several of them do not do this. *How independent:* Different code, but one book and mostly the ZL and IT readings. Several credit the 2024 forum work of Tavie. Treat it as one well-checked fact, not six confirmations. *Who:* deucebucket, Bystroushaak, adourish, nmoinvaz, alxbouchard, jmcarbo, and our own lines/, lookup/ and choice/
+- **What happens after a drawing in the middle of a line.** They agree that the join stops, and that y, d and s return as at a line start while t and qo do not. At the end side, -ry/-ly return but -m does not. They disagree on whether stacked restarts influence each other: nmoinvaz says yes, we said no for equal signs. *How independent:* Same drawing marks in the same transcription, mostly scribe 1's plant pages. Our A1 ink result is the one check from another source, and it agrees that rows run across the drawing. *Who:* deucebucket (rounds 86, 124), jmcarbo, Bystroushaak, nmoinvaz, lingengyuan, and our drawings/ and lookup/
+- **ch against sh: free inside the word, but not free for the next word.** Agreement that sh is followed by q far more often than ch is. This pulls against calling the two one letter in two shapes. pianista215 leans to variants, Meikopitz first agreed and then took it back. For k/t the picture is still mixed. *How independent:* Same transcriptions. jmcarbo and nmoinvaz used different matching, and we saw it separately, so the count is solid. What it means is not settled. *Who:* jmcarbo, nmoinvaz, Meikopitz, pianista215, and our twins/ and pair/
+- **The folded sheet as a unit of work.** Most find the two leaves of a sheet alike. deucebucket is reported to find little for whole words beyond the single leaf, a figure I could not trace to the page I opened. adourish finds that much leaf likeness in style B is really the section. Style matters: alxbouchard is clearest for scribe 1, our -ain/-aiin result only in style B. *How independent:* The text results share one transcription. jmcarbo's ink and stroke width come from photos and are the best outside support, but only for scribe 1's plant pages. *Who:* alxbouchard (study 162), Bystroushaak, jmcarbo (ink and stroke width), our pixels/ and sheetend/, after Layfield and Davis; deucebucket and adourish lean another way
+- **Long words sit beside long words.** All find it inside lines. They differ on whether it stops at line ends: thisisntjon says yes, lingengyuan sees it across drawings and lines. nmoinvaz and our checker agree that more than half comes from the joining signs. *How independent:* Separate programs, same text. Seen earlier by forum members and by Gaskell and Bowern, whose volunteers did it when writing nonsense. So it is no sign of verse or language. *Who:* thisisntjon, Phuderoso, nmoinvaz, lingengyuan; our checker recounted it
+- **p and f on first lines work differently in the two styles.** adourish and we both find that in style A p mostly takes the room of ordinary tall signs, while in style B it comes on top or replaces words without one. alxbouchard adds a physical factor on star pages: empty space above. deucebucket finds it is a paragraph rule, not a page-top ornament. *How independent:* adourish and we reached the A/B split without knowing of each other's result, but from the same ZL text. alxbouchard's crossbar heights come from photos. *Who:* adourish (SWAP), our reduced/, deucebucket (rounds 102, 158), alxbouchard (study 146)
+- **Near copies: no arrow, no place under the source.** All find that near copies show no order of 'source first, copy second'. Our practice runs show this does not rule out copying, because known copying programs often show no arrow either. *How independent:* Different measures on the same text. The shared weakness is the same too: few have a copying program that reliably shows a yes. *Who:* deucebucket (round 82), adourish (ROUND11, UNDER), thisisntjon (F-42), our direction/ and copying/
+- **Scribes 2 and 3 may be one hand, or two very similar ones.** No reliable difference between 2 and 3 in k or n. adourish does find one habit that differs: two e is steady and commoner with scribe 3. That may be section rather than hand. *How independent:* The image work is largely independent of text statistics. Practical lesson: when we say 'scribes 1, 2 and 3 agree', count it as style A and style B, two groups and not three. *Who:* LaineyLouiseWard (letter shapes); Farrugia and others found the same confusion in the text; Timm argues for one writer
+- **Shuffles and controls that fooled people.** The same lesson from five sides: the comparison text must keep where words stand on the line. Several published effects shrank or vanished after that was fixed. *How independent:* These are the most useful items, because each came from a project correcting itself. Nearly all projects use AI agents for code and checking, so the same blind spots can be shared. *Who:* thisisntjon (edge words), alxbouchard (return after two lines, unknown filling order), Phuderoso (resampling with repeats), adourish (reading lines backwards), Meikopitz (own model mistaken for Naibbe)

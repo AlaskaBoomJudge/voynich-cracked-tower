@@ -1,0 +1,17 @@
+author's tolerances. target whole book
+unedited grille, letters 13.60 | signs collapsed on both sides with the author's own function 11.90 fails {'h2_cond': np.float64(0.8), 'h3_cond': np.float64(0.0), 'zipf_alpha': np.float64(0.0), 'heaps_beta': np.float64(0.0), 'word_len_cv': np.float64(0.0), 'pos_rigidity': np.float64(0.65), 'adj_exact_rep_pct': np.float64(0.0), 'adj_quasi_rep_pct': np.float64(0.55), 'line_end_enrichment': np.float64(0.1), 'excess_page_mi': np.float64(0.0), 'zipf_len_freq_corr': np.float64(0.0), 'word_len_skew': np.float64(0.0), 'excess_boundary_mi': np.float64(0.0), 'line_start_enrichment': np.float64(0.0)}
+book words shuffled over the whole book (8, ['adj_exact_rep_pct', 'adj_quasi_rep_pct', 'line_end_enrichment', 'excess_page_mi', 'excess_boundary_mi', 'line_start_enrichment']) | shuffled inside pages (11, ['line_end_enrichment', 'excess_boundary_mi', 'line_start_enrichment']) | two halves of the book [(14, []), (14, [])]
+strictness at book length: |grille - book| / |half 1 - half 2 of the book| per test: {'h2_cond': (np.float64(0.22), 0.009), 'h3_cond': (np.float64(0.169), 0.001), 'zipf_alpha': (np.float64(0.006), 0.024), 'heaps_beta': (np.float64(0.067), 0.009), 'word_len_cv': (np.float64(0.01), 0.006), 'pos_rigidity': (np.float64(0.061), 0.005), 'adj_exact_rep_pct': (np.float64(0.171), 0.014), 'adj_quasi_rep_pct': (np.float64(0.816), 0.198), 'line_end_enrichment': (np.float64(3.524), 6.611), 'excess_page_mi': (np.float64(0.025), 0.018), 'zipf_len_freq_corr': (np.float64(0.1), 0.039), 'word_len_skew': (np.float64(0.035), 0.028), 'excess_boundary_mi': (np.float64(0.003), 0.002), 'line_start_enrichment': (np.float64(92.441), 6.761)}
+grille cut to 2000 words against the whole book 9.40 | real book, stretches of that length 9.10
+grille cut to 5000 words against the whole book 12.00 | real book, stretches of that length 12.00
+grille cut to 10000 words against the whole book 12.45 | real book, stretches of that length 13.50
+grille cut to 20000 words against the whole book 13.55 | real book, stretches of that length 14.00
+
+the ring's 34 tests in plain letters (ch = c+h, aiin = a+i+i+n, own ruler), 10 texts
+kestrel       88.1 [92, 99, 68, 85, 80, 98, 94]
+skribe        83.7 [77, 89, 73, 81, 82, 91, 93]
+line          64.1 [41, 80, 76, 70, 33, 94, 54]
+chain         54.7 [75, 87, 55, 75, 55, 0, 35]
+shuffled      42.8 [93, 77, 55, 19, 20, 0, 37]
+grille        32.4 [33, 49, 55, 30, 22, 0, 39]
+grille_pub    34.2 [33, 60, 57, 36, 20, 0, 33]

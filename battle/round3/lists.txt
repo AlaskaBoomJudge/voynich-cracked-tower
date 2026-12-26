@@ -1,0 +1,9 @@
+{'A1': Counter({'Quadrada': 77, 'Beyer': 52, 'Round one': 46, 'lingengyuan': 30, 'SachekDenis': 25, 'Markelov': 19, 'adourish': 11}), 'A2': Counter({'Quadrada': 77, 'Beyer': 52, 'Round one': 46, 'lingengyuan': 30, 'SachekDenis': 25, 'Markelov': 19, 'adourish': 11}), 'B1': Counter({'Quadrada': 79, 'Beyer': 51, 'Round one': 46, 'lingengyuan': 30, 'SachekDenis': 25, 'Markelov': 19, 'adourish': 10}), 'B2': Counter({'Quadrada': 79, 'Beyer': 51, 'Round one': 46, 'lingengyuan': 30, 'SachekDenis': 25, 'Markelov': 19, 'adourish': 10})} 84
+0 of 2960 123 s
+400 of 2960 388 s
+800 of 2960 686 s
+1200 of 2960 987 s
+1600 of 2960 1269 s
+2000 of 2960 1569 s
+2400 of 2960 1885 s
+2800 of 2960 2164 s

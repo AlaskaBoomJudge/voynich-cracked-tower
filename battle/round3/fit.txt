@@ -1,0 +1,20 @@
+A1 4 {'loss': 3.912, 'seconds': 862} {'alpha': 910.5, 'd': 0.483, 'local': 1.443, 'p_edit': 0.222, 'p_chain': 0.571, 'p_split': 0.077, 'gamma': 1.37, 'k': 4}
+A2 4 {'loss': 5.172, 'seconds': 894} {'alpha': 1112.848, 'd': 0.652, 'local': 1.812, 'p_edit': 0.26, 'p_chain': 0.34, 'p_split': 0.071, 'gamma': 0.96, 'k': 8}
+B1 4 {'loss': 4.467, 'seconds': 1388} {'alpha': 371.129, 'd': 0.651, 'local': 0.574, 'p_edit': 0.296, 'p_chain': 0.322, 'p_split': 0.009, 'gamma': 1.834, 'k': 4}
+B2 4 {'loss': 3.354, 'seconds': 1577} {'alpha': 718.096, 'd': 0.811, 'local': 1.556, 'p_edit': 0.225, 'p_chain': 0.519, 'p_split': 0.018, 'gamma': 2.32, 'k': 4}
+A1 3 {'loss': 4.174, 'seconds': 835} {'p_chain': 0.322, 'p_same': 0.0, 'p_up': 0.0, 'p_near': 0.15, 'p_reuse': 0.0, 'p_split': 0.039, 'gamma': 1.186, 'k': 8}
+A2 3 {'loss': 4.233, 'seconds': 584} {'p_chain': 0.455, 'p_same': 0.0, 'p_up': 0.0, 'p_near': 0.127, 'p_reuse': 0.0, 'p_split': 0.044, 'gamma': 1.524, 'k': 4}
+B1 3 {'loss': 1.634, 'seconds': 803} {'p_chain': 0.55, 'p_same': 0.0, 'p_up': 0.0, 'p_near': 0.142, 'p_reuse': 0.037, 'p_split': 0.008, 'gamma': 1.631, 'k': 4}
+B2 3 {'loss': 1.415, 'seconds': 998} {'p_chain': 0.481, 'p_same': 0.021, 'p_up': 0.004, 'p_near': 0.104, 'p_reuse': 0.024, 'p_split': 0.011, 'gamma': 1.869, 'k': 4}
+A1 2 {'loss': 4.594, 'seconds': 346} {'p_chain': 0.95, 'p_reuse': 0.002, 'p_above': 0.037, 'p_recent': 0.117, 'p_change': 0.795, 'p_split': 0.124, 'gamma': 2.288, 'k': 2}
+A2 2 {'loss': 4.917, 'seconds': 303} {'p_chain': 0.343, 'p_reuse': 0.0, 'p_above': 0.064, 'p_recent': 0.132, 'p_change': 0.546, 'p_split': 0.073, 'gamma': 2.66, 'k': 2}
+B1 2 {'loss': 6.068, 'seconds': 421} {'p_chain': 0.75, 'p_reuse': 0.0, 'p_above': 0.046, 'p_recent': 0.107, 'p_change': 0.79, 'p_split': 0.142, 'gamma': 2.38, 'k': 2}
+B2 2 {'loss': 3.916, 'seconds': 655} {'p_chain': 0.223, 'p_reuse': 0.0, 'p_above': 0.007, 'p_recent': 0.062, 'p_change': 0.939, 'p_split': 0.028, 'gamma': 2.001, 'k': 4}
+A1 1 {'loss': 5.901, 'seconds': 217} {'p_chain': 0.475, 'p_reuse': 0.12, 'p_copy': 0.177, 'gamma': 2.52, 'k': 2}
+A2 1 {'loss': 4.456, 'seconds': 159} {'p_chain': 0.51, 'p_reuse': 0.058, 'p_copy': 0.193, 'gamma': 1.087, 'k': 4}
+B1 1 {'loss': 3.619, 'seconds': 283} {'p_chain': 0.503, 'p_reuse': 0.058, 'p_copy': 0.193, 'gamma': 1.567, 'k': 4}
+B2 1 {'loss': 6.533, 'seconds': 319} {'p_chain': 0.27, 'p_reuse': 0.426, 'p_copy': 0.06, 'gamma': 1.14, 'k': 8}
+A1 grille {'loss': 0.599, 'published_rates_loss': 1.133, 'words_it_can_build': 0.597, 'seconds': 266} {'zipf_s': 1.917, 'chain_prob': 0.39, 'copy_prob': 0.092, 'mutate_prob': 0.529, 'exact_rep_prob': 0.012, 'suppress_p': 0.847, 'novel_rate': 0.715, 'line_start_p_prob': 0.055, 'line_end_m_prob': 0.105}
+A2 grille {'loss': 0.48, 'published_rates_loss': 0.745, 'words_it_can_build': 0.638, 'seconds': 253} {'zipf_s': 1.515, 'chain_prob': 0.481, 'copy_prob': 0.072, 'mutate_prob': 0.846, 'exact_rep_prob': 0.002, 'suppress_p': 0.644, 'novel_rate': 0.31, 'line_start_p_prob': 0.043, 'line_end_m_prob': 0.047}
+B1 grille {'loss': 1.986, 'published_rates_loss': 8.454, 'words_it_can_build': 0.615, 'seconds': 214} {'zipf_s': 1.255, 'chain_prob': 0.149, 'copy_prob': 0.039, 'mutate_prob': 0.477, 'exact_rep_prob': 0.01, 'suppress_p': 0.802, 'novel_rate': 0.43, 'line_start_p_prob': 0.147, 'line_end_m_prob': 0.208}
+B2 grille {'loss': 1.98, 'published_rates_loss': 6.48, 'words_it_can_build': 0.592, 'seconds': 233} {'zipf_s': 0.765, 'chain_prob': 0.693, 'copy_prob': 0.029, 'mutate_prob': 0.58, 'exact_rep_prob': 0.025, 'suppress_p': 0.378, 'novel_rate': 0.135, 'line_start_p_prob': 0.141, 'line_end_m_prob': 0.247}

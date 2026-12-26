@@ -1,0 +1,132 @@
+CORRECTION, 2026-12-26: this is the report as first run. Three things in it are out of date. Grille refit: 35.1 on the 34 tests, not 32.7 (our mistake). Drift wheel on the detective: 84.0, not 84.3. Kestrel ahead of the skribe on the 34 tests: about 95% of redraws, not 96%. See referee/REPORT.md.
+
+# ROUND THREE. JUDGE 1a: the 34 tests of round one
+                                     score    A    B  pass | Sign chains Stock of wo Look-alike  Joins acros Line starts Paragraph t Page to pag
+REAL other half                       95.9   97   95  33.0 |          96          99          93          95          91          99          98  [97, 97, 95, 95]
+Kestrel (Astra)                       88.7   92   85  29.1 |          95          99          69          87          80          98          93  [91, 93, 87, 84]
+Skribe (Quadrada)                     84.1   88   80  26.8 |          81          84          73          84          81          92          93  [90, 85, 80, 81]
+Pen-and-paper rules (ours)            77.3   80   74  24.0 |          74          91          68          55          80          93          81  [80, 81, 72, 77]
+Drift wheel                           67.3   71   64  22.4 |          89          97          61          74          68           0          82  [70, 72, 64, 63]
+Echo wheel                            66.5   71   62  22.0 |          92          84          69          81          71           0          69  [73, 69, 62, 62]
+Jackdaw (ours)                        65.7   70   62  20.9 |          65          69          83          48          73          76          47  [67, 72, 66, 58]
+Line maker v2 (adourish)              63.1   69   57  17.5 |          38          79          76          68          31          93          56  [65, 73, 56, 58]
+Big wheel                             62.0   64   60  21.5 |          94          98          62          75          70           0          34  [64, 64, 63, 57]
+Stream + position                     61.0   63   59  20.8 |          94          88          61          78          70           0          35  [65, 61, 61, 57]
+E3 (Beyer)                            61.0   67   56  19.8 |          73          84          73          69          57           0          71  [71, 62, 62, 49]
+Markelov                              57.9   62   53  18.1 |          56          76          61          40          46          30          95  [63, 62, 52, 55]
+Markelov + repairs (our change)       55.3   62   49  17.4 |          47          67          71          42          46          54          60  [64, 59, 54, 44]
+Letter chain                          54.2   56   53  17.9 |          79          86          57          66          58           0          34  [57, 54, 55, 51]
+Syllables (SachekDenis)               50.5   53   48  16.1 |          78          98          56          77          20           0          24  [54, 52, 47, 48]
+Shuffled words                        42.7   46   40  14.6 |          96          77          53          19          20           0          35  [46, 45, 41, 39]
+Chained grille, refitted by us (lingengyuan)  32.7   35   30   9.5 |          32          49          59          31          19           0          38  [32, 39, 31, 29]
+  not ranked
+Line maker v1                         62.9   66   60  16.9 |          39          71          58          78          31          92          71  [60, 72, 57, 63]
+Line maker v3                         61.0   59   63  17.0 |          63          62          83          77          29          67          46  [61, 56, 58, 69]
+Line maker v4                         62.4   65   60  17.3 |          50          81          68          75          28          66          68  [66, 64, 53, 67]
+Line maker v2, published setting      64.9   68   62  17.8 |          52          84          77          72          32          93          44  [66, 70, 66, 58]
+Chained grille, published numbers     36.2   40   33  10.3 |          46          58          61          35          19           0          35  [39, 40, 33, 32]
+
+## 34 tests: order, 95% range, and how often it stays ahead of the next one / behind the leader
+ 1 Kestrel (Astra)                   88.7  [83.6 to 93.4]  ahead of next   96%  leader ahead of it    0%  first in 96%
+ 2 Skribe (Quadrada)                 84.1  [79.7 to 87.9]  ahead of next   98%  leader ahead of it   96%  first in 4%
+ 3 Pen-and-paper rules (ours)        77.3  [70.9 to 83.6]  ahead of next   99%  leader ahead of it  100%  first in 0%
+ 4 Drift wheel                       67.3  [62.1 to 72.5]  ahead of next   59%  leader ahead of it  100%  first in 0%
+ 5 Echo wheel                        66.5  [61.0 to 71.7]  ahead of next   54%  leader ahead of it  100%  first in 0%
+ 6 Jackdaw (ours)                    65.7  [57.5 to 73.7]  ahead of next   75%  leader ahead of it  100%  first in 0%
+ 7 Line maker v2 (adourish)          63.1  [57.3 to 69.1]  ahead of next   62%  leader ahead of it  100%  first in 0%
+ 8 Big wheel                         62.0  [55.3 to 67.8]  ahead of next   73%  leader ahead of it  100%  first in 0%
+ 9 Stream + position                 61.0  [55.0 to 66.5]  ahead of next   49%  leader ahead of it  100%  first in 0%
+10 E3 (Beyer)                        61.0  [55.6 to 66.4]  ahead of next   73%  leader ahead of it  100%  first in 0%
+11 Markelov                          57.9  [47.0 to 69.6]  ahead of next   73%  leader ahead of it  100%  first in 0%
+12 Markelov + repairs (our change)   55.3  [44.4 to 66.0]  ahead of next   55%  leader ahead of it  100%  first in 0%
+13 Letter chain                      54.2  [45.7 to 61.4]  ahead of next   83%  leader ahead of it  100%  first in 0%
+14 Syllables (SachekDenis)           50.5  [44.1 to 56.2]  ahead of next   97%  leader ahead of it  100%  first in 0%
+15 Shuffled words                    42.7  [34.1 to 51.3]  ahead of next  100%  leader ahead of it  100%  first in 0%
+16 Chained grille, refitted by us (lingengyuan)32.7  [24.4 to 41.5]  ahead of next  nan%  leader ahead of it  100%  first in 0%
+
+# JUDGE 1b: other people's lists only (score of 100 on each list; own author's list in brackets, not counted)
+tests used: {'Markelov': [19, 19, 19, 19], 'Quadrada': [77, 77, 79, 79], 'Beyer': [52, 52, 51, 51], 'SachekDenis': [25, 25, 25, 25], 'adourish': [11, 11, 10, 10], 'lingengyuan': [30, 30, 30, 30]}
+REAL other half                                          | Markelov  95  Quadrada  93  Beyer  97  SachekDenis  93  adourish  97  lingengyuan  94  | mean without own 94.8
+Kestrel (Astra)                     average rank   1.0 | Markelov  93  Quadrada  89  Beyer  89  SachekDenis  91  adourish  86  lingengyuan  89  | mean without own 89.6
+Drift wheel                         average rank   3.3 | Markelov  83  Quadrada  79  Beyer  85  SachekDenis  85  adourish  86  lingengyuan  86  | mean without own 84.0
+Big wheel                           average rank   3.9 | Markelov  81  Quadrada  79  Beyer  83  SachekDenis  88  adourish  80  lingengyuan  80  | mean without own 82.0
+Echo wheel                          average rank   5.4 | Markelov  78  Quadrada  78  Beyer  84  SachekDenis  80  adourish  77  lingengyuan  87  | mean without own 80.6
+Skribe (Quadrada)                   average rank   5.5 | Markelov  87  Quadrada (85) Beyer  82  SachekDenis  77  adourish  78  lingengyuan  85  | mean without own 81.6
+Stream + position                   average rank   5.9 | Markelov  81  Quadrada  79  Beyer  82  SachekDenis  88  adourish  75  lingengyuan  81  | mean without own 80.9
+Pen-and-paper rules (ours)          average rank   7.0 | Markelov  79  Quadrada  78  Beyer  83  SachekDenis  76  adourish  76  lingengyuan  84  | mean without own 79.2
+E3 (Beyer)                          average rank   8.4 | Markelov  77  Quadrada  73  Beyer (83) SachekDenis  83  adourish  76  lingengyuan  79  | mean without own 77.5
+Letter chain                        average rank   9.0 | Markelov  73  Quadrada  71  Beyer  80  SachekDenis  84  adourish  76  lingengyuan  75  | mean without own 76.6
+Jackdaw (ours)                      average rank  10.6 | Markelov  76  Quadrada  75  Beyer  78  SachekDenis  78  adourish  64  lingengyuan  71  | mean without own 73.6
+Syllables (SachekDenis)             average rank  10.8 | Markelov  69  Quadrada  70  Beyer  77  SachekDenis (86) adourish  66  lingengyuan  76  | mean without own 71.5
+Shuffled words                      average rank  11.7 | Markelov  69  Quadrada  67  Beyer  75  SachekDenis  88  adourish  42  lingengyuan  74  | mean without own 69.1
+Markelov                            average rank  13.0 | Markelov (83) Quadrada  63  Beyer  73  SachekDenis  69  adourish  56  lingengyuan  74  | mean without own 67.0
+Line maker v2 (adourish)            average rank  13.6 | Markelov  69  Quadrada  68  Beyer  70  SachekDenis  61  adourish (68) lingengyuan  71  | mean without own 67.8
+Markelov + repairs (our change)     average rank  14.7 | Markelov (78) Quadrada  58  Beyer  68  SachekDenis  60  adourish  57  lingengyuan  59  | mean without own 60.5
+Chained grille, refitted by us (lingengyuan)average rank  16.0 | Markelov  55  Quadrada  51  Beyer  62  SachekDenis  51  adourish  39  lingengyuan (55) | mean without own 52.0
+Line maker v1                                            | Markelov  61  Quadrada  66  Beyer  72  SachekDenis  62  adourish (74) lingengyuan  66  | mean without own 65.5
+Line maker v3                                            | Markelov  75  Quadrada  75  Beyer  77  SachekDenis  78  adourish (70) lingengyuan  79  | mean without own 76.9
+Line maker v4                                            | Markelov  73  Quadrada  71  Beyer  75  SachekDenis  70  adourish (67) lingengyuan  74  | mean without own 72.6
+Line maker v2, published setting                         | Markelov  74  Quadrada  70  Beyer  74  SachekDenis  65  adourish (75) lingengyuan  74  | mean without own 71.5
+Chained grille, published numbers                        | Markelov  62  Quadrada  53  Beyer  64  SachekDenis  49  adourish  35  lingengyuan (54) | mean without own 52.5
+
+## average rank over other people's lists: order, 95% range, and how often it stays ahead of the next one / behind the leader
+ 1 Kestrel (Astra)                   1.0  [1.0 to 2.4]  ahead of next  100%  leader ahead of it    0%  first in 100%
+ 2 Drift wheel                       3.3  [2.5 to 5.4]  ahead of next   86%  leader ahead of it  100%  first in 0%
+ 3 Big wheel                         3.9  [3.5 to 6.6]  ahead of next   75%  leader ahead of it  100%  first in 0%
+ 4 Echo wheel                        5.4  [4.3 to 7.9]  ahead of next   53%  leader ahead of it  100%  first in 0%
+ 5 Skribe (Quadrada)                 5.5  [4.2 to 8.2]  ahead of next   40%  leader ahead of it  100%  first in 0%
+ 6 Stream + position                 5.9  [4.4 to 7.2]  ahead of next   73%  leader ahead of it  100%  first in 0%
+ 7 Pen-and-paper rules (ours)        7.0  [4.4 to 9.0]  ahead of next   74%  leader ahead of it  100%  first in 0%
+ 8 E3 (Beyer)                        8.4  [5.4 to 9.7]  ahead of next   78%  leader ahead of it  100%  first in 0%
+ 9 Letter chain                      9.0  [7.2 to 10.6]  ahead of next   80%  leader ahead of it  100%  first in 0%
+10 Jackdaw (ours)                    10.6  [8.1 to 11.7]  ahead of next   71%  leader ahead of it  100%  first in 0%
+11 Syllables (SachekDenis)           10.8  [8.8 to 12.6]  ahead of next   58%  leader ahead of it  100%  first in 0%
+12 Shuffled words                    11.7  [9.6 to 12.6]  ahead of next   92%  leader ahead of it  100%  first in 0%
+13 Markelov                          13.0  [11.3 to 13.6]  ahead of next   63%  leader ahead of it  100%  first in 0%
+14 Line maker v2 (adourish)          13.6  [11.1 to 14.3]  ahead of next   96%  leader ahead of it  100%  first in 0%
+15 Markelov + repairs (our change)   14.7  [13.4 to 15.1]  ahead of next  100%  leader ahead of it  100%  first in 0%
+16 Chained grille, refitted by us (lingengyuan)16.0  [15.4 to 16.0]  ahead of next  nan%  leader ahead of it  100%  first in 0%
+
+# JUDGE 2: the detective, right answers in % (50 = cannot tell)
+REAL other half                       39.7 [45, 45, 34, 34] hard   -   second detective  37.9 | one family only: signs by place 50 pairs 39 triples 37 joins 50 line and paragraph place 48 neighbors 50 page sums 39
+Kestrel (Astra)                       71.7 [79, 80, 53, 74] hard  88.0 [89, 93, 82, 88] second detective  61.2 | one family only: signs by place 59 pairs 61 triples 64 joins 63 line and paragraph place 54 neighbors 73 page sums 62
+Drift wheel                           84.3 [89, 92, 81, 75] hard  91.3 [93, 95, 91, 86] second detective  89.4 | one family only: signs by place 71 pairs 74 triples 83 joins 74 line and paragraph place 93 neighbors 79 page sums 61
+Skribe (Quadrada)                     87.1 [90, 95, 85, 78] hard  91.4 [92, 97, 92, 85] second detective  79.7 | one family only: signs by place 84 pairs 85 triples 89 joins 80 line and paragraph place 86 neighbors 71 page sums 68
+Echo wheel                            91.5 [92, 98, 80, 96] hard  92.9 [93, 99, 83, 97] second detective  93.8 | one family only: signs by place 73 pairs 76 triples 84 joins 76 line and paragraph place 95 neighbors 83 page sums 78
+Pen-and-paper rules (ours)            95.2 [93, 97, 91, 99] hard  97.0 [95, 98, 95, 99] second detective  88.2 | one family only: signs by place 76 pairs 85 triples 92 joins 79 line and paragraph place 87 neighbors 93 page sums 82
+Stream + position                     95.7 [95, 93, 97, 97] hard  96.5 [96, 95, 99, 97] second detective  94.8 | one family only: signs by place 74 pairs 76 triples 86 joins 78 line and paragraph place 94 neighbors 91 page sums 75
+Big wheel                             95.9 [96, 93, 97, 97] hard  96.7 [97, 95, 99, 97] second detective  95.9 | one family only: signs by place 74 pairs 77 triples 87 joins 76 line and paragraph place 94 neighbors 92 page sums 76
+Jackdaw (ours)                        96.5 [94, 93, 100, 100] hard  97.4 [96, 94, 100, 100] second detective  92.0 | one family only: signs by place 88 pairs 90 triples 90 joins 82 line and paragraph place 86 neighbors 88 page sums 91
+E3 (Beyer)                            97.6 [96, 98, 97, 100] hard  98.8 [98, 99, 99, 99] second detective  94.4 | one family only: signs by place 89 pairs 93 triples 97 joins 90 line and paragraph place 97 neighbors 86 page sums 86
+Shuffled words                        98.0 [97, 97, 100, 99] hard  98.8 [98, 99, 100, 99] second detective  99.4 | one family only: signs by place 68 pairs 65 triples 64 joins 97 line and paragraph place 99 neighbors 93 page sums 73
+Letter chain                          98.8 [99, 99, 99, 99] hard  99.2 [99, 99, 100, 99] second detective  97.5 | one family only: signs by place 75 pairs 77 triples 87 joins 87 line and paragraph place 98 neighbors 90 page sums 93
+Syllables (SachekDenis)               99.3 [97, 100, 100, 100] hard  99.3 [98, 100, 100, 100] second detective  99.0 | one family only: signs by place 96 pairs 96 triples 98 joins 89 line and paragraph place 100 neighbors 94 page sums 92
+Markelov                              99.7 [100, 100, 99, 100] hard  99.5 [100, 100, 99, 99] second detective  99.4 | one family only: signs by place 100 pairs 100 triples 100 joins 100 line and paragraph place 100 neighbors 88 page sums 88
+Line maker v2 (adourish)              99.8 [100, 99, 100, 100] hard  99.9 [100, 100, 100, 100] second detective  99.4 | one family only: signs by place 96 pairs 97 triples 97 joins 95 line and paragraph place 97 neighbors 98 page sums 96
+Markelov + repairs (our change)       99.9 [100, 100, 100, 100] hard 100.0 [100, 100, 100, 100] second detective  99.7 | one family only: signs by place 100 pairs 100 triples 100 joins 100 line and paragraph place 100 neighbors 89 page sums 95
+Chained grille, refitted by us (lingengyuan) 100.0 [100, 100, 100, 100] hard 100.0 [100, 100, 100, 100] second detective 100.0 | one family only: signs by place 100 pairs 100 triples 100 joins 100 line and paragraph place 100 neighbors 98 page sums 99
+Line maker v1                         99.8 [100, 100, 100, 100] hard  99.9 [100, 100, 100, 100] second detective  98.4 | one family only: signs by place 93 pairs 96 triples 98 joins 89 line and paragraph place 96 neighbors 98 page sums 99
+Line maker v3                         97.5 [99, 100, 94, 97] hard  97.8 [99, 100, 95, 97] second detective  95.4 | one family only: signs by place 91 pairs 96 triples 98 joins 87 line and paragraph place 97 neighbors 86 page sums 81
+Line maker v4                         99.7 [100, 100, 100, 100] hard  99.7 [100, 100, 100, 99] second detective  98.6 | one family only: signs by place 98 pairs 99 triples 99 joins 95 line and paragraph place 97 neighbors 96 page sums 94
+Line maker v2, published setting      98.7 [98, 97, 100, 100] hard  99.0 [98, 98, 100, 100] second detective  99.3 | one family only: signs by place 96 pairs 97 triples 96 joins 97 line and paragraph place 97 neighbors 96 page sums 93
+Chained grille, published numbers    100.0 [100, 100, 100, 100] hard 100.0 [100, 100, 100, 100] second detective 100.0 | one family only: signs by place 100 pairs 100 triples 100 joins 100 line and paragraph place 100 neighbors 97 page sums 100
+
+## detective: order, 95% range, and how often it stays ahead of the next one / behind the leader
+ 1 Kestrel (Astra)                   71.7  [65.0 to 79.4]  ahead of next  100%  leader ahead of it    0%  first in 100%
+ 2 Drift wheel                       84.3  [78.0 to 91.5]  ahead of next   90%  leader ahead of it  100%  first in 0%
+ 3 Skribe (Quadrada)                 87.1  [81.9 to 92.5]  ahead of next   98%  leader ahead of it  100%  first in 0%
+ 4 Echo wheel                        91.5  [86.2 to 97.6]  ahead of next   99%  leader ahead of it  100%  first in 0%
+ 5 Pen-and-paper rules (ours)        95.2  [92.4 to 98.5]  ahead of next   60%  leader ahead of it  100%  first in 0%
+ 6 Stream + position                 95.7  [92.8 to 98.5]  ahead of next   76%  leader ahead of it  100%  first in 0%
+ 7 Big wheel                         95.9  [93.1 to 98.5]  ahead of next   76%  leader ahead of it  100%  first in 0%
+ 8 Jackdaw (ours)                    96.5  [93.7 to 98.8]  ahead of next   87%  leader ahead of it  100%  first in 0%
+ 9 E3 (Beyer)                        97.6  [96.3 to 99.0]  ahead of next   70%  leader ahead of it  100%  first in 0%
+10 Shuffled words                    98.0  [96.4 to 99.5]  ahead of next   96%  leader ahead of it  100%  first in 0%
+11 Letter chain                      98.8  [98.0 to 99.6]  ahead of next   86%  leader ahead of it  100%  first in 0%
+12 Syllables (SachekDenis)           99.3  [98.2 to 100.0]  ahead of next   76%  leader ahead of it  100%  first in 0%
+13 Markelov                          99.7  [99.4 to 100.0]  ahead of next   60%  leader ahead of it  100%  first in 0%
+14 Line maker v2 (adourish)          99.8  [99.6 to 100.0]  ahead of next   80%  leader ahead of it  100%  first in 0%
+15 Markelov + repairs (our change)   99.9  [99.8 to 100.0]  ahead of next   70%  leader ahead of it  100%  first in 0%
+16 Chained grille, refitted by us (lingengyuan)100.0  [100.0 to 100.0]  ahead of next  nan%  leader ahead of it  100%  first in 0%
+
+agreement of judges (rank correlation): 34 tests and outside lists 0.74, 34 tests and detective 0.82, outside lists and detective 0.94, detective and second detective 0.94

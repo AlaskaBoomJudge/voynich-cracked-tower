@@ -1,0 +1,46 @@
+matched tables, author's tolerances A1 38.9 passes 11.7 known words 35% 0.54 0.70 {'zipf_s': 1.24, 'chain_prob': 0.395, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 567 s
+matched tables, author's tolerances A2 42.8 passes 9.6 known words 32% 0.65 0.98 {'zipf_s': 1.371, 'chain_prob': 0.518, 'copy_prob': 0.164, 'mutate_prob': 0.363, 'exact_rep_prob': 0.008, 'suppress_p': 0.936, 'novel_rate': 0.262} 543 s
+matched tables, author's tolerances B1 31.2 passes 11.2 known words 28% 0.51 0.79 {'zipf_s': 1.749, 'chain_prob': 0.45, 'copy_prob': 0.019, 'mutate_prob': 0.829, 'exact_rep_prob': 0.004, 'suppress_p': 0.92, 'novel_rate': 0.22} 640 s
+matched tables, author's tolerances B2 27.0 passes 11.7 known words 24% 0.54 0.89 {'zipf_s': 0.712, 'chain_prob': 0.612, 'copy_prob': 0.071, 'mutate_prob': 0.665, 'exact_rep_prob': 0.009, 'suppress_p': 0.856, 'novel_rate': 0.214} 658 s
+our tables, author's tolerances A1 38.1 passes 11.6 known words 35% 0.38 0.73 {'zipf_s': 1.416, 'chain_prob': 0.45, 'copy_prob': 0.04, 'mutate_prob': 0.834, 'exact_rep_prob': 0.007, 'suppress_p': 0.92, 'novel_rate': 0.22} 393 s
+our tables, author's tolerances A2 39.2 passes 10.1 known words 31% 0.64 0.95 {'zipf_s': 1.515, 'chain_prob': 0.481, 'copy_prob': 0.074, 'mutate_prob': 0.755, 'exact_rep_prob': 0.006, 'suppress_p': 0.655, 'novel_rate': 0.31} 386 s
+our tables, author's tolerances B1 31.0 passes 11.4 known words 30% 0.53 0.72 {'zipf_s': 1.533, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 397 s
+our tables, author's tolerances B2 33.7 passes 11.8 known words 24% 0.50 0.88 {'zipf_s': 0.979, 'chain_prob': 0.598, 'copy_prob': 0.068, 'mutate_prob': 0.55, 'exact_rep_prob': 0.007, 'suppress_p': 0.856, 'novel_rate': 0.248} 415 s
+published tables, author's tolerances A1 40.8 passes 12.2 known words 29% 0.39 0.67 {'zipf_s': 1.482, 'chain_prob': 0.378, 'copy_prob': 0.04, 'mutate_prob': 0.736, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 322 s
+published tables, author's tolerances A2 41.1 passes 10.9 known words 22% 0.62 0.95 {'zipf_s': 1.487, 'chain_prob': 0.537, 'copy_prob': 0.053, 'mutate_prob': 0.846, 'exact_rep_prob': 0.006, 'suppress_p': 0.644, 'novel_rate': 0.382} 322 s
+published tables, author's tolerances B1 37.7 passes 11.1 known words 23% 0.54 0.69 {'zipf_s': 1.309, 'chain_prob': 0.54, 'copy_prob': 0.042, 'mutate_prob': 0.787, 'exact_rep_prob': 0.005, 'suppress_p': 0.96, 'novel_rate': 0.22} 344 s
+published tables, author's tolerances B2 32.5 passes 11.0 known words 20% 0.54 0.84 {'zipf_s': 0.83, 'chain_prob': 0.612, 'copy_prob': 0.042, 'mutate_prob': 0.446, 'exact_rep_prob': 0.011, 'suppress_p': 0.964, 'novel_rate': 0.248} 352 s
+ours A1 32.1 passes 9.7 known words 25%  {'zipf_s': 1.917, 'chain_prob': 0.39, 'copy_prob': 0.092, 'mutate_prob': 0.529, 'exact_rep_prob': 0.012, 'suppress_p': 0.847, 'novel_rate': 0.715} 33 s
+ours A2 38.3 passes 9.9 known words 31%  {'zipf_s': 1.515, 'chain_prob': 0.481, 'copy_prob': 0.072, 'mutate_prob': 0.846, 'exact_rep_prob': 0.002, 'suppress_p': 0.644, 'novel_rate': 0.31} 27 s
+ours B1 31.6 passes 11.1 known words 25%  {'zipf_s': 1.255, 'chain_prob': 0.149, 'copy_prob': 0.039, 'mutate_prob': 0.477, 'exact_rep_prob': 0.01, 'suppress_p': 0.802, 'novel_rate': 0.43} 39 s
+ours B2 28.6 passes 9.6 known words 23%  {'zipf_s': 0.765, 'chain_prob': 0.693, 'copy_prob': 0.029, 'mutate_prob': 0.58, 'exact_rep_prob': 0.025, 'suppress_p': 0.378, 'novel_rate': 0.135} 32 s
+published A1 39.7 passes 11.3 known words 27%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 23 s
+published A2 40.7 passes 12.5 known words 23%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 23 s
+published B1 32.7 passes 10.0 known words 23%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 28 s
+published B2 30.9 passes 9.8 known words 24%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 26 s
+our tables, published rates A1 38.3 passes 10.8 known words 33%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 22 s
+our tables, published rates A2 36.9 passes 10.5 known words 31%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 23 s
+our tables, published rates B1 30.8 passes 11.4 known words 28%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 33 s
+our tables, published rates B2 31.2 passes 11.2 known words 27%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 28 s
+published tables, our rates A1 30.5 passes 10.1 known words 20%  {'zipf_s': 1.917, 'chain_prob': 0.39, 'copy_prob': 0.092, 'mutate_prob': 0.529, 'exact_rep_prob': 0.012, 'suppress_p': 0.847, 'novel_rate': 0.715} 29 s
+published tables, our rates A2 41.0 passes 11.8 known words 23%  {'zipf_s': 1.515, 'chain_prob': 0.481, 'copy_prob': 0.072, 'mutate_prob': 0.846, 'exact_rep_prob': 0.002, 'suppress_p': 0.644, 'novel_rate': 0.31} 23 s
+published tables, our rates B1 36.5 passes 8.7 known words 21%  {'zipf_s': 1.255, 'chain_prob': 0.149, 'copy_prob': 0.039, 'mutate_prob': 0.477, 'exact_rep_prob': 0.01, 'suppress_p': 0.802, 'novel_rate': 0.43} 34 s
+published tables, our rates B2 28.4 passes 9.3 known words 22%  {'zipf_s': 0.765, 'chain_prob': 0.693, 'copy_prob': 0.029, 'mutate_prob': 0.58, 'exact_rep_prob': 0.025, 'suppress_p': 0.378, 'novel_rate': 0.135} 26 s
+our tables, published lengths and rates A1 37.3 passes 11.2 known words 33%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 20 s
+our tables, published lengths and rates A2 38.3 passes 10.6 known words 29%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 21 s
+our tables, published lengths and rates B1 30.8 passes 11.0 known words 28%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 33 s
+our tables, published lengths and rates B2 31.2 passes 10.7 known words 29%  {'zipf_s': 1.24, 'chain_prob': 0.45, 'copy_prob': 0.025, 'mutate_prob': 0.92, 'exact_rep_prob': 0.006, 'suppress_p': 0.92, 'novel_rate': 0.22} 30 s
+unedited program, whole book run A1 42.0 passes 10.1 known words 28%  {} 48 s
+unedited program, whole book run A2 43.3 passes 11.0 known words 24%  {} 49 s
+unedited program, whole book run B1 31.3 passes 8.4 known words 23%  {} 50 s
+unedited program, whole book run B2 28.9 passes 9.4 known words 24%  {} 48 s
+
+matched tables, author's tolerances          34 tests  34.9 [39, 43, 31, 27] | kinds [40, 42, 59, 42, 24, 0, 39] | detective 100.0 [100, 100, 100, 100] | author's 14: 11.1 | known words 30%
+our tables, author's tolerances              34 tests  35.5 [38, 39, 31, 34] | kinds [36, 55, 60, 40, 21, 0, 36] | detective 100.0 [100, 100, 100, 100] | author's 14: 11.2 | known words 30%
+published tables, author's tolerances        34 tests  38.0 [41, 41, 38, 33] | kinds [43, 61, 59, 44, 21, 0, 39] | detective 100.0 [100, 100, 100, 100] | author's 14: 11.3 | known words 24%
+ours                                         34 tests  32.7 [32, 38, 32, 29] | kinds [31, 49, 59, 30, 20, 0, 40] | detective 100.0 [100, 100, 100, 100] | author's 14: 10.1 | known words 26%
+published                                    34 tests  36.0 [40, 41, 33, 31] | kinds [46, 58, 59, 37, 19, 0, 33] | detective 100.0 [100, 100, 100, 100] | author's 14: 10.9 | known words 24%
+our tables, published rates                  34 tests  34.3 [38, 37, 31, 31] | kinds [35, 57, 61, 34, 20, 0, 33] | detective 100.0 [100, 100, 100, 100] | author's 14: 11.0 | known words 30%
+published tables, our rates                  34 tests  34.1 [31, 41, 36, 28] | kinds [41, 47, 55, 32, 19, 0, 45] | detective 100.0 [100, 100, 100, 100] | author's 14: 10.0 | known words 21%
+our tables, published lengths and rates      34 tests  34.4 [37, 38, 31, 31] | kinds [37, 49, 64, 38, 20, 0, 33] | detective 100.0 [100, 100, 100, 100] | author's 14: 10.9 | known words 30%
+unedited program, whole book run             34 tests  36.4 [42, 43, 31, 29] | kinds [44, 59, 61, 40, 16, 0, 34] | detective 100.0 [100, 100, 100, 100] | author's 14: 9.7 | known words 25%

@@ -1,0 +1,6 @@
+ZL words 38982 lines 5376
+{'h1_char': 3.87, 'h2_cond': 2.151, 'h3_cond': 1.892, 'zipf_alpha': -1.075, 'zipf_len_freq_corr': -0.266, 'heaps_beta': 0.757, 'word_len_mean': 4.983, 'word_len_cv': 0.366, 'word_len_skew': 0.028, 'pos_rigidity': 0.576, 'adj_exact_rep_pct': 0.811, 'adj_quasi_rep_pct': 3.666, 'line_end_enrichment': 19.856, 'line_start_enrichment': 14.817, 'excess_page_mi': 0.324, 'excess_boundary_mi': 0.157}
+same words as the original (two sections, 8-word lines): ({38982: [True, True, True, True, True], 3000: [True, True, True, True, True]}, [np.float64(0.001), np.float64(0.0015), np.float64(0.001), np.float64(0.001), np.float64(0.0005)], {'pw': [1.0, 1.0], 'cw': [1.0, 1.0], 'sw': [1.0, 1.0], 'lex_lp': [1.0, 1.0], 'nov_lp': [1.0, 1.0]})
+seed 42: 14 z 0.474
+200 seeds: mean 13.63 sd 0.5413871073455666 perfect 0.66 Counter({14: 132, 13: 62, 12: 6})
+fails {'h2_cond': np.float64(0.21), 'h3_cond': np.float64(0.0), 'zipf_alpha': np.float64(0.0), 'heaps_beta': np.float64(0.0), 'word_len_cv': np.float64(0.0), 'pos_rigidity': np.float64(0.075), 'adj_exact_rep_pct': np.float64(0.0), 'adj_quasi_rep_pct': np.float64(0.0), 'line_end_enrichment': np.float64(0.04), 'excess_page_mi': np.float64(0.0), 'zipf_len_freq_corr': np.float64(0.01), 'word_len_skew': np.float64(0.03), 'excess_boundary_mi': np.float64(0.005), 'line_start_enrichment': np.float64(0.0)}

@@ -1,0 +1,12 @@
+markelov tests that differ 2 | shift above a millionth of an error width: 1 by list {'Round one': 1} {('Round one', 'page_turn'): (84, 0.0)}
+markelov_rep tests that differ 2 | shift above a millionth of an error width: 1 by list {'Round one': 1} {('Round one', 'page_turn'): (105, 0.0)}
+big tests that differ 2 | shift above a millionth of an error width: 0 by list {} {}
+stream tests that differ 2 | shift above a millionth of an error width: 0 by list {} {}
+echo tests that differ 2 | shift above a millionth of an error width: 0 by list {} {}
+drift tests that differ 224 | shift above a millionth of an error width: 222 by list {'Round one': 46, 'Quadrada': 80, 'Markelov': 19, 'SachekDenis': 25, 'Beyer': 52} 
+chain tests that differ 2 | shift above a millionth of an error width: 0 by list {} {}
+shuffled tests that differ 2 | shift above a millionth of an error width: 0 by list {} {}
+skribe tests that differ 2 | shift above a millionth of an error width: 0 by list {} {}
+e3 tests that differ 2 | shift above a millionth of an error width: 0 by list {} {}
+syll tests that differ 3 | shift above a millionth of an error width: 1 by list {'Round one': 1} {('Round one', 'two_apart'): (1, 0.0)}
+zero points {('A1', 0, ('Round one', 'next_line')): (6.453865777132406, 6.4538664358259945), ('A1', 0, ('Round one', 'page_turn')): (2.9931232929229736, 2.9931247234344482), ('A1', 1, ('Round one', 'next_line')): (9.092999052466965, 9.092999225356134), ('A1', 1, ('Round one', 'page_turn')): (3.6360204219818115, 3.636017322540283), ('A2', 0, ('Round one', 'next_line')): (7.530106121694824, 7.530107183085577), ('A2', 0, ('Round one', 'page_turn')): (3.6112427711486816, 3.6112399101257324), ('A2', 1, ('Round one', 'next_line')): (8.26050047920701, 8.26050111093446), ('A2', 1, ('Round one', 'page_turn')): (7.642033576965332, 7.642038345336914), ('B1', 0, ('Round one', 'next_line')): (7.270702150640296, 7.270702020963626), ('B1', 0, ('Round one', 'page_turn')): (13.067441940307617, 13.067451477050781), ('B1', 1, ('Round one', 'next_line')): (7.38469452387267, 7.384694502006628), ('B1', 1, ('Round one', 'page_turn')): (-23.039419174194336, -23.039409637451172), ('B2', 0, ('Round one', 'next_line')): (7.696206261628125, 7.696206327955246), ('B2', 0, ('Round one', 'page_turn')): (-22.476896286010742, -22.476900100708008), ('B2', 1, ('Round one', 'next_line')): (6.749492745756802, 6.7494924406970025), ('B2', 1, ('Round one', 'page_turn')): (8.929883003234863, 8.92988395690918)}

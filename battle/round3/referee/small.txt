@@ -1,0 +1,50 @@
+texts with hash seed 1 {'drift': '4a97d53b', 'echo': '2ff9a5c7', 'big': 'fe50b5c0', 'stream': '35015480'}
+texts with hash seed 2 {'drift': 'e8629508', 'echo': '2ff9a5c7', 'big': 'fe50b5c0', 'stream': '35015480'}
+texts with hash seed 1 {'drift': '4a97d53b', 'echo': '2ff9a5c7', 'big': 'fe50b5c0', 'stream': '35015480'}
+author's own set-up: seed 42 14 of 14, distance 0.47; 30 other seeds mean 13.70, all 14 in 70%
+B1 our refit changed rule reported 1.99 | 12 new seeds median 9.43 mean 17.09 max 93.8 | share of the two line-edge rules 94% | passed 8.6 | real line end 40.6 start 22.0
+B1 our refit author's rule reported 1.99 | 12 new seeds median 1.29 mean 1.28 max 1.4 | share of the two line-edge rules 0% | passed 10.4 | real line end 40.6 start 22.0
+B1 published changed rule reported 1.99 | 12 new seeds median 10.12 mean 10.15 max 16.0 | share of the two line-edge rules 99% | passed 8.8 | real line end 40.6 start 22.0
+B1 published author's rule reported 1.99 | 12 new seeds median 0.87 mean 0.85 max 1.0 | share of the two line-edge rules 20% | passed 9.9 | real line end 40.6 start 22.0
+B2 our refit changed rule reported 1.98 | 12 new seeds median 10.67 mean 22.35 max 72.3 | share of the two line-edge rules 98% | passed 8.8 | real line end 40.6 start 22.8
+B2 our refit author's rule reported 1.98 | 12 new seeds median 1.38 mean 1.38 max 1.5 | share of the two line-edge rules 0% | passed 10.7 | real line end 40.6 start 22.8
+B2 published changed rule reported 1.98 | 12 new seeds median 9.76 mean 32.68 max 241.4 | share of the two line-edge rules 99% | passed 8.8 | real line end 40.6 start 22.8
+B2 published author's rule reported 1.98 | 12 new seeds median 1.00 mean 0.98 max 1.1 | share of the two line-edge rules 12% | passed 10.1 | real line end 40.6 start 22.8
+A1 our refit changed rule reported 0.60 | 12 new seeds median 1.28 mean 1.48 max 4.0 | share of the two line-edge rules 68% | passed 10.0 | real line end 5.6 start 3.6
+A1 our refit author's rule reported 0.60 | 12 new seeds median 0.85 mean 0.84 max 1.1 | share of the two line-edge rules 26% | passed 10.3 | real line end 5.6 start 3.6
+A1 published changed rule reported 0.60 | 12 new seeds median 9.87 mean 35.03 max 156.7 | share of the two line-edge rules 89% | passed 11.3 | real line end 5.6 start 3.6
+A1 published author's rule reported 0.60 | 12 new seeds median 0.59 mean 0.60 max 0.7 | share of the two line-edge rules 7% | passed 12.9 | real line end 5.6 start 3.6
+
+% first sign same as line above | near-copies 2 to 5 words on | words ending aiin | words with oo aa ao ay | later words of top lines starting p or f | other lines starting y d s + q y d s
+A1 real [4.9, 4.1, 12.1, 0.2, 2.7, 3.5]
+A1 kestrel 40 [14.0, 2.8, 11.2, 0.6, 1.9, 6.2]
+A1 line 40 [13.8, 3.2, 10.1, 0.8, 15.5, 10.9]
+A1 line3 40 [15.6, 3.7, 10.7, 0.3, 15.5, 5.0]
+A1 line2_pub 40 [13.0, 2.5, 10.7, 0.7, 17.4, 11.3]
+A1 grille 40 [18.0, 1.7, 2.3, 14.0, 0.3, 1.3]
+A1 grille_pub 40 [18.7, 1.9, 0.9, 10.1, 0.7, 1.0]
+A1 grille_fixed 40 [16.3, 2.8, 1.3, 11.6, 0.6, 1.9]
+A2 real [6.0, 3.5, 11.8, 0.3, 2.0, 5.8]
+A2 kestrel 40 [14.0, 3.4, 11.7, 0.4, 2.7, 4.0]
+A2 line 40 [14.4, 4.1, 10.6, 0.7, 13.3, 6.4]
+A2 line3 40 [16.4, 4.3, 10.4, 0.1, 12.4, 2.7]
+A2 line2_pub 40 [12.7, 2.7, 11.3, 0.6, 14.8, 6.6]
+A2 grille 40 [16.2, 2.4, 1.0, 12.6, 0.2, 0.9]
+A2 grille_pub 40 [18.4, 1.9, 0.8, 10.1, 0.5, 0.8]
+A2 grille_fixed 40 [16.1, 2.4, 1.0, 13.0, 0.2, 0.8]
+B1 real [12.0, 3.0, 11.0, 0.2, 2.8, 9.7]
+B1 kestrel 40 [13.3, 2.7, 12.6, 0.5, 2.8, 7.0]
+B1 line 40 [10.9, 2.9, 10.3, 1.2, 11.0, 15.5]
+B1 line3 40 [10.7, 3.5, 13.1, 0.1, 8.5, 3.4]
+B1 line2_pub 40 [9.9, 2.4, 12.2, 0.7, 12.9, 14.9]
+B1 grille 40 [15.4, 1.9, 1.5, 11.5, 1.3, 1.0]
+B1 grille_pub 40 [17.5, 2.0, 0.2, 8.9, 0.4, 0.5]
+B1 grille_fixed 40 [16.4, 2.7, 0.9, 11.1, 0.9, 1.0]
+B2 real [10.1, 3.3, 12.8, 0.2, 2.7, 6.8]
+B2 kestrel 40 [14.1, 2.3, 11.1, 0.3, 2.7, 8.9]
+B2 line 40 [10.6, 2.0, 10.4, 0.7, 13.0, 18.6]
+B2 line3 40 [11.1, 3.3, 12.2, 0.2, 9.0, 5.0]
+B2 line2_pub 40 [10.2, 2.0, 10.5, 0.7, 13.3, 18.6]
+B2 grille 40 [15.3, 1.4, 1.3, 13.2, 0.9, 0.9]
+B2 grille_pub 40 [18.0, 1.9, 0.2, 8.9, 0.3, 0.5]
+B2 grille_fixed 40 [15.2, 1.6, 1.3, 12.9, 1.0, 0.8]

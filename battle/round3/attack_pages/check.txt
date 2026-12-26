@@ -1,0 +1,7 @@
+line2_bat beats on 34 tests: [(('deal2', 'B2'), 'kestrel', 72.5, 72.3), (('s2p', 'B2'), 'skribe', 85.1, 82.7)] detective: []
+line2_pub beats on 34 tests: [(('s2p', 'B2'), 'skribe', 85.4, 82.7)] detective: []
+line3_bat beats on 34 tests: [] detective: [(('s2', 'B1'), 'kestrel', 86.4, 87.6)]
+grille_pub beats on 34 tests: [] detective: []
+control differs deal2 A1 next_line 0.025471260297704745 0.025470147675088484 error width 3.0695868206413555
+control differs it B2 next_line 0.832973486734323 0.8329746468417332 error width 1.3559750632940062
+control differs s2p B2 next_line -0.023253585440341507 -0.023251016226177867 error width 5.010929043793271

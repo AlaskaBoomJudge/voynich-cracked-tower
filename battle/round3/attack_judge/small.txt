@@ -1,0 +1,14 @@
+report's own share: {'j1': 0.959, 'rank': 1.0, 'det': 1.0}
+Markelov [('kestrel', 92.89), ('skribe', 86.98), ('drift', 82.76)]
+Quadrada [('kestrel', 89.19), ('big', 79.22), ('stream', 78.84)]
+Beyer [('kestrel', 89.22), ('drift', 85.5), ('echo', 83.53)]
+SachekDenis [('kestrel', 91.09), ('big', 88.01), ('stream', 87.9)]
+adourish [('kestrel', 86.42), ('drift', 86.15), ('big', 80.44)]
+lingengyuan [('kestrel', 89.08), ('echo', 87.31), ('drift', 85.85)]
+without line-end ratio: [('kestrel', 1.0), ('drift', 3.3), ('big', 4.1), ('echo', 5.4), ('skribe', 5.5), ('stream', 5.9), ('pen', 7.0), ('e3', 8.2), ('chain', 9.2), ('jackdaw', 10.6), ('syll', 10.8), ('shuffled', 11.7), ('markelov', 12.8), ('line', 13.6), ('markelov_rep', 14.7), ('grille', 16.0)]
+A1 marks for line-end ratio {'markelov': 0.07, 'markelov_rep': 0.08, 'big': 0.85, 'stream': 0.85, 'echo': 0.94, 'drift': 0.87, 'chain': 1.0, 'shuffled': 1.0, 'skribe': 0.55, 'e3': 0.99, 'syll': 1.0, 'kestrel': 0.88, 'pen': 0.88, 'jackdaw': 0.96, 'line': 1.0, 'grille': 0.84}
+A2 marks for line-end ratio {'markelov': 0.0, 'markelov_rep': 0.0, 'big': 0.84, 'stream': 0.84, 'echo': 0.83, 'drift': 0.85, 'chain': 0.76, 'shuffled': 0.76, 'skribe': 0.77, 'e3': 0.87, 'syll': 0.77, 'kestrel': 0.84, 'pen': 0.83, 'jackdaw': 0.84, 'line': 0.77, 'grille': 0.79}
+B1 marks for line-end ratio {'markelov': 0.79, 'markelov_rep': 0.77, 'big': 0.98, 'stream': 1.0, 'echo': 0.95, 'drift': 1.0, 'chain': 0.56, 'shuffled': 0.56, 'skribe': 0.94, 'e3': 0.67, 'syll': 0.56, 'kestrel': 1.0, 'pen': 0.96, 'jackdaw': 0.97, 'line': 0.71, 'grille': 0.74}
+B2 marks for line-end ratio {'markelov': 0.88, 'markelov_rep': 0.93, 'big': 0.99, 'stream': 1.0, 'echo': 0.96, 'drift': 0.99, 'chain': 0.56, 'shuffled': 0.56, 'skribe': 1.0, 'e3': 0.65, 'syll': 0.56, 'kestrel': 1.0, 'pen': 0.95, 'jackdaw': 0.97, 'line': 0.7, 'grille': 0.77}
+REAL on the detective [np.float64(45.3), np.float64(45.3), np.float64(34.1), np.float64(34.1)] sheets A1 [np.float64(0.92), np.float64(0.92), np.float64(0.5), np.float64(0.0), np.float64(0.31), np.float64(0.56), np.float64(0.25), np.float64(0.0), np.float64(0.69), np.float64(1.0), np.float64(0.06), np.float64(0.1)]
+REAL 34 tests: Kestrel without the 5 one-sided tests 87.7, real 94.8

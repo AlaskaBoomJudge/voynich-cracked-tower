@@ -1,0 +1,129 @@
+own rescoring against board.json: largest gap 34 tests 1.4e-14, lists 0.0e+00, ranks 0.0e+00
+one-sided among the 34: ['pairs_js', 'join_kind', 'first_js', 'last_js', 'par_js'] -> the real half scores there by construction [1.0, 1.0, 1.0, 1.0] | real half without them, by kinds: 94.8
+
+## new lists, value of zero point, error, real other half; share of 640 ranked texts with no value; mean marks: kestrel skribe drift line grille; spread of marks over the 16 programs
+A1 adour M1                          2.0510 err   0.0598 (   3%) real    2.1581 none    0% default(1.0)    0% | 0.72 0.99 0.62 0.00 0.05 | 0.29
+A1 adour M2                         -0.0210 err   0.0041 (  19%) real   -0.0179 none    0% default(1.0)    0% | 1.00 1.00 0.98 0.18 0.00 | 0.40
+A1 adour M3                          0.1378 err   0.0204 (  15%) real    0.1217 none    0% default(1.0)    0% | 0.99 0.98 0.87 0.94 0.89 | 0.31
+A1 adour M4                         -0.5024 err   0.4058 (  81%) real   -0.2156 none    5% default(1.0)    0% | 1.00 1.00 1.00 0.94 0.86 | 0.29
+A1 adour M5                          0.7075 err   0.0142 (   2%) real    0.7075 none    0% default(1.0)    0% | 0.92 0.48 0.99 0.01 0.00 | 0.34
+A1 adour M6                          0.1262 err   0.0514 (  41%) real    0.1270 none    0% default(1.0)    0% | 0.95 0.97 0.95 0.87 0.52 | 0.17
+A1 adour M7                          0.0072 err   0.0117 ( 163%) real    0.0133 none    0% default(1.0)    0% | 1.00 1.00 0.99 0.94 0.95 | 0.02
+A1 adour M8                          0.7190 err   0.0208 (   3%) real    0.7227 none    0% default(1.0)    0% | 1.00 0.02 1.00 0.99 0.99 | 0.39
+A1 adour M9                          0.0670 err   0.5520 ( 824%) real    0.1687 none    2% default(1.0)    0% | 1.00 1.00 1.00 1.00 0.92 | 0.05
+A1 adour M10                         0.0665 err   0.0107 (  16%) real    0.0622 none    0% default(1.0)    0% | 0.09 0.34 0.20 0.90 0.27 | 0.34
+A1 adour signs per word              4.0660 err   0.0817 (   2%) real    4.0396 none    0% default(1.0)    0% | 1.00 0.96 1.00 0.57 0.04 | 0.24
+A1 linge h1_char                     3.8224 err   0.0764 (   2%) real    3.8596 none    0% default(1.0)    0% | 1.00 1.00 1.00 0.99 0.99 | 0.01
+A1 linge h2_cond                     2.0510 err   0.0598 (   3%) real    2.1581 none    0% default(1.0)    0% | 0.72 0.99 0.62 0.00 0.05 | 0.29
+A1 linge h3_cond                     1.7781 err   0.0538 (   3%) real    1.8609 none    0% default(1.0)    0% | 0.78 1.00 0.65 0.00 0.08 | 0.32
+A1 linge zipf_alpha                 -0.8841 err   0.0313 (   4%) real   -0.9058 none    0% default(1.0)    0% | 1.00 1.00 1.00 0.89 0.30 | 0.17
+A1 linge zipf_len_freq_corr         -0.2821 err   0.0744 (  26%) real   -0.2292 none    0% default(1.0)    0% | 1.00 0.99 1.00 0.99 0.72 | 0.09
+A1 linge heaps_beta                  0.7509 err   0.0347 (   5%) real    0.7641 none    0% default(1.0)    0% | 0.95 0.96 0.97 0.88 0.75 | 0.10
+A1 linge word_len_mean               4.7964 err   0.0959 (   2%) real    4.7118 none    0% default(1.0)    0% | 1.00 0.82 0.94 0.45 0.15 | 0.23
+A1 linge word_len_cv                 0.3864 err   0.0102 (   3%) real    0.3804 none    0% default(1.0)    0% | 0.91 0.97 0.65 0.00 0.37 | 0.36
+A1 linge word_len_skew               0.3256 err   0.1373 (  42%) real    0.1972 none    0% default(1.0)    0% | 0.75 0.98 0.96 0.39 0.43 | 0.31
+A1 linge pos_rigidity                0.5814 err   0.0137 (   2%) real    0.5639 none    0% default(1.0)    0% | 1.00 0.98 0.80 0.00 0.07 | 0.30
+A1 linge adj_exact_rep_pct           0.9613 err   0.2972 (  31%) real    0.8875 none    0% default(1.0)    0% | 0.98 0.96 0.95 0.46 0.62 | 0.25
+A1 linge adj_quasi_rep_pct           4.4947 err   0.5536 (  12%) real    3.8139 none    0% default(1.0)    0% | 0.25 0.46 0.13 0.90 0.98 | 0.32
+A1 linge line_end_enrichment         1.7455 err   2.5994 ( 149%) real    5.5669 none    0% default(1.0)    0% | 0.88 0.55 0.87 1.00 0.84 | 0.29
+A1 linge line_start_enrichment       2.3796 err   1.4054 (  59%) real    3.6897 none    0% default(1.0)    0% | 1.00 0.92 0.94 1.00 0.96 | 0.21
+A1 linge excess_page_mi              0.0846 err   0.0581 (  69%) real    0.0912 none    0% default(1.0)    0% | 1.00 0.97 1.00 1.00 1.00 | 0.12
+A1 linge excess_boundary_mi          0.1152 err   0.0209 (  18%) real    0.0974 none    0% default(1.0)    0% | 0.96 0.99 1.00 0.80 0.90 | 0.30
+A1 linge char_skip2_MI               1.0181 err   0.0753 (   7%) real    0.9579 none    0% default(1.0)    0% | 0.92 1.00 0.81 0.64 0.00 | 0.32
+A1 linge intra_word_FL_MI            0.1193 err   0.0225 (  19%) real    0.0842 none    0% default(1.0)    0% | 0.99 0.88 0.68 0.94 0.78 | 0.21
+A1 linge intra_word_FL_given_M       0.1017 err   0.0328 (  32%) real    0.0811 none    0% default(1.0)    0% | 1.00 1.00 0.99 1.00 0.96 | 0.02
+A1 linge len_AC_lag1                 0.0922 err   0.0242 (  26%) real    0.0864 none    0% default(1.0)    0% | 0.70 0.59 0.44 0.81 0.71 | 0.25
+A1 linge len_AC_lag2                 0.0523 err   0.0413 (  79%) real    0.0275 none    0% default(1.0)    0% | 0.95 0.81 0.94 0.99 0.94 | 0.05
+A1 linge len_AC_lag5                 0.0040 err   0.0351 ( 887%) real    0.0353 none    0% default(1.0)    0% | 1.00 0.78 1.00 1.00 1.00 | 0.05
+A1 linge len_AC_lag10                0.0303 err   0.0262 (  87%) real    0.0037 none    0% default(1.0)    0% | 0.90 0.96 0.96 0.91 0.90 | 0.04
+A1 linge ed1_lag1_pct                4.4947 err   0.5536 (  12%) real    3.8139 none    0% default(1.0)    0% | 0.25 0.46 0.13 0.90 0.98 | 0.32
+A1 linge ed1_lag2_pct                3.5083 err   0.4271 (  12%) real    2.6392 none    0% default(1.0)    0% | 0.31 0.80 0.48 0.99 0.03 | 0.31
+A1 linge ed1_lag5_pct                3.3810 err   0.5467 (  16%) real    2.6411 none    0% default(1.0)    0% | 0.68 0.87 0.76 0.82 0.06 | 0.23
+A1 linge ed1_lag10_pct               3.2812 err   0.4526 (  14%) real    2.0673 none    0% default(1.0)    0% | 0.59 0.79 0.66 0.78 0.00 | 0.23
+A1 linge line_init_mid               1.1660 err   0.0303 (   3%) real    1.1252 none    0% default(1.0)    0% | 0.86 0.49 0.89 0.26 0.00 | 0.34
+A1 linge nonstat_len_SD200           0.2450 err   0.1354 (  55%) real    0.1726 none    0% default(1.0)    0% | 1.00 1.00 1.00 1.00 1.00 | 0.00
+A1 linge top30_gap_CV_burst          1.0983 err   0.0767 (   7%) real    1.1279 none    0% default(1.0)    0% | 1.00 0.99 0.99 0.94 0.68 | 0.25
+B1 adour M1                          1.9862 err   0.0525 (   3%) real    2.0017 none    0% default(1.0)    0% | 1.00 0.83 0.93 0.00 0.01 | 0.37
+B1 adour M2                         -0.0235 err   0.0043 (  18%) real   -0.0237 none    0% default(1.0)    0% | 1.00 0.99 0.98 0.30 0.11 | 0.37
+B1 adour M3                          0.2698 err   0.0201 (   7%) real    0.2340 none    0% default(1.0)    0% | 0.90 0.92 0.91 0.07 0.00 | 0.42
+B1 adour M4                          0.0812 err   0.2028 ( 250%) real    0.1443 none    6% default(1.0)    0% | 1.00 0.99 0.99 0.91 0.33 | 0.34
+B1 adour M5                          0.7635 err   0.0228 (   3%) real    0.7767 none    0% default(1.0)    0% | 0.97 0.66 0.99 0.35 0.08 | 0.27
+B1 adour M6                          0.1075 err   0.0250 (  23%) real    0.0799 none    0% default(1.0)    0% | 0.54 0.74 0.63 0.97 0.04 | 0.27
+B1 adour M7                          0.0188 err   0.0043 (  23%) real    0.0136 none    0% default(1.0)    0% | 0.41 0.84 0.42 0.93 0.39 | 0.28
+B1 adour M8                          0.6937 err   0.0235 (   3%) real    0.7058 none    0% default(1.0)    0% | 0.89 0.20 1.00 0.74 0.98 | 0.36
+B1 adour M10                         0.0482 err   0.0123 (  26%) real    0.0597 none    0% default(1.0)    0% | 0.57 0.92 0.99 0.97 0.33 | 0.37
+B1 adour signs per word              4.8080 err   0.1073 (   2%) real    4.7262 none    0% default(1.0)    0% | 1.00 0.72 0.86 0.31 0.47 | 0.21
+B1 linge h1_char                     3.8700 err   0.0774 (   2%) real    3.8749 none    0% default(1.0)    0% | 1.00 1.00 1.00 1.00 0.98 | 0.01
+B1 linge h2_cond                     1.9862 err   0.0525 (   3%) real    2.0017 none    0% default(1.0)    0% | 1.00 0.83 0.93 0.00 0.01 | 0.37
+B1 linge h3_cond                     1.6960 err   0.0442 (   3%) real    1.7200 none    0% default(1.0)    0% | 1.00 0.79 0.78 0.00 0.00 | 0.37
+B1 linge zipf_alpha                 -1.0067 err   0.0488 (   5%) real   -1.0010 none    0% default(1.0)    0% | 0.99 0.99 1.00 0.96 0.89 | 0.03
+B1 linge zipf_len_freq_corr         -0.1944 err   0.0611 (  31%) real   -0.1690 none    0% default(1.0)    0% | 1.00 0.87 1.00 0.92 0.15 | 0.20
+B1 linge heaps_beta                  0.7315 err   0.0537 (   7%) real    0.8210 none    0% default(1.0)    0% | 0.83 0.97 0.99 0.93 1.00 | 0.04
+B1 linge word_len_mean               5.3106 err   0.1062 (   2%) real    5.1402 none    0% default(1.0)    0% | 0.86 0.52 0.68 0.06 0.28 | 0.24
+B1 linge word_len_cv                 0.3428 err   0.0129 (   4%) real    0.3444 none    0% default(1.0)    0% | 1.00 0.86 0.57 0.00 0.32 | 0.37
+B1 linge word_len_skew              -0.0630 err   0.0676 ( 107%) real    0.0064 none    0% default(1.0)    0% | 0.97 0.58 0.16 0.00 0.75 | 0.36
+B1 linge pos_rigidity                0.6203 err   0.0194 (   3%) real    0.6191 none    0% default(1.0)    0% | 1.00 0.90 0.97 0.18 0.67 | 0.23
+B1 linge adj_exact_rep_pct           0.8553 err   0.2675 (  31%) real    0.6336 none    0% default(1.0)    0% | 0.98 0.96 0.96 0.83 0.79 | 0.23
+B1 linge adj_quasi_rep_pct           3.2757 err   0.6267 (  19%) real    2.9225 none    0% default(1.0)    0% | 0.85 0.95 0.92 1.00 0.89 | 0.13
+B1 linge line_end_enrichment        40.5970 err  16.9976 (  42%) real   40.6117 none    0% default(1.0)    0% | 1.00 0.94 1.00 0.71 0.74 | 0.17
+B1 linge line_start_enrichment      22.8451 err   7.1760 (  31%) real   21.9649 none    0% default(1.0)    0% | 1.00 0.93 0.96 0.44 0.60 | 0.23
+B1 linge excess_page_mi              0.1258 err   0.0369 (  29%) real    0.1109 none    0% default(1.0)    0% | 0.90 0.99 0.99 0.79 0.40 | 0.35
+B1 linge excess_boundary_mi          0.2668 err   0.0216 (   8%) real    0.2118 none    0% default(1.0)    0% | 0.62 0.75 0.72 0.00 0.00 | 0.31
+B1 linge char_skip2_MI               1.0131 err   0.0448 (   4%) real    1.0182 none    0% default(1.0)    0% | 1.00 0.68 0.70 0.16 0.00 | 0.34
+B1 linge intra_word_FL_MI            0.0730 err   0.0198 (  27%) real    0.0828 none    0% default(1.0)    0% | 0.99 0.87 1.00 0.96 0.32 | 0.16
+B1 linge intra_word_FL_given_M       0.0930 err   0.0214 (  23%) real    0.1008 none    0% default(1.0)    0% | 1.00 0.96 0.90 0.96 0.26 | 0.17
+B1 linge len_AC_lag1                 0.1826 err   0.0351 (  19%) real    0.1491 none    0% default(1.0)    0% | 0.38 1.00 0.11 0.31 0.00 | 0.25
+B1 linge len_AC_lag2                 0.0355 err   0.0181 (  51%) real    0.0478 none    0% default(1.0)    0% | 0.98 0.00 0.87 0.97 0.68 | 0.23
+B1 linge len_AC_lag5                 0.0185 err   0.0296 ( 160%) real    0.0369 none    0% default(1.0)    0% | 1.00 0.48 0.99 0.99 1.00 | 0.12
+B1 linge len_AC_lag10                0.0179 err   0.0242 ( 135%) real    0.0624 none    0% default(1.0)    0% | 0.98 0.98 0.98 0.98 0.95 | 0.02
+B1 linge ed1_lag1_pct                3.2757 err   0.6267 (  19%) real    2.9225 none    0% default(1.0)    0% | 0.85 0.95 0.92 1.00 0.89 | 0.13
+B1 linge ed1_lag2_pct                2.5482 err   0.4301 (  17%) real    2.9640 none    0% default(1.0)    0% | 0.99 0.77 0.99 0.74 0.44 | 0.14
+B1 linge ed1_lag5_pct                2.3857 err   0.4942 (  21%) real    2.6795 none    0% default(1.0)    0% | 0.99 0.87 0.99 1.00 0.61 | 0.10
+B1 linge ed1_lag10_pct               2.6066 err   0.3731 (  14%) real    2.9894 none    0% default(1.0)    0% | 0.94 0.87 0.97 0.95 0.19 | 0.19
+B1 linge line_init_mid               1.0868 err   0.0230 (   2%) real    1.0737 none    0% default(1.0)    0% | 0.98 0.61 0.95 0.88 0.06 | 0.35
+B1 linge nonstat_len_SD200           0.1940 err   0.0713 (  37%) real    0.2844 none    0% default(1.0)    0% | 1.00 0.92 0.87 1.00 1.00 | 0.03
+B1 linge top30_gap_CV_burst          1.2624 err   0.1375 (  11%) real    1.3822 none    0% default(1.0)    0% | 0.99 0.97 0.98 0.85 0.61 | 0.20
+missing in B: ['[range] Shared vocabulary, 10 pages apart', 'T2c last word again next line', 'M9'] in A: ['Same word at distance 5 / shuffled', '[R1.3] Plain p/f followed by e (%)', '[H8] Same first glyph after a gallows-initial line / null']
+
+## same number twice or more (|correlation| > 0.9999 over 21 programs x 40 texts), match A1; and pairs across/inside
+  = Quadrada: Word types | Beyer: battery types | Beyer: battery ttr
+  = Quadrada: Hapax (% of types) | Beyer: battery hapax | SachekDenis: hapax share of types % | adourish: M8
+  = Quadrada: [eye] Strange words (rare trigram in the real text) (%) | Quadrada: [eye] Strange words per line
+  = Beyer: battery wlen | SachekDenis: line chars mean | lingengyuan: word_len_mean
+  = SachekDenis: adjacent identical words % | lingengyuan: adj_exact_rep_pct
+  = adourish: M1 | lingengyuan: h2_cond
+  = lingengyuan: adj_quasi_rep_pct | lingengyuan: ed1_lag1_pct
+near-twins, > 0.99 (groups touching the two new lists):
+  ~ Quadrada: Adjacent identical words (%) | SachekDenis: adjacent identical words % | lingengyuan: adj_exact_rep_pct
+  ~ Quadrada: Hapax (% of types) | Beyer: battery hapax | SachekDenis: hapax share of types % | adourish: M8
+  ~ Quadrada: [R2.6] Mean word length (glyphs) | adourish: signs per word
+  ~ Quadrada: [text] Character entropy h1 | lingengyuan: h1_char
+  ~ Quadrada: [text] Conditional entropy h2 | adourish: M1 | lingengyuan: h2_cond
+  ~ Quadrada: [text] Conditional entropy h3 | Beyer: battery h2 | lingengyuan: h3_cond
+  ~ Beyer: battery wlen | SachekDenis: line chars mean | lingengyuan: word_len_mean
+  ~ lingengyuan: adj_quasi_rep_pct | lingengyuan: ed1_lag1_pct
+A1 tests 214 different at .9999 203 at .99 196 at .95 180
+A2 tests 214 different at .9999 203 at .99 196 at .95 182
+B1 tests 214 different at .9999 202 at .99 194 at .95 174
+B2 tests 214 different at .9999 202 at .99 195 at .95 169
+
+## boards
+all six [214/214 tests]: kestrel 1.0, drift 3.3, big 3.9, echo 5.4, skribe 5.5, stream 5.9, pen 7.0, e3 8.4, chain 9.0, jackdaw 10.6, syll 10.8, shuffled 11.7, markelov 13.0, line 13.6, markelov_rep 14.7, grille 16.0
+old four [173/174 tests]: kestrel 1.0, big 3.2, drift 3.7, stream 4.8, echo 6.2, skribe 6.4, pen 7.5, e3 8.3, chain 9.0, jackdaw 9.2, shuffled 10.6, syll 11.3, markelov 13.1, line 13.6, markelov_rep 14.9, grille 16.0
+without adourish [203/204 tests]: kestrel 1.0, drift 3.6, big 4.0, stream 5.1, echo 5.4, skribe 5.8, pen 7.1, e3 8.4, chain 9.3, jackdaw 10.3, syll 10.8, shuffled 11.0, markelov 12.8, line 13.6, markelov_rep 15.2, grille 16.0
+without lingengyuan [184/184 tests]: kestrel 1.0, big 3.2, drift 3.4, stream 5.8, skribe 5.8, echo 6.0, pen 7.3, e3 8.4, chain 8.6, jackdaw 9.7, syll 11.1, shuffled 11.5, markelov 13.3, line 13.6, markelov_rep 14.4, grille 16.0
+two new only [41/40 tests]: kestrel 1.0, drift 2.6, echo 3.7, skribe 4.2, big 5.3, pen 5.8, stream 8.0, e3 8.5, chain 9.0, syll 10.1, markelov 12.8, jackdaw 13.3, shuffled 13.9, line 13.9, markelov_rep 14.4, grille 16.0
+kept per list A1: {'Markelov': [19, 19, 19], 'Quadrada': [76, 76, 71], 'Beyer': [49, 48, 45], 'SachekDenis': [23, 21, 19], 'adourish': [10, 8, 6], 'lingengyuan': [26, 24, 20]} of {'Markelov': 19, 'Quadrada': 77, 'Beyer': 52, 'SachekDenis': 25, 'adourish': 11, 'lingengyuan': 30}
+one copy of each number (.9999, kept in oldest list) [203/202 tests]: kestrel 1.5, drift 3.5, skribe 4.7, echo 4.8, big 5.3, stream 5.5, pen 6.4, e3 7.8, chain 9.7, jackdaw 10.6, syll 11.2, shuffled 11.5, markelov 12.6, line 13.6, markelov_rep 14.7, grille 16.0
+same, .99 [196/194 tests]: kestrel 1.7, drift 3.7, skribe 4.9, echo 5.0, big 5.3, stream 5.5, pen 5.7, e3 7.5, chain 10.2, jackdaw 10.4, shuffled 11.7, syll 12.1, markelov 12.4, line 13.2, markelov_rep 14.3, grille 15.8
+same, .95 [180/174 tests]: kestrel 1.7, drift 3.7, echo 4.8, big 5.1, skribe 5.3, pen 5.4, stream 5.7, e3 8.0, jackdaw 9.9, chain 10.8, shuffled 11.5, syll 12.1, markelov 12.6, line 13.0, markelov_rep 14.5, grille 15.6
+same, .99, kept in newest list [196/194 tests]: kestrel 1.2, drift 3.9, echo 5.0, big 5.1, skribe 5.5, pen 5.7, stream 5.9, e3 8.2, chain 9.5, jackdaw 10.0, shuffled 11.3, syll 11.5, markelov 13.2, line 13.4, markelov_rep 14.5, grille 15.8
+without line-edge ratios, 50-page tie, M2 M4 M6 M9 [207/208 tests]: kestrel 1.2, drift 3.2, big 4.3, stream 5.7, echo 6.1, skribe 6.8, pen 7.1, e3 7.3, chain 9.2, syll 9.5, jackdaw 10.8, shuffled 11.3, markelov 13.0, line 13.6, markelov_rep 14.5, grille 16.0
+two new only, without those [34/34 tests]: kestrel 1.5, drift 2.1, echo 5.8, e3 5.8, big 6.4, pen 6.4, syll 6.9, stream 7.4, skribe 7.4, chain 9.6, markelov 12.8, shuffled 12.8, markelov_rep 13.9, jackdaw 13.9, line 13.9, grille 16.0
+no ranks, all tests in one pile, own list out: kestrel 89.6, drift 82.9, skribe 81.9, big 81.5, stream 80.9, echo 80.9, pen 79.7, e3 76.2, chain 75.7, jackdaw 75.0, syll 72.3, shuffled 71.3, line 68.2, markelov 67.8, markelov_rep 61.0, grille 54.2
+one pile, one copy each (.99): kestrel 89.3, skribe 83.4, drift 82.1, echo 81.5, pen 81.1, stream 80.8, big 80.8, jackdaw 76.4, e3 76.1, chain 74.4, syll 71.0, shuffled 70.6, line 68.8, markelov 68.1, markelov_rep 61.8, grille 54.7
+ranked with line maker v3 in place of v2 [214/214 tests]: kestrel 1.0, drift 3.3, big 3.9, echo 5.4, skribe 5.7, stream 5.9, pen 7.1, e3 8.6, chain 9.5, line3 9.9, jackdaw 10.8, syll 11.7, shuffled 12.2, markelov 13.6, markelov_rep 14.7, grille 16.0
+ranked with v4 [214/214 tests]: kestrel 1.0, drift 3.3, big 3.9, echo 5.4, skribe 5.5, stream 5.9, pen 7.0, e3 8.4, chain 9.2, jackdaw 10.6, syll 11.3, shuffled 12.1, line4 12.1, markelov 13.4, markelov_rep 14.7, grille 16.0
+ranked with v1 [214/214 tests]: kestrel 1.0, drift 3.3, big 3.9, echo 5.4, skribe 5.5, stream 5.9, pen 7.0, e3 8.4, chain 9.0, jackdaw 10.4, syll 10.8, shuffled 11.5, markelov 13.0, line1 14.1, markelov_rep 14.7, grille 16.0
+ranked with v2 published [214/214 tests]: kestrel 1.0, drift 3.3, big 3.9, echo 5.4, skribe 5.5, stream 5.9, pen 7.0, e3 8.4, chain 9.2, jackdaw 10.6, syll 11.3, shuffled 12.1, line2_pub 12.3, markelov 13.2, markelov_rep 14.7, grille 16.0
+grille as published in place of refit [214/214 tests]: kestrel 1.0, drift 3.3, big 3.9, echo 5.4, skribe 5.5, stream 5.9, pen 7.0, e3 8.4, chain 9.0, jackdaw 10.6, syll 10.8, shuffled 11.7, markelov 13.0, line 13.6, markelov_rep 14.7, grille_pub 16.0
