@@ -1,0 +1,34 @@
+Each picture call appears twice in these log files (same call stored twice); "different" is the true count.
+
+== agent-a00e037dab6aaba4f.jsonl | named in task: [] | pictures opened: {'frontback': 164, 'different': 82} | 16:17:40 to 16:48:09
+   Bash {"command": "cd \"PROJECT/redraw/decks/frontback/\" && find . -type f | sort | xargs ls -la"}
+   Bash {"command": "cd \"PROJECT/redraw/\" && mkdir -p answers && python - <<'E'\nimport json\nD={\"B220\":(\"12 44 63 76\",{\"26\":\"1145\",\"40\":\"6532\",\"90\":\"3563\",\"96\":\"1227\"}),\n\"
+
+== agent-a10b68c1bb44cfca8.jsonl | named in task: [] | pictures opened: {'shadows': 84, 'different': 42} | 16:17:40 to 16:47:43
+   Bash {"command": "cd \"PROJECT/redraw/decks/shadows/\" && find . -type f | sort -r | xargs ls -la", "description": "List picture files in the shadows folder"}
+   Bash {"command": "cd \"PROJECT/redraw\" && mkdir -p answers && cat > answers/shadows_2.json <<'E'\n{\"B909\":{\"X77|Y83\":4,\"X77|Y61\":6,\"X77|Y17\":4,\"X58|Y83\":2,\"X58|Y61\":4,\"X58|Y17\":5
+
+== agent-a27fe4a3297f93c81.jsonl | named in task: [] | pictures opened: {'lines': 84, 'different': 42} | 16:17:40 to 16:47:43
+   Bash {"command": "cd \"PROJECT/redraw/decks/lines/\" && find . -type f | sort | xargs ls -la"}
+   Bash {"command": "cd \"PROJECT/redraw/\" && mkdir -p answers && cat > answers/lines_1.json <<'E'\n{\"B319\":{\"X20|Y53\":3,\"X20|Y67\":2,\"X20|Y97\":2,\"X37|Y53\":4,\"X37|Y67\":5,\"X37|Y97\":6,
+
+== agent-a33eba098605e6294.jsonl | named in task: [] | pictures opened: {'shadows': 84, 'different': 42} | 16:17:40 to 16:47:40
+   Bash {"command": "cd \"PROJECT/redraw/decks/shadows/\" && find . -type f | sort | xargs ls -la", "description": "List the picture files"}
+   Bash {"command": "cd \"PROJECT/redraw\" && mkdir -p answers && cat > answers/shadows_1.json <<'E'\n{\"B207\":{\"X21|Y53\":7,\"X21|Y59\":3,\"X21|Y76\":5,\"X21|Y81\":2,\"X62|Y53\":1,\"X62|Y59\":2
+
+== agent-a5751244322667e4d.jsonl | named in task: [] | pictures opened: {} | 16:17:40 to 16:46:41
+   213 other calls
+
+== agent-a6fb9915e7fee171f.jsonl | named in task: [] | pictures opened: {'chopped': 84, 'different': 42} | 16:17:40 to 16:48:00
+   Bash {"command": "cd \"PROJECT/redraw/decks/chopped/\" && find . -type f | sort | xargs file", "description": "List the picture files with sizes"}
+   Bash {"command": "cat > \"PROJECT/redraw/answers/chopped_1.json\" <<'E'\n{\"B122\":{\"X12|Y35\":2,\"X12|Y62\":4,\"X12|Y74\":7,\"X12|Y85\":4,\"X36|Y35\":4,\"X36|Y62\":6,\"X36|Y74\":3,\"X36|Y85\"
+   Bash {"command": "cd \"PROJECT/redraw/answers\" && sed -i 's/\"X27|Y73\":2/\"X27|Y73\":6/; s/\"X96|Y35\":4/\"X96|Y35\":5/' chopped_1.json && python -c \"\nimport json;d=json.load(open('chopped_
+
+== agent-a7dbdb08fa5da2e48.jsonl | named in task: [] | pictures opened: {'lines': 84, 'different': 42} | 16:17:40 to 16:47:42
+   Bash {"command": "cd \"PROJECT/redraw/decks/lines/\" && find . -type f | sort -r | xargs ls -la"}
+   Bash {"command": "cd \"PROJECT/redraw\" && mkdir -p answers && python - <<'E'\nimport json\ns={\"B993\":{\"X90\":{\"Y92\":7,\"Y64\":3},\"X73\":{\"Y92\":5,\"Y64\":3}},\n\"B923\":{\"X90\":{\"Y91\
+
+== agent-abccc19bbc81d4768.jsonl | named in task: [] | pictures opened: {'chopped': 84, 'different': 42} | 16:17:40 to 16:47:55
+   Bash {"command": "cd \"PROJECT/redraw/decks/chopped/\" && ls -R . | head -150; find . -type f | wc -l; file */* | head -5"}
+   Bash {"command": "cd \"PROJECT/redraw\" && mkdir -p answers && cat > answers/chopped_2.json <<'E'\n{\"B975\":{\"X37|Y44\":4,\"X37|Y67\":3,\"X37|Y86\":5,\"X56|Y44\":4,\"X56|Y67\":2,\"X56|Y86\":6
+

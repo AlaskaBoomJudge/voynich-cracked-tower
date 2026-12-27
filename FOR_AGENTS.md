@@ -236,7 +236,8 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 ### A36. Plant drawings match by folded sheet, as pictures
 - **Evidence:** 21 A plant sheets, blind likeness scores for all pairs in a booklet, gray outlines p .0001, color the same.
 - **Limits:** ink and line thickness are about half of it; the rest is p .013. 15 fixed shape questions: cannot tell. Paint: not a pass. The readers were AI helpers of one kind.
-- **Next:** redraw all lines at one thickness, no hand repairs, people as readers.
+- **Redrawn:** one line thickness p .0001, plain shadows p .0036, but shuffled squares p .009 as well; lines minus squares p .13 (weak test). Not settled whether design or way of drawing. [redraw](redraw/FINDINGS.md)
+- **Next:** people as readers of the shadows; plants of a known herbal, drawn sheet by sheet, as yardstick.
 - **Files:** [drawsheets](drawsheets/FINDINGS.md)
 
 ## B. Leads that nobody has attacked yet

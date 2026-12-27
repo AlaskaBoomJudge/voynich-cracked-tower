@@ -101,3 +101,4 @@ Added at the user's request, 2026-12-25. Its odds also stand apart from the 100.
 - 2026-12-26, sheets, wheels and sheet words: no theory moved. Sheet as the unit fits almost all of them; no book-like word stock by sheet leans slightly against theories 2 and 4, but a weak effect would have been missed; short strong wheels inside pages are out, which touches one form of 3 and 12 only.
 - 2026-12-26, clean core and jump or slide (both attacked): no theory moved. One steady key per page or side is out for the star and bathing pages; ciphers with changing keys and copying both remain.
 - 2026-12-27, plant drawings by sheet (attacked): the two halves look alike as pictures, about half of it ink. Fits work done sheet by sheet; no odds moved.
+- 2026-12-27, redrawn plants: the sheet match survives without ink darkness and line thickness; the control passed too. No odds moved.

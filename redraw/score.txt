@@ -1,0 +1,112 @@
+Key against oneline/sheets.json: 208 pictures, 0 disagreements.
+Pictures rebuilt from the page results the key names: 166, not identical: 0. (Chopped cannot be rebuilt: random.)
+
+Reader files
+  lines_1: 67 pairs, range 1-8, mean 3.46
+  lines_2: 67 pairs, range 1-7, mean 3.76
+  shadows_1: 67 pairs, range 1-7, mean 3.66
+  shadows_2: 67 pairs, range 1-7, mean 3.28
+  chopped_1: 67 pairs, range 2-7, mean 4.07
+  chopped_2: 67 pairs, range 2-8, mean 4.10
+  frontback_1: 253 pairs, range 1-7, mean 2.96
+  gray_1: 67 pairs, range 1-8, mean 4.00
+  gray_2: 67 pairs, range 1-8, mean 3.67
+
+Leaves with a poor page: 13; sheets left without them: 12 of 21; pages ['20r', '21r', '25v', '32r', '35r', '38r', '45r', '49v', '54r', '56v', '5r', '8v', '9v']
+
+                                diff      p |  dist. held  | without A1   | without poor | top pick
+(top pick by chance: 7 of 21 sheets, 7 of 41 leaves in front/back)
+LINES                          0.325 0.0001 |  0.322 0.0001 |  0.315 0.0003 |  0.368 0.0208 | 15.0
+  reader 1 alone               0.354 0.0001 |  0.346 0.0001 |  0.345 0.0002 |  0.359 0.0208 | 16.5
+  reader 2 alone               0.297 0.0004 |  0.299 0.0004 |  0.284 0.0008 |  0.376 0.0208 | 14.5
+SHADOWS                        0.255 0.0036 |  0.243 0.0041 |  0.256 0.0040 |  0.191 0.0625 | 11.5
+  reader 1 alone               0.199 0.0159 |  0.187 0.0175 |  0.203 0.0164 |  0.148 0.0833 | 11.0
+  reader 2 alone               0.311 0.0011 |  0.299 0.0012 |  0.309 0.0013 |  0.234 0.0417 | 11.7
+CHOPPED                        0.223 0.0087 |  0.221 0.0080 |  0.241 0.0067 |  0.279 0.0417 | 13.0
+  reader 1 alone               0.200 0.0219 |  0.198 0.0195 |  0.218 0.0180 |  0.269 0.0417 | 11.3
+  reader 2 alone               0.246 0.0051 |  0.243 0.0049 |  0.265 0.0041 |  0.289 0.0208 | 12.3
+FRONT AND BACK (one reader)    0.169 0.0004 |  0.204 0.0000 |  0.177 0.0003 |  0.168 0.0028 | 15.5
+earlier gray                   0.401 0.0001 |  0.389 0.0001 |  0.401 0.0001 |  0.498 0.0208 | 15.5
+LINES MINUS CHOPPED  0.102 0.1343 | without A1  0.073 0.2298 | without poor  0.088 0.1667
+shadows minus chopped (extra)  0.032 0.4008
+gray minus lines (extra)  0.076 0.0943
+lines: by booklet A 0.17 B 0.53 C 0.53 D 0.19 E 0.50 F 0.33 G 0.06 | one booklet out, p A 0.0004 B 0.0008 C 0.0028 D 0.0003 E 0.0003 F 0.0003 G 0.0001
+   one sheet out, p worst: (20, 21) 0.0005, (17, 24) 0.0005, (19, 22) 0.0005 best: (2, 7) 0.0001
+shadows: by booklet A -0.05 B 0.38 C 0.45 D 0.36 E 0.67 F 0.25 G -0.09 | one booklet out, p A 0.0015 B 0.0126 C 0.0290 D 0.0137 E 0.0072 F 0.0064 G 0.0009
+   one sheet out, p worst: (20, 21) 0.0103, (17, 24) 0.0092, (9, 16) 0.0080 best: (52, 53) 0.0006
+chopped: by booklet A 0.26 B 0.14 C 0.37 D 0.13 E 0.08 F 0.67 G -0.05 | one booklet out, p A 0.0266 B 0.0127 C 0.0470 D 0.0107 E 0.0111 F 0.0174 G 0.0026
+   one sheet out, p worst: (27, 30) 0.0261, (20, 21) 0.0257, (4, 5) 0.0227 best: (52, 53) 0.0013
+frontback: by booklet A 0.06 B 0.30 C 0.11 D 0.14 E 0.27 F 0.39 G 0.07 | one booklet out, p A 0.0004 B 0.0044 C 0.0014 D 0.0008 E 0.0013 F 0.0028 G 0.0004
+   one leaf out, p worst: (49,) 0.0019, (11,) 0.0015, (45,) 0.0015 best: (2,) 0.0001
+gray: by booklet A 0.21 B 0.55 C 0.53 D 0.22 E 0.58 F 0.67 G 0.22 | one booklet out, p A 0.0002 B 0.0004 C 0.0017 D 0.0002 E 0.0001 F 0.0001 G 0.0002
+   one sheet out, p worst: (28, 29) 0.0003, (20, 21) 0.0003, (19, 22) 0.0003 best: (2, 7) 0.0000
+lines minus chopped, one booklet out: B  0.054 0.2976, E  0.069 0.2284, C  0.088 0.2132, G  0.101 0.1689, D  0.109 0.1343, A  0.147 0.0675, F  0.148 0.0577
+
+Agreement inside booklets (correlation): lines readers 0.88, shadows readers 0.84, chopped readers 0.80
+  lines-gray 0.80, shadows-gray 0.58, chopped-gray 0.59, lines-shadows 0.70, lines-chopped 0.44, shadows-chopped 0.30
+  lines-gray, true pairs only 0.75 (21), other pairs only 0.66 (46)
+  shadows-gray, true pairs only 0.42 (21), other pairs only 0.49 (46)
+
+FRONT/BACK DECK, partner leaves (extra, same line pictures, one reader)
+  front of one leaf against back of its partner, minus the other pairs across the halves, all deals:  0.099 0.0502 | distance held  0.098 0.0532 | top pick 9.5 of 20
+  mean rank: same leaf 0.64, partner leaf 0.53, others across the halves 0.43
+
+TRAITS. Likeness in each trait: does it match by sheet, does it go with the scores (correlation), and what is left when it is taken out
+trait               by sheet |  lines shad. chop.  gray | lines without it | shadows without it
+ink             0.582 0.0044 |  0.39  0.15  0.34  0.42 |  0.233 0.0013 |  0.218 0.0099
+width           0.185 0.1314 |  0.07  0.00 -0.13  0.00 |  0.321 0.0001 |  0.255 0.0036
+write_ink       0.782 0.0003 |  0.34  0.27  0.13  0.39 |  0.212 0.0033 |  0.167 0.0331
+write_width     0.468 0.0023 |  0.04  0.07  0.12  0.17 |  0.319 0.0001 |  0.242 0.0046
+pieces         -0.072 0.6311 | -0.03  0.04  0.11  0.09 |  0.325 0.0001 |  0.256 0.0033
+share           0.023 0.4470 |  0.22  0.22  0.15  0.19 |  0.323 0.0001 |  0.253 0.0029
+boxshare        0.221 0.0850 |  0.18  0.14  0.08  0.15 |  0.306 0.0002 |  0.240 0.0051
+ends            0.093 0.2798 |  0.01  0.16  0.14  0.04 |  0.325 0.0001 |  0.249 0.0031
+length          0.051 0.3548 |  0.01  0.14  0.15  0.12 |  0.325 0.0001 |  0.252 0.0041
+size            0.365 0.1001 |  0.32  0.27  0.25  0.33 |  0.287 0.0001 |  0.223 0.0057
+shape_w         0.066 0.3511 |  0.21  0.34  0.20  0.20 |  0.320 0.0001 |  0.246 0.0044
+shadow_fill     0.257 0.0555 |  0.02  0.10 -0.07  0.08 |  0.323 0.0001 |  0.244 0.0046
+shadow_pieces   0.331 0.0488 | -0.01 -0.11  0.09  0.10 |  0.327 0.0001 |  0.269 0.0023
+cut_edge        0.353 0.0015 |  0.11  0.24  0.12  0.28 |  0.312 0.0002 |  0.225 0.0076
+skin            0.291 0.0204 |  0.34  0.29  0.04  0.25 |  0.277 0.0006 |  0.215 0.0109
+squares         0.094 0.1893 |  0.05  0.20  0.20  0.26 |  0.324 0.0001 |  0.248 0.0041
+Do the traits go with the scores among the 46 pairs that are NOT partners? rank correlation, booklet means taken out; p one-sided by dealing leaves
+  ink          lines  0.02 (p 0.456) | shadows -0.05 (p 0.597) | chopped -0.20 (p 0.880) | gray -0.06 (p 0.624)
+  write_ink    lines -0.16 (p 0.781) | shadows -0.13 (p 0.775) | chopped -0.37 (p 0.985) | gray -0.11 (p 0.730)
+  skin         lines  0.30 (p 0.049) | shadows  0.38 (p 0.009) | chopped  0.19 (p 0.127) | gray  0.24 (p 0.067)
+  width        lines -0.05 (p 0.574) | shadows -0.03 (p 0.563) | chopped -0.34 (p 0.982) | gray -0.20 (p 0.860)
+  size         lines  0.18 (p 0.177) | shadows  0.17 (p 0.144) | chopped  0.24 (p 0.108) | gray  0.20 (p 0.142)
+  shape_w      lines  0.11 (p 0.267) | shadows  0.26 (p 0.084) | chopped  0.24 (p 0.109) | gray -0.04 (p 0.627)
+  share        lines  0.41 (p 0.019) | shadows  0.27 (p 0.086) | chopped  0.48 (p 0.003) | gray  0.20 (p 0.160)
+  cut_edge     lines  0.08 (p 0.331) | shadows  0.10 (p 0.281) | chopped  0.21 (p 0.136) | gray  0.25 (p 0.070)
+  paint_share  lines  0.31 (p 0.054) | shadows  0.22 (p 0.116) | chopped  0.06 (p 0.357) | gray  0.15 (p 0.194)
+paint share out: lines  0.325 0.0001 | shadows  0.255 0.0037 | chopped  0.223 0.0084
+ink and width out:               lines  0.191 0.0055 | shadows  0.141 0.0541 | chopped  0.131 0.0418 | gray  0.217 0.0047
+amount and breaks out:           lines  0.297 0.0001 | shadows  0.228 0.0049 | chopped  0.210 0.0100 | gray  0.374 0.0001
+size, picture shape, cut edge out: lines  0.275 0.0001 | shadows  0.204 0.0104 | chopped  0.183 0.0152 | gray  0.324 0.0001
+shadow fill, pieces out:         lines  0.324 0.0001 | shadows  0.257 0.0028 | chopped  0.220 0.0093 | gray  0.381 0.0001
+all of these and skin out:       lines  0.098 0.0625 | shadows  0.080 0.1461 | chopped  0.111 0.0354 | gray  0.141 0.0258
+chopped scores out of lines:  0.224 0.0017 | chopped out of shadows:  0.187 0.0230 | lines out of gray:  0.142 0.0078 | gray out of lines:  0.004 0.4607
+straightest cut edges (share of height, leaf): [(0.08, 15), (0.07, 51), (0.06, 30), (0.06, 56), (0.06, 19), (0.05, 3)]
+without sheets A3 and G1 (sheared sides seen earlier): lines  0.313 0.0004 | shadows  0.261 0.0070 | chopped  0.215 0.0217 | lines minus chopped  0.097 0.1836
+leaf habit out (a leaf liked by all): lines  0.325 0.0001 | shadows  0.255 0.0036 | chopped  0.223 0.0087
+
+TRUE PAIRS, rank inside booklet, mean of two readers (sheet: lines shadows chopped gray)
+  f1+f8 0.97 0.70 0.37 0.78 ; f2+f7 0.47 0.58 0.92 0.53 ; f3+f6 0.78 0.43 0.78 0.90 ; f4+f5 0.30 0.13 0.72 0.42
+  f9+f16 0.97 0.81 0.78 1.00 ; f10+f15 0.91 0.53 0.78 0.84 ; f11+f14 0.69 0.91 0.22 0.75
+  f17+f24 0.85 0.77 0.50 0.90 ; f18+f23 0.98 0.83 0.90 0.93 ; f19+f22 0.85 0.77 0.72 0.88 ; f20+f21 0.92 0.98 1.00 0.88
+  f25+f32 0.53 0.88 0.50 0.28 ; f27+f30 0.97 1.00 0.75 0.78 ; f28+f29 0.38 0.34 0.50 0.88
+  f35+f38 1.00 1.00 0.50 1.00 ; f36+f37 0.50 0.67 0.58 0.58
+  f42+f47 1.00 0.92 1.00 1.00 ; f44+f45 0.33 0.33 0.67 0.67
+  f49+f56 0.25 0.56 0.56 0.66 ; f51+f54 0.88 0.38 0.81 0.84 ; f52+f53 0.50 0.38 0.03 0.44
+
+PLANTED EFFECT: partners dealt at random, d points of 10 added to true pairs of each reader; share found at p <= .025 (mean diff)
+  lines      d=0: 2% (-0.01)  d=0.5: 14% (0.11)  d=1: 46% (0.18)  d=1.5: 83% (0.25)  d=2: 100% (0.33)  d=2.5: 100% (0.41)  d=3: 100% (0.44)
+  shadows    d=0: 2% (-0.00)  d=0.5: 12% (0.08)  d=1: 45% (0.18)  d=1.5: 90% (0.27)  d=2: 100% (0.34)  d=2.5: 100% (0.41)  d=3: 100% (0.46)
+  chopped    d=0: 2% (-0.00)  d=0.5: 19% (0.10)  d=1: 57% (0.20)  d=1.5: 93% (0.31)  d=2: 100% (0.39)  d=2.5: 100% (0.47)  d=3: 100% (0.50)
+  frontback  d=0: 2% (-0.00)  d=0.5: 44% (0.10)  d=1: 96% (0.18)  d=1.5: 100% (0.27)  d=2: 100% (0.33)  d=2.5: 100% (0.39)  d=3: 100% (0.42)
+  seen, points of 10: {'lines1': 1.89, 'lines2': 1.46, 'shadows1': 1.05, 'shadows2': 1.32, 'chopped1': 0.72, 'chopped2': 1.03, 'frontback1': 0.98, 'gray1': 1.94, 'gray2': 2.21}
+  lines minus chopped: a gap of 0.15 is needed for p .05, and 0.23 to pass 80% of the time (rough)
+  lines: diff needed for p .025: 0.18; for 80% power about 0.26
+  shadows: diff needed for p .025: 0.19; for 80% power about 0.28
+  chopped: diff needed for p .025: 0.19; for 80% power about 0.27
+  frontback: diff needed for p .025: 0.10; for 80% power about 0.14
