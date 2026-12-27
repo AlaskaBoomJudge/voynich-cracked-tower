@@ -1,0 +1,4 @@
+photo+parchment: gap left 2.80; with facts of wrong pages 3.27 [2.53, 3.92]
+amount and size: gap left 2.67; with facts of wrong pages 3.51 [2.88, 3.90]
+letter mix: gap left 2.83; with facts of wrong pages 3.13 [2.35, 3.78]
+all 31: gap left 1.48; with facts of wrong pages 2.57 [1.61, 3.41]

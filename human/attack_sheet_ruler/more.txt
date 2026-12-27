@@ -1,0 +1,28 @@
+A if some sheets are just steadier than others (no shared angle). Page scatter drawn per sheet, spread s on log scale; 1500 books each
+   s=0: p<.05 in 0.052, p<=.002 in 0.000; gap as big as the real 3.74: 0.0000
+   s=0.3: p<.05 in 0.072, p<=.002 in 0.005; gap as big as the real 3.74: 0.0000
+   s=0.6: p<.05 in 0.185, p<=.002 in 0.020; gap as big as the real 3.74: 0.0000
+   s=1.0: p<.05 in 0.347, p<=.002 in 0.060; gap as big as the real 3.74: 0.0113
+   two leaves of a sheet move together after quire-label mean: correlation +0.57; shuffled p 0.0010
+   random signs for each leaf's offset (keeps every leaf's own unsteadiness): gap as big as the real one p 0.0002
+
+B, outlier-proof
+   old   all               36 sheets: closest in 19 (chance 12) p 0.012; ranks p 0.001; log distance p 0.019; allowing for any of the 3 pairings winning p 0.038
+   old   no middle sheets  30 sheets: closest in 17 (chance 10) p 0.007; ranks p 0.000; log distance p 0.008; allowing for any of the 3 pairings winning p 0.013
+   EDGES all               30 sheets: closest in 14 (chance 10) p 0.090; ranks p 0.009; log distance p 0.070; allowing for any of the 3 pairings winning p 0.032
+   EDGES no middle sheets  24 sheets: closest in 13 (chance 8) p 0.028; ranks p 0.009; log distance p 0.036; allowing for any of the 3 pairings winning p 0.009
+
+skin side: if hair or flesh side did it, inner minus outer face should flip sign from one sheet to the next in the quire
+   old: inner minus outer mean +1.9 (sd 6.7, 36 sheets); neighbours in the quire: product corr -0.07 from 26 pairs
+   EDGES: inner minus outer mean +2.0 (sd 7.5, 30 sheets); neighbours in the quire: product corr +0.16 from 21 pairs
+
+facing pages in the open book, different sheets, same label, against all other pairs of the same quire and label
+   old: facing 9.9 (43), other 7.9
+   EDGES: facing 11.0 (39), other 8.4
+
+planted face effect on the EDGES page layout (sheet 6, page 4): other two minus face, and power at p<.05
+   face spread 0: gap +0.04 (90% -0.6 to +0.7), found 0.05
+   face spread 1: gap +0.19 (90% -0.4 to +0.9), found 0.12
+   face spread 2: gap +0.52 (90% -0.2 to +1.3), found 0.32
+   face spread 3: gap +1.14 (90% +0.2 to +2.1), found 0.69
+   face spread 4: gap +1.89 (90% +0.9 to +3.0), found 0.95

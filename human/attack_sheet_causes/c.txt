@@ -1,0 +1,80 @@
+BY SHEET, then the same with brightness, colour, sharpness, photo size, roughness taken out
+  ANGLE                                        same 3.24 other 6.98 (34 sheets)  gap +3.74 [+2.44, +5.06]  same/other 0.46 [0.32, 0.62]  p 0.0002
+      photo out                                same 3.53 other 6.89 (34 sheets)  gap +3.36 [+2.1, +4.55]  same/other 0.51 [0.38, 0.66]  p 0.0002
+  slant of upright strokes                     same 0.798 other 1.14 (34 sheets)  gap +0.342 [+0.0756, +0.623]  same/other 0.70 [0.52, 0.95]  p 0.0190
+      photo out                                same 0.789 other 1.08 (34 sheets)  gap +0.293 [+0.00916, +0.566]  same/other 0.73 [0.52, 0.99]  p 0.0380
+  thick against thin                           same 0.067 other 0.0983 (34 sheets)  gap +0.0313 [+0.013, +0.05]  same/other 0.68 [0.51, 0.87]  p 0.0038
+      photo out                                same 0.0629 other 0.094 (34 sheets)  gap +0.0311 [+0.013, +0.0504]  same/other 0.67 [0.48, 0.86]  p 0.0064
+  ink darkness                                 same 0.0317 other 0.0606 (34 sheets)  gap +0.0289 [+0.0152, +0.0431]  same/other 0.52 [0.36, 0.72]  p 0.0006
+      photo out                                same 0.03 other 0.0584 (34 sheets)  gap +0.0284 [+0.0156, +0.0419]  same/other 0.51 [0.35, 0.70]  p 0.0002
+  stroke width                                 same 0.0796 other 0.0985 (34 sheets)  gap +0.0188 [-0.00231, +0.0411]  same/other 0.81 [0.60, 1.03]  p 0.0622
+      photo out                                same 0.0775 other 0.0936 (34 sheets)  gap +0.0161 [-0.00255, +0.0336]  same/other 0.83 [0.65, 1.01]  p 0.0646
+  blob height                                  same 1.64 other 2.59 (34 sheets)  gap +0.951 [+0.406, +1.56]  same/other 0.63 [0.48, 0.82]  p 0.0060
+      photo out                                same 1.63 other 2.4 (34 sheets)  gap +0.768 [+0.313, +1.3]  same/other 0.68 [0.51, 0.87]  p 0.0064
+  word width, same words                       same 0.0351 other 0.0643 (34 sheets)  gap +0.0292 [+0.0142, +0.0462]  same/other 0.55 [0.38, 0.73]  p 0.0024
+      photo out                                same 0.0345 other 0.0621 (34 sheets)  gap +0.0276 [+0.0131, +0.0437]  same/other 0.56 [0.38, 0.76]  p 0.0024
+  word height, same words                      same 0.0397 other 0.054 (34 sheets)  gap +0.0142 [+0.000606, +0.0283]  same/other 0.74 [0.53, 1.01]  p 0.0656
+      photo out                                same 0.0385 other 0.0499 (34 sheets)  gap +0.0114 [-0.00346, +0.0259]  same/other 0.77 [0.55, 1.08]  p 0.1106
+  thick/thin, 2nd ruler                        same 0.0699 other 0.113 (34 sheets)  gap +0.0429 [+0.02, +0.064]  same/other 0.62 [0.47, 0.80]  p 0.0032
+      photo out                                same 0.0685 other 0.111 (34 sheets)  gap +0.0428 [+0.0225, +0.0646]  same/other 0.62 [0.47, 0.77]  p 0.0014
+  stroke width, 2nd ruler                      same 0.0457 other 0.0775 (34 sheets)  gap +0.0319 [+0.0179, +0.0478]  same/other 0.59 [0.45, 0.75]  p 0.0010
+      photo out                                same 0.0454 other 0.0777 (34 sheets)  gap +0.0323 [+0.0177, +0.0469]  same/other 0.58 [0.44, 0.75]  p 0.0018
+
+BY FACE
+  ANGLE                                        face 5.26 leaf 6.21 neither 6.47 (36 sheets) leaf-face +0.953 [-0.263, +2.15] neither-face +1.22 [+0.201, +2.31] p 0.0135 closest [19, 11, 6]
+      photo out                                face 5.11 leaf 5.95 neither 6.02 (36 sheets) leaf-face +0.843 [-0.0589, +1.75] neither-face +0.907 [+0.0265, +1.81] p 0.0136 closest [21, 9, 6]
+  slant of upright strokes                     face 0.969 leaf 0.835 neither 0.962 (36 sheets) leaf-face -0.134 [-0.348, +0.0428] neither-face -0.00688 [-0.12, +0.104] p 0.7994 closest [14, 12, 10]
+      photo out                                face 0.976 leaf 0.831 neither 0.97 (36 sheets) leaf-face -0.145 [-0.357, +0.0285] neither-face -0.00666 [-0.129, +0.1] p 0.8086 closest [13, 12, 11]
+  thick against thin                           face 0.0779 leaf 0.1 neither 0.103 (36 sheets) leaf-face +0.0223 [-0.000634, +0.0479] neither-face +0.0248 [+0.00406, +0.049] p 0.0094 closest [15, 8, 13]
+      photo out                                face 0.0766 leaf 0.0982 neither 0.098 (36 sheets) leaf-face +0.0216 [-0.000496, +0.0463] neither-face +0.0214 [+0.000381, +0.045] p 0.0133 closest [14, 10, 12]
+  ink darkness                                 face 0.0379 leaf 0.0407 neither 0.0467 (36 sheets) leaf-face +0.00282 [-0.00599, +0.0114] neither-face +0.0088 [+0.00192, +0.0154] p 0.0451 closest [17, 15, 4]
+      photo out                                face 0.0343 leaf 0.0382 neither 0.0443 (36 sheets) leaf-face +0.0039 [-0.00576, +0.0133] neither-face +0.00998 [+0.00303, +0.0177] p 0.0294 closest [14, 14, 8]
+  stroke width                                 face 0.0993 leaf 0.0973 neither 0.11 (36 sheets) leaf-face -0.00204 [-0.0209, +0.0182] neither-face +0.0111 [-0.00204, +0.0273] p 0.2672 closest [11, 13, 12]
+      photo out                                face 0.0926 leaf 0.0867 neither 0.101 (36 sheets) leaf-face -0.00598 [-0.0248, +0.012] neither-face +0.0088 [-0.00411, +0.0221] p 0.4113 closest [8, 17, 11]
+  blob height                                  face 1.72 leaf 1.8 neither 2.19 (36 sheets) leaf-face +0.0781 [-0.472, +0.617] neither-face +0.467 [+0.116, +0.878] p 0.0914 closest [17, 13, 6]
+      photo out                                face 1.71 leaf 1.77 neither 1.92 (36 sheets) leaf-face +0.0621 [-0.3, +0.433] neither-face +0.204 [-0.0826, +0.521] p 0.1816 closest [15, 10, 11]
+  word width, same words                       face 0.0448 leaf 0.0485 neither 0.054 (36 sheets) leaf-face +0.0037 [-0.00559, +0.0138] neither-face +0.00924 [+0.00221, +0.0179] p 0.0451 closest [18, 12, 6]
+      photo out                                face 0.0448 leaf 0.0478 neither 0.0502 (36 sheets) leaf-face +0.00301 [-0.00745, +0.0147] neither-face +0.00534 [-0.00384, +0.0162] p 0.1734 closest [14, 12, 10]
+  word height, same words                      face 0.0534 leaf 0.0505 neither 0.0594 (36 sheets) leaf-face -0.00294 [-0.0147, +0.00914] neither-face +0.00597 [-0.00271, +0.0152] p 0.3633 closest [12, 15, 9]
+      photo out                                face 0.0498 leaf 0.0524 neither 0.0585 (36 sheets) leaf-face +0.00259 [-0.0101, +0.0147] neither-face +0.00864 [-0.00158, +0.0187] p 0.1304 closest [14, 12, 10]
+  thick/thin, 2nd ruler                        face 0.0881 leaf 0.105 neither 0.113 (36 sheets) leaf-face +0.0169 [-0.00209, +0.0369] neither-face +0.0252 [+0.00949, +0.0427] p 0.0040 closest [19, 12, 5]
+      photo out                                face 0.0906 leaf 0.0957 neither 0.11 (36 sheets) leaf-face +0.00509 [-0.0165, +0.0291] neither-face +0.0195 [+0.00289, +0.0389] p 0.0775 closest [15, 15, 6]
+  stroke width, 2nd ruler                      face 0.0492 leaf 0.0526 neither 0.0619 (36 sheets) leaf-face +0.00342 [-0.0103, +0.0182] neither-face +0.0127 [+0.00208, +0.0249] p 0.0699 closest [12, 17, 7]
+      photo out                                face 0.049 leaf 0.0518 neither 0.0592 (36 sheets) leaf-face +0.00285 [-0.0102, +0.0164] neither-face +0.0102 [-0.000144, +0.0217] p 0.1016 closest [13, 16, 7]
+
+TEXT (distance between spelling profiles; word pages: 166 )
+  sign pairs in words, by sheet                same 0.293 other 0.355 (34 sheets)  gap +0.0622 [+0.0493, +0.0753]  same/other 0.83 [0.79, 0.86]  p 0.0002
+  sign pairs in words, by face                 face 0.408 leaf 0.407 neither 0.421 (36 sheets) leaf-face -0.00117 [-0.00994, +0.00854] neither-face +0.0133 [+0.00472, +0.0219] p 0.0752 closest [13, 15, 8]
+      label 1                                  same 0.334 other 0.409 (21 sheets)  gap +0.0746 [+0.0586, +0.0897]  same/other 0.82 [0.78, 0.85]  p 0.0002
+      label 1                                  face 0.461 leaf 0.469 neither 0.481 (21 sheets) leaf-face +0.00772 [-0.00299, +0.0194] neither-face +0.0203 [+0.00968, +0.0315] p 0.0045 closest [10, 7, 4]
+      label 2                                  same 0.229 other 0.255 (7 sheets)  gap +0.0254 [+0.00662, +0.0446]  same/other 0.90 [0.81, 0.98]  p 0.0310
+      label 2                                  face 0.326 leaf 0.318 neither 0.337 (10 sheets) leaf-face -0.00885 [-0.0246, +0.00718] neither-face +0.0107 [-0.00438, +0.0248] p 0.4551 closest [3, 6, 1]
+      label 3                                  same 0.225 other 0.286 (6 sheets)  gap +0.0613 [+0.0365, +0.0818]  same/other 0.79 [0.72, 0.87]  p 0.0016
+      label 3                                  face 0.266 leaf 0.241 neither 0.291 (4 sheets) leaf-face -0.0258 [-0.0517, -0.00269] neither-face +0.0243 [+0.0103, +0.0384] p 0.4921 closest [0, 4, 0]
+  whole words, by sheet                        same 0.833 other 0.87 (34 sheets)  gap +0.0365 [+0.0207, +0.0513]  same/other 0.96 [0.94, 0.98]  p 0.0002
+  whole words, by face                         face 1.15 leaf 1.15 neither 1.17 (36 sheets) leaf-face -0.00762 [-0.0173, +0.00232] neither-face +0.0123 [+0.00438, +0.0203] p 0.2930 closest [10, 21, 5]
+      label 1                                  same 0.871 other 0.908 (21 sheets)  gap +0.0363 [+0.0174, +0.0552]  same/other 0.96 [0.94, 0.98]  p 0.0016
+      label 1                                  face 1.2 leaf 1.2 neither 1.22 (21 sheets) leaf-face -0.00436 [-0.0188, +0.0102] neither-face +0.023 [+0.012, +0.0348] p 0.0824 closest [9, 10, 2]
+      label 2                                  same 0.734 other 0.758 (7 sheets)  gap +0.024 [+0.00308, +0.0441]  same/other 0.97 [0.94, 1.00]  p 0.0464
+      label 2                                  face 1.05 leaf 1.04 neither 1.08 (10 sheets) leaf-face -0.0119 [-0.0242, +0.00163] neither-face +0.0275 [+0.0162, +0.0403] p 0.2245 closest [2, 8, 0]
+      label 3                                  same 0.816 other 0.868 (6 sheets)  gap +0.0518 [+0.00177, +0.0909]  same/other 0.94 [0.89, 1.00]  p 0.0094
+      label 3                                  face 1.01 leaf 0.98 neither 1.07 (4 sheets) leaf-face -0.0254 [-0.0484, -0.00253] neither-face +0.0638 [+0.0603, +0.0678] p 0.2875 closest [1, 3, 0]
+
+DO TEXT AND ANGLE GO TOGETHER? leaf pairs, same quire and label; rank corr of the two distances; shuffle leaves' angles inside the group
+  sign pairs in words, other sheets only: -0.01, 198 pairs, p 0.506
+  sign pairs in words, all: +0.13, 237 pairs, p 0.048
+   same-sheet drop in angle distance: alone -3.81, with text distance held -3.88
+  whole words, other sheets only: -0.02, 198 pairs, p 0.556
+  whole words, all: +0.05, 237 pairs, p 0.294
+   same-sheet drop in angle distance: alone -3.81, with text distance held -3.83
+
+DO THE SIGNALS CHANGE TOGETHER ACROSS FACES? size and sign of face difference against the angle's
+  slant of upright strokes   signed +0.04 (p 0.82) size +0.36 (p 0.03)
+  thick against thin         signed +0.03 (p 0.88) size +0.19 (p 0.26)
+  ink darkness               signed +0.02 (p 0.91) size +0.34 (p 0.05)
+  stroke width               signed +0.15 (p 0.37) size +0.07 (p 0.67)
+  blob height                signed +0.29 (p 0.08) size +0.17 (p 0.34)
+  word width, same words     signed -0.14 (p 0.40) size +0.17 (p 0.31)
+  word height, same words    signed +0.28 (p 0.10) size +0.21 (p 0.21)
+  thick/thin, 2nd ruler      signed -0.19 (p 0.28) size +0.06 (p 0.73)
+  stroke width, 2nd ruler    signed +0.09 (p 0.58) size +0.11 (p 0.52)

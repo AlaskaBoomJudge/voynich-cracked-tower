@@ -1,0 +1,86 @@
+copy differs from pages.json f57v (74.7397216124448, 1.0166336774599605) 75.50339791740126 1.0170232965593142
+share of measured stroke points NOT in words:
+   L1 plants median 0.32, max 0.94 pages over a third: 41 of 91
+   L2 plants median 0.30, max 0.47 pages over a third: 9 of 20
+   L2 bathing median 0.18, max 0.35 pages over a third: 1 of 19
+   L3 stars median 0.10, max 0.40 pages over a third: 1 of 24
+f54r {'full': (-85.96709883625127, 1.2545769192178178), 'text_oldtilt': (76.48564806804534, 1.3323939549748056), 'text': (76.74544744904546, 1.3322467436107532), 'draw': (-63.86948299638414, 1.3055812819424282), 'share': 0.47977378336515253, 'lt': np.float64(-2.7000000000000117)} -2.4999999999999987
+published minus text-only angle: median |gap| 2.8, over 5 deg 38, over 10 deg 9 of 148
+tilt, all marks vs text only: |gap| median 0.1, over 1 deg on 12 of 172 pages, worst [(-5.9, 'f73v'), (-4.7, 'f57v'), (-4.0, 'f71r'), (-2.9, 'f108v'), (-2.6, 'f16v'), (2.5, 'f31r'), (-2.4, 'f49v'), (2.0, 'f38v')]
+drawing strokes angle, label 1 plants 77.2 vs text 43.9 (52 pages)
+
+AS PUBLISHED, clear >= 1.0
+  L1 plants    48.7 [+46.0, +51.8]  spread 10.2  91 pages 24 sheets
+  L2 plants    44.4 [+41.9, +46.6]  spread 7.3  20 pages 5 sheets
+  L2 bathing   35.9 [+29.6, +42.0]  spread 7.6  19 pages 5 sheets
+  L3 stars     40.4 [+36.3, +44.0]  spread 6.0  24 pages 7 sheets
+  L1 plants - L2 plants: +4.3 [+0.8, +8.2]
+  L2 plants - L2 bathing: +8.5 [+1.8, +15.2]
+  L2 bathing - L3 stars: -4.5 [-11.1, +2.8]
+
+WORDS ONLY, tilt from words, clear >= 1.0
+  L1 plants    43.8 [+41.4, +46.6]  spread 8.3  90 pages 24 sheets
+  L2 plants    39.6 [+37.7, +42.3]  spread 4.8  20 pages 5 sheets
+  L2 bathing   35.0 [+29.9, +40.8]  spread 7.0  19 pages 5 sheets
+  L3 stars     40.1 [+36.0, +43.6]  spread 6.0  24 pages 7 sheets
+  L1 plants - L2 plants: +4.2 [+0.7, +7.5]
+  L2 plants - L2 bathing: +4.6 [-2.1, +10.6]
+  L2 bathing - L3 stars: -5.1 [-11.4, +2.2]
+
+AS PUBLISHED, clear >= 1.25
+  L1 plants    47.8 [+45.3, +50.4]  spread 9.4  81 pages 23 sheets
+  L2 plants    43.1 [+41.3, +44.7]  spread 6.8  14 pages 4 sheets
+  L2 bathing   35.9 [+29.6, +42.0]  spread 7.6  19 pages 5 sheets
+  L3 stars     40.4 [+36.3, +44.0]  spread 6.0  24 pages 7 sheets
+  L1 plants - L2 plants: +4.8 [+1.9, +7.9]
+  L2 plants - L2 bathing: +7.1 [+0.3, +13.3]
+  L2 bathing - L3 stars: -4.5 [-11.1, +2.8]
+
+WORDS ONLY, tilt from words, clear >= 1.25
+  L1 plants    43.8 [+41.4, +46.6]  spread 8.3  90 pages 24 sheets
+  L2 plants    39.6 [+37.7, +42.3]  spread 4.8  20 pages 5 sheets
+  L2 bathing   35.0 [+29.9, +40.8]  spread 7.0  19 pages 5 sheets
+  L3 stars     40.1 [+36.0, +43.6]  spread 6.0  24 pages 7 sheets
+  L1 plants - L2 plants: +4.2 [+0.7, +7.5]
+  L2 plants - L2 bathing: +4.6 [-2.1, +10.6]
+  L2 bathing - L3 stars: -5.1 [-11.4, +2.2]
+
+AS PUBLISHED, clear >= 1.4
+  L1 plants    47.2 [+45.1, +49.5]  spread 7.5  61 pages 22 sheets
+  L2 plants    44.2 [+43.4, +45.3]  spread 3.5  10 pages 3 sheets
+  L2 bathing   35.9 [+29.6, +42.0]  spread 7.6  19 pages 5 sheets
+  L3 stars     40.4 [+36.3, +44.0]  spread 6.0  24 pages 7 sheets
+  L1 plants - L2 plants: +3.0 [+0.6, +5.5]
+  L2 plants - L2 bathing: +8.3 [+1.5, +14.3]
+  L2 bathing - L3 stars: -4.5 [-11.1, +2.8]
+
+WORDS ONLY, tilt from words, clear >= 1.4
+  L1 plants    43.1 [+41.3, +45.0]  spread 6.7  81 pages 23 sheets
+  L2 plants    39.6 [+37.7, +42.3]  spread 4.8  20 pages 5 sheets
+  L2 bathing   35.0 [+29.9, +40.8]  spread 7.0  19 pages 5 sheets
+  L3 stars     40.1 [+36.0, +43.6]  spread 6.0  24 pages 7 sheets
+  L1 plants - L2 plants: +3.5 [+0.5, +6.2]
+  L2 plants - L2 bathing: +4.6 [-2.1, +10.6]
+  L2 bathing - L3 stars: -5.1 [-11.4, +2.2]
+
+WORDS ONLY, no tilt correction at all
+  L1 plants    43.7 [+41.1, +46.7]  spread 8.7  90 pages 24 sheets
+  L2 plants    39.5 [+38.1, +41.3]  spread 4.1  20 pages 5 sheets
+  L2 bathing   35.7 [+30.5, +41.5]  spread 7.1  19 pages 5 sheets
+  L3 stars     40.3 [+36.4, +43.9]  spread 5.8  24 pages 7 sheets
+  L1 plants - L2 plants: +4.1 [+1.0, +7.4]
+  L2 plants - L2 bathing: +3.9 [-2.6, +9.5]
+  L2 bathing - L3 stars: -4.6 [-10.9, +2.6]
+
+CONTRAST words only (median page)
+   L1 plants published 1.46 words 1.64 darkness 0.45 sharp 0.310 blob height 19 ink width 1.12
+   L2 plants published 1.40 words 1.63 darkness 0.49 sharp 0.320 blob height 19 ink width 1.19
+   L2 bathing published 1.74 words 1.95 darkness 0.59 sharp 0.322 blob height 22 ink width 1.29
+   L3 stars published 1.84 words 1.88 darkness 0.53 sharp 0.320 blob height 21 ink width 1.24
+
+TOP minus BOTTOM (steeper = more positive bottom)
+  all         166 pages; bottom-top: same tilt both halves +0.6 [-0.1, +1.2] | line tilt itself -0.3 [-0.5, -0.0] | own tilt taken off +0.9 [+0.2, +1.5] | darkness -0.002 contrast +0.038 sharp +0.0003
+  L1 plants   90 pages; bottom-top: same tilt both halves +0.4 [-0.6, +1.2] | line tilt itself -0.2 [-0.4, +0.1] | own tilt taken off +0.5 [-0.5, +1.4] | darkness +0.001 contrast +0.049 sharp +0.0004
+  L2 plants   20 pages; bottom-top: same tilt both halves +1.4 [-0.5, +3.3] | line tilt itself +0.2 [-0.4, +0.8] | own tilt taken off +1.2 [-0.5, +3.1] | darkness -0.006 contrast +0.054 sharp +0.0012
+  L2 bathing  19 pages; bottom-top: same tilt both halves -0.2 [-1.0, +0.4] | line tilt itself -0.7 [-1.4, +0.1] | own tilt taken off +0.5 [-0.7, +1.5] | darkness -0.017 contrast +0.021 sharp -0.0009
+  L3 stars    24 pages; bottom-top: same tilt both halves +0.0 [-1.3, +1.9] | line tilt itself -1.2 [-1.7, -0.7] | own tilt taken off +1.2 [-0.3, +3.3] | darkness -0.001 contrast +0.007 sharp +0.0002

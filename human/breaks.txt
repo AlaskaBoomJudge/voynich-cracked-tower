@@ -1,0 +1,9 @@
+A. likeness over chance, same pages
+  ordinary neighbors                          +0.14 [-0.57,+1.10]  2247 pairs, 70 pages
+  ordinary words, three apart                 +0.97 [-0.65,+2.69]  923 pairs, 56 pages
+  across a drawing                            -0.57 [-2.29,+1.13]  510 pairs, 70 pages
+  one word back on each side of the drawing   +3.66 [-0.24,+7.73]  170 pairs, 30 pages
+B. ink: 939 neighbor pairs on 15 pages; spread of change 0.044
+  jump over 1 spreads: 133 likely dips, likeness after a dip +1.4 points against other words, chance range [-4.0,+4.3]; word length 5.19 after a dip, 5.43 otherwise
+  jump over 1.5 spreads: 56 likely dips, likeness after a dip -0.4 points against other words, chance range [-6.2,+5.7]; word length 5.11 after a dip, 5.41 otherwise
+  jump over 2 spreads: 29 likely dips, likeness after a dip -2.9 points against other words, chance range [-8.0,+8.3]; word length 5.07 after a dip, 5.41 otherwise

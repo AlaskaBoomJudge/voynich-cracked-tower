@@ -1,0 +1,46 @@
+17465 words with boxes on 203 pages
+
+TEST 4 word width, after signs only (31 features), fit R2 0.91
+   seen 0 (nowhere else)   on other sheets: +0.54% of a mean word width  (1407 words)
+   seen 1 to 2             on other sheets: +0.89% of a mean word width  (1061 words)
+   seen 3 to 9             on other sheets: +0.89% of a mean word width  (1824 words)
+   seen 10 to 49           on other sheets: +0.58% of a mean word width  (3978 words)
+   seen 50 or more         on other sheets: -0.61% of a mean word width  (9195 words)
+   common minus rare: -1.31 [-2.02, -0.60]
+
+TEST 4 word width, after signs and their joins (156 features), fit R2 0.91
+   seen 0 (nowhere else)   on other sheets: +0.27% of a mean word width  (1407 words)
+   seen 1 to 2             on other sheets: +0.35% of a mean word width  (1061 words)
+   seen 3 to 9             on other sheets: +0.30% of a mean word width  (1824 words)
+   seen 10 to 49           on other sheets: +0.09% of a mean word width  (3978 words)
+   seen 50 or more         on other sheets: -0.18% of a mean word width  (9195 words)
+   common minus rare: -0.49 [-1.15, +0.14]
+  only words of 4 signs
+   seen 0 (nowhere else)   on other sheets: +0.66% of a mean word width  (284 words)
+   seen 1 to 2             on other sheets: +2.01% of a mean word width  (292 words)
+   seen 3 to 9             on other sheets: +0.40% of a mean word width  (540 words)
+   seen 10 to 49           on other sheets: +0.31% of a mean word width  (1514 words)
+   seen 50 or more         on other sheets: +0.29% of a mean word width  (2233 words)
+   common minus rare: -1.06 [-1.92, -0.12]
+  only words of 5 signs
+   seen 0 (nowhere else)   on other sheets: +1.47% of a mean word width  (382 words)
+   seen 1 to 2             on other sheets: +0.32% of a mean word width  (369 words)
+   seen 3 to 9             on other sheets: +0.54% of a mean word width  (622 words)
+   seen 10 to 49           on other sheets: +0.43% of a mean word width  (870 words)
+   seen 50 or more         on other sheets: -0.03% of a mean word width  (1587 words)
+   common minus rare: -0.93 [-1.99, +0.06]
+  only words of 6 signs
+   seen 0 (nowhere else)   on other sheets: -0.40% of a mean word width  (385 words)
+   seen 1 to 2             on other sheets: -0.61% of a mean word width  (178 words)
+   seen 3 to 9             on other sheets: -0.38% of a mean word width  (238 words)
+   seen 10 to 49           on other sheets: -0.40% of a mean word width  (306 words)
+   seen 50 or more         on other sheets: -0.08% of a mean word width  (494 words)
+   common minus rare: +0.39 [-0.76, +1.58]
+
+TEST 4b space before the word, after the two facing signs, length and page
+   seen 0 (nowhere else)   on other sheets: +0.36% of a mean word width  (928 words)
+   seen 1 to 2             on other sheets: -0.11% of a mean word width  (674 words)
+   seen 3 to 9             on other sheets: +0.20% of a mean word width  (1199 words)
+   seen 10 to 49           on other sheets: +0.03% of a mean word width  (2633 words)
+   seen 50 or more         on other sheets: -0.09% of a mean word width  (6153 words)
+   common minus rare: -0.25 [-0.68, +0.19]

@@ -1,0 +1,61 @@
+CLAIM A, plain
+  angle, words only                            same 3.24 other 6.98 (34 sheets)  gap +3.74 [+2.44, +5.06]  same/other 0.46 [0.32, 0.62]  p 0.0002
+    label 1                                    same 3.94 other 6.66 (21 sheets)  gap +2.72 [+0.978, +4.6]  same/other 0.59 [0.37, 0.83]  p 0.0096
+    label 2                                    same 2.54 other 7.86 (7 sheets)  gap +5.32 [+3.22, +7.17]  same/other 0.32 [0.16, 0.55]  p 0.0128
+    label 3                                    same 1.61 other 7.06 (6 sheets)  gap +5.46 [+3.38, +7.91]  same/other 0.23 [0.13, 0.39]  p 0.0064
+    without middle sheets                      same 3.11 other 7.14 (25 sheets)  gap +4.03 [+2.43, +5.56]  same/other 0.44 [0.28, 0.63]  p 0.0002
+    plants, label 1                            same 3.86 other 6.58 (21 sheets)  gap +2.72 [+0.998, +4.48]  same/other 0.59 [0.37, 0.84]  p 0.0114
+    quire+label+subject all the same           same 3.11 other 6.44 (31 sheets)  gap +3.33 [+2.17, +4.51]  same/other 0.48 [0.34, 0.64]  p 0.0004
+    second ruler (sheet_survey, 2.3)           same 4.37 other 6.71 (34 sheets)  gap +2.34 [+0.782, +3.89]  same/other 0.65 [0.44, 0.88]  p 0.0060
+    left out: f54r                             same 2.89 other 6.62 (34 sheets)  gap +3.74 [+2.33, +5.06]  same/other 0.44 [0.29, 0.62]  p 0.0002
+    left r with right r                        same 6.87 other 8.27 (33 sheets)  gap +1.41 [-0.316, +3.14]  same/other 0.83 [0.64, 1.05]  p 0.0670
+    left v with right v                        same 5.47 other 7.49 (32 sheets)  gap +2.03 [-0.299, +4.24]  same/other 0.73 [0.49, 1.04]  p 0.0658
+    left r with right v                        same 5.3 other 6.98 (32 sheets)  gap +1.68 [-0.121, +3.2]  same/other 0.76 [0.55, 0.99]  p 0.0466
+    left v with right r                        same 4.34 other 9.79 (33 sheets)  gap +5.45 [+4.01, +7.02]  same/other 0.44 [0.33, 0.58]  p 0.0002
+  rulers agree: rank corr 0.85, median gap 2.8
+
+1. PHOTO AND PARCHMENT facts: do they agree inside sheets, and do they go with angle (rank corr of page values, group means off)?
+  photo height | with angle +0.00              same 20.8 other 21.2 (34 sheets)  gap +0.408 [-5.48, +6.02]  same/other 0.98 [0.69, 1.24]  p 0.3781
+  brightness | with angle +0.13                same 3 other 4.16 (34 sheets)  gap +1.15 [+0.421, +1.96]  same/other 0.72 [0.55, 0.90]  p 0.0104
+  warmth (red/blue) | with angle -0.25         same 0.017 other 0.0239 (34 sheets)  gap +0.00693 [+0.00268, +0.0117]  same/other 0.71 [0.55, 0.88]  p 0.0020
+  red/green | with angle -0.24                 same 0.0071 other 0.0096 (34 sheets)  gap +0.0025 [+0.000745, +0.0045]  same/other 0.74 [0.56, 0.93]  p 0.0048
+  left-right shade | with angle +0.04          same 0.0168 other 0.0152 (34 sheets)  gap -0.00159 [-0.00486, +0.00128]  same/other 1.10 [0.90, 1.31]  p 0.8736
+  sharpness | with angle +0.05                 same 0.004 other 0.00563 (34 sheets)  gap +0.00164 [+0.000243, +0.00309]  same/other 0.71 [0.51, 0.95]  p 0.0496
+  page/line tilt | with angle -0.09            same 0.766 other 0.979 (34 sheets)  gap +0.213 [+0.00952, +0.399]  same/other 0.78 [0.59, 0.99]  p 0.0120
+  parchment roughness | with angle -0.06       same 0.309 other 0.373 (34 sheets)  gap +0.0637 [-0.0091, +0.142]  same/other 0.83 [0.65, 1.02]  p 0.0566
+  grain, level/upright | with angle -0.09      same 0.0486 other 0.0476 (34 sheets)  gap -0.00102 [-0.0121, +0.00955]  same/other 1.02 [0.79, 1.25]  p 0.5627
+  grain, diagonal | with angle -0.06           same 0.015 other 0.0216 (34 sheets)  gap +0.00657 [+0.00105, +0.0116]  same/other 0.70 [0.49, 0.93]  p 0.0168
+  visible leaf area | with angle +0.06         same 0.0544 other 0.0614 (34 sheets)  gap +0.007 [-0.0101, +0.0245]  same/other 0.89 [0.61, 1.17]  p 0.1124
+  stroke points | with angle +0.06             same 0.201 other 0.256 (34 sheets)  gap +0.0549 [+0.000979, +0.105]  same/other 0.79 [0.59, 0.99]  p 0.0146
+  words | with angle -0.02                     same 0.182 other 0.245 (34 sheets)  gap +0.0637 [+0.00608, +0.122]  same/other 0.74 [0.55, 0.96]  p 0.0230
+  blob height | with angle +0.03               same 1.64 other 2.59 (34 sheets)  gap +0.951 [+0.424, +1.56]  same/other 0.63 [0.47, 0.82]  p 0.0046
+  word width, same words | with angle -0.14    same 0.0351 other 0.0643 (34 sheets)  gap +0.0292 [+0.0144, +0.0457]  same/other 0.55 [0.39, 0.73]  p 0.0026
+  word height, same words | with angle +0.21   same 0.0397 other 0.054 (34 sheets)  gap +0.0142 [-0.00104, +0.0286]  same/other 0.74 [0.54, 1.02]  p 0.0646
+
+2. ANGLE after taking things out (within-group slopes)
+  photo+parchment (11) R2 0.15                 same 3.78 other 6.58 (34 sheets)  gap +2.8 [+1.38, +4.22]  same/other 0.57 [0.41, 0.78]  p 0.0008
+  amount and size (5) R2 0.23                  same 3.55 other 6.23 (34 sheets)  gap +2.67 [+1.21, +4.25]  same/other 0.57 [0.40, 0.77]  p 0.0012
+  letter mix (15) R2 0.12                      same 3.19 other 6.02 (34 sheets)  gap +2.83 [+1.73, +3.95]  same/other 0.53 [0.37, 0.72]  p 0.0002
+  photo+amount+mix (31) R2 0.45                same 3.41 other 4.89 (34 sheets)  gap +1.48 [+0.47, +2.57]  same/other 0.70 [0.51, 0.90]  p 0.0034
+  ink darkness, thick/thin, stroke width R2 0.02 same 3.4 other 6.99 (34 sheets)  gap +3.58 [+2.33, +4.82]  same/other 0.49 [0.35, 0.63]  p 0.0002
+
+3. TEXT
+  every page reweighted to one letter mix      same 2.92 other 7.28 (34 sheets)  gap +4.36 [+3.03, +5.73]  same/other 0.40 [0.27, 0.55]  p 0.0002
+  4000 stroke points from every page           same 3.19 other 6.82 (34 sheets)  gap +3.63 [+2.36, +5.01]  same/other 0.47 [0.32, 0.63]  p 0.0002
+  blobs under 21 px (no tall signs)            same 3.69 other 6.49 (34 sheets)  gap +2.8 [+1.73, +3.85]  same/other 0.57 [0.43, 0.73]  p 0.0002
+  made-up pages, same words, other sheets' pen same 0.457 other 0.535 (34 sheets)  gap +0.0782 [-0.0807, +0.229]  same/other 0.85 [0.61, 1.17]  p 0.1840
+     spread inside groups: real 6.49, made-up 0.66 degrees; rank corr 0.04
+  angle minus made-up angle                    same 3.32 other 7.06 (34 sheets)  gap +3.74 [+2.53, +4.95]  same/other 0.47 [0.33, 0.62]  p 0.0002
+
+4. PLACE IN THE QUIRE
+  leaves 1-1 apart: same sheet 4.15 (7), other sheets 8.12 (44)
+  leaves 2-3 apart: same sheet 3.33 (10), other sheets 6.38 (68)
+  leaves 4-5 apart: same sheet 3.31 (9), other sheets 6.82 (44)
+  leaves 6-7 apart: same sheet 3.58 (9), other sheets 5.16 (22)
+  leaves 8-13 apart: same sheet 2.02 (4), other sheets 9.65 (20)
+  same sheet against others in the same group, distance within one: gap +4.12 [+2.53, +5.64], 31 sheets
+  swap right leaves of two NEIGHBOR sheets: true pairing better by +5.07 degrees, better in 19 of 21; sign-flip p 0.0001
+
+5. INNER FACE (left back + right front) and OUTER FACE, without middle sheets
+  inner face                                   same 4.36 other 10 (24 sheets)  gap +5.69 [+3.98, +7.55]  same/other 0.43 [0.30, 0.60]  p 0.0002
+  outer face                                   same 4.43 other 7.46 (24 sheets)  gap +3.03 [+1.36, +4.65]  same/other 0.59 [0.41, 0.80]  p 0.0104

@@ -1,0 +1,80 @@
+pages where no word was common enough for the size measure (filled with the mean): []
+CLAIM B
+  angle                                        face 5.26 leaf 6.21 neither 6.47 (36 sheets) leaf-face +0.953 [-0.211, +2.13] neither-face +1.22 [+0.222, +2.25] p 0.0131 closest [19, 11, 6]
+    front/back average left in                 face 5.26 leaf 6.23 neither 6.47 (36 sheets) leaf-face +0.961 [-0.188, +2.11] neither-face +1.21 [+0.182, +2.25] p 0.0142 closest [19, 11, 6]
+    clear pages >= 1.0                         face 5.26 leaf 6.21 neither 6.47 (36 sheets) leaf-face +0.953 [-0.195, +2.12] neither-face +1.22 [+0.228, +2.31] p 0.0143 closest [19, 11, 6]
+    clear pages >= 1.4                         face 4.77 leaf 5.66 neither 6.25 (30 sheets) leaf-face +0.886 [-0.538, +2.32] neither-face +1.48 [+0.393, +2.64] p 0.0209 closest [15, 11, 4]
+    clear pages >= 1.5                         face 4.35 leaf 5.4 neither 6.02 (24 sheets) leaf-face +1.06 [-0.385, +2.59] neither-face +1.68 [+0.569, +2.96] p 0.0099 closest [12, 10, 2]
+    label 1                                    face 5.48 leaf 7.01 neither 7.38 (21 sheets) leaf-face +1.53 [-0.233, +3.31] neither-face +1.9 [+0.523, +3.41] p 0.0092 closest [13, 5, 3]
+    label 2                                    face 4.73 leaf 4.15 neither 4.43 (10 sheets) leaf-face -0.578 [-1.58, +0.454] neither-face -0.304 [-1.39, +0.69] p 0.7957 closest [2, 5, 3]
+    label 3                                    face 3.44 leaf 4.93 neither 5.23 (4 sheets) leaf-face +1.49 [-0.598, +4.15] neither-face +1.79 [+0, +4.24] p 0.1072 closest [2, 2, 0]
+    without f54r's sheet                       face 5.04 leaf 5.96 neither 6.22 (35 sheets) leaf-face +0.927 [-0.248, +2.17] neither-face +1.19 [+0.142, +2.31] p 0.0194 closest [18, 11, 6]
+    squared differences                        face 45.6 leaf 69.1 neither 72.3 (36 sheets) leaf-face +23.5 [+3.34, +45.6] neither-face +26.7 [+8.72, +47.4] p 0.0020 closest [19, 11, 6]
+    second ruler (2.3)                         face 5.3 leaf 6.51 neither 6.41 (33 sheets) leaf-face +1.2 [-0.00543, +2.66] neither-face +1.11 [-0.177, +2.6] p 0.0238 closest [14, 10, 9]
+    one letter mix                             face 5.05 leaf 6.09 neither 6.23 (35 sheets) leaf-face +1.04 [+0.0485, +2.05] neither-face +1.17 [+0.274, +2.12] p 0.0060 closest [20, 8, 7]
+    4000 points a page                         face 5.26 leaf 6.33 neither 6.65 (35 sheets) leaf-face +1.07 [-0.15, +2.25] neither-face +1.39 [+0.359, +2.46] p 0.0063 closest [17, 11, 7]
+    no tall signs                              face 5.13 leaf 5.78 neither 6.26 (36 sheets) leaf-face +0.643 [-0.603, +1.9] neither-face +1.13 [+0.164, +2.23] p 0.0434 closest [17, 10, 9]
+    made-up pages, same words                  face 0.742 leaf 0.821 neither 0.761 (36 sheets) leaf-face +0.0792 [-0.059, +0.235] neither-face +0.0194 [-0.161, +0.201] p 0.2382 closest [15, 9, 12]
+    photo+parchment out                        face 5.16 leaf 6.08 neither 6.14 (36 sheets) leaf-face +0.92 [-0.0831, +1.95] neither-face +0.988 [+0.0282, +1.99] p 0.0173 closest [19, 9, 8]
+    amount and size out                        face 4.83 leaf 5.69 neither 5.7 (36 sheets) leaf-face +0.856 [-0.0804, +1.9] neither-face +0.87 [-0.17, +1.94] p 0.0262 closest [17, 12, 7]
+    letter mix out                             face 5.01 leaf 6.42 neither 6.59 (36 sheets) leaf-face +1.42 [+0.206, +2.74] neither-face +1.59 [+0.459, +2.85] p 0.0024 closest [22, 8, 6]
+    all 31 out                                 face 4.29 leaf 5.31 neither 5.28 (36 sheets) leaf-face +1.01 [+0.224, +1.84] neither-face +0.987 [+0.0973, +1.87] p 0.0047 closest [17, 10, 9]
+    top halves                                 face 6.27 leaf 7.41 neither 7.31 (36 sheets) leaf-face +1.14 [-0.109, +2.41] neither-face +1.04 [-0.265, +2.38] p 0.0248 closest [13, 12, 11]
+    bottom halves                              face 5 leaf 6.31 neither 5.99 (36 sheets) leaf-face +1.32 [+0.113, +2.52] neither-face +0.989 [-0.259, +2.24] p 0.0156 closest [22, 6, 8]
+
+PHOTO facts by face
+  photo height                                 face 26.9 leaf 27.9 neither 18.9 (36 sheets) leaf-face +0.991 [-0.954, +2.65] neither-face -8.07 [-13.1, -3.44] p 0.9699 closest [11, 3, 22]
+  brightness                                   face 4.17 leaf 4.13 neither 3.73 (36 sheets) leaf-face -0.0376 [-0.611, +0.534] neither-face -0.446 [-1.18, +0.254] p 0.7811 closest [10, 11, 15]
+  warmth (red/blue)                            face 0.0183 leaf 0.024 neither 0.0265 (36 sheets) leaf-face +0.00565 [+0.00113, +0.0101] neither-face +0.00815 [+0.00524, +0.0114] p 0.0001 closest [25, 7, 4]
+  red/green                                    face 0.00753 leaf 0.0088 neither 0.00998 (36 sheets) leaf-face +0.00127 [-0.000576, +0.00312] neither-face +0.00245 [+0.00122, +0.0038] p 0.0053 closest [20, 10, 6]
+  left-right shade                             face 0.0272 leaf 0.0288 neither 0.0241 (36 sheets) leaf-face +0.00158 [-0.00124, +0.00493] neither-face -0.00311 [-0.00808, +0.00187] p 0.6434 closest [10, 10, 16]
+  sharpness                                    face 0.00691 leaf 0.00953 neither 0.0089 (36 sheets) leaf-face +0.00262 [+0.00143, +0.00382] neither-face +0.00199 [+0.00042, +0.00347] p 0.0002 closest [26, 5, 5]
+  page/line tilt                               face 1.79 leaf 2.09 neither 1.62 (36 sheets) leaf-face +0.301 [+0.0551, +0.565] neither-face -0.169 [-0.645, +0.263] p 0.3394 closest [12, 5, 19]
+  parchment roughness                          face 0.472 leaf 0.628 neither 0.592 (36 sheets) leaf-face +0.156 [+0.0366, +0.288] neither-face +0.12 [-0.0141, +0.266] p 0.0069 closest [16, 10, 10]
+  grain, level/upright                         face 0.0608 leaf 0.0619 neither 0.0599 (36 sheets) leaf-face +0.00109 [-0.007, +0.0104] neither-face -0.00088 [-0.0105, +0.00953] p 0.4756 closest [11, 12, 13]
+  grain, diagonal                              face 0.0199 leaf 0.0238 neither 0.0248 (36 sheets) leaf-face +0.00393 [-0.00179, +0.00976] neither-face +0.00492 [+0.000179, +0.00996] p 0.0269 closest [16, 9, 11]
+  visible leaf area                            face 0.0829 leaf 0.08 neither 0.0668 (36 sheets) leaf-face -0.00291 [-0.0226, +0.0135] neither-face -0.0161 [-0.0337, +0.00161] p 0.8654 closest [5, 12, 19]
+  stroke points                                face 0.258 leaf 0.222 neither 0.266 (36 sheets) leaf-face -0.0365 [-0.0932, +0.0171] neither-face +0.00812 [-0.0283, +0.0458] p 0.7217 closest [11, 15, 10]
+  words                                        face 0.245 leaf 0.204 neither 0.24 (36 sheets) leaf-face -0.0413 [-0.0811, -0.000899] neither-face -0.00502 [-0.0392, +0.0286] p 0.9081 closest [8, 20, 8]
+  blob height                                  face 1.72 leaf 1.8 neither 2.19 (36 sheets) leaf-face +0.0781 [-0.45, +0.617] neither-face +0.467 [+0.111, +0.868] p 0.0912 closest [17, 13, 6]
+  word width, same words                       face 0.0448 leaf 0.0485 neither 0.054 (36 sheets) leaf-face +0.0037 [-0.00611, +0.0138] neither-face +0.00924 [+0.00184, +0.0177] p 0.0474 closest [18, 12, 6]
+  word height, same words                      face 0.0534 leaf 0.0505 neither 0.0594 (36 sheets) leaf-face -0.00294 [-0.0147, +0.00928] neither-face +0.00597 [-0.00262, +0.0149] p 0.3628 closest [12, 15, 9]
+
+SKIN SIDE. Signed face difference = (1r+2v)/2 - (1v+2r)/2, outer face minus inner face of the folded sheet
+  all: mean -1.89 [-4.05, +0.35], outer steeper in 12 of 36, spread 6.66
+  label 1: mean -2.11 [-5.24, +1.14], outer steeper in 6 of 21, spread 7.41
+  label 2: mean -1.33 [-3.68, +0.93], outer steeper in 5 of 10, spread 3.71
+  label 3: mean +0.60 [-4.14, +7.67], outer steeper in 1 of 4, spread 6.23
+  spread of the face difference 6.66 (mean -1.89)
+  spread of the leaf difference 4.56 (mean -1.89)
+  spread of the front/back difference 4.60 (mean +0.28)
+  biggest sheets: [('C1', [17, 24], np.float64(16.6)), ('G3', [51, 54], np.float64(-15.3)), ('F1', [41, 48], np.float64(-13.0)), ('G4', [52, 53], np.float64(-11.8)), ('T5', [107, 112], np.float64(11.1)), ('E3', [35, 38], np.float64(-10.7)), ('A3', [3, 6], np.float64(-10.4)), ('D3', [27, 30], np.float64(8.3)), ('B3', [11, 14], np.float64(8.3)), ('M2', [76, 83], np.float64(-7.9))]
+  angle                  mean/spread -0.28; neighbor sheets: opposite sign in 18 of 26, rank corr -0.26 (p 0.19); with angle face difference +1.00 (p 0.00), sizes +1.00 (p 0.00)
+  photo height           mean/spread -0.49; neighbor sheets: opposite sign in 9 of 26, rank corr +0.48 (p 0.01); with angle face difference +0.17 (p 0.31), sizes -0.22 (p 0.21)
+  brightness             mean/spread +0.17; neighbor sheets: opposite sign in 12 of 26, rank corr -0.30 (p 0.14); with angle face difference +0.16 (p 0.34), sizes -0.06 (p 0.72)
+  warmth (red/blue)      mean/spread +0.07; neighbor sheets: opposite sign in 14 of 26, rank corr -0.26 (p 0.21); with angle face difference -0.16 (p 0.34), sizes -0.11 (p 0.52)
+  red/green              mean/spread -0.00; neighbor sheets: opposite sign in 12 of 26, rank corr -0.24 (p 0.24); with angle face difference -0.23 (p 0.18), sizes -0.05 (p 0.77)
+  left-right shade       mean/spread -0.27; neighbor sheets: opposite sign in 11 of 26, rank corr +0.20 (p 0.32); with angle face difference -0.14 (p 0.43), sizes -0.19 (p 0.26)
+  sharpness              mean/spread +0.09; neighbor sheets: opposite sign in 12 of 26, rank corr +0.01 (p 0.96); with angle face difference -0.01 (p 0.95), sizes +0.04 (p 0.81)
+  page/line tilt         mean/spread +0.42; neighbor sheets: opposite sign in 13 of 26, rank corr -0.16 (p 0.42); with angle face difference -0.21 (p 0.22), sizes -0.04 (p 0.80)
+  parchment roughness    mean/spread -0.06; neighbor sheets: opposite sign in 13 of 26, rank corr +0.33 (p 0.10); with angle face difference -0.14 (p 0.42), sizes -0.13 (p 0.44)
+  grain, level/upright   mean/spread -0.05; neighbor sheets: opposite sign in 13 of 26, rank corr -0.06 (p 0.77); with angle face difference -0.12 (p 0.48), sizes -0.52 (p 0.00)
+  grain, diagonal        mean/spread +0.32; neighbor sheets: opposite sign in 8 of 26, rank corr +0.43 (p 0.03); with angle face difference +0.10 (p 0.57), sizes -0.02 (p 0.90)
+  visible leaf area      mean/spread -0.36; neighbor sheets: opposite sign in 8 of 26, rank corr +0.46 (p 0.02); with angle face difference +0.08 (p 0.64), sizes -0.27 (p 0.12)
+  facing pages of different sheets, sheet average taken off: rank corr +0.23 (p 0.08, 58 openings)
+
+PLANTED FACE EFFECT: how often is it seen? sheets keep their averages; page noise 5.5 degrees
+   typical face gap 0 degrees: found 0.04
+   typical face gap 2 degrees: found 0.11
+   typical face gap 4 degrees: found 0.56
+   typical face gap 6 degrees: found 0.95
+
+MORE
+    without sheet C1                           face 5.25 leaf 5.92 neither 6.18 (35 sheets) leaf-face +0.661 [-0.451, +1.7] neither-face +0.93 [+0.0179, +1.83] p 0.0358 closest [18, 11, 6]
+    without sheet G3                           face 5.04 leaf 5.96 neither 6.22 (35 sheets) leaf-face +0.927 [-0.294, +2.17] neither-face +1.19 [+0.119, +2.29] p 0.0177 closest [18, 11, 6]
+    without sheet F1                           face 5.15 leaf 6.01 neither 6.29 (35 sheets) leaf-face +0.859 [-0.367, +2.05] neither-face +1.14 [+0.115, +2.21] p 0.0213 closest [17, 11, 7]
+    without C1, G3, F1                         face 4.9 leaf 5.42 neither 5.7 (33 sheets) leaf-face +0.515 [-0.648, +1.6] neither-face +0.801 [-0.115, +1.77] p 0.0789 closest [16, 11, 6]
+    without middle sheets                      face 4.99 leaf 6.19 neither 6.57 (30 sheets) leaf-face +1.2 [-0.122, +2.46] neither-face +1.59 [+0.498, +2.7] p 0.0042 closest [17, 10, 3]
+  face advantage, labels 1/3/5 minus label 2: +2.16, shuffle p 0.07
+  alternation of the face difference between neighbor sheets: opposite in 18 of 26, by shuffling sheets in the quire 14.6, p 0.05; mean product -3.6, p 0.57
+  inside quires, face difference by sheet: {'A': [np.float64(-2.0), np.float64(2.0), np.float64(-10.0), np.float64(4.0)], 'B': [np.float64(-2.0), np.float64(-4.0), np.float64(8.0)], 'C': [np.float64(17.0), np.float64(-3.0), np.float64(-6.0)], 'D': [np.float64(-5.0), np.float64(-5.0), np.float64(8.0), np.float64(-4.0)], 'E': [np.float64(-3.0), np.float64(3.0), np.float64(-11.0), np.float64(-1.0)], 'F': [np.float64(-13.0), np.float64(-6.0), np.float64(-5.0), np.float64(5.0)], 'G': [np.float64(-2.0), np.float64(3.0), np.float64(-15.0), np.float64(-12.0)], 'M': [np.float64(1.0), np.float64(-8.0), np.float64(1.0), np.float64(-2.0), np.float64(2.0)], 'Q': [np.float64(-6.0)], 'T': [np.float64(-1.0), np.float64(-5.0), np.float64(11.0), np.float64(-2.0)]}

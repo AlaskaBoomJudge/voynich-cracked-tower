@@ -1,0 +1,20 @@
+(5) CONJOINT HALVES. leaf = mean of its clear pages; same quire and same label only
+  cut 1: conjoint gap 4.4 (40), next sheet 8.7 (88), any other sheet in quire 7.3 (204); others minus conjoint +2.9 [+0.5, +5.7], shuffle p one-sided 0.000
+     page pairs, mean gap: {'same leaf': '8.8 (84)', 'other face': '7.9 (80)', 'same face of the sheet (r+v)': '7.9 (80)'} other sheet same quire 8.9 (784) other quire 10.8
+  cut 1.25: conjoint gap 4.2 (37), next sheet 8.4 (84), any other sheet in quire 7.3 (200); others minus conjoint +3.1 [+0.5, +5.7], shuffle p one-sided 0.000
+     page pairs, mean gap: {'same leaf': '7.0 (66)', 'other face': '6.5 (64)', 'same face of the sheet (r+v)': '6.1 (65)'} other sheet same quire 8.8 (691) other quire 9.0
+  cut 1.4: conjoint gap 5.1 (32), next sheet 9.5 (78), any other sheet in quire 8.2 (184); others minus conjoint +3.2 [+0.6, +5.7], shuffle p one-sided 0.000
+     page pairs, mean gap: {'same leaf': '5.8 (48)', 'other face': '6.4 (46)', 'same face of the sheet (r+v)': '5.6 (48)'} other sheet same quire 8.7 (550) other quire 8.7
+
+shares of page variance (nested, label removed, REML-free method: covariances of page pairs), cut 1.25
+  all: ({'leaf': np.float64(0.23), 'sheet': np.float64(0.37), 'quire': np.float64(-0.06), 'far': np.float64(-0.03)}, np.float64(7.6))
+  label 1 ({'leaf': np.float64(0.14), 'sheet': np.float64(0.27), 'quire': np.float64(-0.06), 'far': np.float64(-0.02)}, np.float64(7.9))
+  label 2 ({'leaf': np.float64(0.42), 'sheet': np.float64(0.52), 'quire': np.float64(-0.02), 'far': np.float64(-0.1)}, np.float64(8.0))
+  label 3 ({'leaf': np.float64(0.3), 'sheet': np.float64(0.6), 'quire': np.float64(-0.12), 'far': np.float64(-0.04)}, np.float64(6.2))
+
+PLANT: give both halves of a sheet a shared shift of spread s (sheets of label 1-3); how often is shuffle p<.05? cut 1.25
+  spread 0: 7%
+  spread 3: 24%
+  spread 5: 64%
+  spread 7: 96%
+  spread 10: 100%

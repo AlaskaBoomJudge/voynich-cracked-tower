@@ -1,0 +1,18 @@
+== exact copying, practice
+copy exactly, look 0.5909030461384024, start 0.6294492180367706, other 0.0668552092353763  38.5  matches [37.7 39.4]  text spread 3.1  kinds [30 27 50 27 35 79 22]  table [7314, 5488]
+copy exactly, look 0.5909030461384024, start 0, other 0.0668552092353763  51.7  matches [44.7 58.7]  text spread 2.1  kinds [24 21 33 54 68 81 80]  table [7314, 5488]
+copy exactly, look 0.3, start 0.6294492180367706, other 0  61.3  matches [59.4 63.3]  text spread 2.8  kinds [47 63 63 58 67 76 56]  table [7314, 5488]
+copy exactly, look 0.15, start 0.6294492180367706, other 0  71.0  matches [68.4 73.7]  text spread 2.4  kinds [52 71 75 62 84 75 77]  table [7314, 5488]
+copy exactly, look 0.15, start 0, other 0       62.7  matches [57.7 67.8]  text spread 3.5  kinds [43 52 64 58 87 78 58]  table [7314, 5488]
+copy exactly, look 0.07, start 0.6294492180367706, other 0  70.7  matches [66.7 74.7]  text spread 2.8  kinds [56 71 69 63 88 75 72]  table [7314, 5488]
+copy exactly, look 0.03, start 0.6294492180367706, other 0  69.2  matches [66.  72.4]  text spread 3.1  kinds [58 71 66 58 90 76 65]  table [7314, 5488]
+copy exactly, look 0, start 0, other 0          68.6  matches [65.2 72.1]  text spread 2.6  kinds [59 75 63 57 90 76 61]  table [7314, 5488]
+== exact copying, contest
+copy exactly, look 0.5909030461384024, start 0.6294492180367706, other 0.0668552092353763  37.8  matches [43.2 43.4 30.  34.4]  text spread 3.1  kinds [28 40 45  9 32 85 26]  table [10667, 9458, 10146, 10186]
+copy exactly, look 0.5909030461384024, start 0, other 0.0668552092353763  50.8  matches [61.5 57.3 40.  44.4]  text spread 2.8  kinds [26 47 41 33 57 70 81]  table [10667, 9458, 10146, 10186]
+copy exactly, look 0.3, start 0.6294492180367706, other 0  60.1  matches [63.9 63.1 50.7 62.8]  text spread 2.9  kinds [49 77 59 59 52 82 42]  table [10667, 9458, 10146, 10186]
+copy exactly, look 0.15, start 0.6294492180367706, other 0  68.0  matches [72.9 72.2 60.5 66.6]  text spread 2.8  kinds [56 87 66 54 64 79 72]  table [10667, 9458, 10146, 10186]
+copy exactly, look 0.15, start 0, other 0       66.1  matches [74.3 80.9 54.6 54.5]  text spread 3.0  kinds [48 80 79 46 72 78 59]  table [10667, 9458, 10146, 10186]
+copy exactly, look 0.07, start 0.6294492180367706, other 0  69.3  matches [76.8 77.6 60.4 62.6]  text spread 2.5  kinds [58 88 72 48 70 78 71]  table [10667, 9458, 10146, 10186]
+copy exactly, look 0.03, start 0.6294492180367706, other 0  67.9  matches [75.3 77.4 57.6 61.4]  text spread 2.6  kinds [60 88 67 45 74 77 65]  table [10667, 9458, 10146, 10186]
+copy exactly, look 0, start 0, other 0          66.4  matches [73.4 76.2 54.3 61.9]  text spread 2.6  kinds [61 88 62 43 75 77 59]  table [10667, 9458, 10146, 10186]

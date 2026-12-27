@@ -1,0 +1,8 @@
+=== a5
+label 1 plants: sheets differ more than chance? share of shuffles as large 0.0000
+highest sheets: [(('O', '1'), np.float64(0.32), 4), (('G', '3'), np.float64(0.29), 4), (('C', '2'), np.float64(0.14), 3), (('F', '4'), np.float64(0.12), 4), (('B', '3'), np.float64(0.1), 2)]
+page spread inside label 1: real 0.156, made flat pages of the same lengths 0.091
+no labels, real: middle 9 separation 5.1
+  made, steady drift: middle 23.2 [18,28] separation 3.4
+  made, drift over 20%: middle 7.4 [4,9] separation 5.7
+  made, two flat styles: middle 0.2 [0,1] separation 12.6

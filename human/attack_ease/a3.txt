@@ -1,0 +1,25 @@
+17465 words; mean width px 45.8 widths off the 3 px grid: 0
+their two-step, signs: -1.31 [-2.41, -0.39]
+one joint fit, signs                                       common minus rare -1.64 [-2.36, -0.97]   (mid bins +0.13 -0.24)
+their two-step, signs+joins: -0.49 [-1.43, +0.38]
+one joint fit, signs+joins                                 common minus rare -0.20 [-1.27, +0.86]   (mid bins +0.22 +0.18)
+  signs+joins, ridge 3.0                                   common minus rare -2.27 [-3.53, -1.22]   (mid bins -0.59 -1.20)
+  signs+joins, ridge 0.3                                   common minus rare -0.47 [-1.54, +0.57]   (mid bins +0.11 -0.00)
+  signs+joins, ridge 0.001                                 common minus rare -0.19 [-1.26, +0.87]   (mid bins +0.23 +0.18)
+joint, signs+joins+triples                                 common minus rare +0.03 [-1.20, +1.34]   (mid bins +0.14 +0.08)
+joint, signs+joins, frequency inside own hand label        common minus rare -0.90 [-2.11, +0.06]   (mid bins +0.25 -0.01)
+joint, signs+joins, word length as steps                   common minus rare -0.83 [-1.86, +0.22]   (mid bins -0.35 -0.54)
+joint, signs+joins, hand label 1                           common minus rare -1.39 [-2.56, +0.59]   (mid bins +0.39 -0.29)
+joint, signs+joins, hand label 2                           common minus rare -0.25 [-2.81, +1.33]   (mid bins -0.49 +0.24)
+joint, signs+joins, hand label 3                           common minus rare +0.81 [-0.40, +1.93]   (mid bins -0.02 +0.07)
+joint, signs+joins, words of 2 to 3 signs                  common minus rare +0.83 [-1.02, +2.52]   (mid bins +0.56 +0.71)
+joint, signs+joins, words of 4 to 4 signs                  common minus rare -2.06 [-4.04, -0.35]   (mid bins -0.72 -1.01)
+joint, signs+joins, words of 5 to 5 signs                  common minus rare -0.94 [-3.37, +1.16]   (mid bins +0.01 -0.10)
+joint, signs+joins, words of 6 to 9 signs                  common minus rare +0.60 [-3.08, +3.06]   (mid bins +0.36 +0.09)
+
+planted: words seen 50+ times narrowed on top of what is there, before rounding to the 3 px grid; CHANGE in each measure (mean of 10)
+  1 percent tighter: two-step signs -0.49, two-step signs+joins -0.14, joint signs -1.02, joint signs+joins -1.08
+  2 percent tighter: two-step signs -1.01, two-step signs+joins -0.29, joint signs -2.10, joint signs+joins -2.18
+  4 percent tighter: two-step signs -2.10, two-step signs+joins -0.61, joint signs -4.36, joint signs+joins -4.55
+made with NO effect, 40 runs: two-step -0.47 sd 0.11, joint -0.07 sd 0.37
+same made data, joint fits: ridge 3 / words of 4 / words of 5 / hand label 1, mean [-1.86  0.01 -0.01 -0.23] sd [0.32 0.86 1.2  0.7 ]

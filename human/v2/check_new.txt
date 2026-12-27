@@ -1,0 +1,11 @@
+PROJECT\human/v2\scribe.py
+both                                         75.0 [81, 77, 67, 76] | Sign chains 83; Stock of words 80; Look-alike neighbors 71; Joins across spaces 77; Line starts, ends 71; Paragraph tops 76; Page to page 68; | words y+q/o 7% of y- words (14731)
+memory                                       73.6 [79, 76, 64, 75] | Sign chains 88; Stock of words 70; Look-alike neighbors 65; Joins across spaces 69; Line starts, ends 68; Paragraph tops 81; Page to page 75; | words y+q/o 6% of y- words (14548)
+eyes                                         74.1 [76, 72, 70, 78] | Sign chains 88; Stock of words 75; Look-alike neighbors 68; Joins across spaces 66; Line starts, ends 70; Paragraph tops 88; Page to page 64; | words y+q/o 6% of y- words (15004)
+none                                         72.9 [79, 74, 68, 70] | Sign chains 85; Stock of words 80; Look-alike neighbors 61; Joins across spaces 76; Line starts, ends 83; Paragraph tops 92; Page to page 33; | words y+q/o 3% of y- words (16401)
+both, no ruts                                78.5 [85, 80, 73, 76] | Sign chains 88; Stock of words 78; Look-alike neighbors 74; Joins across spaces 82; Line starts, ends 77; Paragraph tops 88; Page to page 63; | words y+q/o 5% of y- words (15320)
+both, no ruts, no looking                    71.6 [76, 75, 67, 68] | Sign chains 78; Stock of words 82; Look-alike neighbors 59; Joins across spaces 72; Line starts, ends 82; Paragraph tops 91; Page to page 36; | words y+q/o 3% of y- words (16936)
+
+real	5m23.656s
+user	0m0.000s
+sys	0m0.015s

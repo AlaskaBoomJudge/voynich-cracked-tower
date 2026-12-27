@@ -1,0 +1,49 @@
+
+TEST 1 all pages, bottom half against top half: 168 pages
+  avoid the start above    top 0.088 bottom 0.076  loss +14% [-12, +34]  undecided
+  special line starts      top 1.895 bottom 1.958  loss -3% [-10, +3]  EASY
+  special line ends        top 0.960 bottom 0.883  loss +8% [-5, +20]  EASY
+  words flow on            top 0.475 bottom 0.474  loss +0% [-7, +7]  EASY
+  sign order in words      top 4.847 bottom 4.838  loss +0% [-0, +1]  EASY
+
+last quarter against first quarter: 168 pages
+  avoid the start above    top 0.107 bottom 0.080  loss +26% [-4, +47]  undecided
+  special line starts      top 1.862 bottom 1.939  loss -4% [-13, +4]  EASY
+  special line ends        top 1.068 bottom 0.860  loss +19% [+4, +33]  undecided
+  words flow on            top 0.461 bottom 0.461  loss -0% [-10, +10]  EASY
+  sign order in words      top 4.843 bottom 4.834  loss +0% [-1, +1]  EASY
+
+TEST 2 longest third of pages, halves: 56 pages
+  avoid the start above    top 0.075 bottom 0.064  loss +15% [-38, +45]  undecided
+  special line starts      top 2.217 bottom 2.292  loss -3% [-13, +5]  EASY
+  special line ends        top 1.017 bottom 0.871  loss +14% [-3, +30]  undecided
+  words flow on            top 0.512 bottom 0.535  loss -4% [-12, +3]  EASY
+  sign order in words      top 5.066 bottom 5.063  loss +0% [-1, +1]  EASY
+
+TEST 3 hand label 1, halves: 88 pages
+  avoid the start above    top 0.111 bottom 0.095  loss +15% [-17, +37]  undecided
+  special line starts      top 1.333 bottom 1.328  loss +0% [-9, +8]  EASY
+  special line ends        top 0.728 bottom 0.761  loss -4% [-30, +17]  EASY
+  words flow on            top 0.316 bottom 0.284  loss +10% [-11, +26]  undecided
+  sign order in words      top 4.215 bottom 4.214  loss +0% [-1, +1]  EASY
+
+TEST 3 hand label 2, halves: 43 pages
+  avoid the start above    top 0.089 bottom 0.082  loss +7% [-43, +42]  undecided
+  special line starts      top 1.723 bottom 1.893  loss -10% [-21, -0]  EASY
+  special line ends        top 0.874 bottom 0.678  loss +22% [-2, +41]  undecided
+  words flow on            top 0.545 bottom 0.540  loss +1% [-10, +11]  EASY
+  sign order in words      top 5.295 bottom 5.232  loss +1% [+0, +2]  EASY
+
+TEST 3 hand label 3, halves: 28 pages
+  avoid the start above    top 0.061 bottom 0.041  loss +33% [-112, +87]  undecided
+  special line starts      top 2.910 bottom 2.889  loss +1% [-11, +12]  EASY
+  special line ends        top 1.384 bottom 1.243  loss +10% [-12, +28]  undecided
+  words flow on            top 0.512 bottom 0.552  loss -8% [-20, +3]  EASY
+  sign order in words      top 4.998 bottom 5.026  loss -1% [-2, +1]  EASY
+
+strength by hand label, all lines (one scoring table per label, learned on other sheets)
+  1: 88 pages  avoid 0.10 [0.08,0.12]  start 1.33 [1.24,1.44]  end 0.74 [0.66,0.83]  flow 0.30 [0.26,0.34]  order 4.21 [4.15,4.28]
+  2: 43 pages  avoid 0.09 [0.07,0.10]  start 1.80 [1.64,1.97]  end 0.77 [0.59,0.99]  flow 0.55 [0.51,0.58]  order 5.27 [5.18,5.34]
+  3: 28 pages  avoid 0.05 [0.02,0.08]  start 2.90 [2.69,3.10]  end 1.32 [1.15,1.48]  flow 0.53 [0.49,0.57]  order 5.01 [4.94,5.08]
+  4: 2 pages  avoid 0.12 [0.11,0.12]  start 1.32 [1.25,1.37]  end 1.25 [1.01,1.54]  flow 0.49 [0.48,0.54]  order 3.68 [3.67,3.68]
+  5: 6 pages  avoid 0.03 [-0.03,0.12]  start 1.06 [0.77,1.24]  end 1.02 [0.48,1.82]  flow 0.29 [0.22,0.38]  order 3.71 [3.65,3.78]

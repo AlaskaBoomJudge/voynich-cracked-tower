@@ -1,0 +1,16 @@
+angle, words only                              same sheet 3.40 (39 pairs) | other sheets, same quire and label 7.10 | next leaf, other sheet 8.09 | gap +3.70, shuffled p 0.0000
+  clearer pages (1.4)                          same sheet 3.08 (38 pairs) | other sheets, same quire and label 6.79 | next leaf, other sheet 7.64 | gap +3.70, shuffled p 0.0000
+  every page (1.0)                             same sheet 3.40 (40 pairs) | other sheets, same quire and label 7.10 | next leaf, other sheet 8.09 | gap +3.70, shuffled p 0.0000
+  without middle sheets                        same sheet 3.23 (32 pairs) | other sheets, same quire and label 7.45 | next leaf, other sheet 8.08 | gap +4.22, shuffled p 0.0000
+  fronts only                                  same sheet 6.97 (38 pairs) | other sheets, same quire and label 8.25 | next leaf, other sheet 9.40 | gap +1.29, shuffled p 0.0168
+  backs only                                   same sheet 5.62 (37 pairs) | other sheets, same quire and label 7.92 | next leaf, other sheet 9.17 | gap +2.30, shuffled p 0.0027
+  label 1                                      same sheet 3.95 (22 pairs) | other sheets, same quire and label 6.55 | next leaf, other sheet 7.64 | gap +2.60, shuffled p 0.0000
+  label 2                                      same sheet 2.97 (10 pairs) | other sheets, same quire and label 8.34 | next leaf, other sheet 9.32 | gap +5.37, shuffled p 0.0018
+  label 3                                      same sheet 1.61 (6 pairs) | other sheets, same quire and label 7.11 | next leaf, other sheet 7.96 | gap +5.50, shuffled p 0.0010
+  before taking off line tilt                  same sheet 3.35 (39 pairs) | other sheets, same quire and label 7.12 | next leaf, other sheet 8.04 | gap +3.77, shuffled p 0.0000
+line tilt itself                               same sheet 0.82 (39 pairs) | other sheets, same quire and label 0.89 | next leaf, other sheet 0.86 | gap +0.08, shuffled p 0.0127
+thick against thin                             same sheet 0.07 (40 pairs) | other sheets, same quire and label 0.11 | next leaf, other sheet 0.10 | gap +0.04, shuffled p 0.0018
+ink darkness                                   same sheet 0.03 (40 pairs) | other sheets, same quire and label 0.06 | next leaf, other sheet 0.05 | gap +0.03, shuffled p 0.0003
+stroke width                                   same sheet 0.07 (40 pairs) | other sheets, same quire and label 0.10 | next leaf, other sheet 0.09 | gap +0.02, shuffled p 0.0612
+writing height                                 same sheet 1.61 (40 pairs) | other sheets, same quire and label 2.00 | next leaf, other sheet 1.57 | gap +0.40, shuffled p 0.0203
+photo sharpness                                same sheet 0.00 (40 pairs) | other sheets, same quire and label 0.01 | next leaf, other sheet 0.01 | gap +0.00, shuffled p 0.0198

@@ -1,0 +1,70 @@
+
+
+##### D #####
+POOLED-spread ranges, with and without f54r
+ cut 1 without (): 1 plants-2 plants +4.6 [-3.0, +12.2] p=0.221 | 1 plants, quires D-G-2 plants +4.8 [-2.6, +12.3] p=0.186 | 2 plants-2 bathing +8.6 [+0.5, +16.7] p=0.040 | 2 all-3 all -2.9 [-9.6, +3.8] p=0.371 | 1 all-2 all +9.8 [+3.3, +16.3] p=0.004
+     1-2 plants shuffle p: sheets equal 0.220; pages equal (+4.5) 0.208
+     drift label 1 all +7.4 [+1.5, +13.4] per 10 quires, rank +0.51 p=0.006
+     drift label 1 to G +12.2 [-1.3, +25.7] per 10 quires, rank +0.36 p=0.100
+ cut 1 without ('f54r',): 1 plants-2 plants +4.2 [-2.8, +11.3] p=0.229 | 1 plants, quires D-G-2 plants +3.9 [-1.9, +9.6] p=0.171 | 2 plants-2 bathing +8.6 [+0.5, +16.7] p=0.040 | 2 all-3 all -2.9 [-9.6, +3.8] p=0.371 | 1 all-2 all +9.4 [+3.2, +15.7] p=0.004
+     1-2 plants shuffle p: sheets equal 0.227; pages equal (+4.0) 0.218
+     drift label 1 all +7.3 [+1.7, +13.0] per 10 quires, rank +0.50 p=0.007
+     drift label 1 to G +8.5 [-3.3, +20.2] per 10 quires, rank +0.34 p=0.118
+ cut 1.25 without (): 1 plants-2 plants +5.3 [-2.0, +12.5] p=0.146 | 1 plants, quires D-G-2 plants +6.4 [-1.8, +14.7] p=0.115 | 2 plants-2 bathing +7.0 [-1.9, +15.9] p=0.104 | 2 all-3 all -2.5 [-9.0, +4.0] p=0.432 | 1 all-2 all +9.2 [+3.9, +14.5] p=0.001
+     1-2 plants shuffle p: sheets equal 0.137; pages equal (+5.0) 0.153
+     drift label 1 all +5.0 [+0.1, +9.9] per 10 quires, rank +0.42 p=0.034
+     drift label 1 to G +13.0 [+0.0, +25.9] per 10 quires, rank +0.38 p=0.082
+ cut 1.25 without ('f54r',): 1 plants-2 plants +4.8 [-1.5, +11.2] p=0.131 | 1 plants, quires D-G-2 plants +5.4 [-0.8, +11.7] p=0.081 | 2 plants-2 bathing +7.0 [-1.9, +15.9] p=0.104 | 2 all-3 all -2.5 [-9.0, +4.0] p=0.432 | 1 all-2 all +8.8 [+3.9, +13.7] p=0.001
+     1-2 plants shuffle p: sheets equal 0.127; pages equal (+4.4) 0.138
+     drift label 1 all +4.8 [+0.4, +9.2] per 10 quires, rank +0.41 p=0.037
+     drift label 1 to G +9.2 [-2.0, +20.5] per 10 quires, rank +0.36 p=0.098
+ cut 1.3 without (): 1 plants-2 plants +3.8 [-2.7, +10.2] p=0.243 | 1 plants, quires D-G-2 plants +4.4 [-2.0, +10.7] p=0.159 | 2 plants-2 bathing +8.1 [-1.0, +17.2] p=0.072 | 2 all-3 all -2.0 [-8.7, +4.8] p=0.542 | 1 all-2 all +8.3 [+3.3, +13.3] p=0.002
+     1-2 plants shuffle p: sheets equal 0.242; pages equal (+3.8) 0.219
+     drift label 1 all +4.8 [+0.4, +9.2] per 10 quires, rank +0.40 p=0.044
+     drift label 1 to G +9.1 [-2.4, +20.5] per 10 quires, rank +0.34 p=0.120
+ cut 1.3 without ('f54r',): 1 plants-2 plants +3.8 [-2.7, +10.2] p=0.243 | 1 plants, quires D-G-2 plants +4.4 [-2.0, +10.7] p=0.159 | 2 plants-2 bathing +8.1 [-1.0, +17.2] p=0.072 | 2 all-3 all -2.0 [-8.7, +4.8] p=0.542 | 1 all-2 all +8.3 [+3.3, +13.3] p=0.002
+     1-2 plants shuffle p: sheets equal 0.242; pages equal (+3.8) 0.219
+     drift label 1 all +4.8 [+0.4, +9.2] per 10 quires, rank +0.40 p=0.044
+     drift label 1 to G +9.1 [-2.4, +20.5] per 10 quires, rank +0.34 p=0.120
+ cut 1.4 without (): 1 plants-2 plants +3.2 [-4.0, +10.3] p=0.369 | 1 plants, quires D-G-2 plants +3.1 [-3.3, +9.4] p=0.311 | 2 plants-2 bathing +8.2 [-2.3, +18.8] p=0.105 | 2 all-3 all -2.5 [-9.5, +4.5] p=0.460 | 1 all-2 all +8.4 [+3.2, +13.6] p=0.002
+     1-2 plants shuffle p: sheets equal 0.374; pages equal (+3.0) 0.370
+     drift label 1 all +4.7 [+0.4, +9.1] per 10 quires, rank +0.35 p=0.085
+     drift label 1 to G +5.6 [-5.6, +16.9] per 10 quires, rank +0.26 p=0.248
+ cut 1.4 without ('f54r',): 1 plants-2 plants +3.2 [-4.0, +10.3] p=0.369 | 1 plants, quires D-G-2 plants +3.1 [-3.3, +9.4] p=0.311 | 2 plants-2 bathing +8.2 [-2.3, +18.8] p=0.105 | 2 all-3 all -2.5 [-9.5, +4.5] p=0.460 | 1 all-2 all +8.4 [+3.2, +13.6] p=0.002
+     1-2 plants shuffle p: sheets equal 0.374; pages equal (+3.0) 0.370
+     drift label 1 all +4.7 [+0.4, +9.1] per 10 quires, rank +0.35 p=0.085
+     drift label 1 to G +5.6 [-5.6, +16.9] per 10 quires, rank +0.26 p=0.248
+quires as units, 1 all - 2 all: +7.1 [+2.3, +11.9] p=0.007 9 5
+
+CONJOINT, harder checks (cut 1.25, no f54r). Gap to other sheets of same quire+label minus gap between conjoint leaves; one-sided shuffle inside quire+label
+  all: conjoint 4.21 (37), others 7.28, difference +3.07, p=0.0002
+  middle sheets left out: conjoint 4.14 (29), others 8.17, difference +4.02, p=0.0002
+  label 1: conjoint 4.55 (21), others 6.76, difference +2.21, p=0.0104
+  label 2: conjoint 4.57 (9), others 8.97, difference +4.40, p=0.0016
+  label 3: conjoint 1.59 (6), others 7.03, difference +5.44, p=0.0010
+  plants only: conjoint 5.09 (26), others 7.01, difference +1.93, p=0.0028
+  without quires M and T: conjoint 5.17 (26), others 6.76, difference +1.59, p=0.0086
+  fronts only: conjoint 7.62 (31), others 8.93, difference +1.31, p=0.1136
+  backs only: conjoint 5.48 (33), others 8.46, difference +2.98, p=0.0002
+  f54r put back: conjoint 4.70 (37), others 7.61, difference +2.90, p=0.0004
+  cut 1.0: conjoint 4.85 (40), others 7.57, difference +2.72, p=0.0002
+  tilt not taken off: conjoint 4.16 (37), others 7.54, difference +3.38, p=0.0002
+  same test on contrast: conjoint 0.13 (37), others 0.19, difference +0.07, p=0.0548
+  on line tilt: conjoint 0.85 (37), others 0.86, difference +0.02, p=0.0430
+  on ink width: conjoint 0.06 (37), others 0.08, difference +0.02, p=0.1416
+  on strokes: conjoint 0.24 (37), others 0.26, difference +0.02, p=0.1446
+  angle after contrast, tilt, width, strokes taken out: conjoint 4.27 (37), others 7.66, difference +3.38, p=0.0002
+    A {'A1/1': [45, 50], 'A2/1': [48, 47], 'A3/1': [42, 44], 'A4/1': [41, 43]}
+    B {'B2/1': [43, 43], 'B3/1': [51, 40], 'B4/1': [45], 'B1/1': [46, 46]}
+    C {'C1/1': [40, 51], 'C2/1': [56, 62], 'C3/1': [35, 42], 'C4/1': [50, 49]}
+    D {'D1/1': [45, 48], 'D2/2': [47, 43], 'D3/1': [52, 48], 'D4/1': [46, 44]}
+    E {'E2/2': [35, 44], 'E3/1': [53, 57], 'E4/1': [42, 38]}
+    F {'F1/5': [58, 49], 'F2/1': [48, 49], 'F3/2': [34, 46], 'F4/1': [35, 48]}
+    G {'G1/1': [48, 48], 'G2/2': [42, 45], 'G3/1': [53, 58], 'G4/1': [48, 61]}
+    H {'H2/3': [42], 'H1/5': [38]}
+    M {'M1/2': [29, 24], 'M2/2': [43, 45], 'M3/2': [42, 39], 'M4/2': [30, 31], 'M5/2': [39, 38]}
+    O {'O1/1': [61], 'O2/1': [40]}
+    Q {'Q2/3': [50]}
+    S {'S2/1': [56], 'S1/1': [52]}
+    T {'T1/3': [30, 31], 'T2/3': [42, 43], 'T3/3': [35, 39], 'T4/3': [47, 49], 'T5/3': [39, 40], 'T6/3': [42, 42]}
+  leaves next to each other in the book, not conjoint: mean gap 8.3 (43)

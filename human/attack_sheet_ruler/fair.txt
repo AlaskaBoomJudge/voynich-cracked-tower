@@ -1,0 +1,28 @@
+published A again: same 3.40 (39) other 7.10 p 0.0002
+inside-quire weighting: gap +3.97 p 0.0002; groups 20, leaves per group [1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 4, 4, 4, 6, 6, 7, 8, 8, 10, 12]
+redrawn sheets: same [2.4, 4.5] other [4.8, 9.4] gap [1.5, 6.0]
+published B again: {'p': 0.014, 'full': 36, 'best': [19, 11, 6], 'm': [5.099, 6.192, 6.304], 'ci': [[4.055, 5.0, 5.063], [6.146, 7.485, 7.577]], 'dl': [-0.039, 2.333], 'dn': [0.23, 2.249], 'others': 1.148, 'dO': [0.169, 2.231]}
+
+600 made-up books each; share of books with p<.05 / p<.01
+                                             A published     A in-quire      B published test   B range (all others-face) above 0
+no sheet effect, page scatter 6              0.043 / 0.013   0.045 / 0.013   0.040 / 0.010      0.028
+same, page scatter 10                        0.042 / 0.007   0.033 / 0.008   0.048 / 0.005      0.025
+leaf effect only (6), page 4                 0.035 / 0.003   0.032 / 0.003   0.000 / 0.000      0.000
+slow drift through the book (2 per page)     0.013 / 0.002   0.015 / 0.003   0.000 / 0.000      0.000
+stronger drift (4 per page)                  0.007 / 0.002   0.003 / 0.002   0.000 / 0.000      0.000
+fronts 5 steeper than backs                  0.043 / 0.010   0.047 / 0.010   0.000 / 0.000      0.000
+scatter differs a lot between sheets         0.155 / 0.048   0.153 / 0.048   0.047 / 0.010      0.032
+SHEET 3 (page 4)                             0.873 / 0.645   0.860 / 0.652   0.062 / 0.010      0.023
+SHEET 6 (page 4)                             1.000 / 1.000   1.000 / 1.000   0.030 / 0.007      0.015
+sheet 6 + leaf 3                             0.992 / 0.948   0.992 / 0.945   0.005 / 0.000      0.005
+sheet 6, scatter differs between sheets      1.000 / 0.993   1.000 / 0.990   0.055 / 0.007      0.020
+sheet 6, front/back differ by sheet 3        1.000 / 1.000   1.000 / 1.000   0.000 / 0.000      0.000
+SHEET 6 + FACE 2                             1.000 / 0.998   1.000 / 0.998   0.387 / 0.133      0.237
+SHEET 6 + FACE 4                             1.000 / 0.997   1.000 / 0.998   0.952 / 0.843      0.925
+
+A alone, by group size, no sheet effect: share p<.05
+   2 sheets a quire, 6 quires: 0.037
+   3 sheets a quire, 4 quires: 0.044
+   4 sheets a quire, 3 quires: 0.059
+   5 sheets a quire, 3 quires: 0.047
+   6 sheets a quire, 2 quires: 0.059

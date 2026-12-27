@@ -1,0 +1,55 @@
+
+plants (A) 95 pages
+  line starts like the line above                    [  0.351  49.    139.461]
+  same word twice running                            [ 1.346 53.    39.383]
+  near-twin next door                                [  1.27  243.    191.351]
+  word length, bottom minus top third                [-0.075 -0.184  0.039]
+  new words in second half, minus chance             [ 0.008 -0.002  0.02 ]
+  top and bottom halves differ, bits over chance     [1.359 0.724 2.025]
+   1 below: peak +0.49 [-0.36,+1.31] slope +0.31 [-0.41,+1.16] level +1.47 | curve [ 1.8  1.2  1.2  1.8  1.4  1.7  1.9  1.4  1.5 -0.  -0.8] 84
+   2 below: peak +0.46 [-0.51,+1.48] slope +0.46 [-0.57,+1.53] level +0.92 | curve [-0.6  0.6  1.4  1.2  0.5  1.5  0.4  1.1  0.6 -1.3 -1.7] 80
+   3 below: peak +1.25 [+0.51,+2.09] slope +0.67 [-0.28,+1.69] level +0.61 | curve [ 1.5 -1.1  1.5  0.2  1.4  1.5  1.   0.2  0.  -1.6 -2. ] 84
+
+stars (B) 22 pages
+  line starts like the line above                    [  0.936 127.    135.696]
+  same word twice running                            [ 1.343 56.    41.702]
+  near-twin next door                                [  1.41  299.    212.036]
+  word length, bottom minus top third                [-0.215 -0.351 -0.082]
+  new words in second half, minus chance             [ 0.014 -0.001  0.027]
+  top and bottom halves differ, bits over chance     [1.553 1.128 2.027]
+   1 below: peak +0.82 [-0.02,+1.74] slope +0.26 [-0.08,+0.60] level +1.39 | curve [1.1 0.8 1.7 1.5 1.5 1.8 2.  1.6 0.9 0.7 1.3] 22
+   2 below: peak +0.96 [+0.19,+1.79] slope +0.38 [-0.18,+0.97] level +1.06 | curve [-0.   0.6  1.3  1.2  1.8  1.8  1.5  0.8  0.8  0.4  0. ] 22
+   3 below: peak +0.64 [+0.12,+1.22] slope +0.21 [-0.33,+0.74] level +0.86 | curve [ 0.7  0.4  0.9  1.   1.5  1.6  0.6  0.8  0.7  0.5 -0.6] 22
+
+bathing (B) 19 pages
+  line starts like the line above                    [  0.513  59.    114.905]
+  same word twice running                            [ 1.048 54.    51.515]
+  near-twin next door                                [  0.912 163.    178.809]
+  word length, bottom minus top third                [-0.181 -0.357  0.025]
+  new words in second half, minus chance             [0.033 0.018 0.048]
+  top and bottom halves differ, bits over chance     [1.1   0.535 1.659]
+   1 below: peak +0.98 [+0.30,+1.60] slope +0.41 [-0.22,+1.03] level +1.45 | curve [1.7 2.2 1.6 0.7 0.8 3.  1.6 0.8 1.5 0.7 1. ] 19
+   2 below: peak +0.49 [-0.05,+1.19] slope -0.37 [-1.03,+0.30] level +1.15 | curve [0.4 0.9 1.2 0.6 1.4 1.8 0.5 1.5 1.  1.3 0. ] 19
+   3 below: peak +0.29 [-0.35,+0.97] slope -0.06 [-0.74,+0.61] level +0.77 | curve [0.4 0.7 1.1 0.4 0.4 1.2 0.4 0.8 0.6 0.9 1.8] 19
+
+volunteers 38 pages
+  line starts like the line above                    [  1.069 110.    102.895]
+  same word twice running                            [ 0.589 29.    49.232]
+  near-twin next door                                [ 1.168 78.    66.761]
+  word length, bottom minus top third                [ 0.125 -0.14   0.43 ]
+  new words in second half, minus chance             [0.023 0.009 0.038]
+  top and bottom halves differ, bits over chance     [1.267 0.542 2.186]
+   1 below: peak +0.29 [-0.10,+0.72] slope +0.09 [-0.35,+0.46] level +0.59 | curve [0.7 0.7 0.4 0.6 0.9 1.  0.  0.5 0.5 0.5 1. ] 38
+   2 below: peak +0.23 [-0.28,+0.86] slope -0.13 [-0.50,+0.25] level +0.45 | curve [ 0.2  0.4  0.5  0.2  0.9  0.7 -0.1  0.4  0.5  0.4  0.6] 38
+   3 below: peak +0.08 [-0.40,+0.59] slope -0.12 [-0.53,+0.27] level +0.46 | curve [ 0.7  0.5  0.1  0.6  0.5  0.7 -0.   0.4  0.8  0.4  0.1] 38
+
+Latin (Pliny) 106 pages
+  line starts like the line above                    [  1.005 408.    405.866]
+  same word twice running                            [ 0.     0.    69.379]
+  near-twin next door                                [ 0.683 42.    61.464]
+  word length, bottom minus top third                [-0.013 -0.127  0.109]
+  new words in second half, minus chance             [0.012 0.008 0.018]
+  top and bottom halves differ, bits over chance     [-0.012 -0.16   0.125]
+   1 below: peak +0.09 [-0.19,+0.36] slope -0.13 [-0.42,+0.15] level +0.26 | curve [ 0.1 -0.3  0.3  0.2 -0.1  0.6  0.1  0.4  0.4  0.   0.3] 103
+   2 below: peak +0.07 [-0.13,+0.34] slope +0.04 [-0.23,+0.29] level +0.17 | curve [ 0.5  0.5  0.3 -0.1  0.5  0.3  0.   0.   0.2 -0.1  0.5] 103
+   3 below: peak +0.08 [-0.25,+0.43] slope -0.07 [-0.39,+0.27] level +0.15 | curve [ 0.5 -0.  -0.   0.1  0.2  0.3  0.1  0.1  0.3 -0.1  0.2] 103

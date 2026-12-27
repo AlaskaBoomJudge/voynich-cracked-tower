@@ -1,0 +1,43 @@
+plain
+   true  10  nib 3.2: chord-sd  -9.2 chord-iqr  -6.6 edges  -5.4   nib 2.4: chord-sd -10.5 chord-iqr  -8.9 edges  -7.0
+   true  25  nib 3.2: chord-sd -18.0 chord-iqr -13.1 edges  -8.9   nib 2.4: chord-sd -20.2 chord-iqr -15.4 edges  -8.2
+   true  35  nib 3.2: chord-sd -22.0 chord-iqr -13.8 edges  -7.6   nib 2.4: chord-sd -24.7 chord-iqr -17.8 edges  -5.7
+   true  45  nib 3.2: chord-sd -22.8 chord-iqr -11.1 edges  -5.1   nib 2.4: chord-sd -26.8 chord-iqr -14.6 edges  -4.2
+   true  55  nib 3.2: chord-sd -20.8 chord-iqr  -5.0 edges  -4.9   nib 2.4: chord-sd -28.5 chord-iqr  -7.4 edges  -5.2
+   true  70  nib 3.2: chord-sd -15.7 chord-iqr  +0.0 edges  -6.2   nib 2.4: chord-sd -32.1 chord-iqr  -1.0 edges  -5.8
+label-2-like letter mix
+   true  30  nib 3.2: chord-sd -20.9 chord-iqr -13.9 edges  -6.8   nib 2.4: chord-sd -23.5 chord-iqr -16.5 edges  -5.4
+   true  40  nib 3.2: chord-sd -23.3 chord-iqr -10.5 edges  -4.1   nib 2.4: chord-sd -26.6 chord-iqr -14.0 edges  -3.1
+   true  55  nib 3.2: chord-sd -21.6 chord-iqr  -0.9 edges  -3.4   nib 2.4: chord-sd -27.2 chord-iqr  -1.0 edges  -3.8
+3x minims
+   true  30  nib 3.2: chord-sd -19.5 chord-iqr -13.9 edges  -8.4   nib 2.4: chord-sd -22.1 chord-iqr -18.0 edges  -6.8
+   true  40  nib 3.2: chord-sd -23.9 chord-iqr -16.4 edges  -6.8   nib 2.4: chord-sd -27.0 chord-iqr -22.6 edges  -6.0
+   true  55  nib 3.2: chord-sd -27.8 chord-iqr -15.2 edges  -6.2   nib 2.4: chord-sd -34.4 chord-iqr -25.9 edges  -7.0
+3x loops
+   true  30  nib 3.2: chord-sd -13.1 chord-iqr  -7.8 edges  -5.7   nib 2.4: chord-sd -15.9 chord-iqr -10.4 edges  -2.1
+   true  40  nib 3.2: chord-sd -14.1 chord-iqr  -6.5 edges  -3.9   nib 2.4: chord-sd -17.4 chord-iqr  -9.8 edges  -2.5
+   true  55  nib 3.2: chord-sd -11.4 chord-iqr  -2.8 edges  -4.3   nib 2.4: chord-sd -15.6 chord-iqr  -3.4 edges  -5.2
+slant +10
+   true  30  nib 3.2: chord-sd -27.2 chord-iqr -16.4 edges  -5.9   nib 2.4: chord-sd -32.5 chord-iqr -24.9 edges  -5.4
+   true  40  nib 3.2: chord-sd -27.7 chord-iqr -12.9 edges  -4.6   nib 2.4: chord-sd -35.1 chord-iqr -21.9 edges  -3.8
+   true  55  nib 3.2: chord-sd -20.7 chord-iqr  +0.2 edges  -3.1   nib 2.4: chord-sd -43.2 chord-iqr  +2.0 edges  -3.7
+slant -10
+   true  30  nib 3.2: chord-sd -12.9 chord-iqr  -8.3 edges  -3.8   nib 2.4: chord-sd -13.3 chord-iqr -10.6 edges  -2.2
+   true  40  nib 3.2: chord-sd -17.6 chord-iqr -11.2 edges  -4.2   nib 2.4: chord-sd -18.8 chord-iqr -12.3 edges  -2.9
+   true  55  nib 3.2: chord-sd -20.7 chord-iqr -10.1 edges  -3.6   nib 2.4: chord-sd -24.0 chord-iqr -13.2 edges  -3.8
+size 80%
+   true  30  nib 3.2: chord-sd -26.0 chord-iqr -18.1 edges -10.5   nib 2.4: chord-sd -27.7 chord-iqr -18.9 edges  -6.5
+   true  40  nib 3.2: chord-sd -31.6 chord-iqr -18.3 edges -10.0   nib 2.4: chord-sd -34.2 chord-iqr -21.0 edges  -4.6
+   true  55  nib 3.2: chord-sd -36.0 chord-iqr -14.5 edges  -4.7   nib 2.4: chord-sd -42.3 chord-iqr -15.8 edges  -5.0
+blur 1.2
+   true  30  nib 3.2: chord-sd -30.5 chord-iqr -20.4 edges  -6.6   nib 2.4: chord-sd -32.5 chord-iqr -22.1 edges  -4.1
+   true  40  nib 3.2: chord-sd -38.0 chord-iqr -22.5 edges  -5.9   nib 2.4: chord-sd -40.1 chord-iqr -25.7 edges  -2.6
+   true  55  nib 3.2: chord-sd -49.9 chord-iqr -24.1 edges  -4.3   nib 2.4: chord-sd -53.1 chord-iqr -29.0 edges  -4.3
+downstrokes 15% heavier
+   true  30  nib 3.2: chord-sd -22.0 chord-iqr -16.1 edges -13.5   nib 2.4: chord-sd -24.5 chord-iqr -18.8 edges -14.8
+   true  40  nib 3.2: chord-sd -26.1 chord-iqr -17.2 edges -13.8   nib 2.4: chord-sd -29.2 chord-iqr -21.1 edges -14.4
+   true  55  nib 3.2: chord-sd -27.8 chord-iqr -12.3 edges -13.2   nib 2.4: chord-sd -36.1 chord-iqr -17.5 edges -14.1
+hold wobbles 10
+   true  30  nib 3.2: chord-sd -20.5 chord-iqr -14.5 edges  -7.9   nib 2.4: chord-sd -23.0 chord-iqr -17.2 edges  -6.6
+   true  40  nib 3.2: chord-sd -23.6 chord-iqr -13.4 edges  -5.3   nib 2.4: chord-sd -27.1 chord-iqr -18.9 edges  -3.6
+   true  55  nib 3.2: chord-sd -23.6 chord-iqr  -6.4 edges  -4.2   nib 2.4: chord-sd -31.5 chord-iqr  -8.2 edges  -4.7

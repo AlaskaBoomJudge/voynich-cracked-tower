@@ -1,0 +1,8 @@
+D1A1 real other half scores 96.1
+D1A2 real other half scores 96.1
+D1B1 real other half scores 93.9
+D1B2 real other half scores 94.0
+D2A1 real other half scores 94.3
+D2A2 real other half scores 94.3
+D2B1 real other half scores 75.2
+D2B2 real other half scores 75.2

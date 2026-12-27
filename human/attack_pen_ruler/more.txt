@@ -1,0 +1,19 @@
+published, clear>=1.25: +4.8; shuffled sheets reach it (either sign) 0.142; shuffled 95% range [-6.7, +5.6]; sheet means label 1 [37.0, 40.0, 41.0, 42.0, 43.0, 43.0, 44.0, 45.0, 45.0, 45.0, 46.0, 47.0, 48.0, 48.0, 49.0, 50.0, 50.0, 51.0, 55.0, 55.0, 59.0, 61.0, 63.0] label 2 [41.0, 42.0, 43.0, 45.0]
+words only: +4.2; shuffled sheets reach it (either sign) 0.164; shuffled 95% range [-6.7, +5.2]; sheet means label 1 [32.0, 35.0, 36.0, 37.0, 39.0, 39.0, 40.0, 41.0, 41.0, 42.0, 42.0, 43.0, 43.0, 43.0, 45.0, 45.0, 45.0, 46.0, 46.0, 50.0, 51.0, 55.0, 58.0, 60.0] label 2 [37.0, 39.0, 39.0, 39.0, 45.0]
+words only, no f54r: +3.9; shuffled sheets reach it (either sign) 0.161; shuffled 95% range [-6.1, +4.8]; sheet means label 1 [32.0, 35.0, 36.0, 37.0, 39.0, 39.0, 40.0, 41.0, 41.0, 42.0, 42.0, 43.0, 43.0, 43.0, 45.0, 45.0, 45.0, 46.0, 46.0, 50.0, 51.0, 52.0, 55.0, 60.0] label 2 [37.0, 39.0, 39.0, 39.0, 45.0]
+
+Top and bottom, cut at the SAME height as published (middle of all marks), tilt as published, clear>=1.25 published
+published, all 148 pages +3.7 [+2.1, +5.5]
+same 147 pages with words enough in both halves: published +3.6 [+2.0, +5.4]; words only +0.6 [-0.1, +1.3]
+extra share of non-word marks in the bottom half: 0.17
+   bottom has -1 to 0.05 more non-word marks: published step -1.5 [-3.3, -0.1] (66 pages)
+   bottom has 0.05 to 0.25 more non-word marks: published step +3.0 [+1.0, +4.7] (32 pages)
+   bottom has 0.25 to 1 more non-word marks: published step +11.1 [+8.2, +13.7] (50 pages)
+   published step, L1 plants: +4.3 [+1.9, +6.8] 80 pages
+   published step, L2 plants: +11.2 [+7.6, +15.0] 14 pages
+   published step, L2 bathing: +0.8 [-0.4, +1.7] 19 pages
+   published step, L3 stars: +0.0 [-1.2, +2.0] 24 pages
+
+words-only halves: typical gap 3.2, correlation 0.49
+words only: two pages of one label on other sheets differ by 7.6
+right half minus left half: angle -1.5 [-2.1, -0.9], line tilt +0.7 [+0.3, +1.1]; page-by-page correlation of the two -0.02

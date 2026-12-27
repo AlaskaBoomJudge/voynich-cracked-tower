@@ -1,0 +1,45 @@
+OWN RECOUNT, reading ZL
+home                                       peak +0.23 [-0.73,+1.28]  slope +0.23 [-0.65,+1.08]  level +1.42 [+0.82,+2.07] 84 pages
+stars                                      peak +0.10 [-0.56,+0.77]  slope +0.03 [-0.47,+0.57]  level +1.08 [+0.78,+1.34] 22 pages
+bath                                       peak +0.42 [-0.33,+1.20]  slope +0.38 [-0.48,+1.22]  level +1.13 [+0.73,+1.55] 19 pages
+all                                        peak +0.21 [-0.23,+0.67]  slope +0.19 [-0.19,+0.65]  level +1.15 [+0.93,+1.40] 125 pages
+all, whole sheets redrawn                  peak +0.21 [-0.23,+0.71]  slope +0.19 [-0.22,+0.64]  level +1.15 [+0.92,+1.40] 125 pages
+all, no control subtracted                 peak +0.77 [+0.32,+1.27]  slope +0.33 [+0.01,+0.67]  level +1.43 [+1.19,+1.67] 125 pages
+all, control 3-4 lines                     peak +0.33 [-0.20,+0.89]  slope +0.39 [+0.01,+0.78]  level +0.77 [+0.55,+1.02] 125 pages
+all, control 7-9 lines                     peak +0.29 [-0.16,+0.79]  slope +0.24 [-0.21,+0.77]  level +1.24 [+0.99,+1.51] 125 pages
+all, lines 1+2 above                       peak +0.15 [-0.20,+0.48]  slope +0.10 [-0.27,+0.49]  level +0.98 [+0.78,+1.23] 125 pages
+all, lines 1+2+3 above                     peak +0.11 [-0.19,+0.41]  slope +0.09 [-0.25,+0.44]  level +0.83 [+0.64,+1.03] 125 pages
+all, 2 above                               peak +0.09 [-0.37,+0.53]  slope -0.03 [-0.54,+0.45]  level +0.79 [+0.54,+1.07] 125 pages
+all, 3 above                               peak +0.03 [-0.38,+0.47]  slope +0.03 [-0.39,+0.52]  level +0.51 [+0.27,+0.73] 125 pages
+pairs at |offset|<=30, one line down, by group {'home': 14787, 'stars': 26612, 'bath': 22509}
+level by lines apart 1..9 [1.43 1.07 0.79 0.51 0.39 0.4  0.12 0.14 0.32]
+curve, middles [-30. -26. -22. -18. -14. -10.  -6.  -2.   2.   6.  10.  14.  18.  22.
+  26.  30.]
+less control [ 0.49  1.1   1.55  1.56  1.01  0.77  1.37  0.86  1.9   1.25  0.5   2.02
+  0.55 -0.27  1.52  0.89]
+s.e.         [0.57 0.47 0.38 0.36 0.34 0.31 0.3  0.28 0.33 0.32 0.35 0.37 0.42 0.43
+ 0.54 0.67]
+2 lines apart: across a paragraph break, inside one [0.21 1.29] inside minus across [0.59 1.07 1.58] pairs [11520. 43743.]
+3 lines apart: across a paragraph break, inside one [0.63 0.91] inside minus across [-0.2   0.27  0.79] pairs [26556. 31476.]
+4 lines apart: across a paragraph break, inside one [0.24 0.84] inside minus across [0.12 0.58 1.06] pairs [29498. 24178.]
+REAL INK POSITIONS
+matched words 21331 of 24661
+home words within 4 signs by counting: real offset misses by, median abs 1.2 share over 4 signs 0.1 over 10 0.01
+stars words within 4 signs by counting: real offset misses by, median abs 1.4 share over 4 signs 0.1 over 10 0.0
+bath words within 4 signs by counting: real offset misses by, median abs 1.3 share over 4 signs 0.1 over 10 0.01
+home, ink                                  peak +0.75 [-0.43,+1.86]  slope -0.08 [-1.01,+0.82]  level +1.56 [+0.89,+2.35] 77 pages
+stars, ink                                 peak -0.27 [-1.20,+0.68]  slope +0.00 [-0.52,+0.53]  level +1.07 [+0.79,+1.34] 22 pages
+bath, ink                                  peak +0.36 [-0.42,+1.17]  slope +0.43 [-0.50,+1.29]  level +1.23 [+0.81,+1.69] 19 pages
+all, ink                                   peak +0.17 [-0.31,+0.71]  slope +0.13 [-0.31,+0.57]  level +1.21 [+0.98,+1.48] 118 pages
+all, same words, counted signs             peak +0.19 [-0.29,+0.68]  slope +0.17 [-0.29,+0.64]  level +1.21 [+0.99,+1.46] 118 pages
+all, ink, 1+2 above                        peak +0.11 [-0.27,+0.50]  slope +0.11 [-0.28,+0.51]  level +1.03 [+0.81,+1.26] 118 pages
+all, ink, no control                       peak +0.77 [+0.25,+1.30]  slope +0.18 [-0.18,+0.57]  level +1.50 [+1.28,+1.75] 118 pages
+ink curve less control [1.37 1.22 1.34 1.54 0.76 0.99 1.57 0.66 1.97 1.27 0.41 1.93 0.76 0.91
+ 1.25 0.92]
+OTHER LIKENESS MEASURES
+all, same                                  peak +0.21 [-0.09,+0.51]  slope +0.07 [-0.17,+0.34]  level +0.19 [+0.08,+0.32] 125 pages
+all, ink, same                             peak +0.34 [+0.03,+0.69]  slope +0.14 [-0.11,+0.39]  level +0.24 [+0.09,+0.40] 118 pages
+all, near                                  peak +0.27 [-0.28,+0.85]  slope +0.31 [-0.22,+0.91]  level +1.03 [+0.73,+1.38] 125 pages
+all, ink, near                             peak +0.18 [-0.51,+0.90]  slope +0.29 [-0.28,+0.89]  level +1.17 [+0.84,+1.55] 118 pages
+all, edit                                  peak +0.26 [-0.11,+0.68]  slope +0.26 [-0.16,+0.75]  level +1.22 [+0.95,+1.50] 125 pages
+all, ink, edit                             peak +0.15 [-0.34,+0.68]  slope +0.25 [-0.19,+0.73]  level +1.24 [+0.98,+1.55] 118 pages

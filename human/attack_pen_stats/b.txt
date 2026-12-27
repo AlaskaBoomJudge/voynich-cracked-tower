@@ -1,0 +1,60 @@
+(3) DRIFT; one point per sheet; position = quire order (A=1 ... T=19); degrees per 10 quires
+  cut 1 label 1 all          slope +7.4 [+1.5, +13.4]  rank corr +0.51 p=0.006  28 sheets
+  cut 1 label 1 to quire G   slope +12.2 [-1.3, +25.7]  rank corr +0.36 p=0.100  22 sheets
+  cut 1 label 1 plants       slope +13.7 [+7.3, +20.2]  rank corr +0.46 p=0.025  24 sheets
+  cut 1 label 2              slope -11.0 [-21.6, -0.4]  rank corr -0.64 p=0.045  10 sheets
+  cut 1 label 3              slope -9.7 [-21.1, +1.7]  rank corr -0.76 p=0.027  8 sheets
+  cut 1 everyone             slope -1.0 [-5.2, +3.2]  rank corr -0.07 p=0.651  46 sheets
+     label only: label 2 minus 1 -9.8 [-16.0, -3.6]; label 3 minus 1 -6.9 [-13.6, -0.1]
+     label + straight drift: label 2 minus 1 -10.7 [-17.1, -4.3]; label 3 minus 1 -10.5 [-19.6, -1.5]
+     label + curved drift: label 2 minus 1 -13.9 [-20.6, -7.1]; label 3 minus 1 -6.9 [-16.1, +2.4]
+  cut 1.25 label 1 all          slope +5.0 [+0.1, +9.9]  rank corr +0.42 p=0.034  26 sheets
+  cut 1.25 label 1 to quire G   slope +13.0 [+0.0, +25.9]  rank corr +0.38 p=0.082  22 sheets
+  cut 1.25 label 1 plants       slope +12.1 [+3.7, +20.4]  rank corr +0.40 p=0.057  23 sheets
+  cut 1.25 label 2              slope -9.1 [-20.8, +2.5]  rank corr -0.62 p=0.074  9 sheets
+  cut 1.25 label 3              slope -2.2 [-16.6, +12.1]  rank corr -0.31 p=0.452  8 sheets
+  cut 1.25 everyone             slope -1.9 [-5.4, +1.6]  rank corr -0.19 p=0.219  43 sheets
+     label only: label 2 minus 1 -9.2 [-14.3, -4.0]; label 3 minus 1 -6.7 [-12.1, -1.3]
+     label + straight drift: label 2 minus 1 -10.0 [-15.5, -4.6]; label 3 minus 1 -9.4 [-17.0, -1.8]
+     label + curved drift: label 2 minus 1 -11.7 [-17.7, -5.6]; label 3 minus 1 -7.8 [-15.8, +0.2]
+  cut 1.4 label 1 all          slope +4.7 [+0.4, +9.1]  rank corr +0.35 p=0.085  25 sheets
+  cut 1.4 label 1 to quire G   slope +5.6 [-5.6, +16.9]  rank corr +0.26 p=0.248  21 sheets
+  cut 1.4 label 1 plants       slope +9.4 [+1.9, +16.9]  rank corr +0.28 p=0.214  22 sheets
+  cut 1.4 label 2              slope -10.5 [-24.0, +3.0]  rank corr -0.68 p=0.062  8 sheets
+  cut 1.4 label 3              slope -2.2 [-16.6, +12.1]  rank corr -0.31 p=0.452  8 sheets
+  cut 1.4 everyone             slope -1.7 [-5.0, +1.6]  rank corr -0.20 p=0.216  41 sheets
+     label only: label 2 minus 1 -8.4 [-13.5, -3.3]; label 3 minus 1 -5.9 [-11.0, -0.8]
+     label + straight drift: label 2 minus 1 -9.2 [-14.6, -3.8]; label 3 minus 1 -8.3 [-15.5, -1.1]
+     label + curved drift: label 2 minus 1 -9.9 [-16.0, -3.9]; label 3 minus 1 -7.6 [-15.3, +0.1]
+
+label by quire, page means:
+   A {'1': '45 (14)'}
+   B {'1': '44 (12)'}
+   C {'1': '48 (15)'}
+   D {'1': '47 (12)', '2': '45 (4)'}
+   E {'1': '47 (8)', '2': '41 (3)'}
+   F {'1': '45 (8)', '2': '42 (3)', '5': '52 (3)'}
+   G {'1': '56 (12)', '2': '43 (4)'}
+   H {'3': '42 (2)', '5': '38 (1)'}
+   M {'2': '36 (20)'}
+   O {'1': '51 (2)'}
+   Q {'3': '50 (1)'}
+   S {'1': '53 (3)'}
+   T {'3': '40 (22)'}
+
+other pulls (label and kind removed): slope of angle on contrast, tilt, log strokes; sheets redrawn
+  contrast +1: +0.18 [-5.91, +9.27]
+  tilt +1 degree: -0.12 [-0.95, +0.61]
+  strokes doubled: +0.88 [-3.79, +5.94]
+  back of leaf: +0.08 [-2.04, +1.90]
+
+(4) SAME LABEL AGAINST ITSELF: contiguous blocks, sheet means
+  cut 1: (2 plants to bathing) minus (1 to 2, plants) +4.0 [-6.2, +15.4]
+     label 1 quire means {'S': '54/2', 'B': '44/4', 'C': '48/4', 'A': '46/4', 'D': '47/3', 'E': '47/2', 'F': '45/2', 'G': '56/3', 'H': '76/1', 'O': '53/2', 'Q': '65/1'} | typical gap between two label 1 quires (3+ sheets) 3.3 | label 1 early A-C minus later E-G -4.4 [-12.6, +3.8] p=0.256
+  cut 1.25: (2 plants to bathing) minus (1 to 2, plants) +1.8 [-6.6, +12.8]
+     label 1 quire means {'S': '54/2', 'B': '45/4', 'C': '48/4', 'A': '45/4', 'D': '47/3', 'E': '47/2', 'F': '45/2', 'G': '56/3', 'O': '51/2'} | typical gap between two label 1 quires (3+ sheets) 3.0 | label 1 early A-C minus later E-G -4.5 [-12.7, +3.6] p=0.240
+  cut 1.4: (2 plants to bathing) minus (1 to 2, plants) +5.1 [-3.4, +15.1]
+     label 1 quire means {'S': '54/2', 'B': '44/3', 'C': '48/4', 'A': '45/4', 'D': '47/3', 'E': '47/2', 'F': '45/2', 'G': '49/3', 'O': '51/2'} | typical gap between two label 1 quires (3+ sheets) 2.4 | label 1 early A-C minus later E-G -1.7 [-7.7, +4.2] p=0.539
+  odds for two people against one, given gap x with standard error s. Two people: usual gaps have spread sqrt(2)*B; one person: spread T
+    plants only: gap +5.3, error 3.5; B=3,T=0:1.24 B=3,T=3:1.02 B=3,T=6:1.07 B=6,T=0:1.00 B=6,T=3:0.82 B=6,T=6:0.86 B=10,T=0:0.69 B=10,T=3:0.57 B=10,T=6:0.59
+    all pages: gap +9.2, error 2.6; B=3,T=0:47.56 B=3,T=3:2.10 B=3,T=6:0.64 B=6,T=0:85.22 B=6,T=3:3.76 B=6,T=6:1.15 B=10,T=0:73.14 B=10,T=3:3.23 B=10,T=6:0.99

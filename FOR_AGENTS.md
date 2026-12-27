@@ -189,6 +189,18 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** lead over the skribe on the 34 tests about 95%, not firmly settled. Places 4 to 11 are ties. Kestrel's files are not here.
 - **Files:** [battle/round3](battle/round3)
 
+### A28. The folded sheet is a unit of the handwriting
+- **Evidence:** pen angle of leaf averages, words only: same sheet 3.4 degrees apart, other sheets of the same quire and hand label 7.1 (gap 3.7, p 0.0002). A second ruler agrees. Ink darkness, word width, slant and spelling agree by sheet too.
+- **Use:** redraw and shuffle whole sheets, not pages. Do not treat neighboring leaves as neighbors in time.
+- **Limits:** same photos for both rulers. A property of the skin is not excluded. Same-face agreement is a weak hint (p .03 to .04, not in label 2). Says nothing about the number of scribes.
+- **Files:** [human/pen](human/pen)
+
+### A29. Habit alone, as we built it, does not make a Voynich page
+- **Evidence:** human-style scribe 72 of 100 on 34 tests, frozen before judging. A detective spots it 97 to 100% of the time. Repaired later: 75 to 78, not a fair score.
+- **Use:** likeness to the line above drops at paragraph breaks; no version of the program does that. Try a mood that starts over with each paragraph.
+- **Limits:** one design; half its table of 10,000 habits was seen once. Eyes and memory cannot be told apart.
+- **Files:** [human](human)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

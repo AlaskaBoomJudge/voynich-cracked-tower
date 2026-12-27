@@ -1,0 +1,35 @@
+
+Kelley, dictated: 40 units, 3733 words, mean letters 4.5
+  near-twin next door, words of 2+ letters   1.02 [0.75, 1.30] | 3+ letters 0.59 [0.30, 0.95] count 10
+  same word twice running                     1.02 [0.20, 2.01] count 5
+  row starts like the row above               1.18 [0.84, 1.53]
+  special row starts 0.00 [-0.03, 0.03]   special row ends -0.03 [-0.05, -0.00]
+  like the row above, points                  0.94 [0.56, 1.32]
+
+Voynich A: 69 units, 6453 words, mean letters 4.8
+  near-twin next door, words of 2+ letters   1.46 [1.27, 1.66] | 3+ letters 1.42 [1.24, 1.63] count 165
+  same word twice running                     1.54 [1.14, 2.02] count 55
+  row starts like the row above               0.44 [0.32, 0.58]
+  special row starts 0.17 [0.14, 0.21]   special row ends 0.10 [0.07, 0.12]
+  like the row above, points                  1.59 [0.93, 2.32]
+
+Voynich B: 76 units, 7442 words, mean letters 5.1
+  near-twin next door, words of 2+ letters   1.35 [1.17, 1.54] | 3+ letters 1.27 [1.09, 1.45] count 182
+  same word twice running                     1.25 [0.95, 1.56] count 61
+  row starts like the row above               0.61 [0.47, 0.76]
+  special row starts 0.18 [0.15, 0.21]   special row ends 0.11 [0.08, 0.13]
+  like the row above, points                  1.61 [0.93, 2.27]
+
+Volunteers: 38 units, 3701 words, mean letters 4.9
+  near-twin next door, words of 2+ letters   1.18 [0.66, 1.84] | 3+ letters 1.35 [0.54, 2.29] count 14
+  same word twice running                     0.55 [0.17, 1.06] count 12
+  row starts like the row above               0.98 [0.71, 1.26]
+  special row starts 0.02 [-0.01, 0.05]   special row ends 0.01 [-0.01, 0.03]
+  like the row above, points                  0.91 [0.05, 2.16]
+
+Latin (Pliny): 106 units, 10226 words, mean letters 6.0
+  near-twin next door, words of 2+ letters   0.90 [0.58, 1.24] | 3+ letters 0.41 [0.00, 1.01] count 2
+  same word twice running                     0.00 [0.00, 0.00] count 0
+  row starts like the row above               1.01 [0.88, 1.16]
+  special row starts 0.01 [-0.01, 0.03]   special row ends -0.01 [-0.02, 0.01]
+  like the row above, points                  0.53 [0.21, 0.87]

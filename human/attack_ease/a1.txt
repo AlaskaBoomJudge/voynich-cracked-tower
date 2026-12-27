@@ -1,0 +1,57 @@
+sheets: 50 pages 168
+lines dropped as under 3 words on these pages: 73 of 3834
+paragraph-last lines: top half 17.5%, bottom half 23.0% of scored lines
+halves avoid  whole sheets redrawn: loss +14.2 [-14.1, +36.6]
+halves start  whole sheets redrawn: loss -3.3 [-8.9, +2.0]
+halves end    whole sheets redrawn: loss +8.0 [-2.8, +17.4]
+halves flow   whole sheets redrawn: loss +0.1 [-6.3, +6.7]
+halves order  whole sheets redrawn: loss +0.2 [-0.6, +1.0]
+halves end, no paragraph-last lines: loss +7.0 [-5.4, +16.7]
+   mean line-end score: ordinary 1.02, paragraph-last 0.55
+halves avoid  no lines broken by a drawing: loss +17.3 [-18.1, +41.3]
+halves start  no lines broken by a drawing: loss -2.7 [-9.0, +3.1]
+halves end    no lines broken by a drawing: loss +9.4 [-2.2, +19.4]
+halves flow   no lines broken by a drawing: loss -1.7 [-7.6, +4.2]
+halves order  no lines broken by a drawing: loss +0.3 [-0.6, +1.2]
+quarters avoid  whole sheets redrawn: loss +25.8 [-3.3, +49.0]
+quarters start  whole sheets redrawn: loss -4.1 [-12.5, +3.9]
+quarters end    whole sheets redrawn: loss +19.5 [+6.2, +29.7]
+quarters flow   whole sheets redrawn: loss -0.0 [-9.6, +9.7]
+quarters order  whole sheets redrawn: loss +0.2 [-1.0, +1.4]
+quarters end, no paragraph-last lines: loss +18.0 [+4.6, +30.0]
+   mean line-end score: ordinary 1.02, paragraph-last 0.55
+quarters avoid  no lines broken by a drawing: loss +21.7 [-29.4, +48.5]
+quarters start  no lines broken by a drawing: loss -5.1 [-15.4, +3.7]
+quarters end    no lines broken by a drawing: loss +18.0 [+3.8, +28.9]
+quarters flow   no lines broken by a drawing: loss -3.5 [-13.6, +6.2]
+quarters order  no lines broken by a drawing: loss +0.3 [-1.1, +1.6]
+shuffled places, end halves: observed +8.0, chance spread 6.9, two-sided share as large 0.244
+shuffled places, end quarters: observed +19.5, chance spread 9.7, two-sided share as large 0.046
+shuffled places, avoid halves: observed +14.2, chance spread 14.6, two-sided share as large 0.323
+shuffled places, avoid quarters: observed +25.8, chance spread 20.1, two-sided share as large 0.180
+halves start  chance taken within each half: loss -8.4 [-15.9, -1.6]
+halves end    chance taken within each half: loss +5.6 [-7.8, +16.4]
+halves flow   chance taken within each half: loss -1.5 [-9.3, +5.9]
+words with a rare join (8x under chance): top 6.44% bottom 6.29% difference -0.15 [-0.93, +0.63] points
+
+PLANTED slips, bottom half, 12 plants each: mean loss found | share called EASY | share with range above 0
+  avoid   10%:  +34.7 | 0.00 | 1.00
+  avoid   25%:  +61.1 | 0.00 | 1.00
+  avoid   50%:  +87.6 | 0.00 | 1.00
+  avoid  100%: +103.0 | 0.00 | 1.00
+  start   10%:   +7.5 | 1.00 | 0.92
+  start   25%:  +22.6 | 0.08 | 1.00
+  start   50%:  +49.2 | 0.00 | 1.00
+  start  100%: +100.7 | 0.00 | 1.00
+  end     10%:  +17.6 | 0.17 | 1.00
+  end     25%:  +31.5 | 0.00 | 1.00
+  end     50%:  +55.5 | 0.00 | 1.00
+  end    100%:  +99.3 | 0.00 | 1.00
+  flow    10%:   +9.9 | 1.00 | 1.00
+  flow    25%:  +25.4 | 0.00 | 1.00
+  flow    50%:  +49.7 | 0.00 | 1.00
+  flow   100%: +101.0 | 0.00 | 1.00
+  order   10%:   +6.9 | 1.00 | 1.00
+  order   25%:  +16.1 | 1.00 | 1.00
+  order   50%:  +29.7 | 0.00 | 1.00
+  order  100%:  +51.7 | 0.00 | 1.00

@@ -1,0 +1,32 @@
+== same sheets dealt at random
+both                                            68.1  matches [71.  74.3 65.7 66.9 71.  76.2 53.6 66.1]  text spread 2.6  kinds [73 73 74 46 68 75 69]  table [9741, 10457, 10902, 9538, 9182, 10785, 10554, 9418]
+memory                                          67.7  matches [73.1 70.4 66.8 66.2 67.4 78.4 56.4 62.9]  text spread 2.6  kinds [76 70 69 41 67 76 76]  table [9741, 10457, 10902, 9538, 9182, 10785, 10554, 9418]
+eyes                                            68.9  matches [65.6 68.7 70.8 76.7 65.  74.3 61.9 67.8]  text spread 3.2  kinds [76 71 69 54 66 82 63]  table [9741, 10457, 10902, 9538, 9182, 10785, 10554, 9418]
+none                                            65.2  matches [71.2 68.  62.9 65.3 70.1 70.9 50.1 62.9]  text spread 2.0  kinds [77 74 64 41 86 82 32]  table [9741, 10457, 10902, 9538, 9182, 10785, 10554, 9418]
+both, no ruts                                   70.6  matches [75.3 74.7 67.3 72.7 72.2 79.9 54.  68.6]  text spread 2.1  kinds [76 73 77 48 78 82 60]  table [9741, 10457, 10902, 9538, 9182, 10785, 10554, 9418]
+   GAP both - none: +2.9 per match [-0.3  6.3  2.8  1.6  1.   5.3  3.5  3.2] seed error 0.38, error between matches 0.77
+   GAP memory - none: +2.5 per match [ 1.9  2.4  3.8  1.  -2.6  7.5  6.3 -0. ] seed error 0.37, error between matches 1.16
+   GAP eyes - none: +3.7 per match [-5.6  0.6  7.9 11.5 -5.1  3.4 11.8  4.9] seed error 0.43, error between matches 2.38
+   GAP eyes - both: +0.8 per match [-5.3 -5.6  5.1  9.8 -6.  -1.9  8.3  1.7] seed error 0.47, error between matches 2.27
+   GAP both, no ruts - both: +2.5 per match [4.4 0.4 1.6 5.9 1.2 3.7 0.4 2.5] seed error 0.39, error between matches 0.70
+   GAP both, no ruts - none: +5.4 per match [4.1 6.6 4.3 7.5 2.1 9.  3.9 5.7] seed error 0.33, error between matches 0.78
+== drawer repaired
+both, repaired                                  75.6  matches [81.5 76.3 67.7 76.9]  text spread 2.9  kinds [85 80 71 78 69 77 70]  table [10830, 9612, 10294, 10349]
+memory, repaired                                74.0  matches [79.6 75.2 64.6 76.5]  text spread 2.9  kinds [88 69 66 70 69 80 75]  table [10830, 9612, 10294, 10349]
+eyes, repaired                                  74.1  matches [76.4 72.3 70.6 77.2]  text spread 2.9  kinds [87 74 67 68 70 87 65]  table [10830, 9612, 10294, 10349]
+none, repaired                                  72.6  matches [77.4 74.4 69.4 69.3]  text spread 2.6  kinds [85 80 61 77 82 91 34]  table [10830, 9612, 10294, 10349]
+both, repaired, no flow                         63.0  matches [69.  63.  57.4 62.6]  text spread 2.8  kinds [84 82 68 30 46 64 67]  table [10295, 9139, 9887, 9920]
+both, repaired, no ruts                         78.8  matches [84.1 80.8 74.9 75.5]  text spread 2.6  kinds [87 79 74 82 76 89 64]  table [10830, 9612, 10294, 10349]
+== rare entries dropped
+both, seen 1 times or less dropped              66.3  matches [71.5 61.7 63.6 68.5]  text spread 2.9  kinds [74 56 73 55 64 72 69]  table [5547, 5087, 5563, 5717]
+eyes, seen 1 times or less dropped              65.2  matches [65.3 58.7 66.5 70.4]  text spread 2.6  kinds [74 45 69 57 65 84 63]  table [5547, 5087, 5563, 5717]
+none, seen 1 times or less dropped              63.2  matches [69.6 61.5 60.3 61.4]  text spread 2.6  kinds [82 55 58 50 76 86 35]  table [5547, 5087, 5563, 5717]
+both, seen 2 times or less dropped              61.3  matches [64.1 54.9 58.9 67.4]  text spread 2.8  kinds [64 38 73 54 62 73 65]  table [4076, 3802, 4153, 4407]
+eyes, seen 2 times or less dropped              60.2  matches [60.1 53.3 61.8 65.5]  text spread 2.6  kinds [60 24 70 57 63 83 65]  table [4076, 3802, 4153, 4407]
+none, seen 2 times or less dropped              56.7  matches [63.3 56.9 52.7 53.7]  text spread 2.2  kinds [69 30 57 51 71 85 33]  table [4076, 3802, 4153, 4407]
+both, seen 4 times or less dropped              58.5  matches [59.5 53.5 58.6 62.3]  text spread 2.7  kinds [54 21 76 55 63 75 67]  table [2865, 2680, 3043, 3206]
+eyes, seen 4 times or less dropped              55.8  matches [57.  52.1 56.  58. ]  text spread 2.7  kinds [48 10 74 57 63 76 62]  table [2865, 2680, 3043, 3206]
+none, seen 4 times or less dropped              50.7  matches [57.1 50.9 46.3 48.4]  text spread 2.3  kinds [52 11 57 55 68 77 34]  table [2865, 2680, 3043, 3206]
+both, seen 9 times or less dropped              54.4  matches [56.7 54.2 50.8 56. ]  text spread 2.7  kinds [40 11 81 52 63 70 64]  table [1779, 1678, 1952, 2096]
+eyes, seen 9 times or less dropped              53.0  matches [57.3 54.7 49.3 50.6]  text spread 2.1  kinds [37  3 81 60 63 64 63]  table [1779, 1678, 1952, 2096]
+none, seen 9 times or less dropped              44.8  matches [49.8 48.3 38.9 42.3]  text spread 2.4  kinds [39  3 57 56 61 65 33]  table [1779, 1678, 1952, 2096]

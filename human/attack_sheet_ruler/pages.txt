@@ -1,0 +1,21 @@
+172 pages
+edge angle quantiles [14.8 28.8 35.7 41.  44.9 52.1 67.7] strength [0.15 0.42 0.57 0.67]
+   strength 0.01-0.26: halves differ by 10.2 (median) 21.9 (mean)
+   strength 0.26-0.42: halves differ by 3.2 (median) 4.4 (mean)
+   strength 0.42-0.57: halves differ by 1.7 (median) 2.0 (mean)
+   strength 0.57-0.67: halves differ by 1.4 (median) 1.7 (mean)
+   strength 0.67-0.95: halves differ by 0.9 (median) 1.1 (mean)
+   words 0-40: 1 pages, halves differ by 8.7 8.7
+   words 40-80: 46 pages, halves differ by 2.7 6.0
+   words 80-150: 69 pages, halves differ by 1.7 4.2
+   words 150-999: 56 pages, halves differ by 0.8 2.4
+chord angle quantiles [  4.8  12.7  22.4  35.5 128.5 160.6 176. ] strength [0.02 0.04 0.06 0.09]
+   strength 0.01-0.03: halves differ by 44.0 (median) 39.2 (mean)
+   strength 0.03-0.04: halves differ by 8.2 (median) 10.8 (mean)
+   strength 0.04-0.06: halves differ by 8.4 (median) 8.4 (mean)
+   strength 0.06-0.09: halves differ by 4.0 (median) 5.4 (mean)
+   strength 0.09-0.23: halves differ by 2.4 (median) 3.4 (mean)
+   words 0-40: 1 pages, halves differ by 2.0 2.0
+   words 40-80: 46 pages, halves differ by 8.2 13.2
+   words 80-150: 69 pages, halves differ by 5.3 11.9
+   words 150-999: 56 pages, halves differ by 3.2 5.1

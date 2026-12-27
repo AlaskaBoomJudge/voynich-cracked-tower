@@ -1,0 +1,10 @@
+plants (A)             1 below  peak +0.23 [-0.77,+1.19]  slope +0.23 [-0.65,+0.96]  level +1.42 [+0.76,+2.01] 84 pages
+plants (A)             2 below  peak +0.20 [-0.77,+1.36]  slope +0.38 [-0.72,+1.60]  level +0.87 [+0.24,+1.60] 84 pages
+stars (B)              1 below  peak +0.10 [-0.55,+0.76]  slope +0.03 [-0.52,+0.60]  level +1.08 [+0.78,+1.37] 22 pages
+stars (B)              2 below  peak +0.24 [-0.46,+0.99]  slope +0.15 [-0.46,+0.84]  level +0.76 [+0.36,+1.21] 22 pages
+bathing (B)            1 below  peak +0.42 [-0.26,+1.16]  slope +0.38 [-0.39,+1.20]  level +1.13 [+0.71,+1.55] 19 pages
+bathing (B)            2 below  peak -0.07 [-0.65,+0.59]  slope -0.41 [-1.10,+0.27]  level +0.84 [+0.55,+1.10] 19 pages
+all three              1 below  peak +0.21 [-0.31,+0.63]  slope +0.19 [-0.19,+0.57]  level +1.15 [+0.91,+1.42] 125 pages
+all three              2 below  peak +0.09 [-0.35,+0.55]  slope -0.03 [-0.50,+0.43]  level +0.79 [+0.55,+1.06] 125 pages
+volunteers             1 below  peak +0.08 [-0.42,+0.55]  slope -0.01 [-0.41,+0.35]  level +0.29 [-0.00,+0.68] 38 pages
+volunteers             2 below  peak +0.01 [-0.58,+0.64]  slope -0.23 [-0.67,+0.23]  level +0.15 [-0.13,+0.44] 38 pages

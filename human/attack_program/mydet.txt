@@ -1,0 +1,4 @@
+A1 real other half 48 | both 93 | memory 91 | eyes 91 | none 90 | both repaired, no ruts 84
+A2 real other half 48 | both 97 | memory 97 | eyes 96 | none 98 | both repaired, no ruts 92
+B1 real other half 31 | both 98 | memory 94 | eyes 98 | none 97 | both repaired, no ruts 89
+B2 real other half 31 | both 98 | memory 98 | eyes 97 | none 98 | both repaired, no ruts 91

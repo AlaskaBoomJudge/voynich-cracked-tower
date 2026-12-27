@@ -1,0 +1,16 @@
+both A1 detective right 99.6% families signs:0.90 pairs:0.92 triples:0.97 joins:0.89 places:0.84 neighbors:0.96 sums:0.96
+both A2 detective right 99.7% families signs:0.98 pairs:0.98 triples:1.00 joins:0.94 places:0.92 neighbors:0.95 sums:0.92
+both B1 detective right 99.3% families signs:0.99 pairs:0.97 triples:0.99 joins:0.98 places:0.89 neighbors:0.97 sums:0.95
+both B2 detective right 99.9% families signs:0.98 pairs:0.96 triples:0.98 joins:0.96 places:0.79 neighbors:0.99 sums:0.90
+memory A1 detective right 99.1% families signs:0.88 pairs:0.88 triples:0.97 joins:0.88 places:0.83 neighbors:0.95 sums:0.95
+memory A2 detective right 99.6% families signs:0.98 pairs:0.97 triples:0.99 joins:0.93 places:0.92 neighbors:0.86 sums:0.89
+memory B1 detective right 97.6% families signs:0.94 pairs:0.89 triples:0.97 joins:0.99 places:0.87 neighbors:0.95 sums:0.90
+memory B2 detective right 99.8% families signs:0.97 pairs:0.95 triples:0.96 joins:0.95 places:0.77 neighbors:0.98 sums:0.82
+eyes A1 detective right 99.2% families signs:0.88 pairs:0.89 triples:0.96 joins:0.87 places:0.85 neighbors:0.96 sums:0.95
+eyes A2 detective right 99.7% families signs:0.96 pairs:0.96 triples:0.99 joins:0.92 places:0.92 neighbors:0.92 sums:0.94
+eyes B1 detective right 99.2% families signs:0.98 pairs:0.96 triples:0.98 joins:0.98 places:0.85 neighbors:0.97 sums:0.95
+eyes B2 detective right 99.5% families signs:0.97 pairs:0.95 triples:0.96 joins:0.96 places:0.79 neighbors:0.99 sums:0.91
+none A1 detective right 97.9% families signs:0.86 pairs:0.89 triples:0.95 joins:0.89 places:0.78 neighbors:0.98 sums:0.96
+none A2 detective right 97.2% families signs:0.96 pairs:0.97 triples:0.99 joins:0.92 places:0.87 neighbors:0.80 sums:0.87
+none B1 detective right 99.9% families signs:0.94 pairs:0.93 triples:0.97 joins:0.98 places:0.83 neighbors:0.97 sums:0.98
+none B2 detective right 99.7% families signs:0.94 pairs:0.94 triples:0.97 joins:0.92 places:0.72 neighbors:0.97 sums:0.95

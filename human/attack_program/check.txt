@@ -1,0 +1,50 @@
+A1 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 12 12 judged words 3850
+   drawer ^y holds 1349 counts; starts after a word in -y: 1029 ; second signs after first y: 320 | top true second signs [('t', 91), ('k', 86), ('ch', 45), ('#', 43)] | drawer says [('ch', 202), ('d', 195), ('k', 176), ('t', 148)]
+   table 10667 seen once 5120
+A2 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 12 12 judged words 4170
+   drawer ^y holds 1214 counts; starts after a word in -y: 1018 ; second signs after first y: 196 | top true second signs [('t', 59), ('k', 51), ('#', 31), ('ch', 27)] | drawer says [('ch', 245), ('d', 197), ('k', 152), ('t', 120)]
+   table 9458 seen once 4371
+B1 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 3 3 judged words 5496
+   drawer ^y holds 1977 counts; starts after a word in -y: 1792 ; second signs after first y: 185 | top true second signs [('k', 47), ('t', 40), ('#', 39), ('ch', 25)] | drawer says [('q', 561), ('o', 426), ('ch', 232), ('l', 155)]
+   table 10146 seen once 4583
+B2 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 3 3 judged words 4894
+   drawer ^y holds 2159 counts; starts after a word in -y: 1989 ; second signs after first y: 170 | top true second signs [('ch', 44), ('k', 42), ('#', 30), ('t', 28)] | drawer says [('q', 669), ('o', 392), ('ch', 319), ('l', 267)]
+   table 10186 seen once 4469
+P1 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 3 2 judged words 2041
+   drawer ^y holds 2049 counts; starts after a word in -y: 1943 ; second signs after first y: 106 | top true second signs [('#', 30), ('k', 26), ('sh', 14), ('ch', 13)] | drawer says [('q', 852), ('o', 312), ('l', 170), ('d', 160)]
+   table 7314 seen once 3102
+P2 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 2 3 judged words 4210
+   drawer ^y holds 996 counts; starts after a word in -y: 952 ; second signs after first y: 44 | top true second signs [('t', 13), ('k', 13), ('#', 12), ('ch', 3)] | drawer says [('q', 323), ('o', 187), ('l', 93), ('ch', 86)]
+   table 5488 seen once 2471
+D1A1 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 12 12 judged words 4136
+   drawer ^y holds 1318 counts; starts after a word in -y: 1061 ; second signs after first y: 257 | top true second signs [('t', 74), ('k', 69), ('#', 39), ('ch', 35)] | drawer says [('ch', 225), ('d', 215), ('k', 164), ('t', 134)]
+   table 9741 seen once 4575
+D1A2 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 12 12 judged words 3884
+   drawer ^y holds 1245 counts; starts after a word in -y: 986 ; second signs after first y: 259 | top true second signs [('t', 76), ('k', 68), ('ch', 37), ('#', 35)] | drawer says [('ch', 222), ('d', 177), ('k', 164), ('t', 134)]
+   table 10457 seen once 4960
+D1B1 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 3 3 judged words 4618
+   drawer ^y holds 2232 counts; starts after a word in -y: 2035 ; second signs after first y: 197 | top true second signs [('k', 48), ('ch', 43), ('t', 38), ('#', 33)] | drawer says [('q', 637), ('o', 435), ('ch', 315), ('l', 239)]
+   table 10902 seen once 4954
+D1B2 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 3 3 judged words 5772
+   drawer ^y holds 1904 counts; starts after a word in -y: 1746 ; second signs after first y: 158 | top true second signs [('k', 41), ('#', 36), ('t', 30), ('ch', 26)] | drawer says [('q', 593), ('o', 383), ('ch', 236), ('l', 183)]
+   table 9538 seen once 4254
+D2A1 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 12 12 judged words 4203
+   drawer ^y holds 1170 counts; starts after a word in -y: 992 ; second signs after first y: 178 | top true second signs [('t', 60), ('k', 47), ('#', 32), ('ch', 15)] | drawer says [('ch', 231), ('d', 190), ('k', 149), ('t', 118)]
+   table 9182 seen once 4245
+D2A2 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 12 12 judged words 3817
+   drawer ^y holds 1393 counts; starts after a word in -y: 1055 ; second signs after first y: 338 | top true second signs [('t', 90), ('k', 90), ('ch', 57), ('#', 42)] | drawer says [('ch', 216), ('d', 202), ('k', 179), ('t', 150)]
+   table 10785 seen once 5140
+D2B1 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 3 3 judged words 5547
+   drawer ^y holds 1730 counts; starts after a word in -y: 1520 ; second signs after first y: 210 | top true second signs [('t', 50), ('k', 45), ('ch', 43), ('#', 28)] | drawer says [('q', 492), ('o', 305), ('ch', 242), ('l', 140)]
+   table 10554 seen once 4770
+D2B2 learn file = learning half: True | layout words: {'x'} | layout shape = judged: True | pages in both halves: 0 sheets 3 3 judged words 4843
+   drawer ^y holds 2406 counts; starts after a word in -y: 2261 ; second signs after first y: 145 | top true second signs [('k', 44), ('#', 41), ('ch', 26), ('t', 18)] | drawer says [('q', 738), ('o', 513), ('ch', 309), ('l', 282)]
+   table 9418 seen once 4078
+RESCORED both 71.86 [77.9 75.1 66.2 68.3] text spread [1.8 2.7 4.1 3.1] seed error of mean 0.23
+RESCORED memory 71.63 [77.6 73.8 66.5 68.7] text spread [2.3 2.4 3.6 3.5] seed error of mean 0.23
+RESCORED eyes 72.87 [74.  70.9 73.9 72.7] text spread [2.6 2.2 3.7 2.9] seed error of mean 0.23
+RESCORED none 69.85 [75.4 73.6 65.9 64.5] text spread [1.9 1.7 3.  2.5] seed error of mean 0.18
+
+real	2m55.194s
+user	0m0.000s
+sys	0m0.015s
