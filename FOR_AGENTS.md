@@ -190,7 +190,7 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Files:** [battle/round3](battle/round3)
 
 ### A28. The folded sheet is a unit of the handwriting
-- **Evidence:** pen angle of leaf averages, words only: same sheet 3.4 degrees apart, other sheets of the same quire and hand label 7.1 (gap 3.7, p 0.0002). A second ruler agrees. Ink darkness, word width, slant and spelling agree by sheet too.
+- **Evidence:** pen angle of leaf averages, words only: same sheet 3.4 degrees apart, other sheets of the same quire and hand label 7.2 (gap 3.8, none of 4,000 shuffles). A second ruler agrees. Ink darkness, word width, slant and spelling agree by sheet too.
 - **Use:** redraw and shuffle whole sheets, not pages. Do not treat neighboring leaves as neighbors in time.
 - **Limits:** same photos for both rulers. A property of the skin is not excluded. Same-face agreement is a weak hint (p .03 to .04, not in label 2). Says nothing about the number of scribes.
 - **Star sheets:** the angle finds the real partners (8th of 10,395 pairings) but gives no support to the order 105/114, 104/115, 106/113, 107/112, 108/111, 103/116. Six sheets are too few to rule it out ([lineup](human/pen/LINEUP_FINDINGS.md)).

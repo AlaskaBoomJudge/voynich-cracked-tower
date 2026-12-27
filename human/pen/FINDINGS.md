@@ -22,6 +22,8 @@
 
 Leaf averages of the pen angle differ by **3.4 degrees between the two leaves of one folded sheet**, against 7.1 for other sheets of the same quire and label: gap +3.7, ranges from 1.4 to 6.4 ([sheets.txt](sheets.txt); p 0.0002). The next leaf in the book, on another sheet, differs by 8.1.
 
+**Corrected later the same day.** The stored word boxes sat wrong on 10 star pages. With those pages redone ([boxes](box_fix.txt), [result](sheets_fixed.txt)): **3.4 against 7.2**, 39 sheets, none of 4,000 shuffles as large. Without the star section 3.7 against 7.1. Label 1: 4.0 against 6.6. Label 2: 3.0 against 8.3. Label 3: 1.6 against 7.5. With the pairs hidden, the angle alone ranks the six real star pairs 4th of 10,395 pairings.
+
 - A second ruler, built on ink edges, gives 3.6 against 7.3. It uses the same photos.
 - One letter mix for all pages: gap +4.4. Photo and parchment facts taken out: +2.8 [1.4, 4.2]. All 31 facts at once: +1.5 [0.5, 2.6].
 - Each hand label alone: p .010, .013, .006. Labels 2 and 3 have few sheets. Front against front alone is weak (p .07).

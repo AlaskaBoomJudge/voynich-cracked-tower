@@ -22,3 +22,5 @@ The order comes from words ([Layfield and Davis 2026](https://doi.org/10.4000/16
 - **Seven pen measures together** rank the order 7th of 360, but the best of 54 tries corrects to p .058, and it fades to 118th when letter mix is taken out. The order was built from words, so this is not a clean witness.
 - **Today's stacking order:** no support either (272nd of 360).
 - **Gap:** f115r is missing from ruler 1 because its hand label is mixed. Adding it changes nothing (p .39).
+
+**Corrected word boxes** ([box_fix.txt](box_fix.txt)): slide r -0.36, p .48; real pairing 4th of 10,395 instead of 8th. Same conclusions.
