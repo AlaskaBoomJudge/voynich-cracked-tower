@@ -1,0 +1,27 @@
+ZL L full 9.3 error 1.7 pairs 27804
+ZL L core 10.8 error 3.1 pairs 14621
+ZL U full 7.8 error 1.6 pairs 27804
+ZL U core 12.1 error 3.6 pairs 14621
+IT L full 6.9 error 1.2 pairs 27523
+IT L core 7.7 error 2.1 pairs 14558
+IT U full 7.4 error 1.4 pairs 27523
+IT U core 9.6 error 2.5 pairs 14558
+ms salamanca L core 113.6 error 6.7 pairs 11019
+ms paris412 L core 114.4 error 4.4 pairs 18420
+ms vienna4135 L core 26.2 error 2.8 pairs 13965
+ms kloster48 L core 75.4 error 4.9 pairs 11850
+ms vienna2875 L core 49.5 error 3.7 pairs 5766
+ms herne3093 L core 36.7 error 2.6 pairs 15249
+ms frederick L core 67.1 error 8.2 pairs 11698
+book latin_herbarium_egerton747 L core 81.7 error 7.6 pairs 14623
+book latin_platearius_practica L core 68.9 error 6.4 pairs 14623
+book castilian_sevillana_medicina L core 85.4 error 9.4 pairs 14623
+book latin_michael_scot_liber_introductorius L core 61.4 error 6.0 pairs 14623
+book italianmed_crescenzi_libro_sesto_orti_erbe_volgarizzamento L core 101.2 error 10.6 pairs 14623
+book castilian_lilio_medicina_gordonio L core 106.2 error 5.5 pairs 14623
+book castilian_lapidario_alfonso_x L core 174.1 error 13.1 pairs 14623
+book castilian_libros_saber_astronomia L core 158.5 error 9.2 pairs 14623
+book german L core 47.8 error 4.8 pairs 14623
+ms vienna4135 L full 18.3 error 1.9 pairs 23924
+fake skribe 0 L core 3.9 error 1.6 pairs 7621
+fake self-copier 1 L core 0.1 error 1.1 pairs 14623

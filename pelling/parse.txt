@@ -1,0 +1,18 @@
+34857 words ZL, 34491 IT2a
+style A after q: [('o', 1097), ('k', 15), ('e', 6), ('y', 4), ('d', 1), ('c', 1)] not o 2.5%
+    {'aiin': 1297, 'oiin': 106, 'ain': 245, 'oin': 4, 'air': 117, 'oir': 3}
+style B after q: [('o', 4090), ('e', 49), ('c', 21), ('a', 7), ('k', 4), ('y', 4)] not o 2.1%
+    {'aiin': 2330, 'oiin': 56, 'ain': 1384, 'oin': 18, 'air': 374, 'oir': 4}
+q without o: 29% of 117 become a word used 5+ times | as written 0% of 117 | q dropped 35% of 117 | q changed to o 27% of 117
+  rare qo- words, one more o put in after the q-place anywhere: 0% of 831
+oi(i)n/r words: 71% of 252 become common with a | as written 56% of 252
+  other rare words, one o turned to a: 0% of 4112
+IT2a reads it differently: q without o ('17% of 84', [('qkaiin', 'ykoiin'), ('qeokeey', 'qeokehy'), ('qkchol', 'qckheol'), ('qetair', 'qotais'), ('qsg', 'yrl'), ('qctheed', 'qool')])
+   qo- 5% of 3743
+   oiin etc ('18% of 185', [('oin', 'ain'), ('loiin', 'laiin'), ('soiin', 'ooiin'), ('ydoin', '?doin'), ('pchroiin', 'pchraiin'), ('ykoiin', 'ykaiin')])
+   aiin etc 7% of 4129
+   other words used 1-2 times 16% of 4384
+style A half 0 glued in order (bits saved per word on the other sheets): y_ +0.57, in +0.64, iin +0.68, r_ +0.35, l_ +0.40, iin_ +0.51, aiin_ +0.44, ol_ +0.23, qo +0.25, or_ +0.17, ar_ +0.13, al_ +0.13
+style A half 1 glued in order (bits saved per word on the other sheets): y_ +0.53, in +0.61, iin +0.59, aiin +0.36, l_ +0.29, r_ +0.45, aiin_ +0.43, ol_ +0.19, qo +0.25, or_ +0.10, daiin_ +0.11, s_ +0.11
+style B half 0 glued in order (bits saved per word on the other sheets): y_ +1.13, dy_ +0.57, in +0.72, in_ +0.54, iin_ +0.40, r_ +0.33, qo +0.56, l_ +0.41, edy_ +0.31, aiin_ +0.28, qok +0.30, ar_ +0.12
+style B half 1 glued in order (bits saved per word on the other sheets): y_ +0.98, in +0.75, dy_ +0.59, qo +0.52, in_ +0.54, edy_ +0.31, iin_ +0.48, l_ +0.21, r_ +0.55, qok +0.24, aiin_ +0.32, ey_ +0.14

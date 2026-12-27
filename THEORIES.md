@@ -99,3 +99,4 @@ Added at the user's request, 2026-12-25. Its odds also stand apart from the 100.
 - **2026-12-26, human scribe, pen angle and folded sheets (attacked, corrected): no move.** Named results: [human/FINDINGS.md](human/FINDINGS.md), [human/pen/FINDINGS.md](human/pen/FINDINGS.md). Rules that came easily and work done sheet by sheet fit theories with and without meaning alike. A habit program as good as the real pages would have moved 1 and 13 up.
 
 - 2026-12-26, sheets, wheels and sheet words: no theory moved. Sheet as the unit fits almost all of them; no book-like word stock by sheet leans slightly against theories 2 and 4, but a weak effect would have been missed; short strong wheels inside pages are out, which touches one form of 3 and 12 only.
+- 2026-12-26, clean core and jump or slide (both attacked): no theory moved. One steady key per page or side is out for the star and bathing pages; ciphers with changing keys and copying both remain.

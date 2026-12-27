@@ -1,0 +1,10 @@
+L crowd all +8.63; one sheet left out +8.06 (without M4) to +8.95 (without T6); sheets above zero alone 34 of 45
+L mi all +230; one sheet left out +225 (without T4) to +234 (without S2); sheets above zero alone 45 of 45
+L q all +0.696; one sheet left out +0.674 (without T1) to +0.726 (without M5); sheets above zero alone 34 of 45
+L len all +0.151; one sheet left out +0.144 (without T6) to +0.158 (without M4); sheets above zero alone 39 of 45
+L a2 all +29.7; one sheet left out +27.7 (without T2) to +31.6 (without T3); sheets above zero alone 32 of 45
+U crowd all +8.31; one sheet left out +7.76 (without M1) to +8.65 (without M3); sheets above zero alone 36 of 45
+U mi all +238; one sheet left out +233 (without T4) to +243 (without S2); sheets above zero alone 43 of 45
+U q all +0.699; one sheet left out +0.676 (without M1) to +0.728 (without M4); sheets above zero alone 35 of 45
+U len all +0.143; one sheet left out +0.138 (without T6) to +0.149 (without M4); sheets above zero alone 42 of 45
+U a2 all +25.8; one sheet left out +24.1 (without T2) to +27.4 (without T6); sheets above zero alone 31 of 45

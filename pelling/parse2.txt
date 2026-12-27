@@ -1,0 +1,7 @@
+ordinary qo- words that are common: 84% of 5192 | odd q- words, mended: 29% of 117
+ordinary ai(i)n/r words that are common: 80% of 6035 | oi(i)n/r mended: 71% of 252 | mended, only those used 1-2 times: 22% of 78
+style A {'aiin': 1283, 'oiin': 106, 'ain': 240, 'oin': 4} o for a: before iin 7.6%, before in 1.6%, p 0.00015
+style B {'aiin': 2309, 'oiin': 54, 'ain': 1368, 'oin': 16} o for a: before iin 2.3%, before in 1.2%, p 0.017
+commonest: [('oiin', 30), ('soiin', 19), ('choiin', 13), ('doiin', 12), ('okoiin', 8), ('shoiin', 6), ('qokoiin', 6), ('koiin', 5)]
+sign before it, oiin [('start', 30), ('h', 27), ('k', 25), ('s', 19), ('d', 14), ('t', 11)] | aiin [('d', 1327), ('k', 783), ('start', 459), ('t', 339), ('r', 157), ('s', 149)]
+pages with most: [('f15v', 6), ('f37v', 5), ('f99v', 5), ('f10v', 4), ('f22r', 4), ('f102v1', 4), ('f112v', 4), ('f4r', 3)]

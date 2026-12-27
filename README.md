@@ -68,6 +68,8 @@ The house rules: practise a test on texts with a known answer before trying it o
 | Star ink follows the first word or two beside each star. Drawn with the text, or worn with it: cannot tell | attacked, corrected ([starink](starink/FINDINGS.md)) |
 | Two star-page paragraphs have no star, exactly halfway by stars. The words split almost evenly too, but mostly because the lines do. Found by the AI Astra; the missing pair was noted by Nick Pelling in 2021 | counts recounted, meaning open ([starcheck](starcheck/FINDINGS.md)) |
 | How surprising a page is to our tiny AI goes by folded sheet too. Not a separate proof, since both come from spelling | not attacked ([surprise](surprise_sorted/FINDINGS.md)) |
+| **Seven of ten main patterns survive on the plain middle of the text** (no top lines, line edges, labels or unsure words; 57% of the words), counted by letters and with "qo", "iin" and the like as single signs. So they are not edge effects. The idea of cleaning first is Nick Pelling's | attacked, holds with limits ([cleancore](cleancore/FINDINGS.md)) |
+| Spelling changes along the long star and bathing pages, and between front and back of A plant leaves. A steady cipher key per page or side cannot be the only cause in the long pages. Key or copying: cannot tell | attacked, corrected ([jumpslide](jumpslide/FINDINGS.md)) |
 | Voynich words fill most of the possible start and end combinations (87 to 94%), real books 43 to 62% | not attacked ([cube](cube/FINDINGS.md)) |
 | The Voynich has two to seven times more one-off words that look perfectly valid than the real books tried | not attacked ([benford](benford/FINDINGS.md)) |
 | Styles A and B pair up by wiring alone about as well as two books in one language | not attacked ([parts](parts/FINDINGS.md)) |

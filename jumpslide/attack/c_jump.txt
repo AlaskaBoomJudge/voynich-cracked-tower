@@ -1,0 +1,68 @@
+ZL both plants A, +3.44 p 0.0089 | equal weights +3.12 p 0.0095 | worst p, one sheet out ('0.0181', 'G3') | sheets above 0: 16 of 23 {'A1': -5.1, 'A2': -1.7, 'A3': 11.9, 'A4': -9.1, 'B1': 7.5, 'B2': 2.3, 'B3': 0.5, 'C1': -0.2, 'C2': 1.2, 'C3': -1.8, 'C4': 4.7, 'D1': 9.6, 'D3': 4.8, 'D4': 4.4, 'E3': -1.7, 'E4': 2.5, 'F2': 9.0, 'F4': 1.6, 'G1': -0.4, 'G3': 21.1, 'G4': 7.2, 'O1': 1.2, 'Q1': 2.4}
+ZL both plants B, +4.03 p 0.0325 | equal weights +3.76 p 0.0308 | worst p, one sheet out ('0.0632', 'F3') | sheets above 0: 5 of 5 {'D2': 3.1, 'E1': 2.0, 'E2': 0.7, 'F3': 11.4, 'G2': 1.6}
+ZL both bathing,  +3.75 p 0.0332 | equal weights +3.81 p 0.0292 | worst p, one sheet out ('0.0656', 'M1') | sheets above 0: 5 of 5 {'M1': 4.4, 'M2': 5.7, 'M3': 3.5, 'M4': 2.0, 'M5': 3.4}
+ZL both stars, sc -0.32 p 0.6874 | equal weights -0.81 p 0.7474 | worst p, one sheet out ('0.8743', 'T4') | sheets above 0: 2 of 6 {'T1': -5.5, 'T2': -0.2, 'T3': -2.9, 'T4': 2.5, 'T5': -0.3, 'T6': 1.6}
+ZL both plants A+B +3.60 p 0.0010
+ZL both all but stars +3.45 p 0.0000
+ZL pairs plants A, +1.00 p 0.0030 | equal weights +1.00 p 0.0026 | worst p, one sheet out ('0.0054', 'G4') | sheets above 0: 16 of 23 
+ZL pairs plants B, +0.19 p 0.1592 | equal weights +0.22 p 0.1581 | worst p, one sheet out ('0.3149', 'E1') | sheets above 0: 4 of 5 
+ZL pairs bathing,  +0.82 p 0.0292 | equal weights +0.89 p 0.0311 | worst p, one sheet out ('0.0653', 'M5') | sheets above 0: 5 of 5 
+ZL pairs stars, sc -0.07 p 0.6257 | equal weights -0.16 p 0.7637 | worst p, one sheet out ('0.7819', 'T4') | sheets above 0: 3 of 6 
+ZL pairs plants A+B +0.78 p 0.0016
+ZL pairs all but stars +0.80 p 0.0001
+ZL choices plants A, +2.44 p 0.0349 | equal weights +2.12 p 0.0499 | worst p, one sheet out ('0.0668', 'A3') | sheets above 0: 16 of 23 
+ZL choices plants B, +3.84 p 0.0294 | equal weights +3.54 p 0.0323 | worst p, one sheet out ('0.0650', 'E1') | sheets above 0: 5 of 5 
+ZL choices bathing,  +2.93 p 0.0308 | equal weights +2.93 p 0.0289 | worst p, one sheet out ('0.0655', 'M1') | sheets above 0: 5 of 5 
+ZL choices stars, sc -0.24 p 0.6361 | equal weights -0.65 p 0.7083 | worst p, one sheet out ('0.7843', 'T4') | sheets above 0: 4 of 6 
+ZL choices plants A+B +2.81 p 0.0067
+ZL choices all but stars +2.64 p 0.0007
+ZL plants A one paragraph pages, top half with bottom half: 7.42 (16 sheets)
+ZL plants A several pages, top half with bottom half: 3.90 (23 sheets)
+ZL plants B one paragraph pages, top half with bottom half: 1.29 (4 sheets)
+ZL plants B several pages, top half with bottom half: 5.17 (5 sheets)
+ZL 1 lines dropped at the middle cut of the page (the turn loses the title lines): plants A +3.69 p 0.0065 | plants A+B +3.87 p 0.0013
+ZL 2 lines dropped at the middle cut of the page (the turn loses the title lines): plants A +3.28 p 0.0227 | plants A+B +3.43 p 0.0112
+ZL 3 lines dropped at the middle cut of the page (the turn loses the title lines): plants A +2.32 p 0.0693 | plants A+B +2.53 p 0.0349
+IT both plants A, +3.73 p 0.0043 | equal weights +3.61 p 0.0047 | worst p, one sheet out ('0.0093', 'A3') | sheets above 0: 16 of 23 {'A1': -4.7, 'A2': -0.4, 'A3': 10.2, 'A4': -6.6, 'B1': 9.6, 'B2': 0.6, 'B3': -1.5, 'C1': 0.4, 'C2': -2.0, 'C3': -3.6, 'C4': 4.7, 'D1': 13.4, 'D3': 4.2, 'D4': 8.4, 'E3': 1.2, 'E4': 7.7, 'F2': 6.7, 'F4': 2.1, 'G1': -0.1, 'G3': 21.4, 'G4': 7.2, 'O1': 2.8, 'Q1': 1.4}
+IT both plants B, +4.10 p 0.0321 | equal weights +3.69 p 0.0314 | worst p, one sheet out ('0.0630', 'F3') | sheets above 0: 5 of 5 {'D2': 2.6, 'E1': 1.7, 'E2': 0.6, 'F3': 12.9, 'G2': 0.6}
+IT both bathing,  +3.67 p 0.0299 | equal weights +3.69 p 0.0311 | worst p, one sheet out ('0.0647', 'M1') | sheets above 0: 5 of 5 {'M1': 4.6, 'M2': 4.8, 'M3': 3.4, 'M4': 2.2, 'M5': 3.4}
+IT both stars, sc -0.36 p 0.6718 | equal weights -0.78 p 0.7344 | worst p, one sheet out ('0.8421', 'T6') | sheets above 0: 3 of 6 {'T1': -5.4, 'T2': -0.5, 'T3': -2.1, 'T4': 1.9, 'T5': 0.0, 'T6': 1.4}
+IT both plants A+B +3.82 p 0.0008
+IT both all but stars +3.51 p 0.0000
+IT pairs plants A, +1.02 p 0.0028 | equal weights +1.00 p 0.0037 | worst p, one sheet out ('0.0065', 'F2') | sheets above 0: 18 of 23 
+IT pairs plants B, +0.22 p 0.1829 | equal weights +0.25 p 0.1886 | worst p, one sheet out ('0.3746', 'G2') | sheets above 0: 3 of 5 
+IT pairs bathing,  +0.70 p 0.0630 | equal weights +0.78 p 0.0600 | worst p, one sheet out ('0.1277', 'M4') | sheets above 0: 4 of 5 
+IT pairs stars, sc -0.16 p 0.7505 | equal weights -0.24 p 0.7964 | worst p, one sheet out ('0.8469', 'T4') | sheets above 0: 3 of 6 
+IT pairs plants A+B +0.81 p 0.0018
+IT pairs all but stars +0.79 p 0.0000
+IT choices plants A, +2.71 p 0.0198 | equal weights +2.61 p 0.0243 | worst p, one sheet out ('0.0419', 'G3') | sheets above 0: 15 of 23 
+IT choices plants B, +3.88 p 0.0621 | equal weights +3.44 p 0.0649 | worst p, one sheet out ('0.1294', 'D2') | sheets above 0: 4 of 5 
+IT choices bathing,  +2.98 p 0.0329 | equal weights +2.91 p 0.0296 | worst p, one sheet out ('0.0636', 'M1') | sheets above 0: 5 of 5 
+IT choices stars, sc -0.20 p 0.5952 | equal weights -0.54 p 0.6995 | worst p, one sheet out ('0.7873', 'T6') | sheets above 0: 4 of 6 
+IT choices plants A+B +3.02 p 0.0055
+IT choices all but stars +2.72 p 0.0006
+IT plants A one paragraph pages, top half with bottom half: 7.37 (16 sheets)
+IT plants A several pages, top half with bottom half: 4.00 (24 sheets)
+IT plants B one paragraph pages, top half with bottom half: 1.41 (3 sheets)
+IT plants B several pages, top half with bottom half: 5.25 (5 sheets)
+IT 1 lines dropped at the middle cut of the page (the turn loses the title lines): plants A +3.52 p 0.0034 | plants A+B +3.70 p 0.0008
+IT 2 lines dropped at the middle cut of the page (the turn loses the title lines): plants A +3.19 p 0.0166 | plants A+B +3.44 p 0.0088
+IT 3 lines dropped at the middle cut of the page (the turn loses the title lines): plants A +2.13 p 0.0785 | plants A+B +2.37 p 0.0449
+words read alike in both: 0.63
+  only those: plants A, +4.84 p 0.0056
+  only those: plants B, +3.69 p 0.2200
+  only those: bathing,  +4.20 p 0.0339
+  only those: stars, sc -3.50 p 0.9692
+  all jump (np.float64(0.002026390795691631), np.float64(0.046238440389902526)) fade [5.16684547 3.92495541 3.49235055 2.63987047] 0.0009995002498750624
+ZL 5 pieces, 2 steps against 4+ steps, bathing, scribe 2 1.93 p 0.062 n5
+ZL 5 pieces, 2 steps against 4+ steps, stars, scribe 3 0.32 p 0.297 n6
+ZL 5 pieces, 2 steps against 4+ steps, both 0.96 p 0.026 n11
+ZL 6 pieces, 2 steps against 4+ steps, bathing, scribe 2 1.44 p 0.062 n5
+ZL 6 pieces, 2 steps against 4+ steps, stars, scribe 3 0.96 p 0.031 n6
+ZL 6 pieces, 2 steps against 4+ steps, both 1.15 p 0.002 n11
+IT 5 pieces, 2 steps against 4+ steps, bathing, scribe 2 1.67 p 0.062 n5
+IT 5 pieces, 2 steps against 4+ steps, stars, scribe 3 0.79 p 0.094 n6
+IT 5 pieces, 2 steps against 4+ steps, both 1.14 p 0.018 n11
+IT 6 pieces, 2 steps against 4+ steps, bathing, scribe 2 1.25 p 0.062 n5
+IT 6 pieces, 2 steps against 4+ steps, stars, scribe 3 1.21 p 0.016 n6
+IT 6 pieces, 2 steps against 4+ steps, both 1.23 p 0.001 n11

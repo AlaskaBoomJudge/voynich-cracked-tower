@@ -1,0 +1,133 @@
+KNOWN TEXTS, 34 of each. Share of runs with p <= .05 per single test (one-sided). const = share of the likeness inside a page that does not fade (median, 5-piece cut)
+                                  likeness x1000 page/turn/sheet | T1 jump: front>back fold next other | T2 fade p<=.05, const | T3 page side leaf sheet | T4 inside border-mid together | corrected T1 T2 T3 T4
+a key per page, weak                2.4  0.1 -0.1 | 1.00 1.00 1.00 1.00 | 0.18 0.88 | 1.00 0.09 0.09 0.09 | 0.06 0.94 0.09 | 1.00 0.06 1.00 0.62
+a key per page, matched             4.3  0.0 -0.2 | 1.00 1.00 1.00 1.00 | 0.15 0.96 | 1.00 0.00 0.00 0.09 | 0.00 1.00 0.00 | 1.00 0.03 1.00 0.97
+a key per page, strong              8.2 -0.3 -0.4 | 1.00 1.00 1.00 1.00 | 0.09 0.98 | 1.00 0.06 0.00 0.03 | 0.03 1.00 0.03 | 1.00 0.03 1.00 1.00
+a key per page, whole new table    19.2 -0.8 -0.9 | 1.00 1.00 1.00 1.00 | 0.18 0.98 | 1.00 0.06 0.06 0.03 | 0.15 1.00 0.06 | 1.00 0.09 1.00 1.00
+a key per side, weak                2.3  0.0  0.6 | 1.00 0.06 1.00 1.00 | 0.29 0.89 | 0.29 1.00 0.06 0.06 | 0.00 0.79 0.03 | 1.00 0.03 1.00 0.59
+a key per side, matched             4.1 -0.2  1.1 | 1.00 0.06 1.00 1.00 | 0.24 0.92 | 0.12 1.00 0.00 0.09 | 0.06 1.00 0.06 | 1.00 0.03 1.00 1.00
+a key per side, strong              7.7 -0.5  2.1 | 1.00 0.09 1.00 1.00 | 0.24 0.97 | 0.18 1.00 0.15 0.09 | 0.00 1.00 0.06 | 1.00 0.03 1.00 1.00
+a key per side, whole new table    18.3 -1.6  4.7 | 1.00 0.06 1.00 1.00 | 0.21 0.98 | 0.44 1.00 0.00 0.03 | 0.15 1.00 0.03 | 1.00 0.09 1.00 1.00
+a key per sheet, weak               2.1  2.1  2.0 | 0.09 0.06 1.00 1.00 | 0.18 0.90 | 0.03 0.12 0.09 1.00 | 0.00 0.06 0.06 | 0.03 0.06 1.00 0.00
+a key per sheet, matched            3.8  4.1  3.7 | 0.09 0.12 1.00 1.00 | 0.12 0.93 | 0.06 0.00 0.06 1.00 | 0.00 0.00 0.03 | 0.03 0.06 1.00 0.00
+a key per sheet, strong             6.6  6.9  6.5 | 0.06 0.03 1.00 1.00 | 0.12 0.96 | 0.03 0.03 0.12 1.00 | 0.06 0.06 0.03 | 0.00 0.03 1.00 0.00
+a key per sheet, whole new table   15.5 16.1 15.3 | 0.03 0.03 1.00 1.00 | 0.15 0.98 | 0.09 0.09 0.12 1.00 | 0.15 0.03 0.06 | 0.00 0.06 1.00 0.03
+b one table                         0.2  0.2  0.1 | 0.03 0.06 0.12 0.65 | 0.26 0.22 | 0.03 0.00 0.12 0.12 | 0.03 0.00 0.12 | 0.03 0.15 0.09 0.00
+c copy page, weak                   2.0 -0.1 -0.1 | 1.00 1.00 1.00 1.00 | 0.09 0.91 | 1.00 0.15 0.09 0.03 | 0.03 0.65 0.03 | 1.00 0.03 1.00 0.21
+c copy page, matched                3.9 -0.2 -0.2 | 1.00 1.00 1.00 1.00 | 0.06 0.96 | 1.00 0.06 0.03 0.03 | 0.06 0.91 0.03 | 1.00 0.00 1.00 0.59
+c copy carry, weak                  1.7  3.3  0.2 | 0.09 1.00 1.00 1.00 | 1.00 0.01 | 1.00 0.59 0.97 0.32 | 0.76 0.00 0.03 | 0.00 1.00 1.00 0.24
+c copy carry, matched               3.7  6.3  0.4 | 0.06 1.00 1.00 1.00 | 1.00 0.02 | 1.00 0.85 1.00 0.79 | 0.91 0.00 0.06 | 0.03 1.00 1.00 0.59
+c copy fresh, weak                  2.0 -0.1 -0.1 | 1.00 1.00 1.00 1.00 | 1.00 0.03 | 1.00 0.03 0.09 0.03 | 0.94 0.56 0.03 | 1.00 1.00 1.00 0.65
+c copy fresh, matched               4.3 -0.2 -0.2 | 1.00 1.00 1.00 1.00 | 1.00 0.07 | 1.00 0.09 0.03 0.03 | 1.00 0.94 0.06 | 1.00 1.00 1.00 1.00
+c list per page                     4.0 -0.1 -0.2 | 1.00 1.00 1.00 1.00 | 0.03 0.99 | 1.00 0.09 0.03 0.00 | 0.00 0.68 0.03 | 1.00 0.03 1.00 0.21
+g key per sheet + fast drift        2.7  3.2  1.9 | 0.06 0.47 1.00 1.00 | 0.94 0.61 | 0.91 0.26 0.56 1.00 | 0.71 0.03 0.03 | 0.00 0.76 1.00 0.35
+g list per sheet + copying          2.7  2.3  2.1 | 0.97 1.00 1.00 1.00 | 1.00 0.66 | 1.00 0.03 0.12 1.00 | 0.35 0.29 0.03 | 0.91 0.94 1.00 0.12
+d drift, slow                       2.9  2.9  1.7 | 0.06 0.59 1.00 1.00 | 0.85 0.61 | 0.79 0.24 0.94 1.00 | 0.12 0.06 0.06 | 0.00 0.68 1.00 0.03
+d drift, one page                   2.8  3.3  0.9 | 0.12 0.85 1.00 1.00 | 1.00 0.25 | 1.00 0.53 0.94 0.94 | 0.68 0.00 0.09 | 0.03 0.97 1.00 0.38
+d drift, fast                       1.5  2.2  0.2 | 0.18 0.85 0.91 1.00 | 1.00 0.02 | 0.97 0.38 0.68 0.32 | 1.00 0.03 0.12 | 0.06 1.00 0.97 0.82
+e subject per page                  0.2  0.0 -0.0 | 0.24 0.44 0.21 0.68 | 0.24 0.36 | 0.38 0.03 0.09 0.03 | 0.06 0.03 0.06 | 0.09 0.06 0.09 0.00
+e subject per sheet                 0.2  0.3  0.1 | 0.09 0.24 0.09 0.65 | 0.32 0.28 | 0.09 0.06 0.12 0.38 | 0.06 0.00 0.06 | 0.00 0.18 0.24 0.00
+f disk line1                        3.4  0.1  0.0 | 1.00 1.00 1.00 1.00 | 0.09 0.94 | 1.00 0.06 0.06 0.06 | 0.26 0.38 0.09 | 0.97 0.06 0.97 0.15
+f disk line2                        2.0  0.1  0.1 | 0.85 0.88 0.82 1.00 | 0.06 1.00 | 0.97 0.03 0.06 0.15 | 0.03 0.24 0.06 | 0.56 0.03 0.59 0.03
+f disk line3                        2.0  0.3  0.1 | 0.79 0.74 0.88 1.00 | 0.12 0.89 | 0.91 0.09 0.06 0.12 | 0.12 0.09 0.06 | 0.35 0.06 0.41 0.00
+f disk line4                        3.9  0.1  0.1 | 1.00 1.00 1.00 1.00 | 0.06 0.96 | 1.00 0.09 0.03 0.15 | 0.00 0.59 0.06 | 1.00 0.03 1.00 0.24
+f disk grille                       1.3  1.5  1.3 | 0.09 0.09 1.00 1.00 | 0.06 1.00 | 0.03 0.12 0.03 1.00 | 0.00 0.00 0.06 | 0.03 0.00 0.97 0.00
+f disk timm                         2.1  3.3  0.3 | 0.18 0.88 1.00 1.00 | 0.97 0.02 | 1.00 0.53 0.79 0.44 | 0.76 0.00 0.15 | 0.03 0.97 0.94 0.38
+
+KEY (a) AGAINST COPYING (c): share right, 50% = guessing
+weak                           test 2 0.83  test 4 0.80  both 0.83  | {'key per page, weak': 1.0, 'key per side, weak': 1.0, 'key per sheet, weak': 1.0, 'copy page, weak': 0.0, 'copy carry, weak': 1.0, 'copy fresh, weak': 1.0}
+matched                        test 2 0.83  test 4 0.85  both 0.83  | {'key per page, matched': 1.0, 'key per side, matched': 1.0, 'key per sheet, matched': 0.97, 'copy page, matched': 0.03, 'copy carry, matched': 1.0, 'copy fresh, matched': 1.0}
+strong keys, matched copying   test 2 0.83  test 4 0.83  both 0.84  | {'key per page, strong': 1.0, 'key per side, strong': 1.0, 'key per sheet, strong': 1.0, 'copy page, matched': 0.03, 'copy carry, matched': 1.0, 'copy fresh, matched': 1.0}
+all strengths                  test 2 0.83  test 4 0.80  both 0.84  | {'key per page, weak': 1.0, 'key per side, weak': 1.0, 'key per sheet, weak': 1.0, 'key per page, matched': 1.0, 'key per side, matched': 1.0, 'key per sheet, matched': 0.97, 'key per page, strong': 1.0, 'key per side, strong': 1.0, 'key per sheet, strong': 1.0, 'key per page, whole new table': 1.0, 'key per side, whole new table': 1.0, 'key per sheet, whole new table': 1.0, 'copy page, weak': 0.03, 'copy carry, weak': 1.0, 'copy fresh, weak': 1.0, 'copy page, matched': 0.03, 'copy carry, matched': 1.0, 'copy fresh, matched': 1.0}
+   matched page/side/sheet key against c copy page, matched        0.84  0.85  0.97
+   matched page/side/sheet key against c copy carry, matched       1.00  1.00  1.00
+   matched page/side/sheet key against c copy fresh, matched       1.00  1.00  1.00
+   matched page/side/sheet key against c copy page, weak           1.00  1.00  0.94
+   matched page/side/sheet key against c list per page             0.96  0.96  0.93
+   matched page/side/sheet key against d drift, slow               1.00  1.00  0.93
+   matched page/side/sheet key against d drift, one page           1.00  1.00  1.00
+   matched page/side/sheet key against d drift, fast               1.00  1.00  1.00
+   matched page/side/sheet key against e subject per page          1.00  1.00  0.93
+   matched page/side/sheet key against e subject per sheet         1.00  1.00  0.88
+   matched page/side/sheet key against g list per sheet + copying  1.00  1.00  0.99
+   matched page/side/sheet key against b one table                 1.00  1.00  0.91
+   key per sheet + fast drift against list per sheet + copying     0.91
+   key per sheet + fast drift against copy fresh, matched / carry 1.00 1.00
+which unit? largest likeness step picked (matched keys), test 3:
+   page Counter({'page': 34})
+   side Counter({'side': 34})
+   sheet Counter({'sheet': 34})
+
+VOYNICH ZL, both
+  likeness x1000 {'in1': 4.62, 'page': 3.92, 'far1': -0.3, 'far': -0.54, 'turn': 2.09, 'foldin': 3.36, 'fold': 2.2, 'leaf': 2.42, 'cross': 2.24, 'side': 2.17, 'diag': 2.12, 'next': 0.12, 'foldout': 0.65}
+  T1 {'turn': (2.44, np.float64(0.0002)), 'fold': (2.13, np.float64(0.0012)), 'foldin': (1.44, np.float64(0.0815)), 'foldout': (3.19, np.float64(0.0005)), 'next': (4.09, np.float64(0.0002)), 'far1': (4.87, np.float64(0.0002))}
+  T2 4 pieces: by distance [4.25 3.63 2.86] fade p 0.0062, constant share 0.41 range [0.2  0.45 0.66] steady 1.75 fading 2.53 rho 0.7
+  T2 5 pieces: by distance [4.8  3.68 3.15 2.78] fade p 0.0002, constant share 0.53 range [0.2  0.5  0.68] steady 2.56 fading 2.24 rho 0.5
+  T2 6 pieces: by distance [5.03 3.81 3.7  2.79 2.23] fade p 0.0002, constant share 0.35 range [0.2  0.39 0.54] steady 1.74 fading 3.26 rho 0.7
+  T3 {'sheet': (2.47, np.float64(0.0002)), 'side': (0.45, np.float64(0.078)), 'leaf': (0.33, np.float64(0.1847)), 'side-leaf': (0.11, np.float64(0.3527)), 'page': (1.6, np.float64(0.0005)), 'any': (2.69, np.float64(0.0002))}
+  T4 {'inside': (0.47, np.float64(0.0232)), 'together': (-0.01, np.float64(0.5054)), 'border': (0.4, np.float64(0.0032)), 'mid': (0.2, np.float64(0.0025)), 'border-mid': (0.19, np.float64(0.0805))}
+  corrected {'T1': np.float64(0.001), 'T2': np.float64(0.0008), 'T3': np.float64(0.004), 'T4': np.float64(0.186)}
+  pages with p<=.02 for one sudden spot (page, after which line, sum z2, p) [('f78v', 17, 22.0, np.float64(0.013)), ('f112v', 9, 19.9, np.float64(0.017)), ('f108v', 23, 28.4, np.float64(0.013))] of 42
+
+VOYNICH ZL, pairs
+  likeness x1000 {'in1': 1.37, 'page': 1.07, 'far1': -0.11, 'far': -0.14, 'turn': 0.98, 'foldin': 1.14, 'fold': 0.89, 'leaf': 0.63, 'cross': 0.54, 'side': 0.58, 'diag': 0.42, 'next': 0.19, 'foldout': 0.55}
+  T1 {'turn': (0.56, np.float64(0.0005)), 'fold': (0.49, np.float64(0.001)), 'foldin': (0.33, np.float64(0.037)), 'foldout': (0.68, np.float64(0.0167)), 'next': (1.22, np.float64(0.0002)), 'far1': (1.65, np.float64(0.0002))}
+  T2 4 pieces: by distance [1.16 0.89 0.64] fade p 0.0002, constant share 0.16  steady 0.19 fading 0.97 rho 0.7
+  T2 5 pieces: by distance [1.31 0.93 0.77 0.6 ] fade p 0.0002, constant share 0.32  steady 0.42 fading 0.89 rho 0.6
+  T2 6 pieces: by distance [1.35 0.99 0.9  0.76 0.48] fade p 0.0002, constant share 0.28  steady 0.37 fading 0.97 rho 0.7
+  T3 {'sheet': (0.66, np.float64(0.0002)), 'side': (0.25, np.float64(0.0002)), 'leaf': (0.25, np.float64(0.007)), 'side-leaf': (-0.0, np.float64(0.5031)), 'page': (0.45, np.float64(0.0002)), 'any': (0.84, np.float64(0.0002))}
+  T4 {'inside': (0.48, np.float64(0.0272)), 'together': (-0.0, np.float64(0.5094)), 'border': (0.4, np.float64(0.0027)), 'mid': (0.21, np.float64(0.0015)), 'border-mid': (0.18, np.float64(0.1002))}
+  corrected {'T1': np.float64(0.002), 'T2': np.float64(0.0008), 'T3': np.float64(0.004), 'T4': np.float64(0.2179)}
+  pages with p<=.02 for one sudden spot (page, after which line, sum z2, p) [('f83v', 6, 17.2, np.float64(0.013)), ('f78v', 17, 22.0, np.float64(0.003)), ('f112v', 9, 19.9, np.float64(0.02)), ('f108v', 23, 28.4, np.float64(0.02))] of 42
+
+VOYNICH ZL, choices
+  likeness x1000 {'in1': 3.26, 'page': 2.86, 'far1': -0.19, 'far': -0.4, 'turn': 1.11, 'foldin': 2.21, 'fold': 1.31, 'leaf': 1.79, 'cross': 1.69, 'side': 1.59, 'diag': 1.71, 'next': -0.07, 'foldout': 0.11}
+  T1 {'turn': (1.87, np.float64(0.0012)), 'fold': (1.65, np.float64(0.005)), 'foldin': (1.11, np.float64(0.1132)), 'foldout': (2.52, np.float64(0.001)), 'next': (2.87, np.float64(0.0017)), 'far1': (3.22, np.float64(0.0002))}
+  T2 4 pieces: by distance [3.09 2.74 2.22] fade p 0.0436, constant share 0.50  steady 1.56 fading 1.55 rho 0.7
+  T2 5 pieces: by distance [3.49 2.74 2.39 2.18] fade p 0.0004, constant share 0.58  steady 2.01 fading 1.48 rho 0.5
+  T2 6 pieces: by distance [3.68 2.82 2.79 2.03 1.75] fade p 0.0002, constant share 0.37  steady 1.36 fading 2.30 rho 0.7
+  T3 {'sheet': (1.82, np.float64(0.0007)), 'side': (0.2, np.float64(0.2379)), 'leaf': (0.09, np.float64(0.3814)), 'side-leaf': (0.11, np.float64(0.3319)), 'page': (1.15, np.float64(0.002)), 'any': (1.86, np.float64(0.0002))}
+  T4 {'inside': (0.48, np.float64(0.0272)), 'together': (-0.0, np.float64(0.5094)), 'border': (0.4, np.float64(0.0027)), 'mid': (0.21, np.float64(0.0015)), 'border-mid': (0.18, np.float64(0.1002))}
+  corrected {'T1': np.float64(0.005), 'T2': np.float64(0.0016), 'T3': np.float64(0.012), 'T4': np.float64(0.2179)}
+  pages with p<=.02 for one sudden spot (page, after which line, sum z2, p) [('f83v', 6, 17.2, np.float64(0.013)), ('f78v', 17, 22.0, np.float64(0.003)), ('f112v', 9, 19.9, np.float64(0.02)), ('f108v', 23, 28.4, np.float64(0.02))] of 42
+
+VOYNICH IT, both
+  likeness x1000 {'in1': 4.85, 'page': 4.11, 'far1': -0.31, 'far': -0.56, 'turn': 2.3, 'foldin': 3.43, 'fold': 2.38, 'leaf': 2.53, 'cross': 2.29, 'side': 2.2, 'diag': 2.15, 'next': 0.32, 'foldout': 0.96}
+  T1 {'turn': (2.48, np.float64(0.0005)), 'fold': (2.1, np.float64(0.0022)), 'foldin': (1.56, np.float64(0.055)), 'foldout': (2.88, np.float64(0.0007)), 'next': (4.38, np.float64(0.0002)), 'far1': (5.08, np.float64(0.0002))}
+  T2 4 pieces: by distance [4.59 3.74 2.99] fade p 0.0016, constant share 0.34 range [0.2  0.42 0.67] steady 1.56 fading 3.04 rho 0.7
+  T2 5 pieces: by distance [5.01 3.96 3.18 2.83] fade p 0.0002, constant share 0.44 range [0.18 0.41 0.6 ] steady 2.22 fading 2.80 rho 0.6
+  T2 6 pieces: by distance [5.38 4.05 3.73 3.1  2.17] fade p 0.0002, constant share 0.32 range [0.19 0.36 0.48] steady 1.71 fading 3.62 rho 0.7
+  T3 {'sheet': (2.46, np.float64(0.0002)), 'side': (0.45, np.float64(0.0972)), 'leaf': (0.36, np.float64(0.1595)), 'side-leaf': (0.08, np.float64(0.3969)), 'page': (1.83, np.float64(0.0002)), 'any': (2.71, np.float64(0.0002))}
+  T4 {'inside': (0.66, np.float64(0.0015)), 'together': (0.17, np.float64(0.1372)), 'border': (0.33, np.float64(0.0087)), 'mid': (0.18, np.float64(0.0117)), 'border-mid': (0.15, np.float64(0.1345))}
+  corrected {'T1': np.float64(0.002), 'T2': np.float64(0.0008), 'T3': np.float64(0.004), 'T4': np.float64(0.012)}
+  pages with p<=.02 for one sudden spot (page, after which line, sum z2, p) [('f78v', 17, 25.1, np.float64(0.003)), ('f108v', 21, 30.2, np.float64(0.013))] of 42
+
+VOYNICH IT, pairs
+  likeness x1000 {'in1': 1.36, 'page': 1.08, 'far1': -0.12, 'far': -0.14, 'turn': 1.02, 'foldin': 1.14, 'fold': 0.92, 'leaf': 0.63, 'cross': 0.55, 'side': 0.59, 'diag': 0.42, 'next': 0.19, 'foldout': 0.61}
+  T1 {'turn': (0.54, np.float64(0.0007)), 'fold': (0.49, np.float64(0.001)), 'foldin': (0.35, np.float64(0.0175)), 'foldout': (0.64, np.float64(0.0222)), 'next': (1.22, np.float64(0.0002)), 'far1': (1.67, np.float64(0.0002))}
+  T2 4 pieces: by distance [1.17 0.88 0.67] fade p 0.0002, constant share 0.17  steady 0.20 fading 0.98 rho 0.7
+  T2 5 pieces: by distance [1.29 0.98 0.78 0.63] fade p 0.0002, constant share 0.22  steady 0.29 fading 1.00 rho 0.7
+  T2 6 pieces: by distance [1.37 1.02 0.85 0.81 0.47] fade p 0.0002, constant share 0.26  steady 0.36 fading 1.00 rho 0.7
+  T3 {'sheet': (0.68, np.float64(0.0002)), 'side': (0.22, np.float64(0.0017)), 'leaf': (0.21, np.float64(0.015)), 'side-leaf': (0.01, np.float64(0.4699)), 'page': (0.49, np.float64(0.0002)), 'any': (0.84, np.float64(0.0002))}
+  T4 {'inside': (0.67, np.float64(0.0012)), 'together': (0.15, np.float64(0.1672)), 'border': (0.33, np.float64(0.0075)), 'mid': (0.18, np.float64(0.0085)), 'border-mid': (0.14, np.float64(0.1447))}
+  corrected {'T1': np.float64(0.003), 'T2': np.float64(0.0008), 'T3': np.float64(0.004), 'T4': np.float64(0.01)}
+  pages with p<=.02 for one sudden spot (page, after which line, sum z2, p) [('f83v', 6, 16.5, np.float64(0.017)), ('f78v', 17, 25.1, np.float64(0.003)), ('f107v', 10, 14.7, np.float64(0.02)), ('f108v', 21, 30.2, np.float64(0.013))] of 42
+
+VOYNICH IT, choices
+  likeness x1000 {'in1': 3.49, 'page': 3.03, 'far1': -0.19, 'far': -0.42, 'turn': 1.28, 'foldin': 2.29, 'fold': 1.46, 'leaf': 1.9, 'cross': 1.74, 'side': 1.6, 'diag': 1.74, 'next': 0.13, 'foldout': 0.35}
+  T1 {'turn': (1.94, np.float64(0.0012)), 'fold': (1.61, np.float64(0.0067)), 'foldin': (1.21, np.float64(0.0792)), 'foldout': (2.24, np.float64(0.0015)), 'next': (3.16, np.float64(0.0002)), 'far1': (3.41, np.float64(0.0002))}
+  T2 4 pieces: by distance [3.41 2.85 2.32] fade p 0.0120, constant share 0.40  steady 1.37 fading 2.06 rho 0.7
+  T2 5 pieces: by distance [3.72 2.98 2.4  2.2 ] fade p 0.0002, constant share 0.47  steady 1.74 fading 2.00 rho 0.6
+  T2 6 pieces: by distance [4.   3.03 2.88 2.28 1.7 ] fade p 0.0002, constant share 0.34  steady 1.35 fading 2.62 rho 0.7
+  T3 {'sheet': (1.78, np.float64(0.0025)), 'side': (0.23, np.float64(0.2267)), 'leaf': (0.15, np.float64(0.3032)), 'side-leaf': (0.07, np.float64(0.3902)), 'page': (1.29, np.float64(0.0017)), 'any': (1.87, np.float64(0.0002))}
+  T4 {'inside': (0.67, np.float64(0.0012)), 'together': (0.15, np.float64(0.1672)), 'border': (0.33, np.float64(0.0075)), 'mid': (0.18, np.float64(0.0085)), 'border-mid': (0.14, np.float64(0.1447))}
+  corrected {'T1': np.float64(0.005), 'T2': np.float64(0.0008), 'T3': np.float64(0.028), 'T4': np.float64(0.01)}
+  pages with p<=.02 for one sudden spot (page, after which line, sum z2, p) [('f83v', 6, 16.5, np.float64(0.017)), ('f78v', 17, 25.1, np.float64(0.003)), ('f107v', 10, 14.7, np.float64(0.02)), ('f108v', 21, 30.2, np.float64(0.013))] of 42
+
+Where does the Voynich fall? (trained on known texts, + = key)
+   matched test 2 {'ZL': -0.61, 'IT': -0.86} known: key 1.77 copying -3.13
+   matched test 4 {'ZL': -2.68, 'IT': -3.28} known: key 1.73 copying -2.40
+   matched both {'ZL': -2.11, 'IT': -2.5} known: key 2.05 copying -3.47
+   mixtures test 2 {'ZL': -1.07, 'IT': -0.88} known: key 0.98 copying -1.03
+   mixtures test 4 {'ZL': 0.36, 'IT': 1.25} known: key 1.02 copying -1.11
+   mixtures both {'ZL': -0.5, 'IT': 0.65} known: key 2.95 copying -2.61

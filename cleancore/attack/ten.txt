@@ -1,0 +1,20 @@
+full: -0.23% against dealt -1.00% sd 0.26, p 0.010; needs -0.23% to pass; rare kinds on 2+ sheets 2088
+   planted: 10% of the rare kinds travel in groups of 2: -0.94%, found 2%
+   planted: 30% of the rare kinds travel in groups of 2: -0.78%, found 7%
+   planted: 100% of the rare kinds travel in groups of 2: -0.45%, found 28%
+   planted: 10% of the rare kinds travel in groups of 5: -0.82%, found 7%
+   planted: 30% of the rare kinds travel in groups of 5: -0.35%, found 38%
+   planted: 100% of the rare kinds travel in groups of 5: +1.52%, found 100%
+   planted: 10% of the rare kinds travel in groups of 20: -0.69%, found 8%
+   planted: 30% of the rare kinds travel in groups of 20: +1.12%, found 95%
+   planted: 100% of the rare kinds travel in groups of 20: +10.00%, found 100%
+core: -0.92% against dealt -1.49% sd 0.36, p 0.060; needs -0.58% to pass; rare kinds on 2+ sheets 1186
+   planted: 10% of the rare kinds travel in groups of 2: -1.52%, found 3%
+   planted: 30% of the rare kinds travel in groups of 2: -1.30%, found 5%
+   planted: 100% of the rare kinds travel in groups of 2: -0.53%, found 48%
+   planted: 10% of the rare kinds travel in groups of 5: -1.32%, found 0%
+   planted: 30% of the rare kinds travel in groups of 5: -0.70%, found 33%
+   planted: 100% of the rare kinds travel in groups of 5: +2.24%, found 98%
+   planted: 10% of the rare kinds travel in groups of 20: -1.56%, found 0%
+   planted: 30% of the rare kinds travel in groups of 20: +0.99%, found 88%
+   planted: 100% of the rare kinds travel in groups of 20: +12.48%, found 100%

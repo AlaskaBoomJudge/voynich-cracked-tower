@@ -1,0 +1,23 @@
+share of known texts with a page-turn jump at p <= .05, block by block (mean jump x1000)
+a key per page, weak         plants A 0.97 (+2.5)  plants B 0.50 (+2.7)  bathing, 0.62 (+2.5)  stars, s 0.74 (+2.2)  jars, sc 0.00 (+2.2)
+a key per page, matched      plants A 1.00 (+4.4)  plants B 0.76 (+4.4)  bathing, 0.71 (+4.5)  stars, s 0.94 (+4.2)  jars, sc 0.00 (+4.9)
+a key per side, matched      plants A 1.00 (+4.8)  plants B 0.65 (+4.3)  bathing, 0.74 (+4.7)  stars, s 0.94 (+4.2)  jars, sc 0.00 (+4.1)
+c copy fresh, matched        plants A 1.00 (+15.4)  plants B 1.00 (+11.8)  bathing, 0.91 (+7.0)  stars, s 0.97 (+5.3)  jars, sc 0.00 (+7.7)
+c copy page, matched         plants A 1.00 (+11.4)  plants B 1.00 (+8.1)  bathing, 0.85 (+4.8)  stars, s 0.97 (+3.3)  jars, sc 0.00 (+5.9)
+c copy carry, matched        plants A 0.09 (+0.3)  plants B 0.09 (+0.8)  bathing, 0.06 (+0.5)  stars, s 0.06 (-0.5)  jars, sc 0.00 (-0.5)
+a key per sheet, matched     plants A 0.09 (+0.0)  plants B 0.00 (-0.2)  bathing, 0.06 (-0.2)  stars, s 0.06 (-0.0)  jars, sc 0.00 (-0.2)
+d drift, one page            plants A 0.09 (+0.0)  plants B 0.00 (+0.3)  bathing, 0.09 (+0.3)  stars, s 0.03 (+0.1)  jars, sc 0.00 (-0.0)
+ZL {'plants A, scribe 1': 3.42, 'plants B, scribe 2': 4.02, 'bathing, scribe 2': 3.75, 'stars, scribe 3': -0.32, 'jars, scribe 1': 1.96}
+   stars sheet by sheet [-5.5, -0.2, -2.9, 2.5, -0.3, 1.6]
+   stars, 90% range from redrawn sheets [-2.3  1.1]
+   plants A minus stars +3.74 two-sided p 0.131
+   plants A+B minus stars +3.90 two-sided p 0.107
+   all others minus stars +3.75 two-sided p 0.071
+   bathing minus stars +4.06 two-sided p 0.012
+IT {'plants A, scribe 1': 3.73, 'plants B, scribe 2': 4.1, 'bathing, scribe 2': 3.67, 'stars, scribe 3': -0.36, 'jars, scribe 1': 1.39}
+   stars sheet by sheet [-5.4, -0.5, -2.1, 1.9, 0.0, 1.4]
+   stars, 90% range from redrawn sheets [-2.   0.9]
+   plants A minus stars +4.09 two-sided p 0.099
+   plants A+B minus stars +4.19 two-sided p 0.085
+   all others minus stars +3.87 two-sided p 0.069
+   bathing minus stars +4.03 two-sided p 0.009

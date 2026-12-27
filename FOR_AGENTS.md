@@ -222,6 +222,17 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Use:** beat a mixed-halves text before you call shared rare words a topic. A plain letter chain is too easy a rival (28% false passes).
 - **Files:** [sheetwords](sheetwords/FINDINGS.md)
 
+### A34. Main patterns are not edge effects
+- **Evidence:** clean core of 18,028 words, two ways of counting signs, ZL and IT, with thinned full text beside it. Stand: like words crowd, word end with next start, sh before a q-word, neighbor lengths, page flavor, sheet flavor, star front with back.
+- **Use:** `cleancore/core.py` builds the core. "Alike two apart" is mostly nearness. Hold place in line when you shuffle.
+- **Limits:** a fake (skribe) passes most of them too. Matching endings and traveling rare words: cannot tell.
+- **Files:** [cleancore](cleancore/FINDINGS.md)
+
+### A35. Flavor changes inside long pages
+- **Evidence:** likeness fades with distance on star and bathing pages; 0 of 136 steady-key texts fade as much.
+- **Limits:** drift, copying from recent lines and new starts at random places look the same.
+- **Files:** [jumpslide](jumpslide/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

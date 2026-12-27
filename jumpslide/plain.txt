@@ -1,0 +1,8 @@
+Is a steady key alone enough? Voynich fade / likeness 0.49, z 4.4, steady share 0.53
+steady keys, weak and up     n 408: fade this large or larger, relative 0.000, z 0.000; steady share this low 0.000; steady share 5-95% [0.75 1.  ]
+copy page                    n 68: fade this large or larger, relative 0.000, z 0.000; steady share this low 0.015; steady share 5-95% [0.76 1.  ]
+line programs                n 136: fade this large or larger, relative 0.007, z 0.000; steady share this low 0.037; steady share 5-95% [0.6 1. ]
+copy carry/fresh             n 136: fade this large or larger, relative 1.000, z 1.000; steady share this low 1.000; steady share 5-95% [0.   0.22]
+drift                        n 102: fade this large or larger, relative 0.569, z 0.520; steady share this low 0.706; steady share 5-95% [0.   0.73]
+key per sheet + fast drift   n 34: fade this large or larger, relative 0.206, z 0.118; steady share this low 0.412; steady share 5-95% [0.26 0.79]
+list per sheet + copying     n 34: fade this large or larger, relative 0.176, z 0.176; steady share this low 0.176; steady share 5-95% [0.43 0.78]

@@ -1,0 +1,26 @@
+== ZL: words in paragraphs, in the core, and cut (a word can have more than one reason)
+all         31803 full  18028 core | top line  6367, first  3708, last  3708, drawing  1361, unsure   727
+sheets under 60 core words, out: none
+A plants     8052 full   3845 core | top line  1366, first  1212, last  1212, drawing   907, unsure   255 | 23 sheets
+    core/full by sheet: A1 272/564, A2 122/306, A3 203/401, A4 122/250, B1 149/326, B2 152/315, B3 133/259, C1 215/406, C2 167/355, C3 156/339, C4 192/337, D1 123/269, D3 154/316, D4 110/293, E3 142/297, E4 124/306, F2 195/408, F4 164/348, G1 222/451, G3 190/374, G4 144/281, O1 217/470, Q1 177/381
+A jars       2329 full   1445 core | top line   478, first   223, last   223, drawing    48, unsure    59 | 3 sheets
+    core/full by sheet: O2 589/913, S1 505/832, S2 351/584
+B plants     3734 full   2099 core | top line   682, first   402, last   402, drawing   290, unsure   128 | 8 sheets
+    core/full by sheet: D2 213/394, E1 192/392, E2 329/558, F1 192/368, F3 336/573, G2 251/422, H1 296/495, Q2 290/532
+B bathing    6816 full   4498 core | top line   787, first   791, last   791, drawing   116, unsure    92 | 5 sheets
+    core/full by sheet: M1 879/1437, M2 1068/1559, M3 817/1221, M4 724/1048, M5 1010/1551
+B stars     10872 full   6141 core | top line  3054, first  1080, last  1080, drawing     0, unsure   193 | 6 sheets
+    core/full by sheet: T1 879/1539, T2 957/1796, T3 882/1598, T4 967/1907, T5 944/1770, T6 1512/2262
+== IT: words in paragraphs, in the core, and cut (a word can have more than one reason)
+all         31347 full  17824 core | top line  6364, first  3707, last  3707, drawing  1417, unsure    73
+sheets under 60 core words, out: none
+A plants     7900 full   3799 core | top line  1359, first  1212, last  1212, drawing   907, unsure    22 | 23 sheets
+    core/full by sheet: A1 268/555, A2 112/295, A3 202/398, A4 122/248, B1 139/313, B2 148/308, B3 126/250, C1 215/395, C2 168/347, C3 152/330, C4 188/325, D1 124/264, D3 149/306, D4 113/293, E3 130/286, E4 120/298, F2 199/408, F4 163/344, G1 217/442, G3 198/367, G4 147/274, O1 220/467, Q1 179/387
+A jars       2303 full   1369 core | top line   499, first   223, last   223, drawing   114, unsure    28 | 3 sheets
+    core/full by sheet: O2 559/919, S1 482/821, S2 328/563
+B plants     3707 full   2097 core | top line   695, first   402, last   402, drawing   300, unsure    10 | 8 sheets
+    core/full by sheet: D2 186/383, E1 184/380, E2 317/550, F1 199/369, F3 345/569, G2 259/416, H1 303/497, Q2 304/543
+B bathing    6772 full   4511 core | top line   786, first   791, last   791, drawing    96, unsure     4 | 5 sheets
+    core/full by sheet: M1 895/1427, M2 1074/1542, M3 809/1208, M4 725/1042, M5 1008/1553
+B stars     10665 full   6048 core | top line  3025, first  1079, last  1079, drawing     0, unsure     9 | 6 sheets
+    core/full by sheet: T1 865/1513, T2 927/1739, T3 883/1556, T4 944/1870, T5 949/1754, T6 1480/2233

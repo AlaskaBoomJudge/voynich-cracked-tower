@@ -1,0 +1,72 @@
+== ZL L full
+  6 halves: own page minus other pages of the same sheet +0.107 (39 of 45 sheets, p 0.0000); minus same-quire other sheets +0.255 (p 0.0000) | by block A plants +0.11, B plants +0.06, B bathing +0.13, B stars +0.14, A jars +0.10
+  6 odd/even lines: own page minus other pages of the same sheet +0.180 (45 of 45 sheets, p 0.0000); minus same-quire other sheets +0.338 (p 0.0000) | by block A plants +0.17, B plants +0.14, B bathing +0.24, B stars +0.24, A jars +0.17
+  7 partner leaf against other sheets of the SAME quire: p 0.0001 | gain per block/sheets: A plants +0.31/21, B plants +0.01/4, B bathing +0.37/5, B stars +0.46/6, A jars +0.07/2 | against the next sheet in the nest only: +0.267, 33 of 38, p 0.0000
+  8 leaves 11: foot-front/head-back +0.45; all pairs of thirds: fr head~fr mid +0.40 fr head~fr foot +0.31 fr head~bk head +0.30 fr head~bk mid +0.21 fr head~bk foot +0.13 fr mid~fr foot +0.41 fr mid~bk head +0.33 fr mid~bk mid +0.29 fr mid~bk foot +0.19 fr foot~bk head +0.45 fr foot~bk mid +0.32 fr foot~bk foot +0.27 bk head~bk mid +0.48 bk head~bk foot +0.32 bk mid~bk foot +0.37
+     own leaf minus partner leaf of the same sheet: +0.26, 5 of 5 sheets
+== ZL L core
+  6 halves: own page minus other pages of the same sheet +0.104 (39 of 45 sheets, p 0.0000); minus same-quire other sheets +0.241 (p 0.0000) | by block A plants +0.09, B plants +0.09, B bathing +0.15, B stars +0.13, A jars +0.14
+  6 odd/even lines: own page minus other pages of the same sheet +0.168 (41 of 45 sheets, p 0.0000); minus same-quire other sheets +0.316 (p 0.0000) | by block A plants +0.13, B plants +0.15, B bathing +0.24, B stars +0.23, A jars +0.24
+  7 partner leaf against other sheets of the SAME quire: p 0.0001 | gain per block/sheets: A plants +0.33/21, B plants +0.02/4, B bathing +0.35/5, B stars +0.47/6, A jars -0.16/2 | against the next sheet in the nest only: +0.262, 34 of 38, p 0.0000
+  8 leaves 11: foot-front/head-back +0.44; all pairs of thirds: fr head~fr mid +0.38 fr head~fr foot +0.29 fr head~bk head +0.30 fr head~bk mid +0.23 fr head~bk foot +0.11 fr mid~fr foot +0.40 fr mid~bk head +0.34 fr mid~bk mid +0.27 fr mid~bk foot +0.18 fr foot~bk head +0.44 fr foot~bk mid +0.32 fr foot~bk foot +0.26 bk head~bk mid +0.45 bk head~bk foot +0.28 bk mid~bk foot +0.40
+     own leaf minus partner leaf of the same sheet: +0.25, 5 of 5 sheets
+== ZL L strict
+  6 halves: own page minus other pages of the same sheet +0.086 (24 of 29 sheets, p 0.0000); minus same-quire other sheets +0.168 (p 0.0000) | by block A plants +0.11, B plants +0.06, B bathing +0.07, B stars +0.11, A jars +0.06
+  6 odd/even lines: own page minus other pages of the same sheet +0.116 (25 of 29 sheets, p 0.0000); minus same-quire other sheets +0.232 (p 0.0000) | by block A plants +0.15, B plants +0.04, B bathing +0.17, B stars +0.11, A jars +0.16
+  7 partner leaf against other sheets of the SAME quire: p 0.0003 | gain per block/sheets: A plants +0.42/5, B plants -0.16/4, B bathing +0.21/5, B stars +0.37/6, A jars -0.03/2 | against the next sheet in the nest only: +0.176, 15 of 22, p 0.0062
+  8 leaves 11: foot-front/head-back +0.21; all pairs of thirds: fr head~fr mid +0.20 fr head~fr foot +0.19 fr head~bk head +0.14 fr head~bk mid +0.13 fr head~bk foot +0.13 fr mid~fr foot +0.18 fr mid~bk head +0.20 fr mid~bk mid +0.07 fr mid~bk foot +0.10 fr foot~bk head +0.21 fr foot~bk mid +0.10 fr foot~bk foot +0.09 bk head~bk mid +0.21 bk head~bk foot +0.18 bk mid~bk foot +0.25
+     own leaf minus partner leaf of the same sheet: +0.11, 3 of 5 sheets
+== ZL U full
+  6 halves: own page minus other pages of the same sheet +0.094 (39 of 45 sheets, p 0.0000); minus same-quire other sheets +0.229 (p 0.0000) | by block A plants +0.10, B plants +0.05, B bathing +0.13, B stars +0.12, A jars +0.07
+  6 odd/even lines: own page minus other pages of the same sheet +0.156 (45 of 45 sheets, p 0.0000); minus same-quire other sheets +0.296 (p 0.0000) | by block A plants +0.14, B plants +0.12, B bathing +0.22, B stars +0.21, A jars +0.15
+  7 partner leaf against other sheets of the SAME quire: p 0.0001 | gain per block/sheets: A plants +0.28/21, B plants -0.02/4, B bathing +0.33/5, B stars +0.44/6, A jars -0.06/2 | against the next sheet in the nest only: +0.239, 33 of 38, p 0.0000
+  8 leaves 11: foot-front/head-back +0.44; all pairs of thirds: fr head~fr mid +0.35 fr head~fr foot +0.29 fr head~bk head +0.28 fr head~bk mid +0.21 fr head~bk foot +0.14 fr mid~fr foot +0.37 fr mid~bk head +0.31 fr mid~bk mid +0.29 fr mid~bk foot +0.19 fr foot~bk head +0.44 fr foot~bk mid +0.31 fr foot~bk foot +0.26 bk head~bk mid +0.45 bk head~bk foot +0.30 bk mid~bk foot +0.36
+     own leaf minus partner leaf of the same sheet: +0.26, 5 of 5 sheets
+== ZL U core
+  6 halves: own page minus other pages of the same sheet +0.098 (41 of 45 sheets, p 0.0000); minus same-quire other sheets +0.225 (p 0.0000) | by block A plants +0.08, B plants +0.10, B bathing +0.15, B stars +0.10, A jars +0.13
+  6 odd/even lines: own page minus other pages of the same sheet +0.154 (41 of 45 sheets, p 0.0000); minus same-quire other sheets +0.286 (p 0.0000) | by block A plants +0.12, B plants +0.15, B bathing +0.23, B stars +0.19, A jars +0.22
+  7 partner leaf against other sheets of the SAME quire: p 0.0001 | gain per block/sheets: A plants +0.31/21, B plants -0.01/4, B bathing +0.32/5, B stars +0.45/6, A jars -0.10/2 | against the next sheet in the nest only: +0.249, 33 of 38, p 0.0000
+  8 leaves 11: foot-front/head-back +0.41; all pairs of thirds: fr head~fr mid +0.33 fr head~fr foot +0.27 fr head~bk head +0.26 fr head~bk mid +0.23 fr head~bk foot +0.13 fr mid~fr foot +0.35 fr mid~bk head +0.31 fr mid~bk mid +0.27 fr mid~bk foot +0.17 fr foot~bk head +0.41 fr foot~bk mid +0.29 fr foot~bk foot +0.22 bk head~bk mid +0.41 bk head~bk foot +0.26 bk mid~bk foot +0.36
+     own leaf minus partner leaf of the same sheet: +0.24, 5 of 5 sheets
+== ZL U strict
+  6 halves: own page minus other pages of the same sheet +0.080 (24 of 29 sheets, p 0.0000); minus same-quire other sheets +0.166 (p 0.0000) | by block A plants +0.08, B plants +0.05, B bathing +0.09, B stars +0.11, A jars +0.07
+  6 odd/even lines: own page minus other pages of the same sheet +0.110 (25 of 29 sheets, p 0.0000); minus same-quire other sheets +0.220 (p 0.0000) | by block A plants +0.13, B plants +0.03, B bathing +0.18, B stars +0.12, A jars +0.14
+  7 partner leaf against other sheets of the SAME quire: p 0.0001 | gain per block/sheets: A plants +0.39/5, B plants -0.13/4, B bathing +0.18/5, B stars +0.38/6, A jars -0.02/2 | against the next sheet in the nest only: +0.180, 14 of 22, p 0.0022
+  8 leaves 11: foot-front/head-back +0.22; all pairs of thirds: fr head~fr mid +0.18 fr head~fr foot +0.20 fr head~bk head +0.13 fr head~bk mid +0.13 fr head~bk foot +0.13 fr mid~fr foot +0.18 fr mid~bk head +0.20 fr mid~bk mid +0.10 fr mid~bk foot +0.12 fr foot~bk head +0.22 fr foot~bk mid +0.07 fr foot~bk foot +0.08 bk head~bk mid +0.19 bk head~bk foot +0.17 bk mid~bk foot +0.25
+     own leaf minus partner leaf of the same sheet: +0.14, 4 of 5 sheets
+== IT L full
+  6 halves: own page minus other pages of the same sheet +0.111 (41 of 45 sheets, p 0.0000); minus same-quire other sheets +0.261 (p 0.0000) | by block A plants +0.12, B plants +0.06, B bathing +0.13, B stars +0.14, A jars +0.09
+  6 odd/even lines: own page minus other pages of the same sheet +0.180 (45 of 45 sheets, p 0.0000); minus same-quire other sheets +0.338 (p 0.0000) | by block A plants +0.17, B plants +0.14, B bathing +0.24, B stars +0.23, A jars +0.17
+  7 partner leaf against other sheets of the SAME quire: p 0.0001 | gain per block/sheets: A plants +0.31/21, B plants +0.07/4, B bathing +0.37/5, B stars +0.48/6, A jars -0.01/2 | against the next sheet in the nest only: +0.272, 34 of 38, p 0.0000
+  8 leaves 11: foot-front/head-back +0.45; all pairs of thirds: fr head~fr mid +0.41 fr head~fr foot +0.31 fr head~bk head +0.31 fr head~bk mid +0.20 fr head~bk foot +0.14 fr mid~fr foot +0.38 fr mid~bk head +0.33 fr mid~bk mid +0.29 fr mid~bk foot +0.20 fr foot~bk head +0.45 fr foot~bk mid +0.32 fr foot~bk foot +0.26 bk head~bk mid +0.46 bk head~bk foot +0.33 bk mid~bk foot +0.38
+     own leaf minus partner leaf of the same sheet: +0.25, 5 of 5 sheets
+== IT L core
+  6 halves: own page minus other pages of the same sheet +0.107 (42 of 45 sheets, p 0.0000); minus same-quire other sheets +0.249 (p 0.0000) | by block A plants +0.09, B plants +0.09, B bathing +0.14, B stars +0.14, A jars +0.12
+  6 odd/even lines: own page minus other pages of the same sheet +0.167 (40 of 45 sheets, p 0.0000); minus same-quire other sheets +0.321 (p 0.0000) | by block A plants +0.13, B plants +0.15, B bathing +0.25, B stars +0.22, A jars +0.22
+  7 partner leaf against other sheets of the SAME quire: p 0.0001 | gain per block/sheets: A plants +0.34/21, B plants +0.10/4, B bathing +0.34/5, B stars +0.48/6, A jars -0.18/2 | against the next sheet in the nest only: +0.268, 33 of 38, p 0.0000
+  8 leaves 11: foot-front/head-back +0.43; all pairs of thirds: fr head~fr mid +0.40 fr head~fr foot +0.32 fr head~bk head +0.29 fr head~bk mid +0.23 fr head~bk foot +0.12 fr mid~fr foot +0.37 fr mid~bk head +0.32 fr mid~bk mid +0.27 fr mid~bk foot +0.20 fr foot~bk head +0.43 fr foot~bk mid +0.31 fr foot~bk foot +0.25 bk head~bk mid +0.47 bk head~bk foot +0.27 bk mid~bk foot +0.41
+     own leaf minus partner leaf of the same sheet: +0.23, 5 of 5 sheets
+== IT L strict
+  6 halves: own page minus other pages of the same sheet +0.101 (25 of 28 sheets, p 0.0000); minus same-quire other sheets +0.188 (p 0.0000) | by block A plants +0.12, B plants +0.12, B bathing +0.10, B stars +0.06, A jars +0.07
+  6 odd/even lines: own page minus other pages of the same sheet +0.134 (28 of 28 sheets, p 0.0000); minus same-quire other sheets +0.234 (p 0.0000) | by block A plants +0.14, B plants +0.11, B bathing +0.17, B stars +0.11, A jars +0.16
+  7 partner leaf against other sheets of the SAME quire: p 0.0042 | gain per block/sheets: A plants -0.10/2, B plants -0.13/4, B bathing +0.20/5, B stars +0.40/6, A jars -0.05/2 | against the next sheet in the nest only: +0.108, 10 of 19, p 0.0593
+  8 leaves 11: foot-front/head-back +0.18; all pairs of thirds: fr head~fr mid +0.30 fr head~fr foot +0.21 fr head~bk head +0.20 fr head~bk mid +0.13 fr head~bk foot +0.11 fr mid~fr foot +0.17 fr mid~bk head +0.16 fr mid~bk mid +0.04 fr mid~bk foot +0.10 fr foot~bk head +0.18 fr foot~bk mid +0.11 fr foot~bk foot +0.08 bk head~bk mid +0.21 bk head~bk foot +0.15 bk mid~bk foot +0.16
+     own leaf minus partner leaf of the same sheet: +0.09, 3 of 5 sheets
+== IT U full
+  6 halves: own page minus other pages of the same sheet +0.099 (42 of 45 sheets, p 0.0000); minus same-quire other sheets +0.234 (p 0.0000) | by block A plants +0.10, B plants +0.05, B bathing +0.13, B stars +0.12, A jars +0.08
+  6 odd/even lines: own page minus other pages of the same sheet +0.157 (45 of 45 sheets, p 0.0000); minus same-quire other sheets +0.297 (p 0.0000) | by block A plants +0.14, B plants +0.12, B bathing +0.22, B stars +0.21, A jars +0.15
+  7 partner leaf against other sheets of the SAME quire: p 0.0001 | gain per block/sheets: A plants +0.27/21, B plants +0.05/4, B bathing +0.32/5, B stars +0.45/6, A jars -0.12/2 | against the next sheet in the nest only: +0.238, 33 of 38, p 0.0000
+  8 leaves 11: foot-front/head-back +0.44; all pairs of thirds: fr head~fr mid +0.35 fr head~fr foot +0.30 fr head~bk head +0.28 fr head~bk mid +0.21 fr head~bk foot +0.15 fr mid~fr foot +0.35 fr mid~bk head +0.30 fr mid~bk mid +0.28 fr mid~bk foot +0.20 fr foot~bk head +0.44 fr foot~bk mid +0.32 fr foot~bk foot +0.24 bk head~bk mid +0.44 bk head~bk foot +0.30 bk mid~bk foot +0.37
+     own leaf minus partner leaf of the same sheet: +0.26, 5 of 5 sheets
+== IT U core
+  6 halves: own page minus other pages of the same sheet +0.104 (43 of 45 sheets, p 0.0000); minus same-quire other sheets +0.233 (p 0.0000) | by block A plants +0.09, B plants +0.11, B bathing +0.14, B stars +0.11, A jars +0.13
+  6 odd/even lines: own page minus other pages of the same sheet +0.154 (40 of 45 sheets, p 0.0000); minus same-quire other sheets +0.291 (p 0.0000) | by block A plants +0.13, B plants +0.15, B bathing +0.23, B stars +0.19, A jars +0.20
+  7 partner leaf against other sheets of the SAME quire: p 0.0001 | gain per block/sheets: A plants +0.30/21, B plants +0.05/4, B bathing +0.32/5, B stars +0.45/6, A jars -0.13/2 | against the next sheet in the nest only: +0.247, 33 of 38, p 0.0000
+  8 leaves 11: foot-front/head-back +0.41; all pairs of thirds: fr head~fr mid +0.35 fr head~fr foot +0.27 fr head~bk head +0.26 fr head~bk mid +0.23 fr head~bk foot +0.14 fr mid~fr foot +0.33 fr mid~bk head +0.28 fr mid~bk mid +0.27 fr mid~bk foot +0.19 fr foot~bk head +0.41 fr foot~bk mid +0.29 fr foot~bk foot +0.21 bk head~bk mid +0.43 bk head~bk foot +0.25 bk mid~bk foot +0.39
+     own leaf minus partner leaf of the same sheet: +0.23, 5 of 5 sheets
+== IT U strict
+  6 halves: own page minus other pages of the same sheet +0.092 (23 of 28 sheets, p 0.0000); minus same-quire other sheets +0.180 (p 0.0000) | by block A plants +0.10, B plants +0.11, B bathing +0.09, B stars +0.07, A jars +0.09
+  6 odd/even lines: own page minus other pages of the same sheet +0.123 (27 of 28 sheets, p 0.0000); minus same-quire other sheets +0.223 (p 0.0000) | by block A plants +0.12, B plants +0.09, B bathing +0.17, B stars +0.12, A jars +0.16
+  7 partner leaf against other sheets of the SAME quire: p 0.0023 | gain per block/sheets: A plants -0.01/2, B plants -0.11/4, B bathing +0.19/5, B stars +0.40/6, A jars -0.04/2 | against the next sheet in the nest only: +0.124, 10 of 19, p 0.0284
+  8 leaves 11: foot-front/head-back +0.18; all pairs of thirds: fr head~fr mid +0.29 fr head~fr foot +0.22 fr head~bk head +0.15 fr head~bk mid +0.15 fr head~bk foot +0.10 fr mid~fr foot +0.18 fr mid~bk head +0.17 fr mid~bk mid +0.08 fr mid~bk foot +0.11 fr foot~bk head +0.18 fr foot~bk mid +0.08 fr foot~bk foot +0.07 bk head~bk mid +0.19 bk head~bk foot +0.13 bk mid~bk foot +0.20
+     own leaf minus partner leaf of the same sheet: +0.11, 4 of 5 sheets

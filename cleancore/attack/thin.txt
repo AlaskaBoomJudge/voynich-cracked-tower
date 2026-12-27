@@ -1,0 +1,40 @@
+L shuffle inside page | core words 18026 pairs (14621, 11579) | fair thin words 18026.0 pairs [14594. 11516.]
+   mi     core    +232 (p 0.005)  thinned    +207 [+195, +217] sd 4.36  share of draws p<=.005/.05: 1.00 / 1.00; core above 1.00
+   q      core  +0.739 (p 0.005)  thinned  +0.637 [+0.557, +0.752] sd 0.0474  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.97
+   len    core  +0.157 (p 0.005)  thinned  +0.135 [+0.124, +0.146] sd 0.00416  share of draws p<=.005/.05: 1.00 / 1.00; core above 1.00
+   a1     core   +25.6 (p 0.005)  thinned   +32.8 [+24.8, +38.4] sd 2.89  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.03
+   a2     core   +32.5 (p 0.005)  thinned   +37.6 [+31.1, +50] sd 3.91  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.10
+   a3     core   +24.8 (p 0.005)  thinned     +28 [+20.2, +34.6] sd 3.67  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.17
+   a4     core   +27.7 (p 0.005)  thinned   +26.6 [+14.3, +40.2] sd 5.81  share of draws p<=.005/.05: 0.93 / 0.97; core above 0.67
+   a5     core   +24.7 (p 0.005)  thinned   +17.8 [+7.61, +28.7] sd 5.92  share of draws p<=.005/.05: 0.43 / 0.67; core above 0.83
+   crowd  core   +8.99 (p 0.005)  thinned   +9.65 [+8.43, +11.2] sd 0.719  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.23
+L shuffle inside line | core words 18026 pairs (14621, 11579) | fair thin words 18026.0 pairs [14594. 11516.]
+   mi     core    +223 (p 0.005)  thinned    +199 [+187, +209] sd 4.22  share of draws p<=.005/.05: 1.00 / 1.00; core above 1.00
+   q      core  +0.598 (p 0.005)  thinned  +0.538 [+0.446, +0.635] sd 0.0472  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.93
+   len    core  +0.109 (p 0.005)  thinned +0.0864 [+0.0786, +0.0945] sd 0.00411  share of draws p<=.005/.05: 1.00 / 1.00; core above 1.00
+   a1     core   +2.06 (p 0.415)  thinned    +6.6 [+1.19, +10.3] sd 2.15  share of draws p<=.005/.05: 0.20 / 0.60; core above 0.03
+   a2     core   +7.49 (p 0.035)  thinned   +9.68 [+5.08, +15] sd 2.56  share of draws p<=.005/.05: 0.47 / 0.87; core above 0.20
+   a3     core   +1.66 (p 0.715)  thinned   +1.52 [-5.06, +5.88] sd 2.88  share of draws p<=.005/.05: 0.00 / 0.00; core above 0.50
+   a4     core   +2.86 (p 0.490)  thinned  -0.267 [-7.56, +8.96] sd 3.75  share of draws p<=.005/.05: 0.00 / 0.00; core above 0.87
+   a5     core +0.0883 (p 1.000)  thinned   -7.98 [-17.1, -0.628] sd 4.09  share of draws p<=.005/.05: 0.03 / 0.20; core above 1.00
+   crowd  core +0.0107 (p 0.930)  thinned  +0.079 [-0.159, +0.269] sd 0.114  share of draws p<=.005/.05: 0.00 / 0.00; core above 0.23
+U shuffle inside page | core words 18026 pairs (14621, 11579) | fair thin words 18026.0 pairs [14594. 11516.]
+   mi     core    +240 (p 0.005)  thinned    +216 [+204, +226] sd 4.49  share of draws p<=.005/.05: 1.00 / 1.00; core above 1.00
+   q      core  +0.743 (p 0.005)  thinned  +0.633 [+0.547, +0.747] sd 0.049  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.97
+   len    core  +0.148 (p 0.005)  thinned  +0.133 [+0.123, +0.15] sd 0.00537  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.97
+   a1     core   +21.4 (p 0.005)  thinned   +30.5 [+24.9, +34.7] sd 2.23  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.00
+   a2     core   +28.2 (p 0.005)  thinned   +34.9 [+28.6, +47.7] sd 3.73  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.00
+   a3     core   +23.2 (p 0.005)  thinned   +28.3 [+22.6, +34.3] sd 2.86  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.07
+   a4     core   +29.9 (p 0.005)  thinned     +27 [+16.8, +36] sd 4.87  share of draws p<=.005/.05: 0.97 / 1.00; core above 0.67
+   a5     core     +20 (p 0.005)  thinned   +13.9 [+6.83, +21.4] sd 3.99  share of draws p<=.005/.05: 0.23 / 0.63; core above 0.93
+   crowd  core   +8.55 (p 0.005)  thinned   +9.02 [+7.71, +10.2] sd 0.56  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.17
+U shuffle inside line | core words 18026 pairs (14621, 11579) | fair thin words 18026.0 pairs [14594. 11516.]
+   mi     core    +231 (p 0.005)  thinned    +207 [+197, +217] sd 4.26  share of draws p<=.005/.05: 1.00 / 1.00; core above 1.00
+   q      core  +0.596 (p 0.005)  thinned  +0.534 [+0.428, +0.621] sd 0.0498  share of draws p<=.005/.05: 1.00 / 1.00; core above 0.93
+   len    core +0.0996 (p 0.005)  thinned +0.0799 [+0.0742, +0.0895] sd 0.0042  share of draws p<=.005/.05: 1.00 / 1.00; core above 1.00
+   a1     core   +1.04 (p 0.675)  thinned   +6.39 [+2.06, +9.03] sd 1.66  share of draws p<=.005/.05: 0.30 / 0.70; core above 0.00
+   a2     core   +5.88 (p 0.035)  thinned   +8.86 [+4.64, +15.1] sd 2.6  share of draws p<=.005/.05: 0.50 / 0.70; core above 0.10
+   a3     core   +2.36 (p 0.470)  thinned   +2.83 [-1.36, +6.59] sd 2.07  share of draws p<=.005/.05: 0.00 / 0.00; core above 0.50
+   a4     core   +6.38 (p 0.085)  thinned   +1.02 [-5.38, +7.32] sd 3.13  share of draws p<=.005/.05: 0.00 / 0.00; core above 0.93
+   a5     core   -2.05 (p 0.695)  thinned   -9.99 [-15.6, -3.92] sd 3.01  share of draws p<=.005/.05: 0.10 / 0.47; core above 1.00
+   crowd  core  +0.134 (p 0.340)  thinned  +0.105 [-0.05, +0.278] sd 0.0924  share of draws p<=.005/.05: 0.00 / 0.03; core above 0.63
