@@ -1,0 +1,165 @@
+== REAL TEXT (run.py real)
+place from odd lines against place from even lines: rank r 0.952; sheets moved by [17, 11, 5, 3, 3, 1, 2, 0, 1, 0, 1, 0, 2, 1] (0,1,2.. places)
+words, lines, paragraphs: [34334.  4004.   705.] periods tried: [1367, 1367, 558] longest/shortest [(50, 10000), (np.float64(5.8), 1166), (2.5, 205)]
+words      F       strength 1 | even lines p 0.242 at 104 has f | odd lines p 0.981 at 51 has p | same False PASS False | against near-neighbor shuffles p 0.207 0.986 | strength 9.4 (5% mark 10.7), 7.5 (10.8) | false passes in random orders 0.001 | best shared: 5.2 at 98.5 ends l
+words      F       strength 2 | even lines p 0.942 at 104 has f | odd lines p 0.924 at 90 has t | same False PASS False | against near-neighbor shuffles p 0.820 0.841 | strength 9.0 (5% mark 13.4), 9.0 (13.2) | false passes in random orders 0.006 | best shared: 7.2 at 98.5 ends l
+words      O       strength 1 | even lines p 0.895 at 471 ends n | odd lines p 0.830 at 120 ends n | same False PASS False | against near-neighbor shuffles p 0.888 0.828 | strength 7.9 (5% mark 10.8), 8.1 (10.8) | false passes in random orders 0.002 | best shared: 4.4 at 177.0 ends n
+words      O       strength 2 | even lines p 0.128 at 419 starts qo | odd lines p 0.997 at 120 ends n | same False PASS False | against near-neighbor shuffles p 0.051 0.995 | strength 12.4 (5% mark 13.9), 8.1 (13.9) | false passes in random orders 0.008 | best shared: 5.6 at 99.0 ends l
+words      F back  strength 1 | even lines p 0.467 at 195 has t | odd lines p 0.096 at 75 has k | same False PASS False | against near-neighbor shuffles p 0.470 0.104 | strength 8.8 (5% mark 10.5), 10.2 (10.7) | false passes in random orders 0.000 | best shared: 4.4 at 233.7 word length
+words      F back  strength 2 | even lines p 0.862 at 62 has k | odd lines p 0.616 at 75 has k | same False PASS False | against near-neighbor shuffles p 0.716 0.506 | strength 9.3 (5% mark 13.6), 10.0 (13.0) | false passes in random orders 0.008 | best shared: 4.9 at 200.3 ends l
+words      O back  strength 1 | even lines p 0.234 at 232 word length | odd lines p 0.217 at 110 ch not sh | same False PASS False | against near-neighbor shuffles p 0.209 0.220 | strength 9.5 (5% mark 10.7), 9.5 (10.7) | false passes in random orders 0.000 | best shared: 4.4 at 58.4 starts qo
+words      O back  strength 2 | even lines p 0.843 at 103 has p | odd lines p 0.162 at 81 has k | same False PASS False | against near-neighbor shuffles p 0.695 0.124 | strength 9.4 (5% mark 14.0), 12.2 (13.6) | false passes in random orders 0.003 | best shared: 5.0 at 97.3 ends l
+words      today   strength 1 | even lines p 0.814 at 72 ends r | odd lines p 0.837 at 61 word length | same False PASS False | against near-neighbor shuffles p 0.788 0.806 | strength 8.5 (5% mark 11.4), 8.5 (11.6) | false passes in random orders 0.001 | best shared: 6.6 at 6319.1 ends l
+words      today   strength 2 | even lines p 0.962 at 115 ends r | odd lines p 0.807 at 100 ends l | same False PASS False | against near-neighbor shuffles p 0.854 0.745 | strength 8.7 (5% mark 13.4), 9.5 (13.3) | false passes in random orders 0.005 | best shared: 6.5 at 6319.1 ends l
+words      inside   | even lines p 0.520 at 73 ch not sh | odd lines p 0.551 at 88 ends r | same False PASS False
+lines      F       strength 1 | even lines p 0.388 at 6.9 has k | odd lines p 0.051 at 18.1 ends l | same False PASS False | against near-neighbor shuffles p 0.394 0.034 | strength 9.0 (5% mark 10.7), 10.6 (10.6) | false passes in random orders 0.002 | best shared: 6.4 at 25.3 ch not sh
+lines      F       strength 2 | even lines p 0.284 at 17.3 ends r | odd lines p 0.550 at 107 ends n | same False PASS False | against near-neighbor shuffles p 0.169 0.390 | strength 11.2 (5% mark 13.5), 10.1 (13.1) | false passes in random orders 0.012 | best shared: 6.6 at 25.3 ch not sh
+lines      O       strength 1 | even lines p 0.876 at 14.3 ends r | odd lines p 0.458 at 15.1 has k | same False PASS False | against near-neighbor shuffles p 0.833 0.434 | strength 7.9 (5% mark 10.7), 8.9 (10.7) | false passes in random orders 0.001 | best shared: 4.6 at 16.2 ends l
+lines      O       strength 2 | even lines p 0.877 at 14.3 ends r | odd lines p 0.819 at 15.1 has k | same False PASS False | against near-neighbor shuffles p 0.697 0.721 | strength 9.3 (5% mark 13.3), 9.3 (13.1) | false passes in random orders 0.005 | best shared: 5.8 at 18.6 ends r
+lines      F back  strength 1 | even lines p 0.748 at 12.7 has f | odd lines p 0.481 at 6.2 starts qo | same False PASS False | against near-neighbor shuffles p 0.672 0.438 | strength 8.3 (5% mark 10.7), 8.9 (10.5) | false passes in random orders 0.001 | best shared: 4.9 at 93.3 has k
+lines      F back  strength 2 | even lines p 0.736 at 6.7 ch not sh | odd lines p 0.740 at 6.2 starts qo | same False PASS False | against near-neighbor shuffles p 0.533 0.621 | strength 9.6 (5% mark 13.5), 9.5 (12.8) | false passes in random orders 0.004 | best shared: 5.3 at 93.3 has k
+lines      O back  strength 1 | even lines p 0.962 at 7.9 has p | odd lines p 0.363 at 9.9 ends r | same False PASS False | against near-neighbor shuffles p 0.950 0.331 | strength 7.6 (5% mark 10.6), 9.1 (10.8) | false passes in random orders 0.001 | best shared: 5.3 at 94.4 word length
+lines      O back  strength 2 | even lines p 0.940 at 6.0 ch not sh | odd lines p 0.879 at 9.4 has k | same False PASS False | against near-neighbor shuffles p 0.856 0.773 | strength 8.9 (5% mark 13.6), 9.0 (13.2) | false passes in random orders 0.013 | best shared: 7.3 at 95.5 word length
+lines      today   strength 1 | even lines p 0.897 at 28 starts qo | odd lines p 0.117 at 5.9 ends l | same False PASS False | against near-neighbor shuffles p 0.906 0.129 | strength 8.2 (5% mark 11.5), 10.7 (11.6) | false passes in random orders 0.002 | best shared: 6.1 at 6.6 has f
+lines      today   strength 2 | even lines p 0.718 at 28 starts qo | odd lines p 0.362 at 6.4 word length | same False PASS False | against near-neighbor shuffles p 0.556 0.269 | strength 9.5 (5% mark 13.1), 10.8 (13.1) | false passes in random orders 0.003 | best shared: 7.0 at 6.6 has f
+lines      inside   | even lines p 0.707 at 18.1 ends y | odd lines p 0.912 at 10.0 has f | same False PASS False
+paragraphs F       strength 1 | even lines p 0.340 at 22 has p | odd lines p 0.731 at 17.0 ends n | same False PASS False | against near-neighbor shuffles p 0.308 0.704 | strength 8.5 (5% mark 10.0), 7.7 (10.1) | false passes in random orders 0.003 | best shared: 4.8 at 8.8 has t
+paragraphs F       strength 2 | even lines p 0.659 at 3.1 has k | odd lines p 0.952 at 17.0 ends n | same False PASS False | against near-neighbor shuffles p 0.203 0.695 | strength 9.5 (5% mark 13.2), 8.0 (12.4) | false passes in random orders 0.006 | best shared: 4.8 at 8.8 has t
+paragraphs O       strength 1 | even lines p 0.646 at 17.9 has t | odd lines p 0.815 at 3.2 ends y | same False PASS False | against near-neighbor shuffles p 0.632 0.797 | strength 7.8 (5% mark 10.2), 7.5 (10.0) | false passes in random orders 0.001 | best shared: 4.8 at 4.3 has k
+paragraphs O       strength 2 | even lines p 0.707 at 7.2 starts qo | odd lines p 0.999 at 2.5 starts qo | same False PASS False | against near-neighbor shuffles p 0.310 0.938 | strength 9.2 (5% mark 13.2), 7.3 (12.7) | false passes in random orders 0.007 | best shared: 5.3 at 4.3 has k
+paragraphs F back  strength 1 | even lines p 0.589 at 2.6 has p | odd lines p 0.857 at 10.2 has f | same False PASS False | against near-neighbor shuffles p 0.505 0.844 | strength 7.9 (5% mark 10.1), 7.3 (10.0) | false passes in random orders 0.000 | best shared: 5.2 at 22.1 ends n
+paragraphs F back  strength 2 | even lines p 0.925 at 2.6 has p | odd lines p 0.939 at 4.4 word length | same False PASS False | against near-neighbor shuffles p 0.472 0.691 | strength 8.6 (5% mark 13.1), 8.1 (12.4) | false passes in random orders 0.005 | best shared: 6.3 at 22.1 ends n
+paragraphs O back  strength 1 | even lines p 0.936 at 10.1 ends n | odd lines p 0.183 at 4.4 ends l | same False PASS False | against near-neighbor shuffles p 0.940 0.161 | strength 6.9 (5% mark 10.1), 9.1 (10.1) | false passes in random orders 0.000 | best shared: 5.0 at 24.0 has t
+paragraphs O back  strength 2 | even lines p 0.997 at 4.5 word length | odd lines p 0.061 at 4.4 ends l | same False PASS False | against near-neighbor shuffles p 0.901 0.015 | strength 7.5 (5% mark 12.9), 12.4 (12.7) | false passes in random orders 0.007 | best shared: 4.9 at 4.8 has t
+paragraphs today   strength 1 | even lines p 0.616 at 205 starts qo | odd lines p 0.525 at 205 starts qo | same True PASS False | against near-neighbor shuffles p 0.559 0.486 | strength 8.2 (5% mark 10.7), 8.4 (10.7) | false passes in random orders 0.002 | best shared: 8.2 at 205.3 starts qo
+paragraphs today   strength 2 | even lines p 0.994 at 205 starts qo | odd lines p 0.959 at 13.1 ends y | same False PASS False | against near-neighbor shuffles p 0.935 0.794 | strength 7.3 (5% mark 12.8), 7.7 (12.2) | false passes in random orders 0.009 | best shared: 7.3 at 205.3 starts qo
+paragraphs inside   | even lines p 0.624 at 6.8 ends l | odd lines p 0.570 at 9.9 has t | same False PASS False
+
+== PLANTED WHEELS (run.py power). 'sheets random' = extra test inside sheets
+share of 33 planted books (3 per series) that pass in both halves; by series for strength 2: ['has k', 'has t', 'has p', 'has f', 'ch not sh', 'ends y', 'ends n', 'ends r', 'ends l', 'starts qo', 'word length']
+exact              words      period   200 causes 5%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.03 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.33]
+exact              words      period   200 causes 10%: strength 1 0.36 (even lines alone 0.61) | strength 2 0.45 (0.82) | [0.67, 0.0, 0.0, 0.0, 0.33, 1.0, 0.67, 0.67, 0.33, 0.33, 1.0]
+exact              words      period   200 causes 25%: strength 1 0.70 (even lines alone 0.94) | strength 2 0.73 (0.94) | [1.0, 1.0, 0.33, 0.0, 1.0, 1.0, 0.67, 1.0, 1.0, 0.0, 1.0]
+exact              words      period  1000 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              words      period  1000 causes 10%: strength 1 0.21 (even lines alone 0.42) | strength 2 0.18 (0.30) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.67, 0.0, 0.33, 0.33, 0.67]
+exact              words      period  1000 causes 25%: strength 1 0.61 (even lines alone 1.00) | strength 2 0.58 (1.00) | [1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.67, 1.0, 0.0, 0.67, 1.0]
+exact              words      period  5000 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              words      period  5000 causes 10%: strength 1 0.00 (even lines alone 0.12) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              words      period  5000 causes 25%: strength 1 0.33 (even lines alone 0.39) | strength 2 0.12 (0.15) | [0.33, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+exact              lines      period    24 causes 5%: strength 1 0.03 (even lines alone 0.09) | strength 2 0.03 (0.09) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.33]
+exact              lines      period    24 causes 10%: strength 1 0.58 (even lines alone 0.82) | strength 2 0.64 (0.85) | [1.0, 0.67, 0.0, 0.0, 0.67, 1.0, 0.33, 0.67, 1.0, 0.67, 1.0]
+exact              lines      period    24 causes 25%: strength 1 0.61 (even lines alone 0.91) | strength 2 0.79 (0.91) | [1.0, 1.0, 0.67, 0.0, 1.0, 1.0, 0.33, 1.0, 1.0, 0.67, 1.0]
+exact              lines      period   120 causes 5%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              lines      period   120 causes 10%: strength 1 0.18 (even lines alone 0.33) | strength 2 0.12 (0.39) | [0.33, 0.0, 0.0, 0.0, 0.0, 0.33, 0.33, 0.0, 0.0, 0.0, 0.33]
+exact              lines      period   120 causes 25%: strength 1 0.76 (even lines alone 0.88) | strength 2 0.48 (0.91) | [0.67, 0.67, 0.33, 0.0, 1.0, 1.0, 0.0, 0.33, 0.0, 0.33, 1.0]
+exact              lines      period   600 causes 5%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              lines      period   600 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              lines      period   600 causes 25%: strength 1 0.24 (even lines alone 0.27) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              paragraphs period     4 causes 5%: strength 1 0.12 (even lines alone 0.18) | strength 2 0.15 (0.18) | [0.0, 0.0, 0.33, 0.0, 0.0, 0.0, 0.0, 0.0, 0.33, 0.0, 1.0]
+exact              paragraphs period     4 causes 10%: strength 1 0.42 (even lines alone 0.52) | strength 2 0.58 (0.61) | [1.0, 0.0, 0.33, 0.33, 0.67, 0.67, 0.67, 0.33, 0.67, 0.67, 1.0]
+exact              paragraphs period     4 causes 25%: strength 1 0.64 (even lines alone 0.64) | strength 2 0.79 (0.79) | [1.0, 0.67, 0.67, 0.0, 1.0, 1.0, 1.0, 1.0, 0.67, 0.67, 1.0]
+exact              paragraphs period    21 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              paragraphs period    21 causes 10%: strength 1 0.15 (even lines alone 0.24) | strength 2 0.09 (0.18) | [0.33, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.33, 0.0, 0.33]
+exact              paragraphs period    21 causes 25%: strength 1 0.73 (even lines alone 0.88) | strength 2 0.61 (0.91) | [0.67, 1.0, 0.0, 0.0, 1.0, 1.0, 0.67, 0.33, 0.67, 0.33, 1.0]
+exact              paragraphs period   107 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              paragraphs period   107 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              paragraphs period   107 causes 25%: strength 1 0.30 (even lines alone 0.33) | strength 2 0.12 (0.12) | [0.33, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+neighbors swapped  words      period   200 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  words      period   200 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  words      period   200 causes 25%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.21 (0.33) | [0.33, 0.67, 0.0, 0.0, 0.33, 0.33, 0.33, 0.0, 0.0, 0.0, 0.33]
+neighbors swapped  words      period   200 causes 50%: strength 1 0.06 (even lines alone 0.06) | strength 2 0.18 (0.30) | [0.0, 0.33, 0.0, 0.0, 0.67, 0.33, 0.0, 0.33, 0.0, 0.33, 0.0]
+neighbors swapped  words      period  1000 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  words      period  1000 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  words      period  1000 causes 25%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.03 (0.06) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.33, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  words      period  1000 causes 50%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.15 (0.21) | [0.0, 0.33, 0.0, 0.0, 0.0, 0.33, 0.33, 0.33, 0.0, 0.33, 0.0]
+neighbors swapped  words      period  5000 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  words      period  5000 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  words      period  5000 causes 25%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  words      period  5000 causes 50%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  lines      period    24 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  lines      period    24 causes 10%: strength 1 0.00 (even lines alone 0.06) | strength 2 0.00 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  lines      period    24 causes 25%: strength 1 0.00 (even lines alone 0.06) | strength 2 0.09 (0.21) | [0.33, 0.33, 0.0, 0.0, 0.0, 0.0, 0.0, 0.33, 0.0, 0.0, 0.0]
+neighbors swapped  lines      period    24 causes 50%: strength 1 0.03 (even lines alone 0.03) | strength 2 0.24 (0.27) | [0.33, 1.0, 0.0, 0.0, 0.33, 0.33, 0.33, 0.0, 0.33, 0.0, 0.0]
+neighbors swapped  lines      period   120 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  lines      period   120 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  lines      period   120 causes 25%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  lines      period   120 causes 50%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.15 (0.15) | [0.0, 0.33, 0.0, 0.0, 0.33, 0.33, 0.0, 0.33, 0.0, 0.0, 0.33]
+neighbors swapped  lines      period   600 causes 5%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  lines      period   600 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  lines      period   600 causes 25%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  lines      period   600 causes 50%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period     4 causes 5%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period     4 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.09) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period     4 causes 25%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.12 (0.18) | [0.33, 0.0, 0.33, 0.0, 0.0, 0.67, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period     4 causes 50%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.18 (0.21) | [0.67, 0.0, 0.0, 0.0, 0.0, 0.33, 0.33, 0.0, 0.0, 0.33, 0.33]
+neighbors swapped  paragraphs period    21 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period    21 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period    21 causes 25%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period    21 causes 50%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period   107 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period   107 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period   107 causes 25%: strength 1 0.03 (even lines alone 0.03) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+neighbors swapped  paragraphs period   107 causes 50%: strength 1 0.03 (even lines alone 0.06) | strength 2 0.03 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.33]
+half orders        words      period   200 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        words      period   200 causes 10%: strength 1 0.03 (even lines alone 0.06) | strength 2 0.30 (0.36) | [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.33, 0.0, 1.0]
+half orders        words      period   200 causes 25%: strength 1 0.45 (even lines alone 0.67) | strength 2 0.79 (0.91) | [1.0, 0.67, 0.67, 0.0, 1.0, 1.0, 1.0, 1.0, 0.67, 0.67, 1.0]
+half orders        words      period   200 causes 50%: strength 1 0.67 (even lines alone 0.85) | strength 2 0.91 (0.94) | [1.0, 0.67, 1.0, 0.33, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+half orders        words      period  1000 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        words      period  1000 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        words      period  1000 causes 25%: strength 1 0.00 (even lines alone 0.18) | strength 2 0.12 (0.55) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.67, 0.33, 0.0, 0.33, 0.0]
+half orders        words      period  1000 causes 50%: strength 1 0.00 (even lines alone 0.42) | strength 2 0.15 (0.94) | [0.0, 0.0, 0.33, 0.0, 0.0, 0.0, 0.67, 0.33, 0.0, 0.33, 0.0]
+half orders        words      period  5000 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        words      period  5000 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        words      period  5000 causes 25%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        words      period  5000 causes 50%: strength 1 0.09 (even lines alone 0.09) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        lines      period    24 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        lines      period    24 causes 10%: strength 1 0.00 (even lines alone 0.06) | strength 2 0.18 (0.36) | [0.33, 0.0, 0.0, 0.0, 0.0, 0.67, 0.0, 0.0, 0.0, 0.0, 1.0]
+half orders        lines      period    24 causes 25%: strength 1 0.03 (even lines alone 0.30) | strength 2 0.55 (0.85) | [1.0, 0.67, 0.0, 0.0, 0.33, 1.0, 0.67, 0.67, 0.67, 0.0, 1.0]
+half orders        lines      period    24 causes 50%: strength 1 0.18 (even lines alone 0.61) | strength 2 0.58 (0.94) | [1.0, 0.33, 0.0, 0.33, 1.0, 1.0, 0.67, 1.0, 0.0, 0.0, 1.0]
+half orders        lines      period   120 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        lines      period   120 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.06) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        lines      period   120 causes 25%: strength 1 0.00 (even lines alone 0.06) | strength 2 0.21 (0.64) | [0.0, 0.67, 0.0, 0.0, 0.0, 0.0, 0.67, 0.67, 0.33, 0.0, 0.0]
+half orders        lines      period   120 causes 50%: strength 1 0.06 (even lines alone 0.15) | strength 2 0.27 (0.73) | [0.33, 1.0, 0.33, 0.0, 0.0, 0.0, 0.0, 0.33, 0.0, 0.67, 0.33]
+half orders        lines      period   600 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        lines      period   600 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        lines      period   600 causes 25%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        lines      period   600 causes 50%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        paragraphs period     4 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        paragraphs period     4 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.12 (0.18) | [0.0, 0.33, 0.0, 0.0, 0.0, 0.0, 0.33, 0.33, 0.33, 0.0, 0.0]
+half orders        paragraphs period     4 causes 25%: strength 1 0.03 (even lines alone 0.06) | strength 2 0.64 (0.67) | [1.0, 1.0, 0.0, 0.33, 0.67, 1.0, 0.33, 0.33, 0.67, 0.67, 1.0]
+half orders        paragraphs period     4 causes 50%: strength 1 0.06 (even lines alone 0.09) | strength 2 0.55 (0.58) | [1.0, 0.33, 0.0, 0.0, 1.0, 1.0, 1.0, 0.0, 0.33, 0.33, 1.0]
+half orders        paragraphs period    21 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        paragraphs period    21 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        paragraphs period    21 causes 25%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.18) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        paragraphs period    21 causes 50%: strength 1 0.00 (even lines alone 0.12) | strength 2 0.48 (0.73) | [0.67, 0.0, 0.33, 0.0, 0.0, 1.0, 0.67, 0.67, 0.67, 0.33, 1.0]
+half orders        paragraphs period   107 causes 5%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        paragraphs period   107 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        paragraphs period   107 causes 25%: strength 1 0.03 (even lines alone 0.03) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+half orders        paragraphs period   107 causes 50%: strength 1 0.09 (even lines alone 0.12) | strength 2 0.06 (0.06) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.67]
+sheets random      words      period   200 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      words      period   200 causes 10%: strength 1 0.00 (even lines alone 0.06) | strength 2 0.00 (0.06) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      words      period   200 causes 25%: strength 1 0.58 (even lines alone 0.82) | strength 2 0.58 (0.82) | [0.33, 0.67, 0.0, 0.0, 1.0, 1.0, 0.67, 0.67, 0.33, 0.67, 1.0]
+sheets random      words      period  1000 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      words      period  1000 causes 10%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      words      period  1000 causes 25%: strength 1 0.45 (even lines alone 0.67) | strength 2 0.45 (0.67) | [1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.67, 0.33, 1.0]
+sheets random      words      period  5000 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      words      period  5000 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      words      period  5000 causes 25%: strength 1 0.00 (even lines alone 0.12) | strength 2 0.00 (0.12) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      lines      period    24 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      lines      period    24 causes 10%: strength 1 0.09 (even lines alone 0.12) | strength 2 0.09 (0.12) | [0.33, 0.0, 0.0, 0.0, 0.0, 0.33, 0.0, 0.0, 0.0, 0.0, 0.33]
+sheets random      lines      period    24 causes 25%: strength 1 0.67 (even lines alone 0.82) | strength 2 0.67 (0.82) | [1.0, 0.33, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0, 0.33, 0.67, 1.0]
+sheets random      lines      period   120 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      lines      period   120 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      lines      period   120 causes 25%: strength 1 0.36 (even lines alone 0.45) | strength 2 0.36 (0.45) | [1.0, 0.0, 0.0, 0.0, 0.67, 1.0, 0.0, 0.0, 0.33, 0.0, 1.0]
+sheets random      lines      period   600 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      lines      period   600 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      lines      period   600 causes 25%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      paragraphs period     4 causes 5%: strength 1 0.00 (even lines alone 0.03) | strength 2 0.00 (0.03) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      paragraphs period     4 causes 10%: strength 1 0.21 (even lines alone 0.39) | strength 2 0.21 (0.39) | [0.33, 0.0, 0.67, 0.0, 0.0, 0.33, 0.0, 0.33, 0.33, 0.33, 0.0]
+sheets random      paragraphs period     4 causes 25%: strength 1 0.76 (even lines alone 0.76) | strength 2 0.76 (0.76) | [1.0, 1.0, 0.33, 0.0, 1.0, 1.0, 0.67, 1.0, 0.67, 0.67, 1.0]
+sheets random      paragraphs period    21 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      paragraphs period    21 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      paragraphs period    21 causes 25%: strength 1 0.36 (even lines alone 0.55) | strength 2 0.36 (0.55) | [1.0, 0.0, 0.0, 0.0, 0.33, 1.0, 0.0, 0.33, 0.33, 0.0, 1.0]
+sheets random      paragraphs period   107 causes 5%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      paragraphs period   107 causes 10%: strength 1 0.00 (even lines alone 0.00) | strength 2 0.00 (0.00) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+sheets random      paragraphs period   107 causes 25%: strength 1 0.03 (even lines alone 0.09) | strength 2 0.03 (0.09) | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.33]

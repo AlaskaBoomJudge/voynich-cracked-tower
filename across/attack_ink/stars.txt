@@ -1,0 +1,105 @@
+PAGE VALUES own measure, quarters
+103 f [0.41 0.45 0.49 0.41]
+104 b [0.44 0.53 0.57 0.74]
+105 a [0.51 0.46 0.59 0.47]
+106 c [0.36 0.39 0.4  0.4 ]
+107 d [0.49 0.48 0.51 0.48]
+108 e [0.47 0.41 0.53 0.47]
+111 e [0.48 0.44 0.43 0.38]
+112 d [0.4  0.36 0.33 0.37]
+113 c [0.41 0.43 0.51 0.53]
+114 a [0.45 0.4  0.4  0.37]
+115 b [0.75 0.41 0.38 0.43]
+
+(a) measures
+own, 2014 dark                                 n 11 | carry on +0.77 wrong way -0.04 arrow +0.81 p leaf 0.019 sheet 0.156 | foot-foot +0.80 top-top -0.10 own page +0.06 +0.68 | gaps smaller 6/11 p 0.250
+own, 2004 photos dark                          n 11 | carry on +0.84 wrong way +0.13 arrow +0.71 p leaf 0.023 sheet 0.062 | foot-foot +0.79 top-top +0.12 own page +0.19 +0.79 | gaps smaller 9/11 p 0.027
+starink full size dark                         n 11 | carry on +0.80 wrong way +0.13 arrow +0.67 p leaf 0.007 sheet 0.031 | foot-foot +0.79 top-top +0.27 own page +0.35 +0.72 | gaps smaller 9/11 p 0.047
+own, 2014 red                                  n 11 | carry on +0.82 wrong way -0.01 arrow +0.83 p leaf 0.008 sheet 0.125 | foot-foot +0.83 top-top -0.02 own page +0.10 +0.66 | gaps smaller 7/11 p 0.238
+own, 2014 width                                n 11 | carry on +0.11 wrong way -0.06 arrow +0.17 p leaf 0.756 sheet 0.812 | foot-foot +0.21 top-top -0.60 own page +0.22 +0.42 | gaps smaller 4/11 p 0.398
+own, 2004 width                                n 11 | carry on +0.61 wrong way +0.06 arrow +0.55 p leaf 0.472 sheet 0.562 | foot-foot -0.08 top-top -0.47 own page -0.36 +0.56 | gaps smaller 9/11 p 0.032
+dark x width (total ink)                       n 11 | carry on +0.25 wrong way -0.10 arrow +0.35 p leaf 0.426 sheet 0.594 | foot-foot +0.27 top-top -0.36 own page +0.14 +0.66 | gaps smaller 7/11 p 0.404
+
+(e) without the ink-switch pages
+own 2014 minus (104,)                          n 10 | carry on +0.75 wrong way +0.09 arrow +0.65 p leaf 0.037 sheet 0.125 | foot-foot +0.56 top-top -0.06 own page +0.18 +0.75 | gaps smaller 7/10 p 0.375
+own 2014 minus (115,)                          n 10 | carry on +0.77 wrong way +0.11 arrow +0.66 p leaf 0.049 sheet 0.094 | foot-foot +0.80 top-top +0.54 own page +0.44 +0.70 | gaps smaller 6/10 p 0.244
+own 2014 minus (104, 115)                      n  9 | carry on +0.76 wrong way +0.27 arrow +0.50 p leaf 0.129 sheet 0.250 | foot-foot +0.56 top-top +0.59 own page +0.62 +0.79 | gaps smaller 5/9 p 0.977
+own 2014 minus (104, 105, 115)                 n  8 | carry on +0.75 wrong way +0.16 arrow +0.58 p leaf 0.133 sheet 0.188 | foot-foot +0.53 top-top +0.42 own page +0.56 +0.82 | gaps smaller 4/8 p 0.625
+own 2004 minus (104,)                          n 10 | carry on +0.85 wrong way +0.14 arrow +0.71 p leaf 0.039 sheet 0.062 | foot-foot +0.59 top-top +0.10 own page +0.20 +0.87 | gaps smaller 5/10 p 0.137
+own 2004 minus (115,)                          n 10 | carry on +0.83 wrong way +0.26 arrow +0.57 p leaf 0.008 sheet 0.062 | foot-foot +0.82 top-top +0.46 own page +0.68 +0.80 | gaps smaller 8/10 p 0.008
+own 2004 minus (104, 115)                      n  9 | carry on +0.84 wrong way +0.19 arrow +0.65 p leaf 0.027 sheet 0.125 | foot-foot +0.65 top-top +0.43 own page +0.76 +0.91 | gaps smaller 7/9 p 0.137
+own 2004 minus (104, 105, 115)                 n  8 | carry on +0.88 wrong way -0.09 arrow +0.97 p leaf 0.055 sheet 0.062 | foot-foot +0.73 top-top +0.18 own page +0.28 +0.91 | gaps smaller 7/8 p 0.023
+starink minus (104,)                           n 10 | carry on +0.80 wrong way +0.14 arrow +0.66 p leaf 0.012 sheet 0.031 | foot-foot +0.64 top-top +0.26 own page +0.39 +0.85 | gaps smaller 7/10 p 0.092
+starink minus (115,)                           n 10 | carry on +0.78 wrong way +0.29 arrow +0.49 p leaf 0.002 sheet 0.031 | foot-foot +0.79 top-top +0.63 own page +0.76 +0.72 | gaps smaller 6/10 p 0.090
+starink minus (104, 115)                       n  9 | carry on +0.78 wrong way +0.28 arrow +0.51 p leaf 0.012 sheet 0.062 | foot-foot +0.64 top-top +0.61 own page +0.84 +0.86 | gaps smaller 6/9 p 0.172
+starink minus (104, 105, 115)                  n  8 | carry on +0.70 wrong way +0.05 arrow +0.64 p leaf 0.047 sheet 0.188 | foot-foot +0.73 top-top +0.33 own page +0.48 +0.87 | gaps smaller 6/8 p 0.289
+width minus (104, 115)                         n  9 | carry on +0.25 wrong way -0.19 arrow +0.44 p leaf 0.445 sheet 0.500 | foot-foot +0.12 top-top -0.54 own page +0.07 +0.54 | gaps smaller 4/9 p 0.828
+
+leave one out, own 2014
+minus 103                                      n 10 | carry on +0.77 wrong way -0.07 arrow +0.84 p leaf 0.021 sheet 0.125 | foot-foot +0.83 top-top -0.08 own page +0.08 +0.71 | gaps smaller 6/10 p 0.246
+minus 104                                      n 10 | carry on +0.75 wrong way +0.09 arrow +0.65 p leaf 0.037 sheet 0.125 | foot-foot +0.56 top-top -0.06 own page +0.18 +0.75 | gaps smaller 7/10 p 0.375
+minus 105                                      n 10 | carry on +0.80 wrong way -0.04 arrow +0.85 p leaf 0.045 sheet 0.219 | foot-foot +0.81 top-top -0.19 own page +0.04 +0.77 | gaps smaller 6/10 p 0.158
+minus 106                                      n 10 | carry on +0.75 wrong way -0.11 arrow +0.86 p leaf 0.033 sheet 0.188 | foot-foot +0.80 top-top -0.21 own page -0.05 +0.67 | gaps smaller 7/10 p 0.275
+minus 107                                      n 10 | carry on +0.77 wrong way -0.04 arrow +0.81 p leaf 0.031 sheet 0.125 | foot-foot +0.84 top-top -0.11 own page +0.04 +0.68 | gaps smaller 6/10 p 0.250
+minus 108                                      n 10 | carry on +0.85 wrong way -0.04 arrow +0.88 p leaf 0.010 sheet 0.094 | foot-foot +0.82 top-top -0.10 own page +0.06 +0.69 | gaps smaller 7/10 p 0.154
+minus 111                                      n 10 | carry on +0.78 wrong way -0.04 arrow +0.82 p leaf 0.021 sheet 0.156 | foot-foot +0.84 top-top -0.09 own page +0.06 +0.67 | gaps smaller 5/10 p 0.305
+minus 112                                      n 10 | carry on +0.69 wrong way -0.11 arrow +0.80 p leaf 0.035 sheet 0.156 | foot-foot +0.80 top-top -0.27 own page -0.07 +0.66 | gaps smaller 7/10 p 0.193
+minus 113                                      n 10 | carry on +0.78 wrong way +0.01 arrow +0.77 p leaf 0.037 sheet 0.219 | foot-foot +0.82 top-top -0.07 own page +0.06 +0.67 | gaps smaller 7/10 p 0.361
+minus 114                                      n 10 | carry on +0.75 wrong way -0.06 arrow +0.81 p leaf 0.047 sheet 0.188 | foot-foot +0.79 top-top -0.11 own page +0.05 +0.66 | gaps smaller 5/10 p 0.307
+minus 115                                      n 10 | carry on +0.77 wrong way +0.11 arrow +0.66 p leaf 0.049 sheet 0.094 | foot-foot +0.80 top-top +0.54 own page +0.44 +0.70 | gaps smaller 6/10 p 0.244
+
+(d) sizes
+all, cut 0.12                                  n 11 | carry on +0.72 wrong way -0.03 arrow +0.74 p leaf 0.051 sheet 0.188 | foot-foot +0.75 top-top -0.12 own page +0.08 +0.74 | gaps smaller 7/11 p 0.209
+  minus 104 115, cut 0.12                      n  9 | carry on +0.71 wrong way +0.33 arrow +0.38 p leaf 0.410 sheet 0.438 | foot-foot +0.57 top-top +0.61 own page +0.39 +0.88 | gaps smaller 4/9 p 0.961
+all, cut 0.2                                   n 11 | carry on +0.77 wrong way -0.08 arrow +0.85 p leaf 0.027 sheet 0.188 | foot-foot +0.82 top-top -0.09 own page -0.00 +0.68 | gaps smaller 8/11 p 0.232
+  minus 104 115, cut 0.2                       n  9 | carry on +0.77 wrong way +0.27 arrow +0.51 p leaf 0.207 sheet 0.250 | foot-foot +0.61 top-top +0.55 own page +0.48 +0.80 | gaps smaller 4/9 p 0.957
+all, cut 0.3333333333333333                    n 11 | carry on +0.69 wrong way -0.02 arrow +0.72 p leaf 0.033 sheet 0.188 | foot-foot +0.76 top-top -0.10 own page +0.10 +0.72 | gaps smaller 7/11 p 0.301
+  minus 104 115, cut 0.3333333333333333        n  9 | carry on +0.65 wrong way +0.25 arrow +0.40 p leaf 0.176 sheet 0.250 | foot-foot +0.45 top-top +0.48 own page +0.68 +0.85 | gaps smaller 5/9 p 0.707
+all, cut 0.5                                   n 11 | carry on +0.70 wrong way +0.01 arrow +0.68 p leaf 0.062 sheet 0.250 | foot-foot +0.72 top-top -0.00 own page +0.09 +0.83 | gaps smaller 7/11 p 0.334
+  minus 104 115, cut 0.5                       n  9 | carry on +0.55 wrong way +0.32 arrow +0.23 p leaf 0.309 sheet 0.375 | foot-foot +0.44 top-top +0.55 own page +0.82 +0.90 | gaps smaller 6/9 p 0.672
+all, cut 3                                     n 11 | carry on +0.69 wrong way -0.02 arrow +0.71 p leaf 0.074 sheet 0.156 | foot-foot +0.76 top-top -0.07 own page +0.14 +0.70 | gaps smaller 7/11 p 0.200
+  minus 104 115, cut 3                         n  9 | carry on +0.69 wrong way +0.29 arrow +0.40 p leaf 0.348 sheet 0.438 | foot-foot +0.57 top-top +0.72 own page +0.46 +0.78 | gaps smaller 5/9 p 0.812
+all, cut 5                                     n 11 | carry on +0.68 wrong way -0.03 arrow +0.71 p leaf 0.065 sheet 0.188 | foot-foot +0.77 top-top -0.12 own page +0.07 +0.72 | gaps smaller 6/11 p 0.301
+  minus 104 115, cut 5                         n  9 | carry on +0.68 wrong way +0.30 arrow +0.37 p leaf 0.391 sheet 0.438 | foot-foot +0.57 top-top +0.60 own page +0.39 +0.88 | gaps smaller 4/9 p 0.762
+all, cut 8                                     n 11 | carry on +0.68 wrong way -0.08 arrow +0.76 p leaf 0.050 sheet 0.219 | foot-foot +0.79 top-top -0.19 own page +0.02 +0.69 | gaps smaller 7/11 p 0.277
+  minus 104 115, cut 8                         n  9 | carry on +0.68 wrong way +0.25 arrow +0.43 p leaf 0.316 sheet 0.312 | foot-foot +0.54 top-top +0.43 own page +0.38 +0.86 | gaps smaller 4/9 p 0.730
+mean instead of median                         n 11 | carry on +0.77 wrong way -0.03 arrow +0.80 p leaf 0.022 sheet 0.156 | foot-foot +0.80 top-top -0.08 own page +0.07 +0.68 | gaps smaller 7/11 p 0.242
+
+(b) skin, light, sides
+skin slopes [ 1.55 -1.39]
+local skin out (inside-page slope)             n 11 | carry on +0.81 wrong way +0.04 arrow +0.76 p leaf 0.017 sheet 0.094 | foot-foot +0.82 top-top +0.07 own page +0.03 +0.68 | gaps smaller 8/11 p 0.157
+skin + common shading over the page out        n 11 | carry on +0.83 wrong way -0.00 arrow +0.83 p leaf 0.010 sheet 0.125 | foot-foot +0.80 top-top +0.03 own page +0.05 +0.67 | gaps smaller 8/11 p 0.150
+raw ink core, no skin division                 n 11 | carry on +0.80 wrong way +0.09 arrow +0.71 p leaf 0.043 sheet 0.062 | foot-foot +0.80 top-top +0.20 own page +0.06 +0.73 | gaps smaller 7/11 p 0.136
+skin brightness itself                         n 11 | carry on +0.16 wrong way +0.63 arrow -0.47 p leaf 0.093 sheet 0.156 | foot-foot +0.45 top-top +0.35 own page +0.87 +0.88 | gaps smaller 5/11 p 0.151
+page-end skin regressed out                    n 11 | carry on +0.86 wrong way -0.10 arrow +0.96 p leaf 0.002 sheet 0.031 | foot-foot +0.79 top-top +0.26 own page +0.04 +0.70 | gaps smaller 9/11 p 0.064
+hair/flesh centered                            n 11 | carry on +0.80 wrong way +0.05 arrow +0.74 p leaf 0.015 sheet 0.125 | foot-foot +0.86 top-top -0.04 own page +0.04 +0.67 | gaps smaller 8/11 p 0.050
+hair/flesh centered, minus 104 115             n  9 | carry on +0.86 wrong way +0.26 arrow +0.60 p leaf 0.086 sheet 0.188 | foot-foot +0.61 top-top +0.60 own page +0.64 +0.79 | gaps smaller 4/9 p 0.980
+
+(d) letters
+letters, line place, first line, skin out      n 11 | carry on +0.79 wrong way -0.02 arrow +0.81 p leaf 0.010 sheet 0.094 | foot-foot +0.79 top-top -0.11 own page +0.08 +0.67 | gaps smaller 7/11 p 0.215
+  minus 104 115                                n  9 | carry on +0.79 wrong way +0.18 arrow +0.61 p leaf 0.086 sheet 0.062 | foot-foot +0.60 top-top +0.53 own page +0.55 +0.78 | gaps smaller 5/9 p 0.879
+no paragraph-first lines                       n 11 | carry on +0.70 wrong way +0.12 arrow +0.58 p leaf 0.038 sheet 0.188 | foot-foot +0.74 top-top -0.04 own page +0.33 +0.70 | gaps smaller 6/11 p 0.215
+no tall signs                                  n 11 | carry on +0.65 wrong way -0.03 arrow +0.69 p leaf 0.048 sheet 0.219 | foot-foot +0.72 top-top -0.10 own page +0.20 +0.60 | gaps smaller 7/11 p 0.276
+no p f                                         n 11 | carry on +0.77 wrong way -0.04 arrow +0.80 p leaf 0.018 sheet 0.156 | foot-foot +0.81 top-top -0.12 own page +0.07 +0.69 | gaps smaller 8/11 p 0.216
+without the page's first two lines             n 11 | carry on +0.77 wrong way -0.01 arrow +0.78 p leaf 0.013 sheet 0.125 | foot-foot +0.80 top-top -0.10 own page +0.09 +0.67 | gaps smaller 6/11 p 0.252
+left half only                                 n 11 | carry on +0.56 wrong way -0.11 arrow +0.67 p leaf 0.087 sheet 0.219 | foot-foot +0.79 top-top -0.23 own page -0.16 +0.59 | gaps smaller 7/11 p 0.346
+right half only                                n 11 | carry on +0.85 wrong way +0.05 arrow +0.80 p leaf 0.006 sheet 0.062 | foot-foot +0.66 top-top +0.06 own page +0.38 +0.74 | gaps smaller 9/11 p 0.026
+
+variants of the arrow 61
+
+(b) is it a carry-on or unequal steadiness? pairs of page ends, product of links (one common factor makes all three equal; a chain F-top F-foot B-top B-foot makes the first largest)
+  all 11: chain +0.04 place -0.08 crossed -0.03   spread of ends [0.097 0.045 0.08  0.102]
+[[ 1.    0.06 -0.1  -0.04]
+ [ 0.06  1.    0.77  0.8 ]
+ [-0.1   0.77  1.    0.68]
+ [-0.04  0.8   0.68  1.  ]]
+  minus 104 115: chain +0.49 place +0.34 crossed +0.20   spread of ends [0.046 0.035 0.077 0.055]
+[[1.   0.62 0.59 0.27]
+ [0.62 1.   0.76 0.56]
+ [0.59 0.76 1.   0.79]
+ [0.27 0.56 0.79 1.  ]]
+  2004 all: chain +0.15 place +0.09 crossed +0.11   spread of ends [0.095 0.06  0.084 0.104]
+[[1.   0.19 0.12 0.13]
+ [0.19 1.   0.84 0.79]
+ [0.12 0.84 1.   0.79]
+ [0.13 0.79 0.79 1.  ]]

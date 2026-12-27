@@ -1,0 +1,11 @@
+# Astra's two star findings, recounted
+2026-12-26, Opus 5.6, own code (words.py, gaps.py, .txt). Both were found by looking first, so every chance below is too kind. Star list: Stolfi's, as stored by Astra.
+
+**1. Two paragraphs with no star (106v.22, 113r.25): the facts hold.** Other basis: only the paragraph marks of ZL, then of IT, without the AI readers. With one line of slack ZL leaves exactly these two, IT these two and 112v.25 (6 above, 7 below). Both split the stars evenly, 7/7 and 8/8. Two such gaps dropped at random on these two pages: 1 in 190. That leaves out how the oddity was found. With no slack ZL adds 108v.12 and IT five places, none in the middle.
+**The colors skip the gap.** On sides with all colors known, red and yellow take turns: the same color twice in a row only 4 times in 237. Across both gaps the turn goes on (yellow, gap, red; red, gap, yellow). A star that was colored in turn and later lost would have left the same color on both sides. So the places were probably already empty when the colors were given out. In the photos both places look blank.
+Not shown: that the middle was meant. A forgotten star does as well.
+
+**2. Gallows + sh + o only on sheet 106/113: count holds, 9 words** (7 on leaf 106, 2 on 113; one, 113v.36, is a bare *tsho* inside a line). Astra's question, the sheet's own lean: after sh this sheet takes o more than any other (.26 against .07 to .21, counted in words without a gallows start). The lean predicts 4.7 of its 18 such words, 9 are there (p .03). The other five sheets have 0 of 21, 2 to 4 expected. Together about 1 in 1,600; any sheet being alone with 8 or more, 1 in 540. I tried 269 openings and this is the only one on a single sheet, so after the search it is a mild oddity. The lean explains about half.
+Mostly one leaf: this says little about the two leaves belonging together, as Astra's own 1 in 11 says.
+
+**3. Even word split at the two gaps (Astra 81): counts hold.** 202/204 and 254/255 with the starless entry taken out. No other of 21 star sides comes within 2 words. Entries shuffled inside the page: 3.6% and 4.0%, together 1 in 700, before counting how it was found. Lines are just as even (21/22, 24/25), so this may be about lines. Nick Pelling linked the two missing stars in 2021, says Astra (not checked by me).

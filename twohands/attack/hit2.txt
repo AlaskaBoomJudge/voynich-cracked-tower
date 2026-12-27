@@ -1,0 +1,59 @@
+
+--- OWN: B-A step +9.07
+  box step (mine): A 33.5-41.5, B 25.6-36.7; both in one fit: step +11.04 (95% +6.63 to +15.44), p 0.000 ; slope from A only and carried on: 89% of the step left (95% 20 to 152)
+     pages at 30-36 px: A 20 pages/14 sheets, B 14/7; spacing differs by -2.6 px (35% of the usual gap) but letters by 92% of the full step; sheet shuffle p 0.0010
+     pages at 32-36 px: A 19 pages/13 sheets, B 9/5; spacing differs by -1.3 px (19% of the usual gap) but letters by 80% of the full step; sheet shuffle p 0.0022
+     pages at 33-37 px: A 31 pages/20 sheets, B 4/4; spacing differs by -0.0 px (0% of the usual gap) but letters by 90% of the full step; sheet shuffle p 0.0007
+  box step (theirs): A 35.2-41.5, B 25.6-33.7; both in one fit: step +9.91 (95% +5.02 to +14.80), p 0.000 ; slope from A only and carried on: 87% of the step left (95% 28 to 143)
+     pages at 30-36 px: A 23 pages/13 sheets, B 14/8; spacing differs by -3.0 px (37% of the usual gap) but letters by 88% of the full step; sheet shuffle p 0.0005
+     pages at 32-36 px: A 21 pages/11 sheets, B 5/4; spacing differs by -2.0 px (25% of the usual gap) but letters by 88% of the full step; sheet shuffle p 0.0050
+     pages at 33-37 px: A 28 pages/14 sheets, B 3/3; spacing differs by -0.6 px (7% of the usual gap) but letters by 86% of the full step; sheet shuffle p 0.0047
+  line step (mine): A 33.2-37.7, B 26.2-31.6; both in one fit: step +9.22 (95% +3.96 to +14.49), p 0.001 ; slope from A only and carried on: 74% of the step left (95% -1 to 134)
+     pages at 30-36 px: A 50 pages/21 sheets, B 12/7; spacing differs by -2.3 px (38% of the usual gap) but letters by 102% of the full step; sheet shuffle p 0.0002
+     pages at 32-36 px: A 47 pages/21 sheets, B 7/5; spacing differs by -1.4 px (24% of the usual gap) but letters by 110% of the full step; sheet shuffle p 0.0005
+  inside a page, line step below: spacing gives -5% of the step (95% -8 to -2); spread 5.2 px
+  inside a page, line step above: spacing gives 5% of the step (95% 1 to 8); spread 5.0 px
+  inside a page, mean: spacing gives 0% of the step (95% -4 to 4); spread 4.0 px
+
+--- LET: B-A step +4.76
+  box step (mine): A 33.5-41.5, B 25.6-36.7; both in one fit: step +3.34 (95% +1.63 to +5.05), p 0.000 ; slope from A only and carried on: 59% of the step left (95% 7 to 88)
+     pages at 30-36 px: A 20 pages/14 sheets, B 14/7; spacing differs by -2.6 px (35% of the usual gap) but letters by 89% of the full step; sheet shuffle p 0.0002
+     pages at 32-36 px: A 19 pages/13 sheets, B 9/5; spacing differs by -1.3 px (19% of the usual gap) but letters by 77% of the full step; sheet shuffle p 0.0010
+     pages at 33-37 px: A 31 pages/20 sheets, B 4/4; spacing differs by -0.0 px (0% of the usual gap) but letters by 30% of the full step; sheet shuffle p 0.0587
+  box step (theirs): A 35.2-41.5, B 25.6-33.7; both in one fit: step +3.44 (95% +1.53 to +5.35), p 0.001 ; slope from A only and carried on: 64% of the step left (95% 12 to 106)
+     pages at 30-36 px: A 23 pages/13 sheets, B 14/8; spacing differs by -3.0 px (37% of the usual gap) but letters by 93% of the full step; sheet shuffle p 0.0002
+     pages at 32-36 px: A 21 pages/11 sheets, B 5/4; spacing differs by -2.0 px (25% of the usual gap) but letters by 92% of the full step; sheet shuffle p 0.0130
+     pages at 33-37 px: A 28 pages/14 sheets, B 3/3; spacing differs by -0.6 px (7% of the usual gap) but letters by 18% of the full step; sheet shuffle p 0.2094
+  line step (mine): A 33.2-37.7, B 26.2-31.6; both in one fit: step +2.97 (95% +0.98 to +4.97), p 0.005 ; slope from A only and carried on: 50% of the step left (95% 4 to 104)
+     pages at 30-36 px: A 50 pages/21 sheets, B 12/7; spacing differs by -2.3 px (38% of the usual gap) but letters by 85% of the full step; sheet shuffle p 0.0002
+     pages at 32-36 px: A 47 pages/21 sheets, B 7/5; spacing differs by -1.4 px (24% of the usual gap) but letters by 76% of the full step; sheet shuffle p 0.0012
+  inside a page, line step below: spacing gives 0% of the step (95% -6 to 7); spread 5.2 px
+  inside a page, line step above: spacing gives 5% of the step (95% -1 to 11); spread 5.0 px
+  inside a page, mean: spacing gives 4% of the step (95% -4 to 11); spread 4.0 px
+  spacing above and below one line, page mean out, agree r -0.21
+
+original score rebuilt: ranking 0.97
+ agreement of the three scores over sheets inside A (r): OWN-LET 0.27, OWN-original 0.57, LET-original 0.58; inside B -0.48 -0.23 0.58
+ original score, spacing by | theirs: one fit step +1.05 (95% -1.33 to +3.43), p 0.374; A-only slope leaves -0.26 of +4.37 | mine box: one fit step +2.35 (95% -0.05 to +4.75), p 0.054; A-only slope leaves +0.90 of +4.37 | mine line: one fit step +1.33 (95% -1.37 to +4.03), p 0.322; A-only slope leaves +0.17 of +4.37
+ 30 other word splits of the original: rho spacing-score inside A median -0.53 (-0.66 to -0.42); share of step left by A-only slope median -0.38 (-1.16 to 0.02); ranking 0.92
+
+=== clumps, own test: two-clump score on one direction, against slides of three forms
+  original measures half1 to 2: score 11.0; p even slide 0.012, normal 0.002, skewed 0.127; false 'two clumps' at the original cut with one smooth normal group 0.01, skewed 0.27
+     scribe-1 A sheets alone: score 6.6, p 0.075
+     leaving out one B sheet at a time, p: D2 0.035 E1 0.035 E2 0.015 F1 0.025 F3 0.015 G2 0.015 H1 0.035 Q2 0.035
+  original measures half2 to 1: score 1.0; p even slide 0.835, normal 0.678, skewed 0.945; false 'two clumps' at the original cut with one smooth normal group 0.02, skewed 0.26
+     scribe-1 A sheets alone: score 4.6, p 0.195
+     leaving out one B sheet at a time, p: D2 0.806 E1 0.905 E2 0.896 F1 0.716 F3 0.826 G2 0.846 H1 0.736 Q2 0.846
+  OWN: 10 word splits both ways, p median 0.59, share under .05 0.00
+  LET: 10 word splits both ways, p median 0.60, share under .05 0.10
+
+=== same booklet: planted pull, power
+  different ways to deal the booklets: 4536000 ; A sheets per booklet {np.str_('D'): 3, np.str_('E'): 2, np.str_('F'): 2, np.str_('G'): 3} B {np.str_('D'): 1, np.str_('E'): 2, np.str_('F'): 2, np.str_('G'): 1}
+  original: pull -1.5, p 0.573; found if A sheets go 25/50/75% of the way with their booklet's own B: 0.22/0.68/0.87
+  OWN: pull -14.3, p 0.801; found if A sheets go 25/50/75% of the way with their booklet's own B: 0.22/0.35/0.67
+  LET: pull +3.8, p 0.276; found if A sheets go 25/50/75% of the way with their booklet's own B: 0.53/1.00/1.00
+  original: label 2 against 5 distance 13.9, A-B 30.7; rank 4 of 21 (best possible p .048)
+  OWN: label 2 against 5 distance 118.3, A-B 116.1; rank 1 of 21 (best possible p .048)
+  LET: label 2 against 5 distance 20.4, A-B 27.3; rank 5 of 21 (best possible p .048)
+
+=== blind votes inside the 15 A sheets, rank link with: spacing theirs -0.65 (p 0.009); spacing mine -0.25 (p 0.361); line step mine -0.35 (p 0.205); score OWN +0.39 (p 0.148); score LET +0.26 (p 0.340); original score +0.68 (p 0.005);

@@ -1,0 +1,100 @@
+A plants in place order: sheet, place, blind, angle, balanced, edges, made-up, thick-thin
+  C319/22   -0.10 -0.34   34.8   32.6   34.1   41.0 1.62
+  D428/29   -0.10 -0.33   43.2   43.0   40.7   41.1 1.57
+  B210/15   -0.07 -0.33   40.1   39.6   36.3   41.2 1.80
+  E436/37   -0.06 -0.32   36.2   36.6   34.0   41.2 1.56
+  B19/16    -0.06 -0.29   43.0   43.5   41.1   40.5 2.00
+  B311/14   -0.05 -0.29   39.3   38.4   41.2   40.3 1.88
+  D125/32   -0.04 -0.28   41.7   41.1   41.2   41.0 1.74
+  A44/5     -0.03 -0.27   41.4   39.4   41.4   40.9 1.58
+  A33/6     -0.03 -0.24   38.5   37.4   34.5   40.7 1.83
+  F242/47   -0.02 -0.25   45.7   46.0   46.1   41.0 1.70
+  A22/7     -0.00 -0.25   45.8   45.2   46.7   41.0 1.82
+  C420/21   +0.00 -0.25   43.2   42.6   36.0   41.3 1.70
+  A11/8     +0.02 -0.22   42.6   42.8   43.5   40.3 1.69
+  C117/24   +0.03 -0.20   41.0   40.5   40.6   40.5 1.62
+  C218/23   +0.04 -0.23   50.8   51.2   54.3   41.2 1.92
+  G149/56   +0.04 -0.23   44.9   44.7   45.4   40.6 1.47
+  D327/30   +0.04 -0.21   42.1   41.9   39.7   41.3 1.56
+  E335/38   +0.05 -0.22   49.5   49.8   47.9   41.5 1.53
+  F444/45   +0.05 -0.22   36.5   36.2   37.6   40.6 2.02
+  G452/53   +0.07 -0.18   45.2   45.0   49.1   40.9 1.60
+  Q193/96   +0.11 -0.14   59.9   61.5   63.6   40.2 1.28
+  G351/54   +0.18 -0.11   58.0   57.9   60.6   40.7 1.58
+  O187/90   +0.30 -0.02   55.4   56.9    nan   40.7 1.50
+
+anchored
+  angle                                                r +0.75 p 0.000 n 23
+  angle, ranks                                         r +0.63 p 0.002 n 23
+  angle, page order out                                r +0.52 p 0.011 n 23
+  angle, page order curve out                          r +0.48 p 0.029 n 23
+  angle, inside quires                                 r +0.61 p 0.051 n 21
+  angle, made-up out                                   r +0.74 p 0.000 n 23
+  angle, page order + made-up out                      r +0.53 p 0.015 n 23
+  angle, 6 photo facts out                             r +0.47 p 0.061 n 23
+  angle, quires A-G, page order out                    r +0.64 p 0.002 n 21
+  balanced                                             r +0.76 p 0.000 n 23
+  balanced, ranks                                      r +0.61 p 0.002 n 23
+  balanced, page order out                             r +0.52 p 0.012 n 23
+  balanced, page order curve out                       r +0.47 p 0.031 n 23
+  balanced, inside quires                              r +0.62 p 0.042 n 21
+  balanced, made-up out                                r +0.75 p 0.000 n 23
+  balanced, page order + made-up out                   r +0.52 p 0.015 n 23
+  balanced, 6 photo facts out                          r +0.46 p 0.063 n 23
+  balanced, quires A-G, page order out                 r +0.63 p 0.003 n 21
+  EDGES                                                r +0.76 p 0.000 n 22
+  EDGES, ranks                                         r +0.62 p 0.002 n 22
+  EDGES, page order out                                r +0.62 p 0.003 n 22
+  EDGES, page order curve out                          r +0.64 p 0.002 n 22
+  EDGES, inside quires                                 r +0.59 p 0.056 n 21
+  EDGES, made-up out                                   r +0.74 p 0.000 n 22
+  EDGES, page order + made-up out                      r +0.60 p 0.005 n 22
+  EDGES, 6 photo facts out                             r +0.64 p 0.009 n 22
+  EDGES, quires A-G, page order out                    r +0.66 p 0.002 n 21
+  angle, without the two furthest sheets               r +0.63 p 0.002 n 21
+    same, page order out                               r +0.45 p 0.045 n 21
+  made-up angle                                        r -0.23 p 0.289 n 23
+  thick-thin, page order out                           r +0.15 p 0.518 n 23
+  page order against angle, place out                  r +0.26 p 0.235 n 23
+    all groups                                         r +0.47 p 0.003 n 42
+  place against page order                             r +0.72 p 0.000 n 23
+  A plants +0.75, the rest -0.30
+  best of the 5 groups, corrected: p 0.0000
+
+blind
+  angle                                                r +0.75 p 0.000 n 23
+  angle, ranks                                         r +0.56 p 0.007 n 23
+  angle, page order out                                r +0.55 p 0.009 n 23
+  angle, page order curve out                          r +0.49 p 0.024 n 23
+  angle, inside quires                                 r +0.57 p 0.078 n 21
+  angle, made-up out                                   r +0.75 p 0.000 n 23
+  angle, page order + made-up out                      r +0.56 p 0.008 n 23
+  angle, 6 photo facts out                             r +0.49 p 0.048 n 23
+  angle, quires A-G, page order out                    r +0.60 p 0.006 n 21
+  balanced                                             r +0.76 p 0.000 n 23
+  balanced, ranks                                      r +0.56 p 0.007 n 23
+  balanced, page order out                             r +0.54 p 0.010 n 23
+  balanced, page order curve out                       r +0.48 p 0.029 n 23
+  balanced, inside quires                              r +0.58 p 0.065 n 21
+  balanced, made-up out                                r +0.76 p 0.000 n 23
+  balanced, page order + made-up out                   r +0.55 p 0.009 n 23
+  balanced, 6 photo facts out                          r +0.48 p 0.054 n 23
+  balanced, quires A-G, page order out                 r +0.59 p 0.007 n 21
+  EDGES                                                r +0.74 p 0.000 n 22
+  EDGES, ranks                                         r +0.56 p 0.008 n 22
+  EDGES, page order out                                r +0.61 p 0.003 n 22
+  EDGES, page order curve out                          r +0.59 p 0.006 n 22
+  EDGES, inside quires                                 r +0.53 p 0.097 n 21
+  EDGES, made-up out                                   r +0.72 p 0.000 n 22
+  EDGES, page order + made-up out                      r +0.58 p 0.006 n 22
+  EDGES, 6 photo facts out                             r +0.60 p 0.015 n 22
+  EDGES, quires A-G, page order out                    r +0.62 p 0.004 n 21
+  angle, without the two furthest sheets               r +0.62 p 0.003 n 21
+    same, page order out                               r +0.47 p 0.038 n 21
+  made-up angle                                        r -0.31 p 0.153 n 23
+  thick-thin, page order out                           r +0.07 p 0.765 n 23
+  page order against angle, place out                  r +0.30 p 0.171 n 23
+    all groups                                         r +0.41 p 0.005 n 42
+  place against page order                             r +0.69 p 0.001 n 23
+  A plants +0.75, the rest -0.26
+  best of the 5 groups, corrected: p 0.0001

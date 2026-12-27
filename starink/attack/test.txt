@@ -1,0 +1,33 @@
+A. helper numbers, my statistics
+main, slide                                                        r +0.226 sd 0.068 p 0.0002 n 287
+main, slide or mirror                                              r +0.226 sd 0.067 p 0.0005 n 287
+main, full shuffle                                                 r +0.226 sd 0.064 p 0.0002 n 287
+main, words from ANOTHER page at same height: r +0.226 null +0.007 sd 0.059 p 0.0001
+curve of degree 2 out                                              r +0.221 sd 0.068 p 0.0005 n 287
+curve of degree 3 out                                              r +0.171 sd 0.069 p 0.0072 n 287
+star-to-next-star steps against word steps: r +0.202 p 0.0010
+false alarms at .05 with NO link, drift length 0.05 of page: 7.0%
+false alarms at .05 with NO link, drift length 0.1 of page: 8.3%
+false alarms at .05 with NO link, drift length 0.2 of page: 9.0%
+false alarms at .05 with NO link, drift length 0.4 of page: 5.7%
+B. my own pixels
+star, green                                                        r +0.227 sd 0.065 p 0.0002 n 287
+star, red light                                                    r +0.198 sd 0.066 p 0.0012 n 287
+star, blue                                                         r +0.247 sd 0.063 p 0.0002 n 287
+tips, green                                                        r +0.234 sd 0.067 p 0.0005 n 287
+tips, red light                                                    r +0.205 sd 0.067 p 0.0025 n 287
+tips, blue                                                         r +0.260 sd 0.066 p 0.0002 n 287
+no star touching a word box                                        r +0.231 sd 0.069 p 0.0002 n 230
+skin out                                                           r +0.219 sd 0.066 p 0.0007 n 287
+stroke width out                                                   r +0.229 sd 0.066 p 0.0005 n 287
+skin and width out                                                 r +0.222 sd 0.067 p 0.0005 n 287
+skin as the star, skin as the words                                r +0.522 sd 0.088 p 0.0002 n 287
+width against width                                                r +0.139 sd 0.062 p 0.0122 n 287
+own pixels, words 4-6                                              r -0.006 sd 0.059 p 0.5224 n 287
+own pixels, word 1                                                 r +0.281 sd 0.064 p 0.0002 n 287
+own pixels, word 2                                                 r +0.190 sd 0.063 p 0.0010 n 287
+own pixels, word 3                                                 r +0.065 sd 0.057 p 0.1260 n 287
+own pixels, words 2-3                                              r +0.151 sd 0.061 p 0.0070 n 287
+own pixels, word 4                                                 r -0.005 sd 0.062 p 0.5261 n 287
+own pixels, helper test: absolute x of star out                    r +0.228 sd 0.065 p 0.0005 n 287
+C. does the last-word-of-line-above check have power?

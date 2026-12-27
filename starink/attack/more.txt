@@ -1,0 +1,39 @@
+1. how often does pure smooth drift reach r .226, two independent drifts, noise .5
+  drift 0.1: sd 0.073, share at or above .226: 0.0008
+  drift 0.2: sd 0.077, share at or above .226: 0.0015
+  drift 0.4: sd 0.076, share at or above .226: 0.0010
+2. place or time, helper pixels
+star ~ last three of line before entry                             r +0.074 sd 0.082 p 0.1900 n 168
+CEILING: word 1 of the entry line itself ~ same                    r +0.111 sd 0.084 p 0.0992 n 168
+CEILING: words 1-3 of the entry line ~ same                        r +0.154 sd 0.086 p 0.0397 n 168
+star ~ words 1-3 of the entry line                                 r +0.159 sd 0.060 p 0.0057 n 287
+star ~ words 4-6 of the entry line                                 r -0.028 sd 0.061 p 0.6716 n 286
+word 1 of the entry line ~ words 4-6                               r +0.073 sd 0.066 p 0.1475 n 286
+every line: word 1 ~ last word of the line ABOVE                   r +0.198 sd 0.038 p 0.0002 n 829
+every line: word 1 ~ last word of ITS line                         r +0.067 sd 0.037 p 0.0377 n 842
+every line: word 1 ~ last word of the line BELOW                   r +0.025 sd 0.039 p 0.2527 n 822
+  above minus own, pages resampled: +0.143 range +0.050 to +0.232
+2. place or time, own pixels
+star ~ last three of line before entry                             r +0.041 sd 0.088 p 0.3322 n 168
+CEILING: word 1 of the entry line itself ~ same                    r +0.106 sd 0.086 p 0.1145 n 168
+CEILING: words 1-3 of the entry line ~ same                        r +0.130 sd 0.085 p 0.0672 n 168
+star ~ words 1-3 of the entry line                                 r +0.142 sd 0.061 p 0.0100 n 287
+star ~ words 4-6 of the entry line                                 r -0.027 sd 0.060 p 0.6643 n 286
+word 1 of the entry line ~ words 4-6                               r +0.083 sd 0.064 p 0.0935 n 286
+every line: word 1 ~ last word of the line ABOVE                   r +0.204 sd 0.039 p 0.0002 n 829
+every line: word 1 ~ last word of ITS line                         r +0.059 sd 0.039 p 0.0637 n 842
+every line: word 1 ~ last word of the line BELOW                   r +0.013 sd 0.039 p 0.3707 n 822
+  above minus own, pages resampled: +0.155 range +0.069 to +0.242
+3. power of the time check (star ~ last three before the entry), planted
+  true r 0.05: found 15%
+  true r 0.1: found 32%
+  true r 0.15: found 52%
+  true r 0.2: found 81%
+  true r 0.3: found 100%
+4. page level
+  helper 23 pages: r +0.72, skins out +0.76
+  helper 20 pages: r +0.63, skins out +0.65
+  own 23 pages: r +0.76, skins out +0.78
+  own 20 pages: r +0.68, skins out +0.69
+5. word boxes: share of box area holding ink, stored map against refit
+  f103r 0.131 -> 0.134  f103v 0.160 -> 0.141  f104r 0.129 -> 0.153  f105v 0.154 -> 0.152  f106r 0.122 -> 0.143  f106v 0.142 -> 0.132  f107r 0.137 -> 0.150  f107v 0.162 -> 0.140  f108r 0.146 -> 0.143  f108v 0.155 -> 0.149  f111r 0.170 -> 0.134  f111v 0.123 -> 0.128  f112r 0.128 -> 0.102  f112v 0.105 -> 0.122  f113r 0.151 -> 0.129  f113v 0.171 -> 0.146  f114r 0.160 -> 0.156  f114v 0.145 -> 0.131  f115v 0.124 -> 0.121  f116r 0.134 -> 0.137  f104v 0.170 -> 0.149  f115r 0.159 -> 0.152  f105r 0.125 -> 0.170

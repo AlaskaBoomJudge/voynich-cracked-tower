@@ -1,0 +1,91 @@
+47 sheets; share of spread on directions 1-4: [0.368 0.109 0.059 0.047]
+blind line against anchored line r 0.995
+-0.10 -0.344 A-plants     label 1 quire C leaves [19, 22] words 344
+-0.10 -0.329 A-plants     label 1 quire D leaves [28, 29] words 295
+-0.07 -0.326 A-plants     label 1 quire B leaves [10, 15] words 315
+-0.06 -0.317 A-plants     label 1 quire E leaves [36, 37] words 306
+-0.06 -0.293 A-plants     label 1 quire B leaves [9, 16] words 331
+-0.05 -0.294 A-plants     label 1 quire B leaves [11, 14] words 259
+-0.04 -0.282 A-plants     label 1 quire D leaves [25, 32] words 272
+-0.03 -0.266 A-plants     label 1 quire A leaves [4, 5] words 250
+-0.03 -0.240 A-plants     label 1 quire A leaves [3, 6] words 401
+-0.02 -0.252 A-plants     label 1 quire F leaves [42, 47] words 418
+-0.00 -0.248 A-plants     label 1 quire A leaves [2, 7] words 306
++0.00 -0.249 A-plants     label 1 quire C leaves [20, 21] words 337
++0.02 -0.216 A-plants     label 1 quire A leaves [1, 8] words 576
++0.03 -0.201 A-plants     label 1 quire C leaves [17, 24] words 408
++0.04 -0.233 A-plants     label 1 quire C leaves [18, 23] words 358
++0.04 -0.228 A-plants     label 1 quire G leaves [49, 56] words 451
++0.04 -0.211 A-plants     label 1 quire D leaves [27, 30] words 317
++0.05 -0.217 A-plants     label 1 quire E leaves [35, 38] words 297
++0.05 -0.217 A-plants     label 1 quire F leaves [44, 45] words 348
++0.07 -0.178 A-plants     label 1 quire G leaves [52, 53] words 281
++0.11 -0.142 A-plants     label 1 quire Q leaves [93, 96] words 381
++0.18 -0.108 A-plants     label 1 quire G leaves [51, 54] words 374
++0.25 -0.050 A-jars       label 1 quire S leaves [100, 101] words 594
++0.30 -0.025 A-plants     label 1 quire O leaves [87, 90] words 474
++0.34 +0.014 A-jars       label 1 quire O leaves [88, 89] words 913
++0.38 +0.030 A-jars       label 1 quire S leaves [99, 102] words 832
++0.44 +0.078 A-stars      label 3 quire H leaves [58] words 753
++0.58 +0.157 B-other T    label 2 quire N leaves [85, 86] words 1665
++0.61 +0.185 B-plants     label 2 quire G leaves [50, 55] words 422
++0.62 +0.193 B-stars      label 3 quire T leaves [105, 114] words 1614
++0.62 +0.175 B-plants     label 3 quire Q leaves [94, 95] words 535
++0.64 +0.195 B-stars      label 3 quire T leaves [106, 113] words 1907
++0.65 +0.198 B-stars      label 3 quire T leaves [104, 115] words 1796
++0.67 +0.216 B-plants     label 2 quire E leaves [34, 39] words 563
++0.68 +0.235 B-plants     label 5 quire H leaves [57, 66] words 495
++0.68 +0.221 B-plants     label 2 quire E leaves [33, 40] words 396
++0.72 +0.249 B-plants     label 2 quire F leaves [43, 46] words 578
++0.74 +0.278 B-plants     label 2 quire D leaves [26, 31] words 396
++0.76 +0.264 B-stars      label 3 quire T leaves [107, 112] words 1770
++0.81 +0.319 B-plants     label 5 quire F leaves [41, 48] words 379
++0.84 +0.280 B-bathing    label 2 quire M leaves [79, 80] words 1551
++0.90 +0.317 B-stars      label 3 quire T leaves [103, 116] words 1539
++0.95 +0.370 B-stars      label 3 quire T leaves [108, 111] words 2267
++1.00 +0.367 B-bathing    label 2 quire M leaves [78, 81] words 1048
++1.00 +0.371 B-bathing    label 2 quire M leaves [76, 83] words 1559
++1.01 +0.371 B-bathing    label 2 quire M leaves [77, 82] words 1226
++1.04 +0.380 B-bathing    label 2 quire M leaves [75, 84] words 1437
+
+leaves of one sheet agree on place, inside group:
+  all            n 42 r +0.77
+  1A-plants      n 23 r +0.79
+  2B-bathing     n 5 r +0.86
+  2B-plants      n 5 r -0.04
+  3B-stars       n 6 r +0.88
+
+inside groups, place on the anchored line against:
+  pen angle                  r +0.34 p 0.039 n 42
+  thick-thin                 r -0.37 p 0.033 n 42
+  ink darkness               r +0.04 p 0.819 n 42
+  stroke width               r +0.07 p 0.635 n 42
+  writing height             r +0.08 p 0.618 n 42
+  slant                      r -0.21 p 0.172 n 42
+  word width                 r -0.27 p 0.082 n 42
+  skin color (check)         r +0.01 p 0.939 n 42
+  photo sharpness (check)    r +0.16 p 0.316 n 42
+  page order (check)         r +0.50 p 0.000 n 42
+
+inside groups, place on the blind line against:
+  pen angle                  r +0.45 p 0.006 n 42
+  thick-thin                 r -0.36 p 0.040 n 42
+  ink darkness               r +0.02 p 0.912 n 42
+  stroke width               r +0.07 p 0.681 n 42
+  writing height             r +0.00 p 0.988 n 42
+  slant                      r -0.26 p 0.119 n 42
+  word width                 r -0.31 p 0.067 n 42
+  skin color (check)         r -0.04 p 0.848 n 42
+  photo sharpness (check)    r +0.12 p 0.518 n 42
+  page order (check)         r +0.55 p 0.002 n 42
+
+ranges on the anchored line:
+  1A-jars          n 3 +0.25 to +0.38
+  1A-plants        n 23 -0.10 to +0.30
+  2B-bathing       n 5 +0.84 to +1.04
+  2B-other T       n 1 +0.58 to +0.58
+  2B-plants        n 5 +0.61 to +0.74
+  3A-stars         n 1 +0.44 to +0.44
+  3B-plants        n 1 +0.62 to +0.62
+  3B-stars         n 6 +0.62 to +0.95
+  5B-plants        n 2 +0.68 to +0.81

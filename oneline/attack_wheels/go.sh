@@ -1,0 +1,1 @@
+cd "$(dirname "$0")/../.."; export PYTHONPATH="oneline/attack_wheels;order;oneline;human/pen;human/attack_pen_ruler" OMP_NUM_THREADS=1; python -W ignore -X utf8 -B oneline/attack_wheels/$1.py </dev/null > oneline/attack_wheels/$1.txt 2>&1

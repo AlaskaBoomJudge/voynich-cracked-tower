@@ -1,0 +1,138 @@
+CONTROL: real books used 22 three starts each; planted star sections 40 per setting
+four-page sheets 39 Counter({('1', 'A', 'H'): 23, ('2', 'B', 'H'): 6, ('3', 'B', 'S'): 5, ('2', 'B', 'B'): 4, ('5', 'B', 'H'): 1})
+
+PART 1 same face / same leaf / leftover
+ZL MAIN last words out n 39 likeness [0.1832 0.1771 0.1481] face-leaf +0.0061 p 0.759 votes face/leaf/left [12 19  8]
+ZL both end words out n 39 likeness [0.1716 0.1747 0.1376] face-leaf -0.0030 p 0.883 votes face/leaf/left [11 18 10]
+    ZL stars n 5 [0.141 0.273 0.123] face-leaf -0.132 p 0.051 votes [0 4 1]
+    ZL bathing n 5 [0.121 0.098 0.085] face-leaf +0.023 p 0.780 votes [2 2 1]
+    ZL plants etc n 29 [0.187 0.158 0.146] face-leaf +0.030 p 0.147 votes [10 13  6]
+   edges {'F': (0.0555, 0.001), 'F-': (-0.02, 0.896), 'O': (0.0181, 0.134), 'O-': (-0.008, 0.695), 'I': (0.0295, 0.033), 'I-': (0.0251, 0.057), 'arrow F': (0.0755, 0.005), 'arrow O': (0.0261, 0.288), 'arrow I': (0.0044, 0.863)}
+IT MAIN last words out n 39 likeness [0.1873 0.173  0.1535] face-leaf +0.0143 p 0.454 votes face/leaf/left [13 19  7]
+IT both end words out n 39 likeness [0.1729 0.1698 0.1445] face-leaf +0.0031 p 0.875 votes face/leaf/left [13 18  8]
+    IT stars n 5 [0.151 0.263 0.127] face-leaf -0.112 p 0.040 votes [0 5 0]
+    IT bathing n 5 [0.131 0.109 0.106] face-leaf +0.022 p 0.778 votes [2 2 1]
+    IT plants etc n 29 [0.189 0.153 0.15 ] face-leaf +0.036 p 0.069 votes [11 11  7]
+   edges {'F': (0.0608, 0.0), 'F-': (-0.0312, 0.977), 'O': (0.0175, 0.138), 'O-': (-0.0171, 0.867), 'I': (0.039, 0.007), 'I-': (0.0196, 0.11), 'arrow F': (0.0919, 0.0), 'arrow O': (0.0346, 0.163), 'arrow I': (0.0194, 0.429)}
+   books written F: n 51 right sign 0.90 right sign and p<=.05 0.51 wrong sign and p<=.05 0.00
+      edges: own order p<=.05 0.94 own order best of 6 0.94 arrow right 1.0 and p<=.05 0.92
+   books written O: n 51 right sign 0.92 right sign and p<=.05 0.45 wrong sign and p<=.05 0.00
+      edges: own order p<=.05 0.94 own order best of 6 0.94 arrow right 0.98 and p<=.05 0.84
+   books written I: n 51 right sign 0.96 right sign and p<=.05 0.35 wrong sign and p<=.05 0.00
+      edges: own order p<=.05 0.96 own order best of 6 0.98 arrow right 0.98 and p<=.05 0.88
+   planted: 10% of words shared with the face mate: power 1.00
+   planted: 10% of words shared with the leaf mate: power 1.00
+   planted: 20% of words shared with the face mate: power 1.00
+   planted: 20% of words shared with the leaf mate: power 1.00
+   planted: 30% of words shared with the face mate: power 1.00
+   planted: 30% of words shared with the leaf mate: power 1.00
+   planted star drift all inside pages {'F': np.float64(0.02), 'O': np.float64(0.0), 'I': np.float64(0.0)} (5 star sheets)
+   planted star drift half in jumps {'F': np.float64(0.0), 'O': np.float64(0.1), 'I': np.float64(0.05)} (5 star sheets)
+
+PART 2 lines over the fold (link above page shuffle, z, pairs)
+ZL stars | normal next line -0.009 z -0.9 n 763
+    left row i to right row i   [np.float64(0.4), np.float64(-0.4), np.float64(-0.8), np.float64(0.9), np.float64(-0.8), np.float64(-0.4), np.float64(-1.0), np.float64(-0.4), np.float64(1.0)] z, shifts -4..4, n 499
+    right row i to left row i+1 [np.float64(-1.8), np.float64(0.7), np.float64(-1.4), np.float64(-0.7), np.float64(-0.4), np.float64(-1.1), np.float64(1.0), np.float64(-2.5), np.float64(-0.3)] z, shifts -4..4
+    shared words same row 0.932, shifted mean 0.936 sd 0.064 max 1.078 | same page, 1..7 lines on [np.float64(1.332), np.float64(1.327), np.float64(1.282), np.float64(1.165), np.float64(1.197), np.float64(1.252), np.float64(1.163)]
+ZL bathing | normal next line -0.012 z -1.4 n 701
+    left row i to right row i   [np.float64(-1.9), np.float64(-1.8), np.float64(0.3), np.float64(0.0), np.float64(-0.3), np.float64(-0.2), np.float64(-0.1), np.float64(-0.2), np.float64(0.2)] z, shifts -4..4, n 367
+    right row i to left row i+1 [np.float64(-0.1), np.float64(-1.0), np.float64(-0.9), np.float64(0.7), np.float64(-0.6), np.float64(1.4), np.float64(0.2), np.float64(1.9), np.float64(-0.4)] z, shifts -4..4
+    shared words same row 0.997, shifted mean 1.120 sd 0.084 max 1.243 | same page, 1..7 lines on [np.float64(1.702), np.float64(1.667), np.float64(1.436), np.float64(1.39), np.float64(1.361), np.float64(1.483), np.float64(1.435)]
+ZL all | normal next line +0.004 z 1.0 n 2736
+    left row i to right row i   [np.float64(0.1), np.float64(-0.4), np.float64(-1.9), np.float64(-0.1), np.float64(-1.3), np.float64(0.8), np.float64(0.4), np.float64(-1.9), np.float64(1.5)] z, shifts -4..4, n 1492
+    right row i to left row i+1 [np.float64(-1.4), np.float64(0.4), np.float64(0.0), np.float64(1.0), np.float64(-0.8), np.float64(-0.1), np.float64(0.9), np.float64(-2.5), np.float64(-0.4)] z, shifts -4..4
+    shared words same row 1.048, shifted mean 1.125 sd 0.046 max 1.203 | same page, 1..7 lines on [np.float64(1.559), np.float64(1.515), np.float64(1.376), np.float64(1.334), np.float64(1.333), np.float64(1.368), np.float64(1.309)]
+IT stars | normal next line -0.008 z -0.7 n 758
+    left row i to right row i   [np.float64(-0.1), np.float64(-0.6), np.float64(-0.4), np.float64(0.9), np.float64(-0.9), np.float64(-0.5), np.float64(-0.9), np.float64(-0.1), np.float64(1.1)] z, shifts -4..4, n 498
+    right row i to left row i+1 [np.float64(-0.8), np.float64(1.3), np.float64(-1.5), np.float64(-0.2), np.float64(-0.0), np.float64(-1.6), np.float64(2.0), np.float64(-2.8), np.float64(-0.7)] z, shifts -4..4
+    shared words same row 0.894, shifted mean 0.893 sd 0.043 max 0.979 | same page, 1..7 lines on [np.float64(1.262), np.float64(1.29), np.float64(1.275), np.float64(1.133), np.float64(1.15), np.float64(1.197), np.float64(1.066)]
+IT bathing | normal next line -0.003 z -0.3 n 701
+    left row i to right row i   [np.float64(-1.6), np.float64(-1.6), np.float64(-0.3), np.float64(-0.1), np.float64(-0.2), np.float64(0.2), np.float64(-0.1), np.float64(-0.6), np.float64(0.4)] z, shifts -4..4, n 367
+    right row i to left row i+1 [np.float64(-0.2), np.float64(-1.3), np.float64(-0.2), np.float64(1.1), np.float64(-0.5), np.float64(0.7), np.float64(0.3), np.float64(1.9), np.float64(-0.6)] z, shifts -4..4
+    shared words same row 1.028, shifted mean 1.127 sd 0.069 max 1.217 | same page, 1..7 lines on [np.float64(1.748), np.float64(1.654), np.float64(1.37), np.float64(1.366), np.float64(1.322), np.float64(1.464), np.float64(1.455)]
+IT all | normal next line +0.007 z 1.7 n 2711
+    left row i to right row i   [np.float64(0.1), np.float64(-0.8), np.float64(-1.4), np.float64(-0.2), np.float64(-1.1), np.float64(0.2), np.float64(0.1), np.float64(-1.4), np.float64(1.4)] z, shifts -4..4, n 1491
+    right row i to left row i+1 [np.float64(-1.3), np.float64(0.8), np.float64(-0.2), np.float64(1.0), np.float64(-0.7), np.float64(0.1), np.float64(1.4), np.float64(-2.4), np.float64(-0.5)] z, shifts -4..4
+    shared words same row 1.032, shifted mean 1.099 sd 0.043 max 1.176 | same page, 1..7 lines on [np.float64(1.556), np.float64(1.493), np.float64(1.343), np.float64(1.296), np.float64(1.273), np.float64(1.343), np.float64(1.269)]
+   power stars {1: np.float64(1.0), 0.5: np.float64(0.9)} (all lines / half the lines run over)
+   power bathing {1: np.float64(1.0), 0.5: np.float64(0.73)} (all lines / half the lines run over)
+   power all {1: np.float64(1.0), 0.5: np.float64(1.0)} (all lines / half the lines run over)
+
+PART 4 star section, Astra's sheet order; mean z of joins: page, bottom-top, words, all three
+ZL
+   F  pages, sheets 105 to 103: [1.55 1.66 0.5  1.24]  share of 720 sheet orders as good [0.001 0.001 0.538 0.003]
+   F- pages, sheets 103 to 105: [1.55 0.79 0.22 0.85]  share of 720 sheet orders as good [0.001 0.012 0.204 0.004]
+   F- pages, sheets 105 to 103: [1.37 0.67 0.1  0.71]  share of 720 sheet orders as good [0.114 0.219 0.75  0.262]
+   F  pages, sheets 103 to 105: [1.37 1.54 0.6  1.17]  share of 720 sheet orders as good [0.114 0.068 0.126 0.032]
+   O  pages, sheets 105 to 103: [1.08 1.15 0.6  0.94]  share of 720 sheet orders as good [0.162 0.304 0.007 0.061]
+   O- pages, sheets 103 to 105: [1.08 0.71 0.41 0.73]  share of 720 sheet orders as good [0.162 0.036 0.079 0.042]
+   O- pages, sheets 105 to 103: [1.17 0.62 0.44 0.74]  share of 720 sheet orders as good [0.008 0.171 0.051 0.028]
+   O  pages, sheets 103 to 105: [1.17 1.37 0.41 0.98]  share of 720 sheet orders as good [0.008 0.003 0.451 0.006]
+   I  pages, sheets 105 to 103: [1.02 1.09 0.14 0.75]  share of 720 sheet orders as good [0.174 0.122 0.206 0.114]
+   I- pages, sheets 103 to 105: [1.02 0.65 0.41 0.69]  share of 720 sheet orders as good [0.174 0.262 0.212 0.138]
+   I- pages, sheets 105 to 103: [1.14 0.8  0.36 0.77]  share of 720 sheet orders as good [0.022 0.015 0.396 0.014]
+   I  pages, sheets 103 to 105: [1.14 1.11 0.03 0.76]  share of 720 sheet orders as good [0.022 0.086 0.665 0.081]
+   bound order [0.97 1.2  0.39 0.85]
+   pages shuffled inside the sheets: mean [1.09 0.88 0.33 0.77] 95% [1.3  1.17 0.58 0.94] | best of the 12 beats {0: 1.0, 1: 1.0, 2: 0.96, 3: 1.0}
+   p for the best of 12, all-three score, page names shuffled inside sheets: 0.0
+IT
+   F  pages, sheets 105 to 103: [1.55 1.7  0.55 1.27]  share of 720 sheet orders as good [0.001 0.001 0.422 0.001]
+   F- pages, sheets 103 to 105: [1.55 0.78 0.16 0.83]  share of 720 sheet orders as good [0.001 0.004 0.14  0.001]
+   F- pages, sheets 105 to 103: [1.32 0.67 0.13 0.71]  share of 720 sheet orders as good [0.156 0.215 0.343 0.158]
+   F  pages, sheets 103 to 105: [1.32 1.49 0.64 1.15]  share of 720 sheet orders as good [0.156 0.181 0.117 0.065]
+   O  pages, sheets 105 to 103: [1.06 1.18 0.55 0.93]  share of 720 sheet orders as good [0.186 0.143 0.049 0.058]
+   O- pages, sheets 103 to 105: [1.06 0.69 0.29 0.68]  share of 720 sheet orders as good [0.186 0.053 0.132 0.069]
+   O- pages, sheets 105 to 103: [1.16 0.62 0.3  0.69]  share of 720 sheet orders as good [0.01  0.16  0.11  0.038]
+   O  pages, sheets 103 to 105: [1.16 1.31 0.47 0.98]  share of 720 sheet orders as good [0.01  0.003 0.232 0.006]
+   I  pages, sheets 105 to 103: [1.03 1.07 0.33 0.81]  share of 720 sheet orders as good [0.196 0.125 0.121 0.1  ]
+   I- pages, sheets 103 to 105: [1.03 0.73 0.4  0.72]  share of 720 sheet orders as good [0.196 0.268 0.478 0.246]
+   I- pages, sheets 105 to 103: [1.2  0.88 0.4  0.83]  share of 720 sheet orders as good [0.001 0.015 0.45  0.015]
+   I  pages, sheets 103 to 105: [1.2  1.11 0.26 0.86]  share of 720 sheet orders as good [0.001 0.062 0.311 0.036]
+   bound order [0.93 1.18 0.23 0.78]
+   pages shuffled inside the sheets: mean [1.09 0.89 0.32 0.77] 95% [1.29 1.17 0.6  0.96] | best of the 12 beats {0: 1.0, 1: 1.0, 2: 0.968, 3: 1.0}
+   p for the best of 12, all-three score, page names shuffled inside sheets: 0.0
+   books 396 {'page': 'F/O/I right 0.89 (chance .33), exact 0.85 (.17), direction 0.30 (.5)', 'bottom-top': 'F/O/I right 0.89 (chance .33), exact 0.82 (.17), direction 0.96 (.5)', 'words': 'F/O/I right 0.95 (chance .33), exact 0.92 (.17), direction 0.99 (.5)', 'all three': 'F/O/I right 0.97 (chance .33), exact 0.96 (.17), direction 0.99 (.5)'}
+   planted, all inside pages 240 {'page': 'F/O/I right 0.37 (chance .33), exact 0.30 (.17), direction 0.25 (.5)', 'bottom-top': 'F/O/I right 0.30 (chance .33), exact 0.23 (.17), direction 0.45 (.5)', 'words': 'F/O/I right 0.33 (chance .33), exact 0.20 (.17), direction 0.55 (.5)', 'all three': 'F/O/I right 0.34 (chance .33), exact 0.24 (.17), direction 0.46 (.5)'}
+   planted, half in jumps 240 {'page': 'F/O/I right 0.35 (chance .33), exact 0.23 (.17), direction 0.26 (.5)', 'bottom-top': 'F/O/I right 0.34 (chance .33), exact 0.20 (.17), direction 0.51 (.5)', 'words': 'F/O/I right 0.35 (chance .33), exact 0.18 (.17), direction 0.48 (.5)', 'all three': 'F/O/I right 0.34 (chance .33), exact 0.17 (.17), direction 0.46 (.5)'}
+
+PART 5 arrow inside pages, unit = one sheet step; + means 105 to 103; expected .125 if all drift is inside pages, .0625 if half
+ZL held-out sheets follow the axis r 0.98 | bottom minus top, stars less others +0.626 se 0.249 p 0.020 (stars alone +0.485, others -0.141) | back minus front of leaf +0.369 se 0.295 p 0.240 (F would give +.25)
+IT held-out sheets follow the axis r 0.98 | bottom minus top, stars less others +0.581 se 0.238 p 0.023 (stars alone +0.484, others -0.097) | back minus front of leaf +0.331 se 0.282 p 0.268 (F would give +.25)
+   books: arrow right 0.63, right and p<=.05 0.05, wrong and p<=.05 0.02 198
+   planted all inside pages arrow right 0.85, right and p<=.05 0.06
+   planted half in jumps arrow right 0.72, right and p<=.05 0.03
+ZL likeness of the sheets ['105', '104', '106', '107', '108', '103'] to other sections; slope r (minus = nearer the 105 end), p of 720
+    bathing [-0.35 -0.2  -0.49 -0.12  0.42  0.54] r +0.85 p 0.039
+    label 2 plants [ 0.25  0.02 -0.03 -0.   -0.17 -0.1 ] r -0.86 p 0.025
+    label 2 text pages f85-86 [ 0.36  0.06  0.05 -0.05 -0.41 -0.08] r -0.80 p 0.053
+    label 3 plants f94-95 [ 0.22 -0.04  0.06  0.17 -0.34 -0.05] r -0.57 p 0.242
+    f58 (label 3, language A) [ 0.01 -0.13  0.29  0.18 -0.24 -0.02] r -0.17 p 0.742
+    bathing + label 2 plants + label 3 plants [-0.02 -0.11 -0.29 -0.04  0.09  0.25] r +0.65 p 0.167
+IT likeness of the sheets ['105', '104', '106', '107', '108', '103'] to other sections; slope r (minus = nearer the 105 end), p of 720
+    bathing [-0.33 -0.18 -0.48 -0.15  0.4   0.53] r +0.83 p 0.047
+    label 2 plants [ 0.21  0.01  0.01  0.02 -0.19 -0.08] r -0.83 p 0.047
+    label 2 text pages f85-86 [ 0.35  0.06  0.08 -0.05 -0.42 -0.08] r -0.79 p 0.061
+    label 3 plants f94-95 [ 0.24 -0.05  0.09  0.18 -0.35 -0.08] r -0.60 p 0.197
+    f58 (label 3, language A) [ 0.   -0.1   0.29  0.18 -0.27 -0.01] r -0.18 p 0.719
+    bathing + label 2 plants + label 3 plants [-0.03 -0.11 -0.26 -0.04  0.06  0.25] r +0.66 p 0.147
+   books: the first sheet is nearer the text before it than the last sheet is 0.74 (.5), slope right 0.66 153
+
+PART 3 run-over paragraphs
+text pages 206 | first line without a paragraph start: [] | last line without a paragraph end: ['f68r1', 'f84v']
+f81r last line 138% of normal, tall start on f81v: True
+     ends:   sol,shedy.ol.lchedy.shedy.shy.olkedy.ches.ar.or.oraiiin<$>
+     starts: <%>par.shey.keedy.shekal.dal.dar.ol,pchedy.shek,dain.ofalsheky
+f104r last line 89% of normal, tall start on f104v: True
+     ends:   daiin.olcheeo.l.s.aiin.otain.ar.chedy.qokaiin.otaiin.otaiin<$>
+     starts: <%>pchdoiin.opcheedy.orar.oltcheey.opchedy.ol.ear.aiir,aly.cheodaiin.cheekain.dam
+f108r last line 87% of normal, tall start on f108v: True
+     ends:   qokeedy,lchedy.lkaiin.chdy.qokey.okedy.okaram.chdar,ar.okam<$>
+     starts: <%>pchedal.qokeedar.otedy.qokeedy.lky.ltal.aiin.oteo.fcheey.otedar.am,ol
+f112r last line 111% of normal, tall start on f112v: True
+     ends:   yor.aiin.o,keeey,teey.shkar.oteeedyqokeey.okeey.okary.oin.yky<$>
+     starts: <%>keeoal,chool.opal.otalair,y.fcheol.oteey.qor.eees.am
+f113v last line 94% of normal, tall start on f114r: True
+     ends:   yshey.teeo.oteedy.qokeey.otaiin.olaiin.cheokain.lkeey.ltal.keedy<$>
+     starts: <%>tchedol.dairor.pcheos.ytaiin.otody.yteeed.oteeodl.o@188;aiin.okarol
+star pages whose first word has no tall sign in its first two places: [('f105r', ['?aiin', 'dar', 'CPy'])]
+same for all text pages: [('f77v', 'qetedy'), ('f78v', '?ykedy'), ('f82r', 'qoSeedy')]

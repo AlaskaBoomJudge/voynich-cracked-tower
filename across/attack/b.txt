@@ -1,0 +1,8 @@
+ZL inner 0.278 bound next leaf 0.012 | ab>bf minus bb>af [ 0.36  0.03 -0.1   0.15  0.54] mean +0.196 flip p 0.188 | next sheet 105 first 0.171, 103 first 0.064 (5 joins each)
+   leaf arrow outside the stars +0.038 flip 0.100
+IT inner 0.275 bound next leaf 0.028 | ab>bf minus bb>af [ 0.29  0.1  -0.07  0.14  0.51] mean +0.197 flip p 0.125 | next sheet 105 first 0.222, 103 first 0.055 (5 joins each)
+   leaf arrow outside the stars +0.050 flip 0.037
+books written F 88 inner > bound next leaf 0.95, bound join mean -0.007, front leaf first by sign 0.88, 5 of 5 0.30, 0 of 5 0.01, 105-first sign 0.91
+books written bound 88 inner > bound next leaf 0.12, bound join mean 0.115, front leaf first by sign 0.69, 5 of 5 0.03, 0 of 5 0.00, 105-first sign 0.51
+books written bf first 88 inner > bound next leaf 0.56, bound join mean -0.002, front leaf first by sign 0.12, 5 of 5 0.01, 0 of 5 0.27, 105-first sign 0.50
+books: leaf arrow on the pages outside the stars 72 right 0.94, right and flip p<=.05 0.67, size 0.053

@@ -1,0 +1,7 @@
+share of 33 planted books (3 per series) that pass in both halves | against near-neighbor shuffles | found in the even lines alone | per series ['has k', 'has t', 'has p', 'has f', 'ch not sh', 'ends y', 'ends n', 'ends r', 'ends l', 'starts qo', 'word length']
+exact              words      period   200 causes 5%: 0.00 | 0.00 | 0.03 | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              words      period   200 causes 10%: 0.24 | 0.24 | 0.36 | [0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.33, 0.33, 0.0, 0.0, 1.0]
+exact              words      period   200 causes 25%: 0.30 | 0.30 | 0.42 | [0.0, 0.33, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+exact              words      period  1000 causes 5%: 0.00 | 0.00 | 0.00 | [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+exact              words      period  1000 causes 10%: 0.15 | 0.15 | 0.27 | [0.0, 0.0, 0.0, 0.0, 0.0, 0.67, 0.0, 0.0, 0.0, 0.0, 1.0]
+exact              words      period  1000 causes 25%: 0.52 | 0.52 | 0.61 | [1.0, 0.67, 0.0, 0.0, 0.67, 1.0, 0.33, 0.33, 0.33, 0.33, 1.0]

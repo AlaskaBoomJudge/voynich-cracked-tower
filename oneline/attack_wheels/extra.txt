@@ -1,0 +1,16 @@
+== a. waves, leftovers shuffled inside groups
+  ZL line from half 1, place cube kept: single C 21.3, all 24.0; p single, all [0.526 0.025]
+  ZL line from half 1, place cube also out: single K 6.5, all 24.0; p single, all [0.294 0.463]
+  ZL line from half 2, place cube kept: single T 19.1, all 19.1; p single, all [0.042 0.064]
+  ZL line from half 2, place cube also out: single T 21.3, all 5.1; p single, all [0.031 0.534]
+  IT line from half 1, place cube kept: single o 24.0, all 24.0; p single, all [0.773 0.088]
+  IT line from half 1, place cube also out: single d 14.6, all 4.5; p single, all [0.907 0.947]
+  IT line from half 2, place cube kept: single T 19.1, all 19.1; p single, all [0.017 0.028]
+  IT line from half 2, place cube also out: single T 21.3, all 4.8; p single, all [0.307 0.661]
+== b. closed ring (360 deg), sheets in five clumps of the real sizes or even; sheet scatter = real spread off the main two directions, times k
+  even    scatter x0: ends score middle 0.98, share at or above .87 0.98; empty stretch middle 34, share at or above the real 108 0.00; radius unevenness 0.08, share at or above .24 0.00
+  even    scatter x0.7: ends score middle 0.92, share at or above .87 0.88; empty stretch middle 32, share at or above the real 108 0.00; radius unevenness 0.09, share at or above .24 0.00
+  even    scatter x1: ends score middle 0.88, share at or above .87 0.62; empty stretch middle 32, share at or above the real 108 0.00; radius unevenness 0.11, share at or above .24 0.00
+  clumps  scatter x0: ends score middle 0.98, share at or above .87 0.99; empty stretch middle 40, share at or above the real 108 0.00; radius unevenness 0.08, share at or above .24 0.00
+  clumps  scatter x0.7: ends score middle 0.95, share at or above .87 0.98; empty stretch middle 39, share at or above the real 108 0.00; radius unevenness 0.08, share at or above .24 0.00
+  clumps  scatter x1: ends score middle 0.92, share at or above .87 0.92; empty stretch middle 39, share at or above the real 108 0.00; radius unevenness 0.10, share at or above .24 0.00

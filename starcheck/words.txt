@@ -1,0 +1,25 @@
+10893 words; name = ['103/116', '104/115', '105/114', '106/113', '107/112', '108/111']
+plain gallows + sh + o                      0/1539    0%    0/1796    0%    0/1614    0%    9/1907    0%    0/1770    0%    0/2267    0%
+  same, paragraph openers                   0/39      0%    0/52      0%    0/45      0%    8/61     13%    0/53      0%    0/35      0%
+gallows + sh + e                            2/1539    0%    9/1796    1%    5/1614    0%    9/1907    0%    2/1770    0%    3/2267    0%
+gallows + ch + o                            6/1539    0%   11/1796    1%    4/1614    0%   12/1907    1%    7/1770    0%    4/2267    0%
+gallows + ch + e                           15/1539    1%   29/1796    2%   29/1614    2%   50/1907    3%   14/1770    1%   16/2267    1%
+of sh+e/o anywhere, share o                17/213     8%   25/132    19%   11/77     14%   53/184    29%   11/80     14%   19/205     9%
+of ch+e/o anywhere, share o                18/208     9%  116/556    21%   55/355    15%  113/466    24%   64/315    20%   36/439     8%
+  same, not after a gallows start          15/208     7%   25/120    21%   11/71     15%   43/164    26%    9/76     12%   17/197     9%
+starts sh, share sho                       13/220     6%   20/94     21%   11/57     19%   40/159    25%    9/82     11%   16/188     9%
+paragraph openers in all                   39/39    100%   52/52    100%   45/45    100%   61/61    100%   53/53    100%   35/35    100%
+openings tried 269 on one sheet only: [(('G', 'So'), 9, 3)]
+words dealt among sheets (place, length kept): any one-sheet opening 0/1000; this one 0/1000
+by leaf Counter({106: 7, 113: 2}) by page Counter({'f106v': 4, 'f106r': 3, 'f113r': 1, 'f113v': 1})
+
+plain gallows + sh + (e or o):
+  103/116 lean to o 0.07, after gallows 0 of 2, expected 0.1, chance of this many or more 1.000, this few or fewer 0.857
+  104/115 lean to o 0.21, after gallows 0 of 9, expected 1.9, chance of this many or more 1.000, this few or fewer 0.119
+  105/114 lean to o 0.16, after gallows 0 of 5, expected 0.8, chance of this many or more 1.000, this few or fewer 0.419
+  106/113 lean to o 0.26, after gallows 9 of 18, expected 4.7, chance of this many or more 0.027, this few or fewer 0.992
+  107/112 lean to o 0.12, after gallows 0 of 2, expected 0.2, chance of this many or more 1.000, this few or fewer 0.768
+  108/111 lean to o 0.09, after gallows 0 of 3, expected 0.3, chance of this many or more 1.000, this few or fewer 0.758
+  leaf 106 lean 0.28 90
+  leaf 113 lean 0.24 74
+  chance that 106/113 has 9+ and no other sheet any, given each sheet's lean: 0.000635 | any sheet alone with 8+: 0.00185

@@ -1,0 +1,14 @@
+stars per side {'f103r': 19, 'f103v': 14, 'f104r': 13, 'f104v': 13, 'f105r': 10, 'f105v': 10, 'f106r': 15, 'f106v': 14, 'f107r': 15, 'f107v': 15, 'f108r': 16, 'f108v': 16, 'f111r': 17, 'f111v': 19, 'f112r': 12, 'f112v': 13, 'f113r': 16, 'f113v': 15, 'f114r': 13, 'f114v': 12, 'f115r': 13, 'f115v': 13, 'f116r': 10}
+colors, 106v: [(1, 'yel'), (5, 'RED'), (9, 'yel'), (11, 'RED'), (15, 'yel'), (18, 'RED'), (20, 'yel'), (26, 'RED'), (28, 'yel'), (32, 'RED'), (34, 'yel'), (37, 'RED'), (40, 'yel'), (42, 'RED')]
+colors, 113r: [(1, 'yel'), (4, 'RED'), (8, 'yel'), (10, 'RED'), (13, 'yel'), (16, 'RED'), (20, 'yel'), (22, 'RED'), (27, 'yel'), (30, 'RED'), (34, 'yel'), (37, 'RED'), (39, 'yel'), (42, 'RED'), (45, 'yel'), (48, 'RED')]
+ZL3b-n.txt tolerance 0 starts 285 starless inside column ['f106v.22 7/7', 'f108v.12 4/12', 'f113r.25 8/8'] | exact middle 2, chance 0.0126; two middles sharing a face, chance 0.0041
+ZL3b-n.txt tolerance 1 starts 285 starless inside column ['f106v.22 7/7', 'f113r.25 8/8'] | exact middle 2, chance 0.0053; two middles sharing a face, chance 0.0053
+ZL3b-n.txt tolerance 2 starts 285 starless inside column [] | exact middle 0, chance 0.0000; two middles sharing a face, chance 0.0000
+IT2a-n.txt tolerance 0 starts 285 starless inside column ['f106v.22 7/7', 'f108r.11 4/12', 'f108v.12 4/12', 'f108v.34 10/6', 'f112r.16 4/8', 'f112v.25 6/7', 'f113r.25 8/8'] | exact middle 2, chance 0.0671; two middles sharing a face, chance 0.0052
+IT2a-n.txt tolerance 1 starts 285 starless inside column ['f106v.22 7/7', 'f112v.25 6/7', 'f113r.25 8/8'] | exact middle 2, chance 0.0053; two middles sharing a face, chance 0.0053
+IT2a-n.txt tolerance 2 starts 285 starless inside column [] | exact middle 0, chance 0.0000; two middles sharing a face, chance 0.0000
+sides with every color known: same color twice in a row 4 of 237
+f106v 22 star above yel star below RED
+f113r 25 star above RED star below yel
+f108v 12 star above yel star below RED
+f112v 25 star above yel star below RED

@@ -1,0 +1,5 @@
+# The surprise map, sheet by sheet
+2026-12-26, Opus 5.6, the owner's idea. **Not attacked.** Scripts: run.py, check.py, letters.py with .txt.
+- **A and B plant sheets are about equally surprising** (.542 against .526 on a 0 to 1 scale, p .33). So the A/B split does not show as calm against wild. Bathing is calmest (.42).
+- **The two leaves of a sheet share a surprise level:** middle words .030 apart, leaves dealt inside groups .046 (p .0004); page length out .028 against .045; dealt only among leaves rated by the same AI copy .028 against .040. Next leaf in the book on another sheet .046. By group: A plants p .0003, stars .018, B plants .20, bathing .10. Not a new witness: spelling by sheet was known, and this is made from spelling.
+- **By letter the styles do differ:** e, y, q and k are easier in B; cth, ch and o are easier in A. Mostly this follows how common a letter is in each style, a known difference. The sheets were sorted by spelling, so color drifting along the rows is partly built in.

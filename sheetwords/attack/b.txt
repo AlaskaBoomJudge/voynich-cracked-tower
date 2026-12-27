@@ -1,0 +1,20 @@
+ZL after likeness, quire, distance: size 1.04 p 0.1034, slope of likeness 0.16
+  sheets above average 25 of 44 | share of the surplus: T2 25% T3 16% T4 13% M5 11% T6 8% S2 7% C2 5% F3 5%
+  without T2: 1.26 rival b 1.22 p 0.210
+  without T2,T3,T4: 1.20 rival b 1.18 p 0.385
+  without T1,T2,T3,T4,T5,T6: 1.20 rival b 1.20 p 0.525
+IT after likeness, quire, distance: size 1.04 p 0.1619, slope of likeness 0.15
+  sheets above average 27 of 44 | share of the surplus: T2 30% T3 18% T4 13% T6 8% D2 8% M5 7% C2 5% A3 4%
+  without T2: 1.24 rival b 1.22 p 0.385
+  without T2,T3,T4: 1.14 rival b 1.19 p 0.820
+  without T1,T2,T3,T4,T5,T6: 1.13 rival b 1.19 p 0.865
+rare words on both leaves of a sheet: ZL 293 IT 297 in both readings 222
+planted   0 private words on a mixed-halves text: size 1.20 rival b 1.19; seen by rival b 4%, by likeness check 25%
+planted  20 private words on a mixed-halves text: size 1.28 rival b 1.19; seen by rival b 42%, by likeness check 54%
+planted  40 private words on a mixed-halves text: size 1.29 rival b 1.19; seen by rival b 62%, by likeness check 75%
+planted  80 private words on a mixed-halves text: size 1.42 rival b 1.20; seen by rival b 100%, by likeness check 100%
+planted 160 private words on a mixed-halves text: size 1.63 rival b 1.20; seen by rival b 100%, by likeness check 100%
+
+real	5m5.187s
+user	0m0.015s
+sys	0m0.030s

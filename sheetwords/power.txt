@@ -1,0 +1,4 @@
+rare words of a leaf that rival b gives back on the same leaf: Voynich 15%, books 2%
+kept in place 100%: 18 books, Q1 size 1.87 (a 1.01 b 1.08); seen by a 1.00, by b 1.00, full rule 1.00; clear private words 25 (b 1); Q2 alone 0.06, crowded near-copies 0.06 (x1.01); Q3 sheet 0.83 any 0.94
+kept in place 50%: 18 books, Q1 size 1.17 (a 1.00 b 1.02); seen by a 0.72, by b 0.83, full rule 0.67; clear private words 5 (b 1); Q2 alone 0.00, crowded near-copies 0.06 (x1.00); Q3 sheet 0.22 any 0.17
+kept in place 30%: 18 books, Q1 size 1.08 (a 1.00 b 1.01); seen by a 0.17, by b 0.22, full rule 0.17; clear private words 2 (b 1); Q2 alone 0.11, crowded near-copies 0.11 (x1.01); Q3 sheet 0.11 any 0.00

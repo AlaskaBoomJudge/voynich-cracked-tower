@@ -1,0 +1,17 @@
+books 88 {'bottom-top': 'right end 0.93, right and p<=.05 0.40', 'words': 'right end 0.94, right and p<=.05 0.69', 'both': 'right end 0.99, right and p<=.05 0.70'}
+planted drift inside pages {'bottom-top': 'right end 0.56, right and p<=.05 0.06', 'words': 'right end 0.53, right and p<=.05 0.03', 'both': 'right end 0.60, right and p<=.05 0.06'}
+planted, half in jumps {'bottom-top': 'right end 0.59, right and p<=.05 0.04', 'words': 'right end 0.41, right and p<=.05 0.01', 'both': 'right end 0.50, right and p<=.05 0.03'}
+ZL plus = 105 first {'bottom-top': '+0.53 p 0.058', 'words': '-0.46 p 0.397', 'both': '+0.07 p 0.861'}
+   leaves bottom-top front>back minus back>front {'105': 2.7, '114': 1.7, '104': 0.7, '115': -0.3, '106': 3.1, '113': 1.4, '107': 1.9, '112': 1.4, '108': 2.1, '111': 0.8, '103': 0.6}
+   leaves words front>back minus back>front {'105': -0.3, '114': 0.7, '104': -0.5, '115': 1.9, '106': 3.0, '113': 0.4, '107': 0.9, '112': -1.7, '108': 3.2, '111': -1.7, '103': 3.0}
+   last and first 0.50 of the page: arrow +0.170, swapped backs +0.001, two-sided p 0.0028
+   last and first 0.33 of the page: arrow +0.258, swapped backs +0.001, two-sided p 0.0002
+   last and first 0.25 of the page: arrow +0.262, swapped backs -0.002, two-sided p 0.0002
+   last and first 0.20 of the page: arrow +0.268, swapped backs -0.002, two-sided p 0.0002
+IT plus = 105 first {'bottom-top': '+0.96 p 0.006', 'words': '-0.39 p 0.586', 'both': '+0.57 p 0.411'}
+   leaves bottom-top front>back minus back>front {'105': 2.5, '114': 2.0, '104': 1.2, '115': -0.1, '106': 3.0, '113': 1.2, '107': 2.3, '112': 0.5, '108': 1.8, '111': 0.7, '103': 0.7}
+   leaves words front>back minus back>front {'105': -0.3, '114': 1.5, '104': -0.7, '115': 1.6, '106': 2.9, '113': 0.3, '107': 1.4, '112': -1.4, '108': 2.3, '111': -2.7, '103': 3.9}
+   last and first 0.50 of the page: arrow +0.167, swapped backs +0.002, two-sided p 0.0040
+   last and first 0.33 of the page: arrow +0.262, swapped backs +0.003, two-sided p 0.0002
+   last and first 0.25 of the page: arrow +0.255, swapped backs +0.000, two-sided p 0.0002
+   last and first 0.20 of the page: arrow +0.262, swapped backs +0.000, two-sided p 0.0002

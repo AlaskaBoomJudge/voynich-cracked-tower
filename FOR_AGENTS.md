@@ -193,7 +193,7 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Evidence:** pen angle of leaf averages, words only: same sheet 3.4 degrees apart, other sheets of the same quire and hand label 7.2 (gap 3.8, none of 4,000 shuffles). A second ruler agrees. Ink darkness, word width, slant and spelling agree by sheet too.
 - **Use:** redraw and shuffle whole sheets, not pages. Do not treat neighboring leaves as neighbors in time.
 - **Limits:** same photos for both rulers. A property of the skin is not excluded. Same-face agreement is a weak hint (p .03 to .04, not in label 2). Says nothing about the number of scribes.
-- **Star sheets:** the angle finds the real partners (8th of 10,395 pairings) but gives no support to the order 105/114, 104/115, 106/113, 107/112, 108/111, 103/116. Six sheets are too few to rule it out ([lineup](human/pen/LINEUP_FINDINGS.md)).
+- **Star sheets:** the angle finds the real partners (4th of 10,395 pairings, with corrected word boxes) but gives no support to the order 105/114, 104/115, 106/113, 107/112, 108/111, 103/116. Six sheets are too few to rule it out ([lineup](human/pen/LINEUP_FINDINGS.md)).
 - **Files:** [human/pen](human/pen)
 
 ### A29. Habit alone, as we built it, does not make a Voynich page
@@ -201,6 +201,26 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Use:** likeness to the line above drops at paragraph breaks; no version of the program does that. Try a mood that starts over with each paragraph.
 - **Limits:** one design; half its table of 10,000 habits was seen once. Eyes and memory cannot be told apart.
 - **Files:** [human](human)
+
+### A30. Styles A and B go by whole sheets, in two clumps
+- **Evidence:** 47 sheets, none mixed. Plants alone keep a gap between A and B (p .0002). The same words are also shaped a little differently on A and B plant sheets.
+- **Limits:** no dates and no number of scribes. Line spacing changes with style. A sorted order is not a writing order: two halves of the text move 30 of 47 sheets.
+- **Files:** [oneline](oneline/FINDINGS.md), [twohands](twohands/FINDINGS.md)
+
+### A31. No strong short wheel inside the pages
+- **Evidence:** periods of 100 to 200 words or 12 to 24 lines, effect 25% or more: planted ones found 81 to 100%, none in the text, ZL and IT.
+- **Limits:** *p*/*f* wheels, weaker wheels, under 50 words and over 1,000 words: cannot tell.
+- **Files:** [oneline](oneline/FINDINGS.md)
+
+### A32. Star leaves run front to back
+- **Evidence:** foot of the front resembles the head of its own back in 10 of 11 leaves (p .002 by leaf, .031 by sheet).
+- **Limits:** one section. First leaf, first sheet and starting end are open. Ink does not settle it.
+- **Files:** [across](across/FINDINGS.md)
+
+### A33. Rare words shared inside a sheet are mostly spelling
+- **Evidence:** 1.26 times other leaves; text mixed from each leaf's own word halves gives 1.22. Fails its rule in ZL and IT.
+- **Use:** beat a mixed-halves text before you call shared rare words a topic. A plain letter chain is too easy a rival (28% false passes).
+- **Files:** [sheetwords](sheetwords/FINDINGS.md)
 
 ## B. Leads that nobody has attacked yet
 

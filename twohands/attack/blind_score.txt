@@ -1,0 +1,29 @@
+sorter 1 match style 16/21 exact p 0.0124; B sheets in B pile 6/6; A sheets in B pile 5/15: S10=B1 S11=F4 S15=G3 S19=C2 S20=G4 ; balanced 0.83
+sorter 2 match style 17/21 exact p 0.0039; B sheets in B pile 6/6; A sheets in B pile 4/15: S10=B1 S11=F4 S19=C2 S20=G4 ; balanced 0.87
+sorters agree 20 /21 exact p 3.4e-05 kappa 0.9
+scribe labels in B pile (sorter 2): {'1': '4/15', '2': '5/5', '3': '0/0', '5': '1/1'}
+booklet: pairs in one booklet put in same pile 0.42, shuffle mean 0.48 p 0.726
+   same, shuffled inside style: p 0.754; same-booklet pairs of different style 8, same pile 0.25
+
+cue: ranking of true style | of sorter-2 pile | inside A only: of pile (4 against 11), exact-ish shuffle p | leave-one-out single-cue sort matches style
+  image ink darkness                       0.71 | 0.77 | 0.77 p 0.139 | lowest/highest 10 as a pile: 12/21, matches sorter 2 on 16/21
+  image edge sharpness                     0.91 | 0.70 | 0.64 p 0.478 | lowest/highest 10 as a pile: 15/21, matches sorter 2 on 13/21
+  image stroke width                       0.89 | 0.77 | 0.57 p 0.748 | lowest/highest 10 as a pile: 16/21, matches sorter 2 on 16/21
+  image speckle (small bits)               0.71 | 0.80 | 0.81 p 0.083 | lowest/highest 10 as a pile: 11/21, matches sorter 2 on 13/21
+  image cut-off edge or stray top stroke   0.62 | 0.75 | 0.80 p 0.100 | lowest/highest 10 as a pile: 13/21, matches sorter 2 on 15/21
+  image daiin width                        0.56 | 0.63 | 0.77 p 0.142 | lowest/highest 10 as a pile: 11/21, matches sorter 2 on 13/21
+  image daiin height                       0.56 | 0.67 | 0.89 p 0.027 | lowest/highest 10 as a pile: 11/21, matches sorter 2 on 15/21
+  photo letter size                        0.74 | 0.61 | 0.55 p 0.837 | lowest/highest 10 as a pile: 13/21, matches sorter 2 on 11/21
+  photo ink darkness                       0.67 | 0.86 | 0.89 p 0.031 | lowest/highest 10 as a pile: 14/21, matches sorter 2 on 18/21
+  photo stroke                             0.61 | 0.56 | 0.76 p 0.110 | lowest/highest 10 as a pile: 11/21, matches sorter 2 on 13/21
+  photo sharpness                          0.63 | 0.70 | 0.70 p 0.274 | lowest/highest 10 as a pile: 13/21, matches sorter 2 on 15/21
+  line spacing                             0.96 | 0.95 | 0.91 p 0.019 | lowest/highest 10 as a pile: 17/21, matches sorter 2 on 19/21
+  supply of daiin+dy+dal                   0.69 | 0.66 | 0.57 p 0.736 | lowest/highest 10 as a pile: 15/21, matches sorter 2 on 15/21
+  pages the copies come from               0.61 | 0.75 | 0.82 p 0.115 | lowest/highest 10 as a pile: 13/21, matches sorter 2 on 13/21
+  page order                               0.66 | 0.62 | 0.55 p 0.849 | lowest/highest 10 as a pile: 12/21, matches sorter 2 on 12/21
+
+line spacing (px) order: F3(B)* 29 E1(B)* 29 E2(B)* 31 G2(B)* 31 D2(B)* 34 G3 34 B1* 35 C2* 35 F4* 35 H1(B)* 35 G4* 36 Q1 37 C3 38 C4 38 G1 38 F2 40 A3 40 E4 41 A1 42 D3 42 A4 42   * = in sorter-2 B pile
+
+piles against the original's style-not-told cut from run.txt, half 1 to 2 (13 sheets on the high side) and against the high side of half 2 to 1 (above 0):
+  sorter 1 19/21 p 0.0003 17/21 p 0.0089
+  sorter 2 18/21 p 0.0019 16/21 p 0.0300

@@ -1,0 +1,68 @@
+page facts alone, ranking of A/B: {'stroke px': np.float64(0.51), 'darkness': np.float64(0.76), 'letter size': np.float64(0.77), 'pen angle': np.float64(0.66), 'thick/thin': np.float64(0.72), 'page order': np.float64(0.74)} line spacing 0.98
+sheet spacing A [33.5 35.5 35.8 37.3 37.4 37.6 37.8 37.9 38.3 38.4 38.5 38.5 38.6 38.7
+ 38.9 39.1 39.2 39.5 39.8 39.9 40.2 40.4 41.5] B [25.6 28.9 30.9 30.9 31.5 32.1 32.4 36.7]
+share of copies first / last in line / first line of page: A 0.08 0.17 0.08 B 0.07 0.11 0.07 ; middle copies A,B 1384 622
+
+===== OWN: 18 measures: width strokew ink_high ink_below rise fill ridge dir11 dir33 dir56 dir78 dir101 dir123 dir146 dir168 loop loops crossings
+style told, sheet and words left out: ranking 0.97, shuffled-sheet p 0.002 (chance 95% 0.73); step +9.07; empty gap -2.71
+  order: E4-9.6 G1-7.6 E3-7.4 F4-7.2 C4-6.9 C3-6.2 B2-6.2 A4-6.1 F2-6.0 D1-5.9 D4-5.6 B3-5.2 D3-5.2 A2-5.2 O1-4.2 A1-3.7 G3-3.7 C2-3.6 Q1-3.4 B1-3.2 H1(B)-0.6 C1+0.2 A3+0.4 F1(B)+1.3 F3(B)+1.8 G4+2.1 E2(B)+4.0 E1(B)+5.4 G2(B)+6.4 Q2(B)+6.4 D2(B)+9.8
+  box check strong pages only (97 of 118): ranking 0.93, B on right side 6/8, A 20/23
+  middle of line, not line 1: ranking 0.99, B on right side 7/8, A 21/23
+  line starts and ends only: ranking 0.91, B on right side 5/8, A 21/23
+  no stroke-width, fill or direction measures: ranking 0.95, B on right side 7/8, A 21/23
+  no heights, tails, widths (crop-prone): ranking 0.98, B on right side 8/8, A 20/23
+  without f66r f57r: ranking 0.96, B on right side 7/8, A 21/23
+    same number of copies as 'middle of line', picked at random: 0.98 (0.96-0.98)
+  style step after holding page facts fixed (sheets are the unit):
+    none: step +9.07 (95% +6.62 to +11.51), p 0.000
+    stroke width: step +9.16 (95% +6.69 to +11.62), p 0.000
+    darkness: step +8.83 (95% +6.15 to +11.50), p 0.000
+    letter size: step +8.58 (95% +6.01 to +11.16), p 0.000
+    pen angle and thick/thin: step +10.02 (95% +7.42 to +12.61), p 0.000
+    all but spacing: step +9.58 (95% +6.66 to +12.49), p 0.000
+    line spacing: step +11.04 (95% +6.63 to +15.44), p 0.000
+    spacing and letter size: step +12.43 (95% +8.12 to +16.75), p 0.000
+  line spacing against score inside A: rho -0.05 p 0.8089; inside B: +0.29 p 0.49
+  scribe-1 sheets only, 8 tightest called 'B': ranking 0.71, against random picks of 8: p 0.095 (95% 0.73)
+  direction tight A minus loose A against direction B minus A: cosine +0.11, p 0.363
+  score per copy: B minus A +9.09; spacing B minus A -7.2 px. Slope times that spacing step = part of the B-A step that spacing would give:
+    inside a page, space below     -0.35 (95% -0.56 to -0.14) = -4% (-6 to -2); spread of spacing 7.9 px, n 2352
+    inside a page, space above     +0.23 (95% -0.08 to +0.58) = 3% (-1 to 6); spread of spacing 8.1 px, n 2470
+    inside a page, mean of both    -0.04 (95% -0.37 to +0.33) = -0% (-4 to 4); spread of spacing 6.1 px, n 2810
+    between pages of one sheet     +1.14 (95% -0.15 to +2.40) = 12% (-2 to 26); spread of spacing 2.9 px, n 118
+    between A sheets               +1.07 (95% -4.04 to +5.19) = 12% (-44 to 57); spread of spacing 1.7 px, n 23
+    between A pages                +1.32 (95% -0.69 to +3.17) = 14% (-8 to 35); spread of spacing 3.3 px, n 90
+  pages with spacing 29-44 px in both styles: A 85 pages of 23 sheets, B 21 of 8; spacing 37.9 and 32.8; B-A +9.27 (95% +6.67 to +11.64) against +9.09 overall
+  pages with spacing 32-36 px in both styles: A 19 pages of 13 sheets, B 9 of 5; spacing 35.0 and 33.4; B-A +6.67 (95% +2.81 to +10.77) against +9.09 overall
+
+===== LET: 25 measures: a_wh a_closed a_loop a_lean gap word_width o_wh o_closed o_loop l_wh l_tall l_lean y_wh y_tall y_closed y_loop y_tail_left y_tail_curl d_wh d_tall d_closed d_loop d_lean i_lean ch_lean
+style told, sheet and words left out: ranking 1.00, shuffled-sheet p 0.002 (chance 95% 0.74); step +4.76; empty gap +0.99
+  order: O1-5.0 D3-4.5 B3-4.2 B2-4.1 C2-3.2 F2-3.2 E4-3.0 A4-2.9 G1-2.7 A3-2.6 A2-2.6 C4-2.6 E3-2.4 G3-2.3 C1-2.1 B1-2.0 D4-2.0 Q1-1.8 D1-1.7 F4-1.1 C3-0.9 A1-0.4 G4-0.1 D2(B)+0.8 E2(B)+1.2 F1(B)+1.7 E1(B)+1.8 Q2(B)+2.7 G2(B)+3.0 H1(B)+3.0 F3(B)+3.8
+  box check strong pages only (97 of 118): ranking 0.91, B on right side 6/8, A 19/23
+  middle of line, not line 1: ranking 0.99, B on right side 7/8, A 22/23
+  line starts and ends only: ranking 0.95, B on right side 7/8, A 21/23
+  no stroke-width, fill or direction measures: ranking 1.00, B on right side 8/8, A 23/23
+  no heights, tails, widths (crop-prone): ranking 0.99, B on right side 8/8, A 21/23
+  without f66r f57r: ranking 1.00, B on right side 8/8, A 23/23
+    same number of copies as 'middle of line', picked at random: 1.00 (0.98-1.00)
+  style step after holding page facts fixed (sheets are the unit):
+    none: step +4.76 (95% +3.76 to +5.76), p 0.000
+    stroke width: step +4.67 (95% +3.73 to +5.60), p 0.000
+    darkness: step +4.67 (95% +3.58 to +5.77), p 0.000
+    letter size: step +4.63 (95% +3.57 to +5.69), p 0.000
+    pen angle and thick/thin: step +4.62 (95% +3.51 to +5.73), p 0.000
+    all but spacing: step +4.50 (95% +3.30 to +5.69), p 0.000
+    line spacing: step +3.34 (95% +1.63 to +5.05), p 0.000
+    spacing and letter size: step +3.25 (95% +1.43 to +5.08), p 0.001
+  line spacing against score inside A: rho -0.50 p 0.0163; inside B: -0.31 p 0.46
+  scribe-1 sheets only, 8 tightest called 'B': ranking 0.74, against random picks of 8: p 0.045 (95% 0.73)
+  direction tight A minus loose A against direction B minus A: cosine +0.34, p 0.030
+  score per copy: B minus A +1.41; spacing B minus A -7.2 px. Slope times that spacing step = part of the B-A step that spacing would give:
+    inside a page, space below     +0.02 (95% -0.05 to +0.10) = 2% (-4 to 7); spread of spacing 7.9 px, n 2352
+    inside a page, space above     +0.05 (95% -0.01 to +0.10) = 3% (-1 to 7); spread of spacing 8.1 px, n 2470
+    inside a page, mean of both    +0.07 (95% -0.02 to +0.15) = 5% (-1 to 11); spread of spacing 6.1 px, n 2810
+    between pages of one sheet     +0.34 (95% +0.03 to +0.66) = 24% (2 to 47); spread of spacing 2.9 px, n 118
+    between A sheets               +0.50 (95% +0.06 to +1.21) = 35% (4 to 85); spread of spacing 1.7 px, n 23
+    between A pages                +0.27 (95% -0.12 to +0.69) = 19% (-8 to 49); spread of spacing 3.3 px, n 90
+  pages with spacing 29-44 px in both styles: A 85 pages of 23 sheets, B 21 of 8; spacing 37.9 and 32.8; B-A +1.32 (95% +0.95 to +1.79) against +1.41 overall
+  pages with spacing 32-36 px in both styles: A 19 pages of 13 sheets, B 9 of 5; spacing 35.0 and 33.4; B-A +1.25 (95% +0.56 to +1.77) against +1.41 overall

@@ -1,0 +1,26 @@
+half 1 against whole-sheet order: places moved, mean 1.6, most 10
+half 2 against whole-sheet order: places moved, mean 1.0, most 6
+half 1 against half 2: mean 2.4, most 13, two or more places 40%
+marks [0.4   0.113] no wave, true order handed over, both halves: [0.01   0.0375]
+planted wheel, TRUE order handed to the test (no real test can have this). Found in both halves: single sign, all signs; right period (within 10%) in both halves, by all signs
+  period 4 sheets, 5%: [0.2 0.  0. ]   sheets the half-line order moves after planting: 1.9 places
+  period 4 sheets, 10%: [0.18 0.   0.  ]   sheets the half-line order moves after planting: 2.2 places
+  period 4 sheets, 25%: [0.92 1.   1.  ]   sheets the half-line order moves after planting: 2.8 places
+  period 4 sheets, 50%: [1. 1. 1.]   sheets the half-line order moves after planting: 3.9 places
+  period 7 sheets, 5%: [0.18 0.   0.  ]   sheets the half-line order moves after planting: 1.9 places
+  period 7 sheets, 10%: [0.1 0.  0. ]   sheets the half-line order moves after planting: 2.2 places
+  period 7 sheets, 25%: [0.62 1.   0.78]   sheets the half-line order moves after planting: 2.9 places
+  period 7 sheets, 50%: [1.   1.   0.88]   sheets the half-line order moves after planting: 4.2 places
+  period 12 sheets, 5%: [0.18 0.   0.1 ]   sheets the half-line order moves after planting: 1.9 places
+  period 12 sheets, 10%: [0.18 0.15 0.4 ]   sheets the half-line order moves after planting: 2.2 places
+  period 12 sheets, 25%: [0.48 0.98 0.8 ]   sheets the half-line order moves after planting: 3.0 places
+  period 12 sheets, 50%: [1.  1.  0.7]   sheets the half-line order moves after planting: 4.1 places
+  period 20 sheets, 5%: [0.6  0.15 0.92]   sheets the half-line order moves after planting: 2.0 places
+  period 20 sheets, 10%: [0.57 0.62 0.88]   sheets the half-line order moves after planting: 2.2 places
+  period 20 sheets, 25%: [0.7 1.  0.7]   sheets the half-line order moves after planting: 3.2 places
+  period 20 sheets, 50%: [1.  1.  0.7]   sheets the half-line order moves after planting: 4.7 places
+full test 2 at 50% of words (order rebuilt from the other half): single | same sign+period | all | same period | one half single, all
+  4 [0.   0.   0.   0.   0.15 0.05]
+  7 [0.   0.   0.   0.   0.05 0.02]
+  12 [0.   0.   0.   0.   0.08 0.05]
+  20 [0.02 0.   0.28 0.18 0.18 0.5 ]

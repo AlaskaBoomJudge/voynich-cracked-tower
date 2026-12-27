@@ -1,0 +1,5 @@
+middle words                                 halves 0.030, dealt 0.046, p 0.0004
+page length out                              halves 0.028, dealt 0.045, p 0.0000
+page length and AI copy out                  halves 0.028, dealt 0.045, p 0.0000
+dealt only among leaves rated by the same copy halves 0.028, dealt 0.040, p 0.0000
+next leaf in today's book, same group, other sheet: 0.046 apart (48 pairs)

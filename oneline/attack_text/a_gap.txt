@@ -1,0 +1,56 @@
+===== ZL 47 sheets, share [0.373 0.11  0.059 0.047] blind-anchored r 0.995
+between .15 and .55: [('1A-plants', [51, 54], np.float64(0.17)), ('3A-stars', [58], np.float64(0.44)), ('1A-plants', [87, 90], np.float64(0.3)), ('1A-jars', [88, 89], np.float64(0.34)), ('1A-jars', [99, 102], np.float64(0.38)), ('1A-jars', [100, 101], np.float64(0.26))]
+largest gaps [(np.float64(0.44), np.float64(0.58)), (np.float64(0.17), np.float64(0.26)), (np.float64(0.11), np.float64(0.17))]
+place of A sheets by group mean {np.str_('1A-jars'): np.float64(0.33), np.str_('1A-plants'): np.float64(0.02), np.str_('2B-bathing'): np.float64(0.98), np.str_('2B-other'): np.float64(0.58), np.str_('2B-plants'): np.float64(0.69), np.str_('3A-stars'): np.float64(0.44), np.str_('3B-plants'): np.float64(0.63), np.str_('3B-stars'): np.float64(0.75), np.str_('5B-plants'): np.float64(0.75)}
+all sheets n 47 BIC 1,2,3 clumps [50.8 21.4 28.3] means [[-0.01, 0.67], [-0.0, 0.61, 1.0]] spreads [[0.06, 0.25], [0.06, 0.21, 0.04]]
+   2 against 1: gain 40.9, chance p 0.000
+   3 against 2: gain 4.6, chance p 0.320
+   2 against 1 when the truth is an evenly filled line: p 0.000
+plants only (same topic) n 31 BIC 1,2,3 clumps [ 21.9 -15.  -12.1] means [[0.02, 0.69], [-0.01, 0.23, 0.69]] spreads [[0.09, 0.06], [0.06, 0.07, 0.06]]
+   2 against 1: gain 47.2, chance p 0.000
+   3 against 2: gain 7.4, chance p 0.050
+   2 against 1 when the truth is an evenly filled line: p 0.000
+plants only largest gap 0.31 at 0.3
+   evenly filled line gives as large a gap: p 0.0002
+middle sheets, distance off the line / distance expected from sampling alone
+   1A-plants [51, 54] place 0.15 off 0.373 expected 0.249 ratio 1.5
+   3A-stars [58] place 0.44 off 0.445 expected 0.192 ratio 2.3
+   1A-plants [87, 90] place 0.27 off 0.435 expected 0.225 ratio 1.9
+   1A-jars [88, 89] place 0.34 off 0.336 expected 0.182 ratio 1.8
+   1A-jars [99, 102] place 0.38 off 0.444 expected 0.190 ratio 2.3
+   1A-jars [100, 101] place 0.26 off 0.396 expected 0.200 ratio 2.0
+   other sheets, median ratio 1.5
+direction 2 against place squared (horseshoe) r -0.50; against jars or not r 0.51; against stars or not r -0.03
+A/B mean difference alone holds 0.325 of all spread; direction 1 of the rest: 0.202 of the rest, cos with line 0.56
+part of inside-group spread beyond sampling {'A': np.float64(0.13), 'B': np.float64(0.46)}
+two groups, sampling only                    share1 0.645 [0.634-0.654] book 0.373; share2 0.024 [0.022-0.026] book 0.110; blind-anch r 1.000 [1.000-1.000] book 0.995; middle sheets 0.000 [0.000-0.000] book 6.000; widest gap 0.868 [0.826-0.899] book 0.142;
+two groups, spread at right angles to line   share1 0.515 [0.499-0.532] book 0.373; share2 0.049 [0.040-0.062] book 0.110; blind-anch r 1.000 [0.999-1.000] book 0.995; middle sheets 0.000 [0.000-0.000] book 6.000; widest gap 0.810 [0.758-0.849] book 0.142;
+two groups, spread as measured               share1 0.518 [0.493-0.543] book 0.373; share2 0.050 [0.040-0.062] book 0.110; blind-anch r 1.000 [0.998-1.000] book 0.995; middle sheets 1.000 [0.000-3.000] book 6.000; widest gap 0.608 [0.482-0.712] book 0.142;
+===== IT 47 sheets, share [0.369 0.112 0.058 0.05 ] blind-anchored r 0.995
+between .15 and .55: [('1A-plants', [51, 54], np.float64(0.15)), ('3A-stars', [58], np.float64(0.44)), ('1A-plants', [87, 90], np.float64(0.31)), ('1A-jars', [88, 89], np.float64(0.34)), ('1A-jars', [99, 102], np.float64(0.39)), ('1A-jars', [100, 101], np.float64(0.28))]
+largest gaps [(np.float64(0.44), np.float64(0.58)), (np.float64(0.15), np.float64(0.28)), (np.float64(0.83), np.float64(0.91))]
+place of A sheets by group mean {np.str_('1A-jars'): np.float64(0.33), np.str_('1A-plants'): np.float64(0.02), np.str_('2B-bathing'): np.float64(0.98), np.str_('2B-other'): np.float64(0.58), np.str_('2B-plants'): np.float64(0.68), np.str_('3A-stars'): np.float64(0.44), np.str_('3B-plants'): np.float64(0.63), np.str_('3B-stars'): np.float64(0.76), np.str_('5B-plants'): np.float64(0.73)}
+all sheets n 47 BIC 1,2,3 clumps [50.5 20.5 27.1] means [[-0.0, 0.68], [0.0, 0.62, 1.0]] spreads [[0.06, 0.23], [0.06, 0.19, 0.04]]
+   2 against 1: gain 41.5, chance p 0.000
+   3 against 2: gain 5.0, chance p 0.280
+   2 against 1 when the truth is an evenly filled line: p 0.000
+plants only (same topic) n 31 BIC 1,2,3 clumps [ 21.3 -16.1 -14. ] means [[0.02, 0.69], [0.0, 0.31, 0.69]] spreads [[0.09, 0.06], [0.06, 0.04, 0.06]]
+   2 against 1: gain 47.7, chance p 0.000
+   3 against 2: gain 8.1, chance p 0.065
+   2 against 1 when the truth is an evenly filled line: p 0.000
+plants only largest gap 0.31 at 0.31
+   evenly filled line gives as large a gap: p 0.0
+middle sheets, distance off the line / distance expected from sampling alone
+   1A-plants [51, 54] place 0.13 off 0.371 expected 0.246 ratio 1.5
+   3A-stars [58] place 0.44 off 0.441 expected 0.187 ratio 2.4
+   1A-plants [87, 90] place 0.27 off 0.438 expected 0.224 ratio 2.0
+   1A-jars [88, 89] place 0.34 off 0.334 expected 0.180 ratio 1.9
+   1A-jars [99, 102] place 0.39 off 0.449 expected 0.186 ratio 2.4
+   1A-jars [100, 101] place 0.28 off 0.397 expected 0.201 ratio 2.0
+   other sheets, median ratio 1.5
+direction 2 against place squared (horseshoe) r -0.50; against jars or not r 0.52; against stars or not r -0.04
+A/B mean difference alone holds 0.322 of all spread; direction 1 of the rest: 0.203 of the rest, cos with line 0.56
+part of inside-group spread beyond sampling {'A': np.float64(0.16), 'B': np.float64(0.49)}
+two groups, sampling only                    share1 0.642 [0.631-0.653] book 0.369; share2 0.024 [0.022-0.027] book 0.112; blind-anch r 1.000 [1.000-1.000] book 0.995; middle sheets 0.000 [0.000-0.000] book 6.000; widest gap 0.863 [0.820-0.901] book 0.140;
+two groups, spread at right angles to line   share1 0.496 [0.477-0.514] book 0.369; share2 0.054 [0.043-0.066] book 0.112; blind-anch r 0.999 [0.999-1.000] book 0.995; middle sheets 0.000 [0.000-0.000] book 6.000; widest gap 0.795 [0.733-0.845] book 0.140;
+two groups, spread as measured               share1 0.502 [0.476-0.536] book 0.369; share2 0.053 [0.041-0.066] book 0.112; blind-anch r 0.999 [0.998-1.000] book 0.995; middle sheets 1.000 [0.000-3.000] book 6.000; widest gap 0.582 [0.455-0.680] book 0.140;

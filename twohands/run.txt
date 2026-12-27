@@ -1,0 +1,107 @@
+sheets 31 A 23 B 8 pages 118 word copies 2412 
+half 1: daiin shol dy aiin or chey shy ol okaiin dor chckhy oty qoky okal qokol qokaiin otal sheol o 
+half 2: chol dar chy dain dal s ar oky dam chody shey saiin dair ckhy shody y al am r
+23 measures in both halves: a_closed a_lean a_loop a_wh d_closed d_lean d_loop d_tall d_wh gap l_lean l_tall l_wh o_closed o_loop o_wh word_width y_closed y_loop y_tail_curl y_tail_left y_tall y_wh
+
+NUISANCES by style (page medians) A, B:
+   xh 38.37 34.3
+   tilt 0.29 0.25
+   sharp 1.39 1.36
+   dark 0.37 0.41
+   stroke 9.43 9.54
+   crowd 38.24 30.12
+
+MEASURES: do the halves agree over sheets (r); B minus A over sheet spread, half 1, half 2 (z of difference)
+   l_tall         r +0.62   -4.7 -4.6
+   d_loop         r +0.73   -3.5 -5.6
+   l_wh           r +0.55   +4.4 +2.0
+   a_closed       r -0.08   -1.1 -5.5
+   d_tall         r +0.63   -2.8 -4.0
+   a_loop         r +0.07   -2.9 -3.7
+   y_tail_left    r +0.28   +3.4 +1.8
+   o_loop         r +0.05   -1.0 -2.3
+   a_wh           r +0.46   -2.0 -4.1
+   y_tall         r +0.29   -1.8 -1.6
+   word_width     r +0.82   -2.6 -2.4
+   y_wh           r +0.10   +4.1 -0.6
+   a_lean         r +0.49   +0.2 +4.0
+   y_tail_curl    r +0.51   +2.7 +1.7
+   l_lean         r +0.30   -2.0 -0.8
+   d_lean         r +0.56   +4.0 +0.4
+   d_wh           r +0.70   +1.0 +2.5
+   gap            r +0.56   -1.0 -1.8
+   d_closed       r +0.19   -2.0 +0.3
+   y_loop         r +0.37   +1.3 +0.6
+   o_wh           r +0.58   -0.5 -0.9
+   o_closed       r +0.38   +0.1 -0.3
+   y_closed       r +0.24   +1.6 -1.2
+   letters found in too few words for both halves, all words together (z of B minus A): ch_lean -0.5 (30 sheets); i_lean +2.4 (31 sheets); k_lean +4.9 (25 sheets); k_loop +1.0 (25 sheets); k_tall +0.8 (25 sheets); k_wh -0.2 (25 sheets); n_lean +2.4 (31 sheets); n_tail_back -3.1 (31 sheets); n_tall -2.4 (31 sheets); n_wh -0.7 (31 sheets); r_plume -2.5 (30 sheets); r_plume_reach -0.8 (30 sheets); r_tall -1.5 (30 sheets); r_wh -1.9 (30 sheets); s_plume +4.1 (17 sheets); s_plume_reach +2.7 (17 sheets); s_tall -1.5 (17 sheets); s_wh +1.1 (17 sheets); sh_lean +1.0 (27 sheets);
+
+TEST 1. style not told; direction from half 1, judged on half 2, and the other way round
+  half1_to_2 PC   : two-clump score 11.0 (steady slide 95% 8.8) p 0.019; widest gap 0.60 p 0.025; cut in two agrees with A/B on 25 of 31 (chance p 0.001); A/B ranking 0.85
+     sheets in order: D3-5.3 A2-5.0 E3-4.0 A3-3.5 A4-3.4 G1-3.3 B2-2.7 F2-2.7 D4-2.7 E4-2.5 B3-2.4 C4-2.3 A1-2.2 C3-0.5 C1-0.5 D1-0.1 F4+0.1 O1+0.4 D2(B)+2.2 G2(B)+2.3 E2(B)+2.3 B1+2.6 C2+2.6 H1(B)+3.0 Q2(B)+3.0 E1(B)+3.4 F1(B)+3.5 G4+4.0 Q1+4.0 G3+4.3 F3(B)+5.5
+  half1_to_2 clump: two-clump score 12.7 (steady slide 95% 9.5) p 0.006; widest gap 0.69 p 0.012; cut in two agrees with A/B on 26 of 31 (chance p 0.000); A/B ranking 0.90
+     power if truth is two sharp clumps 8/23: 0.97
+     power if truth is two clumps, each 0.15 of the gap wide: 0.72
+     power if truth is 0.3 wide: 0.15
+  half2_to_1 PC   : two-clump score 1.0 (steady slide 95% 8.8) p 0.841; widest gap 0.26 p 0.951; cut in two agrees with A/B on 24 of 31 (chance p 0.001); A/B ranking 0.88
+     sheets in order: D3-6.3 F2-4.9 A2-4.5 B3-3.1 D1-2.8 B2-2.8 A1-2.7 E4-2.5 G1-2.1 C1-1.8 A3-1.7 E3-1.7 F4-1.6 C3-0.9 C4-0.3 C2-0.2 D2(B)+0.4 A4+0.6 H1(B)+0.6 O1+0.9 B1+1.5 G2(B)+1.8 G3+2.2 Q2(B)+2.4 D4+2.6 G4+2.9 E2(B)+3.7 E1(B)+4.0 Q1+4.1 F3(B)+5.1 F1(B)+7.0
+  half2_to_1 clump: two-clump score 1.2 (steady slide 95% 9.2) p 0.836; widest gap 0.27 p 0.936; cut in two agrees with A/B on 24 of 31 (chance p 0.001); A/B ranking 0.88
+     power if truth is two sharp clumps 8/23: 0.96
+     power if truth is two clumps, each 0.15 of the gap wide: 0.75
+     power if truth is 0.3 wide: 0.17
+  other word splits (30, PC, 300 slide books each): median p clump 0.55, gap 0.78; share under .05: 0.03, 0.00; median agreement 23 of 31, ranking 0.86
+
+  STYLE TOLD (direction A to B from one half, sheet left out, scored on the other half)
+  main: ranking 0.97, chance p 0.001; right side of the middle: A 20 of 23, B 8 of 8; middle between A and B -0.74 (plus = empty gap)
+      D3-5.8 A2-5.2 E4-4.1 B2-4.0 F2-4.0 B3-3.5 G1-3.0 E3-3.0 A3-3.0 D1-2.9 O1-2.5 C3-2.4 A1-2.2 C4-2.1 A4-1.8 F4-1.7 D4-1.6 C2-1.5 C1-0.9 G3-0.2 B1+0.3 Q1+0.5 D2(B2)+1.4 H1(B5)+1.5 F1(B5)+1.7 E2(B2)+1.7 G2(B2)+1.8 Q2(B3)+2.0 G4+2.2 E1(B2)+2.6 F3(B2)+3.9
+    main A-B distance over inside spread: real 2.71; style = cut across one slide 2.33 (95% 2.77), p 0.070; two clumps 3.01 (5% 2.16), p of being this low 0.301; power 0.64
+    main empty gap: real -0.74; style = cut across one slide -1.25 (95% 0.44), p 0.308; two clumps -0.94 (5% -4.31), p of being this low 0.556; power 0.18
+    main two-clump score: real 7.11; style = cut across one slide 3.83 (95% 8.75), p 0.100; two clumps 6.26 (5% 1.30), p of being this low 0.569; power 0.29
+
+  VARIANTS (style told; then style not told p clump / p gap / agreement)
+  no nuisance removed: ranking 1.00, chance p 0.003; right side of the middle: A 22 of 23, B 8 of 8; middle between A and B +0.56 (plus = empty gap)
+      not told: 0.554 / 0.369 / 27 of 31, ranking 0.98, measures 23
+  nuisance slopes from all sheets: ranking 0.73, chance p 0.083; right side of the middle: A 15 of 23, B 5 of 8; middle between A and B -5.79 (plus = empty gap)
+      not told: 0.835 / 0.830 / 18 of 31, ranking 0.74, measures 23
+  full-size photos: ranking 0.90, chance p 0.003; right side of the middle: A 19 of 23, B 7 of 8; middle between A and B -3.15 (plus = empty gap)
+      not told: 0.015 / 0.165 / 21 of 31, ranking 0.80, measures 23
+    full-size photos A-B distance over inside spread: real 1.91; style = cut across one slide 2.27 (95% 2.74), p 0.930; two clumps 2.47 (5% 1.75), p of being this low 0.110; power 0.26
+    full-size photos empty gap: real -3.15; style = cut across one slide -1.27 (95% 0.18), p 0.927; two clumps -2.27 (5% -6.03), p of being this low 0.306; power 0.05
+    full-size photos two-clump score: real 4.56; style = cut across one slide 3.41 (95% 8.36), p 0.349; two clumps 3.91 (5% 0.48), p of being this low 0.598; power 0.11
+  without f66r and f57r: ranking 0.98, chance p 0.003; right side of the middle: A 22 of 23, B 8 of 8; middle between A and B -0.22 (plus = empty gap)
+      not told: 0.007 / 0.160 / 26 of 31, ranking 0.93, measures 23
+  only words with 30+ copies: ranking 0.93, chance p 0.003; right side of the middle: A 18 of 23, B 8 of 8; middle between A and B -1.76 (plus = empty gap)
+      not told: 0.160 / 0.828 / 23 of 31, ranking 0.79, measures 23
+  without daiin: ranking 0.94, chance p 0.003; right side of the middle: A 20 of 23, B 7 of 8; middle between A and B -1.33 (plus = empty gap)
+      not told: 0.823 / 0.309 / 20 of 31, ranking 0.79, measures 14
+  letter bodies only (no tails, heights, widths of l, y, word): ranking 0.97, chance p 0.003; right side of the middle: A 22 of 23, B 6 of 8; middle between A and B -2.73 (plus = empty gap)
+      not told: 0.197 / 0.668 / 22 of 31, ranking 0.75, measures 15
+
+TEST 2. inside style
+  labels 2: D2 E1 E2 F3 G2 | 3: Q2 | 5: F1 H1
+  squared distance, noise-free on average: A-B 30.7; 2-5 13.9; 2-3 15.7; 5-3 45.5; A-2 32.1; A-5 38.1; A-3 47.5
+  2 against 5: rank 4 of 21 ways to pick 2 of these 7 sheets
+  each B sheet against the other B sheets: D219.7 E13.2 E20.6 F133.5 F314.3 G23.9 H128.9 Q221.4
+  each A sheet against the other A sheets: A123.3 A225.4 A324.4 A4-3.5 B113.7 B213.9 B38.8 C120.3 C25.6 C33.2 C49.2 D125.7 D341.2 D4-8.0 E340.0 E415.7 F215.4 F417.6 G124.6 G343.5 G428.4 O122.2 Q151.1
+  5 against 2 random A sheets: median 12.1, 95% 33.3; so 2-5 at 13.9 beats 0.58 of them
+  power: a 2-5 difference as large as A-B would rank first in 0.90 of tries
+  A toward B with page order, all A sheets: rank r +0.22, one-sided p 0.154, n 23; 80% power needs r 0.50
+  A toward B with page order, booklets 1-7 only: rank r +0.14, one-sided p 0.251, n 21; 80% power needs r 0.53
+  B sheets, same: +0.21, n 8
+
+TEST 3. same booklet (D E F G = booklets 4 to 7)
+  D1: to B in its booklet   92.1, B in the other mixed booklets   60.4, A in its booklet   42.3, A elsewhere   24.9
+  D3: to B in its booklet   87.1, B in the other mixed booklets  129.8, A in its booklet   49.6, A elsewhere   40.7
+  D4: to B in its booklet   17.0, B in the other mixed booklets   20.1, A in its booklet    1.5, A elsewhere   -7.8
+  E3: to B in its booklet   74.2, B in the other mixed booklets   83.6, A in its booklet   61.7, A elsewhere   39.6
+  E4: to B in its booklet   68.3, B in the other mixed booklets   76.0, A in its booklet   61.7, A elsewhere   15.3
+  F2: to B in its booklet  102.6, B in the other mixed booklets   58.6, A in its booklet   38.8, A elsewhere   15.0
+  F4: to B in its booklet   54.2, B in the other mixed booklets   46.8, A in its booklet   38.8, A elsewhere   17.2
+  G1: to B in its booklet   54.5, B in the other mixed booklets   69.0, A in its booklet   80.8, A elsewhere   21.8
+  G3: to B in its booklet   65.7, B in the other mixed booklets   38.3, A in its booklet   44.0, A elsewhere   44.2
+  G4: to B in its booklet    9.3, B in the other mixed booklets   -3.1, A in its booklet   20.4, A elsewhere   29.9
+  nearer to B of its booklet than to A elsewhere: 1 of 10; mean difference +38.4. Single B sheets sit farther out by chance, so next line corrects:
+  mean single-sheet distance in booklets 4-7: A-B same booklet 66.7, A-B other booklet 65.2, A-A same 52.3, A-A other 47.1; A of 4-7 to every A elsewhere 41.8
+  A-B pairs nearer inside a booklet by -1.5, p 0.561 (95% of shuffles under +12.9; the A-B step itself is 30.7)
+  on the A-B line: A sheets in booklets 4-7 -2.42, A elsewhere -2.18, B +2.09; shuffle p 0.607

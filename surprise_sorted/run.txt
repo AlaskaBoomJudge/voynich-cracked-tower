@@ -1,0 +1,29 @@
+ALL WORDS
+  A-plants     23 sheets  8099 words: mean 0.542, sheets 0.456 to 0.622, with place on line r +0.62
+  A-jars        3 sheets  2339 words: mean 0.525, sheets 0.510 to 0.548, with place on line r +nan
+  A-stars       1 sheets   753 words: mean 0.587, sheets 0.587 to 0.587, with place on line r +nan
+  B-other T     1 sheets  1665 words: mean 0.506, sheets 0.506 to 0.506, with place on line r +nan
+  B-plants      8 sheets  3764 words: mean 0.523, sheets 0.478 to 0.565, with place on line r +0.40
+  B-stars       6 sheets 10893 words: mean 0.490, sheets 0.443 to 0.532, with place on line r -0.98
+  B-bathing     5 sheets  6821 words: mean 0.422, sheets 0.396 to 0.434, with place on line r -0.48
+  plants A minus B +0.016, p 0.3276
+  all, inside groups         46 sheets: halves 0.023 apart, dealt 0.042, p 0.0000
+  A-plants                   23 sheets: halves 0.027 apart, dealt 0.052, p 0.0003
+  B-plants                    8 sheets: halves 0.023 apart, dealt 0.035, p 0.0470
+  B-stars                     6 sheets: halves 0.023 apart, dealt 0.046, p 0.0143
+  B-bathing                   5 sheets: halves 0.018 apart, dealt 0.021, p 0.2617
+MIDDLE WORDS, no paragraph top lines
+  A-plants     23 sheets  4631 words: mean 0.511, sheets 0.415 to 0.596, with place on line r +0.63
+  A-jars        3 sheets  1501 words: mean 0.483, sheets 0.463 to 0.512, with place on line r +nan
+  A-stars       1 sheets   544 words: mean 0.560, sheets 0.560 to 0.560, with place on line r +nan
+  B-other T     1 sheets  1091 words: mean 0.481, sheets 0.481 to 0.481, with place on line r +nan
+  B-plants      8 sheets  2406 words: mean 0.492, sheets 0.437 to 0.525, with place on line r +0.46
+  B-stars       6 sheets  6242 words: mean 0.447, sheets 0.417 to 0.485, with place on line r -0.91
+  B-bathing     5 sheets  4644 words: mean 0.389, sheets 0.367 to 0.406, with place on line r -0.65
+  plants A minus B +0.016, p 0.3793
+  all, inside groups         46 sheets: halves 0.030 apart, dealt 0.046, p 0.0000
+  A-plants                   23 sheets: halves 0.035 apart, dealt 0.058, p 0.0003
+  B-plants                    8 sheets: halves 0.031 apart, dealt 0.038, p 0.2045
+  B-stars                     6 sheets: halves 0.020 apart, dealt 0.042, p 0.0182
+  B-bathing                   5 sheets: halves 0.014 apart, dealt 0.023, p 0.1030
+(2160, 6788)

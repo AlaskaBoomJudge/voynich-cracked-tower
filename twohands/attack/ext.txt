@@ -1,0 +1,6 @@
+118 pages 38 words 2837 copies
+words used for the box check: aiin ar chckhy chey chody chol chy daiin dain dal dam dar dor dy okaiin oky ol or oty r s shey shol shy y
+right word beats the other words' pictures: mean share 0.96 (0.5 = boxes on wrong words); A 0.97 B 0.94
+weakest pages (share, page, words, shift y x px): [(np.float64(0.8), np.str_('f93v'), 18, 0.0, 1.5), (np.float64(0.8), np.str_('f48r'), 10, 1.5, 0.0), (np.float64(0.81), np.str_('f41v'), 14, 3.0, 0.0), (np.float64(0.82), np.str_('f48v'), 19, 1.5, 0.0), (np.float64(0.84), np.str_('f51v'), 13, 0.0, 1.5), (np.float64(0.85), np.str_('f41r'), 7, 3.0, -1.5), (np.float64(0.89), np.str_('f46r'), 37, 0.0, 0.0), (np.float64(0.89), np.str_('f44v'), 15, 0.0, -1.5), (np.float64(0.89), np.str_('f46v'), 21, 1.5, 1.5), (np.float64(0.91), np.str_('f43r'), 34, 1.5, 0.0), (np.float64(0.92), np.str_('f31r'), 21, 3.0, -1.5), (np.float64(0.92), np.str_('f34v'), 15, 1.5, 1.5), (np.float64(0.92), np.str_('f43v'), 27, 1.5, 1.5), (np.float64(0.92), np.str_('f11v'), 17, 1.5, 0.0)]
+pages with median shift over 3 px: []
+measured 2834

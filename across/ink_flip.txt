@@ -1,0 +1,48 @@
+all                        dark   n 75 | front foot-back top +0.56 | back foot-front top +0.45 | arrow +0.11 p 0.355 | page top-own foot +0.67
+A plants                   dark   n 44 | front foot-back top +0.59 | back foot-front top +0.52 | arrow +0.07 p 0.639 | page top-own foot +0.83
+bathing                    dark   n 9 | front foot-back top -0.09 | back foot-front top +0.06 | arrow -0.15 p 0.840 | page top-own foot +0.11
+stars                      dark   n 12 | front foot-back top +0.87 | back foot-front top +0.53 | arrow +0.34 p 0.006 | page top-own foot +0.75
+back to next leaf today    dark   n 49 | front foot-back top -0.03 | back foot-front top +0.17 | arrow -0.20 p 0.168 | page top-own foot +0.59
+all                        width  n 75 | front foot-back top +0.34 | back foot-front top +0.29 | arrow +0.05 p 0.656 | page top-own foot +0.59
+A plants                   width  n 44 | front foot-back top +0.20 | back foot-front top +0.24 | arrow -0.04 p 0.807 | page top-own foot +0.71
+bathing                    width  n 9 | front foot-back top +0.25 | back foot-front top +0.33 | arrow -0.07 p 0.841 | page top-own foot +0.14
+stars                      width  n 12 | front foot-back top +0.84 | back foot-front top +0.39 | arrow +0.45 p 0.008 | page top-own foot +0.73
+back to next leaf today    width  n 49 | front foot-back top +0.10 | back foot-front top +0.11 | arrow -0.01 p 0.950 | page top-own foot +0.55
+
+star section, robustness
+leaves ['f58', 'f103', 'f104', 'f105', 'f106', 'f107', 'f108', 'f111', 'f112', 'f113', 'f114', 'f115']
+last section only          dark   n 11 | front foot-back top +0.77 | back foot-front top +0.10 | arrow +0.67 p 0.004 | page top-own foot +0.57
+without 104 and 115        dark   n 10 | front foot-back top +0.88 | back foot-front top +0.64 | arrow +0.25 p 0.050 | page top-own foot +0.91
+without 103 and 116        dark   n 11 | front foot-back top +0.88 | back foot-front top +0.56 | arrow +0.32 p 0.020 | page top-own foot +0.76
+without 103 105 108        dark   n 9 | front foot-back top +0.86 | back foot-front top +0.54 | arrow +0.32 p 0.036 | page top-own foot +0.69
+  minus f58                dark   n 11 | front foot-back top +0.77 | back foot-front top +0.10 | arrow +0.67 p 0.004 | page top-own foot +0.57
+  minus f103               dark   n 11 | front foot-back top +0.88 | back foot-front top +0.56 | arrow +0.32 p 0.019 | page top-own foot +0.76
+  minus f104               dark   n 11 | front foot-back top +0.88 | back foot-front top +0.52 | arrow +0.36 p 0.008 | page top-own foot +0.76
+  minus f105               dark   n 11 | front foot-back top +0.86 | back foot-front top +0.52 | arrow +0.33 p 0.005 | page top-own foot +0.70
+  minus f106               dark   n 11 | front foot-back top +0.87 | back foot-front top +0.55 | arrow +0.32 p 0.011 | page top-own foot +0.76
+  minus f107               dark   n 11 | front foot-back top +0.87 | back foot-front top +0.56 | arrow +0.32 p 0.016 | page top-own foot +0.76
+  minus f108               dark   n 11 | front foot-back top +0.88 | back foot-front top +0.53 | arrow +0.35 p 0.007 | page top-own foot +0.75
+  minus f111               dark   n 11 | front foot-back top +0.88 | back foot-front top +0.54 | arrow +0.34 p 0.009 | page top-own foot +0.75
+  minus f112               dark   n 11 | front foot-back top +0.88 | back foot-front top +0.52 | arrow +0.37 p 0.005 | page top-own foot +0.76
+  minus f113               dark   n 11 | front foot-back top +0.88 | back foot-front top +0.61 | arrow +0.27 p 0.052 | page top-own foot +0.77
+  minus f114               dark   n 11 | front foot-back top +0.90 | back foot-front top +0.53 | arrow +0.37 p 0.001 | page top-own foot +0.76
+  minus f115               dark   n 11 | front foot-back top +0.87 | back foot-front top +0.67 | arrow +0.21 p 0.047 | page top-own foot +0.90
+last section only          width  n 11 | front foot-back top +0.60 | back foot-front top -0.15 | arrow +0.76 p 0.041 | page top-own foot +0.50
+without 104 and 115        width  n 10 | front foot-back top +0.83 | back foot-front top +0.40 | arrow +0.43 p 0.064 | page top-own foot +0.79
+without 103 and 116        width  n 11 | front foot-back top +0.84 | back foot-front top +0.48 | arrow +0.36 p 0.015 | page top-own foot +0.75
+without 103 105 108        width  n 9 | front foot-back top +0.84 | back foot-front top +0.46 | arrow +0.39 p 0.008 | page top-own foot +0.74
+  minus f58                width  n 11 | front foot-back top +0.60 | back foot-front top -0.15 | arrow +0.76 p 0.039 | page top-own foot +0.50
+  minus f103               width  n 11 | front foot-back top +0.84 | back foot-front top +0.48 | arrow +0.36 p 0.016 | page top-own foot +0.75
+  minus f104               width  n 11 | front foot-back top +0.83 | back foot-front top +0.35 | arrow +0.48 p 0.015 | page top-own foot +0.71
+  minus f105               width  n 11 | front foot-back top +0.85 | back foot-front top +0.36 | arrow +0.49 p 0.004 | page top-own foot +0.65
+  minus f106               width  n 11 | front foot-back top +0.85 | back foot-front top +0.41 | arrow +0.43 p 0.008 | page top-own foot +0.73
+  minus f107               width  n 11 | front foot-back top +0.87 | back foot-front top +0.46 | arrow +0.40 p 0.026 | page top-own foot +0.73
+  minus f108               width  n 11 | front foot-back top +0.85 | back foot-front top +0.39 | arrow +0.46 p 0.006 | page top-own foot +0.76
+  minus f111               width  n 11 | front foot-back top +0.84 | back foot-front top +0.39 | arrow +0.45 p 0.010 | page top-own foot +0.73
+  minus f112               width  n 11 | front foot-back top +0.89 | back foot-front top +0.42 | arrow +0.47 p 0.036 | page top-own foot +0.76
+  minus f113               width  n 11 | front foot-back top +0.85 | back foot-front top +0.45 | arrow +0.40 p 0.017 | page top-own foot +0.74
+  minus f114               width  n 11 | front foot-back top +0.87 | back foot-front top +0.39 | arrow +0.48 p 0.008 | page top-own foot +0.73
+  minus f115               width  n 11 | front foot-back top +0.84 | back foot-front top +0.44 | arrow +0.40 p 0.070 | page top-own foot +0.81
+same patch of skin: foot-foot +0.87 top-top +0.54; carry on +0.87; wrong way +0.53
+inner face a-back to b-front n 6 foot to top +0.88 reverse -0.17
+outer face b-back to a-front n 5 foot to top +0.34 reverse +0.10

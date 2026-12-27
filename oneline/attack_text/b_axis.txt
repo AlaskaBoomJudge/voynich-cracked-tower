@@ -1,0 +1,30 @@
+===== ZL
+1A-plants   n 23 leaf r on A-B line made without this group +0.58 (author's line +0.79); own first direction +0.91; random axis median +0.28, as good 0.071; difference of two sheets elsewhere +0.57, as good 0.488; two sheets of the SAME style elsewhere +0.57, as good 0.354
+            cos(own first direction, A-B line) 0.23, random mix of own spread 0.09 (95% 0.22); part of the leaf-shared spread that lies on the line 0.03 (author's line 0.05); first direction holds 0.21 of own spread
+2B-bathing  n  5 leaf r on A-B line made without this group +0.88 (author's line +0.86); own first direction +0.34; random axis median +0.20, as good 0.048; difference of two sheets elsewhere +0.75, as good 0.238; two sheets of the SAME style elsewhere +0.54, as good 0.185
+            cos(own first direction, A-B line) 0.34, random mix of own spread 0.19 (95% 0.32); part of the leaf-shared spread that lies on the line 0.15 (author's line 0.15); first direction holds 0.40 of own spread
+2B-plants   n  5 leaf r on A-B line made without this group -0.08 (author's line -0.03); own first direction +0.95; random axis median +0.32, as good 0.723; difference of two sheets elsewhere +0.60, as good 0.878; two sheets of the SAME style elsewhere +0.71, as good 0.929
+            cos(own first direction, A-B line) 0.11, random mix of own spread 0.07 (95% 0.14); part of the leaf-shared spread that lies on the line -0.00 (author's line -0.00); first direction holds 0.48 of own spread
+3B-stars    n  6 leaf r on A-B line made without this group +0.79 (author's line +0.88); own first direction +0.97; random axis median +0.41, as good 0.150; difference of two sheets elsewhere +0.60, as good 0.274; two sheets of the SAME style elsewhere +0.52, as good 0.301
+            cos(own first direction, A-B line) 0.37, random mix of own spread 0.25 (95% 0.45); part of the leaf-shared spread that lies on the line 0.14 (author's line 0.25); first direction holds 0.53 of own spread
+pooled leaf r: author's line 0.77, line made without the group 0.61
+   random axes: median 0.29, 95% 0.57, as good as the line 0.0285
+cos between own first directions: 1A-plants/2B-bathing 0.21 1A-plants/2B-plants 0.46 1A-plants/3B-stars 0.17 2B-bathing/2B-plants 0.29 2B-bathing/3B-stars 0.00 2B-plants/3B-stars 0.12
+A plants, line made of plants only, split in halves: leaf r 0.86
+A plants all: leaf r +0.58 n 23 p 0.0018; partner leaf swapped inside the quire +0.38, p 0.096
+A plants quires A-F: leaf r +0.57 n 18 p 0.0095; partner leaf swapped inside the quire +0.29, p 0.095
+===== IT
+1A-plants   n 23 leaf r on A-B line made without this group +0.62 (author's line +0.80); own first direction +0.91; random axis median +0.30, as good 0.052; difference of two sheets elsewhere +0.58, as good 0.421; two sheets of the SAME style elsewhere +0.55, as good 0.237
+            cos(own first direction, A-B line) 0.26, random mix of own spread 0.10 (95% 0.23); part of the leaf-shared spread that lies on the line 0.03 (author's line 0.04); first direction holds 0.21 of own spread
+2B-bathing  n  5 leaf r on A-B line made without this group +0.92 (author's line +0.92); own first direction +0.23; random axis median +0.25, as good 0.029; difference of two sheets elsewhere +0.71, as good 0.172; two sheets of the SAME style elsewhere +0.58, as good 0.135
+            cos(own first direction, A-B line) 0.32, random mix of own spread 0.18 (95% 0.33); part of the leaf-shared spread that lies on the line 0.14 (author's line 0.15); first direction holds 0.38 of own spread
+2B-plants   n  5 leaf r on A-B line made without this group -0.04 (author's line +0.02); own first direction +0.90; random axis median +0.37, as good 0.738; difference of two sheets elsewhere +0.63, as good 0.844; two sheets of the SAME style elsewhere +0.72, as good 0.934
+            cos(own first direction, A-B line) 0.14, random mix of own spread 0.09 (95% 0.15); part of the leaf-shared spread that lies on the line -0.00 (author's line 0.00); first direction holds 0.45 of own spread
+3B-stars    n  6 leaf r on A-B line made without this group +0.82 (author's line +0.89); own first direction +0.96; random axis median +0.43, as good 0.122; difference of two sheets elsewhere +0.58, as good 0.235; two sheets of the SAME style elsewhere +0.50, as good 0.243
+            cos(own first direction, A-B line) 0.36, random mix of own spread 0.24 (95% 0.44); part of the leaf-shared spread that lies on the line 0.14 (author's line 0.25); first direction holds 0.53 of own spread
+pooled leaf r: author's line 0.77, line made without the group 0.62
+   random axes: median 0.29, 95% 0.58, as good as the line 0.0240
+cos between own first directions: 1A-plants/2B-bathing 0.18 1A-plants/2B-plants 0.47 1A-plants/3B-stars 0.16 2B-bathing/2B-plants 0.24 2B-bathing/3B-stars 0.02 2B-plants/3B-stars 0.14
+A plants, line made of plants only, split in halves: leaf r 0.85
+A plants all: leaf r +0.62 n 23 p 0.0000; partner leaf swapped inside the quire +0.43, p 0.076
+A plants quires A-F: leaf r +0.59 n 18 p 0.0063; partner leaf swapped inside the quire +0.30, p 0.060

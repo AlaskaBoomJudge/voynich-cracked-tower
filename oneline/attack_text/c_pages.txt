@@ -1,0 +1,72 @@
+===== ZL
+A plants to bathing
+   all A plants    n 23 page order r +0.72 p 0.001; ranks +0.58 p 0.005; text length r +0.59 p 0.003; page order with length held +0.67 p 0.000
+   without G,O,Q   n 18 page order r +0.21 p 0.406; ranks +0.15 p 0.558; text length r +0.38 p 0.131; page order with length held +0.27 p 0.294
+   without O,Q     n 21 page order r +0.52 p 0.013; ranks +0.45 p 0.043; text length r +0.38 p 0.087; page order with length held +0.54 p 0.012
+   quires A-D      n 14 page order r -0.05 p 0.873; ranks -0.10 p 0.739; text length r +0.48 p 0.079; page order with length held +0.09 p 0.767
+A plants to B plants
+   all A plants    n 23 page order r +0.66 p 0.001; ranks +0.41 p 0.056; text length r +0.57 p 0.005; page order with length held +0.60 p 0.002
+   without G,O,Q   n 18 page order r +0.05 p 0.842; ranks -0.06 p 0.810; text length r +0.46 p 0.054; page order with length held +0.11 p 0.681
+   without O,Q     n 21 page order r +0.39 p 0.071; ranks +0.23 p 0.317; text length r +0.37 p 0.102; page order with length held +0.40 p 0.076
+   quires A-D      n 14 page order r -0.19 p 0.514; ranks -0.32 p 0.266; text length r +0.51 p 0.053; page order with length held -0.07 p 0.816
+early quires A-F to B plants
+   all A plants    n 23 page order r +0.66 p 0.001; ranks +0.41 p 0.047; text length r +0.59 p 0.004; page order with length held +0.59 p 0.004
+   without G,O,Q   n 18 page order r -0.02 p 0.948; ranks -0.07 p 0.773; text length r +0.49 p 0.034; page order with length held +0.04 p 0.880
+   without O,Q     n 21 page order r +0.36 p 0.106; ranks +0.24 p 0.302; text length r +0.40 p 0.075; page order with length held +0.38 p 0.102
+   quires A-D      n 14 page order r -0.19 p 0.514; ranks -0.28 p 0.322; text length r +0.52 p 0.049; page order with length held -0.07 p 0.811
+A plants to stars
+   all A plants    n 23 page order r +0.65 p 0.001; ranks +0.50 p 0.016; text length r +0.57 p 0.005; page order with length held +0.58 p 0.005
+   without G,O,Q   n 18 page order r +0.12 p 0.635; ranks +0.09 p 0.727; text length r +0.34 p 0.170; page order with length held +0.17 p 0.526
+   without O,Q     n 21 page order r +0.41 p 0.066; ranks +0.35 p 0.117; text length r +0.37 p 0.101; page order with length held +0.42 p 0.067
+   quires A-D      n 14 page order r -0.11 p 0.701; ranks -0.16 p 0.585; text length r +0.44 p 0.117; page order with length held -0.00 p 0.999
+A plants to bathing, equal text (350 pairs)
+   all A plants    n 23 page order r +0.71 p 0.001; ranks +0.58 p 0.004; text length r +0.56 p 0.006; page order with length held +0.66 p 0.001
+   without G,O,Q   n 18 page order r +0.23 p 0.360; ranks +0.15 p 0.555; text length r +0.31 p 0.210; page order with length held +0.28 p 0.289
+   without O,Q     n 21 page order r +0.53 p 0.011; ranks +0.45 p 0.040; text length r +0.34 p 0.134; page order with length held +0.55 p 0.012
+   quires A-D      n 14 page order r -0.03 p 0.914; ranks -0.09 p 0.760; text length r +0.45 p 0.102; page order with length held +0.10 p 0.747
+quire averages {'A': np.float64(-0.01), 'B': np.float64(-0.06), 'C': np.float64(-0.01), 'D': np.float64(-0.03), 'E': np.float64(-0.01), 'F': np.float64(0.02), 'G': np.float64(0.09), 'O': np.float64(0.3), 'Q': np.float64(0.11)}
+   without G,O,Q: part of spread that is between quires 0.23 chance 0.29
+   chance to see a true r of 0.3 at p .05 with 18 sheets: 0.23;   chance to see a true r of 0.5 at p .05 with 18 sheets: 0.60;   chance to see a true r of 0.6 at p .05 with 18 sheets: 0.79;
+   2B-plants page order r -0.74 p 0.144
+   3B-stars page order r +nan p 0.000
+   2B-bathing page order r +nan p 0.000
+jars against A plants of the late quires G,O,Q:  [0.34 0.38 0.26] [0.04 0.17 0.07 0.3  0.11] ; same sheets on the plants-only line [0.47 0.44 0.29]
+cos: early plants>jars with A>bathing 0.49, with A plants>B plants 0.49, with early plants>late plants 0.73; early>late plants with A>B plants 0.34; A plants>B plants with A plants>bathing 0.86
+biggest pairs, A plants>bathing: ed+0.28 Co-0.21 dy+0.16 od-0.12 So-0.11 Cy-0.11 ke+0.11 qo+0.10 lk+0.10 ka+0.10 or-0.10 Se+0.10 
+              early plants>jars:    eo+0.16 ke+0.13 Cy-0.12 ee+0.10 tC-0.09 Co-0.09 Ca-0.08 ok+0.07 ey+0.07 kC-0.07 Ke+0.07 So-0.06
+===== IT
+A plants to bathing
+   all A plants    n 23 page order r +0.69 p 0.001; ranks +0.51 p 0.014; text length r +0.60 p 0.003; page order with length held +0.63 p 0.002
+   without G,O,Q   n 18 page order r +0.10 p 0.685; ranks +0.04 p 0.894; text length r +0.40 p 0.102; page order with length held +0.16 p 0.549
+   without O,Q     n 21 page order r +0.45 p 0.039; ranks +0.36 p 0.113; text length r +0.39 p 0.074; page order with length held +0.47 p 0.034
+   quires A-D      n 14 page order r -0.09 p 0.748; ranks -0.16 p 0.598; text length r +0.46 p 0.094; page order with length held +0.04 p 0.905
+A plants to B plants
+   all A plants    n 23 page order r +0.65 p 0.001; ranks +0.40 p 0.062; text length r +0.59 p 0.003; page order with length held +0.58 p 0.003
+   without G,O,Q   n 18 page order r -0.01 p 0.979; ranks -0.09 p 0.732; text length r +0.49 p 0.035; page order with length held +0.05 p 0.857
+   without O,Q     n 21 page order r +0.36 p 0.112; ranks +0.21 p 0.365; text length r +0.39 p 0.087; page order with length held +0.37 p 0.106
+   quires A-D      n 14 page order r -0.19 p 0.505; ranks -0.31 p 0.291; text length r +0.52 p 0.045; page order with length held -0.06 p 0.837
+early quires A-F to B plants
+   all A plants    n 23 page order r +0.65 p 0.002; ranks +0.37 p 0.076; text length r +0.60 p 0.002; page order with length held +0.57 p 0.005
+   without G,O,Q   n 18 page order r -0.07 p 0.783; ranks -0.16 p 0.509; text length r +0.51 p 0.030; page order with length held -0.02 p 0.921
+   without O,Q     n 21 page order r +0.33 p 0.135; ranks +0.18 p 0.428; text length r +0.41 p 0.066; page order with length held +0.34 p 0.134
+   quires A-D      n 14 page order r -0.19 p 0.509; ranks -0.30 p 0.299; text length r +0.53 p 0.044; page order with length held -0.06 p 0.856
+A plants to stars
+   all A plants    n 23 page order r +0.61 p 0.002; ranks +0.45 p 0.034; text length r +0.58 p 0.004; page order with length held +0.53 p 0.007
+   without G,O,Q   n 18 page order r +0.05 p 0.855; ranks +0.04 p 0.896; text length r +0.36 p 0.140; page order with length held +0.09 p 0.742
+   without O,Q     n 21 page order r +0.34 p 0.140; ranks +0.28 p 0.222; text length r +0.38 p 0.084; page order with length held +0.35 p 0.135
+   quires A-D      n 14 page order r -0.15 p 0.592; ranks -0.15 p 0.611; text length r +0.45 p 0.109; page order with length held -0.04 p 0.899
+A plants to bathing, equal text (350 pairs)
+   all A plants    n 23 page order r +0.71 p 0.000; ranks +0.55 p 0.009; text length r +0.60 p 0.003; page order with length held +0.66 p 0.001
+   without G,O,Q   n 18 page order r +0.15 p 0.544; ranks +0.14 p 0.573; text length r +0.39 p 0.112; page order with length held +0.21 p 0.426
+   without O,Q     n 21 page order r +0.48 p 0.026; ranks +0.41 p 0.065; text length r +0.39 p 0.085; page order with length held +0.50 p 0.023
+   quires A-D      n 14 page order r -0.08 p 0.773; ranks -0.10 p 0.729; text length r +0.47 p 0.084; page order with length held +0.05 p 0.862
+quire averages {'A': np.float64(-0.0), 'B': np.float64(-0.06), 'C': np.float64(-0.0), 'D': np.float64(-0.04), 'E': np.float64(-0.01), 'F': np.float64(0.01), 'G': np.float64(0.09), 'O': np.float64(0.31), 'Q': np.float64(0.11)}
+   without G,O,Q: part of spread that is between quires 0.20 chance 0.3
+   chance to see a true r of 0.3 at p .05 with 18 sheets: 0.23;   chance to see a true r of 0.5 at p .05 with 18 sheets: 0.60;   chance to see a true r of 0.6 at p .05 with 18 sheets: 0.78;
+   2B-plants page order r -0.79 p 0.120
+   3B-stars page order r +nan p 0.000
+   2B-bathing page order r +nan p 0.000
+jars against A plants of the late quires G,O,Q:  [0.34 0.39 0.28] [0.04 0.15 0.06 0.31 0.11] ; same sheets on the plants-only line [0.46 0.43 0.32]
+cos: early plants>jars with A>bathing 0.49, with A plants>B plants 0.48, with early plants>late plants 0.74; early>late plants with A>B plants 0.32; A plants>B plants with A plants>bathing 0.86
+biggest pairs, A plants>bathing: ed+0.28 Co-0.21 dy+0.16 od-0.12 So-0.11 ke+0.11 Cy-0.11 qo+0.10 or-0.10 lk+0.10 Se+0.10 ka+0.10 
+              early plants>jars:    eo+0.16 ke+0.14 Cy-0.12 tC-0.10 ee+0.10 Ca-0.09 Co-0.09 Ke+0.07 ok+0.07 ey+0.07 kC-0.06 So-0.06

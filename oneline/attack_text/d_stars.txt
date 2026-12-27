@@ -1,0 +1,60 @@
+===== ZL
+  1A-plants > 2B-plants            r +0.74 p 0.100  p with 16 axis choices 0.244
+  1A-plants > 2B-bathing           r +0.91 p 0.025  p with 16 axis choices 0.061
+  1A-plants > all B but stars      r +0.87 p 0.031  p with 16 axis choices 0.097
+  1A-jars > 2B-plants              r +0.65 p 0.178  p with 16 axis choices 0.369
+  1A-jars > 2B-bathing             r +0.95 p 0.003  p with 16 axis choices 0.028
+  1A-jars > all B but stars        r +0.92 p 0.003  p with 16 axis choices 0.047
+  all A > 2B-plants                r +0.68 p 0.131  p with 16 axis choices 0.325
+  all A > 2B-bathing               r +0.91 p 0.019  p with 16 axis choices 0.061
+  all A > all B but stars          r +0.87 p 0.036  p with 16 axis choices 0.106
+  1A-plants > 1A-jars              r +0.73 p 0.092  p with 16 axis choices 0.247
+  2B-plants > 2B-bathing           r +0.97 p 0.006  p with 16 axis choices 0.014
+  toward 1A-plants                 r -0.76 p 0.083  p with 16 axis choices 0.219
+  toward 1A-jars                   r -0.70 p 0.136  p with 16 axis choices 0.303
+  toward 2B-plants                 r -0.73 p 0.108  p with 16 axis choices 0.247
+  toward 2B-bathing                r +0.96 p 0.006  p with 16 axis choices 0.017
+  blind line of the other sheets   r +0.86 p 0.033  p with 16 axis choices 0.106
+   A-to-B choices only (9): p 0.044 for the author's axis
+  star sheets' own first direction against lineup |r| 0.99, holds 0.53 of their spread
+  ANY axis against the lineup, chance of r as high as 0.91: random axis 0.108 (median r 0.63); two sheets of the same style 0.218 (median 0.68)
+  order found from spelling, spread with random directions: median r 0.79, as high as 0.91 in 0.290
+  values [0.62 0.65 0.64 0.77 0.95 0.9 ]
+  without 105/114..., each sheet dropped: r +0.91 +0.89 +0.95 +0.91 +0.94 +0.89
+== (e) labels 2 and 3
+  B sheets: label 2 [0.58 0.61 0.67 0.68 0.72 0.75 0.89 1.02 1.02 1.02 1.05] 
+            label 3 [0.62 0.63 0.64 0.65 0.76 0.9  0.95]
+  difference of means -0.08 p 0.308; range that chance cannot rule out about +-0.16; label 3 inside label 2 range 7 of 7
+  naming label 2 or 3 from place on the line only: 10 of 18 right; labels shuffled 8.9, p 0.663
+  naming label 2 or 3 from everything BUT the line: 15 of 18 right; labels shuffled 8.8, p 0.012
+  same pictures (plants): [([26, 31], np.str_('2'), np.float64(0.75)), ([33, 40], np.str_('2'), np.float64(0.68)), ([34, 39], np.str_('2'), np.float64(0.67)), ([43, 46], np.str_('2'), np.float64(0.72)), ([50, 55], np.str_('2'), np.float64(0.61)), ([94, 95], np.str_('3'), np.float64(0.63))]
+===== IT
+  1A-plants > 2B-plants            r +0.76 p 0.086  p with 16 axis choices 0.206
+  1A-plants > 2B-bathing           r +0.92 p 0.014  p with 16 axis choices 0.056
+  1A-plants > all B but stars      r +0.89 p 0.031  p with 16 axis choices 0.067
+  1A-jars > 2B-plants              r +0.77 p 0.081  p with 16 axis choices 0.194
+  1A-jars > 2B-bathing             r +0.96 p 0.003  p with 16 axis choices 0.019
+  1A-jars > all B but stars        r +0.95 p 0.003  p with 16 axis choices 0.028
+  all A > 2B-plants                r +0.72 p 0.114  p with 16 axis choices 0.269
+  all A > 2B-bathing               r +0.92 p 0.017  p with 16 axis choices 0.053
+  all A > all B but stars          r +0.89 p 0.031  p with 16 axis choices 0.067
+  1A-plants > 1A-jars              r +0.70 p 0.117  p with 16 axis choices 0.289
+  2B-plants > 2B-bathing           r +0.97 p 0.006  p with 16 axis choices 0.014
+  toward 1A-plants                 r -0.79 p 0.069  p with 16 axis choices 0.172
+  toward 1A-jars                   r -0.76 p 0.083  p with 16 axis choices 0.208
+  toward 2B-plants                 r -0.74 p 0.094  p with 16 axis choices 0.214
+  toward 2B-bathing                r +0.96 p 0.003  p with 16 axis choices 0.019
+  blind line of the other sheets   r +0.87 p 0.025  p with 16 axis choices 0.081
+   A-to-B choices only (9): p 0.050 for the author's axis
+  star sheets' own first direction against lineup |r| 0.99, holds 0.53 of their spread
+  ANY axis against the lineup, chance of r as high as 0.92: random axis 0.083 (median r 0.61); two sheets of the same style 0.207 (median 0.67)
+  order found from spelling, spread with random directions: median r 0.79, as high as 0.92 in 0.248
+  values [0.62 0.65 0.64 0.78 0.94 0.91]
+  without 105/114..., each sheet dropped: r +0.92 +0.91 +0.96 +0.92 +0.95 +0.90
+== (e) labels 2 and 3
+  B sheets: label 2 [0.58 0.61 0.66 0.67 0.7  0.77 0.89 1.02 1.02 1.02 1.05] 
+            label 3 [0.61 0.63 0.64 0.65 0.77 0.91 0.94]
+  difference of means -0.08 p 0.338; range that chance cannot rule out about +-0.16; label 3 inside label 2 range 7 of 7
+  naming label 2 or 3 from place on the line only: 10 of 18 right; labels shuffled 8.8, p 0.661
+  naming label 2 or 3 from everything BUT the line: 13 of 18 right; labels shuffled 9.0, p 0.078
+  same pictures (plants): [([26, 31], np.str_('2'), np.float64(0.77)), ([33, 40], np.str_('2'), np.float64(0.67)), ([34, 39], np.str_('2'), np.float64(0.66)), ([43, 46], np.str_('2'), np.float64(0.7)), ([50, 55], np.str_('2'), np.float64(0.61)), ([94, 95], np.str_('3'), np.float64(0.63))]

@@ -1,0 +1,32 @@
+side   entries  words above/below the middle entry   difference   entry orders shuffled: median difference, share this even
+f103r   19   287/217    70   median   26  share 0.948 
+f103v   14   248/206    42   median   28  share 0.718 
+f104r   13   211/187    24   median   26  share 0.475 
+f104v   13   225/201    24   median   27  share 0.452 
+f105r   10   235/144    91   median   41  share 0.915 
+f105v   10   209/190    19   median   39  share 0.302 
+f106r   15   196/216    20   median   36  share 0.299 
+  lengths f106v [45, 40, 17, 39, 25, 19, 17, 38, 17, 34, 19, 28, 26, 21, 59]
+f106v   15   202/204     2   median   33  share 0.036 <- starless middle
+f106v   14   240/204    36   median   38  share 0.499 no gap
+f107r   15   211/244    33   median   26  share 0.614 
+f107v   15   228/194    34   median   30  share 0.568 
+f108r   16   279/215    64   median   28  share 0.915 
+f108v   16   320/261    59   median   33  share 0.791 
+f111r   17   295/279    16   median   30  share 0.289 
+f111v   19   280/273     7   median   37  share 0.107 
+f112r   12   218/183    35   median   19  share 0.835 
+f112v   13   223/169    54   median   24  share 0.888 
+  lengths f113r [29, 49, 22, 36, 30, 40, 20, 28, 20, 36, 40, 27, 17, 34, 28, 33, 40]
+f113r   17   254/255     1   median   24  share 0.040 <- starless middle
+f113r   16   274/255    19   median   25  share 0.400 no gap
+f113v   15   250/222    28   median   29  share 0.486 
+f114r   13   202/237    35   median   26  share 0.649 
+f114v   12   172/204    32   median   32  share 0.505 
+f115r   13   225/190    35   median   34  share 0.518 
+f115v   13   183/202    19   median   30  share 0.321 
+f116r   10   145/408   263   median  231  share 0.802 
+other sides within 2 words: [] of 21 | within 5%: 0 | mean share 0.59
+both gaps this even, entries shuffled: 0.001454
+f106v lines above 21 below 22 | taking the entry out matters: with it on top 240 / 204
+f113r lines above 24 below 25 | taking the entry out matters: with it on top 274 / 255

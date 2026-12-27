@@ -1,0 +1,16 @@
+claim's cache dark, stored boxes, 11           n 11 | carry on +0.77 wrong way +0.10 arrow +0.67 p leaf 0.005 sheet 0.031 | foot-foot +0.77 top-top +0.18 own page +0.32 +0.83 | gaps smaller 7/11 p 0.069
+claim's cache dark, stored boxes, 9            n  9 | carry on +0.73 wrong way +0.16 arrow +0.57 p leaf 0.031 sheet 0.125 | foot-foot +0.61 top-top +0.42 own page +0.76 +0.87 | gaps smaller 5/9 p 0.234
+claim's cache dark, corrected boxes, 11        n 11 | carry on +0.76 wrong way +0.19 arrow +0.57 p leaf 0.006 sheet 0.031 | foot-foot +0.76 top-top +0.24 own page +0.32 +0.82 | gaps smaller 7/11 p 0.067
+claim's cache dark, corrected boxes, 9         n  9 | carry on +0.75 wrong way +0.19 arrow +0.55 p leaf 0.031 sheet 0.125 | foot-foot +0.66 top-top +0.43 own page +0.75 +0.88 | gaps smaller 5/9 p 0.234
+claim's cache width, stored boxes, 11          n 11 | carry on +0.60 wrong way -0.15 arrow +0.76 p leaf 0.039 sheet 0.156 | foot-foot +0.33 top-top -0.17 own page +0.22 +0.79 | gaps smaller 8/11 p 0.023
+claim's cache width, stored boxes, 9           n  9 | carry on +0.52 wrong way -0.17 arrow +0.69 p leaf 0.133 sheet 0.188 | foot-foot +0.14 top-top -0.13 own page +0.46 +0.76 | gaps smaller 6/9 p 0.074
+claim's cache width, corrected boxes, 11       n 11 | carry on +0.60 wrong way -0.02 arrow +0.62 p leaf 0.042 sheet 0.156 | foot-foot +0.26 top-top -0.15 own page +0.20 +0.75 | gaps smaller 8/11 p 0.026
+claim's cache width, corrected boxes, 9        n  9 | carry on +0.52 wrong way -0.15 arrow +0.67 p leaf 0.168 sheet 0.250 | foot-foot +0.19 top-top -0.13 own page +0.44 +0.76 | gaps smaller 6/9 p 0.078
+
+is front foot > back top stronger than front foot > back foot (same skin, no direction needed)? flips by leaf
+  own 2014 11: +0.77 against +0.80, p 0.97
+  own 2014 9: +0.76 against +0.56, p 0.31
+  own 2004 11: +0.84 against +0.79, p 0.90
+  own 2004 9: +0.84 against +0.65, p 0.24
+  starink 11: +0.80 against +0.79, p 0.98
+  starink 9: +0.78 against +0.64, p 0.64

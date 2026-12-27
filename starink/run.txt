@@ -1,0 +1,95 @@
+starink/measure.csv: 23 pages, 323 stars; fresh 20 pages, 287 stars. One-sided p (more alike than chance).
+
+MAIN
+  star ~ first three words, 20 fresh pages                   r +0.226  null -0.001 sd 0.066  p 0.0005  n 287
+
+TEXT CONTROL
+  words 1-3 ~ words 4-6, every line                          r +0.318  null -0.001 sd 0.042  p 0.0001  n 941
+  pretend star = words 4-6 of nearest line ~ words 1-3       r +0.169  null -0.000 sd 0.067  p 0.0060  n 286
+  pretend star = last three words of nearest line ~ words 1-3 r +0.082  null -0.001 sd 0.075  p 0.1372  n 276
+  spread inside pages after trend: star 0.082, words 1-3 per line 0.062
+  star top half ~ star bottom half (noise check)             r +0.787  null -0.000 sd 0.096  p 0.0001  n 287
+    -> whole-star reliability about 0.88
+
+RIVAL 1: skin, light
+  star skin ~ word skin                                      r +0.533  null +0.001 sd 0.091  p 0.0001  n 287
+  star ink ~ own skin                                        r +0.154  null -0.000 sd 0.072  p 0.0138  n 287
+  star ~ first three, both skins out                         r +0.228  null -0.001 sd 0.068  p 0.0004  n 287
+  star ~ LAST three words, same lines                        r -0.076  null +0.000 sd 0.062  p 0.8907  n 287
+  star ~ last three, skins out                               r -0.105  null -0.000 sd 0.064  p 0.9491  n 287
+  star ~ words 4-6                                           r +0.003  null +0.000 sd 0.059  p 0.4824  n 287
+  star ~ first three given last three                        r +0.239  null -0.001 sd 0.066  p 0.0002  n 287
+  star ~ first three given last three and skins              r +0.255  null -0.001 sd 0.070  p 0.0004  n 287
+  star ~ words of the star above                             r +0.056  null -0.000 sd 0.071  p 0.2181  n 267
+  star ~ words of the star below                             r +0.004  null -0.000 sd 0.072  p 0.4854  n 267
+
+RIVAL 2: down the margin in one go
+  star ~ star above: r +0.022, stars shuffled inside the page -0.076 sd 0.065, p 0.0661
+  star ~ first three given the star above                    r +0.234  null -0.000 sd 0.069  p 0.0002  n 267
+  for scale, own words ~ words of star above +0.144; line ~ next line +0.342
+
+RIVAL 3: paint color
+  red centers only                                           r +0.211  null +0.001 sd 0.093  p 0.0107  n 143
+  pale centers only                                          r +0.185  null -0.002 sd 0.095  p 0.0242  n 144
+  red minus pale star ink, same page: +0.013
+  star ink with page-and-color mean out                      r +0.194  null -0.000 sd 0.068  p 0.0016  n 287
+
+POWER: planted link of known size, 300 trials each
+  true r 0.10: found 39%
+  true r 0.15: found 72%
+  true r 0.20: found 93%
+  true r 0.25: found 99%
+  true r 0.30: found 100%
+  true r 0.40: found 100%
+
+EXTRAS, not in the protocol
+  star ~ word 1 alone                                        r +0.279  null -0.001 sd 0.066  p 0.0001  n 287
+  star ~ word 2 alone                                        r +0.184  null -0.001 sd 0.065  p 0.0012  n 287
+  star ~ word 3 alone                                        r +0.074  null +0.000 sd 0.059  p 0.1073  n 287
+  star ~ word 4 alone                                        r +0.032  null -0.000 sd 0.059  p 0.2965  n 287
+  star ~ word 5 alone                                        r -0.048  null +0.000 sd 0.062  p 0.7766  n 287
+  star ~ word 6 alone                                        r +0.032  null +0.000 sd 0.064  p 0.3073  n 287
+  star ~ words 1-3 of the line -4 from its level             r +0.069  null -0.000 sd 0.068  p 0.1612  n 260
+  star ~ words 1-3 of the line -3 from its level             r +0.093  null -0.000 sd 0.063  p 0.0677  n 267
+  star ~ words 1-3 of the line -2 from its level             r +0.143  null +0.000 sd 0.065  p 0.0145  n 267
+  star ~ words 1-3 of the line -1 from its level             r +0.203  null -0.001 sd 0.068  p 0.0007  n 282
+  star ~ words 1-3 of the line +0 from its level             r +0.189  null -0.001 sd 0.064  p 0.0008  n 287
+  star ~ words 1-3 of the line +1 from its level             r +0.101  null +0.000 sd 0.064  p 0.0640  n 287
+  star ~ words 1-3 of the line +2 from its level             r +0.057  null +0.000 sd 0.060  p 0.1758  n 287
+  star ~ words 1-3 of the line +3 from its level             r +0.029  null +0.001 sd 0.060  p 0.3189  n 281
+  star ~ words 1-3 of the line +4 from its level             r +0.061  null +0.001 sd 0.059  p 0.1578  n 275
+  ranks inside each page                                     r +0.234  null -0.000 sd 0.060  p 0.0001  n 287
+
+PAGE BY PAGE (fresh, then the three known)
+  f103r r +0.44  words 1-3~4-6 +0.39  stars 19
+  f103v r -0.05  words 1-3~4-6 +0.14  stars 14
+  f104r r +0.20  words 1-3~4-6 +0.30  stars 13
+  f105v r +0.55  words 1-3~4-6 +0.14  stars 10
+  f106r r +0.24  words 1-3~4-6 +0.43  stars 15
+  f106v r +0.12  words 1-3~4-6 +0.58  stars 14
+  f107r r +0.62  words 1-3~4-6 +0.27  stars 15
+  f107v r +0.43  words 1-3~4-6 +0.52  stars 15
+  f108r r +0.41  words 1-3~4-6 +0.61  stars 16
+  f108v r +0.12  words 1-3~4-6 +0.40  stars 16
+  f111r r +0.19  words 1-3~4-6 +0.44  stars 17
+  f111v r -0.16  words 1-3~4-6 +0.41  stars 19
+  f112r r -0.25  words 1-3~4-6 +0.31  stars 12
+  f112v r -0.13  words 1-3~4-6 +0.38  stars 13
+  f113r r +0.49  words 1-3~4-6 +0.41  stars 16
+  f113v r +0.13  words 1-3~4-6 +0.48  stars 15
+  f114r r +0.43  words 1-3~4-6 +0.33  stars 13
+  f114v r +0.48  words 1-3~4-6 -0.29  stars 12
+  f115v r +0.27  words 1-3~4-6 +0.41  stars 13
+  f116r r +0.15  words 1-3~4-6 +0.12  stars 10
+  f104v r +0.70  words 1-3~4-6 +0.67  stars 13
+  f115r r +0.79  words 1-3~4-6 +0.85  stars 13
+  f105r r +0.46  words 1-3~4-6 +0.32  stars 10
+  fresh pages above zero 16/20, median +0.22
+  three known pages                                          r +0.726  null +0.002 sd 0.245  p 0.0006  n 36
+  fresh, resampling pages: 95% range +0.11 to +0.33
+  leave one page out: lowest r +0.201 (p 0.001, without f103r), highest p 0.001
+
+PAGE LEVEL, 23 pages
+  star ~ words +0.71; skins out +0.76
+  shuffle p 0.0000 (pages treated as separate)
+  mean darkness: stars 0.656, words 0.739

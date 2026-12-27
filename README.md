@@ -60,6 +60,14 @@ The house rules: practise a test on texts with a known answer before trying it o
 | A program that writes by human habits and looks back at its own words scores 72 of 100 (Kestrel 89, real pages 96) and is easy to spot. It had a bug, found afterward | attacked, corrected ([human](human/FINDINGS.md)) |
 | Kelley's angel language, dictated aloud in 1583, shares none of five Voynich habits | not attacked ([kelley](human/kelley/FINDINGS.md)) |
 | Pen angle does not follow the proposed order of the star sheets, but does find sheet partners | undecided: too few sheets to count against the order ([lineup](human/pen/LINEUP_FINDINGS.md)) |
+| **No folded sheet mixes styles A and B** (47 sheets with enough text). Sorted by spelling the sheets make two clumps with a thin bridge, not one smooth line ([map](oneline/page_map_sorted.png)). It does not show which came first | attacked, corrected ([oneline](oneline/FINDINGS.md)) |
+| No steady wheel of 100 to 200 words inside the pages, if it steers a quarter or more of a common spelling choice. Slower, weaker or very short wheels: cannot tell | attacked, holds with limits ([oneline](oneline/FINDINGS.md)) |
+| Star pages: each leaf seems to run from its front straight on to its own back (10 of 11 leaves). Which leaf or sheet came first: cannot tell | attacked, holds with limits ([across](across/FINDINGS.md)) |
+| The same words are written a little differently on A and B plant sheets. Not proof of two people: line spacing changes too | attacked, holds with limits ([twohands](twohands/FINDINGS.md)) |
+| The two leaves of a sheet share about a quarter more rare words, but shared spelling explains most of it. No sign of a sheet's own nouns | attacked, "not shown" stands ([sheetwords](sheetwords/FINDINGS.md)) |
+| Star ink follows the first word or two beside each star. Drawn with the text, or worn with it: cannot tell | attacked, corrected ([starink](starink/FINDINGS.md)) |
+| Two star-page paragraphs have no star, exactly halfway by stars, and the words split almost evenly too (202/204, 254/255). Found by the AI Astra; the missing pair was noted by Nick Pelling in 2021 | counts recounted, meaning open ([starcheck](starcheck/FINDINGS.md)) |
+| How surprising a page is to our tiny AI goes by folded sheet too. Not a separate proof, since both come from spelling | not attacked ([surprise](surprise_sorted/FINDINGS.md)) |
 | Voynich words fill most of the possible start and end combinations (87 to 94%), real books 43 to 62% | not attacked ([cube](cube/FINDINGS.md)) |
 | The Voynich has two to seven times more one-off words that look perfectly valid than the real books tried | not attacked ([benford](benford/FINDINGS.md)) |
 | Styles A and B pair up by wiring alone about as well as two books in one language | not attacked ([parts](parts/FINDINGS.md)) |
