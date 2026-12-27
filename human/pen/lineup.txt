@@ -1,0 +1,31 @@
+sheets in lineup order: [(105, 114), (104, 115), (106, 113), (107, 112), (108, 111), (103, 116)]
+leaves, ruler 1: [[36.5, 37.9], [41.9, 43.2], [46.7, 48.3], [38.3, 39.3], [43.6, 40.3], [29.7, 30.7]]
+leaves, ruler 2: [[36.6, 36.7], [42.2, 43.2], [46.8, 47.5], [36.9, 41.2], [42.7, 41.9], [33.1, 33.5]]
+pages, ruler 1: {'f105r': (34.7, 2.58), 'f105v': (38.4, 3.19), 'f114r': (37.0, 2.13), 'f114v': (38.7, 2.2), 'f104r': (41.5, 2.15), 'f104v': (42.2, 2.26), 'f115v': (43.2, 1.76), 'f106r': (44.4, 1.67), 'f106v': (49.0, 1.8), 'f113r': (51.2, 1.81), 'f113v': (45.4, 1.83), 'f107r': (39.5, 2.14), 'f107v': (37.0, 1.99), 'f112r': (29.6, 1.85), 'f112v': (49.1, 2.12), 'f108r': (41.5, 2.08), 'f108v': (45.8, 1.96), 'f111r': (40.6, 1.74), 'f111v': (39.9, 1.68), 'f103r': (27.5, 1.51), 'f103v': (31.9, 1.82), 'f116r': (30.7, 1.92)}
+MAIN ruler 1                         37.20   42.55   47.49   38.80   41.95   30.21 | lineup r -0.42 p 0.422 | steps 33.9 p 0.431 | today's stack r +0.53 p 0.283 | without 103/116 r +0.23 p 0.700
+SECOND ruler                         36.64   42.66   47.18   39.06   42.28   33.31 | lineup r -0.28 p 0.594 | steps 30.8 p 0.544 | today's stack r +0.49 p 0.339 | without 103/116 r +0.30 p 0.617
+ruler 1, every page                  37.20   42.55   47.49   38.80   41.95   30.21 | lineup r -0.42 p 0.422 | steps 33.9 p 0.431 | today's stack r +0.53 p 0.283 | without 103/116 r +0.23 p 0.700
+ruler 2, every page                  36.64   42.66   47.18   39.06   42.28   33.31 | lineup r -0.28 p 0.594 | steps 30.8 p 0.544 | today's stack r +0.49 p 0.339 | without 103/116 r +0.30 p 0.617
+ruler 1, clearer 1.4                 37.20   42.55   47.49   38.80   41.95   30.21 | lineup r -0.42 p 0.422 | steps 33.9 p 0.431 | today's stack r +0.53 p 0.283 | without 103/116 r +0.23 p 0.700
+ruler 1 fronts                       35.86   41.51   47.80   34.55   41.06   29.11 | lineup r -0.40 p 0.447 | steps 43.6 p 0.675 | today's stack r +0.42 p 0.411 | without 103/116 r +0.10 p 0.867
+ruler 1 backs                        38.54   42.73   47.18   43.04   42.84   31.91 | lineup r -0.38 p 0.503 | steps 23.9 p 0.117 | today's stack r +0.65 p 0.144 | without 103/116 r +0.46 p 0.400
+ruler 1, equal letters               37.39   42.91   47.38   39.00   42.61   29.47 | lineup r -0.43 p 0.414 | steps 35.1 p 0.411 | today's stack r +0.56 p 0.253 | without 103/116 r +0.27 p 0.667
+made-up page, same words             40.15   39.77   39.17   39.57   38.08   39.33 | lineup r -0.66 p 0.139 | steps 4.1 p 0.492 | today's stack r -0.59 p 0.206 | without 103/116 r -0.87 p 0.067
+other measures
+thick against thin                    0.91    0.68    0.57    0.70    0.62    0.58 | lineup r -0.73 p 0.081 | steps 0.6 p 0.250 | today's stack r -0.02 p 0.975 | without 103/116 r -0.68 p 0.183
+ink darkness                          0.57    0.57    0.50    0.50    0.55    0.54 | lineup r -0.38 p 0.428 | steps 0.1 p 0.125 | today's stack r -0.39 p 0.411 | without 103/116 r -0.52 p 0.333
+stroke width                          1.33    1.26    1.20    1.20    1.24    1.27 | lineup r -0.37 p 0.475 | steps 0.2 p 0.094 | today's stack r -0.52 p 0.311 | without 103/116 r -0.70 p 0.200
+writing height                       21.25   20.00   21.00   21.00   21.25   22.25 | lineup r +0.65 p 0.156 | steps 3.5 p 0.244 | today's stack r -0.17 p 0.867 | without 103/116 r +0.30 p 0.667
+letter slant                         87.44   88.19   88.32   87.42   86.71   86.77 | lineup r -0.68 p 0.161 | steps 2.6 p 0.094 | today's stack r -0.14 p 0.761 | without 103/116 r -0.54 p 0.400
+word width                            0.08    0.04    0.00    0.08    0.02    0.05 | lineup r -0.25 p 0.603 | steps 0.3 p 0.900 | today's stack r -0.26 p 0.586 | without 103/116 r -0.42 p 0.417
+photo sharpness                       0.32    0.32    0.32    0.32    0.31    0.32 | lineup r +0.32 p 0.517 | steps 0.0 p 0.614 | today's stack r -0.34 p 0.492 | without 103/116 r -0.02 p 0.967
+skin color                            0.20    0.22    0.20    0.21    0.20    0.25 | lineup r +0.62 p 0.181 | steps 0.1 p 0.286 | today's stack r -0.69 p 0.106 | without 103/116 r +0.02 p 0.983
+skin brightness                     189.99  185.56  190.97  191.06  191.13  179.55 | lineup r -0.40 p 0.431 | steps 21.6 p 0.228 | today's stack r +0.86 p 0.003 | without 103/116 r +0.52 p 0.417
+noise of one leaf 1.27 deg
+planted slide, share passing p<=.05 (with extra sheet wobble 0 / 1.5 / 3 deg)
+   0 deg end to end: 0.05 0.06 0.05
+   2 deg end to end: 0.30 0.11 0.07
+   4 deg end to end: 0.79 0.34 0.14
+   6 deg end to end: 0.98 0.58 0.22
+   8 deg end to end: 1.00 0.82 0.38
+  10 deg end to end: 1.00 0.93 0.54

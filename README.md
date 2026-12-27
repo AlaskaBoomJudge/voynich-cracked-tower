@@ -59,6 +59,7 @@ The house rules: practise a test on texts with a known answer before trying it o
 | Line starts, word flow and sign order do not slip from the top of a page to the bottom, as rules that take effort might | attacked, holds ([ease](human/ease/FINDINGS.md)) |
 | A program that writes by human habits and looks back at its own words scores 72 of 100 (Kestrel 89, real pages 96) and is easy to spot. It had a bug, found afterward | attacked, corrected ([human](human/FINDINGS.md)) |
 | Kelley's angel language, dictated aloud in 1583, shares none of five Voynich habits | not attacked ([kelley](human/kelley/FINDINGS.md)) |
+| Pen angle does not follow the proposed order of the star sheets, but does find sheet partners | undecided: too few sheets to count against the order ([lineup](human/pen/LINEUP_FINDINGS.md)) |
 | Voynich words fill most of the possible start and end combinations (87 to 94%), real books 43 to 62% | not attacked ([cube](cube/FINDINGS.md)) |
 | The Voynich has two to seven times more one-off words that look perfectly valid than the real books tried | not attacked ([benford](benford/FINDINGS.md)) |
 | Styles A and B pair up by wiring alone about as well as two books in one language | not attacked ([parts](parts/FINDINGS.md)) |

@@ -1,0 +1,23 @@
+1 independent halves: outer-first leaves (103-108) alone, partner leaves (111-116) alone
+  full      first 13/360 p 0.036 | partner 52/360 p 0.144
+  angle     first 234/360 p 0.650 | partner 75/360 p 0.208
+  no angle  first 9/360 p 0.025 | partner 74/360 p 0.206
+  do the two leaves of a sheet agree, per measure (r over 6 sheets): ang1 +0.95 ang2 +0.93 thick +0.54 width +0.13 dark +0.04 height +0.56 slant +0.41
+  lineup neighbours, distance only ACROSS (a leaf to the other kind of leaf of the next sheet)
+  full      24/360
+  angle     184/360
+  no angle  11/360
+2 ends or middle?
+  full      middle four given the ends 2/24 | this choice of ends 3/15
+  angle     middle four given the ends 13/24 | this choice of ends 9/15
+  no angle  middle four given the ends 1/24 | this choice of ends 1/15
+3 drop one measure
+   -ang1 1/360 p 0.003; -ang2 1/360 p 0.003; -thick 31/360 p 0.086; -width 12/360 p 0.033; -dark 17/360 p 0.047; -height 8/360 p 0.022; -slant 38/360 p 0.106;
+  drop one sheet
+   -105 4/60 p 0.067 (no angle 1/60 p 0.017); -104 21/60 p 0.350 (no angle 3/60 p 0.050); -106 2/60 p 0.033 (no angle 1/60 p 0.017); -107 3/60 p 0.050 (no angle 1/60 p 0.017); -108 4/60 p 0.067 (no angle 1/60 p 0.017); -103 7/60 p 0.117 (no angle 1/60 p 0.017);
+4 letters: the lineup came from the words, so does letter mix alone make it?
+  letter mix 3/360 p 0.008 | made-up page, same words, pen held still 54/360 p 0.150 | its thick-thin only 11/360 p 0.031
+  thick-thin with equal letters: full 5/360 p 0.014 no angle 1/360 p 0.003
+  letter mix taken out (slopes from other pages): full 118/360 p 0.328 no angle 52/360 p 0.144 | pairs p 0.0729 0.0022 
+5 pairs, second book check: angle pairing vs book closeness: correlation of angle distance with leaf-number distance, non-partner leaves 0.13
+6 same best-of-54 bar, false alarms: see corrected p in chain.txt. Page-level shake: drop one page at a time, full rank: 3 17 2 11 6 8 13 10 4 7 14 21 1 1 95 12 6 8 7 17 4 2

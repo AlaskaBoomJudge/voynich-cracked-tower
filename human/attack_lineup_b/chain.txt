@@ -1,0 +1,131 @@
+22 pages; missing: ['f115r', 'f116v'] ; other pages 143
+correlation of each measure (pages) with sharp, skin colour, brightness
+  ang1    +0.19 -0.48 +0.33
+  ang2    +0.11 -0.33 +0.22
+  thick   +0.01 -0.28 +0.24
+  width   -0.37 +0.22 -0.17
+  dark    -0.26 +0.00 -0.04
+  height  +0.03 -0.01 +0.06
+  slant   +0.25 -0.27 +0.14
+sheet means (z)
+  (105, 114) [-0.44 -0.68  1.45  0.78  0.6   0.06 -0.02]
+  (104, 115) [ 0.42  0.29 -0.04  0.09  0.53 -0.96  0.86]
+  (106, 113) [ 1.21  1.29 -0.7  -0.53 -0.69 -0.15  1.01]
+  (107, 112) [-0.18 -0.23  0.13 -0.53 -0.78 -0.15 -0.04]
+  (108, 111) [ 0.32  0.37 -0.41 -0.11  0.17  0.06 -0.87]
+  (103, 116) [-1.56 -1.3  -0.67  0.21 -0.    0.87 -0.8 ]
+
+CHAIN: rank among 360 (18 = .05); link = rank of 108/111~103/116 among 15 sheet pairs, 1 closest
+  L2 both   FULL (primary)                   lineup   7/360 p 0.019 | today 272/360 | link 11/15 | best 106-104-108-107-105-103
+  L2 both   angle only                       lineup 175/360 p 0.486 | today 303/360 | link 12/15 | best 106-104-108-107-105-103
+  L2 both   no angle                         lineup   1/360 p 0.003 | today 222/360 | link  1/15 | best 105-104-106-107-108-103
+  L2 both   no ink/width                     lineup  27/360 p 0.075 | today 292/360 | link 11/15 | best 106-104-108-107-105-103
+  L2 both   angle counted once               lineup   1/360 p 0.003 | today 257/360 | link  5/15 | best 105-104-106-107-108-103
+  L2 both   4 main axes, equal               lineup   6/360 p 0.017 | today 231/360 | link  8/15 | best 106-104-105-107-108-103
+  L2 both   FULL minus photo (star pages)    lineup  47/360 p 0.131 | today 319/360 | link  6/15 | best 105-103-108-107-104-106
+  L2 both   FULL minus photo (other pages)   lineup  22/360 p 0.061 | today 308/360 | link  7/15 | best 105-103-107-108-104-106
+  L2 both   angle minus photo (star pages)   lineup 181/360 p 0.503 | today 343/360 | link  9/15 | best 105-103-107-108-104-106
+  L2 fronts FULL (primary)                   lineup  58/360 p 0.161 | today 291/360 | link  7/15 | best 106-104-105-108-107-103
+  L2 fronts angle only                       lineup 292/360 p 0.811 | today 343/360 | link 11/15 | best 106-108-104-105-107-103
+  L2 fronts no angle                         lineup   5/360 p 0.014 | today 145/360 | link  1/15 | best 104-105-108-103-107-106
+  L2 fronts no ink/width                     lineup 118/360 p 0.328 | today 331/360 | link 10/15 | best 106-104-108-105-107-103
+  L2 fronts angle counted once               lineup  16/360 p 0.044 | today 244/360 | link  4/15 | best 104-105-108-103-107-106
+  L2 fronts 4 main axes, equal               lineup  39/360 p 0.108 | today 273/360 | link  8/15 | best 106-104-105-108-103-107
+  L2 fronts FULL minus photo (star pages)    lineup  88/360 p 0.244 | today 327/360 | link  3/15 | best 106-104-105-103-107-108
+  L2 fronts FULL minus photo (other pages)   lineup 111/360 p 0.308 | today 301/360 | link  7/15 | best 106-108-104-105-107-103
+  L2 fronts angle minus photo (star pages)   lineup 294/360 p 0.817 | today 352/360 | link  7/15 | best 106-104-108-105-107-103
+  L2 backs  FULL (primary)                   lineup   2/360 p 0.006 | today  95/360 | link  9/15 | best 106-107-108-104-105-103
+  L2 backs  angle only                       lineup  38/360 p 0.106 | today 134/360 | link 13/15 | best 106-107-108-104-105-103
+  L2 backs  no angle                         lineup   1/360 p 0.003 | today 109/360 | link  3/15 | best 105-104-106-107-108-103
+  L2 backs  no ink/width                     lineup   2/360 p 0.006 | today 156/360 | link  9/15 | best 106-108-107-104-105-103
+  L2 backs  angle counted once               lineup   1/360 p 0.003 | today  91/360 | link  7/15 | best 105-104-106-107-108-103
+  L2 backs  4 main axes, equal               lineup   5/360 p 0.014 | today 127/360 | link  6/15 | best 105-104-107-108-106-103
+  L2 backs  FULL minus photo (star pages)    lineup  10/360 p 0.028 | today 138/360 | link 10/15 | best 106-108-107-104-105-103
+  L2 backs  FULL minus photo (other pages)   lineup   1/360 p 0.003 | today 125/360 | link  8/15 | best 105-104-106-107-108-103
+  L2 backs  angle minus photo (star pages)   lineup  56/360 p 0.156 | today 120/360 | link 12/15 | best 106-107-108-104-105-103
+  L1 both   FULL (primary)                   lineup   4/360 p 0.011 | today 292/360 | link  6/15 | best 105-107-106-104-108-103
+  L1 both   angle only                       lineup 188/360 p 0.522 | today 304/360 | link 12/15 | best 106-104-108-107-105-103
+  L1 both   no angle                         lineup   1/360 p 0.003 | today 215/360 | link  1/15 | best 105-104-106-107-108-103
+  L1 both   no ink/width                     lineup  44/360 p 0.122 | today 328/360 | link  8/15 | best 106-104-108-107-105-103
+  L1 both   angle counted once               lineup   2/360 p 0.006 | today 279/360 | link  2/15 | best 105-107-106-104-108-103
+  L1 both   4 main axes, equal               lineup  11/360 p 0.031 | today 247/360 | link 10/15 | best 106-104-105-107-108-103
+  L1 both   FULL minus photo (star pages)    lineup  75/360 p 0.208 | today 308/360 | link 10/15 | best 105-103-108-107-104-106
+  L1 both   FULL minus photo (other pages)   lineup  50/360 p 0.139 | today 329/360 | link  8/15 | best 105-103-107-108-104-106
+  L1 both   angle minus photo (star pages)   lineup 184/360 p 0.511 | today 344/360 | link  9/15 | best 105-103-107-108-104-106
+  L1 fronts FULL (primary)                   lineup  35/360 p 0.097 | today 310/360 | link  6/15 | best 106-108-104-105-107-103
+  L1 fronts angle only                       lineup 292/360 p 0.811 | today 344/360 | link 11/15 | best 106-104-108-105-107-103
+  L1 fronts no angle                         lineup   4/360 p 0.011 | today 199/360 | link  1/15 | best 104-105-103-108-107-106
+  L1 fronts no ink/width                     lineup 114/360 p 0.317 | today 344/360 | link 10/15 | best 106-104-108-105-107-103
+  L1 fronts angle counted once               lineup   7/360 p 0.019 | today 283/360 | link  1/15 | best 105-104-108-103-107-106
+  L1 fronts 4 main axes, equal               lineup  31/360 p 0.086 | today 213/360 | link 11/15 | best 106-104-105-108-107-103
+  L1 fronts FULL minus photo (star pages)    lineup 109/360 p 0.303 | today 335/360 | link  3/15 | best 104-105-103-107-108-106
+  L1 fronts FULL minus photo (other pages)   lineup 156/360 p 0.433 | today 310/360 | link  7/15 | best 106-103-107-105-104-108
+  L1 fronts angle minus photo (star pages)   lineup 296/360 p 0.822 | today 352/360 | link  7/15 | best 106-104-108-105-107-103
+  L1 backs  FULL (primary)                   lineup   4/360 p 0.011 | today 131/360 | link  8/15 | best 106-107-108-104-105-103
+  L1 backs  angle only                       lineup  49/360 p 0.136 | today 141/360 | link 13/15 | best 106-107-108-104-105-103
+  L1 backs  no angle                         lineup   2/360 p 0.006 | today 124/360 | link  1/15 | best 105-104-107-106-108-103
+  L1 backs  no ink/width                     lineup   5/360 p 0.014 | today 224/360 | link  9/15 | best 106-108-107-104-105-103
+  L1 backs  angle counted once               lineup   2/360 p 0.006 | today 133/360 | link  7/15 | best 105-104-107-106-108-103
+  L1 backs  4 main axes, equal               lineup   5/360 p 0.014 | today 149/360 | link  7/15 | best 105-104-107-108-106-103
+  L1 backs  FULL minus photo (star pages)    lineup  13/360 p 0.036 | today 126/360 | link  9/15 | best 106-108-107-104-105-103
+  L1 backs  FULL minus photo (other pages)   lineup   9/360 p 0.025 | today 162/360 | link  6/15 | best 105-103-108-104-107-106
+  L1 backs  angle minus photo (star pages)   lineup  66/360 p 0.183 | today 124/360 | link 12/15 | best 106-107-108-104-105-103
+tries 54: lineup best p 0.003, corrected (all relabellings, same best-of) 0.058; today's best p 0.253, corrected 0.811
+single measures and confounds, lineup / today / link
+  ang1         155/360 281/360 link 13/15
+  ang2         214/360 306/360 link 13/15
+  thick         90/360 328/360 link 3/15
+  width         34/360  92/360 link 4/15
+  dark          45/360  92/360 link 3/15
+  height        88/360 200/360 link 10/15
+  slant         34/360 256/360 link 2/15
+  sharp        221/360 140/360 link 15/15
+  rb           103/360  16/360 link 13/15
+  br            82/360   1/360 link 15/15
+  photo all 3   99/360   7/360 link 15/15
+
+PAIRS: real pairing among 10,395 (both sides)
+  FULL (primary)                   rank   352 p 0.0339 | real pairs in best pairing 2/6
+  angle only                       rank     8 p 0.0008 | real pairs in best pairing 4/6
+  no angle                         rank  3062 p 0.2946 | real pairs in best pairing 0/6
+  no ink/width                     rank   150 p 0.0144 | real pairs in best pairing 2/6
+  angle counted once               rank   904 p 0.0870 | real pairs in best pairing 2/6
+  4 main axes, equal               rank   354 p 0.0341 | real pairs in best pairing 3/6
+  FULL minus photo (star pages)    rank  4463 p 0.4293 | real pairs in best pairing 0/6
+  FULL minus photo (other pages)   rank   589 p 0.0567 | real pairs in best pairing 1/6
+  angle minus photo (star pages)   rank   308 p 0.0296 | real pairs in best pairing 1/6
+  ang1                             rank    11 p 0.0011 | real pairs in best pairing 4/6
+  ang2                             rank     7 p 0.0007 | real pairs in best pairing 4/6
+  thick                            rank  3465 p 0.3333 | real pairs in best pairing 0/6
+  width                            rank  5355 p 0.5152 | real pairs in best pairing 2/6
+  dark                             rank  6723 p 0.6468 | real pairs in best pairing 0/6
+  height                           rank  9075 p 0.8730 | real pairs in best pairing 0/6
+  slant                            rank  2997 p 0.2883 | real pairs in best pairing 0/6
+  PHOTO sharp                      rank  3729 p 0.3587 | real pairs in best pairing 1/6
+  PHOTO rb                         rank  3555 p 0.3420 | real pairs in best pairing 0/6
+  PHOTO br                         rank  2403 p 0.2312 | real pairs in best pairing 1/6
+  PHOTO all 3                      rank  2081 p 0.2002 | real pairs in best pairing 0/6
+  tries 20 ; Bonferroni bar 0.0025
+
+leaf noise (z) [0.2  0.25 0.78 0.76 0.97 1.09 0.76]  true sheet spread sd (z) [0.93 0.88 0.58 0.   0.   0.   0.58]  angle z unit in deg [6.25 5.37]
+CONTROL A: wander (random walk along lineup) makes this share of the real sheet spread -> share of runs in best 5%
+  0.00  full 0.05  angle only 0.05
+  0.25  full 0.07  angle only 0.07
+  0.50  full 0.12  angle only 0.12
+  0.75  full 0.23  angle only 0.24
+  1.00  full 0.32  angle only 0.53
+CONTROL B: steady slide end to end, in page sd (x), every measure; sheet wobble 0 / half / as real
+  0.0  full 0.06 0.05 0.06  angle only 0.05 0.04 0.04
+  0.5  full 0.14 0.14 0.09  angle only 0.62 0.11 0.07
+  1.0  full 0.49 0.41 0.27  angle only 0.98 0.30 0.15
+  1.5  full 0.83 0.77 0.50  angle only 1.00 0.58 0.22
+  2.0  full 0.97 0.93 0.77  angle only 1.00 0.83 0.35
+  3.0  full 1.00 1.00 0.99  angle only 1.00 0.98 0.61
+  4.0  full 1.00 1.00 1.00  angle only 1.00 1.00 0.86
+CONTROL C: slide added to the REAL sheets re-dealt at random, full / angle only
+  0 0.06 0.04
+  1 0.24 0.12
+  2 0.82 0.34
+  3 0.99 0.63
+  4 1.00 0.81
+  6 1.00 1.00
