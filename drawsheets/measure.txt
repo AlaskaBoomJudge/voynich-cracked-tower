@@ -1,0 +1,48 @@
+Leaves: 42 in 21 sheets. diff = true partners minus other pairs, in units of likeness (0 = nothing). Passing needs p <= .0125.
+
+                               diff      z       p | distance held: diff, p | middle sheets only: diff, p, sheets
+skin alone                    0.193   1.87  0.0329 |   0.190 0.0321 |  -0.088 1.0000 6
+TEST 1 paint                  0.179   2.81  0.0026 |   0.182 0.0038 |  -0.049 0.6213 6
+  paint, skin taken out       0.169   3.24  0.0005 |   0.170 0.0006 |  -0.003 0.6213 6
+TEST 2 outline                0.411   2.42  0.0060 |   0.410 0.0070 |   0.589 0.1283 6
+  outline, skin taken out     0.425   2.43  0.0025 |   0.427 0.0027 |   0.602 0.1283 6
+TEST 1 paint beats skin alone: z difference 0.94, p 0.2256
+TEST 2 outline beats skin alone: z difference 0.55, p 0.3513
+
+Parts (not tests, no pass mark)
+  paint green    painted on 42 of 42 leaves  diff  0.342  p 0.002
+  paint brown    painted on 42 of 42 leaves  diff  0.013  p 0.453
+  paint blue     painted on 31 of 42 leaves  diff  0.123  p 0.134
+  paint red      painted on 39 of 42 leaves  diff  0.230  p 0.028
+  paint share              diff  0.004  p 0.468
+  paint light              diff  0.198  p 0.042
+  paint red-green          diff  0.288  p 0.018
+  paint blue-green         diff  0.135  p 0.147
+  paint unevenness         diff  0.274  p 0.003
+  paint edge off the line  diff  0.219  p 0.046
+  outline width            diff  0.185  p 0.131
+  outline darkness         diff  0.582  p 0.004
+
+By face (single pages). Outer = front of first leaf with back of second. Inner = back of first with front of second.
+  skin   outer 0.160 (p 0.008); inner 0.037 (p 0.347); front-front 0.096 (p 0.090); back-back 0.052 (p 0.237)
+  paint  outer 0.010 (p 0.439); inner 0.027 (p 0.331); front-front 0.080 (p 0.096); back-back 0.224 (p 0.000)
+  line   outer 0.588 (p 0.005); inner 0.190 (p 0.052); front-front 0.277 (p 0.056); back-back 0.300 (p 0.033)
+
+How alike are the front and back of one leaf? Correlation inside booklets, averaged over values; and partner leaves the same way
+  skin   front-back 0.22 (chance -0.15, net 0.32); partners -0.04 (chance -0.29, net 0.19)
+  paint  front-back -0.06 (chance -0.16, net 0.08); partners -0.02 (chance -0.21, net 0.16)
+  line   front-back 0.39 (chance -0.04, net 0.42); partners 0.42 (chance -0.14, net 0.49)
+
+Planted sheet effect: partners dealt at random, then a shared value of size s (in spreads between leaves) added to both leaves. Share found at p <= .0125, 400 runs each
+  TEST 1 paint: s=0: 1%  s=0.3: 8%  s=0.4: 17%  s=0.5: 36%  s=0.6: 72%  s=0.7: 95%  s=0.8: 100%  s=1: 100%  s=1.25: 100%  s=1.5: 100%  s=2: 100%  s=3: 100%
+    smallest found 80% of the time: s = 0.7 (partner correlation about 0.33)
+    medium effect (partners as alike as own front and back, correlation 0.08, s = 0.29): found 7%
+  TEST 2 outline: s=0: 0%  s=0.3: 3%  s=0.4: 4%  s=0.5: 8%  s=0.6: 12%  s=0.7: 18%  s=0.8: 28%  s=1: 53%  s=1.25: 83%  s=1.5: 93%  s=2: 100%  s=3: 100%
+    smallest found 80% of the time: s = 1.25 (partner correlation about 0.61)
+    medium effect (partners as alike as own front and back, correlation 0.42, s = 0.85): found 33%
+
+Drawing ink against writing ink (log of light against skin; mean absolute gap over r g b, unpainted lines)
+  pages 82, leaves 41: gap to own page's writing 0.072, to the leaf's other page 0.083; own nearer by 0.011, p 0.0384 (sign flips by leaf)
+  drawing lines: tone -0.41, width 2.58 px; writing: tone -0.46, width 2.97 px; across pages tone correlation 0.75, width 0.45
+
+Missing: f1r has no plant. Too little unpainted line to measure: none

@@ -1,0 +1,93 @@
+Deals counted: 497664 (all). Pass: p <= .0125, one-sided.
+
+TESTS 1 AND 2 AGAIN, from measures.json
+                                       diff      z       p | distance held | no outermost   | no innermost   (diff, p)
+skin alone                            0.193   1.86  0.0333 |   0.190 0.0322 |   0.278 0.1007 |   0.039 0.3090
+TEST 1 paint                          0.179   2.81  0.0023 |   0.182 0.0036 |   0.097 0.0538 |   0.204 0.0336
+TEST 2 outline                        0.411   2.40  0.0071 |   0.410 0.0077 |   0.287 0.0321 |   0.616 0.0336
+writing on the same leaves            0.678   3.36  0.0000 |   0.669 0.0000 |   0.559 0.0017 |   0.862 0.0012
+paint beats skin alone: z gap 0.95, p 0.2212
+middle sheets only (neither 1 nor 4): 6 sheets, 8 deals, so the smallest p possible is 0.125
+
+TEST 3 SHAPES
+rows 92 of 92, unknown codes 0, malformed 0; Astra has 83 of 84 pages, missing: ['f1r']
+repeats, answers that differ (copied by the helper, so no check): [('f15r', 0), ('f16v', 0), ('f35r', 0), ('f19r', 0), ('f42r', 0), ('f19v', 0), ('f18v', 0), ('f24r', 0)]
+     pages   same  yes agr  kappa  Astra yes  helper yes  kept
+R1      83    83%     0.85   0.66         46          48  KEPT
+R2      81    91%     0.91   0.83         40          37  KEPT
+R3      83    93%     0.57   0.54         10           4  fails yes .6, 8 each
+S1      81    98%     0.99   0.49         79          79  fails 8 each
+S2      83    95%     0.97   0.87         64          60  KEPT
+S3      83    89%     0.89   0.78         40          45  KEPT
+L1      83    86%     0.74   0.64         27          19  KEPT
+L2      83    89%     0.87   0.78         36          35  KEPT
+L3      83    98%     0.67   0.65          3           3  fails 8 each
+L4      83    96%     0.00  -0.02          1           2  fails yes .6, 8 each
+H1      83    98%     0.99   0.84         76          76  fails 8 each
+H2      83    94%     0.92   0.87         32          29  KEPT
+H3      83    96%     0.97   0.92         49          50  KEPT
+D1      83    86%     0.62   0.54         16          16  KEPT
+D2      83    96%     0.97   0.92         52          49  KEPT
+kept: ['R1', 'R2', 'S2', 'S3', 'L1', 'L2', 'H2', 'H3', 'D1', 'D2']
+
+                                       diff      z       p | distance held | no outermost   | no innermost   (diff, p)
+TEST 3 kept questions, two readers    0.067   1.35  0.0944 |   0.067 0.1069 |   0.035 0.3047 |   0.103 0.0914
+  Astra alone, kept                   0.043   0.96  0.1719 |   0.042 0.1782 |  -0.001 0.4991 |   0.054 0.1852
+  helper alone, kept                  0.051   0.88  0.1901 |   0.049 0.2062 |   0.036 0.3316 |   0.111 0.1042
+  all 15 questions, two readers       0.068   1.61  0.0587 |   0.066 0.0689 |   0.033 0.2543 |   0.104 0.0660
+  Astra alone, all 15                 0.078   1.72  0.0506 |   0.078 0.0512 |   0.016 0.3559 |   0.123 0.0417
+  helper alone, all 15                0.033   0.75  0.2273 |   0.027 0.2751 |   0.021 0.3550 |   0.063 0.1655
+  part R1: diff -0.081 p 0.741
+  part R2: diff 0.237 p 0.159
+  part S2: diff -0.261 p 0.917
+  part S3: diff 0.322 p 0.021
+  part L1: diff 0.025 p 0.468
+  part L2: diff 0.207 p 0.083
+  part H2: diff 0.165 p 0.240
+  part H3: diff -0.122 p 0.750
+  part D1: diff 0.163 p 0.281
+  part D2: diff 0.057 p 0.500
+  faces: outer  -0.001 0.4997; inner   0.072 0.1279; front-front   0.031 0.3505; back-back   0.078 0.0495
+  true minus other by booklet: A -0.12 B 0.02 C 0.32 D 0.04 E 0.08 F 0.16 G -0.03
+
+TEST 4 FIND THE PARTNER
+gray_1: 67 of 67 pairs, extra 0, range 1-8, mean 4.0
+gray_2: 67 of 67 pairs, extra 0, range 1-8, mean 3.7
+color_1: 67 of 67 pairs, extra 0, range 1-8, mean 4.1
+color_2: 67 of 67 pairs, extra 0, range 1-9, mean 4.1
+
+                                       diff      z       p | distance held | no outermost   | no innermost   (diff, p)
+TEST 4 gray, two helpers              0.401   3.33  0.0001 |   0.389 0.0001 |   0.456 0.0026 |   0.352 0.0081
+  gray helper 1                       0.387   3.23  0.0001 |   0.376 0.0001 |   0.419 0.0043 |   0.372 0.0035
+  gray helper 2                       0.416   3.26  0.0001 |   0.402 0.0001 |   0.492 0.0017 |   0.332 0.0162
+  gray, raw scores averaged           2.187   3.19  0.0001 |   2.116 0.0002 |   2.391 0.0035 |   2.038 0.0093
+beside it: color, two helpers         0.444   3.56  0.0000 |   0.430 0.0000 |   0.399 0.0017 |   0.470 0.0012
+  color helper 1                      0.410   3.19  0.0002 |   0.395 0.0002 |   0.373 0.0035 |   0.411 0.0081
+  color helper 2                      0.478   3.76  0.0000 |   0.466 0.0000 |   0.425 0.0017 |   0.529 0.0012
+  gray, outline (test 2) taken out    0.350   3.20  0.0001 |   0.338 0.0001 |   0.419 0.0052 |   0.275 0.0093
+  color, paint (test 1) taken out     0.359   3.27  0.0001 |   0.344 0.0001 |   0.354 0.0017 |   0.373 0.0012
+  color, paint and skin taken out     0.337   3.16  0.0001 |   0.323 0.0001 |   0.319 0.0017 |   0.372 0.0012
+  gray without sheet A1 (f1r blank)   0.401   3.22  0.0001 |   0.393 0.0001 |   0.456 0.0026 |   0.367 0.0069
+  color without sheet A1              0.419   3.32  0.0000 |   0.405 0.0000 |   0.399 0.0017 |   0.401 0.0035
+true partner is the top pick, of 21 (chance 7): gray 15.5, gray 1 15.2, gray 2 16.0, color 15.0, color 1 15.0, color 2 16.5
+helpers agree (correlation inside booklets): gray 0.82, color 0.86, gray with color 0.58; gray with measured outline 0.27, color with measured paint 0.41, gray with shapes 0.20, color with shapes 0.27
+gray: by booklet A 0.21 B 0.55 C 0.53 D 0.22 E 0.58 F 0.67 G 0.22 | leave one booklet out, p A 0.000 B 0.000 C 0.002 D 0.000 E 0.000 F 0.000 G 0.000
+  worst when one sheet is left out: D4 0.000, C4 0.000, C3 0.000
+color: by booklet A 0.40 B 0.50 C 0.37 D 0.38 E 0.67 F 0.67 G 0.31 | leave one booklet out, p A 0.000 B 0.000 C 0.000 D 0.000 E 0.000 F 0.000 G 0.000
+  worst when one sheet is left out: C3 0.000, A4 0.000, A3 0.000
+
+PLANTED EFFECT, share found at p <= .0125 (400 runs each)
+Test 1 paint: front-back likeness net 0.08; partner leaves net 0.16
+  found: s=0: 1%  s=0.3: 8%  s=0.4: 17%  s=0.5: 36%  s=0.6: 72%  s=0.7: 95%  s=0.8: 100%  s=1: 100%  s=1.25: 100%  s=1.5: 100%  s=2: 100%  s=3: 100% | 80% from s = 0.7 (partner correlation 0.33)
+  medium effect: as coded in measure.py (correlation 0.08, s 0.30) found 8%; corrected for leaf = mean of two pages (correlation 0.15, s 0.42) found 19%
+Test 2 outline: front-back likeness net 0.42; partner leaves net 0.48
+  found: s=0: 0%  s=0.3: 3%  s=0.4: 4%  s=0.5: 8%  s=0.6: 12%  s=0.7: 18%  s=0.8: 28%  s=1: 53%  s=1.25: 83%  s=1.5: 93%  s=2: 100%  s=3: 100% | 80% from s = 1.25 (partner correlation 0.61)
+  medium effect: as coded in measure.py (correlation 0.42, s 0.85) found 33%; corrected for leaf = mean of two pages (correlation 0.59, s 1.20) found 79%
+Test 3 shapes: front-back likeness net 0.03; partner leaves net 0.06
+  found: s=0: 2%  s=0.3: 8%  s=0.4: 24%  s=0.5: 53%  s=0.6: 78%  s=0.7: 96%  s=0.8: 99%  s=1: 100%  s=1.25: 100%  s=1.5: 100%  s=2: 100%  s=3: 100% | 80% from s = 0.7 (partner correlation 0.33)
+  medium effect: as coded in measure.py (correlation 0.03, s 0.17) found 3%; corrected for leaf = mean of two pages (correlation 0.05, s 0.24) found 6%
+  same, but the partner copies each kept answer with chance c: c=0: 1%  c=0.1: 16%  c=0.2: 61%  c=0.3: 92%  c=0.4: 100%  c=0.5: 100%  c=0.6: 100%  c=0.8: 100%
+Test 4: partners dealt at random, then d points of 10 added to the true pairs of both helpers, before ranking
+  gray: d=0: 2% (top pick 7)  d=0.5: 5% (top pick 8)  d=1: 12% (top pick 9)  d=1.5: 35% (top pick 10)  d=2: 62% (top pick 11)  d=2.5: 87% (top pick 13)  d=3: 100% (top pick 16)  d=4: 100% (top pick 19)
+  color: d=0: 2% (top pick 7)  d=0.5: 4% (top pick 7)  d=1: 10% (top pick 8)  d=1.5: 24% (top pick 9)  d=2: 56% (top pick 12)  d=2.5: 96% (top pick 14)  d=3: 100% (top pick 15)  d=4: 100% (top pick 18)
+  seen, true minus other in points of 10: {'gray_1': 1.94, 'gray_2': 2.21, 'color_1': 2.14, 'color_2': 2.6}

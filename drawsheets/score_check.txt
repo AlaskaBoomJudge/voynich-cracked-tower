@@ -1,0 +1,36 @@
+CHECKS AFTER THE RESULT (not planned, no pass mark)
+                                       diff      z       p | distance held | no outermost   | no innermost   (diff, p)
+gray: helpers                         0.401   3.33  0.0001 |   0.389 0.0001 |   0.456 0.0026 |   0.352 0.0081
+  code numbers alone                 -0.138  -0.88  0.8079 |  -0.157 0.8134 |  -0.269 0.8611 |  -0.192 0.8889
+  file size alone                     0.321   2.10  0.0112 |   0.313 0.0122 |   0.213 0.0833 |   0.288 0.0185
+  8 plain picture traits alone        0.345   2.17  0.0018 |   0.319 0.0017 |   0.330 0.0330 |   0.177 0.0162
+    shape: diff 0.09 p 0.280, goes with the helpers 0.18
+    thickness: diff 0.60 p 0.000, goes with the helpers 0.41
+    ink: diff 0.45 p 0.009, goes with the helpers 0.41
+    pieces: diff 0.10 p 0.299, goes with the helpers 0.16
+    depth: diff 0.62 p 0.000, goes with the helpers 0.41
+    biggest piece: diff 0.23 p 0.044, goes with the helpers 0.20
+    solid spots: diff 0.41 p 0.037, goes with the helpers 0.37
+    line length: diff 0.31 p 0.015, goes with the helpers 0.35
+  helpers, 8 picture traits out       0.252   3.06  0.0004 |   0.253 0.0005 |   0.304 0.0043 |   0.294 0.0058
+  helpers, skin paint line writing out  0.239   2.66  0.0028 |   0.228 0.0028 |   0.324 0.0087 |   0.155 0.0509
+  helpers, all of these out           0.158   2.22  0.0110 |   0.157 0.0108 |   0.225 0.0095 |   0.171 0.0162
+  true pairs, share of the 0-1 rank scale: A1 0.78 A2 0.53 A3 0.90 A4 0.42 B1 1.00 B2 0.84 B3 0.75 C1 0.90 C2 0.93 C3 0.88 C4 0.88 D1 0.28 D3 0.78 D4 0.88 E3 1.00 E4 0.58 F2 1.00 F4 0.67 G1 0.66 G3 0.84 G4 0.44
+  best false pairs: f51/f53 0.94, f1/f7 0.88, f2/f6 0.87, f52/f56 0.81, f25/f30 0.81, f2/f8 0.78
+color: helpers                        0.444   3.56  0.0000 |   0.430 0.0000 |   0.399 0.0017 |   0.470 0.0012
+  code numbers alone                 -0.509  -2.46  0.9964 |  -0.563 0.9972 |  -0.433 0.9653 |  -0.838 1.0000
+  file size alone                     0.110   1.00  0.1682 |   0.121 0.1672 |   0.027 0.4167 |   0.178 0.1019
+  8 plain picture traits alone        0.284   2.79  0.0008 |   0.288 0.0010 |   0.228 0.0139 |   0.344 0.0116
+    shape: diff 0.09 p 0.269, goes with the helpers 0.23
+    thickness: diff 0.23 p 0.044, goes with the helpers 0.22
+    ink: diff 0.08 p 0.275, goes with the helpers 0.18
+    pieces: diff 0.48 p 0.020, goes with the helpers 0.36
+    depth: diff 0.26 p 0.152, goes with the helpers 0.18
+    biggest piece: diff 0.16 p 0.201, goes with the helpers 0.20
+    solid spots: diff 0.30 p 0.022, goes with the helpers 0.41
+    line length: diff 0.36 p 0.034, goes with the helpers 0.18
+  helpers, 8 picture traits out       0.339   3.42  0.0000 |   0.329 0.0000 |   0.312 0.0035 |   0.353 0.0012
+  helpers, skin paint line writing out  0.222   2.64  0.0026 |   0.209 0.0030 |   0.229 0.0069 |   0.211 0.0081
+  helpers, all of these out           0.204   2.66  0.0020 |   0.194 0.0024 |   0.212 0.0052 |   0.190 0.0058
+  true pairs, share of the 0-1 rank scale: A1 0.90 A2 0.97 A3 0.80 A4 0.53 B1 1.00 B2 0.75 B3 0.75 C1 0.97 C2 0.65 C3 0.97 C4 0.53 D1 0.69 D3 0.84 D4 0.72 E3 1.00 E4 0.67 F2 1.00 F4 0.67 G1 0.62 G3 1.00 G4 0.50
+  best false pairs: f52/f56 0.88, f3/f7 0.87, f18/f24 0.83, f20/f23 0.77, f17/f21 0.77, f9/f15 0.75

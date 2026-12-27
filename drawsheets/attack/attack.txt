@@ -1,0 +1,70 @@
+Leaf pairing in the key agrees with oneline/sheets.json; page numbers of each sheet add up to one constant per booklet.
+
+1. TEST 4 RECOUNT
+gray 0.401 p 0.0001 | color 0.444 p 0.0000
+gray raw score, leaf habits (row and column means) out: 2.187 p 0.0001
+  any two sheets out, worst: [(('C4', 'D4'), np.float64(0.0011)), (('C1', 'D4'), np.float64(0.0011)), (('C3', 'D4'), np.float64(0.0011))]
+  any two booklets out, worst: [(('B', 'C'), np.float64(0.0104)), (('A', 'C'), np.float64(0.0058)), (('C', 'D'), np.float64(0.0038))]
+  booklets whose best full matching is the true one: BCEFG
+  false pairs only: score against leaf distance r 0.17
+  false pairs: one sheet apart 0.013, two -0.006, three -0.024 (0 = mean false pair)
+color raw score, leaf habits (row and column means) out: 2.421 p 0.0000
+  any two sheets out, worst: [(('A4', 'C3'), np.float64(0.0002)), (('A3', 'C3'), np.float64(0.0002)), (('A2', 'C3'), np.float64(0.0002))]
+  any two booklets out, worst: [(('A', 'D'), np.float64(0.0014)), (('A', 'B'), np.float64(0.0014)), (('A', 'C'), np.float64(0.0012))]
+  booklets whose best full matching is the true one: ABDEFG
+  false pairs only: score against leaf distance r -0.11
+  false pairs: one sheet apart 0.045, two -0.044, three -0.038 (0 = mean false pair)
+
+2. TRAITS OF THE GRAY PICTURES (lines redrawn one pixel wide for shape traits)
+  line thickness                                             partners 0.489 p 0.0223 | own front-back 0.263 p 0.0426 | goes with helpers gray 0.40
+  fineness of detail                                         partners 0.094 p 0.2556 | own front-back 0.131 p 0.0378 | goes with helpers gray 0.21
+  line directions                                            partners 0.175 p 0.0390 | own front-back 0.087 p 0.0368 | goes with helpers gray 0.11
+  ink by height                                              partners 0.166 p 0.0430 | own front-back -0.008 p 0.5501 | goes with helpers gray 0.29
+  width by height                                            partners 0.099 p 0.1174 | own front-back 0.057 p 0.1438 | goes with helpers gray 0.23
+  picture shape                                              partners 0.047 p 0.3883 | own front-back 0.100 p 0.1814 | goes with helpers gray 0.19
+  straight cut edge                                          partners 0.254 p 0.0902 | own front-back -0.039 p 0.6177 | goes with helpers gray 0.17
+  plant size on the page (removed from deck)                 partners 0.223 p 0.0914 | own front-back 0.149 p 0.0194 | goes with helpers gray 0.32
+  ALL SHAPE (fineness, directions, heights, widths, aspect)  partners 0.120 p 0.0384 | own front-back 0.063 p 0.0342 | goes with helpers gray 0.32
+  SHAPE without fineness                                     partners 0.123 p 0.0292 | own front-back 0.047 p 0.0758 | goes with helpers gray 0.29
+  writing ink                                                partners 0.678 p 0.0000 | own front-back 0.474 p 0.0002 | goes with helpers gray 0.41, color 0.46
+  drawing ink                                                partners 0.411 p 0.0071 | own front-back 0.455 p 0.0004 | goes with helpers gray 0.27, color 0.24
+  skin                                                       partners 0.193 p 0.0333 | own front-back 0.169 p 0.0010 | goes with helpers gray 0.20, color 0.28
+  paint                                                      partners 0.179 p 0.0023 | own front-back 0.124 p 0.0018 | goes with helpers gray 0.16, color 0.41
+
+3. HELPERS WITH THINGS TAKEN OUT (straight line on likeness tables)
+  gray  minus line thickness                                     left 0.337 p 0.0002 | removed 0.064 of 0.401; share of helper scores explained 16%; all would go if the controls were only 0.16 reliable
+  color minus line thickness                                     left 0.405 p 0.0000 | removed 0.039 of 0.444; share of helper scores explained 6%; all would go if the controls were only 0.09 reliable
+  gray  minus ink: thickness, writing, drawing                   left 0.209 p 0.0045 | removed 0.192 of 0.401; share of helper scores explained 31%; all would go if the controls were only 0.48 reliable
+  color minus ink: thickness, writing, drawing                   left 0.255 p 0.0018 | removed 0.189 of 0.444; share of helper scores explained 26%; all would go if the controls were only 0.43 reliable
+  gray  minus ink and fineness                                   left 0.211 p 0.0043 | removed 0.190 of 0.401; share of helper scores explained 31%; all would go if the controls were only 0.47 reliable
+  color minus ink and fineness                                   left 0.255 p 0.0018 | removed 0.189 of 0.444; share of helper scores explained 26%; all would go if the controls were only 0.43 reliable
+  gray  minus ink, fineness, skin, paint, plant size, cut edge   left 0.170 p 0.0133 | removed 0.232 of 0.401; share of helper scores explained 40%; all would go if the controls were only 0.58 reliable
+  color minus ink, fineness, skin, paint, plant size, cut edge   left 0.179 p 0.0068 | removed 0.264 of 0.444; share of helper scores explained 44%; all would go if the controls were only 0.60 reliable
+  gray  minus shape without fineness only                        left 0.365 p 0.0001 | removed 0.036 of 0.401; share of helper scores explained 8%; all would go if the controls were only 0.09 reliable
+  color minus shape without fineness only                        left 0.402 p 0.0000 | removed 0.042 of 0.444; share of helper scores explained 11%; all would go if the controls were only 0.09 reliable
+
+4. CUT EDGES (straight vertical cut, share of height with ink at the very side)
+  [(0.09, 'f49r'), (0.06, 'f56v'), (0.06, 'f47r'), (0.06, 'f19v'), (0.05, 'f6r'), (0.05, 'f42r'), (0.05, 'f35v'), (0.05, 'f11v'), (0.04, 'f44r'), (0.04, 'f38v'), (0.04, 'f27r'), (0.04, 'f15v')]
+  gray without A3 and G1, whose leaves both show a sheared side: 0.373 p 0.0005
+  and without A1 (half-empty picture): 0.373 p 0.0007
+
+5. PAINT AGAINST SKIN
+  paint 0.179 p 0.0023 ; skin 0.193 p 0.0333 ; paint minus skin table 0.173 p 0.0029 ; minus skin, writing and drawing ink 0.143 p 0.0133
+  no outermost sheets: paint 0.097 p 0.0538 ; paint minus skin 0.088 p 0.0590
+
+6. SHAPE QUESTIONS
+  helpers gray with shape answers r 0.20, color 0.27
+  Astra  10 kept: partners 0.043 p 0.1719 | own front-back 0.012 p 0.3901
+  Astra  all 15: partners 0.078 p 0.0506 | own front-back 0.026 p 0.2320
+  helper 10 kept: partners 0.051 p 0.1901 | own front-back 0.030 p 0.2653
+  helper all 15: partners 0.033 p 0.2273 | own front-back 0.043 p 0.1794
+  both   10 kept: partners 0.067 p 0.0944 | own front-back 0.018 p 0.3357
+  both   all 15: partners 0.068 p 0.0587 | own front-back 0.019 p 0.2947
+  1500 random question lists: median p 0.109, at or under .0125 3.4%, smallest 0.0017
+  Astra one question at a time, p: R1 0.889 R2 0.519 R3 0.500 S1 1.000 S2 1.000 S3 0.194 L1 0.292 L2 0.250 H1 0.500 H2 0.535 H3 0.698 D1 0.167 D2 0.500
+  Astra, all 15, 27 plant sheets A-G: styles mixed in a booklet 0.065 p 0.0743 ; same style only 0.080 p 0.0428
+
+7. POWER: how strong must a real shared habit be?
+  shape questions: partner r 0.1: 12% partner r 0.2: 47% partner r 0.3: 88% partner r 0.4: 99% partner r 0.5: 100%
+  redrawn shape without fineness: partner r 0.1: 14% partner r 0.2: 49% partner r 0.3: 93% partner r 0.4: 100% partner r 0.5: 100%
+  paint: partner r 0.1: 11% partner r 0.2: 36% partner r 0.3: 89% partner r 0.4: 100% partner r 0.5: 100%

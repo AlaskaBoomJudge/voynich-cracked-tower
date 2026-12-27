@@ -1,0 +1,30 @@
+paint                                    diff  0.179 p 0.0026
+outline                                  diff  0.411 p 0.0060
+writing (width, darkness)                diff  0.678 p 0.0000
+skin                                     diff  0.193 p 0.0329
+paint, no hand repairs                   diff  0.155 p 0.0105
+outline, no hand repairs                 diff  0.353 p 0.0118
+outline, skin and writing taken out      diff  0.101 p 0.3115
+outline, writing taken out               diff  0.048 p 0.3692
+paint, skin and pen darkness taken out   diff  0.160 p 0.0013
+
+paint: by booklet (true minus other): A 0.38 B 0.15 C 0.06 D 0.21 E 0.18 F 0.12 G 0.11
+  leave one booklet out, p: A 0.002 B 0.007 C 0.003 D 0.009 E 0.005 F 0.004 G 0.004
+  leave one sheet out, worst three p: A1 0.011, A4 0.009, D4 0.006
+  without the outermost sheets: diff 0.097 p 0.054 (16 sheets)
+  without the innermost sheets (4): diff 0.204 p 0.034 (13 sheets)
+
+outline: by booklet (true minus other): A 0.27 B 0.29 C 0.80 D -0.34 E 0.19 F 0.90 G 0.77
+  leave one booklet out, p: A 0.015 B 0.015 C 0.032 D 0.001 E 0.010 F 0.015 G 0.022
+  leave one sheet out, worst three p: C1 0.028, G1 0.018, C2 0.017
+  without the outermost sheets: diff 0.287 p 0.031 (16 sheets)
+  without the innermost sheets (4): diff 0.616 p 0.033 (13 sheets)
+
+skin: by booklet (true minus other): A 0.12 B -0.02 C 0.05 D 0.60 E 0.40 F -0.14 G 0.37
+  leave one booklet out, p: A 0.048 B 0.030 C 0.038 D 0.076 E 0.066 F 0.025 G 0.082
+  leave one sheet out, worst three p: D4 0.108, G3 0.085, E4 0.066
+  without the outermost sheets: diff 0.278 p 0.102 (16 sheets)
+  without the innermost sheets (4): diff 0.039 p 0.311 (13 sheets)
+
+mean share of the plant by color (green brown blue red): [0.43 0.12 0.02 0.04]  pages above 1%: [82 76 33 39]
+median light, r-g, b-g by color: [[-0.51, -0.31, -0.14], [-0.28, 0.12, -0.16], [-0.83, -0.27, 0.22], [-0.53, 0.37, -0.09]]
