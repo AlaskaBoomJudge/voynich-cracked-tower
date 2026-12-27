@@ -1,0 +1,17 @@
+IT unlikeness real -0.178
+strength 1.95
+mean unlikeness                                real -0.1780 | free shuffle -0.1654 | lines kept as alike -0.1783 +- 0.0007, z +0.4 | random word of the block put in 10/25/50/100% of lines: z +1.4 +3.1 +6.2 +12.2
+gap 1st-2nd odd                                real 0.0513 | free shuffle 0.0470 | lines kept as alike 0.0509 +- 0.0011, z +0.4 | random word of the block put in 10/25/50/100% of lines: z -0.3 -0.5 -1.1 -2.3
+gap 2nd-3rd odd                                real 0.0435 | free shuffle 0.0411 | lines kept as alike 0.0440 +- 0.0008, z -0.6 | random word of the block put in 10/25/50/100% of lines: z -0.1 -0.5 -1.0 -1.7
+gap at the most typical end                    real 0.0235 | free shuffle 0.0242 | lines kept as alike 0.0239 +- 0.0004, z -1.0 | random word of the block put in 10/25/50/100% of lines: z -0.0 -0.2 +0.1 +0.4
+oddest minus mean                              real 0.1285 | free shuffle 0.1210 | lines kept as alike 0.1281 +- 0.0011, z +0.4 | random word of the block put in 10/25/50/100% of lines: z -0.5 -1.0 -2.0 -3.7
+mean minus most typical                        real 0.1021 | free shuffle 0.0991 | lines kept as alike 0.1021 +- 0.0006, z +0.1 | random word of the block put in 10/25/50/100% of lines: z -0.3 -0.8 -1.6 -2.4
+gap 1st-2nd in line spreads                    real 0.6421 | free shuffle 0.6194 | lines kept as alike 0.6338 +- 0.0107, z +0.8 | random word of the block put in 10/25/50/100% of lines: z -0.4 -0.3 -0.5 -1.3
+lines with a clear odd one (gap over 1 spread) real 0.2467 | free shuffle 0.2287 | lines kept as alike 0.2379 +- 0.0086, z +1.0 | random word of the block put in 10/25/50/100% of lines: z -0.3 -0.3 -0.4 -0.9
+spread                                         real 0.0801 | free shuffle 0.0764 | lines kept as alike 0.0801 +- 0.0005, z +0.1 | random word of the block put in 10/25/50/100% of lines: z -0.4 -1.0 -2.2 -3.8
+words with the first word's gallows, all places after the 2nd word : lines with 0/1/2+ 0.400 (shuffled 0.418, z -2.2) 0.293 (shuffled 0.277, z +1.8) 0.307 (shuffled 0.304, z +0.3) 1.165 (shuffled 1.125, z +1.9)
+words with the first word's gallows, from the 4th word : lines with 0/1/2+ 0.461 (shuffled 0.479, z -2.0) 0.293 (shuffled 0.279, z +1.7) 0.245 (shuffled 0.243, z +0.4) 0.956 (shuffled 0.929, z +1.4)
+line number, AI j mean oddness at place (rows: line 1,2,3,4 of the page) [[0.15, 0.17, 0.04, -0.01, -0.12, -0.01], [0.18, 0.01, 0.01, 0.04, -0.01, -0.11], [0.11, -0.01, 0.04, -0.03, 0.01, -0.16], [0.02, 0.08, 0.08, -0.08, -0.0, -0.06]]
+line number, AI e mean oddness at place (rows: line 1,2,3,4 of the page) [[-0.29, -0.06, 0.0, 0.06, 0.03, 0.06], [-0.05, -0.09, -0.0, -0.0, -0.01, -0.08], [0.03, -0.08, -0.08, 0.03, 0.01, 0.01], [-0.17, 0.08, -0.06, 0.02, -0.0, 0.09]]
+line number, count j mean oddness at place (rows: line 1,2,3,4 of the page) [[0.13, 0.21, 0.09, 0.01, -0.13, -0.06], [0.15, -0.03, 0.07, 0.01, 0.01, -0.09], [0.14, 0.04, 0.04, -0.02, 0.01, -0.13], [0.02, 0.08, -0.01, -0.08, 0.04, -0.09]]
+line number, count e mean oddness at place (rows: line 1,2,3,4 of the page) [[-0.34, -0.13, 0.06, 0.13, -0.0, 0.08], [-0.07, -0.1, 0.02, 0.04, 0.0, -0.05], [-0.02, -0.15, -0.07, 0.05, 0.02, 0.03], [-0.09, 0.06, -0.06, 0.01, 0.0, 0.11]]

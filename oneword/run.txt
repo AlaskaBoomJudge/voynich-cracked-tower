@@ -1,0 +1,31 @@
+KNOWN TEXTS, 228 texts. Found = p <= 0.0167 (three tests). AI/count: planted words' oddness in standard units, and how often the planted word is the oddest candidate of its line
+random table        oddness +1.42 +0.59  oddest 85% 36% | test 1 all 28/28 | key in first word: test 2 12/12 | key in first line: test 3 12/12 | place at random: test 2  0/4  test 3  0/4  | mean z test1 AI 1/8 +21.7 gap +26.0, count 1/8 -0.9 gap +2.8
+frequency table     oddness +1.41 +0.60  oddest 84% 36% | test 1 all 28/28 | key in first word: test 2 12/12 | key in first line: test 3 12/12 | place at random: test 2  0/4  test 3  0/4  | mean z test1 AI 1/8 +20.3 gap +26.3, count 1/8 -0.5 gap +3.0
+after-1 table       oddness +1.38 +0.59  oddest 81% 37% | test 1 all 28/28 | key in first word: test 2 12/12 | key in first line: test 3 12/12 | place at random: test 2  0/4  test 3  0/4  | mean z test1 AI 1/8 +18.7 gap +24.8, count 1/8 -0.8 gap +3.4
+after-2 table       oddness +1.39 +0.59  oddest 82% 37% | test 1 all 28/28 | key in first word: test 2 12/12 | key in first line: test 3 12/12 | place at random: test 2  0/4  test 3  0/4  | mean z test1 AI 1/8 +19.1 gap +25.2, count 1/8 -0.5 gap +3.7
+rare real word      oddness +1.02 +0.33  oddest 56% 23% | test 1 all 28/28 | key in first word: test 2 12/12 | key in first line: test 3 12/12 | place at random: test 2  0/4  test 3  0/4  | mean z test1 AI 1/8 +5.4 gap +8.9, count 1/8 -2.0 gap -1.1
+ordinary real word  oddness +0.41 -0.02  oddest 30% 17% | test 1 all  0/28 | key in first word: test 2 12/12 | key in first line: test 3 11/12 | place at random: test 2  0/4  test 3  0/4  | mean z test1 AI 1/8 -1.2 gap +0.6, count 1/8 -3.0 gap -1.2
+half rare, half ord. oddness +0.70 +0.19  oddest 43% 21% | test 1 all  8/16 | key in first word: test 2  8/8  | key in first line: test 3  8/8  | place at random: test 2  0/0  test 3  0/0  | mean z test1 AI 1/8 +1.5 gap +4.1, count 1/8 -2.4 gap -0.8
+word of same page   oddness +0.14 -0.01  oddest 21% 17% | test 1 all  0/16 | key in first word: test 2  1/8  | key in first line: test 3  1/8  | place at random: test 2  0/0  test 3  0/0  | mean z test1 AI 1/8 -3.2 gap -1.7, count 1/8 -3.7 gap -1.4
+AI RETRAINED on the coded text, ordinary real word, key in first word: oddness +0.30, oddest 26% | test 1 p 0.666 best z +0.8, test 2 p 0.002 best z +12.3, test 3 p 0.594 best z +2.2 | AI alone, best z: test 1 +0.8, test 2 +12.3, test 3 +2.2
+AI RETRAINED on the coded text, ordinary real word, key in first line: oddness +0.32, oddest 27% | test 1 p 0.893 best z +0.1, test 2 p 0.965 best z +0.7, test 3 p 0.010 best z +3.8 | AI alone, best z: test 1 +0.1, test 2 +0.7, test 3 +3.8
+AI RETRAINED on the coded text, after-2 table, key in first word: oddness +0.72, oddest 45% | test 1 p 0.002 best z +5.8, test 2 p 0.002 best z +74.7, test 3 p 0.975 best z +1.5 | AI alone, best z: test 1 +5.8, test 2 +74.7, test 3 +1.3
+AI RETRAINED on the coded text, rare real word, key in first word: oddness +0.79, oddest 44% | test 1 p 0.130 best z +4.0, test 2 p 0.002 best z +76.4, test 3 p 0.359 best z +2.5 | AI alone, best z: test 1 +4.0, test 2 +76.4, test 3 +1.6
+shuffled Voynich, no plant: false alarms at .05: test 1  2/24, test 2  0/24, test 3  1/24
+== ZL: 3282 lines, 22615 candidates
+test 1: p 0.9974, times three 1.000 | best: count, gap z -1.07; AI, gap z -1.83; count, steady 1/6 z -3.85 | worst AI, steady 1/8 z -5.39
+test 2: p 0.3113, times three 0.934 | best: count, last sign, from start z +2.00; AI, first sign, from end z +1.59; count, first sign, from start z +1.28 | worst count, whole word, from start z -1.87
+test 3: p 0.8904, times three 1.000 | best: AI, last sign, page's line, word j to line j+1, from end z +1.69; AI, last sign, paragraph's line, word j to line j, from end z +1.67; count, length, page's line, word j to line j, from end z +1.63 | worst count, last sign, paragraph's line, word j to line j+1, from start z -2.37
+  test 1: shuffle p 0.9974, sheets p 0.9645; all z: AI, steady 1/8 -5.39; AI, steady 1/6 -4.62; AI, steady 1/10 -4.50; AI, gap -1.83; count, steady 1/8 -4.40; count, steady 1/6 -3.85; count, steady 1/10 -5.37; count, gap -1.07
+  AI: lines with 0 / 1 / 2+ odd words (top 1/8) 0.428 0.361 0.211, shuffled 0.410 0.380 0.209
+  count: lines with 0 / 1 / 2+ odd words (top 1/8) 0.428 0.357 0.214, shuffled 0.411 0.379 0.210
+== IT: 3276 lines, 22672 candidates
+test 1: p 0.9916, times three 1.000 | best: AI, gap z -0.79; count, gap z -1.37; AI, steady 1/10 z -3.68 | worst count, steady 1/10 z -4.85
+test 2: p 0.4337, times three 1.000 | best: AI, whole word, from start z +1.80; count, first sign, from end z +1.04; count, last sign, from end z +0.70 | worst count, length, from end z -1.18
+test 3: p 0.4575, times three 1.000 | best: count, last sign, page's line, word j to line j+1, from start z +2.31; count, length, page's line, word j to line j+1, from start z +1.74; AI, first sign, paragraph's line, word j to line j+1, from start z +1.47 | worst count, last sign, page's line, word j to line j, from start z -2.61
+  test 1: shuffle p 0.9916, sheets p 0.9605; all z: AI, steady 1/8 -4.61; AI, steady 1/6 -4.66; AI, steady 1/10 -3.68; AI, gap -0.79; count, steady 1/8 -4.47; count, steady 1/6 -4.69; count, steady 1/10 -4.85; count, gap -1.37
+  AI: lines with 0 / 1 / 2+ odd words (top 1/8) 0.416 0.380 0.204, shuffled 0.406 0.383 0.211
+  count: lines with 0 / 1 / 2+ odd words (top 1/8) 0.424 0.363 0.213, shuffled 0.407 0.381 0.211
+best ZL variant of test 1 (count, gap): ZL z -1.07, IT2a z -1.37
+best ZL variant of test 2 (count, last sign, from start): ZL z +2.00, IT2a z +0.23
+best ZL variant of test 3 (AI, last sign, page's line, word j to line j+1, from end): ZL z +1.69, IT2a z -1.12

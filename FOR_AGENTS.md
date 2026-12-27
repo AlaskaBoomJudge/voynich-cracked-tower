@@ -240,6 +240,11 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Next:** people as readers of the shadows; plants of a known herbal, drawn sheet by sheet, as yardstick.
 - **Files:** [drawsheets](drawsheets/FINDINGS.md)
 
+### A37. No sign of one odd word per line picked by a key
+- **Evidence:** 3,282 lines, two readings of the text, two separate codes. The oddest word in a line stands out no more than chance; the first word or first line does not give its place.
+- **Limits:** covers one clearly odd word in nearly every line, or a somewhat odd one with a simple key (first-word keys may change by page). A word that looks ordinary, a complicated key, or words in few lines would be missed. Says nothing on numbers or Latin.
+- **Trap:** words in a line resemble each other, so any unlike word looks like an "odd one out". Leave out the word right after the first. [oneword](oneword/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.
