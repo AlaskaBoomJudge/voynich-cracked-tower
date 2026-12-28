@@ -104,3 +104,4 @@ Added at the user's request, 2026-12-25. Its odds also stand apart from the 100.
 - 2026-12-27, redrawn plants: the sheet match survives without ink darkness and line thickness; the control passed too. No odds moved.
 - 2026-12-27, one hidden odd word per line (attacked): no sign of it, nor of a simple key in the first word or line. Ordinary-looking hidden words stay open. No odds moved.
 - 2026-12-27, plant drawings by scribe (attacked): scribe 2's sheets hold wider plants with more line; one artist or several stays open. No odds moved.
+- 2026-12-27, letters of a key word as numbers (attacked): no key found; small sums or many filler lines stay open. No odds moved.

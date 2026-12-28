@@ -250,6 +250,11 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** the chopped control passes too (p .0069). With line amount taken out, lines fail (p .14), shadows stay (p .007). Cutting was not blind. One artist or several, time, kind of plant: open.
 - **Before us:** Gheuens and Rapaport 2024 (features of A and B plants). [artist](artist/FINDINGS.md)
 
+### A39. No letter-number key from the first word or first line to a place in the line
+- **Evidence:** 72 checks (first sign, a few signs, full sums; own first word, paragraph's or page's first line), p .23 in ZL, .42 in IT2a. A check without any table agrees.
+- **Out:** a first-word key with one fixed table, pointing anywhere in the line, in about 70% of the lines or more.
+- **Cannot tell:** small sums, 10 to 20% filler lines, one sum over a whole first line. Plant keys with fresh words; moving existing words makes them too easy to find. [lettersum](lettersum/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

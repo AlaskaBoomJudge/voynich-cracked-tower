@@ -1,0 +1,36 @@
+mine 0 small 0.1 12 fit found 6 link found 0 r 0.008 true r 0.037
+mine 0 small 0.2 12 fit found 3 link found 0 r 0.003 true r 0.020
+mine 0 loose 0.1 12 fit found 12 link found 9 r 0.119 true r 0.153
+mine 0 loose 0.2 12 fit found 9 link found 9 r 0.087 true r 0.123
+mine 0 even 0.1 12 fit found 12 link found 12 r 0.191 true r 0.210
+mine 0 even 0.2 12 fit found 12 link found 12 r 0.168 true r 0.189
+original planting 0 small 0.2 12 fit found 12
+original planting 0 small 0.3 12 fit found 12
+original planting 0 small 0.6 12 fit found 1
+original planting 0 wide 0.2 12 fit found 12
+original planting 0 wide 0.3 12 fit found 12
+original planting 0 wide 0.6 12 fit found 4
+mine 1 small 0.1 12 fit found 7 link found 1 r 0.008 true r 0.028
+mine 1 small 0.2 12 fit found 0 link found 2 r 0.018 true r 0.031
+mine 1 loose 0.1 12 fit found 4 link found 12 r 0.106 true r 0.130
+mine 1 loose 0.2 12 fit found 1 link found 7 r 0.055 true r 0.088
+mine 1 even 0.1 12 fit found 12 link found 12 r 0.209 true r 0.232
+mine 1 even 0.2 12 fit found 11 link found 12 r 0.155 true r 0.175
+original planting 1 small 0.2 12 fit found 11
+original planting 1 small 0.3 12 fit found 11
+original planting 1 small 0.6 12 fit found 0
+original planting 1 wide 0.2 12 fit found 12
+original planting 1 wide 0.3 12 fit found 12
+original planting 1 wide 0.6 12 fit found 1
+mine 2 small 0.1 12 fit found 6 link found 2 r 0.007 true r 0.036
+mine 2 small 0.2 12 fit found 4 link found 2 r 0.016 true r 0.040
+mine 2 loose 0.1 12 fit found 11 link found 11 r 0.110 true r 0.140
+mine 2 loose 0.2 12 fit found 10 link found 11 r 0.085 true r 0.125
+mine 2 even 0.1 12 fit found 12 link found 12 r 0.185 true r 0.214
+mine 2 even 0.2 12 fit found 11 link found 12 r 0.148 true r 0.178
+original planting 2 small 0.2 12 fit found 12
+original planting 2 small 0.3 12 fit found 12
+original planting 2 small 0.6 12 fit found 5
+original planting 2 wide 0.2 12 fit found 12
+original planting 2 wide 0.3 12 fit found 12
+original planting 2 wide 0.6 12 fit found 5
