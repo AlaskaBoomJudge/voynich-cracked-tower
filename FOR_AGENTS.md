@@ -255,6 +255,12 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Out:** a first-word key with one fixed table, pointing anywhere in the line, in about 70% of the lines or more.
 - **Cannot tell:** small sums, 10 to 20% filler lines, one sum over a whole first line. Plant keys with fresh words; moving existing words makes them too easy to find. [lettersum](lettersum/FINDINGS.md)
 
+### A40. No sign of shortened Latin mixed with filler, simple codes only
+- **Out:** running Latin, one fixed unshared code per word, at 50% scattered or 25% and more in runs or lines, or with no filler at all.
+- **Cannot tell:** 10 to 25% scattered, several or shared codes, 10% in runs. Lists, names and other languages were not tested.
+- **Trap:** "common words bunch over short stretches" was only the fit of a word with the very next word. Leave the next word out before claiming two kinds of text.
+- **Tool:** same ordered word pairs 2 to 10 words apart, on separate halves of the sheets. [mixlatin](mixlatin/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

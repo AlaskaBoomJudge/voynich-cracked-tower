@@ -1,0 +1,19 @@
+found = above writers' mean + 2 sd on the build texts
+lags 2-6, sum              bar   3.8 | shuffled own 0.25: 4.3 6/8 | shuffled voy 0.25: 4.3 5/8 | writers own 0.25: 6.5 5/8 | writers voy 0.25: 6.0 5/8 | jackdaw: 2.1 1/20 | kestrel: 0.9 0/20
+lags 2-6, top 30 words     bar   4.3 | shuffled own 0.25: 9.0 6/8 | shuffled voy 0.25: 7.2 5/8 | writers own 0.25: 9.6 6/8 | writers voy 0.25: 9.2 5/8 | jackdaw: 2.2 1/20 | kestrel: 1.0 0/20
+lags 2-6, top 80 words     bar   4.4 | shuffled own 0.25: 7.4 6/8 | shuffled voy 0.25: 6.0 5/8 | writers own 0.25: 9.2 6/8 | writers voy 0.25: 9.0 5/8 | jackdaw: 2.2 1/20 | kestrel: 1.1 0/20
+lags 2-6, pairs over 1.5   bar   5.0 | shuffled own 0.25: 8.4 5/8 | shuffled voy 0.25: 6.9 5/8 | writers own 0.25: 10.6 6/8 | writers voy 0.25: 8.1 7/8 | jackdaw: 2.7 1/20 | kestrel: 1.1 0/20
+lags 2-6, pairs over 2.5   bar   4.2 | shuffled own 0.25: 21.9 7/8 | shuffled voy 0.25: 17.2 6/8 | writers own 0.25: 18.0 7/8 | writers voy 0.25: 15.4 7/8 | jackdaw: 1.2 1/20 | kestrel: 0.2 0/20
+lags 2-6, top pattern      bar   3.2 | shuffled own 0.25: 14.4 7/8 | shuffled voy 0.25: 11.4 6/8 | writers own 0.25: 12.3 6/8 | writers voy 0.25: 15.6 7/8 | jackdaw: 1.0 1/20 | kestrel: 0.6 0/20
+lags 1-6, sum              bar  14.9 | shuffled own 0.25: 7.1 0/8 | shuffled voy 0.25: 6.5 0/8 | writers own 0.25: 11.9 1/8 | writers voy 0.25: 11.4 0/8 | jackdaw: 11.7 1/20 | kestrel: 8.3 0/20
+lags 1-6, top 30 words     bar  28.1 | shuffled own 0.25: 16.1 2/8 | shuffled voy 0.25: 13.0 0/8 | writers own 0.25: 22.7 2/8 | writers voy 0.25: 19.6 0/8 | jackdaw: 21.7 2/20 | kestrel: 14.8 0/20
+lags 1-6, top 80 words     bar  23.9 | shuffled own 0.25: 13.5 0/8 | shuffled voy 0.25: 11.5 0/8 | writers own 0.25: 20.2 2/8 | writers voy 0.25: 17.5 0/8 | jackdaw: 18.1 2/20 | kestrel: 12.5 0/20
+lags 1-6, pairs over 1.5   bar  22.9 | shuffled own 0.25: 14.3 2/8 | shuffled voy 0.25: 14.6 1/8 | writers own 0.25: 24.6 5/8 | writers voy 0.25: 17.2 2/8 | jackdaw: 18.4 1/20 | kestrel: 12.5 0/20
+lags 1-6, pairs over 2.5   bar  33.5 | shuffled own 0.25: 38.4 5/8 | shuffled voy 0.25: 27.8 2/8 | writers own 0.25: 40.9 5/8 | writers voy 0.25: 34.5 4/8 | jackdaw: 25.2 0/20 | kestrel: 14.6 0/20
+lags 1-6, top pattern      bar  34.3 | shuffled own 0.25: 29.3 3/8 | shuffled voy 0.25: 32.7 3/8 | writers own 0.25: 24.5 2/8 | writers voy 0.25: 29.7 3/8 | jackdaw: 24.4 2/20 | kestrel: 16.6 0/20
+lags 2-10, sum             bar   3.9 | shuffled own 0.25: 5.1 6/8 | shuffled voy 0.25: 4.9 5/8 | writers own 0.25: 6.6 5/8 | writers voy 0.25: 6.2 5/8 | jackdaw: 1.7 1/20 | kestrel: 0.9 0/20
+lags 2-10, top 30 words    bar   4.6 | shuffled own 0.25: 10.6 6/8 | shuffled voy 0.25: 7.7 5/8 | writers own 0.25: 10.6 7/8 | writers voy 0.25: 10.5 6/8 | jackdaw: 1.8 1/20 | kestrel: 1.0 0/20
+lags 2-10, top 80 words    bar   4.5 | shuffled own 0.25: 8.6 6/8 | shuffled voy 0.25: 7.2 5/8 | writers own 0.25: 9.8 6/8 | writers voy 0.25: 9.7 5/8 | jackdaw: 2.1 1/20 | kestrel: 1.1 0/20
+lags 2-10, pairs over 1.5  bar   5.3 | shuffled own 0.25: 10.0 6/8 | shuffled voy 0.25: 8.5 5/8 | writers own 0.25: 12.1 6/8 | writers voy 0.25: 8.9 7/8 | jackdaw: 3.1 1/20 | kestrel: 1.2 0/20
+lags 2-10, pairs over 2.5  bar   4.2 | shuffled own 0.25: 26.9 6/8 | shuffled voy 0.25: 17.8 6/8 | writers own 0.25: 20.8 7/8 | writers voy 0.25: 16.7 7/8 | jackdaw: 0.9 1/20 | kestrel: 0.2 0/20
+lags 2-10, top pattern     bar   3.9 | shuffled own 0.25: 16.0 8/8 | shuffled voy 0.25: 13.2 7/8 | writers own 0.25: 14.3 7/8 | writers voy 0.25: 16.9 7/8 | jackdaw: 1.0 1/20 | kestrel: 0.3 0/20

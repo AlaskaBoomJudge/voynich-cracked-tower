@@ -1,0 +1,5 @@
+ZL: 8 seeds. their searched subset z median 12.1 (9.5 to 13.7); with a word skipped 0.6; ALL words, no subset 21.4 (19.8 to 26.0); random half 5.6 (2.5 to 6.9); writers, all words: mean 12.2, highest 18.4, at or above: 0/64
+IT: 8 seeds. their searched subset z median 7.6 (5.0 to 11.5); with a word skipped -0.9; ALL words, no subset 18.0 (16.7 to 20.0); random half 3.9 (1.8 to 6.9); writers, all words: mean 12.2, highest 18.4, at or above: 1/64
+same ZL, other seed: likeness of the picked set (correlation) 0.17
+same IT, other seed: likeness of the picked set (correlation) 0.10
+ZL against IT2a: 0.09

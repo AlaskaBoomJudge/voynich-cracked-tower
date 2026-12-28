@@ -1,0 +1,6 @@
+ZL next word, taken out: everything (61 directions): z left clean 0.1, yardstick 11.9, nothing out 31.4; share explained 0.81, by dealt spellings 0.43
+ZL next word, taken out: first sign and last signs (35 directions): z left clean 1.3, yardstick 20.5, nothing out 31.4; share explained 0.72, by dealt spellings 0.25
+ZL next word, taken out: inside signs and length (16 directions): z left clean 13.7, yardstick 25.2, nothing out 31.4; share explained 0.47, by dealt spellings 0.11
+IT next word, taken out: everything (61 directions): z left clean -0.0, yardstick 13.3, nothing out 29.2; share explained 0.80, by dealt spellings 0.37
+IT next word, taken out: first sign and last signs (35 directions): z left clean 2.5, yardstick 21.4, nothing out 29.2; share explained 0.71, by dealt spellings 0.22
+IT next word, taken out: inside signs and length (17 directions): z left clean 3.9, yardstick 23.4, nothing out 29.2; share explained 0.45, by dealt spellings 0.11

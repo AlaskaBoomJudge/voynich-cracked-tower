@@ -1,0 +1,163 @@
+##### 1. KEPT-ASIDE PLANTED TEXTS (saved 22:54, before the Voynich was scored)
+KNOWN TEXTS, kept. Found = p x 3 tests <= .05 after variants (4, 2, 3), against shuffles, sheets and both writers. truth: how well test 2's split matches the real one (0 to 1)
+case                                   test1  test2  test3  any    | median z of each variant | truth
+null jackdaw                            0/24   1/24   0/24   1/24 |    3.4    5.3   17.4   22.3 |    5.8    0.4 |   -0.3   -0.0   -0.1
+null kestrel                            0/24   0/24   0/24   0/24 |    1.4    2.9   13.1   18.8 |    4.1    0.3 |    0.2   -0.0   -0.3
+null shuffled                           0/20   0/20   2/20   2/20 |   -0.0   -0.4   -0.1    0.1 |    0.5    0.3 |   -0.6   -0.0   -0.2
+case none own 1 all                     8/12  11/12   8/12  11/12 |    6.6   12.8   14.5   20.3 |   54.5   13.0 |   -0.3    4.3    0.6 | 0.00
+case none voy 1 all                    10/12  12/12   8/12  12/12 |    7.5   14.5    3.1    3.6 |   57.8   15.1 |   -1.0    3.8   -0.1 | 0.00
+case shuffled own 0.1 lines            12/12   4/12   5/12  12/12 |   61.8   38.1  138.2   90.1 |   12.3    8.5 |   -0.5    1.8    0.6 | 0.19
+case shuffled own 0.1 one               0/12   0/12   3/12   3/12 |    0.0   -0.2   -0.1   -0.2 |   -0.3   -0.4 |   -0.3    0.5    0.7 | 0.01
+case shuffled own 0.1 runs             12/12   5/12   5/12  12/12 |   19.1   29.2   62.5   81.1 |    8.7    5.9 |   -0.6    2.1    0.0 | 0.27
+case shuffled own 0.25 lines           12/12  10/12   6/12  12/12 |  119.0   73.2  194.2  132.7 |   31.0   18.5 |    0.7    4.8    0.3 | 0.10
+case shuffled own 0.25 one              0/12   1/12   3/12   4/12 |    0.7    0.7   -0.0    1.0 |    2.1    1.7 |    0.8    0.1    0.6 | 0.07
+case shuffled own 0.25 runs            12/12  11/12   7/12  12/12 |   29.9   51.4   68.6   95.6 |   20.3    9.2 |    0.6    4.0    0.8 | 0.24
+case shuffled own 0.5 lines            12/12  12/12   9/12  12/12 |  131.8   85.4  225.1  142.6 |   45.4   22.0 |    3.4    6.2    0.7 | 0.04
+case shuffled own 0.5 one               2/12   7/12   7/12   9/12 |    2.4    3.4    5.8    7.1 |   14.5    7.4 |    1.5    1.2    2.1 | 0.26
+case shuffled own 0.5 runs             12/12  10/12  10/12  12/12 |   26.4   49.8   56.2   91.9 |   28.2    9.3 |    1.7    4.3    1.7 | 0.20
+case shuffled voy 0.1 lines            12/12   4/12   0/12  12/12 |   40.8   24.3   16.9    9.0 |    6.8    4.4 |   -0.1    0.1    0.6 | 0.18
+case shuffled voy 0.1 one               0/12   0/12   2/12   2/12 |    0.5    0.6    0.0   -0.2 |    0.3    0.4 |   -0.2    0.4   -0.4 | 0.03
+case shuffled voy 0.1 runs              9/12   3/12   3/12  10/12 |    4.2   15.0    3.2    7.6 |    4.0    3.0 |    0.4    0.2    0.4 | 0.15
+case shuffled voy 0.25 lines           12/12  10/12   6/12  12/12 |   70.2   41.4   45.2   27.4 |   19.8   11.9 |    0.5    2.2    0.9 | 0.19
+case shuffled voy 0.25 one              0/12   0/12   5/12   5/12 |   -0.1    0.3   -0.3    0.3 |    2.0    1.5 |   -0.1    1.5    0.9 | 0.09
+case shuffled voy 0.25 runs            12/12   7/12   4/12  12/12 |   16.5   29.5   12.1   16.2 |   11.8    5.3 |    0.7    0.5    1.4 | 0.23
+case shuffled voy 0.5 lines            12/12  12/12   5/12  12/12 |   96.7   59.7   49.7   32.0 |   37.0   15.1 |    1.6    2.1    1.6 | 0.14
+case shuffled voy 0.5 one               5/12  10/12   2/12  10/12 |    2.9    6.4    0.3    0.1 |   18.0    9.8 |    1.0    1.1    1.4 | 0.30
+case shuffled voy 0.5 runs             12/12  10/12   4/12  12/12 |   14.8   32.6    9.3   17.1 |   22.4    5.7 |    0.7    1.0    2.3 | 0.24
+case writers own 0.1 lines             12/12  10/12   4/12  12/12 |   62.4   37.2  134.4   94.4 |   15.4    8.7 |   -0.9    0.9    0.3 | 0.17
+case writers own 0.1 one                0/12   0/12   6/12   6/12 |    1.8    3.5   12.7   16.5 |    3.0    0.1 |   -0.9    1.8   -0.3 | 0.01
+case writers own 0.1 runs              12/12  10/12   4/12  12/12 |   21.1   30.7   62.4   79.5 |   13.7    6.1 |    0.1    0.8    0.8 | 0.27
+case writers own 0.25 lines            12/12  11/12   6/12  12/12 |  113.3   71.1  190.7  124.8 |   33.2   19.3 |    0.2    3.3    0.8 | 0.08
+case writers own 0.25 one               0/12   1/12   6/12   6/12 |    1.7    2.5    9.6   12.1 |    3.6    1.2 |    0.4    2.5    0.7 | 0.05
+case writers own 0.25 runs             12/12  12/12   7/12  12/12 |   27.6   47.4   69.1  103.7 |   27.6   11.6 |    0.3    0.6    1.6 | 0.25
+case writers own 0.5 lines             12/12  12/12   9/12  12/12 |  141.9   90.3  218.8  141.0 |   50.1   24.3 |    2.6    4.9    0.0 | 0.06
+case writers own 0.5 one                2/12   8/12   6/12   9/12 |    2.5    3.1    6.8    7.3 |   17.2   10.4 |    1.0    1.6    1.5 | 0.29
+case writers own 0.5 runs              12/12  12/12   6/12  12/12 |   26.6   50.0   56.7   89.7 |   33.5   10.6 |    2.5    0.8    1.3 | 0.19
+case writers voy 0.1 lines             12/12   7/12   1/12  12/12 |   41.5   21.6   23.8   22.6 |   10.7    4.3 |    0.1    0.0    0.5 | 0.12
+case writers voy 0.1 one                0/12   0/12   3/12   3/12 |    1.9    3.4   12.3   17.2 |    4.1    0.9 |   -0.0    0.2   -0.1 | 0.01
+case writers voy 0.1 runs              10/12   1/12   2/12  11/12 |    5.0   17.5   14.2   20.7 |    7.9    2.7 |    0.0    0.1    0.8 | 0.15
+case writers voy 0.25 lines            12/12  11/12   6/12  12/12 |   70.2   41.9   42.7   28.0 |   23.3   11.1 |   -0.0    2.6    1.3 | 0.17
+case writers voy 0.25 one               0/12   0/12   3/12   3/12 |    1.6    1.8    7.4   11.6 |    4.4    2.3 |   -0.1    0.2    0.5 | 0.08
+case writers voy 0.25 runs             12/12   8/12   6/12  12/12 |   16.1   30.0   17.5   23.6 |   14.1    5.6 |    0.6    1.4    1.6 | 0.20
+case writers voy 0.5 lines             12/12  11/12   5/12  12/12 |   96.8   62.0   55.0   35.3 |   39.7   17.8 |    1.4    1.7    1.7 | 0.14
+case writers voy 0.5 one                3/12   9/12   3/12   9/12 |    2.7    7.0    1.2    3.7 |   17.6   10.3 |    1.0    0.2    2.3 | 0.27
+case writers voy 0.5 runs              12/12  10/12   3/12  12/12 |   12.4   30.2   12.2   20.3 |   24.0    6.2 |    1.2    1.2    1.7 | 0.19
+
+##### 2. VOYNICH, frozen methods (finished 22:57)
+
+== ZL, all scribes, 31803 words
+test 1: p 0.0006, times three 0.0018 (shuffles and sheets only 2.4e-05); best variant: common words, run
+    common words, line                   z    4.6, sheets t   3.2 | Jackdaw z   2.5 (sd  1.8, highest   6.4) | Kestrel z   1.5 (sd  1.2, highest   3.8) | p shuffles, sheets 0.0012, p writers 0.12
+    common words, run                    z   11.6, sheets t   4.8 | Jackdaw z   3.8 (sd  1.9, highest   9.6) | Kestrel z   2.9 (sd  1.8, highest   8.2) | p shuffles, sheets 8.1e-06, p writers 0.00015
+    spelling, line                       z   21.4, sheets t   5.1 | Jackdaw z  17.2 (sd  2.6, highest  21.9) | Kestrel z  14.2 (sd  1.7, highest  17.7) | p shuffles, sheets 3.2e-06, p writers 0.058
+    spelling, run                        z   24.7, sheets t   5.3 | Jackdaw z  22.4 (sd  2.6, highest  28.2) | Kestrel z  19.2 (sd  2.3, highest  25.2) | p shuffles, sheets 2e-06, p writers 0.2
+test 2: p 0.0068, times three 0.02 (shuffles and sheets only 0.015); best variant: all pairs
+    all pairs                            z   10.6, sheets t   5.2, against splits from shuffled text t  3.5 | Jackdaw z   6.1 (sd  1.6, highest  10.7) | Kestrel z   4.2 (sd  1.5, highest   6.9) | p shuffles, sheets 0.0025, p writers 0.0034
+    only pairs with something skipped    z    0.4, sheets t   5.2, against splits from shuffled text t  0.6 | Jackdaw z   0.7 (sd  1.2, highest   3.8) | Kestrel z   0.3 (sd  1.1, highest   2.5) | p shuffles, sheets 0.34, p writers 0.58
+test 3: p 1, times three 1 (shuffles and sheets only 0); best variant: two humps
+    three signs agree                    z   -1.2, sheets t  -1.0 | Jackdaw z  -0.4 (sd  1.2, highest   2.4) | Kestrel z  -0.2 (sd  1.1, highest   3.2) | p shuffles, sheets 0.89, p writers 0.81
+    two humps                            z    0.6, sheets t   0.0 | Jackdaw z   0.4 (sd  1.0, highest   5.0) | Kestrel z   0.3 (sd  1.1, highest   5.9) | p shuffles, sheets 0, p writers 0.4
+    same split as test 2                 z   -0.2, sheets t  -0.4 | Jackdaw z  -0.1 (sd  0.9, highest   1.6) | Kestrel z  -0.0 (sd  1.1, highest   2.9) | p shuffles, sheets 0.64, p writers 0.56
+
+== IT, all scribes, 31347 words
+test 1: p 0.00053, times three 0.0016 (shuffles and sheets only 5.1e-05); best variant: common words, run
+    common words, line                   z    8.8, sheets t   3.8 | Jackdaw z   2.5 (sd  1.8, highest   6.4) | Kestrel z   1.5 (sd  1.2, highest   3.8) | p shuffles, sheets 0.00024, p writers 0.00049
+    common words, run                    z   11.9, sheets t   4.0 | Jackdaw z   3.8 (sd  1.9, highest   9.6) | Kestrel z   2.9 (sd  1.8, highest   8.2) | p shuffles, sheets 0.00013, p writers 8.6e-05
+    spelling, line                       z   20.3, sheets t   4.8 | Jackdaw z  17.2 (sd  2.6, highest  21.9) | Kestrel z  14.2 (sd  1.7, highest  17.7) | p shuffles, sheets 8.4e-06, p writers 0.12
+    spelling, run                        z   24.4, sheets t   5.0 | Jackdaw z  22.4 (sd  2.6, highest  28.2) | Kestrel z  19.2 (sd  2.3, highest  25.2) | p shuffles, sheets 4.3e-06, p writers 0.23
+test 2: p 0.23, times three 0.69 (shuffles and sheets only 0.02); best variant: all pairs
+    all pairs                            z    8.0, sheets t   5.6, against splits from shuffled text t  3.3 | Jackdaw z   6.1 (sd  1.6, highest  10.7) | Kestrel z   4.2 (sd  1.5, highest   6.9) | p shuffles, sheets 0.0034, p writers 0.11
+    only pairs with something skipped    z    0.5, sheets t   5.6, against splits from shuffled text t  0.8 | Jackdaw z   0.7 (sd  1.2, highest   3.8) | Kestrel z   0.3 (sd  1.1, highest   2.5) | p shuffles, sheets 0.31, p writers 0.56
+test 3: p 0.25, times three 0.75 (shuffles and sheets only 0); best variant: two humps
+    three signs agree                    z   -0.9, sheets t  -1.0 | Jackdaw z  -0.4 (sd  1.2, highest   2.4) | Kestrel z  -0.2 (sd  1.1, highest   3.2) | p shuffles, sheets 0.83, p writers 0.72
+    two humps                            z    1.9, sheets t   0.0 | Jackdaw z   0.4 (sd  1.0, highest   5.0) | Kestrel z   0.3 (sd  1.1, highest   5.9) | p shuffles, sheets 0, p writers 0.083
+    same split as test 2                 z    0.6, sheets t   0.8 | Jackdaw z  -0.1 (sd  0.9, highest   1.6) | Kestrel z  -0.0 (sd  1.1, highest   2.9) | p shuffles, sheets 0.27, p writers 0.28
+
+== style A alone, a look only: z of ZL, IT2a | 10 Jackdaw, 10 Kestrel: mean (highest)
+    test 1 common words, line                      2.3    0.3 |   0.3 (  1.2),  -0.1 (  1.6)
+    test 1 common words, run                       2.9    1.8 |   0.5 (  2.3),   0.2 (  2.3)
+    test 1 spelling, line                          8.3    6.9 |   6.2 ( 10.2),   3.4 (  7.0)
+    test 1 spelling, run                           9.0    7.8 |   9.4 ( 13.7),   4.9 (  8.0)
+    test 2 all pairs                               1.4    1.5 |   2.0 (  3.6),   1.2 (  4.2)
+    test 2 only pairs with something skipped      -1.7   -0.1 |   0.2 (  1.7),  -0.2 (  1.4)
+    test 3 three signs agree                      -1.5   -2.1 |   0.3 (  1.4),   0.6 (  2.9)
+    test 3 two humps                              -0.0   -0.0 |   0.6 (  2.5),   0.2 (  1.9)
+    test 3 same split as test 2                   -0.1   -1.7 |  -0.5 (  0.4),   0.1 (  1.3)
+
+== style B alone, a look only: z of ZL, IT2a | 10 Jackdaw, 10 Kestrel: mean (highest)
+    test 1 common words, line                      4.2    3.8 |   1.7 (  4.3),   2.1 (  3.2)
+    test 1 common words, run                       8.3    5.9 |   2.5 (  6.2),   2.2 (  3.6)
+    test 1 spelling, line                         18.9   15.6 |  14.0 ( 18.4),  12.0 ( 15.5)
+    test 1 spelling, run                          24.8   24.1 |  18.7 ( 21.2),  17.2 ( 20.2)
+    test 2 all pairs                               8.6    2.2 |   4.1 (  7.1),   3.5 (  5.2)
+    test 2 only pairs with something skipped      -2.6   -2.4 |   0.4 (  2.8),   0.0 (  1.0)
+    test 3 three signs agree                      -1.9   -1.2 |  -0.5 (  1.5),  -0.1 (  2.2)
+    test 3 two humps                               0.2    0.1 |  -0.0 (  0.1),   0.0 (  0.1)
+    test 3 same split as test 2                    2.4   -1.3 |   0.2 (  1.7),   0.3 (  1.2)
+
+##### 3. LOOKS MADE AFTERWARD (after.py; cannot change the verdict)
+128 filler-only texts from the writers
+ZL test 1: passes in 8 of 8 seeds; p x 3 from 9.9e-05 to 0.03
+    common words, line                   z median   5.7 (  4.6 to   6.9); writers at or above the median 4/128, highest writer 6.4
+    common words, run                    z median  12.1 (  9.6 to  14.5); writers at or above the median 0/128, highest writer 9.6
+    spelling, line                       z median  20.9 ( 19.5 to  23.8); writers at or above the median 8/128, highest writer 23.2
+    spelling, run                        z median  26.3 ( 22.9 to  29.5); writers at or above the median 5/128, highest writer 28.2
+ZL test 2: passes in 6 of 8 seeds; p x 3 from 0.00066 to 0.13
+    all pairs                            z median  11.8 ( 10.2 to  17.6); writers at or above the median 1/128, highest writer 12.3
+    only pairs with something skipped    z median   0.7 ( -2.4 to   1.3); writers at or above the median 54/128, highest writer 3.8
+ZL test 3: passes in 0 of 8 seeds; p x 3 from 1.3 to 3
+    three signs agree                    z median  -1.2 ( -1.3 to  -1.2); writers at or above the median 102/128, highest writer 3.2
+    two humps                            z median   0.6 (  0.6 to   0.6); writers at or above the median 10/128, highest writer 5.9
+    same split as test 2                 z median  -0.7 ( -1.9 to   1.2); writers at or above the median 98/128, highest writer 2.9
+IT test 1: passes in 8 of 8 seeds; p x 3 from 0.0011 to 0.04
+    common words, line                   z median   7.6 (  6.7 to  10.4); writers at or above the median 0/128, highest writer 6.4
+    common words, run                    z median  10.9 (  9.4 to  13.0); writers at or above the median 0/128, highest writer 9.6
+    spelling, line                       z median  20.0 ( 18.4 to  24.1); writers at or above the median 13/128, highest writer 23.2
+    spelling, run                        z median  23.9 ( 22.4 to  25.7); writers at or above the median 19/128, highest writer 28.2
+IT test 2: passes in 2 of 8 seeds; p x 3 from 0.002 to 3
+    all pairs                            z median   8.6 (  5.7 to  16.6); writers at or above the median 5/128, highest writer 12.3
+    only pairs with something skipped    z median  -0.4 ( -1.4 to   2.6); writers at or above the median 97/128, highest writer 3.8
+IT test 3: passes in 0 of 8 seeds; p x 3 from 0.39 to 0.75
+    three signs agree                    z median  -0.9 ( -0.9 to  -0.8); writers at or above the median 92/128, highest writer 3.2
+    two humps                            z median   1.9 (  1.9 to   1.9); writers at or above the median 7/128, highest writer 5.9
+    same split as test 2                 z median   0.2 ( -1.5 to   1.9); writers at or above the median 46/128, highest writer 2.9
+
+kept planted texts: lowest, median, highest z of 'common words, run' | spelling, run | test 2 all pairs; ZL 12.1 26.3 11.8, IT2a 10.9 23.9 8.6
+writers own 0.1 one           -0.4    3.5    6.7 |   13.3   16.5   19.6 |    1.3    3.0    5.6
+writers own 0.1 runs          16.5   30.7   58.2 |   71.9   79.5   94.2 |    8.5   13.7   26.7
+writers own 0.1 lines         21.4   37.2   59.4 |   85.0   94.4  104.4 |   10.8   15.4   29.7
+writers own 0.25 one           0.6    2.5    5.4 |    8.8   12.1   16.0 |    0.5    3.6    8.0
+writers own 0.25 runs         36.2   47.4   69.8 |   90.0  103.7  117.3 |   13.1   27.6   41.5
+writers own 0.25 lines        55.6   71.1   87.7 |  112.0  124.8  141.5 |   24.3   33.2   49.2
+writers own 0.5 one           -0.3    3.1   14.0 |    3.4    7.3   13.4 |    4.4   17.2   39.9
+writers own 0.5 runs          40.5   50.0   64.2 |   71.3   89.7  100.3 |   11.3   33.5   71.5
+writers own 0.5 lines         76.5   90.3  108.0 |  124.8  141.0  165.1 |   37.6   50.1   61.6
+writers voy 0.1 one           -0.4    3.4    4.9 |   13.4   17.2   21.0 |    1.5    4.1    6.7
+writers voy 0.1 runs           6.6   17.5   39.3 |   15.3   20.7   24.4 |    5.6    7.9   19.1
+writers voy 0.1 lines         10.7   21.6   30.6 |   15.9   22.6   27.4 |    8.3   10.7   20.0
+writers voy 0.25 one           1.0    1.8    4.8 |    8.3   11.6   14.4 |    0.5    4.4    9.9
+writers voy 0.25 runs         24.2   30.0   42.6 |   12.8   23.6   33.6 |    8.3   14.1   30.1
+writers voy 0.25 lines        33.7   41.9   57.4 |   20.7   28.0   45.7 |   17.7   23.3   39.5
+writers voy 0.5 one            1.5    7.0   12.5 |    1.3    3.7    5.6 |    4.7   17.6   32.9
+writers voy 0.5 runs          15.1   30.2   38.0 |   10.9   20.3   31.9 |    9.5   24.0   48.5
+writers voy 0.5 lines         52.0   62.0   67.1 |   24.7   35.3   50.0 |   28.3   39.7   62.4
+shuffled own 0.1 one          -1.6   -0.2    1.1 |   -2.2   -0.2    1.5 |   -2.1   -0.3    1.6
+shuffled own 0.1 runs         20.4   29.2   67.7 |   70.9   81.1   87.7 |    1.3    8.7   27.3
+shuffled own 0.1 lines        24.2   38.1   69.7 |   73.9   90.1  102.5 |    7.8   12.3   30.4
+shuffled own 0.25 one         -1.4    0.7    2.4 |   -1.4    1.0    3.0 |    0.0    2.1    8.1
+shuffled own 0.25 runs        36.7   51.4   65.9 |   84.5   95.6  112.4 |    8.4   20.3   35.7
+shuffled own 0.25 lines       54.6   73.2  102.1 |  117.9  132.7  142.3 |   21.6   31.0   40.9
+shuffled own 0.5 one           0.2    3.4   12.7 |    0.3    7.1   11.9 |    1.2   14.5   33.0
+shuffled own 0.5 runs         35.9   49.8   67.5 |   82.8   91.9  108.7 |    8.8   28.2   44.1
+shuffled own 0.5 lines        77.0   85.4  111.9 |  120.2  142.6  158.6 |   32.1   45.4   66.3
+shuffled voy 0.1 one          -1.1    0.6    2.9 |   -3.5   -0.2    1.8 |   -1.0    0.3    1.0
+shuffled voy 0.1 runs          4.2   15.0   35.5 |    2.0    7.6   13.5 |    0.3    4.0   19.9
+shuffled voy 0.1 lines        10.6   24.3   38.9 |    1.6    9.0   20.8 |    3.1    6.8   13.2
+shuffled voy 0.25 one         -0.9    0.3    3.6 |   -1.1    0.3    2.0 |    1.1    2.0    4.9
+shuffled voy 0.25 runs        24.1   29.5   39.9 |    7.6   16.2   32.2 |    3.2   11.8   23.2
+shuffled voy 0.25 lines       32.4   41.4   52.1 |   10.5   27.4   34.9 |    9.3   19.8   33.0
+shuffled voy 0.5 one          -1.3    6.4   12.1 |   -1.2    0.1    5.1 |    7.9   18.0   38.0
+shuffled voy 0.5 runs         18.2   32.6   36.6 |    7.0   17.1   27.0 |    7.1   22.4   41.2
+shuffled voy 0.5 lines        50.4   59.7   73.9 |   16.1   32.0   54.9 |   22.4   37.0   47.5
+none own 1 all                 1.6   12.8   32.3 |    3.5   20.3   27.5 |   17.5   54.5  101.6
+none voy 1 all                 3.1   14.5   34.9 |   -1.0    3.6   13.1 |   31.5   57.8  118.1

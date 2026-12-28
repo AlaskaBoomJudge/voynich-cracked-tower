@@ -1,0 +1,13 @@
+# Shorthand Latin mixed with filler? Rules, written before running
+2026-12-27, Opus 5.6. The owner's idea: part of the words are real (Latin in some odd shorthand), the rest is filler. This would hide the grammar earlier tests failed to find.
+Known before writing this: oneword/ found odd words bunch in some lines instead of one per line (its attack was still running). So test 1 below is not a fresh surprise in ZL; it only counts if it goes beyond what drift and filler-only texts do.
+
+**Texts with known answers come first.** Filler: (a) lines from our own no-message writers, trained on or built from the Voynich, (b) Voynich lines with word order shuffled inside page and place. Real part: running Latin prose (herbal or medical where on disk), shortened with recipes from shorthand/recipes.py, spelled in Voynich signs, words kept in their Latin order. Two looks: *own look* (letter for letter) and *Voynich look* (each shortened word gets one fixed word that Voynich spelling makes likely, so spelling gives nothing away). Shares: 0, 10, 25, 50%. Three ways to mix: scattered one by one, in runs of 3 to 8 words, whole lines. At least 8 texts for each case, half to build with, half kept aside. Also 100% shortened Latin.
+
+**Test 1. Two kinds of stretch.** Do lines (and runs of words) fall into two kinds more than page, place in page, paragraph place, line length and slow drift explain? Compared with filler-only texts, not only with shuffles.
+**Test 2. A hidden subset that hangs together.** Learn on half the sheets a split of the common words into "real" and "filler" that makes the real words, read with the filler skipped, predict each other best. Score it on the other half against shuffles that keep page, place and word, and against splits learned from shuffled text. Both directions, several splits of sheets.
+**Test 3. Two kinds of word.** Real words should come back by subject and have few near-spellings; filler should have many near-spellings and follow the neighbors. Do word types separate into two groups on these, beyond what word length and frequency give, and is it the same split as in test 2?
+
+**Pass.** p <= .05 after correction for three tests and all variants, in ZL, same direction in IT2a, sheets as units, **and** stronger than filler-only writers. All three scribes together, then style A and B apart as a look only.
+**Power rule.** For every case say how often the kept-aside texts are found. A case found under 80% of the time is "cannot tell", never "no". If no 25% case is found, the whole test is "cannot tell".
+**If something passes** it says "two kinds of words", not Latin. **No search for Latin readings and no word lists offered as a message**: with free choice of words some Latin always comes out.

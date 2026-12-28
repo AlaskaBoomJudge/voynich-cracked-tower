@@ -1,0 +1,30 @@
+picked measure: lags 2-10, top pattern, bar 3.9. 48 kept writers: mean 1.8, sd 1.6, highest 7.0, over the bar 5
+IT                                 median    2.7 (  2.5 to   3.1) found 0/5, above every kept writer 0 | 'pairs over 2.5'   0.1 | 'sum'   0.1
+ZL                                 median    0.4 ( -0.2 to   0.7) found 0/5, above every kept writer 0 | 'pairs over 2.5'   0.3 | 'sum'  -0.3
+case shuffled own 0.1 one          median   -0.4 ( -1.2 to  33.8) found 1/12, above every kept writer 1 | 'pairs over 2.5'  -0.2 | 'sum'   0.1
+case shuffled own 0.25 one         median    6.5 ( -1.2 to 110.6) found 9/12, above every kept writer 5 | 'pairs over 2.5'   9.5 | 'sum'   2.8
+case shuffled own 0.5 one          median   38.5 (  9.3 to  92.1) found 12/12, above every kept writer 12 | 'pairs over 2.5'  41.1 | 'sum'   9.6
+case shuffled voy 0.1 one          median    0.2 ( -1.5 to  13.4) found 1/12, above every kept writer 1 | 'pairs over 2.5'  -0.3 | 'sum'   0.5
+case shuffled voy 0.25 one         median    5.8 ( -0.2 to  93.5) found 8/12, above every kept writer 5 | 'pairs over 2.5'   5.6 | 'sum'   2.8
+case shuffled voy 0.5 one          median   37.9 ( 15.4 to  94.0) found 12/12, above every kept writer 12 | 'pairs over 2.5'  69.0 | 'sum'   9.3
+case writers own 0.1 one           median    0.6 ( -1.0 to  19.6) found 1/12, above every kept writer 1 | 'pairs over 2.5'   0.4 | 'sum'   1.2
+case writers own 0.25 one          median    6.1 (  0.1 to  76.4) found 8/12, above every kept writer 5 | 'pairs over 2.5'   9.4 | 'sum'   3.4
+case writers own 0.5 one           median   32.1 (  7.6 to 106.8) found 12/12, above every kept writer 12 | 'pairs over 2.5'  50.0 | 'sum'  10.9
+case writers voy 0.1 one           median    1.6 ( -0.4 to   8.9) found 1/12, above every kept writer 1 | 'pairs over 2.5'   0.9 | 'sum'   1.5
+case writers voy 0.25 one          median    5.1 (  2.1 to  73.7) found 7/12, above every kept writer 4 | 'pairs over 2.5'   8.9 | 'sum'   3.0
+case writers voy 0.5 one           median   48.6 ( 13.6 to  84.0) found 12/12, above every kept writer 12 | 'pairs over 2.5'  66.8 | 'sum'  11.8
+fresh u1 0.25 in ZL                median    4.0 (  0.4 to  15.1) found 3/6, above every kept writer 1 | 'pairs over 2.5'   6.2 | 'sum'   1.6
+fresh u1 0.25 in writers           median    4.6 (  1.0 to   8.0) found 3/6, above every kept writer 2 | 'pairs over 2.5'   4.5 | 'sum'   3.9
+fresh u1 0.5 in ZL                 median   21.4 (  9.6 to  29.6) found 4/4, above every kept writer 4 | 'pairs over 2.5'  17.5 | 'sum'   7.9
+fresh u1 0.5 in writers            median   20.5 (  8.4 to  23.1) found 4/4, above every kept writer 4 | 'pairs over 2.5'  29.2 | 'sum'   9.2
+fresh u4 0.25 in ZL                median    0.5 ( -0.8 to   0.9) found 0/6, above every kept writer 0 | 'pairs over 2.5'  -0.5 | 'sum'   0.2
+fresh u4 0.25 in writers           median   -0.0 ( -0.8 to   0.8) found 0/6, above every kept writer 0 | 'pairs over 2.5'   0.3 | 'sum'   1.6
+fresh u4 0.5 in ZL                 median   -0.7 ( -0.8 to  -0.2) found 0/4, above every kept writer 0 | 'pairs over 2.5'  -0.4 | 'sum'   0.5
+fresh u4 0.5 in writers            median   -0.3 ( -1.4 to   0.4) found 0/4, above every kept writer 0 | 'pairs over 2.5'  -0.4 | 'sum'   0.2
+fresh ucap20 0.25 in ZL            median    0.3 ( -0.6 to   4.4) found 1/6, above every kept writer 0 | 'pairs over 2.5'  -0.3 | 'sum'   0.2
+fresh ucap20 0.25 in writers       median    0.9 ( -0.6 to   7.9) found 1/6, above every kept writer 1 | 'pairs over 2.5'   0.3 | 'sum'   1.9
+fresh ucap20 0.5 in ZL             median   -0.3 ( -1.0 to   0.4) found 0/4, above every kept writer 0 | 'pairs over 2.5'  -0.4 | 'sum'   0.8
+fresh ucap20 0.5 in writers        median   -0.0 ( -1.0 to   2.9) found 0/4, above every kept writer 0 | 'pairs over 2.5'  -0.4 | 'sum'   1.4
+null jackdaw                       median    1.8 (  0.0 to   7.0) found 3/24, above every kept writer 0 | 'pairs over 2.5'   1.2 | 'sum'   2.2
+null kestrel                       median    1.3 ( -1.0 to   5.0) found 2/24, above every kept writer 0 | 'pairs over 2.5'   0.9 | 'sum'   0.6
+null shuffled                      median   -0.1 ( -2.0 to   2.2) found 0/20, above every kept writer 0 | 'pairs over 2.5'  -0.2 | 'sum'   0.3
