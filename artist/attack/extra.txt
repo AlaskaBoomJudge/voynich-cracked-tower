@@ -1,0 +1,22 @@
+sheet number left after others are taken out (ranks), two-sided p over the 576 deals
+line length               minus ink darkness       p 0.0052
+line length               minus words              p 0.0503
+line length               minus height+top         p 0.0191
+line length               minus words+height+top   p 0.1076
+
+line length at page size  minus ink darkness       p 0.0052
+line length at page size  minus words              p 0.0226
+line length at page size  minus height+top         p 0.0087
+line length at page size  minus words+height+top   p 0.0608
+
+width/height              minus ink darkness       p 0.0104
+width/height              minus words              p 0.0712
+width/height              minus height+top         p 0.0694
+width/height              minus words+height+top   p 0.3767
+
+words, with line length taken out p 0.3438
+rank correlation: line length and words +0.55, all 16; scribe 1 only +0.05
+six sheets with least line: ['D1', 'D3', 'D4', 'E3', 'F2', 'G1']
+inside scribe 1 (45 pairs): reader score against likeness in line length {'lines': np.float64(0.41), 'shadows': np.float64(0.22), 'chopped': np.float64(0.48)}
+pages with hand-marked lost parts: scribe 2 4/20, scribe 5 4/4, scribe 1 24/40
+sets of five: 4368 ; with the right number per booklet: 384

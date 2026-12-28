@@ -1,0 +1,49 @@
+MAIN
+lines                              stat +0.255  z +4.64  p 0.0035
+shadows                            stat +0.314  z +5.13  p 0.0017
+chopped                            stat +0.229  z +3.77  p 0.0069
+lines minus chopped                stat +0.026  z +0.69  p 0.2240
+shadows minus chopped (look)       stat +0.085  z +1.60  p 0.0608
+
+READERS
+lines reader 1                     stat +0.217  z +4.17  p 0.0035
+lines reader 2                     stat +0.292  z +4.79  p 0.0035
+shadows reader 1                   stat +0.300  z +4.85  p 0.0017
+shadows reader 2                   stat +0.328  z +5.26  p 0.0017
+chopped reader 1                   stat +0.229  z +3.77  p 0.0069
+lines 1-2 +0.86  shadows 1-2 +0.91  lines-shadows +0.75  lines-chopped +0.57
+
+POWER: points added to same-group pairs under every label deal; share found at p<=.025
+lines 0.5 0.14  lines 1 0.58  lines 1.5 1.00  lines 2 1.00  lines 2.5 1.00  lines 3 1.00  lines 4 1.00  
+shadows 0.5 0.13  shadows 1 0.43  shadows 1.5 1.00  shadows 2 1.00  shadows 2.5 1.00  shadows 3 1.00  shadows 4 1.00  
+
+LEAVE OUT F1 (scribe 5)
+lines +0.380 p 0.0035 of 288 deals
+shadows +0.433 p 0.0035 of 288 deals
+chopped +0.253 p 0.0104 of 288 deals
+
+PLAIN MEASURES by group, and scores with their differences taken out
+['box_share', 'boxshare', 'endrate', 'grain', 'height', 'height_share', 'ink', 'len', 'page_h', 'page_w', 'pieces', 'share', 'size', 'solid_share', 'top', 'wh', 'width', 'width_share']
+len          scribe 1 10034.637  others 17341.106  two-sided p 0.003
+boxshare     scribe 1     0.071  others     0.088  two-sided p 0.012
+share        scribe 1     0.292  others     0.304  two-sided p 0.594
+pieces       scribe 1    20.600  others    23.000  two-sided p 0.715
+endrate      scribe 1    16.561  others    14.806  two-sided p 0.299
+size         scribe 1  1562.475  others  1420.708  two-sided p 0.035
+ink          scribe 1     0.178  others     0.218  two-sided p 0.214
+grain        scribe 1     0.051  others     0.051  two-sided p 0.906
+width        scribe 1   829.250  others   992.917  two-sided p 0.019
+height       scribe 1  1562.475  others  1420.708  two-sided p 0.035
+wh           scribe 1     0.536  others     0.717  two-sided p 0.007
+height_share scribe 1     0.844  others     0.770  two-sided p 0.043
+width_share  scribe 1     0.592  others     0.709  two-sided p 0.019
+box_share    scribe 1     0.500  others     0.546  two-sided p 0.281
+solid_share  scribe 1     0.122  others     0.161  two-sided p 0.005
+top          scribe 1     0.117  others     0.195  two-sided p 0.042
+page_w       scribe 1  1400.000  others  1400.000  two-sided p 1.000
+page_h       scribe 1  1850.650  others  1845.333  two-sided p 0.205
+lines, measures out                stat +0.053  z +1.85  p 0.0469
+shadows, measures out              stat +0.128  z +3.08  p 0.0069
+chopped, measures out              stat +0.115  z +2.77  p 0.0139
+lines, chopped out                 stat +0.125  z +3.07  p 0.0087
+shadows, chopped out               stat +0.200  z +4.00  p 0.0035

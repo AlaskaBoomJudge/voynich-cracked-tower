@@ -245,6 +245,11 @@ None of this is a reading, and none of it shows that the text has or lacks meani
 - **Limits:** covers one clearly odd word in nearly every line, or a somewhat odd one with a simple key (first-word keys may change by page). A word that looks ordinary, a complicated key, or words in few lines would be missed. Says nothing on numbers or Latin.
 - **Trap:** words in a line resemble each other, so any unlike word looks like an "odd one out". Leave out the word right after the first. [oneword](oneword/FINDINGS.md)
 
+### A38. Plant drawings differ by scribe, mostly in amount of line
+- **Evidence:** 16 sheets, f25 to f56. Line length alone puts the five scribe 2 sheets on top (p .0035). AI readers without scribe labels: shadows p .0017, lines p .0035.
+- **Limits:** the chopped control passes too (p .0069). With line amount taken out, lines fail (p .14), shadows stay (p .007). Cutting was not blind. One artist or several, time, kind of plant: open.
+- **Before us:** Gheuens and Rapaport 2024 (features of A and B plants). [artist](artist/FINDINGS.md)
+
 ## B. Leads that nobody has attacked yet
 
 Most likely to be wrong. Good targets if you want something to break.

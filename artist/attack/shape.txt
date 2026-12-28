@@ -1,0 +1,22 @@
+SIZE                                 score +0.242 p 0.0035 | left-out booklet 0.87 right, p 0.0260, wrong: F1 F4 | likeness to readers lines +0.41 shadows +0.43 chopped +0.22
+SHAPE                                score +0.057 p 0.0903 | left-out booklet 0.60 right, p 0.2795, wrong: D2 E1 E4 F1 F4 G4 | likeness to readers lines +0.39 shadows +0.44 chopped +0.29
+BOTH                                 score +0.140 p 0.0087 | left-out booklet 0.82 right, p 0.0417, wrong: E4 F1 F4 | likeness to readers lines +0.45 shadows +0.53 chopped +0.29
+SHAPE without root measures (look)   score +0.039 p 0.1198 | left-out booklet 0.65 right, p 0.1528, wrong: D2 E1 E4 F1 G4 | likeness to readers lines +0.31 shadows +0.37 chopped +0.33
+width only                           score +0.206 p 0.0156 | left-out booklet 0.78 right, p 0.0521, wrong: F1 F4 G2 | likeness to readers lines +0.27 shadows +0.32 chopped +0.10
+line length only                     score +0.226 p 0.0035 | left-out booklet 0.92 right, p 0.0052, wrong: F1 | likeness to readers lines +0.52 shadows +0.50 chopped +0.30
+
+SINGLE MEASURES (8 looks; .05/8 = .006)
+fill      scribe 1 0.334  scribe 2 0.417  F1 0.357  p 0.0087
+sym       scribe 1 0.363  scribe 2 0.406  F1 0.428  p 0.1406
+neck      scribe 1 64.310  scribe 2 91.780  F1 80.750  p 0.2413
+rootspan  scribe 1 429.475  scribe 2 520.200  F1 299.750  p 0.2240
+rootmass  scribe 1 0.182  scribe 2 0.228  F1 0.137  p 0.1823
+topmass   scribe 1 0.206  scribe 2 0.182  F1 0.215  p 0.5677
+edge      scribe 1 13.069  scribe 2 14.770  F1 15.817  p 0.2188
+pieces    scribe 1 2.325  scribe 2 1.750  F1 5.000  p 1.0000
+
+READERS with it taken out
+lines     size out +0.151 p 0.0035 | shape out +0.172 p 0.0052 | both out +0.088 p 0.0139
+shadows   size out +0.208 p 0.0035 | shape out +0.255 p 0.0017 | both out +0.176 p 0.0035
+chopped   size out +0.172 p 0.0122 | shape out +0.167 p 0.0139 | both out +0.122 p 0.0312
+SHAPE with size taken out -0.012 p 0.4705

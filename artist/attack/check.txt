@@ -1,0 +1,117 @@
+KEY check: True {'lines': 16, 'shadows': 16, 'chopped': 16}
+
+1 OWN SCORE
+lines     +0.255 p 0.0035
+shadows   +0.314 p 0.0017
+chopped   +0.229 p 0.0069
+a1        +0.217 p 0.0035
+a2        +0.292 p 0.0035
+b1        +0.300 p 0.0017
+b2        +0.328 p 0.0017
+c1        +0.229 p 0.0069
+lin-chop  +0.026 p 0.2240
+sha-chop  +0.085 p 0.0608
+
+READER GROUPS
+a1 named ['E1', 'E2', 'G2'] | loose ['F3']
+a2 named ['D2', 'E1', 'E2', 'F3', 'G2'] | loose []
+b1 named ['E1', 'E2', 'F3', 'G2'] | loose ['D2']
+b2 named ['E1', 'E2', 'F3', 'G2'] | loose ['D2']
+c1 named ['D2', 'E2', 'F3'] | loose ['E1']
+
+MEAN RAW POINTS 0-10: s2-s2, s1-s1, s1-s2, F1-s2, F1-s1
+a1 6.70 4.27 3.30 3.40 4.20
+a2 7.60 4.62 2.80 2.60 4.20
+b1 6.80 4.91 3.10 2.40 3.50
+b2 7.10 4.78 2.92 2.60 3.30
+c1 6.20 4.91 3.86 4.40 2.80
+
+5 CLUSTERS: likeness inside minus likeness to the rest, all sets of 5 of 16
+lines scribe 2 five +0.547 rank 1 of 4368; best others: [('D2 E1 E2 F3 G2', np.float64(0.547)), ('E1 E2 F3 G2 G4', np.float64(0.4)), ('E4 F1 F4 G3 G4', np.float64(0.398))]
+   best five with no scribe 2 sheet: [('E4 F1 F4 G3 G4', np.float64(0.398)), ('D3 D4 E3 F2 G1', np.float64(0.39))]
+   scribe 1 alone, best 3 of 10: +0.512 E4 G3 G4  | scribe 2 best 3, against all: +0.536
+   scribe 1 alone, best 4 of 10: +0.477 E4 F4 G3 G4  | scribe 2 best 4, against all: +0.551
+   scribe 1 alone, best 5 of 10: +0.315 D3 E4 F4 G3 G4  | scribe 2 best 5, against all: +0.547
+   scribe 1 split 5/5: +0.290, shuffled pairs give as much 0.006
+   frozen score of the scribes +0.255: rank 9 of 8008 splits 6/10; best +0.374 D1 D3 D4 E3 F2 G1; scribe 2 against all others +0.379
+shadows scribe 2 five +0.565 rank 1 of 4368; best others: [('D2 E1 E2 F3 G2', np.float64(0.565)), ('D3 D4 E3 F2 G1', np.float64(0.473)), ('D4 E3 F2 F4 G1', np.float64(0.417))]
+   best five with no scribe 2 sheet: [('D3 D4 E3 F2 G1', np.float64(0.473)), ('D4 E3 F2 F4 G1', np.float64(0.417))]
+   scribe 1 alone, best 3 of 10: +0.295 E3 F2 G1  | scribe 2 best 3, against all: +0.594
+   scribe 1 alone, best 4 of 10: +0.324 D4 E3 F2 G1  | scribe 2 best 4, against all: +0.599
+   scribe 1 alone, best 5 of 10: +0.324 D3 D4 E3 F2 G1  | scribe 2 best 5, against all: +0.565
+   scribe 1 split 5/5: +0.241, shuffled pairs give as much 0.009
+   frozen score of the scribes +0.314: rank 2 of 8008 splits 6/10; best +0.369 D2 E1 E2 E4 F3 G2; scribe 2 against all others +0.420
+chopped scribe 2 five +0.344 rank 13 of 4368; best others: [('D1 D3 E3 F2 G1', np.float64(0.506)), ('D1 D4 E3 F2 G1', np.float64(0.44)), ('D1 D3 D4 F2 G1', np.float64(0.424))]
+   best five with no scribe 2 sheet: [('D1 D3 E3 F2 G1', np.float64(0.506)), ('D1 D4 E3 F2 G1', np.float64(0.44))]
+   scribe 1 alone, best 3 of 10: +0.414 D1 F2 G1  | scribe 2 best 3, against all: +0.519
+   scribe 1 alone, best 4 of 10: +0.425 D1 E3 F2 G1  | scribe 2 best 4, against all: +0.417
+   scribe 1 alone, best 5 of 10: +0.432 D1 D3 E3 F2 G1  | scribe 2 best 5, against all: +0.344
+   scribe 1 split 5/5: +0.365, shuffled pairs give as much 0.000
+   frozen score of the scribes +0.229: rank 28 of 8008 splits 6/10; best +0.368 D1 D3 D4 E3 F2 G1; scribe 2 against all others +0.221
+
+3 ONE NUMBER PER SHEET, sorted (* scribe 2, + scribe 5)
+squares   p 0.0017  F1 left out 0.0035  F3*:422 E2*:351 E1*:297 D2*:291 G2*:276 F1+:236 F4:226 D3:222 G1:220 G4:219 E4:217 D1:210 G3:209 F2:190 E3:178 D4:168
+line_len  p 0.0035  F1 left out 0.0035  F3*:2.5e+04 E2*:1.94e+04 E1*:1.78e+04 D2*:1.59e+04 G2*:1.41e+04 F4:1.23e+04 E4:1.22e+04 F1+:1.19e+04 G4:1.16e+04 G3:1.09e+04 D3:1.02e+04 G1:1.01e+04 E3:9.64e+03 D1:8.96e+03 D4:7.29e+03 F2:7.06e+03
+abs_len   p 0.0017  F1 left out 0.0035  E1*:3.21e+04 F3*:3.14e+04 E2*:3e+04 D2*:2.51e+04 G2*:2.09e+04 G4:2.05e+04 E4:2.03e+04 G3:1.97e+04 F1+:1.95e+04 E3:1.82e+04 F4:1.81e+04 D3:1.76e+04 G1:1.75e+04 D1:1.57e+04 F2:1.31e+04 D4:1.22e+04
+wh        p 0.0069  F1 left out 0.0035  F3*:0.887 E2*:0.786 D2*:0.737 E1*:0.7 F4:0.678 G2*:0.64 D3:0.596 F2:0.556 F1+:0.552 G1:0.539 D4:0.523 D1:0.522 E4:0.5 G3:0.498 G4:0.48 E3:0.467
+width     p 0.0191  F1 left out 0.0035  E1*:1.13e+03 E2*:1.1e+03 D2*:1.04e+03 F3*:1.03e+03 F2:932 F4:918 D3:915 G2*:863 G1:834 D1:814 G3:807 F1+:793 E3:792 D4:786 G4:750 E4:746
+height    p 0.0347  F1 left out 0.0556  E3:1.7e+03 F2:1.67e+03 E1*:1.63e+03 G3:1.62e+03 D1:1.58e+03 G4:1.56e+03 G1:1.56e+03 D3:1.56e+03 E4:1.5e+03 D4:1.5e+03 D2*:1.47e+03 F1+:1.45e+03 E2*:1.42e+03 G2*:1.37e+03 F4:1.36e+03 F3*:1.18e+03
+solid     p 0.0052  F1 left out 0.0035  E1*:0.207 E2*:0.19 G2*:0.166 D2*:0.148 E3:0.145 F3*:0.143 F2:0.141 G4:0.134 E4:0.133 G3:0.125 D3:0.123 G1:0.12 D1:0.113 F1+:0.113 F4:0.105 D4:0.08
+top       p 0.0417  F1 left out 0.0243  F3*:0.313 G2*:0.225 E2*:0.209 D2*:0.201 F4:0.196 E4:0.157 D3:0.152 D4:0.147 D1:0.129 F1+:0.123 G1:0.109 E1*:0.097 G4:0.096 G3:0.0782 E3:0.0578 F2:0.0496
+words     p 0.0069  F1 left out 0.0069  F3*:578 E2*:563 G1:451 G2*:422 F2:418 D2*:396 E1*:396 F1+:379 G3:374 F4:348 D3:317 E4:306 E3:297 D4:295 G4:281 D1:272
+ink       p 0.2135  F1 left out 0.3472  G3:0.317 F4:0.26 F1+:0.259 G2*:0.221 E2*:0.218 G4:0.215 E4:0.21 F3*:0.205 E1*:0.204 D2*:0.203 D1:0.157 D3:0.149 D4:0.139 G1:0.134 E3:0.107 F2:0.087
+grain     p 0.9062  F1 left out 0.7361  D3:0.0575 D4:0.0571 D1:0.056 E2*:0.0555 E3:0.0552 D2*:0.0541 G4:0.0526 E1*:0.0509 G2*:0.0507 G1:0.05 F4:0.0485 E4:0.0483 F3*:0.048 F1+:0.0471 F2:0.0439 G3:0.0434
+pieces    p 0.7153  F1 left out 0.5451  F1+:43.5 D1:27.8 E4:27.8 E1*:25 D3:24.5 G1:24.2 E3:20.8 F2:20.5 D2*:20 G3:18.8 E2*:17.2 G4:16.8 F3*:16.5 G2*:15.8 D4:15 F4:10
+handK     p 0.1684  F1 left out 0.0035  D3:4 F1+:4 G1:4 D4:3 D1:2 E3:2 E4:2 F2:2 G3:2 G4:2 D2*:1 E1*:1 E2*:1 F4:1 G2*:1 F3*:0
+repaired  p 0.5122  F1 left out 0.2083  D3:4 F1+:4 G1:4 D1:3 D4:3 F3*:3 G3:3 D2*:2 E3:2 E4:2 F2:2 G2*:2 G4:2 E1*:1 E2*:1 F4:1
+place     p 0.1493  F1 left out 0.2639  D4:4 E4:4 F4:4 G4:4 D3:3 E3:3 F3*:3 G3:3 D2*:2 E2*:2 F2:2 G2*:2 D1:1 E1*:1 F1+:1 G1:1
+
+TAKEN OUT of the reader score (difference of ranks in that number): share of score explained, then what is left
+squares                      lines r2 0.19 left +0.092 p 0.0434 | shadows r2 0.19 left +0.148 p 0.0122 | chopped r2 0.06 left +0.130 p 0.0347 |
+line_len                     lines r2 0.51 left +0.036 p 0.1406 | shadows r2 0.33 left +0.135 p 0.0069 | chopped r2 0.24 left +0.072 p 0.1042 |
+abs_len                      lines r2 0.49 left +0.061 p 0.0677 | shadows r2 0.28 left +0.167 p 0.0052 | chopped r2 0.20 left +0.099 p 0.0556 |
+wh                           lines r2 0.04 left +0.204 p 0.0017 | shadows r2 0.07 left +0.246 p 0.0035 | chopped r2 0.00 left +0.226 p 0.0069 |
+width                        lines r2 0.02 left +0.234 p 0.0035 | shadows r2 0.04 left +0.287 p 0.0017 | chopped r2 0.00 left +0.236 p 0.0052 |
+height                       lines r2 0.02 left +0.238 p 0.0035 | shadows r2 0.01 left +0.302 p 0.0017 | chopped r2 0.04 left +0.203 p 0.0052 |
+solid                        lines r2 0.10 left +0.204 p 0.0035 | shadows r2 0.09 left +0.266 p 0.0017 | chopped r2 0.01 left +0.212 p 0.0069 |
+top                          lines r2 0.03 left +0.237 p 0.0035 | shadows r2 0.04 left +0.292 p 0.0017 | chopped r2 0.03 left +0.209 p 0.0052 |
+words                        lines r2 0.04 left +0.217 p 0.0035 | shadows r2 0.10 left +0.251 p 0.0017 | chopped r2 0.00 left +0.228 p 0.0069 |
+ink                          lines r2 0.19 left +0.229 p 0.0052 | shadows r2 0.03 left +0.303 p 0.0017 | chopped r2 0.23 left +0.200 p 0.0052 |
+grain                        lines r2 0.00 left +0.255 p 0.0035 | shadows r2 0.00 left +0.312 p 0.0017 | chopped r2 0.01 left +0.231 p 0.0069 |
+pieces                       lines r2 0.00 left +0.256 p 0.0035 | shadows r2 0.01 left +0.318 p 0.0017 | chopped r2 0.05 left +0.238 p 0.0069 |
+handK                        lines r2 0.16 left +0.182 p 0.0017 | shadows r2 0.17 left +0.238 p 0.0035 | chopped r2 0.08 left +0.174 p 0.0122 |
+repaired                     lines r2 0.00 left +0.256 p 0.0035 | shadows r2 0.00 left +0.316 p 0.0017 | chopped r2 0.00 left +0.229 p 0.0069 |
+place                        lines r2 0.00 left +0.259 p 0.0035 | shadows r2 0.00 left +0.312 p 0.0017 | chopped r2 0.00 left +0.226 p 0.0069 |
+squares+wh                   lines r2 0.19 left +0.093 p 0.0417 | shadows r2 0.19 left +0.148 p 0.0122 | chopped r2 0.10 left +0.132 p 0.0278 |
+words+top+height             lines r2 0.06 left +0.202 p 0.0035 | shadows r2 0.14 left +0.240 p 0.0017 | chopped r2 0.05 left +0.204 p 0.0052 |
+handK+pieces+ink+grain       lines r2 0.35 left +0.154 p 0.0017 | shadows r2 0.21 left +0.227 p 0.0035 | chopped r2 0.35 left +0.159 p 0.0052 |
+squares+wh+solid             lines r2 0.24 left +0.076 p 0.0712 | shadows r2 0.23 left +0.132 p 0.0156 | chopped r2 0.10 left +0.130 p 0.0312 |
+squares+wh+words+handK       lines r2 0.27 left +0.079 p 0.0538 | shadows r2 0.30 left +0.125 p 0.0191 | chopped r2 0.16 left +0.125 p 0.0365 |
+
+ONLY that number as the reader (frozen score)
+squares   +0.406 p 0.0017
+line_len  +0.317 p 0.0035
+abs_len   +0.283 p 0.0017
+wh        +0.247 p 0.0104
+width     +0.128 p 0.0434
+height    +0.133 p 0.0434
+solid     +0.177 p 0.0156
+top       +0.099 p 0.0677
+words     +0.201 p 0.0104
+ink       +0.077 p 0.0868
+grain     -0.030 p 0.5330
+pieces    -0.043 p 0.8351
+handK     +0.211 p 0.0226
+repaired  -0.027 p 0.6806
+place     +0.099 p 0.1076
+
+PLACE: no inner sheet is scribe 2 or 5. Inner sheets (4) left out, 81 deals, smallest p .012
+lines +0.334 p 0.0123
+shadows +0.347 p 0.0123
+chopped +0.377 p 0.0123
+lines scribe 1 pairs, same place 0.582 other place 0.577
+shadows scribe 1 pairs, same place 0.610 other place 0.662
+chopped scribe 1 pairs, same place 0.667 other place 0.568
+lines same booklet 0.487 other booklet 0.508
+shadows same booklet 0.450 other booklet 0.518
+chopped same booklet 0.448 other booklet 0.518
